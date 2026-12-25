@@ -1,0 +1,607 @@
+# Graf de fonts de Santa Cristina d'Aro (Baix Empordà).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "17181"
+nom: "Santa Cristina d'Aro"
+comarca: "Baix Empordà"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/santacristinadaro/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://santacristina.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/aprovacio-inicial-ordenanca-reguladora-de-la-neteja-viaria-publica-i-de-la-gestio-de-residus-municipals-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/compra-de-carpes-plegables-per-a-fires-i-activitats-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contractacio-de-subministrament-en-modalitat-lloguer-de-4-torres-de-llum-per-a-illuminar-els-punts-de-ball-de-la-rua-de-carnaval-del-dia-2-de-marc-de-2025/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contractacio-del-projecte-somnis-i-vincles-un-espai-per-compartir-en-familia/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contractacio-del-servei-dassessorament-tecnic-diagnosi-redaccio-i-elaboracio-del-pla-digualtat-intern-de-lajuntament-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contractacio-del-servei-de-copies-de-seguretat-al-nuvol-per-a-lexercici-2026-de-lajuntament-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contractacio-del-servei-de-sembrat-de-gespa-natural-i-installacio-de-passera-de-fusta/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contractacio-dun-servei-de-grua/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contracte-menor-de-subministrament-2-maquines-desbrossadores-per-treballs-de-jardineria-de-la-brigada-municipal-de-lajuntament-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contracte-menor-redaccio-estudi-inundabilitat-urbanitzacio-golf-costa-brava/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-dambulancies-2025-actes-publics-ajuntament-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-roba-i-vestuari-laboral-per-a-diferents-serveis-municipal-de-lajuntament-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-en-modalitat-compra-i-installacio-de-decoracio-artesanal-de-la-carrossa-del-rei-baltasar-damunt-la-plataforma-remolc-propietat-de-lajuntament/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-i-col%c2%b7locacio-de-paviment-vinilic-heterogeni-compacte-model-taralay-premium-compact-de-gerflor-de-2mm-de-gruix-color-brazilia-8386-boa-vista/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contracte-de-disseny-fabricacio-subministrament-i-instal%c2%b7lacio-delements-decoratius-i-identificatius-en-acer-corten-al-municipi-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contracte-de-subministrament-de-material-de-paleteria-destinat-al-manteniment-de-les-vies-publiques-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contracte-menor-de-servei-treballs-dadequacio-a-normativa-i-necessitats-de-la-installacio-electrica-en-baixa-tensio-ceip-escola-pedralta-ajuntament-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contracte-menor-de-subministrament-compra-de-calderes-i-material-de-muntatge-per-la-renovacio-de-les-mateixes-en-lescola-pedralta-ajuntament-de-santa-cristina-daro/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/contracte-menor-per-installlacio-de-la-moqueta-per-a-la-fira-de-nadal/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/anunci-daprovacio-provisional-de-la-modificacio-de-lordenanca-fiscal-num-14-reguladora-de-la-prestacio-de-la-taxa-del-servei-descola-bressol/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/anunci-daprovacio-provisional-de-la-modificacio-de-lordenanca-fiscal-num-9-reguladora-de-la-taxa-per-la-prestacio-del-servei-de-gestio-de-residus-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/exposicio-publica-de-les-bases-especifiques-reguladores-per-a-la-concessio-de-subvencions-a-entitats-esportives-de-santa-cristina-daro-per-activitats-esportives-any-2026/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/informacio-publica-aprovacio-bases-generiques-reguladores-per-la-concessio-de-subvencio-de-transport-per-als-desplacaments-al-centre-de-dia-de-gent-gran/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/informacio-publica-aprovacio-bases-reguladores-de-subvencions-a-esportistes-individuals-per-les-activitats-fisiques-dutes-a-terme-durant-lany-2024/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/informacio-publica-de-les-bases-especifiques-reguladores-per-la-concessio-de-subvencions-a-entitats-esportives-locals-per-a-activitats-esportives-any-2025/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/publicacio-bases-atorgament-subvencions-de-caire-social-2026/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://santacristina.cat/tramits/subvencions/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "27 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/ordenances-reglaments-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/bossa-dhores-per-al-servei-de-manteniment-del-servidor-vmware-esxi-i-de-lexchange-on-premise/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-manteniment-de-maquinaria-de-jardineria-per-la-brigada-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-manteniment-reparacio-inspeccions-i-posada-a-punt-de-la-flota-de-vehicles-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-neteja-de-parcel%c2%b7les-municipals-consistent-en-la-tala-darbres-i-desbrossament-de-sotabosc-per-reduir-el-risc-dincendi/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-neteja-desbrossament-i-manteniment-de-recs-i-rieres-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-posada-a-punt-i-manteniment-diari-a-la-piscina-municipal-estiu-2025/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-reparacio-i-manteniment-de-la-cistella-del-vechicle-amb-grua-articulada-i-altres-vehicles-pesants-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-reparacio-i-manteniment-del-camio-grua-de-la-brigada-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-socorrisme-piscina-municipal-estiu-2025/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-tractament-de-termits-al-pavello-municipal-desports/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-treballs-forestals-desbrossament-poda-retirada-de-brancada-i-trituracio-de-restes-vegetals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-visites-guiades-monografics-i-talles-educatius-de-descoberta-del-patrimoni-arqueologic-i-arquitectonic-de-santa-cristina-daro-per-la-temporada-estiu-tardor-2025/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-visites-guiades-per-la-dinamitzacio-de-litinerari-rodoreda-romanya-per-la-temporada-destiu-tardor-2025/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-denjardinament-i-disseny-duna-zona-verda-municipal-mitjancant-la-delimitacio-despais-naturals-i-instal%c2%b7lacio-delements-de-mobiliari-urba-a-santa-cristin/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/serveis-de-manteniment-de-camins-i-zones-daparcament-diverses-en-el-municipi/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-lliecencies-per-a-nou-servidor-de-correu-exchange-se/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-material-de-serralleria-per-a-reparacio-de-via-publica/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-material-promocional-del-carnaval-2025-5000-xapes/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-productes-de-neteja-per-poder-fer-servei-de-neteja-als-equipaments-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-productes-quimics-per-a-la-piscina-municipal-any-2025/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-productes-quimics-per-a-la-piscina-municipal-any-2026/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-dun-vehicle-tipus-furgoneta-per-a-la-brigada-dobres-i-serveis-municpals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-i-reparacio-de-maquinaria-malmesa-pel-temporal-de-la-piscina-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/obres-i-manteniment-del-cami-de-bujonis/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-manteniment-reparacio-inspeccions-i-posada-a-punt-de-la-flota-de-vehicles-municipals-2/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-posada-a-punt-i-manteniment-diari-a-la-piscina-municipal-estiu-2026/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-reparacio-i-manteniment-de-la-cistella-del-vechicle-amb-grua-articulada-i-altres-vehicles-pesants-municipals-2/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/servei-de-reparacio-i-manteniment-de-maquinaria-de-jardineria-per-la-brigada-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-material-de-lampisteria-i-electricitat-per-al-manteniment-de-lenllumenat-public-i-les-instal%c2%b7lacions-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-material-divers-per-al-manteniment-de-jardineria-parcs-i-jardins-municipals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-material-electric-per-al-manteniment-de-lescola-pedralta/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-de-vestuari-i-roba-per-la-brigada-municipal-2026-2027/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-i-instal%c2%b7lacio-de-la-senyalitzacio-de-la-deixalleria-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-i-installacio-de-3-cameres-de-seguretat-en-diferents-indrets-del-municipi/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/contractacio/subministrament-i-la-installacio-de-600-metres-de-moqueta-vermella-per-a-la-fira-de-nadal-2026/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santacristina.cat/ajuntament/expedients-projectes/exposicio-publica-de-laprovacio-de-les-bases-reguladores-per-a-latorgament-de-premis-a-la-participacio-i-a-les-millors-carrosses-i-comparses-inscrites-a-la-rua-del-carnaval-de-lami/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

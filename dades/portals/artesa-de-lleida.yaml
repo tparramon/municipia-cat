@@ -1,0 +1,103 @@
+# Graf de fonts de Artesa de Lleida (Segrià).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "25033"
+nom: "Artesa de Lleida"
+comarca: "Segrià"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/artesadelleida/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://artesalleida.ddl.net"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://artesalleida.ddl.net/ajuntament/ordenances-fiscals-1"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "33 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://artesalleida.ddl.net/ofertes-de-treball/constitucio-d2019una-borsa-de-treball-de-personal-oficial-de-2a-i-de-peons-de-la-brigada-municipal-i-convocatoria-del-proces-selectiu-1"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://artesalleida.ddl.net/ajuntament/reglaments-i-normatives"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://artesalleida.ddl.net/tramits/subvencions-associacions-municipi"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://artesalleida.ddl.net/govern-i-transparencia/relacio-de-contractes-menors-2025"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://artesalleida.ddl.net/bases-reguladores-del-proces-de-seleccio-mitjancant-concurs-de-merits-per-la-constitucio-d2019una-borsa-de-treball-de-personal-oficial-de-2a-de-la-brigada-del-grup-ap-de-l2019ajuntament-d2019artesa-de-lleida-i-convocatoria-del-proces-selectiu"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "16 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://artesalleida.ddl.net/govern-i-transparencia/actes-juntes-de-govern/jgl-2023"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://artesalleida.ddl.net/govern-i-transparencia/actes-juntes-de-govern/jgl-2024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "15 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

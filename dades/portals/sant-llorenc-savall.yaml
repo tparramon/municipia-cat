@@ -1,0 +1,256 @@
+# Graf de fonts de Sant Llorenç Savall (Vallès Occidental).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08223"
+nom: "Sant Llorenç Savall"
+comarca: "Vallès Occidental"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/santllorencsavall/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.savall.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.savall.cat/ajuntament/govern/informacio-dels-regidors-i-regidores"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "21 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.savall.cat/serveis-i-tramits/tramits-i-gestions/191-urbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-extraordinari-del-18-de-juny-de-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-extraordinari-del-23-de-desembre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-extraordinari-del-28-dabril-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-extraordinari-del-29-doctubre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-extraordinari-del-6-de-febrer-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-18-de-desembre-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-26-de-febrer-de-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-26-de-juny-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-27-de-febrer-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-27-de-marc-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-28-de-novembre-de-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-29-de-maig-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-30-dabril-de-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-30-de-juliol-de-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-30-doctubre-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-31-de-juliol-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-extraordinari-del-18-de-desembre-de-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-24-de-setembre-de-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/ple-municipal/ple-ordinari-del-29-doctubre-de-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.savall.cat/ajuntament/ple-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.savall.cat/ajuntament/ple-municipal?pag=2"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "26 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.savall.cat/ajuntament/ple-municipal?pag=3"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "19 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.savall.cat/ajuntament/govern/consistori"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

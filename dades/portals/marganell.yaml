@@ -1,0 +1,436 @@
+# Graf de fonts de Marganell (Bages).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08242"
+nom: "Marganell"
+comarca: "Bages"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/marganell/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.marganell.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/1689-ple-municipal-22-de-maig-de-2026-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-07-de-febrer-de-2025-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-1-de-desembre-de-2023-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-12-de-juliol-de-2023-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-14-de-novembre-de-2025-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-15-de-maig-de-2024-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-17-dabril-de-2024-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-17-de-desembre-de-2026-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-17-de-setembre-de-2026-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-18-de-desembre-de-2025-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-18-de-juliol-de-2025-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-18-de-juny-de-2026-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-18-de-setembre-de-2025-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-19-de-desembre-de-2024-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-19-de-juny-de-2025-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-19-de-marc-de-2026-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-20-de-juny-de-2024-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-20-de-marc-de-2025-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-21-de-desembre-de-2023-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-21-de-setembre-de-2023-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-25-doctubre-de-2024-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-26-de-setembre-del-2024-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-27-doctubre-de-2026-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-28-dagost-de-2023-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-28-de-maig-de-2025-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-28-doctubre-de-2025-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-29-de-maig-de-2026-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-29-de-novembre-de-2024-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-3-de-desembre-de-2026-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-3-de-novembre-de-2023-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-4-de-novembre-de-2026-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-4-doctubre-de-2024-extraordinaria-.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-5-de-novembre-de-2026-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-9-de-febrer-de-2024-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-10-de-gener-de-2022-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-12-de-setembre-de-2022-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-18-de-novembre-de-2022-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-20-de-juny-de-2022-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-21-de-febre-de-2022-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-24-de-marc-de-2022-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-26-de-setembre-de-2022-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-26-doctubre-de-2022-extraordinaria-urgent.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-27-de-maig-de-2022-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-28-de-desembre-de-2022-ordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.marganell.cat/ajuntament/ple-municipal/ple-municipal-del-28-de-juny-de-2023-extraordinaria.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

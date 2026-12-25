@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Inventari - Béns mobles - Vehicles oficials adscrits a l&#039;entitat"
 url: "https://puigcerda.eadministracio.cat/preview-document/fcdb4933-73fd-45e2-a7f1-4c4a84922a76"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvtTWB8O4Nhgxhq-B6uLswZlPre03plDvT5jo_PGU9W43Mi-JOux6Y76CFkRfw4-12xBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlA3v3tpPwyjJPJzSQcVeDSjjS8zFVrsbWzRHmTZT3qA24GUnoj68nUc1JEMjYA3VGxBcahb6P1Bdm4H3A-xDMwhnKL6PLfowy06bLHo5GaB_UB4FoEUc90wbgvga3xAdVhTucjXb2TZPDB4xI_gfNQ.pdf"
 pagines: 2
 paraules: 175
 extraccio: "text-natiu"

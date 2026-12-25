@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Proposta de Resolució PR/2026/2198 - Actuació genèrica"
 url: "https://puigcerda.eadministracio.cat/preview-document/94f4965a-5f04-4178-9f29-6e85f733d60e"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm9468s5djcNwWWj770bTj_iCTDMZUQdiuOgBSjscHhnZf1J43OXIK0wVFfuQxLBSmxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJovsGYn8azekLu39kUak12XytrxkHADd0e6nWeJUdKXuZzOsZEa9Qjr7hPZ9gac4HGxBcahb6P1Bdm4H3A-xDMzdk1Jmbo6AJdaJarHp47Nm0KgaxXW-SCYJ1gB048X0HkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1475
 extraccio: "text-natiu"

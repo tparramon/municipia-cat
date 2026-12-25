@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Informe de control permanent previ d&#039;avaluació de regles fiscals en elaboració del PEF"
 url: "https://puigcerda.eadministracio.cat/preview-document/e33fc95f-d1b6-42c2-8397-a57d6f3714fa"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpZgueWP3gUsOfmQGFEZEBuHIAAKP3G1RtSKI4NTjO35higmc4HdpxH2SPY5laDDMGxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJligv_3JFKlSJ-7gvIjF9TdBhnoGAG_s1Hv27CrMyamF9qXHn0AOkUN40Z3VGl38x2xBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1582
 extraccio: "text-natiu"

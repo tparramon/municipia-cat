@@ -1,0 +1,51 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0f51c4"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43003"
+titol: "ORDRE DIA PLE 2-4-2025"
+url: "https://albiol.cat/wp-content/uploads/2025/03/ORDRE-DIA-PLE-2-4-2025.pdf"
+data: "2025-03-31"
+pdf: "https://albiol.cat/wp-content/uploads/2025/03/ORDRE-DIA-PLE-2-4-2025.pdf"
+pagines: 1
+paraules: 236
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>ÒRGAN MUNICIPAL: CLASSE DE SESSIÓ: DATA DE LA SESSIÓ:</u>** 
+
+Ajuntament Ple **.** Ordinària 
+
+**Dia:  2 Mes: ABRIL** Any: 2025 Hora: 18,30 h. Lloc: Sala Joan Martorell, oficines de Masies Catalanes 
+
+# **ORDRE DEL DIA** 
+
+# **IAPROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR** 
+
+# **IIASSUMPTES ADMINISTRATIUS** 
+
+**2.1.- DONAR COMPTE DE RESOLUCIONS D’ALCALDIA** 
+
+**2.2-.- DONAR COMPTE DELS INFORMES DE TRESORERIA /INTERVENCIÓ A QUÈ FA REFERÈNCIA LA LLEI 15/2012, DE 5 DE JULIOL, REFERENT AL QUART TRIMESTRE DEL 2024** 
+
+**2.3-.- DONAR COMPTE DE LA LIQUIDACIÓ DEL PRESSUPOST DE L’EXERCICI 2024** 
+
+**2.4.- APROVACIÓ DE LES FESTES LOCALS PER A L’EXERCICI 2026** 
+
+**2.5.- APROVACIÓ DEL PROJECTE NOVA PAVIMENTACIÓ DELS CARRERS DE LA URB. MASIES CATALANES** 
+
+**2.6.- APROVACIÓ DE LA SOL·LICITUD D’UNA SUBVENCIÓ AL DEPARTAMENT DE PRESIDÈNCIA DE LA GENERALITAT DE CATALUNYA (PUOSC) DESTINADA A LA INVERSIÓ DEL PROJECTE NOVA PAVIMENTACIÓ DELS CARRERS DE LA URB. MASIES CATALANES** 
+
+**2.7.- PROPOSTA D’ACORD D’INICI DEL NOU EXPEDIENT DE PROCEDIMENT DE LICITACIÓ PER A L’ATORGAMENT DE LA CONCESSIÓ ADMINISTRATIVA D’ÚS PRIVATIU DE L’ALBERG DE L’ALBIOL** 
+
+**2.8.- PROPOSTA D’ACORD D’APROVACIÓ DEL EL PLA D'ACCIÓ PER L'ENERGIA SOSTENIBLE I EL CLIMA ELABORAT PER LA DIPUTACIÓ DE TARRAGONA** 
+
+# **III.- MOCIONS, PRECS I PREGUNTES** 
+
+L’Albiol, 28 de març de 2025. 
+
+Plaça Sant Miquel,5    Telèfon 977846160     43479 - L’ALBIOL   ajuntament@albiol.cat
+

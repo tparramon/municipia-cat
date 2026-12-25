@@ -1,0 +1,310 @@
+# Graf de fonts de Bruc (Anoia).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08025"
+nom: "Bruc"
+comarca: "Anoia"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/elbruc/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.bruc.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/normativa"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/ordenanca"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme/193-normativa-durbanisme/modificacio-puntual-de-les-nnss-del-planejament-del-bruc-per-a-la-modificacio-de-la-normativa-referent-a-la-regulacio-dels-sistemes-dequipaments"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme/193-normativa-durbanisme/ordenanca-de-ledificacio-i-el-paisatge-urba"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme/193-normativa-durbanisme/ordenanca-municipal-reguladora-de-la-neteja-de-terrenys-solars-i-construccions-tancament-de-solars-i-execucio-de-voreres"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme/193-normativa-durbanisme/ordenanca-municipal-sobre-us-del-sol-i-edificacio"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme/193-normativa-durbanisme/text-refos-nnss-el-bruc-normativa-actual"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/subvencions/subvencio-de-compra-llibres-i-material-informatic-2021"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme/aprovacio-provisional-de-la-modificacio-puntual-de-les-normes-subsidiaries-de-planejament-del-bruc-a-lambit-de-la-urbanitzacio-de-montserrat-parc"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme/documentacio-base-per-la-incorporacio-de-camins-a-linventari-municipal-de-camins-del-bruc"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.bruc.cat/ajuntament/ple-municipal/els-plens"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "159 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "42 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "16 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/subvencions-a-entitats"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "16 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/subvencions"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/plans-campanyes-i-programes/reglament-de-registre-municipal-dentitats-i-associacions-"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/aprovacio-inicial-de-la-modificacio-de-les-bases-dexecucio-del-pressupost-2026"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/desembre-2020"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "45 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/planols-ordenacio"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "35 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/planols-informacio"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "21 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/memoria"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/doc-ambiental"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/doc-economica"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/documentacio-per-a-laprovacio-inicial/suspensio-llicencies"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/avanc-poum"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "57 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/comissio-de-seguiment-del-poum"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "21 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/proces-participatiu"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "15 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/comissio-especial-del-poum"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "9 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/informacio-publica"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.bruc.cat/ajuntament/grups-de-treball-i-comissions-oficials/poum/document-dabast"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.bruc.cat/ajuntament/govern/consistori"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

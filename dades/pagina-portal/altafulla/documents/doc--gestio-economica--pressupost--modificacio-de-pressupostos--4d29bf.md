@@ -1,0 +1,51 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4d29bf"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43012"
+titol: "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 15/12 (BOPT 244)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=12985&ebop_any=2012"
+data: "2012-10-22"
+pdf: "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/59961"
+fitxa: "https://cido.diba.cat/normativa_local/394486"
+pagines: 1
+paraules: 181
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Dilluns, 22 d'octubre de 2012 - Número 244 
+
+# **Administració Local** 
+
+# **2012-11184 Ajuntament d’Altafulla** 
+
+# EDICTE 
+
+Aprovat, mitjançant Decret del regidor d’Hisenda data 05-10-2012 l’expedient de modifi cació de crèdits núm. 15/2012 (generació de crèdits), corresponent al pressupost propi de l’Ajuntament, es publica un resum de les modifi cacions a nivell de capítols. 
+
+|Altes de crèdits|32.876,46|
+|---|---|
+|Capítol 2<br>Béns corrents i serveis|32.876,46|
+|Augment ingressos|32.876,46|
+|Capítol 4<br>Transferències corrents|32.876,46|
+
+
+# RÈGIM DE RECURSOS: 
+
+Contra l’aprovació de l’expedient de modifi cació de crèdits, les persones legitimades podran imposar directament recurs contenciós administratiu davant la sala contenciosa administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos comptats des del dia següent al de la publicació del present anunci en el BOP de Tarragona. 
+
+Altafulla, quinze d’octubre de 2012. 
+
+El regidor d’Hisenda, Francesc Farré Camps. 
+
+BOP de Tarragona DL: T.610-1977 
+
+https://www.dipta.cat/ebop/ 
+
+1
+

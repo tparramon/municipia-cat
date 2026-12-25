@@ -1,0 +1,83 @@
+{
+ "municipi": {
+  "ine": "43073",
+  "nom": "Llorac",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://www.llorac.cat",
+  "slug_portal": "llorac"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "http://www.llorac.cat/avisos-la-poblacio-sobre-la-qualitat-de-laigua-de-consum-huma"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 917,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 2
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--259c69",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "43073",
+   "titol": "SULFATS",
+   "url": "http://www.llorac.cat/sites/llorac/files/recursos/Analitiques/sulfats_juliol.pdf",
+   "data": null,
+   "pdf": "http://www.llorac.cat/sites/llorac/files/recursos/Analitiques/sulfats_juliol.pdf",
+   "dins_de": "http://www.llorac.cat/avisos-la-poblacio-sobre-la-qualitat-de-laigua-de-consum-huma",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 541,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "02de13009b4d8da71abb6bf11763e06c9e92c2a89d4bac871b186d79ca219d4a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--259c69.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--0468bb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "43073",
+   "titol": "NITRATS",
+   "url": "http://www.llorac.cat/sites/llorac/files/recursos/Analitiques/nitrats_juliol.pdf",
+   "data": null,
+   "pdf": "http://www.llorac.cat/sites/llorac/files/recursos/Analitiques/nitrats_juliol.pdf",
+   "dins_de": "http://www.llorac.cat/avisos-la-poblacio-sobre-la-qualitat-de-laigua-de-consum-huma",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 376,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f22eda8a4ff6b04a801a2625b68042acaa20858e8dffe66cf180001d909c7ee7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--0468bb.md"
+  }
+ ],
+ "pendents": 0
+}

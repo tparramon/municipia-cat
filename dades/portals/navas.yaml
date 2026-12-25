@@ -1,0 +1,94 @@
+# Graf de fonts de Navàs (Bages).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08141"
+nom: "Navàs"
+comarca: "Bages"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/navas/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.navas.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.navas.cat/ajuntament/ajuntament/junta-de-govern-local/actes-junta-de-govern-local-2022/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "39 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.navas.cat/ajuntament/ajuntament/junta-de-govern-local/actes-junta-de-govern/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.navas.cat/ajuntament/ajuntament/ordenances-i-reglaments/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "22 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.navas.cat/municipi/navas/pla-especial-urbanistic-de-proteccio-del-patrimoni-i-cataleg-de-bens-arquitectonics-historics-i-ambientals-de-navas/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.navas.cat/serveis/serveis-publics/arxiu-municipal/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.navas.cat/municipi/navas/poum/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.navas.cat/noticies"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

@@ -1,0 +1,48 @@
+---
+id: "CF-2018-c7acad"
+tipus: "calendaris-padrons"
+municipi: "25019"
+titol: "Calendari i padrons fiscals per a l'any 2017"
+data: "2018-02-08"
+font:
+  url: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_28_966"
+  pdf: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_28_966"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "5f6f2ff5a586e78f"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/6772700"
+---
+
+<!-- pàgina 1 -->
+
+Número 28 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dijous, 8 de febrer de 2018 
+
+
+Número de registre 924 
+
+# **AJUNTAMENT D’ALMACELLES** 
+
+_Edicte aprovació padró guals 2018_ 
+
+Aprovat definitivament per la Junta de govern de data 16-1-2018 el padró de la “Taxa per les entrades de vehicles a través de les voreres i les reserves de via publica per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena” referida a l’exercici de 2018, aquest padró fiscal s’exposa al públic pel termini d’un mes, des de l’endemà de la publicació d’aquest edicte al BOP i restarà a disposició dels interessats en les dependències municipals en hores d’oficina perquè es formulin les al·legacions que s’estimin pertinents. 
+
+D’acord amb l’establert als articles 102.3 de la Llei 58/2003, de 17 de desembre, general tributària i 14.2.C del Reial decret legislatiu 2/04, pel qual s’aprova el Text refós de la Llei de les hisendes locals, es notifica col·lectivament la present resolució, contra la qual es podrà interposar recurs de reposició, previ al contenciós administratiu, davant l’òrgan que l’ha dictat en el termini d’un mes a comptar des de l’endemà de la seva inserció en el BOP de Lleida. 
+
+De conformitat amb l’establert en l’article 62.3 de la Llei 58/2003, de 17 de desembre, general tributària, i en l’article 24 del Reglament general de recaptació, aprovat per Reial decret 939/2005, de 29 de juliol, es posa en coneixement dels contribuents que el període de cobrament en voluntària serà del 17 de gener al 17 de març de 2018. 
+
+Transcorregut el termini d’ingrés voluntari sense que s’hagi satisfet el deute s’iniciarà el període executiu, d’acord amb el previst als articles 26, 28 i 161 de la Llei 58/2003, de 17 de desembre, general tributària, la qual cosa determinarà l’exigència dels interessos de demora, així com els recàrrecs que corresponguin i, si escau, de les costes del procediment de constrenyiment. 
+
+Almacelles, 30 de gener de 2018 L’alcalde, Josep Ibarz Gilart 
+
+Digitally signed by e- BOP Date: 2018.02.07 13:20:53 CET Reason: Location: es_ca 
+
+Administració Local 
+
+6

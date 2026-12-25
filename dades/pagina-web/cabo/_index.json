@@ -1,0 +1,127 @@
+{
+ "municipi": {
+  "ine": "25061",
+  "nom": "Cabó",
+  "comarca": "Alt Urgell",
+  "provincia": "Lleida",
+  "web": "https://cabo.ddl.net",
+  "slug_portal": "cabo"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://cabo.ddl.net/publicitat-subvencions"
+   },
+   {
+    "seccio": "participacio/directori-d-associacions-i-entitats",
+    "url": "https://cabo.ddl.net/el-municipi/entitats-i-associacions"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 4,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 2129,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 14
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d4ac85",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25061",
+   "titol": "CENTRE INTERPRETACIÓ DELS CABOET",
+   "url": "https://cabo.ddl.net/el-municipi/centre-interpretacio-dels-caboet.pdf",
+   "data": null,
+   "pdf": "https://cabo.ddl.net/el-municipi/centre-interpretacio-dels-caboet.pdf",
+   "dins_de": "https://cabo.ddl.net/publicitat-subvencions",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 790,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e51b788136ab66a900d5ee2233bff413988398a7b3102b9d69fa4efd8eb00219",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d4ac85.md"
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--b56ffa",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "25061",
+   "titol": "CENTRE INTERPRETACIÓ DELS CABOET",
+   "url": "https://cabo.ddl.net/el-municipi/centre-interpretacio-dels-caboet.pdf/view",
+   "data": null,
+   "pdf": "https://cabo.ddl.net/el-municipi/centre-interpretacio-dels-caboet.pdf/view",
+   "dins_de": "https://cabo.ddl.net/el-municipi/entitats-i-associacions",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 453,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "58fe032369486900a8238a0f1fe8811dc69db566babfe964f127aa153bf16453",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--b56ffa.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--f1f05f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25061",
+   "titol": "View",
+   "url": "https://cabo.ddl.net/actualitat/noticies/suspensio-de-l2019atorgament-de-llicencies-urbanistiques-i-d2019activitats-per-als-usos-hoteler-i-semblants-us-de-restauracio-i-usos-recreatius/edicte-suspensio-llicencies-bop-publicat.pdf/view",
+   "data": "2026-02-06",
+   "pdf": "https://cabo.ddl.net/actualitat/noticies/suspensio-de-l2019atorgament-de-llicencies-urbanistiques-i-d2019activitats-per-als-usos-hoteler-i-semblants-us-de-restauracio-i-usos-recreatius/edicte-suspensio-llicencies-bop-publicat.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 466,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a401f50c5b194dca442cdaa32ef242707b0b2942f3bb958d6c7c29e79a766760",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--f1f05f.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--252f76",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25061",
+   "titol": "View",
+   "url": "https://cabo.ddl.net/actualitat/altres-publicacions/horaris-i-serveis-transport-a-la-demanda-2021.pdf/view",
+   "data": "2021-10-14",
+   "pdf": "https://cabo.ddl.net/actualitat/altres-publicacions/horaris-i-serveis-transport-a-la-demanda-2021.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 420,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8f63c16d36c6ceb6fbbb8908c45d4e34410ab267a25a64f80180684087d63082",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--252f76.md"
+  }
+ ],
+ "pendents": 0
+}

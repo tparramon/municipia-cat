@@ -1,0 +1,61 @@
+# Graf de fonts de Matadepera (Vallès Occidental).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08120"
+nom: "Matadepera"
+comarca: "Vallès Occidental"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/matadepera/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.matadepera.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+diposits:
+  - "https://seu-e.cat/documents/"
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.matadepera.cat/ajuntament/informacio-oficial/decrets-i-resolucions/decrets-i-resolucions"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "107 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.matadepera.cat/ajuntament/informacio-oficial/normativa/normativa-i-reglament"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "57 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.matadepera.cat/coneix-matadepera/arxiu-municipal/publicacions-de-larxiu-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

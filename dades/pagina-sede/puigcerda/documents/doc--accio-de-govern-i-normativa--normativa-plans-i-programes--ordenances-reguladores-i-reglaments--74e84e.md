@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17141"
 titol: "Anunci DOGC 8659 de 03-05-2022. Aprovació inicial MPPOUM - Pont de Sant Martí."
 url: "https://puigcerda.eadministracio.cat/preview-document/44889e92-5c49-425b-8af4-95996fa70a53"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjQC9-T1VxelOCKVce1RScvcPS71qA95ike0HBhe4H9LlSDeg9jlUY44j6C7wlZVimxBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmDUgWLj0TfUPZwvXIuF6csKfdy-Q99PPIK9RH-SnblhSjSo9WDuaVvWcDo15qgSrWxBcahb6P1Bdm4H3A-xDMzdk1Jmbo6AJdaJarHp47Nm0KgaxXW-SCYJ1gB048X0HkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 324
 extraccio: "text-natiu"

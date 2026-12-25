@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43047",
+  "nom": "Constantí",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://web.constanti.cat",
+  "slug_portal": "constanti"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/constanti/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-25",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 30,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2024-79c938",
+   "titol": "Ajuntament de Constantí, empleats públics",
+   "data": "2024-12-19",
+   "url": "https://cido.diba.cat/convenis_collectius/18157",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-246250",
+   "titol": "Ajuntament de Constantí, personal funcionari",
+   "data": "2009-04-07",
+   "url": "https://cido.diba.cat/convenis_collectius/14749",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_04_20090407_09034060.pdf",
+   "fitxer": "documents/CV-2009-246250.md",
+   "pagines": 26,
+   "paraules": 13884,
+   "sha256": "e989e9e72d529cdf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2009-495933",
+   "titol": "Ajuntament de Constantí, personal laboral",
+   "data": "2009-02-23",
+   "url": "https://cido.diba.cat/convenis_collectius/4319",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_1998_08_19980826_DOGC_19980826_007_010.pdf",
+   "fitxer": "documents/CV-2009-495933.md",
+   "pagines": 4,
+   "paraules": 4885,
+   "sha256": "3a309454b5b110d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

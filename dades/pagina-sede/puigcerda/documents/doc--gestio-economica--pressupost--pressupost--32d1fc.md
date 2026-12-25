@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Provisió d&#039;Alcaldia"
 url: "https://puigcerda.eadministracio.cat/preview-document/90816a2e-98b9-4ae2-8f86-d6df081b083a"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsuZSA_t6cHD9lqidmhQemFN5x216SDYMwF5CkKpaUdhxfv_IT1yjwZXLIzOuuwgumxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtbadZTjFIr0Kb50opJ6cDakBJ2xqnIx-UX7LJ3p-Ha8SttKrL-PaVicoMybwp3YLmxBcahb6P1Bdm4H3A-xDMxQ5DL97Wjd-Wpi7XsHjfeJqmkmJG_spmUI_3sQloA-6i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 159
 extraccio: "text-natiu"

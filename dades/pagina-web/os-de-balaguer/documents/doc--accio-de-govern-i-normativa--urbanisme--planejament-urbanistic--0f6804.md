@@ -1,0 +1,110 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0f6804"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25156"
+titol: "PLANOLS_POUM_MONESTIR"
+url: "https://www.osbalaguer.cat/ajuntament/informacio-urbanistica/poum/planols_poum_monestir.pdf/@@download/file"
+pdf: "https://www.osbalaguer.cat/ajuntament/informacio-urbanistica/poum/planols_poum_monestir.pdf/@@download/file"
+pagines: 1
+paraules: 203
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ZINUIA SFOl04 QYa IVUESOH VSIMBOOINS MVI d3SOT Nè3SI VISOO VNNY
+
+000Z/1 NIVOS3
+
+v
+
+N
+
+IVNOISINDBA OLOVAONAY ONVAYV OlOVAONOV
+
+9'd VOLLSINYGN QIOVOINYNO L'1QS 130 DIQUNT NOIA
+
+OU3NON 1oNy1g
+
+SANVTISAV S31 30 8LLSANON l'IONN
+U3N9V IVA 30 SO 0 LNSINVLNNrV
+
+D
+
+RR
+
+IVdISINNIA VOLLSINVYAUN QI9VNAQNHO.Q V Id
+
+SIV9OIVIYO SINANSTA ez vivo
+MRIVOORR3S QlDD31Otd ee
+SAialatiivo 30 QlDO3LONd EE
+SANOUSINYSUN SNOID93108d
+
+Vd ES
+MO TIN AO VIA 30201938 RAL TS SS
+
+NA d ESS
+auSiveun Mo3asaVIa3avoL93s BR TSSS
+
+VOLLSINYSNA QIDVNIOVa NO9J0d
+
+dd A
+
+QUS39 30 V3èYO Ol Ll
+V88N 1QS N3 QULS39 30 S014/03d53 SLISINY
+IMUALOVOVNOZ £
+
+IMON3AIS3H VNOZ 9
+
+LVANNI 30 318VZLINVSSN 1QS N3 SSNOZ
+
+VAN 1QS N3 IVIHLSNONI VIONYBISTOL 30 VNOZ 9
+AVTIMVABNTA VOVTIY QIOVOIAOIA VNOZ 9
+NVIMVAINA VOVTIV QIOVOIIQAO VNOZENS dE
+
+NNODDIOVAL VOVTIY QIOVOI
+
+QVNOZANS 2£
+
+M IVUSNALNIVINI N3 QIOVOIIO3O VNOZANS QZ
+NA QIOVONIO3A VNOZANS PZ
+
+lOLNYOSVO 30 VNOZENS — dl.
+
+LIVLISN3INIOLNY OSVO 30 VNOZNS — el
+
+V8un 1QS N3
+
+OISVAINVIA DA
+AVNDONOM VIALSIS Hi
+SAUMLONYISAVNANIO VMELSIS 1
+SINSAVAND3O MM3LSIS 3
+SAN SIVaS3 TA
+
+SNUNOdSA SOSJA JA
+
+SONA A
+
+DOC ONU) EOI Id II
+
+o
+ú
+3
+Ei
+u
+3
+0
+
+VOLLSINYSUN QIOVOIYVNO
+
+INVBHN ON 1QS NNS
+puns
+DUNS
+
+ons
+
+198 30 3S8V10 3011
+198 130 DiajuNT MIORH
+

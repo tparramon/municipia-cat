@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 303,
-  "publicacions": 23,
-  "publicacions_text": 23,
-  "amb_text": 23
+  "pagines": 407,
+  "publicacions": 24,
+  "publicacions_text": 24,
+  "amb_text": 24
  },
  "exercicis": [
   2025,
@@ -836,6 +836,65 @@
     "fase": "derogacio",
     "modificacio": true,
     "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 16",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a38a3c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-21",
+   "url": "http://bop.diba.cat/anunci/4030018",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030018",
+   "fitxer": "documents/OF-2026-a38a3c.md",
+   "pagines": 104,
+   "paraules": 52890,
+   "sha256": "24a62f5538d27e4c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (104 pàgines). S'ha transcrit el que fa referència a Moià (pàg. 1–104); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–104",
+   "pagines_text": 104,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22389638",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

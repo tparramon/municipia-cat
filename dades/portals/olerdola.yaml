@@ -1,0 +1,193 @@
+# Graf de fonts de Olèrdola (Alt Penedès).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08145"
+nom: "Olèrdola"
+comarca: "Alt Penedès"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/olerdola/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.olerdola.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.olerdola.cat/serveis-municipals/serveis-economics-empresa-i-ocupacio/convocatories-doferta-publica-docupacio-de-lajuntament/constitucio-borsa-de-treball-personal-operari-de-brigada"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/el-ple-municipal-1/el-ple-municipal-1"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/pressupostos-municipals-i-les-seves-modificacions"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "173 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.olerdola.cat/ajuntament/pressupostos-municipals/lexecucio-dels-pressupostos-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "55 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "31 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.olerdola.cat/serveis-municipals/serveis-tecnics-i-urbanisme/planejament-urbanistic"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.olerdola.cat/ajuntament/participacio-ciutadana-en-edicio/reglament-de-participacio-ciutadana-de-lajuntament-dolerdola"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.olerdola.cat/serveis-municipals/serveis-tecnics-i-urbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "14 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.olerdola.cat/serveis-municipals/larxiu-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.olerdola.cat/ajuntament/normativa-grafica-de-lajuntament"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes?b_start:int=20"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes?b_start:int=40"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes?b_start:int=60"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-regidors-del-consistori-en-el-mandat-municipal-2015-2019/retribucions-i-bens-patrimonials-dels-carrecs-electes-municipals/retribucions-dels-carrecs-electes?b_start:int=80"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.olerdola.cat/serveis-municipals/serveis-economics-empresa-i-ocupacio/convocatories-doferta-publica-docupacio-de-lajuntament/convocatoria-proces-selectiu-tecnic-a-de-promocio-economica-turisme-i-ocupacio-interi-na"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.olerdola.cat/serveis-municipals/larxiu-municipal/patrimoni-cultural-i-memoria-historica"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.olerdola.cat/ajuntament/l2019ajuntament-per-dins/els-grups-politics-municipals-1"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "participacio/processos-participatius-en-tramit"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.olerdola.cat/ajuntament/participacio-ciutadana-en-edicio/processos-de-participacio-ciutadana"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

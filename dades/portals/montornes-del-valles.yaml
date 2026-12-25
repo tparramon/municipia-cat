@@ -1,0 +1,49 @@
+# Graf de fonts de Montornès del Vallès (Vallès Oriental).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08136"
+nom: "Montornès del Vallès"
+comarca: "Vallès Oriental"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/montornesdelvalles/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.montornes.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montornes.cat/informacio-i-serveis-web/265-processos-selectius-en-curs/2658-proces-selectiu-per-cobrir-amb-caracter-interi-el-lloc-de-treball-de-tresoreria-de-lajuntament-de-montornes-del-valles-i-la-constitucio-duna-borsa-de-treball.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.montornes.cat/informacio-i-serveis-web/265-processos-selectius-en-curs/proces-selectiu-per-crear-una-borsa-de-treball-dintegradorses-socials-durgencia-per-cobrir-necessitats-temporals.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

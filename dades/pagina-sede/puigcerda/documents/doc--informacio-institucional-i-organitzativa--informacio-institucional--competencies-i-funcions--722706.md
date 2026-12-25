@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "Certificat d&#039;acord [Reconeixement compatibilitat activitats privades d&#039;advocacia, mediador i activitats docents a un administratiu]"
 url: "https://puigcerda.eadministracio.cat/preview-document/4b8b26bc-b9e4-410d-9f6b-d2cf6a5a6ab2"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjkUQyHz9XwgBh1_KBENg7H8pb6k5SYiKjPBK5L5ZZCqapEeFXXChzo5zr5ochmFmWxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjCpZw17S3RSHF0B9nCzdZuvcaLApSjw3DjXf08wt2ot2gHoTQbhPrLZ5ZmHocaiUGxBcahb6P1Bdm4H3A-xDMzdk1Jmbo6AJdaJarHp47Nm0KgaxXW-SCYJ1gB048X0HkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 2292
 extraccio: "text-natiu"

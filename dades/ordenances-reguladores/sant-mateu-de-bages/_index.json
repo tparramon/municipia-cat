@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 98,
-  "amb_text": 54,
+  "total": 101,
+  "amb_text": 55,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 10,
   "errors": 36,
-  "pagines": 556,
+  "pagines": 560,
   "ocr": 1,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-bb3b34",
@@ -1889,6 +1889,63 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/126005"
+  },
+  {
+   "id": "OR-2004-94de82",
+   "titol": "Ordenança reguladora de l'atorgament de llicències de primera ocupació i/o utilització d'edificis i instal·lacions — Aprovació inicial (BOPB 270)",
+   "data": "2004-11-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/11/20041110/BOPB_20041110_074_074.pdf&907fcfa687e685c4b66a2874a4d2a205e2b93692e430b0208a21b545107699d0",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_11_20041110_BOPB_20041110_074_074.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 968,
+   "sha256": "106ddbbcea19e354",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/126005"
+  },
+  {
+   "id": "OR-2000-cdb29f",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació definitiva d'adhesió (BOPB 50)",
+   "data": "2000-02-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/02/20000228/BOPB_20000228_023_024.pdf&ba6aabd94e7bccfefc1933de91545a5b59ff8a6c2cf1ed10907393fd2ef0f015",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2000_02_20000228_BOPB_20000228_023_024.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 2001,
+   "sha256": "e1738377075b30e2",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/2219"
+  },
+  {
+   "id": "OR-1999-0d32aa",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial d'adhesió (BOPB 274)",
+   "data": "1999-11-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991116/BOPB_19991116_052_052.pdf&b275e0f03ce70c13d40d92f33e840872ae373d5daf00e15616fe5cdc0821e184",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1999_11_19991116_BOPB_19991116_052_052.pdf",
+   "fitxer": "documents/OR-1999-0d32aa.md",
+   "pagines": 1,
+   "paraules": 345,
+   "sha256": "7637368d2bcafc99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El full del BOP comparteix pàgina amb altres ajuntaments; s'ha transcrit només la secció de Sant Mateu de Bages.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/2219"
   }
  ]
 }

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "DECRET 2026-0325 [Resolució PR/2026/587 - Actuació genèrica amb fiscalització]"
 url: "https://puigcerda.eadministracio.cat/preview-document/271a8a8b-305e-449e-8812-f18e0cb9a6cc"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr69PKhyrciOIzqBGfOIsq1EmxbQokIClkfAjlLsQ86M7cbtAxWHtId6dB69d88xyWxBcahb6P1Bdm4H3A-xDMzAaaJDeW4Iu4QfEoZSNCsEju3PNV4JrW5bVnAfoEv2ZRv5Ofb3U-dN5r2wO9cPToA.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtAPJdMtnNM1fNS5e5PD9uM3kHQOK1kXkSyzO04hlcitwUOILCAhdrAvxRq05LNJXmxBcahb6P1Bdm4H3A-xDMzdk1Jmbo6AJdaJarHp47Nm0KgaxXW-SCYJ1gB048X0HkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 1882
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "20221003_Informe_informe de control permanent no planificable en motiu de la liquidació del pressupsot general de l&#039;Ajuntament de Puigcerdà per l&#039;exercici 2021 (3)"
 url: "https://puigcerda.eadministracio.cat/preview-document/a7bb584f-3c19-4c4b-836e-5d2249f69c78"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp3fl8HKQjaKCRFDjs6R0DLKozWyy8x1LW3jYALAuzwmqh2ZeTXu1kBS_VboECDRb2xBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpAzsRMrJIR84lm_JQnU-E_kNEjvPKa8vfdwtVPoAZsbQUxI_X6IxeUrpj2egyxPXWxBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 971
 extraccio: "text-natiu"

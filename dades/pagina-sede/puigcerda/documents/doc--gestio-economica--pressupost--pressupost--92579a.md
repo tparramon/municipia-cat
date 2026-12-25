@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Decret d&#039;alcaldia d&#039;aprovació de la liquidació de l&#039;exercici 2018"
 url: "https://puigcerda.eadministracio.cat/preview-document/82f22e20-7c85-45d8-9f19-24eaacbf7d1d"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqSWBYhWI4BtmZ4ohXUMeMtOQF2t7gJc2L3KteTU4f86T9T7O8KmA_aCf3IZ7-d8n2xBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJodF4Sfe9jkYy-1rmlQGdlilC66Z8Mlq18Gd_ioEHB_VtFOIFsFfZlpy7pgkroQmSGxBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1398
 extraccio: "text-natiu"

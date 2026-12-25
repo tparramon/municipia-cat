@@ -1,0 +1,202 @@
+# Graf de fonts de Guardiola de Berguedà (Berguedà).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08099"
+nom: "Guardiola de Berguedà"
+comarca: "Berguedà"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/guardioladebergueda/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "http://www.guardioladebergueda.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/actes-plens-municipals/plens-municipals-2026/4713-acta-ple-ordinari-2026-0004-15-09-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/actes-plens-municipals/plens-municipals-2026/acta-ple-extraordinari-2026-0003-28-08-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/actes-plens-municipals/plens-municipals-2026/acta-ple-extraordinari-2026-0005-03-11-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/actes-plens-municipals/plens-municipals-2026/acta-ple-ordinari-2026-0001-17-03-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/actes-plens-municipals/plens-municipals-2026/acta-ple-ordinari-2026-0002-16-06-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/actes-plens-municipals/plens-municipals-2014"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/actes-plens-municipals/plens-municipals-2013"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/convocatories-plens-municipals/convocatoria-ple-extraordinari-13-05-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/convocatories-plens-municipals/convocatoria-ple-extraordinari-15-04-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/convocatories-plens-municipals/convocatoria-ple-ordinari-15-09-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/convocatories-plens-municipals/convocatoria-ple-ordinari-15-12-2026.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/convocatories-plens-municipals/convocatoria-ple-ordinari-18-03-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/convocatories-plens-municipals/convocatoria-ple-ordinari-19-03-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/urbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "50 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "20 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/convocatories-plens-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "13 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/subvencions"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "9 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/reglaments-"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "http://www.guardioladebergueda.cat/ajuntament/informacio-oficial/convocatories-plens-municipals?pag=2"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

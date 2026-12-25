@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2025-0550 [Reconeixement de compatibilitat per a l&#039;activitat privada de professor col·laborador de la Universitat Oberta de Catalunya al secretari municipal]"
 url: "https://puigcerda.eadministracio.cat/preview-document/60ba700c-cea8-4374-8d0a-ed6788551bf2"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsb_me9SEqnKGgZ9RYCQXvnjB1l0qlGtrRw5VZU3li7Vf_1072ZPzvVwzYWCaJWC92xBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoycu0P5dQjQYJsuQ9wswzStjjMedBoFPhmxhIhvbUAMoL7K6AFNOOYomwCcmin5FGxBcahb6P1Bdm4H3A-xDMwjwzbCe0hBksho3HQt_5mAJkCt22ftv_G7gDWVwvvlDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 1782
 extraccio: "mixt"

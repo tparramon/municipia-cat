@@ -4,7 +4,7 @@
   "nom": "Granera",
   "comarca": "Moianès",
   "provincia": "Barcelona",
-  "web": "http://www.granera.cat",
+  "web": "https://www.granera.cat",
   "slug_portal": "granera"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 29,
   "amb_text": 28,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3250,
-  "ocr": 7
+  "ocr": 7,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2025-fe1ada",
@@ -464,10 +466,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/236860"
   },
   {
-   "id": "CF-2006-4275df",
+   "id": "CF-2006-75cb7d",
    "titol": "Calendari i padrons fiscals per a l'any 2006",
    "data": "2006-04-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/04/20060406/BOPB_20060406_015_015.pdf&d75b0a210739ec3ff0a0d608701594e1e1700cfb63f2130a0014458310b3a097",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/04/20060406/BOPB_20060406_015_015.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -475,7 +477,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/04/20060406/BOPB_20060406_015_015.pdf&d75b0a210739ec3ff0a0d608701594e1e1700cfb63f2130a0014458310b3a097 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/04/20060406/BOPB_20060406_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/04/20060406/BOPB_20060406_015_015.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

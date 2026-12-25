@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17141"
 titol: "2018_03_08_Pla de millora del SGD aj Puigcerdà PRESENTACIÓ PROJECTE 8 03 2018"
 url: "https://puigcerda.eadministracio.cat/preview-document/b39f206d-faee-4d82-a573-e04efcc3c80c"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkTi7tWIVERisZHOkdumkpyCakyvtYR3kzW1Mz3XdPK2sgG98OE9g5WP1ksV0EoqPWxBcahb6P1Bdm4H3A-xDMxq9msRCKtRzoHRXZ4rtMllQIQUOJkNdK3cSEMoI42wkYySOwSGAX2fzTd2-aCZBl0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmKqAWW_Oijk8zVPfP3I1sgyxD__o-vv0nWAUFPMkiuVIby1GEnDCRz2utZoecR5dmxBcahb6P1Bdm4H3A-xDMyz-OaNw39FUdtT_B5NBdNJco4SCxPI6st7WmR7z0CoyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 8
 paraules: 2981
 extraccio: "text-natiu"

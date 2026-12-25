@@ -1,0 +1,93 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+municipi: "08208"
+titol: "Subvencions atorgades"
+url: "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+data: "2026-07-20"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 1709
+extraccio: "html"
+motor: "6"
+---
+Any 2025
+
+- [Llistat any 2025](https://seu-e.cat/documents/29383/16898490/2026_06_26_subvencions+atorgades_any_2025.csv/e92ab340-2b29-42ed-8d10-9c9e6bd056f1) en format csv
+
+- [Gràfic any 2025](https://seu-e.cat/documents/29383/16898490/2026_06_26_grafic_subvencions_any_2025.pdf/7d3bbfff-5725-4ac4-a420-98a97e598582) en format pdf
+
+Any 2024
+
+- [Llistat any 2024](https://seu-e.cat/documents/29383/16898490/2025_01_29_INFOPARTICIPA_subvencions_2024.csv/95211771-ef63-4841-a4ba-a37ef528f81a) en format csv
+
+- [Gràfic any 2024](https://seu-e.cat/documents/29383/16898490/2025_02_032_SUBVENCIONS_2024_grafic.pdf/a9078359-9c47-4c2d-9578-1fa5e63dc693) en format pdf
+
+Any 2023
+
+- [Llistat any 2023](https://seu-e.cat/documents/29383/16898490/2024_01_22_SUBVENCIONS_ATORGADES_ANY_2023.csv/2c19d6d4-ad78-4f2f-9889-49b3b8525430) en format csv
+
+- [Gràfic any 2023](https://seu-e.cat/documents/29383/16898490/2024_01_22_grafic_any_2023.pdf/bd560d53-5aa0-4b58-bb34-236578c961f6) en format pdf
+
+Any 2022
+
+- [Llistat any 2022](https://seu-e.cat/documents/29383/16898490/2024_01_22_SUBVENCIONS_ATORGADES_ANY_2022.csv/451f555e-cef8-4b2d-81a8-29504e99786f) en format csv
+
+- [Gràfic any 2022](https://seu-e.cat/documents/29383/16898490/2024_01_22_grafic_any_2022.pdf/887b89b1-e66c-4837-a499-41d86a4cbbf8) en format pdf
+
+Any 2021
+
+- [Llistat any 2021](https://seu-e.cat/documents/29383/16898490/2026_06_26_subvencions+atorgades_any_2021_nom%C3%A9s_entitats.csv/908d478d-6364-4506-a1e4-44282741ea57) en format csv
+
+- [Gràfic any 2021](https://seu-e.cat/documents/29383/16898490/2026_06_26_grafic_subvencions_any_2021.pdf/90f2ba9a-39a0-4414-a20e-1d6aacce0b23) en format pdf
+
+La informació sobre subvencions també es publica a: [Base Nacional de Subvencions (BDNS) - Sant Esteve Sesrovires](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/concesiones/consulta?tipoAdmon=L&organos=4283)
+
+Concepte de subvenció
+
+D’acord amb el concepte de “subvenció” de l’article 2 de la Llei 38/2003, de 17 de novembre, General de Subvencions (LGS):
+
+S’han inclòs en el llistat totes aquelles disposicions dineràries a favor de persones públiques o privades sense contraprestació directa per part dels beneficaris, subjecta al compliment d’un determinat objectiu, projecte o activitat que tingui per objecte d’una acció d’utilitat pública o d’interès social (article 2.1 LGS)
+
+No s’han inclòs les aportacions dineràries entre diferents administracions públiques (per exemple, entre dos ajuntaments), ni les aportacions dineràries lliurades a entitats integrades per l’administració local i creades per la pròpia administració per a la promoció dels seus interessos (per exemple, una associació creada per diversos ajuntaments per prestar un servei públic) (article 2.2 LGS i disposició addicional 5a de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local).
+
+Tràmits relacionats
+
+- [Justificació d’ajuts concedits](https://santestevesesrovires.eadministracio.cat/catalog/t/2817466d-c3e9-4792-8d44-91387ca0d074)
+
+- [Subvencions directes o nominatives](https://santestevesesrovires.eadministracio.cat/catalog/t/a96835f4-5214-4258-8d8b-47439196226b)
+
+- [Sol·licitud de certificat d'una subvenció concedida](https://santestevesesrovires.eadministracio.cat/catalog/t/2fb6a1c3-4040-4c1b-84bc-c6b127fac3cb)
+
+Data prevista d'actualitzacio: 31 de desembre de 2026. Actualització anual.
+
+| TITOL | DATA_DE_CONCESSIO | IMPORT | BASES_REGULADORES | BENEFICIARI | INSTRUMENT | AJUDA_EQUIVALENT | APLICACIO_PRESSUPOSTARIA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 890.5 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ****8308* AA | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 890.5 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 752.6 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ****0763* MARR | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 752.6 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 670.8 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***2684** MCG | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 670.8 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 1996.8 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***7399** KEKM | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1996.8 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 1105 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***9294** MJRG | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1105 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 1492.72 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***1029** ALS | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1492.72 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 1228.5 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***4329** RRN | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1228.5 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 1127.1 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***7329** MMC | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1127.1 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 1137.5 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ****7725 NZAC | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1137.5 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 624 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***2950** VGL | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 624 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 1254.5 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***2497** JLAN | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1254.5 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI DE MENJADOR DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025-2026 | 2026-07-09T00:00:00 | 392.4 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***7568** IGL | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 392.4 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 1408 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***8468** ABCP | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1408 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 633.6 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***7568** IGL | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 633.6 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 844.8 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***7329** MMC | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 844.8 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 1760 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ****3258 JAPO | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1760 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 1760 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ****7725 NZAC | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1760 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 1126.4 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***1029** ALS | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1126.4 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 1760 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***9294** MJRG | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1760 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 1760 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ****8308* AA | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1760 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 668.8 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***9835** ASQ | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 668.8 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 1760 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***4329** RRN | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1760 |  |
+| CONVOCATÒRIA PER A LA CONCESSIÓ DE SUBVENCIONS EN RÈGIM DE CONCURRÈNCIA COMPETITIVA DESTINADES A INFANTS DE 0 A 3 ANYS USUARIS DEL SERVEI D'ESCOLARITAT I/O ESPAIS DE CRIANÇA DE LA LLAR D'INFANTS MUNICIPAL DURANT 2025/2026 | 2026-03-26T00:00:00 | 1408 | [enllaç](https://santestevesesrovires.eadministracio.cat/transparency/d400ae3c-f056-43d0-a095-2166f6e3b970/) | ***1291** SMADB | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1408 |  |
+| CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT DE SANT ESTEVE SESROVIRES I L’ASSOCIACIÓ NOSALTRES DONES EN PROGRÉSPER L’ANY 2025 | 2025-05-29T00:00:00 | 965 | [enllaç](https://cido.diba.cat/normativa_local/7066610/ordenanca-general-de-subvencions-ajuntament-de-sant-esteve-sesrovires) | G62846258 NOSALTRES DONES EN PROGRES | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 965 |  |
+| CONVENIO DE COLABORACIÓN ENTRE AYUNTAMIENTO Y ASOCIACIÓN DE FAMILIAS DE ALUMNOS (AFA) LA ROUREDA PARA MEJORA DE ESPACIOS DEL CENTRO EDUCATIVO COMO LUGARES DE APRENDIZAJE Y TAMBIÉN GARANTIZAR EL CORRECTO FUNCIONAMIENTO DE SERVICIOS COMPLEMENTARIOS. | 2025-03-20T00:00:00 | 2800 | [enllaç](https://cido.diba.cat/normativa_local/7066610/ordenanca-general-de-subvencions-ajuntament-de-sant-esteve-sesrovires) | G08853335 AFA DE L'ESCOLA LA ROUREDA | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 2800 |  |
+| CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE SANT ESTEVE SESROVIRES Y LA ASOCIACIÓN DE FAMILIAS DE ALUMNOS (AFA) DEL INSTITUTO MONTSERRAT COLOMER AL PROYECTO DE APOYO AL APRENDIZAJE DEL ALUMNADO INSCRITO. | 2025-02-13T00:00:00 | 3000 | [enllaç](https://cido.diba.cat/normativa_local/7066610/ordenanca-general-de-subvencions-ajuntament-de-sant-esteve-sesrovires) | G64501422 AFA INSTITUT MONTSERRAT COLOMER | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 3000 |  |

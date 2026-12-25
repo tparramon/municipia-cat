@@ -1,0 +1,244 @@
+{
+ "municipi": {
+  "ine": "08087",
+  "nom": "Gallifa",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://www.gallifa.cat",
+  "slug_portal": "gallifa"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.gallifa.cat/ajuntament/normativa/ordenances-fiscals"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 6,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 6,
+  "documents_text": 6,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 42198,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 98
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42c95b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08087",
+   "titol": "Impost sobre béns immobles Ajuntament de Gallifa",
+   "url": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P05_-_1_-_OOFF_2023_-_IBI.pdf",
+   "data": null,
+   "pdf": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P05_-_1_-_OOFF_2023_-_IBI.pdf",
+   "dins_de": "https://www.gallifa.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8512,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "97944f6c9086076cfe0fc43b40a4e5d92ad33b7f25f079dd598ec1fe8bcd2013",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42c95b.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Impost sobre béns immobles Ajuntament de Gallifa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25a299",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08087",
+   "titol": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana Ajuntament de Gallifa",
+   "url": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P06_-_1_-_OOFF_2023_-_IIVTNU.pdf",
+   "data": null,
+   "pdf": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P06_-_1_-_OOFF_2023_-_IIVTNU.pdf",
+   "dins_de": "https://www.gallifa.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6524,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "187dba2909a92a8a5b89522c0238c3306dcfd86597cf5d82b4625d079bcf0378",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25a299.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana Ajuntament de Gallifa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab8529",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08087",
+   "titol": "Taxa per la prestació dels serveis de manteniment de franges Ajuntament de Gallifa",
+   "url": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P09_-_1_-_OOFF_2023_-_MANTENIMENT_DE_FRANGES.pdf",
+   "data": null,
+   "pdf": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P09_-_1_-_OOFF_2023_-_MANTENIMENT_DE_FRANGES.pdf",
+   "dins_de": "https://www.gallifa.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1762,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "dfb9252240eff994142331e8f4aea0be9d036967e31473d48ff839d56736c8b5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab8529.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Taxa per la prestació dels serveis de manteniment de franges Ajuntament de Gallifa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfed79",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08087",
+   "titol": "Ordenança general Ajuntament de Gallifa",
+   "url": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P04_-_1_-_OOFF_2023_-_ORDENANcA_GENERAL.pdf",
+   "data": null,
+   "pdf": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P04_-_1_-_OOFF_2023_-_ORDENANcA_GENERAL.pdf",
+   "dins_de": "https://www.gallifa.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17781,
+   "pagines": 39,
+   "extraccio": "text-natiu",
+   "sha256": "3a795b8d857e8c881f2cb5405d7f62195686e21396b7b7906409c87e76cbd84a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfed79.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Ordenança general Ajuntament de Gallifa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ac268",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08087",
+   "titol": "Taxes per la prestació del servei de gestió de residus municipals Ajuntament de Gallifa",
+   "url": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P08_-_1_-_OOFF_2023_-_TAXA_RESIDUS.pdf",
+   "data": null,
+   "pdf": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P08_-_1_-_OOFF_2023_-_TAXA_RESIDUS.pdf",
+   "dins_de": "https://www.gallifa.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3050,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "215db1dc1c3d8f865ecfe6ef5305ecee17ab44940bd2cd144bea62717f36e90b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ac268.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "detall": "Taxes per la prestació del servei de gestió de residus municipals Ajuntament de Gallifa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--968244",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08087",
+   "titol": "Impost sobre construccions, instal·lacions i obres Ajuntament de Gallifa",
+   "url": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P07_-_1_-_OOFF_2023_-_ICIO.pdf",
+   "data": null,
+   "pdf": "https://www.gallifa.cat/media/repository/ajuntament/Ordenances_fiscals/221104.P07_-_1_-_OOFF_2023_-_ICIO.pdf",
+   "dins_de": "https://www.gallifa.cat/ajuntament/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4569,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "ad6b8c60166c790f0532605fb3ca99cc665b6420290518509af97cf63b5f3ea5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--968244.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Impost sobre construccions, instal·lacions i obres Ajuntament de Gallifa"
+   }
+  }
+ ],
+ "pendents": 0
+}

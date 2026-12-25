@@ -1,0 +1,74 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--ee29f4"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08138"
+titol: "PIG-SMAMSA-2025"
+url: "https://moia.eadministracio.cat/preview-document/b7513672-d036-4f0c-8f47-b18fdd06f9c4"
+pdf: "https://moia.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnWOrxFPs0aRxbGlOiwTZLdatocWAMJvckZLjm0ikHLS1UvtmMu4cXlGJQbRMtftpWxBcahb6P1Bdm4H3A-xDMzarCBkQD0XLi7GQsZz3EHOeYwBZlBLGfh5TkI_P1ZWqi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 2
+paraules: 501
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **SOCIETAT MUNICIPAL D'AIGÜES DE MOIÀ SA** 
+
+|**Document**<br>**Explotació**<br>**Desembre 2025**|||**Pàgina**<br>1|
+|---|---|---|---|
+|**Condicions**<br>Mes Inicial:1; Mes Final:12; Existències:Valor a Entrar|per l'Operador; Comptes:Detallats; Ex|ercici Anterior; Mes Final A|**Data**<br>13/03/26|
+|**Concepte**|**Any Anterior**|**Import Actual**|**Sumes Actuals**|
+|70  VENDES MERCADERIES I SERVEIS|1.257.818,77|1.038.069,37||
+|71  VARIACIO D'EXISTENCIES|5.389,60|1.494,84||
+|73  TREB. REALITZATS PER A EMPRESA||1.912,50||
+|VALOR DE LA PRODUCCIO|1.263.208,37||1.041.476,71|
+|601  COMPRES DE MATERIES PRIMERES|-5.574,59|-1.407,18||
+|602  COMPRA REACTIUS QUÍMICS|-25.415,72|-3.888,72||
+|603  COMPRA MATERIAL D'OBRES|-3.232,75|-1.287,36||
+|605  COMPRA APROVISIONAMENTS|-16.582,29|-11.572,75||
+|607  TREB. REALITZ. ALTRES EMPRESES|-620.279,87|-427.282,57||
+|622  REPARACIONS I CONSERVACIO|-33.619,32|-31.407,04||
+|623  SERVEIS PROFESS. INDEPENDENTS|-13.001,20|-17.592,78||
+|625  PRIMES D'ASSEGURANCES|-8.226,30|-8.862,11||
+|626  SERVEIS BANCARIS I SIMILARS|-1.357,52|-1.465,89||
+|627  PUBLICITAT, PROPAG. I REL.PUB.|-148,18|-227,25||
+|628  SUBMINISTRAMENTS|-5.497,83|-5.010,84||
+|629  ALTRES SERVEIS|-16.196,68|-16.550,28||
+|631  ALTRES TRIBUTS|-17.554,86|-28.802,49||
+|DESPESES EXTERNES EMPRESA|-766.687,11||-555.357,26|
+|621  ARRENDAMENTS I CANONS|-95.297,28|-96.783,76||
+|655  DESP. DESPERFECTES DE QUALITAT|-526,71|||
+|75  ALTRES INGRESSOS DE GESTIO||9.585,69||
+|64  DESPESES DE PERSONAL|-250.365,98|-255.933,53||
+|DESPESES INTERNES EMPRESA|-346.189,97||-343.131,60|
+|RESULTAT BRUT DE L'EXPLOTACIO|150.331,29||142.987,85|
+|68  DOTACIONS PER A AMORTITZACIONS|-24.992,14|-21.884,53||
+|650  PERDUES CRED. COMERC. INCOBRA|-772,31|-1.895,40||
+|694  PERDUES MALM. CRED.COMERC.|-19,22|-214,24||
+|795  EXCES DE PROVISIONS|1.748,47|926,40||
+|AMORTITZACIONS I DOTACIONS|-24.035,20||-23.067,77|
+|RESULTAT NET DE L'EXPLOTACIO|126.296,09||119.920,08|
+|76  INGRESSOS FINANCERS|0,02|4,26||
+|66  DESPESES FINANCERES|-94,93|-0,21||
+
+<!-- pàgina 2 -->
+
+# **SOCIETAT MUNICIPAL D'AIGÜES DE MOIÀ SA** 
+
+|**Document**<br>**Explotació**<br>**Desembre 2025**||**Pàgina**<br>2|
+|---|---|---|
+|**Condicions**<br>Mes Inicial:1; Mes Final:12; Existències:Valor a Entrar per l'Operador; Comptes:Detallats; Ex|ercici Anterior; Mes Final A|**Data**<br>13/03/26|
+|**Concepte**<br>**Any Anterior**|**Import Actual**|**Sumes Actuals**|
+|RESULTAT NET FINANCER<br>-94,91||4,05|
+|RESULTATS ACTIVITATS ORDINARIES<br>126.201,18||119.924,13|
+|77  BENEF ACT.NO CO. I ING. EXCEP.<br>22,03|71,24||
+|RESULTATS ACTIV. EXTRAORDINARIES<br>22,03||71,24|
+|RESULTATS ABANS D'IMPOSTOS<br>126.223,21||119.995,37|
+|630  IMPOST SOBRE BENEFICIS<br>931,26|110,96||
+|638  AJUSTAM. POS. IMPOS. BENEFICIS|23,52||
+|IMPOSTOS<br>931,26||134,48|
+|RESULTATS DESPRES D'IMPOSTOS|||
+|GUANYS<br>127.154,47||120.129,85|
+

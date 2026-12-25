@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Informe d&#039;Intervencio d&#039;Avaluacio del Compliment de l&#039;Objectiu d&#039;Estabilitat pressupostària en motiu de la liquidació del rpessupost de l&#039;exercici 2018"
 url: "https://puigcerda.eadministracio.cat/preview-document/df0f233b-72b6-4ea7-943d-7abe51e3479e"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhSjGDZp8W3l1bG-Y8uu-VeJhc4WcwxH0NLc4rWW1Av8vd1MZIJ4AsJTjM5fDE2v9WxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh3TK-Ac2iWeAnP3zkjwMNBLF-qOy4rKHLXwmmq9bld25Rxr1WpHfdKH-qsv7ggyu2xBcahb6P1Bdm4H3A-xDMxQ5DL97Wjd-Wpi7XsHjfeJqmkmJG_spmUI_3sQloA-6i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 2853
 extraccio: "text-natiu"

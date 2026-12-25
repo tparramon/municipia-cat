@@ -1,0 +1,1224 @@
+{
+ "municipi": {
+  "ine": "08258",
+  "nom": "Santa Maria d'Oló",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "https://www.olo.cat",
+  "slug_portal": "santamariadolo"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.olo.cat/actualitat/avisos/anunci-sobre-laprovacio-provisional-de-modificacio-de-les-ordenances-fiscals-per-a-lexercici-2027.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.olo.cat/actualitat/avisos/avis-justificacio-subvencio-a-entitats-2026.html"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 33,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 33,
+  "documents_text": 32,
+  "sense_text": 1,
+  "errors": 0,
+  "paraules": 83185,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 211
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e75e4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 00",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_0_GENERAL_APROV_2026.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_0_GENERAL_APROV_2026.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 40,
+   "extraccio": "text-natiu",
+   "sha256": "fda53f2aca50f73a70986aa5caeae2de3b48b38c6819207dc92b3ff5a3ea0d2a",
+   "format": "pdf",
+   "avisos": "Document gran (40 pàgines, plànols o imatges): 40 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR.",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "OOFF 00"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24f730",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 03",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_3_IVTM_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_3_IVTM_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3437,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "6c7d7268c0ec7cc059c0fda02f96e5a1548a3f03e925a93b5785e598a3c76e48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24f730.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OOFF 03"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--307bf9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 02",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_2_IAE_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_2_IAE_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3915,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "528e7831d24a72aee55602f721af8efede260928678a0cf84e7fd94571bbfc79",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--307bf9.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "OOFF 02"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c38807",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 07",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_7_DOMINI_PUBLIC_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_7_DOMINI_PUBLIC_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2494,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "591081c3c89bcdd3771153368e736a4affa5da5d32ac7d178f7037887977f3d3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c38807.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "detall": "OOFF 07"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3300d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 01",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_1_IBI_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_1_IBI_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7580,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "a58ffe47b9d465480ede3e7742552a32ba6399b5b0d9cb5f9bb9bd2dd1017a3d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3300d6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "OOFF 01"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--120824",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 04",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_4_IIVTNU_APROV_JUNY_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_4_IIVTNU_APROV_JUNY_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6513,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "d2f314a1cdcebf9620c653ac9e5213bd6f63a74a9173693b93ade0417c2140f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--120824.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OOFF 04"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f8992",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 09",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_9_OCUPACIO_VIA_PUBLICA_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_9_OCUPACIO_VIA_PUBLICA_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1735,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c0ecec0c8da71ac78fbab532610a7858a8592449d8d52efbc4474b8b61bcb3fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f8992.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
+    "detall": "OOFF 09"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c5867",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 11",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_11_TAULES_CADIRES_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_11_TAULES_CADIRES_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1352,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "aea942a0c055626ac2a5021a8684d2a07b2e2fbea43f2af202ce39a75d34e66e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c5867.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "11"
+     ],
+     "TX-PARADES": [
+      "13"
+     ]
+    },
+    "detall": "OOFF 11"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6d183",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 05",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_5_ICIO_APROV_2025.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_5_ICIO_APROV_2025.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5510,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "9120ccc2d48b858ebf8639d51efa908e0654e239e3fe9e8138f744dd72611197",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6d183.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
+    "detall": "OOFF 05"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f1c7a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 13",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_13_PARADES_CASETES_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_13_PARADES_CASETES_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1579,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "78f2eee5fc60c67da4ed898e595c3c154b1d5d32b68042699bf5883f042d93a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f1c7a.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
+    "detall": "OOFF 13"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d417a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 18",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_18_TAXI_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_18_TAXI_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1202,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7fed33e0455cd92fbbbdad7062cc1f4b6e3f1dfbdf430f766cee88a9d1c7c6c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d417a1.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
+    "detall": "OOFF 18"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f44e95",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 21",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_21_TAXA_SERV_ADMINISTRATIUS_APROV_2019.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_21_TAXA_SERV_ADMINISTRATIUS_APROV_2019.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1843,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9e153e380c09fed6b76becbc13d190f49ed4ea624c0dbb3c1ddf4eaea8e7a2f9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f44e95.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
+    "detall": "OOFF 21"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85200f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 16",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_16_TAXA_EXPEDICIO_DOCS_ADM_APROV_2021.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_16_TAXA_EXPEDICIO_DOCS_ADM_APROV_2021.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3625,
+   "pagines": 9,
+   "extraccio": "mixt",
+   "sha256": "df495cc0bbbf1b31b023ca22566e04bcb094700ceea9b4ad44b1e865a20f019d",
+   "format": "pdf",
+   "avisos": "1 de 9 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85200f.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
+    "detall": "OOFF 16"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ace0ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 25",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_25_TAXA_PISCINA_MUNICIPAL_APROV_2026.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_25_TAXA_PISCINA_MUNICIPAL_APROV_2026.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1123,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "40293d4136a669c03156cf129774019aaaa2417cbac4cca8757758d0fd81016f",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ace0ab.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
+    "detall": "OOFF 25"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bfb4b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 28",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_28_TAXA_RESIDUS_APROV_2025.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_28_TAXA_RESIDUS_APROV_2025.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2528,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "6d2b5a9ab3dfc82efe2471ada837ee8ecd94fc9a1ecbe84b6dbda78c99f7f89e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bfb4b.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "detall": "OOFF 28"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9dd290",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 24",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_24_ESCOLA_BRESSOL_APROV._2026_2.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_24_ESCOLA_BRESSOL_APROV._2026_2.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2072,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "9f1c85fdd9131bd933bf8ecd83470c33210b4e464c2fb64d6126af20a4e6d1ac",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9dd290.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "detall": "OOFF 24"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--208151",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 20",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_20_ACTIVITATS_APROV_2026.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_20_ACTIVITATS_APROV_2026.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2876,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "cfdf64ceb0deb0fba7acb21beade87a2ba545f9aa5de20e0a1a9b00b520c3a4f",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--208151.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "detall": "OOFF 20"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--881750",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 26",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_26_TAXA_CEMENTIRI_APROV_2022.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_26_TAXA_CEMENTIRI_APROV_2022.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1928,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "db0fbeeb017d9c517c5892fec8dfa94d35aaf4641f453f2d7c97be2e6485867e",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--881750.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI",
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ],
+     "TX-GRUA": [
+      "32"
+     ]
+    },
+    "detall": "OOFF 26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7675ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 32",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_32_RETIRADA_VEHICLES_APROV_2022.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_32_RETIRADA_VEHICLES_APROV_2022.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1134,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3e6d050a120814de2b1060d83ae8cb3eb038c914d44c66988c644aa0db1e085b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7675ff.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "32"
+     ]
+    },
+    "detall": "OOFF 32"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a44117",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 37",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_37_CONTRIBUCIONS_ESPECIALS_APROV_2023.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_37_CONTRIBUCIONS_ESPECIALS_APROV_2023.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4301,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "c96ef96c6a56686b5b3b6826a73fc26b9afc690d3fde861c7532984d2a2b4088",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a44117.md",
+   "classificacio": {
+    "codis": [
+     "CE",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "OOFF 37"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fa13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 39",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_39_PREU_PUBLIC_MANTENIMENT_FRANJA_EXTERIOR_URBANITZACIONS_APROV_2021.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_39_PREU_PUBLIC_MANTENIMENT_FRANJA_EXTERIOR_URBANITZACIONS_APROV_2021.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1570,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b0e4dcc73475ea84047311466b3cbe52a58b6909d660e008ed3193dee2ec975f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fa13.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "OOFF 39"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--514b89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "ORDENANÇA FISCAL N40",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/OOFF_40.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/OOFF_40.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 789,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "07e31360f83ddcd5dcb1745cc505a991137e5ae8455fda9d30478be5878bbbc8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--514b89.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "detall": "ORDENANÇA FISCAL N40"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6871d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 31",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_31_MUSICA_APROV_2026.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_31_MUSICA_APROV_2026.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1369,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "96f4bfac7a691a5103b5ed0fef2ab101c0942e972f7af7914134f916c0840926",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6871d2.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "31"
+     ]
+    },
+    "detall": "OOFF 31"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1baf7c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 41",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_41_SERVEIS_SOCIOCULTURALS_APROV_2020.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_41_SERVEIS_SOCIOCULTURALS_APROV_2020.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 986,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9e9493e9f24a142f5fc7b64bc84e63dd3d33b269bb87441efcb4d1eea8ec6f10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1baf7c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL",
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "43"
+     ],
+     "PP-GENERAL": [
+      "41"
+     ]
+    },
+    "detall": "OOFF 41"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cbe343",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 43",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_43_TAXA_MATERIAL_MUNICIPAL_APROV_2024.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_43_TAXA_MATERIAL_MUNICIPAL_APROV_2024.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1993,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e6c30711c3af57d9db27e1151a5a7ad37eedfeb4524ea659bf7f6b56deeeaefb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cbe343.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "43"
+     ]
+    },
+    "detall": "OOFF 43"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e5b77",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 42",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_42_LOCALS_MUNICIPALS_APROV_2025.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_42_LOCALS_MUNICIPALS_APROV_2025.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2005,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "b81ff430e2125ea0cbde5eac32e2f8f844dde57ef86e4ac9c6355a189322725e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e5b77.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "42"
+     ]
+    },
+    "detall": "OOFF 42"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac15fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "REGLAMENT RÈGIM INTERN SERV ATENICO GENT GRAN ÀMBIT RURAL (SAIAR)",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/REGLAMENT_INTERN_SAIAR.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/REGLAMENT_INTERN_SAIAR.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4016,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "2dad7b6e03ee610ea5ac99b35c55b16d1caafecdc39ddb00c17bb7ef12365d7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac15fb.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "REGLAMENT RÈGIM INTERN SERV ATENICO GENT GRAN ÀMBIT RURAL (SAIAR)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c33e0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 44",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_44_PUBLICITAT_PAVELLO_APROV_2023.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_44_PUBLICITAT_PAVELLO_APROV_2023.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1034,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ee26c2586d00e84d603675dedd8054e11790f403491dae918b0ef9e184a67ff1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c33e0.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "44"
+     ],
+     "TX-ESPORTS": [
+      "44"
+     ]
+    },
+    "detall": "OOFF 44"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf5ddf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF PROVISIONAL NUM 3 IVTM 2027",
+   "url": "https://www.olo.cat/media/repository/avisos/2026/OOFF_NuM_3_IVTM_.pdf",
+   "data": "2027",
+   "pdf": "https://www.olo.cat/media/repository/avisos/2026/OOFF_NuM_3_IVTM_.pdf",
+   "dins_de": "https://www.olo.cat/actualitat/avisos/anunci-sobre-laprovacio-provisional-de-modificacio-de-les-ordenances-fiscals-per-a-lexercici-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3241,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "2c7179fe633f1c14e88170512be245e0455225876e93cab4ee41d7d37e348f6b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf5ddf.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "OOFF PROVISIONAL NUM 3 IVTM 2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--07b59c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08258",
+   "titol": "Document Word just subv entitats",
+   "url": "https://www.olo.cat/media/repository/avisos/2023/MODEL_JUST_SUBV_ENTITATS_1_.doc",
+   "data": "2023",
+   "pdf": "https://www.olo.cat/media/repository/avisos/2023/MODEL_JUST_SUBV_ENTITATS_1_.doc",
+   "dins_de": "https://www.olo.cat/actualitat/avisos/avis-justificacio-subvencio-a-entitats-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 797,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "205959ebd584a254c01db3481d39d2ef4bac4d3a67c11f2178daca4ec085450d",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--07b59c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--996fc9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF PROVISIONAL 28 TAXA RSU 2027",
+   "url": "https://www.olo.cat/media/repository/avisos/2026/OOFF_NuM_28_TAXA_RSU.pdf",
+   "data": "2027",
+   "pdf": "https://www.olo.cat/media/repository/avisos/2026/OOFF_NuM_28_TAXA_RSU.pdf",
+   "dins_de": "https://www.olo.cat/actualitat/avisos/anunci-sobre-laprovacio-provisional-de-modificacio-de-les-ordenances-fiscals-per-a-lexercici-2027.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2349,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "064c58285ac353df4a9868c87c1d537e2d7fb346166421686d23079dcf92aaf8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--996fc9.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "detall": "OOFF PROVISIONAL 28 TAXA RSU 2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75318c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 38",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_38_SAD_APROV_2026.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_38_SAD_APROV_2026.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2098,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "b010c524b484f7d5885e9bc9928cbb286f91c705ee4e9cd1ac44e0cb78e161eb",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75318c.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "OOFF 38"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b0ca0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08258",
+   "titol": "OOFF 29",
+   "url": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_29_SUBM_AIGUA_POTABLE_APROV2026.pdf",
+   "data": null,
+   "pdf": "https://www.olo.cat/media/repository/ordenances_fiscals/NORMES_OOFF_NUM_29_SUBM_AIGUA_POTABLE_APROV2026.pdf",
+   "dins_de": "https://www.olo.cat/lajuntament/pressupostos-i-informacio-fiscal/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4191,
+   "pagines": 11,
+   "extraccio": "ocr",
+   "sha256": "094a324956b1d185423c41c25d64178a3abf33f9f412cd8125475cc1ed394db9",
+   "format": "pdf",
+   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b0ca0.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "detall": "OOFF 29"
+   }
+  }
+ ],
+ "pendents": 0
+}

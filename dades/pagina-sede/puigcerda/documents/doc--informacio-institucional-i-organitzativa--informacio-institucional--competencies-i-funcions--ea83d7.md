@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2026-0334 [Reconeixement de compatibilitat per a l&#039;activitat privada de psicologia a una administrativa]"
 url: "https://puigcerda.eadministracio.cat/preview-document/6eeb0c41-42a7-47e9-88ad-b67d3dff90de"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpBFLEdnbxHB5I2S2x2cHW6Q_ouQizZ1LzAS9kIWIW_0lNMuFwhqB-7Y97O1W_cdqWxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmDcN5ftmRYeQ6OYyQXwpDUNsrUjVS5RaBnpW9cGGmN2MHUr_fDrM0p4l1Eqwz2MfGxBcahb6P1Bdm4H3A-xDMxQ5DL97Wjd-Wpi7XsHjfeJqmkmJG_spmUI_3sQloA-6i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1601
 extraccio: "text-natiu"

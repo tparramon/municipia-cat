@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "informe d&#039;intervencio d&#039;avaluació del compliment de l&#039;objectiu d&#039;estabilitat pressupostària i regla de la despesa en motiu de l&#039;aprovació de la prorroga pressupostària de l&#039;exercici 2020 per l&#039;exercici 2021"
 url: "https://puigcerda.eadministracio.cat/preview-document/641e8e63-3246-4bfa-aa84-589db2997c38"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgTfayjb20zaGiOZDSK1J2UWxBIefr8t8SJwHCALWAk4rcXAe23BQtvLIwCyiHfEAmxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh83pVukl-vTOuN5J6J5O_3nCEjyLckB-E-R33Zqha6hVWecgU8XmktoGC309gVPA2xBcahb6P1Bdm4H3A-xDMxQ5DL97Wjd-Wpi7XsHjfeJqmkmJG_spmUI_3sQloA-6i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 591
 extraccio: "mixt"

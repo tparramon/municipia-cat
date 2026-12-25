@@ -4,7 +4,7 @@
   "nom": "Ribera d'Urgellet",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "https://www.riberaurgellet.cat/",
+  "web": "https://www.riberaurgellet.cat",
   "slug_portal": "riberadurgellet"
  },
  "font": {
@@ -22,132 +22,26 @@
    }
   ]
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 60,
   "pagines": 0,
   "pagines_text": 0,
   "documents": 60,
-  "documents_text": 59,
+  "documents_text": 60,
   "sense_text": 0,
-  "errors": 1,
-  "paraules": 99280,
+  "errors": 0,
+  "paraules": 106357,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 376
+  "pagines_pdf": 388
  },
  "documents": [
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9fe5da",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25185",
-   "titol": "Ordenança reguladora de la taxa pel subministrament d'aigua gas i electricitat",
-   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_15_reguladora_taxa_aigua.pdf/view",
-   "data": null,
-   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_15_reguladora_taxa_aigua.pdf/view",
-   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 922,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "76c1c870002b8eed241b55dddfd83e49be914ec91dd3dee4bb3f6fa26a01b772",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9fe5da.md",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-AIGUA": [
-      "4"
-     ]
-    },
-    "detall": "Ordenança reguladora de la taxa pel subministrament d'aigua gas i electricitat"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a57a2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25185",
-   "titol": "BOP 248 APROVA DEFINITIVA ORDENANÇA AIGUA 31122025",
-   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_15_reguladora_taxa_aigua.pdf/@@download/file",
-   "data": "2025-12-31",
-   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_15_reguladora_taxa_aigua.pdf/@@download/file",
-   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1471,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "18789d0b04c5f0484bc409a9c8b37b6f4c83156c5d421e40b318fe05736100de",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a57a2.md",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-AIGUA": [
-      "15"
-     ]
-    },
-    "fase": "definitiva",
-    "detall": "BOP 248 APROVA DEFINITIVA ORDENANÇA AIGUA 31122025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--260743",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25185",
-   "titol": "Ordenança reguladora de l'impost sobre construccions instal·lacions i obres",
-   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_i_c_i_o.pdf/view",
-   "data": null,
-   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_i_c_i_o.pdf/view",
-   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 914,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "63826bdcebb7c583ee7dcf6d8ac28ece976f705025a9b465a7dc9b91080be672",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--260743.md",
-   "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "ICIO": [
-      "4"
-     ]
-    },
-    "detall": "Ordenança reguladora de l'impost sobre construccions instal·lacions i obres"
-   }
-  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c178cd",
    "classe": "document",
@@ -184,73 +78,39 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60d3a6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a57a2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25185",
-   "titol": "Ordenança reguladora de la taxa per expedició de documents administratius",
-   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_taxa_per_expedici__documents_administratius.pdf/view",
-   "data": null,
-   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_taxa_per_expedici__documents_administratius.pdf/view",
+   "titol": "BOP 248 APROVA DEFINITIVA ORDENANÇA AIGUA 31122025",
+   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_15_reguladora_taxa_aigua.pdf/@@download/file",
+   "data": "2025-12-31",
+   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_15_reguladora_taxa_aigua.pdf/@@download/file",
    "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 912,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "04616e4a432d6e92c441217f86edab2c497bc0e744ced6e84024523d52a818b6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60d3a6.md",
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-DOCUMENTS": [
-      "4"
-     ]
-    },
-    "detall": "Ordenança reguladora de la taxa per expedició de documents administratius"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14dd36",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25185",
-   "titol": "ORDENAN_A_FISCAL_REGULADORA_TAXA_PER_EXPEDICI__DOCUMENTS_ADMINISTRATIUS",
-   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_taxa_per_expedici__documents_administratius.pdf/@@download/file",
-   "data": null,
-   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_taxa_per_expedici__documents_administratius.pdf/@@download/file",
-   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1714,
+   "paraules": 1471,
    "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "a6fe71fb0ee66607a74635f5037c0f17d44bc3f137953f12e7ee988175050d38",
+   "sha256": "18789d0b04c5f0484bc409a9c8b37b6f4c83156c5d421e40b318fe05736100de",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14dd36.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a57a2.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS"
+     "TX-AIGUA"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
-     "TX-DOCUMENTS": [
-      "5"
+     "TX-AIGUA": [
+      "15"
      ]
     },
-    "detall": "ORDENAN_A_FISCAL_REGULADORA_TAXA_PER_EXPEDICI__DOCUMENTS_ADMINISTRATIUS"
+    "fase": "definitiva",
+    "detall": "BOP 248 APROVA DEFINITIVA ORDENANÇA AIGUA 31122025"
    }
   },
   {
@@ -319,6 +179,76 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14dd36",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25185",
+   "titol": "ORDENAN_A_FISCAL_REGULADORA_TAXA_PER_EXPEDICI__DOCUMENTS_ADMINISTRATIUS",
+   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_taxa_per_expedici__documents_administratius.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_taxa_per_expedici__documents_administratius.pdf/@@download/file",
+   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1714,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a6fe71fb0ee66607a74635f5037c0f17d44bc3f137953f12e7ee988175050d38",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14dd36.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
+    "detall": "ORDENAN_A_FISCAL_REGULADORA_TAXA_PER_EXPEDICI__DOCUMENTS_ADMINISTRATIUS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--260743",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25185",
+   "titol": "Ordenança reguladora de l'impost sobre construccions instal·lacions i obres",
+   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_i_c_i_o.pdf/view",
+   "data": null,
+   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_i_c_i_o.pdf/view",
+   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 914,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "63826bdcebb7c583ee7dcf6d8ac28ece976f705025a9b465a7dc9b91080be672",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--260743.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança reguladora de l'impost sobre construccions instal·lacions i obres"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a17e1b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -354,6 +284,76 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60d3a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25185",
+   "titol": "Ordenança reguladora de la taxa per expedició de documents administratius",
+   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_taxa_per_expedici__documents_administratius.pdf/view",
+   "data": null,
+   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_reguladora_taxa_per_expedici__documents_administratius.pdf/view",
+   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 912,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "04616e4a432d6e92c441217f86edab2c497bc0e744ced6e84024523d52a818b6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60d3a6.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança reguladora de la taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9fe5da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25185",
+   "titol": "Ordenança reguladora de la taxa pel subministrament d'aigua gas i electricitat",
+   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_15_reguladora_taxa_aigua.pdf/view",
+   "data": null,
+   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenan_a_fiscal_15_reguladora_taxa_aigua.pdf/view",
+   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 922,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "76c1c870002b8eed241b55dddfd83e49be914ec91dd3dee4bb3f6fa26a01b772",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9fe5da.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança reguladora de la taxa pel subministrament d'aigua gas i electricitat"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe3b5f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -382,99 +382,6 @@
     "contingut": "anunci",
     "fase": "definitiva",
     "detall": "anunci aprovacio definitiva 16122025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c659e1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25185",
-   "titol": "Reglament d'exclusió de l'obligació de presentar factura electrònica d'import inferior a 5000€",
-   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-factura-electronica.pdf/view",
-   "data": null,
-   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-factura-electronica.pdf/view",
-   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 922,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "d5feebc249c05ec33139e916151b83450bc65f64891219a78349889b96a9fe8a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c659e1.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.7,
-    "contingut": "base",
-    "detall": "Reglament d'exclusió de l'obligació de presentar factura electrònica d'import inferior a 5000€"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--391564",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25185",
-   "titol": "ORDENANÇA FACTURA ELECTRONICA",
-   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-factura-electronica.pdf/@@download/file",
-   "data": null,
-   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-factura-electronica.pdf/@@download/file",
-   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 633,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "95fac8c0f2540e150c1d66c5c678453a995db2c3eda5ef733ad526f2f3d69d1b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--391564.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "ORDENANÇA FACTURA ELECTRONICA"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bb97a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25185",
-   "titol": "Ordenança reguladora sobre activitats econòmiques",
-   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-iae-29082018111013.pdf/view",
-   "data": null,
-   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-iae-29082018111013.pdf/view",
-   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 902,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "bc4b7272d7d4649715e29ecf54cebd337db0d7dddcc3f8375536ab3ed300b968",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bb97a.md",
-   "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IAE": [
-      "4"
-     ]
-    },
-    "detall": "Ordenança reguladora sobre activitats econòmiques"
    }
   },
   {
@@ -1377,20 +1284,34 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d3b46",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c659e1",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25185",
-   "titol": "Descarrega ACTA SESSIO FEBRER 2021",
-   "url": "https://www.riberaurgellet.cat/documents/1282131/0/ACTA+SESSIO+FEBRER+2021.pdf/7af551cf-81f6-4db7-ba71-95d8a2fb024e",
-   "data": "2021",
-   "pdf": null,
-   "dins_de": "https://www.riberaurgellet.cat/ajuntament/plens",
+   "titol": "Reglament d'exclusió de l'obligació de presentar factura electrònica d'import inferior a 5000€",
+   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-factura-electronica.pdf/view",
+   "data": null,
+   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-factura-electronica.pdf/view",
+   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riberaurgellet.cat/documents/1282131/0/ACTA+SESSIO+FEBRER+2021.pdf/7af551cf-81f6-4db7-ba71-95d8a2fb024e (https://www.riberaurgellet.cat/documents/1282131/0/ACTA+SESSIO+FEBRER+2021.pdf/7af551cf-81f6-4db7-ba71-95d8a2fb024e: HTTP Error 404: Not Found)"
+   "paraules": 922,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d5feebc249c05ec33139e916151b83450bc65f64891219a78349889b96a9fe8a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c659e1.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Reglament d'exclusió de l'obligació de presentar factura electrònica d'import inferior a 5000€"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1c567",
@@ -1871,6 +1792,89 @@
     "contingut": "fora",
     "detall": "View"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--391564",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25185",
+   "titol": "ORDENANÇA FACTURA ELECTRONICA",
+   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-factura-electronica.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-factura-electronica.pdf/@@download/file",
+   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 633,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "95fac8c0f2540e150c1d66c5c678453a995db2c3eda5ef733ad526f2f3d69d1b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--391564.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "ORDENANÇA FACTURA ELECTRONICA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bb97a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25185",
+   "titol": "Ordenança reguladora sobre activitats econòmiques",
+   "url": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-iae-29082018111013.pdf/view",
+   "data": null,
+   "pdf": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives/ordenanca-iae-29082018111013.pdf/view",
+   "dins_de": "https://www.riberaurgellet.cat/ajuntament/reglaments-i-normatives",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 902,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bc4b7272d7d4649715e29ecf54cebd337db0d7dddcc3f8375536ab3ed300b968",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9bb97a.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança reguladora sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d3b46",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25185",
+   "titol": "Descarrega ACTA SESSIO FEBRER 2021",
+   "url": "https://www.riberaurgellet.cat/documents/1282131/0/ACTA+SESSIO+FEBRER+2021.pdf/7af551cf-81f6-4db7-ba71-95d8a2fb024e",
+   "data": "2021",
+   "pdf": "https://www.riberaurgellet.cat/documents/1282131/0/ACTA+SESSIO+FEBRER+2021.pdf/7af551cf-81f6-4db7-ba71-95d8a2fb024e",
+   "dins_de": "https://www.riberaurgellet.cat/ajuntament/plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7077,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "be0ee2180213f7082fa8f67b8dad752266fc837cdb485a1115f3a0ebdbbbbcbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d3b46.md"
   }
  ],
  "pendents": 0

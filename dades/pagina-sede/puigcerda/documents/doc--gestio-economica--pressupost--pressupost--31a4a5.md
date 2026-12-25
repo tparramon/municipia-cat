@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2026-1298 [Dictamen]"
 url: "https://puigcerda.eadministracio.cat/preview-document/cc31e5eb-425d-4c9a-936c-6ea925b6e717"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjCpkjT1h4x3BPyOKnjKwfo6kqWddwnHs_Ih1Au9uR4rZf42SrwFUJ5KX9xtvsgOKGxBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkxs9n6xKnnXgqu4tPCuINtt0QU7LBJp7BNHWCvz66Gm2JG5qMu5asuR9OaOcIzp6mxBcahb6P1Bdm4H3A-xDMzdk1Jmbo6AJdaJarHp47Nm0KgaxXW-SCYJ1gB048X0HkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 1521
 extraccio: "text-natiu"

@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "43030",
+  "nom": "Bonastre",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "https://bonastre.altanet.org",
+  "slug_portal": "bonastre"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://bonastre.altanet.org/consistori"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://bonastre.altanet.org/regidories-delegades"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 1470,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 4
+ },
+ "documents": [
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--3d412e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43030",
+   "titol": "ORGANIGRAMA POLÍTIC",
+   "url": "https://seu-e.cat/documents/882163/2475266/ORGANIGRAMA+EQUIP+DE+GOVERN/1964849f-ec62-4dae-af95-df7a468b0cf6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/882163/2475266/ORGANIGRAMA+EQUIP+DE+GOVERN/1964849f-ec62-4dae-af95-df7a468b0cf6",
+   "dins_de": "https://bonastre.altanet.org/regidories-delegades",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 68,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1d655603723df8cc151eccb198e353e5a8c6ad742594d04e1011960fab7d7c6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--3d412e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--35d9bb",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43030",
+   "titol": "òrgans de govern i funcions",
+   "url": "https://seu-e.cat/documents/882163/2205128/Organs_de_govern_i_funcions_Ajuntament_de_Bonastre/72125e7f-896a-4160-971b-5983a1f402fd",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/882163/2205128/Organs_de_govern_i_funcions_Ajuntament_de_Bonastre/72125e7f-896a-4160-971b-5983a1f402fd",
+   "dins_de": "https://bonastre.altanet.org/consistori",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1402,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ce8a9d188b573e5267ac50d3689fb2efcc849be3c5315101afdcbd015cdd9e0b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--35d9bb.md"
+  }
+ ],
+ "pendents": 0
+}

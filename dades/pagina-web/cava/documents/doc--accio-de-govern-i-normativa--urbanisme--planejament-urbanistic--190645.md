@@ -1,0 +1,179 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--190645"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25071"
+titol: "View"
+url: "https://cava.ddl.net/seu-electronica/processos-participatius/obertura-de-proces-participatiu.pdf/view"
+data: "2022-10-24"
+pdf: "https://cava.ddl.net/seu-electronica/processos-participatius/obertura-de-proces-participatiu.pdf/view"
+pagines: 4
+paraules: 300
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>Saltar al contingut Saltar a la navegació Informació de contacte</u> 
+
+- Menú • ○ ○ ○ ○ ○ ○ ○ 
+
+- • ○ ○ ○ 
+
+      - ○ 
+
+   - ○ ○ ○ 
+
+   - ○ ○ 
+
+   - • ○ ○ ○ ○ 
+
+Cerca Cerca
+
+<!-- pàgina 2 -->
+
+- <u>Inici</u> 
+
+• <u>Contacte</u> 
+
+### <u>[image] Ajuntament de Cava</u> 
+
+- [image] 16º / 3º 
+
+- 
+
+   - <u>Inici</u> 
+
+   - <u>Contacte</u> 
+
+- Choose language 
+
+- Cerca 
+
+- <u>Ajuntament</u> 
+
+   - <u>Govern</u> 
+
+   - <u>Atenció ciutadana</u> 
+
+   - <u>Tècnics municipal i comarcal</u> 
+
+   - <u>Plans, programes i projectes municipals</u> 
+
+   - <u>Reglaments i normatives</u> 
+
+   - <u>Informació Urbanística</u> 
+
+   - <u>Govern obert i transparència</u> 
+
+- <u>Tràmits</u> 
+
+   - <u>Seu Electrònica</u> 
+
+   - <u>Finestreta Única Empresarial (FUE)</u> 
+
+   - <u>Tauler Electrònic</u> il Contractant 
+
+   - <u>Perfil Contractant</u> 
+
+   - <u>Factura Electrònica</u> 
+
+- <u>El Municipi</u> 
+
+   - <u>En xifres</u> 
+
+   - <u>Turisme</u> 
+
+   - <u>Festes i Aplecs</u> 
+
+- <u>Participació ciutadana</u> 
+
+   - <u>Diga'ns la teva</u> 
+
+   - <u>PROCESSOS PARTICIPATIUS</u>
+
+<!-- pàgina 3 -->
+
+- <u>Actualitat</u> 
+
+   - <u>Agenda</u> 
+
+   - <u>Notícies</u> 
+
+   - <u>Altres publicacions</u> 
+
+   - <u>PUBLICITAT SUBVENCIONS</u> 
+
+[image] 
+
+### Sou a: 
+
+1. <u>Inici</u> 
+
+2. <u>Participació ciutadana</u> 
+
+3. <u>PROCESSOS PARTICIPATIUS</u> 
+
+4. Obertura de proces participatiu.pdf 
+
+# **Obertura de proces participatiu.pdf** 
+
+<u>[image] Obertura de proces participatiu.pdf</u> — 174 KB 
+
+## **Document Actions** 
+
+- <u>Imprimeix-ho</u> 
+
+- <u>Enviar per email</u> 
+
+### Compartir 
+
+- <u>facebook</u> 
+
+- <u>twitter</u> 
+
+- <u>linkedin</u> 
+
+- <u>Whatsapp</u> 
+
+<u>[image]</u>
+
+<!-- pàgina 4 -->
+
+<u>Ajuntament de Cava</u> 
+
+- <u>Inici</u> 
+
+- <u>Avís Legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>RAT</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Mapa del lloc</u> 
+
+- <u>Contacte</u> 
+
+- <u>Crèdits</u> 
+
+- Ajuntament de Cava 
+
+- Plaça de l'Església, s/n, Ansovell 
+
+- Tel: <u>Dilluns: 973830794. Dimarts a Divendres: 973353112</u> 
+
+- 25722 
+
+- P2508300G 
+
+- <u>ajuntament@cava.ddl.net</u> 
+
+Projecte desenvolupat per <u>Diputació de Lleida</u> 
+
+Tancar Cerca
+

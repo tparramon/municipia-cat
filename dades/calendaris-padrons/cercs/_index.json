@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 110,
-  "amb_text": 67,
+  "total": 111,
+  "amb_text": 68,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 39,
-  "pagines": 4488,
-  "ocr": 9,
-  "pendents": 1
+  "pagines": 4497,
+  "ocr": 10,
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -2117,6 +2117,25 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/63808"
+  },
+  {
+   "id": "CF-2001-ba31b7",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2001-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf&ef4258fef5ccace3e9892fc5050fbcc06910ac42f56f93818ad96becc2ed9949",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_12_20011231_B903_20011231_003_011.pdf",
+   "fitxer": "documents/CF-2001-ba31b7.md",
+   "pagines": 9,
+   "paraules": 23335,
+   "sha256": "266cdc8b797b21b3",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15246"
   }
  ]
 }

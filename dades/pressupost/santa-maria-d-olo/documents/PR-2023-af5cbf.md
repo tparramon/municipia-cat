@@ -1,0 +1,88 @@
+---
+id: "PR-2023-af5cbf"
+tipus: "pressupost"
+municipi: "08258"
+titol: "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva (BOPB 0)"
+data: "2023-12-18"
+font:
+  url: "http://bop.diba.cat/anunci/3562830"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3562830"
+  format: "pdf"
+  finestra: null
+  pagines_text: 2
+  pagines: 2
+  sha256: "5d883ff06346885f"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/16375199"
+---
+
+<!-- pàgina 1 -->
+
+# **A N U N C I** 
+
+D’acord amb l’article 283 del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya, es transcriu a continuació el pressupost i la plantilla de personal de l’any 2024, aprovats pel Ple de l’Ajuntament en sessió ordinària celebrada el dia 7 de novembre de 2023: 
+
+# **<u>PRESSUPOST DE L’AJUNTAMENT</u>** 
+
+||**ESTAT D’INGRESSOS**||
+|---|---|---|
+|**Capítol**|**Denominació**|**Euros**|
+|1|Impostos directes|374.000,00|
+|2|Impostos indirectes|12.000,00|
+|3|Taxes i altres ingressos|235.810,00|
+|4|Transferències corrents|472.790,00|
+|5|Ingressos patrimonials|7.001,00|
+|6|Alienació d’inversions reals|0,00|
+|7|Transferències de capital|0,00|
+|8|Actius financers|134.418,20|
+|9|Passius financers|84.743,58|
+||**TOTAL INGRESSOS**|**1.320.762,78**|
+
+
+||**ESTAT DE DESPESES**||
+|---|---|---|
+|**Capítol**|**Denominació**|**Euros**|
+|1|Despeses depersonal|561.932,61|
+|2|Despeses ens béns corrents i serveis|648.537,05|
+|3|Despeses financeres|300,00|
+|4|Transferències corrents|60.920,00|
+|5|Fons de contingència i altres imprevistos|0,00|
+|6|Inversions reals|32.003,00|
+|7|Transferències de capital|0,00|
+|8|Actius financers|0,00|
+|9|Passius financers|17.070,12|
+||**TOTAL DESPESES**|**1.320.762,78**|
+
+<!-- pàgina 2 -->
+
+# **<u>PLANTILLA DE PERSONAL</u>** 
+
+# **A) PERSONAL FUNCIONARI** 
+
+|**Denominació plaça**|**Grup**|**Places**|**Vacants**|
+|---|---|---|---|
+|Secretari/a-Interventor/a|A1|1|1|
+
+
+# **B) PERSONAL LABORAL** 
+
+|**Denominació plaça**|**Grup**|**Places**|**Vacants**|
+|---|---|---|---|
+|Administratiu/va|C1|2|1|
+|Auxiliar administratiu/va|C2|1|1|
+|Oficial 1a.Construcció i m.|E|1|0|
+|Oficial 1a.Electricitat i m.|C1|1|1|
+|Oficial 2a. Construcció i m.|E|1|0|
+|Peó manteniment|E|1|0|
+|Personal neteja|AP|3|0|
+|Professor/a llar infants, director/a|A2|1|1|
+|Tècnic/a educació infantil|C1|1|1|
+|Professor/a escola música,direct.|A2|1|1|
+|Professor/a escola música|A2|5|5|
+|Operari/a instal.esportives|E|1|0|
+|Agent notificador|E|1|1|
+
+
+Aquesta aprovació podrà ser impugnada davant la Jurisdicció Contenciosa-Administrativa, amb els requisits formalitats i causes assenyalades en l’article 170 i 171 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovada pel RDL 2/2004, de 5 de març. 
+
+Santa Maria d’Oló,  11 de desembre de 2023 L’Alcalde, Xavier Baraut Roca

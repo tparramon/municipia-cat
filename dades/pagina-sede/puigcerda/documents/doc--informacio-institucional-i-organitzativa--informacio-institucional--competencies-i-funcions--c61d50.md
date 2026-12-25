@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "Certificat d&#039;acord [Reconeixement compatibilitat activitats privades de restauració a un oficial 2a de la brigada municipal]"
 url: "https://puigcerda.eadministracio.cat/preview-document/85b0bd53-fd5b-4932-b9c8-6cf59210f2af"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJozHKUQKm_GU-0imk6F5uVJfRa3JJ_fOFiENUrtXgn96AxX-PZNe3TRZ0QW2DbMwyGxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuCKoB0NKWe0j8Ezm7A7b3LMDha39UrBzdWTvF53lmgbldIVepzKr9EJ97zhWISrMWxBcahb6P1Bdm4H3A-xDMxQ5DL97Wjd-Wpi7XsHjfeJqmkmJG_spmUI_3sQloA-6i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 716
 extraccio: "text-natiu"

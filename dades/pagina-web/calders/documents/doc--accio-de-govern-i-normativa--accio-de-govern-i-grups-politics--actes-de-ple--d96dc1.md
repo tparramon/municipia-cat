@@ -1,0 +1,525 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d96dc1"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08034"
+titol: "Acta de la Comissió de Govern del dia 2 de juliol de 2019"
+url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2019/8-acta-cg-02-07-2019.pdf"
+data: "2019"
+pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2019/8-acta-cg-02-07-2019.pdf"
+pagines: 5
+paraules: 2489
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+HASH: 49c7bbfb0e7849b67C6945149092eed4
+
+JORDI PINO PRUNA (1 de 2)
+
+Secretari Interventor
+Data Signatura: 24/09/2019
+
+M. TERESA PAGÈS PASCUAL (2 de 2)
+HASH: a2617e48C926224375877541df58b301
+
+ALCALDESSA ACCIDENTAL
+Data Signatura: 24/09/2019
+
+Q AJUNTAMENT DE CALDERS
+
+Acta de la reunió de la Comissió de Govern.
+
+Número de la sessió: 8/2019
+Caràcter: ordinària
+
+Data: 2 de juliol de 2019
+
+Hora: de les 10:00 a les 11:00 hores.
+Lloc: Sala de plens.
+
+Hi assisteixen:
+
+Eduard Sànchez i Campoy, alcalde
+Teresa Pagès i Pascual, primera tinent d'alcalde
+
+Mireia Catot i Tort, segona tinent d'alcalde
+Domènec Aguilar i Sala, regidor a requeriment de l'Alcalde, a l'empara d'allò que preveu
+l'article 113.3 del ROF.
+
+Jordi Pino Pruna, secretari.
+
+ORDRE DEL DIA
+
+1. Proposta d'aprovació relació factures F/11/2019.
+
+DESENVOLUPAMENT DE LA SESSIÓ
+
+Ala Sala de sessions de l'Ajuntament de Calders, es reuneix la Junta de Govern Local de
+l'Ajuntament de Calders en sessió Ordinària convocada a les 10:00 hores del dia 2 de
+juliol de 2019. Constatada l'existència del quòrum necessari per a la seva vàlida
+constitució, l'alcalde obre la sessió i es passen a tractar els assumptes inclosos a l'ordre
+del dia.
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 830 90 00 . Fax 93 830 92 29 . caldersQAcalders.cat - vvvv.calders.cat
+
+Codi Validació: 96X7SACJRERYDRY4Z9637PY7J l Verificació: http://calders.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 1 de 5
+
+<!-- pàgina 2 -->
+
+Q AJUNTAMENT DE CALDERS
+
+2. "Proposta d'acord d'aprovació de la relació de factures F/11/2019.
+
+Vista la relació de factures emesa per la secretaria interventora i presentada per la
+regidoria d'hisenda, amb registre d'entrada en el període comprès entre els dies 5 de juny
+de 2019 i 1 de juliol de 2019, ambdós inclosos, i imputables al pressupost de 2019
+(F/11/2019).
+
+Vist els informes de fiscalització emesos per la secretària interventora de data 1 de juliol
+de 2019, mitjançant el qual informa de la suficiència de crèdit corresponent a totes les
+aplicacions pressupostàries de les factures que es proposen aprovar,
+
+L'article 53.1.g) del Text refós de la Llei municipal i de règim local de Catalunya, aprovat
+mitjançant el Decret legislatiu —2/2003, de 28 d'abril, atorga la competència per a
+autoritzar i disposar despeses i per a reconèixer obligacions a l'Alcalde, el qual per decret
+núm. 116/2015, de 4 de setembre, la delega a la Comissió de Govern .
+
+L'article 4 de la Llei 3/2004, de 29 de desembre, pel que s'estableixen mesures de lluita
+contra la morositat en les operacions comercials, determina els terminis de pagament.
+
+Vista la relació de factures per aprovar F/11/2019 seguent:
+
+NP Registro
+Factura Data Fac. Import Nom terc. Text lliure
+CONSTRUCCIONS ÀRIDS I AOC:61082745 URBANITZACIÓ VORERA
+F/2019/229 ) 10/04/2019) 33.248,44 l FORMIGONS, SA TRAM CRTA ARTÉS
+CONSTRUCCIONS ÀRIDS I AOC:61466501 TREBALLS EFECTUATS
+
+FE/2019/234 ) 17/04/2019) 14.579,16 / FORMIGONS, SA SEGONS CERTIFICACIÓ VALIDADA
+
+AOC:63137816 BUTLLETES ELECTORALS
+AJUNTAMENT CALDERS 2019.105X295
+MM.1Y0
+T.CTP-PROVES-VALIDACIÓ-MAQUETACIÓ
+F/2019/392 J 20/05/2019 157,54 l AMPANS JNC. DISTRIBU
+
+AOC:63679481 - - -- Aplicació pressupostària:
+21001 1532 -- ( )/ S10/65 - Ut. Separador de
+FE/2019/393 / 31/05/2019 3.160,44 l SERVEIS VIALS DEL VALLÈS, SL I carril, mida 65x20x10 cm.,
+
+AQOC:64070256 JARDINERA RUSTICA
+E/2019/394 I 06/06/2019 155,18 1 MYC-5 SL 82X20X18 TC. — 10 / TRANSPORTE MYC 5
+
+AOC:64136186 Servei comarcal de
+CONSORCI DEL BAGES PER LA / deixalleries / Recollida selectiva de vidre /
+
+F/2019/395 j 05/06/2019 2.(22,331 GESTIO DE RESIDUS Quota ens consorciats / Residu: 150105130-
+AOC:64251470 Manteniment desfibril-lador /
+F/2019/396 / 11/06/2019 671,55 l CURA SANA Canvi elèctrodes
+
+AOC:64281803 Costo Consum ( ZONA LES
+ESCOMES ZONA-CAMP
+FUTBOL,08275,CALDERS,BARCELONA,ESP
+E/2019/397 l 27/05/2019 165,42 l ENDESA ENERGIA,SAU ) / 46 Dte. Promocional ( ZONA
+
+AOC:64281808 Costo Consum ( PAISOS
+CATALANS CANTONADA-PLAÇA
+
+MAYOR ..,08275,CALDERS,BARCELONA,ES
+F/2019/398 I 27/05/2019 423,(4 1 ENDESA ENERGIA,SAU P ) / 06 Dte. Promocional
+
+AQOC:64281802 Costo Consum ( MANRESA
+EDIFICI-22
+
+SN,08275,CALDERS, BARCELONA,ESP ) / 00
+E/2019/399 I 27/05/2019 179,25 l ENDESA ENERGIA,SAU Dte. Promocional ( MANRESA EDIFICI-2
+
+AQOC:64281780 Costo Consum ( URB LA
+GUARDIA-
+294.ENLL.PUB,08275,CALDERS, BARCELON
+A,ESP ) / 06 Dte. Promocional ( URB LA
+E/2019/400 J 27/05/2019 291,66 l ENDESA ENERGIA,SAU GUAR
+
+<!-- pàgina 3 -->
+
+AJUNTAMENT DE CALDERS
+
+F/2019/401
+
+21/05/2019
+
+166,16
+
+ENDESA ENERGIA,SAU
+
+AOC:64281790 Costo Consum
+
+( MONTSERRAT ZONA-S/N
+E.P.,082/5,CALDERS,BARCELONA,ESP ) /
+96 Dte. Promocional ( MONTSERRAT ZON
+
+E/2019/402
+
+30/05/2019
+
+153,02
+
+ENDESA ENERGIA,SAU
+
+AQOC:64282140 Costo Consum ( PLACA
+MAJOR 5 BXS CENTRE
+CIVIC,08275,CALDERS,BARCELONA,ESP ) /
+99 Dte. Promocional ( PLACA MA
+
+F/2019/403
+
+05/06/2019
+
+16,22
+
+ENDESA ENERGIA,SAU
+
+AOC:64282446 Facturació Consum Període
+P1 ( RAVAL EDIFICI-S/N
+E.P.,082/5,CALDERS,BARCELONA,ESP ) /
+Facturació Consum Per
+
+E/2019/404
+
+28/05/2019
+
+69,37
+
+ENDESA ENERGIA,SAU
+
+AQOC:64282657 Costo Consum ( PLACA
+MAJOR 5 BXS CENTRE
+CIVIC,08275,CALDERS,BARCELONA,ESP ) /
+99 Dte. Promocional ( PLACA MA
+
+F/2019/405
+
+05/06/2019
+
+262,07
+
+ENDESA ENERGIA,SAU
+
+AOC:64282708 Facturació Consum Període
+P1 ( PICA D'ESTATS-
+S/N,08275,CALDERS,BARCELONA,ESP ) /
+Facturació Consum Període
+
+F/2019/406
+
+05/06/2019
+
+28,10
+
+ENDESA ENERGIA,SAU
+
+AOC:64282744 Facturació Consum Període
+P1 ( CAMI DE L'OLLER
+ENLLPUBLIC,08275,CALDERS,BARCELONA
+'ESP ) / Facturació Consum
+
+E/2019/407
+
+28/05/2019
+
+125,72
+
+ENDESA ENERGIA,SAU
+
+AOC:64282722 Costo Consum ( PLACA
+MAJOR 5 BXS CENTRE
+CIVIC,08275,CALDERS,BARCELONA,ESP ) /
+99 Dte. Promocional ( PLACA MA
+
+F/2019/408
+
+28/05/2019
+
+111,93
+
+ENDESA ENERGIA,SAU
+
+AOC:64282747 Costo Consum ( PLACA
+MAJOR 5 BXS CENTRE
+CIVIC,08275,CALDERS,BARCELONA,ESP ) /
+99 Dte. Promocional ( PLACA MA
+
+E/2019/409
+
+28/05/2019
+
+102,14
+
+ENDESA ENERGIA,SAU
+
+AOC:64282720 Costo Consum
+
+S1 ( PLACA MAJOR 5 BXS CENTRE
+CIVIC:08275,CALDERS,BARCELONA:ESP ) /
+C
+
+E/2019/410
+
+05/06/2019
+
+20,33
+
+ENDESA ENERGIA,SAU
+
+AOC:64282861 Facturació Consum Període
+P1 ( PLAZA JUNT-N2 42
+EP:08275,CALDERS,BARCELONA:ESP ) /
+Facturació Consum Períod
+
+E/2019/411
+
+28/05/2019
+
+113,55
+
+ENDESA ENERGIA,SAU
+
+AQOC:64282868 Costo Consum ( PLACA
+MAJOR 5 BXS CENTRE
+CIVIC,08275,CALDERS,BARCELONA,ESP ) /
+99 Dte. Promocional ( PLACA MA
+
+E/2019/412
+
+05/06/2019
+
+83,05
+
+ENDESA ENERGIA,SAU
+
+AOC:64282883 Facturació Consum Període
+P1 ( PLACA MAJOR ZONA-S/N
+E.P.,082/5,CALDERS,BARCELONA,ESP ) /
+Facturació Consum
+
+E/2019/413
+
+17/04/2019
+
+331,43
+
+ENDESA ENERGIA,SAU
+
+AQOC:64284002 Costo Consum ( URB LA
+GUARDIA-
+294.ENLL.PUB,08275,CALDERS, BARCELON
+A,ESP ) / 06 Dte. Promocional ( URB LA
+GUAR
+
+E/2019/414
+
+17/04/2019
+
+383,81
+
+ENDESA ENERGIA,SAU
+
+AOC:64284019 Costo Consum
+
+S1 ( URB LA GUARDIA-
+294.ENLL.PUB:08275,CALDERS,BARCELON
+A,ESP ) / Cost
+
+E/2019/415
+
+17/04/2019
+
+425,84
+
+ENDESA ENERGIA,SAU
+
+AQOC:64284110 Costo Consum ( URB LA
+GUARDIA-
+294.ENLL.PUB,08275,CALDERS, BARCELON
+A,ESP ) / 06 Dte. Promocional ( URB LA
+GUAR
+
+F/2019/416
+
+17/04/2019
+
+301,14
+
+ENDESA ENERGIA,SAU
+
+AOC:64285127 Costo Consum ( SOT DE LA
+BRUIXA-SN.
+
+( CEIP ),08275,CALDERS,BARCELONA,ESP
+) / 96 Dte. Promocional ( SOT DE LA
+
+E/2019/417
+
+17/04/2019
+
+341,52
+
+ENDESA ENERGIA,SAU
+
+AOC:64285151 Costo Consum ( SOT DE LA
+BRUIXA-SN.
+
+( CEIP ),08275,CALDERS,BARCELONA,ESP
+) / 06 Dte. Promocional ( SOT DE LA
+
+F/2019/418
+
+17/04/2019
+
+342,37
+
+ENDESA ENERGIA,SAU
+
+AQOC:64285140 Costo Consum ( SOT DE LA
+BRUIXA-SN.
+
+<!-- pàgina 4 -->
+
+AJUNTAMENT DE CALDERS
+
+( CEIP ),08275,CALDERS,BARCELONA,ESP
+) / 06 Dte. Promocional ( SOT DE LA
+
+AOC:64286159 Facturació Consum Període
+P1 ( COLONIA JORBA ENLLPUBLIC
+E.P.,082/5,CALDERS,BARCELONA,ESP ) /
+
+F/2019/419 l 05/06/2019 197,21 l ENDESA ENERGIA,SAU Facturació Con
+AOC:64287855 Costo Consum ( SOT DE LA
+BRUIXA-SN.
+( CEIP ),08275,CALDERS,BARCELONA,ESP
+E/2019/420 l 27/05/2019 373,13 ) ENDESA ENERGIA,SAU ) / 46 Dte. Promocional ( SOT DE LA
+AOC:64280800 SERVEI DE
+TELEVIDA SERVICIOS TELEASSISTENCIA DOMICILIARIA ( SERVEI
+E/2019/421 l 31/05/2019 111,62 l SOCIOSANITARIOS, SLU DE TELEASSISTENCIA DOMICILIARIA )
+FUNDACIO CATALANA DE
+F/2019/422 I 10/06/2019 545,60 J L'ESPLAI AOC:64617881 Àpats EB El Tren Blau - Maig
+AOC:64659304 COMMENTJOBRA: PISCINES
+URBANITZACIÓ LA GUARDIA / PORTA
+MALLES I TANCAMENTS G/MALLASSO 1F DE 1.00M.X1.50M.
+E/2019/423 l 17/06/2019 2.405,96 J MANRESA, SLU PLAST.CIBLANC / CIMEN
+AOC:64659303 REIXA FAX 2.50M.X1.93M.
+PLAST. C/VERD / TAP LUX-50 / TUB LUX
+MALLES I TANCAMENTS 50X1.2 DE 2.35 M. PLAST. C/VERD /
+F/2019/424 l 17/06/2019 230,81 l MANRESA, SLU SOPORT FAX A
+AOC:64648112 SERVICIOS TECNOLOGIA
+GESTIONA: SUSCRIPCION
+F/2019/425 I 14/06/2019 260,59 l AULOCE, SA MANTENIMIENTO
+AOC:64033804 SERVEI RECOLLIDA PORTA
+E/2019/426 J 31/03/2019 4.907,87 l AMPANS MEDI AMBIENT SL A PORTA / MARÇ 2019
+AOC:64033805 SERVEI RECOLLIDA PORTA
+E/2019/427 l 30/04/2019 6.085,76 / AMPANS MEDI AMBIENT SL A PORTA / ABRIL
+AOC:64033803 SERVEI RECOLLIDA PORTA
+E/2019/428 l 31/05/2019 6.085,76 / AMPANS MEDI AMBIENT SL A PORTA / MAIG 2019
+AOC:63979724 FACTURA DELS TREBALLS
+REALITZAT EN LEEXECUCIÓ DEL
+PROJECTE BÀSIC Il EXECUTIU DE
+E/2019/430 I 31/05/2019) 27.646,65 ) CATARQUEOLEGS SL CONSOLIDACIÓ I REHABILITACIÓ
+AOC:65173099 Per la contractació d'una
+PRODUCCIONS ARTISTIQUES "DISCO MOVIL 2000 COMPLET (4
+E/2019/431 J 23/06/2019 968,00 I VICTORI SL HORES)" / El dia 23 de Juny del 2019
+AOC:65222984 Servei de neteja ordinària
+d'edificis i dependències municipals.
+F/2019/432 ) 30/06/2019 5.567,00 Il Bages Net, SL Corresponent al mes de juny 2019 / Servei
+ELECTRODOMESTICS
+E/2019/434 ) 14/06/2019 59,90 l PLADEVALL, SL FAC 87.222 TELEFONS INAL-LAMBRICS
+FAC 2019/17 RECOLLIDA GOS PITBULL 15-
+E/2019/435 l 05/06/2019 200,00 l SEPROAN SALLENT 3-2019
+FAC 001806 MATERIALS DIVERSOS
+F/2019/436 l 30/05/2019 557,51 / MUNNÉ I MUNNÉ,S.L. CONSTRUCCIÓ
+CRISTINA RIBAS BRUGUER
+E/2019/437 l 31/05/2019 259,18 l (FERRETERIA GRAU) FAC 201900261 MATERIAL DIVERS
+F/2019/438 J 19/06/2019 78,13) REINPE BAIX LLOBREGAT SL FAC 001801 COMPTADORS FOTOCOPIES
+E/2019/439 I 31/05/2019 649,18 1 VALENTI BRUNET BENITEZ FAC 15058 PLANTES I TERRA BIG BAG
+FAC H/19232 IMPRESSIO TALONARIS
+E/2019/440 J 20/06/2019 214,18 1 CENT PER CENT PISCINA
+DISTRIBUCIO DE BEGUDES I FAC 19FVR060082 BEGUDES I DIVERSOS
+E/2019/441 ) 27/06/2019 384,71 ) ALIMENTACIO PISCINA
+FAC 2019-061800037 SERVEI
+ASSOCIACIÓ DE TREBALLS REPARTIMENT TRIPTICS FESTIVAL
+E/2019/442 ) 18/06/2019 133,10 / D'ATENCIÓ A LES PERSONES TITELLES
+E/2019/443 l 31/05/2019 1.809,95 / ASSESSORS FAC 85 SERVEI COMPTABILITAT MAIG
+FE/2019/444 J 24/06/2019 1.966,25 / CAETANO POSSE, SOLANGE FAC 2018-079 CASAL SOCIAL JUNY
+CENTRE INTEGRAL DE
+COMUNICACIONS I
+TECNOLOGIES DE CATALUNYA
+E/2019/445 J 01/06/2019 28,24) SL FAC 19ZZ/553 TELEFONIA MOBIL
+E/2019/446 ) 15/06/2019 172,00 / MUNNÉ I MUNNÉ,S.L. FAC 002010 MATERIAL DIVERS
+ASSOCIACIÓ DE TREBALLS FAC 2019-062500038 SERVEI
+E/2019/447 l 25/06/2019 749,05 I D'ATENCIÓ A LES PERSONES RECEPCIONISTA JUNY
+E/2019/448 J 25/06/2019 67,76 l ASSOCIACIÓ DE TREBALLS FAC 2019-062500039 SERVEI NETEJA
+
+Plaça Major, 1 .- 08275 Calders - Telèfon 93 830 90 00 . Fax 93 830 92 29 . caldersAcalders.cat - vvvvv.calders.cat
+
+<!-- pàgina 5 -->
+
+Q AJUNTAMENT DE CALDERS
+
+D'ATENCIÓ A LES PERSONES
+
+DOMICILIARIA JUNY
+
+E/2019/449 I 26/06/2019 258,72 1 SVVORRS OUTDOOR SL FAC 398 SERVEIS RIDS
+E/2019/450 J 26/06/2019 898,43 / SVVORRS OUTDOOR SL FAC 399 ACTIVITATS GENT GRAN JUNY
+E/2019/451 J 26/06/2019 665,60 I SVVORRS OUTDOOR SL FAC 400 BUS A PEU
+SECURITAS DIRECT ESPANA,
+E/2019/452 ) 01/07/2019 60,98 / SAU ALARMA ESCOLA JULIOL
+FAC 7/3 TREBALLS NETEJA PARCELA PICA
+F/2019/453 I 30/06/2019 290,40 l FARRAS, ANGEL - JARDINERIA ESTATS
+TEMPORAL 65, SL - RAMON FAC A8352 ADAPTAR ESCALA CENTRE
+F/2019/454 ) 11/06/2019 550,55 / CIURO GUARDIOLA CIVIC
+F/2019/455 l 30/06/2019 713,07 l MUNBY 2004, S.L. FAC 19 1909 CONTRACTE PREVENCIO
+FAC 15 CARRERS CAMINS ZONES VERDES
+F/2019/456 J 30/06/2019 1.603,25 J CARNE ROCA, JOAN SEGONS FULL ENCARREC
+F/2019/457 l 30/06/2019 157,30 l CARNE ROCA, JOAN FAC 16 PISCINA - FOC DE SANT JOAN
+CORPORACION ALIMENTARIA
+E/2019/458 J 25/06/2019 12,60 / GUISSONA, SA MATERIAL PISCINA - CONTRA BESTRETA
+F/2019/459 J 21/06/2019 11,30 / RONG RONG XU - DE TOT DESPESES PISCINA - CONTRA BESTRETA
+MIQUEL ALIMENTACIO GRUP,
+E/2019/460 J 25/06/2019 36,51 / S.A. DESPESES PISCINA - CONTRA BESTRETA
+MIQUEL ALIMENTACIO GRUP,
+FE/2019/461 ) 12/06/2019 91,74) S.A. DESPESES PISCINA - CONTRA BESTRETA
+ELECTRODOMESTICS
+F/2019/462 I 19/06/2019 89,99 l PLADEVALL, SL FAC 87.268 CAFETERA RRUPS
+FE/2019/463 I 19/06/2019 25,32 J DIVERSOS DESPESES PISCINA - CONTRA BESTRETA
+MIQUEL ALIMENTACIO GRUP,
+F/2019/464 l 21/06/2019 45,89 J S.A. DESPESES PISCINA - CONTRA BESTRETA
+FE/2019/465 I 29/06/2019 186,34 l PLANS 84 FERRER, SCP FAC 277 PORTA BAR PISCINA
+FAC 1900012 DIRECCIO OBRE SEMAFOR
+F/2019/466 I 29/06/2019 2.225,19 J MORERA SANCHEZ, JORDI CRTA ARTES
+F/2019/467 l 29/05/2019 562,65 / MORERA SANCHEZ, JORDI FAC 190010 ARQUITECTE TECNIC MAIG
+F/2019/468 J 29/06/2019 563,65 / MORERA SANCHEZ, JORDI FAC 190011 ARQUITECTE TECNIC JUNY
+130.958,26
+
+Per això l'alcalde proposa a la Comissió de Govern l'adopció dels seguents acords:
+
+Primer.- Autoritzar, disposar i reconèixer les obligacions que figuren a la part
+dispositiva del present document (F/11/2019) amb càrrec al vigent pressupost municipal.
+
+Segon.- Ordenar el pagament de les obligacions anteriorment reconegudes.
+
+S'aprova per unanimitat dels presents.
+
+L'Alcalde aixeca la sessió, de la qual, com a secretari, estenc aquesta acta.
+
+El Secretari,
+
+Vist i plau
+L'Alcalde
+
+Plaça Major, 1 .- 08275 Calders - Telèfon 93 830 90 00 . Fax 93 830 92 29 . caldersAcalders.cat - vvvvv.calders.cat
+

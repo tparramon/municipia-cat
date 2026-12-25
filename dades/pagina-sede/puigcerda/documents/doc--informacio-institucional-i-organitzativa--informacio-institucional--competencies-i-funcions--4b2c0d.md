@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2025-0692 [Reconeixement compatibilitat activitats privades audiovisuals multimèdia a un agent de la policia local]"
 url: "https://puigcerda.eadministracio.cat/preview-document/2a9f98b2-17d9-4c2e-b247-29c88c41e360"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu6gDF7HgqTm8mm6kNMkyV9Le1Kfaqe0YwQFltdkoFR0dBXJhyL_DO_GFr8Y-1T6smxBcahb6P1Bdm4H3A-xDMzAaaJDeW4Iu4QfEoZSNCsEju3PNV4JrW5bVnAfoEv2ZRv5Ofb3U-dN5r2wO9cPToA.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrGWEKd6A0EprVbPcKynw3Blbv4xghba1JpDUUSlejQ93t3syxt_M-TeagcLBHszYGxBcahb6P1Bdm4H3A-xDMxQ5DL97Wjd-Wpi7XsHjfeJqmkmJG_spmUI_3sQloA-6i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1723
 extraccio: "text-natiu"

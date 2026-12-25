@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 80,
-  "amb_text": 59,
+  "total": 82,
+  "amb_text": 61,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 21,
-  "pagines": 3750,
-  "ocr": 11,
-  "pendents": 2
+  "pagines": 3769,
+  "ocr": 13,
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -1547,6 +1547,44 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/97709"
+  },
+  {
+   "id": "CF-2002-cb3d38",
+   "titol": "Calendari i padrons fiscals per a l'any 2003",
+   "data": "2002-12-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf&909dca9c1ee5f7d4c95ab63942a87a26331a9af3a8c57111ae02b8459b5bfd2e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_12_20021227_BOPB_20021227_003_012.pdf",
+   "fitxer": "documents/CF-2002-cb3d38.md",
+   "pagines": 10,
+   "paraules": 32905,
+   "sha256": "35d03ac76259cb15",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "2 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/53613"
+  },
+  {
+   "id": "CF-2001-ba31b7",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2001-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf&ef4258fef5ccace3e9892fc5050fbcc06910ac42f56f93818ad96becc2ed9949",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_12_20011231_B903_20011231_003_011.pdf",
+   "fitxer": "documents/CF-2001-ba31b7.md",
+   "pagines": 9,
+   "paraules": 23335,
+   "sha256": "266cdc8b797b21b3",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15195"
   }
  ]
 }

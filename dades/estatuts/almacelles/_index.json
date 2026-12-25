@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25019",
+  "nom": "Almacelles",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.almacelles.cat",
+  "slug_portal": "almacelles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/almacelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-25",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2007-23f88c",
+   "titol": "Estatuts de l'Institut Municipal d'Educació",
+   "data": "2007-03-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070315/BOPL_20070315_053_057.pdf&57d1482553c7733a918c777f3b11394d9587ef35a59036f5e8ef4ecd1b654ab9",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2007_03_20070315_BOPL_20070315_053_057.pdf",
+   "fitxer": "documents/ET-2007-23f88c.md",
+   "pagines": 5,
+   "paraules": 5520,
+   "sha256": "f15fd1e376a63e83",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/248046"
+  },
+  {
+   "id": "ET-2007-a412a7",
+   "titol": "Estatuts de l'Institut Municipal d'Educació — Aprovació inicial i creació d'un ens (BOPL 15)",
+   "data": "2007-01-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070130/BOPL_20070130_051_051.pdf&80e1de87ac7187b97a240372cf9e5369527541dd3121382975c34d8bf32c8aec",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2007_01_20070130_BOPL_20070130_051_051.pdf",
+   "fitxer": "documents/ET-2007-a412a7.md",
+   "pagines": 1,
+   "paraules": 1024,
+   "sha256": "b431ce66b820692f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/248046"
+  }
+ ]
+}

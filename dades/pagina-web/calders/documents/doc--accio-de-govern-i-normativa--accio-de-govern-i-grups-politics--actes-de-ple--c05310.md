@@ -1,0 +1,261 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c05310"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08034"
+titol: "Acta de la Comissió de Govern del dia 2 de desembre de 2019"
+url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2019/12-acta-cg-02-12-2019.pdf"
+data: "2019"
+pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2019/12-acta-cg-02-12-2019.pdf"
+pagines: 8
+paraules: 4110
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE CALDERS 
+
+
+# **Acta de la reunió de la comissió de govern.** 
+
+Número de la sessió: 12/2019 Caràcter: ordinària Data: 2 de desembre de 2019 Hora: de les 9:00 a les 10:00 hores. Lloc: Sala de plens. 
+
+Hi assisteixen: 
+
+Eduard Sánchez i Campoy, alcalde Teresa Pagès i Pascual, primera tinent d’alcalde Mireia Catot i Tort, segona tinent d’alcalde Domènec Aguilar i Sala, regidor, a requeriment de l’Alcalde, a l’empara d’allò que preveu l’article 113.3 del ROF. 
+
+Jordi Pino Pruna, secretari. 
+
+# **<u>ORDRE DEL DIA</u>** 
+
+1. Proposta d’aprovació de l’acta de la sessió ordinària celebrada el dia 5 de novembre de 2019. 
+
+2. Proposta d’aprovació relació factures F/22/2019. 
+
+3. Deliberació d’assumptes de la competència municipal. 
+
+# **DESENVOLUPAMENT DE LA SESSIÓ** 
+
+A la sala de sessions de l’ajuntament de Calders, es reuneix la comissió de govern de l’Ajuntament de Calders en sessió ordinària convocada a les 09:00 hores del dia 2 de desembre de 2019. Constatada l’existència del quòrum necessari per a la seva vàlida constitució, l’alcalde obre la sessió i es passen a tractar els assumptes inclosos a l’ordre del dia. 
+
+
+Plaça Major, 1 · 08275 Calders · Telèfon 93 830 90 00 · calders@calders.cat · www.calders.cat
+
+<!-- pàgina 2 -->
+
+AJUNTAMENT DE CALDERS 
+
+
+**1. Proposta d’aprovació de l’acta de la sessió ordinària celebrada el dia 5 de novembre de 2019.** 
+
+S’aprova per unanimitat dels presents. 
+
+# **<u>2. Proposta d’acord d’aprovació de la relació de factures F/22/2019.</u>** 
+
+En el període comprès entre els dies 29 d’octubre de 2019 i 2 de desembre de 2019, ambdós inclosos, ha tingut entrada en el registre de l’Ajuntament, les factures següents imputables al pressupost de 2019 (F/2019/22). 
+
+|**Nº**<br>**Registro**<br>**Factura**|**Data Fac.**|**Import**|**Nom terc.**|**Text lliure**|**Aplicació**|
+|---|---|---|---|---|---|
+|F/2019/634|31/08/2019|6.085,76|AMPANS MEDI<br>AMBIENT SL|AOC:68707601 SERVEI RECOLLIDA<br>PORTA A PORTA / AGOST 2019|2019       1621<br>22799|
+|F/2019/639|26/08/2019|183,00|ENDESA ENERGIA,SAU|AOC:68989423 Costo Consum<br>( MANRESA EDIFICI-22<br>SN;08275;CALDERS;BARCELONA;ES<br>P ) / % Dte. Promocional ( MANRESA<br>EDIFICI-2|2019       165<br>22100|
+|F/2019/640|26/08/2019|178,39|ENDESA ENERGIA,SAU|AOC:68989430 Costo Consum<br>( MONTSERRAT ZONA-S/N<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / % Dte. Promocional<br>( MONTSERRAT ZON|2019       165<br>22100|
+|F/2019/641|26/08/2019|91,88|ENDESA ENERGIA,SAU|AOC:68989431 Costo Consum<br>( PLACA MAJOR 5 BXS CENTRE<br>CIVIC;08275;CALDERS;BARCELONA;<br>ESP ) / % Dte. Promocional ( PLACA<br>MA|2019       165<br>22114|
+|F/2019/642|26/08/2019|353,85|ENDESA ENERGIA,SAU|AOC:68989450 Costo Consum ( URB<br>LA GUARDIA-<br>294.ENLL.PUB;08275;CALDERS;BAR<br>CELONA;ESP ) / % Dte. Promocional<br>( URB LA GUAR|2019       165<br>22100|
+|F/2019/643|26/08/2019|145,74|ENDESA ENERGIA,SAU|AOC:68989454 Costo Consum ( ZONA<br>LES ESCOMES ZONA-CAMP<br>FUTBOL;08275;CALDERS;BARCELON<br>A;ESP ) / % Dte. Promocional ( ZONA|2019       165<br>22100|
+|F/2019/644|26/08/2019|219,77|ENDESA ENERGIA,SAU|AOC:68989470 Costo Consum<br>( PAÏSOS CATALANS CANTONADA-<br>PLAÇA<br>MAYOR ..;08275;CALDERS;BARCELO<br>NA;ESP ) / % Dte. Promocional|2019       165<br>22114|
+|F/2019/645|04/09/2019|81,35|ENDESA ENERGIA,SAU|AOC:68989478 Facturació Consum<br>Període P1 ( RAVAL EDIFICI-S/N<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Consum Per|2019       165<br>22100|
+|F/2019/646|04/09/2019|29,65|ENDESA ENERGIA,SAU|AOC:68989576 Facturació Consum<br>Període P1 ( CAMI DE L'OLLER<br>ENLLPUBLIC;08275;CALDERS;BARC<br>ELONA;ESP ) / Facturació Consum|2019       165<br>22100|
+|F/2019/647|04/09/2019|20,33|ENDESA ENERGIA,SAU|AOC:68989586 Facturació Consum<br>Període P1 ( PLAZA JUNT-Nº 42<br>EP;08275;CALDERS;BARCELONA;ES<br>P ) / Facturació Consum Períod|2019       165<br>22100|
+|F/2019/648|04/09/2019|83,68|ENDESA ENERGIA,SAU|AOC:68989588 Facturació Consum<br>Període P1 ( PLACA MAJOR ZONA-<br>S/N<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Consum|2019       165<br>22100|
+
+<!-- pàgina 3 -->
+
+## AJUNTAMENT DE CALDERS 
+
+|F/2019/649|05/09/2019|304,74|ENDESA ENERGIA,SAU|AOC:68989677 Facturació del Consum<br>( PLACA MAJOR<br>2;08275;CALDERS;BARCELONA;ESP<br>) / % Dte. Promocional ( PLACA<br>MAJOR 2;08|2019       165<br>22100|
+|---|---|---|---|---|---|
+|F/2019/650|05/09/2019|269,48|ENDESA ENERGIA,SAU|AOC:68990327 Facturació del Consum<br>( PAÏSOS CATALANS EDIFICI-<br>CENTRE.CULTU;08275;CALDERS;BA<br>RCELONA;ESP ) / % Dte. Promoci|2019       165<br>22114|
+|F/2019/651|04/09/2019|207,39|ENDESA ENERGIA,SAU|AOC:68990420 Facturació Consum<br>Període P1 ( COLÒNIA JORBA<br>ENLLPUBLIC<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Con<br>AOC:68991233 Costo Consum ( SOT|2019       165<br>22100|
+|F/2019/652|26/08/2019|171,51|ENDESA ENERGIA,SAU|<br>DE LA BRUIXA-SN.<br>( CEIP );08275;CALDERS;BARCELON<br>A;ESP ) / % Dte. Promocional ( SOT DE<br>LA|2019       165<br>22114|
+|F/2019/653|05/09/2019|2.693,79|CONSORCI DEL BAGES<br>PER LA GESTIO DE<br>RESIDUS|AOC:69046186 Servei comarcal de<br>deixalleries / Recollida selectiva de<br>vidre / Quota ens consorciats / Residu:<br>150105130-<br>|2019       1621<br>22798|
+|F/2019/658|24/09/2019|44,93|ENDESA ENERGIA,SAU|AOC:69798297 Facturació del Consum<br>( CR MONISTROL CALDERS<br>ENLLPUBLIC-C/ MANRESA A.P.<br>001;08275;CALDERS;BARCELONA;ES<br>P ) /|2019       165<br>22100|
+|F/2019/698|30/09/2019|6.085,76|<br>AMPANS MEDI<br>AMBIENT SL|<br>AOC:70105071 SERVEI RECOLLIDA<br>PORTA A PORTA / SETEMBRE 2019<br>|2019       1621<br>22799|
+|F/2019/704|05/10/2019|2.716,48|CONSORCI DEL BAGES<br>PER LA GESTIO DE<br>RESIDUS|AOC:70582242 Servei comarcal de<br>deixalleries / Recollida selectiva de<br>vidre / Quota ens consorciats / Residu:<br>150105130-<br>|2019       1621<br>22798|
+|F/2019/706<br>F/2019/707|04/10/2019<br>30/09/2019|278,77<br>375,91|ENDESA ENERGIA,SAU<br>ENDESA ENERGIA,SAU|AOC:70611762 Facturació Consum<br>Període P1 ( PICA D'ESTATS-<br>S/N;08275;CALDERS;BARCELONA;ES<br>P ) / Facturació Consum Període<br>AOC:70611867 Costo Consum ( URB<br>LA GUARDIA-<br>294.ENLL.PUB;08275;CALDERS;BAR<br>CELONA;ESP ) / % Dte. Promocional<br>( URB LA GUAR|2019       165<br>22100<br>2019       165<br>22100|
+|F/2019/708|04/10/2019|20,34|ENDESA ENERGIA,SAU|AOC:70611903 Facturació Consum<br>Període P1 ( PLAZA JUNT-Nº 42<br>EP;08275;CALDERS;BARCELONA;ES<br>P ) / Facturació Consum Períod<br>|2019       165<br>22100|
+|F/2019/709<br>F/2019/710|08/10/2019<br>08/10/2019|30,87<br>230,28|ENDESA ENERGIA,SAU<br>ENDESA ENERGIA,SAU|AOC:70612039 Facturació Consum<br>Període P1 ( CAMI DE L'OLLER<br>ENLLPUBLIC;08275;CALDERS;BARC<br>ELONA;ESP ) / Facturació Consum<br>AOC:70612055 Costo Consum ( ZONA<br>LES ESCOMES ZONA-CAMP<br>FUTBOL;08275;CALDERS;BARCELON<br>A;ESP ) / % Dte. Promocional ( ZONA<br>|2019       165<br>22100<br>2019       165<br>22100|
+|F/2019/711|08/10/2019|93,35|ENDESA ENERGIA,SAU|AOC:70612133 Facturació Consum<br>Període P1 ( RAVAL EDIFICI-S/N<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Consum Per|2019       165<br>22100|
+|F/2019/712|08/10/2019|254,22|ENDESA ENERGIA,SAU|AOC:70612583 Costo Consum<br>( PLACA MAJOR 5 BXS CENTRE<br>CIVIC;08275;CALDERS;BARCELONA;<br>ESP ) / % Dte. Promocional ( PLACA<br>MA|2019       165<br>22114|
+|F/2019/713|04/10/2019|234,23|ENDESA ENERGIA,SAU|AOC:70613220 Facturació Consum<br>Període P1 ( COLÒNIA JORBA<br>ENLLPUBLIC<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Con|2019       165<br>22100|
+|F/2019/714|08/10/2019|700,41|ENDESA ENERGIA,SAU|AOC:70613422 Costo Consum<br>( PAÏSOS CATALANS CANTONADA-<br>PLAÇA|2019       165<br>22114|
+
+<!-- pàgina 4 -->
+
+## AJUNTAMENT DE CALDERS 
+
+|||||MAYOR ..;08275;CALDERS;BARCELO<br>NA;ESP ) / % Dte. Promocional||
+|---|---|---|---|---|---|
+|F/2019/715|30/09/2019|268,12|ENDESA ENERGIA,SAU|<br>AOC:70613644 Costo Consum ( SOT<br>DE LA BRUIXA-SN.<br>( CEIP );08275;CALDERS;BARCELON<br>A;ESP ) / % Dte. Promocional ( SOT DE<br>LA|2019       165<br>22114|
+|F/2019/716|08/10/2019|270,21|ENDESA ENERGIA,SAU|AOC:70613756 Costo Consum<br>( MANRESA EDIFICI-22<br>SN;08275;CALDERS;BARCELONA;ES<br>P ) / % Dte. Promocional ( MANRESA<br>EDIFICI-2|2019       165<br>22100|
+|F/2019/717|07/10/2019|92,77|ENDESA ENERGIA,SAU|AOC:70613876 Facturació Consum<br>Període P1 ( PLACA MAJOR ZONA-<br>S/N<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Consum|2019       165<br>22100|
+|F/2019/761|28/10/2019|1.301,32|SEGUROS CATALANA<br>OCCIDENTE, SA|AOC:71524720 TOTAL PRIMA DE LA<br>FACTURA     APSN000201900003344 /<br>TOTAL I.P.S. DE LA FACTURA<br>APSN000201900003344 / TOT<br>|2019       920<br>22400|
+|F/2019/763|30/10/2019|5.076,35|Bages Net, SL|AOC:71626681 Servei de neteja<br>ordinària d'edificis i dependències<br>municipals. Corresponent al mes de<br>octubre 2019|2019       920<br>22703|
+|||||AOC:71626704 servei de posta a punt<br>per a l'obertura de la piscina de|2019       920|
+|F/2019/764|30/10/2019|508,20|Bages Net, SL<br>|calders.. segons pressupost 121/2019<br>|22703<br>|
+|F/2019/765|31/10/2019|6.085,76|AMPANS MEDI<br>AMBIENT SL|AOC:71691350 SERVEI RECOLLIDA<br>PORTA A PORTA / OCTUBRE 2019<br>|2019       1621<br>22799|
+|F/2019/769|31/10/2019|729,52|AMPANS MEDI<br>AMBIENT SL|AOC:71770201 RECOLLIDA DE<br>VOLUMINOSOS A LES ARREES<br>CORRESPONENTS|2019       1621<br>22799<br>2|
+|F/2019/770|31/10/2019|0,73|SERVITRANSFER, SL|AOC:71748035 CORREO|019       934<br>31900|
+|F/2019/771|05/11/2019|2.526,45|CONSORCI DEL BAGES<br>PER LA GESTIO DE<br>RESIDUS<br>|AOC:72171371 Servei comarcal de<br>deixalleries / Recollida selectiva de<br>vidre / Quota ens consorciats / Residu:<br>150105130-<br>|2019       1621<br>22799|
+|F/2019/772|06/11/2019|155,63|CONSORCI<br>ADMINISTRACIÓ<br>OBERTA DE<br>CATALUNYA|AOC:72178358 Certificat de Segell -<br>Serveis Administracio Electronica -<br>D1687D463FFA1E3B8AA317D766B54<br>D - ( Ordinaria)|2019       920<br>22603|
+|||||AOC:72306114 PLATAFORMA<br>CORPORATIVA CONTENIDO<br>EDITORIAL / PLATAFORMA<br>CORPORATIVA CONTENIDO<br>|2019       926<br>|
+|F/2019/773|11/11/2019|970,78|AULOCE, SA|SERVICIOS<br>|22112|
+|F/2019/774|31/10/2019|111,86|TELEVIDA SERVICIOS<br>SOCIOSANITARIOS,<br>SLU|AOC:72428716 SERVEI DE<br>TELEASSISTENCIA DOMICILIARIA<br>( SERVEI DE TELEASSISTENCIA<br>DOMICILIARIA )<br>|2019       231<br>22799|
+|F/2019/775|13/11/2019|273,62|AULOCE, SA|AOC:72479223 SERVICIOS<br>TECNOLOGIA GESTIONA:<br>SUSCRIPCION MANTENIMIENTO<br>|2019       926<br>22112|
+|F/2019/776|10/10/2019|238,12|ENDESA ENERGIA,SAU|AOC:72466658 Costo Consum<br>( MONTSERRAT ZONA-S/N<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / % Dte. Promocional<br>( MONTSERRAT ZON|2019       165<br>22100|
+|||||<br>AOC:72467570 Costo Consum<br>( MONTSERRAT ZONA-S/N<br>E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / % Dte. Promocional|2019       165|
+|F/2019/777|06/11/2019|218,27|ENDESA ENERGIA,SAU|( MONTSERRAT ZON|22100|
+|||||<br>AOC:72468220 Costo Consum<br>( MANRESA EDIFICI-22<br>SN;08275;CALDERS;BARCELONA;ES<br>P ) / % Dte. Promocional ( MANRESA|2019       165|
+|F/2019/778|06/11/2019|237,86|ENDESA ENERGIA,SAU|EDIFICI-2|22100|
+|F/2019/779|06/11/2019|125,68|<br>ENDESA ENERGIA,SAU|AOC:72468635 Facturació Consum<br>Període P1 ( RAVAL EDIFICI-S/N|2019       165<br>22100|
+
+<!-- pàgina 5 -->
+
+## AJUNTAMENT DE CALDERS 
+
+|||||E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Consum Per||
+|---|---|---|---|---|---|
+|F/2019/780|07/11/2019|38,89|ENDESA ENERGIA,SAU|<br>AOC:72469567 Facturació Consum<br>Període P1 ( CAMI DE L'OLLER<br>ENLLPUBLIC;08275;CALDERS;BARC<br>ELONA;ESP ) / Facturació Consum<br>AOC:72469568 Facturació Consum<br>Període P1 ( PLACA MAJOR ZONA-<br>S/N|2019       165<br>22100|
+|F/2019/781|07/11/2019|115,64|ENDESA ENERGIA,SAU|E.P.;08275;CALDERS;BARCELONA;E<br>SP ) / Facturació Consum<br>|2019       165<br>22100|
+|F/2019/782<br>F/2019/783|11/11/2019<br>11/11/2019|204,61<br>438,47|ENDESA ENERGIA,SAU<br>ENDESA ENERGIA,SAU|AOC:72469768 Costo Consum ( ZONA<br>LES ESCOMES ZONA-CAMP<br>FUTBOL;08275;CALDERS;BARCELON<br>A;ESP ) / % Dte. Promocional ( ZONA<br>AOC:72469774 Costo Consum<br>( PAÏSOS CATALANS CANTONADA-<br>PLAÇA<br>MAYOR ..;08275;CALDERS;BARCELO<br>NA;ESP ) / % Dte. Promocional|2019       165<br>22100<br>2019       165<br>22114|
+|F/2019/784|21/10/2019|287,96|ENDESA ENERGIA,SAU|AOC:72470254 Costo Consum ( URB<br>LA GUARDIA-<br>294.ENLL.PUB;08275;CALDERS;BAR<br>CELONA;ESP ) / % Dte. Promocional<br>( URB LA GUAR|2019       165<br>22100|
+|F/2019/785|11/11/2019|124,06|ENDESA ENERGIA,SAU|AOC:72471408 Costo Consum<br>( PLACA MAJOR 5 BXS CENTRE<br>CIVIC;08275;CALDERS;BARCELONA;<br>ESP ) / % Dte. Promocional ( PLACA<br>MA<br>|2019       165<br>22114|
+|||||AOC:72476028 Facturació Consum<br>Període P1 ( COLÒNIA JORBA<br>ENLLPUBLIC<br>E.P.;08275;CALDERS;BARCELONA;E|2019       165|
+|F/2019/786|06/11/2019|251,78|ENDESA ENERGIA,SAU|SP ) / Facturació Con<br>|22100|
+|F/2019/787|07/11/2019|366,10|ENDESA ENERGIA,SAU|AOC:72476449 Facturació del Consum<br>( PAÏSOS CATALANS EDIFICI-<br>CENTRE.CULTU;08275;CALDERS;BA<br>RCELONA;ESP ) / % Dte. Promoci<br>AOC:72481322 Facturació Consum|2019       165<br>22114|
+|F/2019/788|06/11/2019|19,57|ENDESA ENERGIA,SAU|<br>Període P1 ( PLAZA JUNT-Nº 42<br>EP;08275;CALDERS;BARCELONA;ES<br>P ) / Facturació Consum Períod<br>|2019       165<br>22100|
+|||||AOC:72482704 Facturació del Consum<br>( PLACA MAJOR<br>2;08275;CALDERS;BARCELONA;ESP<br>) / % Dte. Promocional ( PLACA|2019       165|
+|F/2019/789|07/11/2019|335,07|ENDESA ENERGIA,SAU|MAJOR 2;08<br>|22100|
+|||||AOC:72483190 Costo Consum ( SOT<br>DE LA BRUIXA-SN.<br>( CEIP );08275;CALDERS;BARCELON<br>A;ESP ) / % Dte. Promocional ( SOT DE|2019       165|
+|F/2019/790|22/10/2019|280,15|ENDESA ENERGIA,SAU|LA|22114|
+||||EXCAVACIONS|AOC:72705326 OBRA: PPI2019 /<br>Repàs de manteniment de ferm i<br>vegetació camí de Rubió al Serrat del|2019       161|
+|F/2019/791|18/11/2019|14.554,99|MIRALLES, SL|<br>Vintró (del Gorgoli) (<br>|62700|
+||||FUNDACIO CATALANA|AOC:72803263 Àpats EB El Tren Blau -|2019       920|
+|F/2019/792|15/11/2019|45760|DE L'ESPLAI|<br>Octubre|22105|
+|F/2019/794|21/11/2019|,<br>1.435,18|<br>COREMA COSTA 2006<br>SL|AOC:72974629 COMMENT|Ref-<br>Aplicacio pressupostaria 150 21200 /<br>COMMENT|ASSISTENCIA INICIAL<br>PISCINA / 17/06 - Assistencia|2019       150<br>21200|
+|F/2019/795|21/10/2019|151056|CONSTRUCCIONS<br>ROCA PLANAS SL|AOC:72959160 TREBALLS AL<br>CASTELL DE CALDERS|2019       1522<br>68100|
+|||.,|..<br>|||
+|F/2019/796|28/10/2019|178,35|CONSTRUCCIONS<br>ROCA PLANAS S.L.<br>|AOC:72959890 CAMP DE FUTBOL|2019       150<br>21200<br>|
+|F/2019/797|31/10/2019|61,86|VALENTI BRUNET<br>BENITEZ|FAC 15619 PLANTES|2019       150<br>21200|
+||||GODO STRATEGIES<br>|FAC 3030039750 ANUNCI SETMANA<br>|2019       338<br>|
+|F/2019/798|31/10/2019|163,35|SLU|SALUDABLE|22614|
+|F/2019/799|31/10/2019|36,30|GODO STRATEGIES|FAC 3030039935 PUBLICAITAT|2019       338|
+
+<!-- pàgina 6 -->
+
+## AJUNTAMENT DE CALDERS 
+
+||||SLU<br>GODO STRATEGIES|CALDERS SALUDABLE<br>FAC 3030039958 PUBLICITAT|22614<br>2019|338|
+|---|---|---|---|---|---|---|
+|F/2019/800|31/10/2019|399,30|<br>SLU<br>|<br>SETMANA CALDERS SALUDABLE|<br>22614<br>|<br>|
+|F/2019/801|21/10/2019|192,97|ELECTRA CALDENSE<br>ENERGIA SL<br>|ELECTRICITAT PISCINA<br>|2019<br>22114<br>|165<br>|
+|F/2019/802|25/11/2019|1.462,89|MORERA SANCHEZ,<br>JORDI<br>|FAC 190017 ASSISTENCIA<br>NOVEMBRE|2019<br>22706<br>|920<br>|
+|F/2019/803|16/09/2019|59,55|AIGUES DE MANRESA<br>S.A.<br>|FACTURA AIGUA|2019<br>22101<br>|161<br>|
+|F/2019/804|16/09/2019|62,23|AIGUES DE MANRESA<br>S.A.<br>AIGUES DE MANRESA|FACTURA AIGUA|2019<br>22101<br>2019|161<br>161|
+|F/2019/805|16/09/2019|313,40|<br>S.A.<br>|FACTURA AIGUA|<br>22101<br>|<br>|
+|F/2019/806|16/09/2019|81,50|AIGUES DE MANRESA<br>S.A.<br>|FACTURA AIGUA|2019<br>22101<br>|161<br>|
+|F/2019/807|16/09/2019|70,31|AIGUES DE MANRESA<br>S.A.<br>|FACTURA AIGUA|2019<br>22101<br>|161<br>|
+|F/2019/808|16/09/2019|83,87|AIGUES DE MANRESA<br>S.A.|FACTURA AIGUA|2019<br>22101|161|
+|F/2019/809|16/09/2019|708,92|AIGUES DE MANRESA<br>S.A.|FACTURA AIGUA|2019<br>22101|161|
+|F/2019/810|16/09/2019|3.168,24|AIGUES DE MANRESA<br>S.A.|FACTURA AIGUA|2019<br>22101|161|
+|F/2019/811|16/09/2019|122,36|AIGUES DE MANRESA<br>S.A.<br>|FACTURA AIGUA|2019<br>22101<br>|161<br>|
+|F/2019/812|16/09/2019|520,58|AIGUES DE MANRESA<br>S.A.<br>|FACTURA AIGUA|2019<br>22101<br>|161<br>|
+|F/2019/813|16/09/2019|105,63|AIGUES DE MANRESA<br>S.A.|FACTURA AIGUA|2019<br>22101|161|
+||||AIGUES DE MANRESA||2019|161|
+|F/2019/814|16/09/2019|514,92|<br>S.A.<br>|FACTURA AIGUA|<br>22101<br>2|<br>2|
+|F/2019/815|01/10/2019|66,43|SECURITAS DIRECT<br>ESPAÑA, SAU<br>Ñ|ALARMA ESCOLA OCTUBRE|019<br>22701<br>|13<br>|
+|F/2019/816|08/11/2019|147,76|DECATHLON ESPAA,<br>SAU|MATERIAL ESPORTIU|2019<br>22610<br>|337<br>|
+|F/2019/817|30/10/2019|31,46|MUNNÉ I MUNNÉ,S.L.<br>|FAC 3527 FORMIGO|2019<br>21200<br>|150<br>|
+|F/2019/818|31/10/2019|75,65|AQUA DIRECT BLUE<br>PLANET, S.L.<br>|FAC 55377 AIGUA FONT|2019<br>21303|920|
+|F/2019/819|31/10/2019|99,74|FERRETERIA JP /<br>JAUME PLADEVALL<br>ROSSICH<br>|FAC 201900812 MATERIAL DIVERS|2019<br>21200<br>|150<br>|
+|F/2019/820|31/10/2019|982,80|SALLENT DE<br>SERVEIS,S.L.<br>|FAC 19/F30389 GASOIL BONIFICAT|2019<br>22109<br>|920<br>|
+|F/2019/821|31/10/2019|771,36|HAFESA ESTACIONES<br>DE SERVICIO SLU<br>|FAC 959 GASOIL VEHICLES|2019<br>22103|920|
+|F/2019/822|31/10/2019|133,10|MATERIALS PER A LA<br>CONSTRUCCIO CASAS<br>SL<br>|FAC 1557 CAMIO GRUA PORTAR<br>PORTERIA|2019<br>21200<br>|150<br>|
+|F/2019/823|30/10/2019|290,91|CONTROL SISTEMES<br>ORGANITZACIO, SA<br>ISABEL NIEVES|FAC 877 TONERS|2019<br>22000<br>2019|920<br>150|
+|F/2019/824|29/10/2019|96,80|<br>CHUECOS VALERO|FAC 20018 MARBRES|<br>21200||
+|F/2019/825|01/11/2019|66,43|SECURITAS DIRECT<br>ESPAÑA, SAU<br>|ALARMA ESCOLA NOVEMBRE|2019<br>22701<br>|132<br>|
+|F/2019/826|07/10/2019|2.314,73|PEREZ GINES,<br>AMADOR<br>|FAC 1676 ENLLUMENAT I ALTRES<br>|2019<br>62301<br>|920<br>|
+|F/2019/827|21/10/2019|588,24|FRANCESCA BORJAS<br>REYES|FAC 25 TALLER ESPECTACLE<br>DINAMITZAT<br>|2019<br>22615<br>|338<br>|
+|||||FAC 22 EL PUG-GINCAMA FESTA|2019|1532|
+|F/2019/828|27/09/2019|229,90|CARNE ROCA, JOAN<br>|MAJOR|21001<br>||
+|F/2019/829|25/11/2019|116,03|CONSELL COMARCAL<br>DEL BAGES|LIQUIDACIO 340/19|2019<br>46701|942|
+|F/2019/830|25/11/2019|500,01|AUTOCARS HT SL|AOC:73087413 CALDERS-COLÒNIA<br>GÜELL-CATALUNYA EN MINIATURA I<br>RETORN|2019<br>22613|337|
+|F/2019/831|25/11/2019|38,71|ENDESA ENERGIA,SAU|AOC:73192542 Facturació del Consum<br>( CR MONISTROL CALDERS<br>ENLLPUBLIC-C/ MANRESA A.P.<br>001;08275;CALDERS;BARCELONA;ES<br>P ) /|2019<br>22100|165|
+
+<!-- pàgina 7 -->
+
+## AJUNTAMENT DE CALDERS 
+
+|F/2019/832|20/11/2019|344,96|SWORKS OUTDOOR SL|FAC 519 ACTIVITATS INFANTILS|2019       337<br>22610|
+|---|---|---|---|---|---|
+|||||FAC 518 ACTVITIATS GENT GRAN|2019       337|
+|F/2019/833|20/11/2019|958,32|SWORKS OUTDOOR SL|<br>NOVEMBRE|<br>22610|
+||||MARC MARCET|FAC T00003 ACTIVITATS CALDERS|2019       338|
+|F/2019/834|21/11/2019|140,00|CONDAL|SALUDABLES|22615|
+|F/2019/835|21/11/2019|100,00|MARC MARCET<br>CONDAL|FAC T0004 CALDERS SALUDABLE|2019       338<br>22615|
+||||FARRAS, ANGEL -||2019       1532|
+|F/2019/836|18/11/2019|2.081,20|JARDINERIA|FAC 105 TREBALLS JARDINERIA|21001|
+||||REINPE BAIX||2019       920|
+|F/2019/837|18/11/2019|59,62|LLOBREGAT SL|FAC 3278 FOTOCOPIES|22000|
+||||CRISTINA RIBAS<br>BRUGUER||2019       150|
+|F/2019/838|31/10/2019|327,41|(FERRETERIA GRAU)|FAC 201900549 MATERIAL DIVERS|21200|
+|F/2019/839|24/11/2019|1.966,25|CAETANO POSSE,<br>SOLANGE|FAC 2019-11 COORDINACIO CASAL<br>NOVEMBRE|2019       337<br>22610<br>|
+|F/2019/840|20/11/2019|557,20|SILVIA ISACH SAUMELL<br>|FAC 43 ESPECTACLE MAPING|2019       338<br>22614|
+|F/2019/841|25/11/2019|118,58|TEMPORAL 65, SL -<br>RAMON CIURO<br>GUARDIOLA|FAC A8388 TREBALLS ESCOLA|2019       320<br>22610|
+||||AGROMECANICA||2019       320|
+|F/2019/842|31/10/2019|161,70|ARTES, S.L.|FAC A190569 MATERIALS DIVERSOS|22610|
+||||JUAN ANTONIO|FAC 2019675 REPARACIO NISSAN|2019       134|
+|F/2019/843|30/10/2019|1.772,19|<br>ROBLES JIMENEZ|<br>NAVARA|<br>21301|
+|F/2019/844|31/10/2019|712,45|EVERSOL - ENERGIA<br>VERDAL DEL<br>SOLSOLNÈS,S.L.|FAC 1792 SUBMINISTRAMENT<br>ESTELLA|2019       920<br>22199|
+||||||2019       338|
+|F/2019/845|15/11/2019|80,02|JORDI REIXACH MOLAS<br>|FAC 433 XARCUTERIA|22614|
+||||DECATHLON ESPAÑA,||2019       337|
+|F/2019/846|05/11/2019|89,99|SAU|XARXES PORTERIES|22610<br>2019       920|
+|F/2019/847|31/10/2019|1.996,50|ASSESSORS|FAC 194 SERVEIS OCTUBRE|<br>22706|
+|F/2019/849|27/09/2019|925,65|CARNE ROCA, JOAN|FAC 23 CAMINS CAMPS DE FUTBOL I<br>ALTRES|2019       337<br>22610|
+|F/2019/851|29/11/2019|5.076,35|Bages Net, SL<br>|AOC:73362680 Servei de neteja<br>ordinària d'edificis i dependències<br>municipals. Corresponent al mes de<br>novembre 2019|2019       920<br>22703|
+|F/2019/852|28/11/2019|749,05|ASSOCIACIÓ DE<br>TREBALLS D'ATENCIÓ A<br>LES PERSONES<br>|FAC 2019112900068 SERVEI<br>RECEPCIONISTA NOVEMBRE|2019       230<br>22798|
+|F/2019/853|28/11/2019|67,76|ASSOCIACIÓ DE<br>TREBALLS D'ATENCIÓ A<br>LES PERSONES|FAC 2019-112800069 NETEJA<br>DOMICILIARIA NOVEMBRE|2019       231<br>48000|
+||||CATALUNYA EN<br>||2019       337<br>|
+|F/2019/854|23/11/2019|136,00|MINIATURA|FAC 2019518 VISITA DONES|22613|
+||||FRANCESCA BORJAS|FAC 28 TALLER EDUCACIO|2019       337|
+|F/2019/855|25/11/2019|235,30|REYES|EMOCIONAL DONES|22613|
+|F/2019/856|28/11/2019|241,83|CONTROL SISTEMES<br>ORGANITZACIO, SA|FAC 774 TONERS IMPRESSORA|2019       920<br>22000|
+|F/2019/857|02/12/2019|786,50|BLU|FAC 4||
+|F/2019/858|02/12/2019|4840|SA DE INGENERIA<br>LARIZ|||
+|f/2019/859|02/12/2019|871,2|ZIGZAGZUG|||
+|||102.050,36||||
+
+
+Consta a l’expedient la conformitat d’aquestes factures, degut a que les prestacions han estat efectivament realitzades degudament i la fiscalització prèvia. 
+
+Segons l’article 53.1 g) del Text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d’abril, correspon a l’Alcalde autoritzar i disposar despeses, reconèixer obligacions i ordenar pagaments. La competència va ser delegada a la comissió de govern en virtut del decret núm. 103/2019, del dia 2 de juliol.
+
+<!-- pàgina 8 -->
+
+AJUNTAMENT DE CALDERS 
+
+
+Per això l’alcalde proposa a la comissió de govern l'adopció dels següents acords: 
+
+**Primer** .- **Autoritzar** , **disposar** i **reconèixer** les obligacions que figuren a la part dispositiva del present document (F/22/2019) amb càrrec al vigent pressupost municipal. 
+
+**Segon** .- **Ordenar** el pagament de les obligacions anteriorment reconegudes. 
+
+S’aprova per unanimitat dels presents. 
+
+L’Alcalde aixeca la sessió, de la qual, com a secretari, estenc aquesta acta. 
+
+El secretari, Vist i plau L’alcalde,
+

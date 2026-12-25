@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "informe d&#039;intervencio d&#039;avaluació del compliment de l&#039;objectiu d&#039;estabilitat pressupostària i regla de la despesa en motiu de la liquidació de l&#039;exercici 2020"
 url: "https://puigcerda.eadministracio.cat/preview-document/371c4f78-e068-4585-a8e9-7f763e1e4bb6"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt5Uhi9FG-iWpAY0FMSG1bG5_dq1jMutTE-qlAyQl9OD7sMu4FDRIwjhHfasP9uwTGxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJosWy7FKUksKAJ_pMx-s2UwCjT0ibFZGTyeVgQlIA32szRhsH_bBK74t2V4EUzxwO2xBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 1763
 extraccio: "text-natiu"

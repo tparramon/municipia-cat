@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Liquidació del pressupost any 2015"
 url: "https://puigcerda.eadministracio.cat/preview-document/8351fa80-6fb4-4a64-931f-00bfc7c74f76"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvwRl_Lvw2gBGskEDa0ZKpIKp5D4QPAr2zRktIY_ML3nX17_L1YjWGXAywMzd9x32GxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmj9RnWSgijgvaGLj1hFlZYIYrexQb5HIUcR8lvHkZt4aWghsOWQhmP7xMit07-l72xBcahb6P1Bdm4H3A-xDMwjwzbCe0hBksho3HQt_5mAJkCt22ftv_G7gDWVwvvlDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1383
 extraccio: "ocr"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2026-0333 [Reconeixement de compatibilitat per a l&#039;activitat privada professional d&#039;auxiliar de biblioteca a una professora de l&#039;escola de música]"
 url: "https://puigcerda.eadministracio.cat/preview-document/15cba212-33be-493b-a09e-fa2309b6ed1a"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJntCGN1iuA8kSMOzBazLb066GzzKWtj8TRFfAM4eDl4SfqQAIrlNShS836hZGuiMTmxBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrV_h1UiroTQ_FfMw8eTfI7RyVctwxyehmwV3nHGjabnZsa_DnXWujUhyQdZ2oJZY2xBcahb6P1Bdm4H3A-xDMwjwzbCe0hBksho3HQt_5mAJkCt22ftv_G7gDWVwvvlDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1163
 extraccio: "text-natiu"

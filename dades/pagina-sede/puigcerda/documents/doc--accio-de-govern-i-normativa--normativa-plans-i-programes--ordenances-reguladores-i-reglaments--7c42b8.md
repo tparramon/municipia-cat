@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17141"
 titol: "Anunci decret d&#039;aprovació del catàleg d&#039;actuacions administratives automatitzades mitançant segell d&#039;òrgan de secretaria. 11.10.2021"
 url: "https://puigcerda.eadministracio.cat/preview-document/0b72b9fc-6865-4d56-a267-e4561b001ab0"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrtPK4aiEWvmuCvCMTWdxIGZxn-sLn6wYnQ5dHLe7AnObwI0pYJ3P5kHp88fmAKUNGxBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhm2HDWpQbg5YCxYU2X2P3_v5eHp7kRZ4DrYnXWEDknl-D9dzO90w-FQUBdOzkM1I2xBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 1264
 extraccio: "ocr"

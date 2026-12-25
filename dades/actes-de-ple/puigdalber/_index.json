@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 110,
-  "amb_text": 104,
+  "total": 111,
+  "amb_text": 105,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 1066,
+  "pagines": 1083,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-0e3379",
@@ -2115,6 +2115,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-a12b74",
+   "titol": "Acta del Ple ordinària del 27 de setembre de 2010",
+   "data": "2010-09-27",
+   "url": "https://media.seu-e.cat/acteca/817480001/2010/95982647-e672-4ee0-a204-7757b19ad184/APLE%2007_10-27092010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/817480001/2010/95982647-e672-4ee0-a204-7757b19ad184/APLE%2007_10-27092010.pdf",
+   "fitxer": "documents/AP-2010-a12b74.md",
+   "pagines": 17,
+   "paraules": 7987,
+   "sha256": "49acfa84f406cd85",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
    "motor": "3",
    "fitxa": null
   }

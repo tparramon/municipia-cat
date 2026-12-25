@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2026-1321 [Certificat d&#039;acord]"
 url: "https://puigcerda.eadministracio.cat/preview-document/cdcb80a2-99cf-4b39-ad11-4662e92552c2"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrPNW9Hn2drhQm5hdby1LH9dxmJ_n_sIVD0wkqFy-OXcThJphLLkqN3vSYAVDWwHB2xBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgALYoT9Z6UxsQ0xylIEs12FUDeHuWxqlcTlt-E7scUxL17FMPZL9I4QfpzdRec5uGxBcahb6P1Bdm4H3A-xDMwjwzbCe0hBksho3HQt_5mAJkCt22ftv_G7gDWVwvvlDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1581
 extraccio: "text-natiu"

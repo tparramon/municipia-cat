@@ -1,0 +1,128 @@
+{
+ "municipi": {
+  "ine": "25030",
+  "nom": "Pont de Bar",
+  "comarca": "Alt Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.pontbar.cat",
+  "slug_portal": "elpontdebar"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.pontbar.cat/ajuntament/informacio-urbanistica"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.pontbar.cat/actuacions-subvencionades-generalitat-de-catalunya"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 3,
+  "sense_text": 1,
+  "errors": 0,
+  "paraules": 2089,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 13
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d8d5a4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25030",
+   "titol": "Horari d'atenció al públic",
+   "url": "https://www.pontbar.cat/ajuntament/cartell_atencio-al-public.pdf",
+   "data": null,
+   "pdf": "https://www.pontbar.cat/ajuntament/cartell_atencio-al-public.pdf",
+   "dins_de": "https://www.pontbar.cat/ajuntament/informacio-urbanistica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 50,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5e310d693b997e8a5d654045b22118d591c5d882a7f4e112e45a2dd656b0a934",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d8d5a4.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--baa913",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25030",
+   "titol": "1-DLL-Marca-La-força-dels-municipis-A-color",
+   "url": "https://www.pontbar.cat/informacio-de-subvencions-rebudes-dadministracions-publiques/1-dll-marca-la-forca-dels-municipis-a-color.pdf",
+   "data": null,
+   "pdf": "https://www.pontbar.cat/informacio-de-subvencions-rebudes-dadministracions-publiques/1-dll-marca-la-forca-dels-municipis-a-color.pdf",
+   "dins_de": "https://www.pontbar.cat/actuacions-subvencionades-generalitat-de-catalunya",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "416ec9555a611d755a3db2cc07bf6adccb52a3acbfdbdae9c0ceee5de01365d9",
+   "format": "pdf",
+   "avisos": "El document no te text llegible ni per OCR.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4b71d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25030",
+   "titol": "Horari d'atenció al públic",
+   "url": "https://www.pontbar.cat/ajuntament/cartell_atencio-al-public.pdf/view",
+   "data": null,
+   "pdf": "https://www.pontbar.cat/ajuntament/cartell_atencio-al-public.pdf/view",
+   "dins_de": "https://www.pontbar.cat/ajuntament/informacio-urbanistica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 920,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "7d15e4cda0c367f4d8e12abe31fbc6640a42874cb88a9caae786efd2d39b73a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4b71d2.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c15523",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25030",
+   "titol": "View",
+   "url": "https://www.pontbar.cat/informacio-de-subvencions-rebudes-dadministracions-publiques/1-dll-marca-la-forca-dels-municipis-a-color.pdf/view",
+   "data": "2024-09-25",
+   "pdf": "https://www.pontbar.cat/informacio-de-subvencions-rebudes-dadministracions-publiques/1-dll-marca-la-forca-dels-municipis-a-color.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1108,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ed8b4cb1fbe415783dcbba72bf18dd1b62e7f7be21b87502ac0213dc99d15e06",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c15523.md"
+  }
+ ],
+ "pendents": 0
+}

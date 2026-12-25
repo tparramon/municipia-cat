@@ -1,0 +1,588 @@
+---
+id: "OF-ORGT-2026-dbabb6"
+tipus: "ordenances-fiscals"
+municipi: "08192"
+titol: "Impost sobre activitats economiques — Ordenances fiscals 2026"
+data: "2026-01-01"
+font:
+  url: "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances"
+  pdf: null
+  fitxa: null
+  format: "pdf"
+  finestra: null
+  pagines: 16
+  pagines_text: 16
+  sha256: "dbabb64adfc63161"
+  extraccio: "text-natiu"
+  organisme: "ORGT Diputació de Barcelona"
+  codi_oficina: "191"
+---
+
+<!-- pàgina 1 -->
+
+# **<u>Ordenança Fiscal núm. 2.- IMPOST SOBRE ACTIVITATS ECONÒMIQUES</u>** 
+
+# **Article 1r. Fet imposable** 
+
+1. L'Impost sobre activitats econòmiques és un tribut municipal, directe i de caràcter real, el fet imposable del qual és el mer exercici, en el territori nacional, d'activitats empresarials, professionals o artístiques. 
+
+2. Es consideren, als efectes d'aquest impost, activitats empresarials les de ramaderia independent, les mineres, industrials, comercials i de serveis. 
+
+# **Article 2n. Subjectes passius** 
+
+1. Són subjectes passius les persones físiques o jurídiques i les entitats a què es refereix l'article 35.4 de la Llei general tributària sempre que realitzin en territori nacional qualsevol de les activitats que originen el fet imposable. 
+
+2. Els obligats tributaris que no resideixin a Espanya, hauran de designar un comunicar- 
+
+# **Article 3r. Responsables i successors** 
+
+1. Són responsables tributaris les persones físiques i jurídiques determinades com a 
+
+ssat, es dicti acte administratiu, en els termes previstos a la Llei general tributària. 
+
+físiques, jurídiques i entitats sense personalitat, en els termes previstos a la Llei 
+
+# **Article 4t. Beneficis fiscals de caràcter obligatori** 
+
+1. Estan exempts de l'impost: 
+
+Locals, així com els Organismes 
+
+Autònomes i de les Entitats Locals. 
+
+durant e 
+
+Plaça Gran U d'Octubre, 4 · 08251 Santpedor **Tel. 93 827 28 28** · Fax 93 832 16 08 www.santpedor.cat · santpedor@santpedor.cat
+
+<!-- pàgina 2 -->
+
+nova creació o quan, havent estat creades amb anterioritat, hagin romàs inactives sota altra titularitat, condició que concorre, entre d'altres supòsits, en els casos de: 
+
+- Fusió, escissió o aportació de branques d'activitat. 
+
+- Transformació de societats. a 
+
+- nova entitat. 
+
+C) Els següents subjectes passius: 
+
+- Les persones físiques, siguin o no residents en territori espanyol. 
+
+- que tinguin un import net 
+
+- del volum de negoci inferior a 1.000.000 EUR. 
+
+- només afectarà als que operin en Espanya mitjançant establiment permanent, sempre que tinguin un import net del volum de negoci inferior a 1.000.000 EUR. 
+
+les següents regles: 
+
+35.2 del Codi de comerç. 
+
+període impositiu respecte del qual hagués finalitzat el termini de presentació de activitats econòmiques. En el cas de les societats civils i les entitats a què es refereix 
+
+
+activitats econòmiques exercides pel subjecte passiu.
+
+<!-- pàgina 3 -->
+
+les circumstànc grup. 
+
+els recollits en la secció 1a. del Capítol I de les normes per a la formulació dels comptes anuals consolidats, aprovades pel RD 1159/2010, de 17 de setembre. 
+
+4a) permanents situats en territori espanyol. 
+
+D) Les entitats gestores de la Seguretat Social i les Mutualitats de Previsió Social 
+
+ament en tots els estiguin en règim de concert educatiu, inclús si faciliten als seus alumnes llibres o per excepció, venguin al mateix establiment els productes dels tallers dedicats al dit 
+
+
+F) Les associacions i fundacions de disminuïts físics, psíquics i sensorials, sense ànim de lucre, per les activitats de caràcter pedagògic, científic, assistencials i realitzin, encara que venguin els productes dels tallers dedicats a les esmentades 
+
+
+G) La Creu Roja. 
+
+o convenis internacionals. 
+
+règim fiscal de les entitats sense finalitats lucratives i dels incentius fiscals al mecenatge, estaran exemptes, per les explotacions econòmiques detallades en
+
+<!-- pàgina 4 -->
+
+específica, les següents entitats sense finalitats lucratives, sempre que compleixin 
+
+- a) Les fundacions. 
+
+- b) 
+
+- c) Les organitzacions no governamentals de desenvolupament a què es refereix la Llei 23/1998, de 7 de juliol, de cooperació internacional per al desenvolupament, sempre que estiguin constituïdes com a fundacions o associacions 
+
+- d) Les delegacions de fundacions estrangeres inscrites en el registre de fundacions. 
+
+- e) Les federacions esportives espanyoles, les federacions esportives territorials comitè paralímpic espanyol. 
+
+- f) Les federacions i associacions de les entitats sense finalitats lucratives a que es refereixen la lletres anteriors. 
+
+3. Els beneficis regulats en les lletres E) i F) de l'apartat 1 anterior tindran caràcter pregat i es concediran, quan procedeixi, a instància de part. 
+
+fiscal especial i al 
+
+compliment dels requisits establerts en la Llei 49/2002, de 23 de desembre, de règim fiscal de les entitats sense finalitats lucratives i dels incentius fiscals al mecenatge. 
+
+5. Les cooperatives, llurs unions, federacions i confederacions, així com les societats agràries de transformació, gaudiran de la bonificació del 95% de la quota prevista en la Llei 20/1990, de 19 de desembre, sobre règim fiscal de les cooperatives. 
+
+l classificada en la secció 
+
+període impositiu de desenvolupament de la mateixa. Aquest període caducarà una 
+
+cals en què es realitzin les activitats classificades en aquesta
+
+<!-- pàgina 5 -->
+
+impositiu corresponent es reduirà en proporció al nombre de dies que resti tancat el local. 
+
+superior als tres mesos i afectin als locals en què es realitzin activitats classificades en aquesta divisió que tributin per quota municipal, es concedirà una reducció de fins al 80% de la quota tributària del període impositiu corresponent, atenent al grau ció dels locals per les dites obres. 
+
+9. Les reduccions regulades en els apartats 7 i 8 anteriors abasten exclusivament a la quota tributària, integrada per la quota de tarifa ponderada pel coeficient previst en 
+
+licació del coeficient de situació fixat en 
+
+# **<u>Article 5è. Beneficis fiscals de caràcter potestatiu.</u>** 
+
+les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març, els qui iniciïn l'exercici de qualsevol activitat empresarial, i tributin per quota municipal, prevista en la lletra transcorreguts  5 anys. 
+
+Per poder gaudir de la bonificació es requereix que l'activitat econòmica no s'hagi exercit anteriorment sota cap altra 
+
+Quan es tracti de subjectes passius per l'impost que ja estiguessin realitzant en el municipi activitats empresarials subjectes al mateix, no es considerarà que s'inicia una nova activitat en els següents casos: 
+
+- a) Quan l'alta sigui deguda a canvis normatius en la regulació de l'impost. 
+
+- b) Quan l'alta sigui conseqüència d'una reclassificació de l'activitat que s'estava exercint. 
+
+- c) Quan l'alta suposi l'ampliació o reducció de l'objecte material de l'activitat que ja s'estava realitzant. 
+
+- d) Quan l'alta sigui conseqüència de l'obertura d'un nou local per a la realització de l'activitat per la qual ja s'estava tributant.
+
+<!-- pàgina 6 -->
+
+les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març, gaudiran subjectes passius per quota municipal que incrementin en almenys 10 treballadors la mitjana de la plantilla de treballadors amb contracte indefinit afectes al conjunt de les activitats desenvolupades en el municipi. 
+
+- na de la plantilla del període 
+
+- calcular aquesta mitjana de la plantilla es multiplicarà el nombre de treballadors amb contracte indefinit existent en cada període pels dies que han estat en actiu durant el mateix i es dividirà el resultat pels dies de duració del període, o per 365 dies si és a) En els supòsits de absorció, fusió i transformació de empreses el còmput de les plantil 
+
+calcular aquesta mitjana de la plantilla es multiplicarà el nombre de treballadors amb contracte indefinit existent en cada període pels dies que han estat en actiu durant el mateix i es dividirà el resultat pels dies de duració del període, o per 365 dies si és 
+
+- b) no es considerarà increment de plantilla el trasllat de treballadors que ja 
+
+- c) Quan es tracti de treballadors a temps parcial, es calcularà el nombre 
+
+Aquesta bonificació amb la documentació acreditativa següent: 
+
+- Llistat de tots els treballadors que han tingut una relació contractual indefinida demana la bonificació, indicant el nom i cognoms, NIF/NIE, número de la si escau, data de baixa, i adreça del centre de treball on presten el servei càlcul tipus excel. 
+
+- Informe emès per la Tresoreria General de la Seguretat Social, de vida laboral del codi de compte de cotització de l'empresa dels dos exercicis 
+
+u, el càlcul de la quota tributària bonificada que integrarà la liquidació del període impositiu corresponent. 
+
+les activitats classificades en aquesta
+
+<!-- pàgina 7 -->
+
+impositiu corresponent es reduirà en proporció al nombre de dies que resti tancat el local. 
+
+superior als tres mesos i afectin als locals en què es realitzin activitats classificades en aquesta divisió que tributin per quota municipal, es concedirà una reducció de fins al 80% de la quota tributària del període impositiu corresponent, atenent al grau es obres. 
+
+5. Les reduccions regulades en els apartats 3 i 4 anteriors es concediran per evolució 6. Les bonificacions i reduccions establertes en aquest article abasten exclusivament a la quota tributària, integrada per la quota de tarifa ponderada pel coeficient previst ció del coeficient de situació fixat en 
+
+a les estab simultània. 
+
+# **Article 6è. Procediment de concessió de beneficis fiscals** 
+
+1. Les sol·licituds per al reconeixement dels beneficis fiscals amb caràcter pregat regulats en els articles 4 específic de presentació, s'hauran de presentar abans que les respectives l'entitat que dugui a terme la gestió censal, i hauran d'anar acompanyades de la documentació acreditativa. En tal cas, els beneficis fiscals tindran efectes a partir del període impositiu a què es refereix la sol·licitud, sempre que en la data de meritació del tribut concorrin els requisits legalment exigibles per al seu gaudiment. 
+
+2. El termini de resolució dels expedients corresponents serà de sis mesos, a comptar la seva tramitació. Posat que no 
+
+# **Article 7è. Quota tributària**
+
+<!-- pàgina 8 -->
+
+La quota tributària serà la resultant d'aplicar les tarifes de l'impost, el coeficients de ponderació i situació regulats en els articles 8è i 9è de la present ordenança, així com les bonificacions i reduccions regulades en els articles 4 i 5 anteriors. 
+
+# **Article 8è. Coeficient de ponderació** 
+
+D'acord amb el que preveu l'article 86 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març, sobre les passiu, segons el quadre següent: 
+
+|**Import net del volum de negoci(euros)**|**Coeficient**|
+|---|---|
+|Des de 1.000.000,00 fins 5.000.000,00|1,29|
+|Des de 5.000.000,01 fins 10.000.000,00|1,30|
+|Des de 10.000.000,01 fins 50.000.000,00|1,32|
+|Des de 50.000.000,01 fins 100.000.000,00|1,33|
+|Més de 100.000.000,00|1,35|
+|Sense volum net de negoci|1,31|
+
+
+subjecte passiu serà el corresponent al 
+
+a les activitats desenvolupades pels subjectes passius no residents que operin sense establiment permanent. 
+
+negoci per causes imputables al subjecte passiu, es podrà efectuar una liquidació provisional amb aplicació del coeficient 1,31, a expenses de la regularització posterior que sigui procedent. 
+
+# **Article 9è. Coeficients de situació** 
+
+1. Als efectes del que preveu l'article 87 del text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març, les vies públiques d'aquest municipi es classifiquen en tres categories fiscals. Annex a aquesta ordenança figura l'índex alfabètic de les vies públiques amb expressió de la categoria fiscal que correspon a cadascuna d'elles. 
+
+2. Les vies públiques que no apareguin relacionades a l'índex alfabètic abans esmentat seran considerades de la categoria que tingui assignat un coeficient més baix i romandran en la susdita classificació fins al primer de gener de l'any següent a
+
+<!-- pàgina 9 -->
+
+aquell en què el Ple d'aquest Ajuntament aprovi la categoria fiscal corresponent i la inclusió a l'índex alfabètic de vies públiques. 
+
+3. Sobre les quotes incrementades per aplicació del coeficient assenyalat a l'article 8è. d'aquesta Ordenança, i atenent la categoria fiscal de la via pública on radica físicament el local en què es realitza l'activitat econòmica, s'estableix la taula de coeficients següent: 
+
+# **<u>CATEGORIA FISCAL DE LES VIES PÚBLIQUES</u>** 
+
+**Categoria 1** : Activitats en sòl urbà residencial. **Categoria 2** : Activitats en sòl urbà industrial i sòl no urbanitzable **Categoria 3:** Activitats en sòl urbà industrial no urbanitzat. 
+
+Els coeficients es fixen en: 
+
+Coeficient 1: Activitats en sòl urbà residencial i activitats en sòl urbà industrial no urbanitzat (categories 1 i 3 del carrerer). Coeficient 2: Activitats en sòl urbà industrial i sòl no urbanitzable (categoria 2 del carrerer). 
+
+|**Coeficient**|**Coeficient aplicable**|
+|---|---|
+|**1**|1,88|
+|**2**|2|
+
+
+4. El coeficient aplicable a qualsevol local ve determinat pel corresponent a la categoria del carrer on tingui assenyalat el número de policia o estigui situat l'accés principal. 
+
+# **Article 10è. Període impositiu i acreditament** 
+
+1. El període impositiu coincideix amb l'any natural, excepte quan es tracta de declaracions d'alta per inici d'una activitat; en aquest cas comprendrà des de la data de començament de l'activitat fins el final de l'any natural. 
+
+2. L'impost es merita el primer dia del període impositiu i les quotes són irreductibles, excepte quan, en els casos de declaració d'alta per inici d'activitat, el dia de començament no coincideixi amb l'any natural, supòsit en el qual les quotes es calcularan proporcionalment al nombre de trimestres naturals que resten per finalitzar l'any, inclòs el de començament de l'exercici de l'activitat. 
+
+També, i en el cas de baixa per cessament en l'exercici de l'activitat, les quotes seran prorratejables per trimestres naturals, exclòs aquell en què es produeixi aquest cessament. A tal fi els subjectes passius podran sol·licitar la devolució de la part de la quota corresponent als trimestres naturals en els quals no s'hagués exercit l'activitat.
+
+<!-- pàgina 10 -->
+
+3. En les activitats de serveis d'espectacles i de promoció immobiliària, la part de la quota corresponent als espectacles celebrats i als metres quadrats venuts es merita quan es celebren els espectacles o es 
+
+# **Article 11è. Règim de declaració i d'ingrés** 
+
+1. És competència de l'Ajuntament la gestió tributària d'aquest impost, que comprèn les funcions de concessió i denegació de beneficis fiscals, realització de les liquidacions que condueixin a la determinació dels deutes tributaris, emissió dels instruments de cobrament, resolució dels recursos que s'interposin contra els susdits actes, i actuacions per a la informació i l'assistència al contribuent. 
+
+poden formular recurs de reposició, previ al contenciós administratiu, en el termini 
+
+3. La interposició de recursos no paralitza l'acció administrativa de cobrament, llevat que, dins el termini previst per a interposar-los, l'interessat sol·liciti la suspensió de l'execució de l'acte impugnat i adjunti garantia suficient. En casos excepcionals, però, l'òrgan competent pot acordar la suspensió del procediment, sense presentació de garantia, quan el recurrent justifiqui la impossibilitat de presentar-la o demostri fefaentment que hi ha errors materials en la liquidació que s'impugna. 
+
+No obstant l'anterior, si la impugnació afecta a un acte censal no es suspendrà en cap cas, per aquest fet, el procediment de cobrament de la liquidació que se'n derivi, sense perjudici que, si la resolució que es dicti en matèria censal afecta al resultat de la liquidació pagada, es dugui a terme la corresponent devolució d'ingressos. 
+
+4. Les liquidacions d'ingrés directe han de ser satisfetes en els períodes fixats en l'article 62 de la Llei general tributària. 
+
+Transcorregut el període voluntari de cobrament sense que s'hagi efectuat l'ingrés s'iniciarà el període executiu, que determinarà l'exigència dels interessos de demora i dels recàrrecs en els termes prevists als articles 26 i 28 de la Llei general tributària. 
+
+5. Les quantitats degudes meriten interès de demora des de l'endemà del venciment del deute en període voluntari fins al dia del seu i el recàrrec de constrenyiment ordinari, però no quan sigui exigible el recàrrec executiu o el recàrrec de constrenyiment reduït. 
+
+El tipus d'interès és el vigent al llarg del període en què es meriti, fixat conforme al 
+
+# **Article 12è. Comprovació i investigació**
+
+<!-- pàgina 11 -->
+
+delegat aquest les seves competències de gestió tributària, exercirà les funcions d'inspecció de l'impost, que comprendran la comprovació i la investigació, la pràctica de les liquidacions tributàries que, si s'escau, siguin procedents i la notificació de la inclusió, exclusió o alteració de les dades contingudes en les respectives matrícules, tot això referit, exclusivament, als supòsits de tributació per quota municipal. 
+
+# **Article 13è. Gestió per delegació** 
+
+1. Si la gestió del tribut ha estat delegada en la Diputació de Barcelona, les normes contingudes en l'article 11è seran aplicables a les actuacions que ha de fer l'Administració delegada. 
+
+2. Quan l'Administració estatal hagi delegat en la Diputació de Barcelona les funcions de gestió censal, l'Organisme de Gestió Tributària portarà a terme totes les actuacions necessàries per a mantenir i actualitzar la matrícula de contribuents, d'acord amb el que disposi la normativa d'aplicació. 
+
+3. Totes les actuacions de gestió i recaptació que dugui a terme l'Organisme de Gestió Tributària s'ajustaran al que preveu la normativa vigent i a la seva ordenança general de gestió, inspecció i recaptació, aplicable als processos de gestió dels ingressos locals, la titularitat dels quals correspon als municipis de la província de Barcelona que hagin delegat les seves facultats en la Diputació. 
+
+# **Article 14è. Data d'aprovació i vigència** 
+
+Aquesta ordenança fiscal aprovada definitivament pel Ple en sessió celebrada a Santpedor el 22 de desembre de 2023 començarà a regir el dia 1r de gener 2024 i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats restaran vigents. 
+
+# **Disposició addicional primera** 
+
+i que es puguin estendre a exercicis successius al del seu reconeixement, mantindran la seva vigència per a aquests exercicis futurs sempre i quan es prevegi la seva concessió a que el 
+
+# **Disposició addicional segona** 
+
+Les modificacions produïdes per Llei de Pressupostos Generals de l'Estat o altra norma de rang legal que afectin a qualsevol element d'aquest Impost, seran d'aplicació automàtica dins de l'àmbit d'aquesta ordenança. 
+
+# **<u>Annex categoria carrers</u>**
+
+<!-- pàgina 12 -->
+
+|**TIPUS**|**CARRER**|**TRAMS**|**CAT.**|**OBSERVACIONS**|
+|---|---|---|---|---|
+|CL|124|T|01||
+|<br>CL|<br>136|<br>T|<br>01||
+|CL|138|T|01||
+|CL|143|T|01||
+|CL|146|T|01||
+|CL|302|T|01||
+|CL|303|T|01||
+|CL|306|T|01||
+|CL|307|T|01||
+|CL|308|T|01||
+|PS|354 MIRADOR|T|01||
+|CL|ABAT OLIBA|T|01||
+|CL|AFORES|T|02||
+|LG|AFORES GRANJA CANTARE|T|01||
+|CL|ALZINA|T|01||
+|CL|AMETLLERS|T|01||
+|CL|AMPLE|T|01||
+|CL|ANGEL GUIMERA|T|01||
+|CL|ANNA CLARET|T|01||
+|CL|ANSELM CLAVE|T|01||
+|CL|ARCS|T|01||
+|CM|ARENES LES|T|02||
+|CL|ARQUITECTE GAUDI|T|01||
+|DS||T|02||
+|CL|AVELLANERS|T|01||
+|CL|AVET|T|01||
+|CL|BAGES|T|01||
+|CL|BANDERETA|T|01||
+|CL|BARCELONA|T|01||
+|CL|BERGA|T|01||
+|CL|BETADORS|T|02||
+|CL|BOIX|T|01||
+|CL|BORN|T|01||
+|CL|CADI|T|01||
+|DS|CAL NAPOLITA|T|01||
+|DS|CAL CALVET|T|01||
+|DS|CAL CAMARGO|T|01||
+|DS|CAL CISTALLER|T|01||
+|DS|CAL ESTANY|T|01||
+|MS|CAL FERRER|T|01||
+|DS|CAL GRAELLS|T|01||
+|MS|CAL LLOBET|T|01||
+|DS|CAL PRAT|T|01||
+|DS|CAL ROIG|T|01||
+|DS|CAL RUBIS|T|01||
+|DS|CAL SALETA|T|01||
+|DS|CAL SOLERNOU|T|01||
+|DS|CAL TATJE|T|01||
+|MS|CAL VILA|T|01||
+
+<!-- pàgina 13 -->
+
+|DS|CAL VILANOVA|T|01|
+|---|---|---|---|
+|CL|CALLUS|T|01|
+|CT|CALLUS|T|01|
+|CL|CAMI BURGAROLES|T|01|
+|CL|CAMI DE LLUSSA|T|02|
+|CL|CAMI DE SANTA URSULA|T|01|
+|CL|CAMI DE SEBARROJA|T|01|
+|CL|CAMI DE VALLBONA|T|01|
+|LG|CAMI S FRANCESC|T|01|
+|DS|CAN MARIANO|T|01|
+|DS|CAN PONSA|T|01|
+|CL|CANIGO|T|01|
+|CL|CARENA|T|01|
+|CL|CARLES RIBA|T|01|
+|DS|CASA BURGAROLES|T|01|
+|DS|CASA GUIX|T|01|
+|DS|CASA HORTALA|T|01|
+|DS|CASA SEBARROJA|T|01|
+|DS|CASA VALLBONA|T|01|
+|DS|CASETA DE LLUSSA|T|01|
+|CL|CASTANYER|T|01|
+|CT|CASTELLNOU|T|01|
+|CL|CASTELLTALLAT|T|01|
+|PZ|CATALUNYA|T|01|
+|CL|CEDRE|T|01|
+|DS|CEMENTIRI NOU|T|01|
+|CL|CERDANYA|T|02|
+|CL|CIRERER|T|01|
+|CL|CLOT AIGÜES|T|01|
+|CM||T|01|
+|CM|COMABELLA|T|01|
+|ED|COMABELLA|T|01|
+|CL|CONSELL DELS TRENTA|T|01|
+|CL|CONVENT|T|01|
+|DS|DEPURADORA|T|01|
+|ED|DIPOSITS|T|01|
+|LG|DISSEMINATS|T|01|
+|CL|DOCTOR CARLES TENA|T|01|
+|CL|DOCTOR FLEMING|T|01|
+|CL|DOCTOR JAUME FERRAN|T|01|
+|PG|DOCTOR PERE BLASCO|T|01|
+|CL|DOCTOR SANRICAR|T|01|
+|CL|EDISON|T|01|
+|VP|EN EL MUNICIPI|T|01|
+|DS|ERMITA STA ANNA|T|01|
+|CL|ERA TORREBRUNA|T|01|
+|<br>DS|<br>ERMITA S FRANCESC|<br>T|<br>01|
+|CL|ESCOLES,LES|T|02|
+|CL|ESCORXADOR|T|01|
+|PZ|ESGLESIA|T|01|
+|CL|ESPARCIACO|T|01|
+|CL|EUCALIPTUS|T|01|
+
+<!-- pàgina 14 -->
+
+|CL<br>|FAIG|T|01||
+|---|---|---|---|---|
+|CL|FIRA|T|01||
+|CL|FONT DE LA|T|02||
+|PZ|FONT|T|01||
+|CL|FONTBARRERA|T|01||
+|CL|FRANCESC CAMBO|T|01||
+|CL|FRANCESC MACIA|T|01||
+|CL|FREIXA|T|01||
+|PZ|GABRIEL PRAT|T|01||
+|PZ|GENERALITAT|T|01||
+|CL|GIRONA|T|01||
+|PZ|GRAN|T|01||
+|DS|GRANJA AUBREDA|T|01||
+|DS|GRANJA COLLDEFORN|T|01||
+|DS|GRANJA MAS GRANE|T|01||
+|DS|HISA|T|02||
+|DS|IND COS COLLDEFORN|T|03||
+|DS|IND FATOSA|T|03||
+|DS|IND ORRIT|T|02||
+|DS|IND PINTER|T|02||
+|PG|IND SANTA ANNA|T|02||
+|DS|INDEPOL SA|T|02||
+|CL|JAUME I|T|01||
+|CL|JOAN MARAGALL|T|01||
+|CL|JOAN MIRO|T|01||
+|CL|JOAN XXIII|T|01||
+|CL|JOCS OLIMPICS|T|01||
+|CL|JOGLARS,ELS|T|01||
+|CL|JOSEP ESPINALT|T|01||
+|CL|JOSEP PLAIXATS|T|01||
+|CM|JUNCADELLA|T|02||
+|CM|LA RIERETA|T|02||
+|CL|LLEDONER|T|01||
+|CL|LLEIDA|T|01||
+|CL|LLISSACH|T|01||
+|CL|LLORER|T|01||
+|PL|LLUIS COMPANYS|T|01||
+|CL|LLUIS MILLET|T|02||
+|CM|LLUSSA DE|T|02||
+|CL|MAGNOLIA|T|01||
+|CL|MANEL MONTOLIU|T|01||
+|CT|MANRESA|P||1a 60(01)61 a 999 i s/n(02)|
+|CL|MANZANA|T|01||
+|CL|MARIA ESPINALT|T|01||
+|CL||T|01||
+|DS||T|01||
+|<br>DS||<br>T|<br>01||
+|DS|MAS LLADO|T|01||
+|DS|MASIA CAL PINYOT|T|01||
+|DS|MASIA CAL SEQUIAIRE|T|01||
+|DS|MASIA CAL TEIXIDORET|T|01||
+|DS|MASIA PONS GRAU|T|01||
+
+<!-- pàgina 15 -->
+
+|PL|MERCE RODOREDA|T|01||
+|---|---|---|---|---|
+|CL|MESTRE LLADO|T|01||
+|DS|MIPSA|T|02||
+|DS|MIPSA II|T|02||
+|UR|MIRADOR DE MONTSERRAT|T|01||
+|CL|MN JACINT VERDAGUER|T|01||
+|CL|MONJO|T|01||
+|CL|MONTSENY|T|01||
+|CL|MOSSEN JOSEP CARRERAS|T|01||
+|CL|MURA|T|01||
+|CL|MURALLA MANRESA|T|01||
+|CT|NAVARCLES|P||1a 90(01)91 a 999 i s/n(02)|
+|CL|NOGUER|T|01||
+|CL|NUM 137|T|01||
+|CL|NUM 301|T|01||
+|CL|NUM 309|T|01||
+|CL|NURIA|T|01||
+|CL|OLIVERAS|T|01||
+|CL|OM|T|01||
+|CL|PARE CASANOVAS|T|01||
+|PZ|PARE CASANOVAS|T|01||
+|CL|PASSEIG|T|01||
+|CL|PASTOR|T|01||
+|CL|PAU CASALS|T|01||
+|PZ|PAU DE LA|T|01||
+|CL|PAU PICASSO|T|01||
+|CL|PAU VILA|T|02||
+|CL|PEDRAFORCA|T|01||
+|CL|PEDROSA|T|01||
+|CL|PEP VENTURA|T|01||
+|CL|PERE III|T|01||
+|CL|PI|T|01||
+|CL||T|01||
+|CL|PIRINEU|T|01||
+|DS|PLASTIAMIDA|T|02||
+|CL|PLATANER|T|01||
+|CL|PLAÇA|T|01||
+|CL|POMPEU FABRA|T|01||
+|CL|PONENT|T|01||
+|CL|PONS GRAU|T|01||
+|CL|PRAT DE LA RIBA|T|01||
+|CL|PRIVILEGIS|T|01||
+|PZ|PROGRES|T|01||
+|CL|PRUNERA|T|01||
+|CL|PUIGMAL|T|01||
+|CL|QUINTANA|T|01||
+|<br>CL|<br>RAMON LLULL|<br>T|<br>01||
+|CL|RASA DE LA|T|02||
+|PZ|RDO J SERRA|T|01||
+|CL|REVEREND DR ANTONI VILA|T|01||
+|CL|RIAMBALDES|T|01||
+|<br>CM|<br>RIERETA|T|<br>01||
+
+<!-- pàgina 16 -->
+
+|PG||T|02||
+|---|---|---|---|---|
+|CL|ROGER DE FLOR|T|01||
+|CL|ROURE|T|01||
+|CL|STA ANNA|T|01||
+|DS|STA ANNA|T|02||
+|DS|STA ANNA I|T|03||
+|DS|STA ANNA II|T|02||
+|DS|STA ANNA III|T|02||
+|CL|SANT ANTONI|T|01||
+|TR|S FCO ASSIS|T|01||
+|CL|SANT ISIDRE|T|01||
+|PZ|SANT JORDI|T|01||
+|CL|STA MARIA|T|01||
+|CL|SANT PERE|T|01||
+|CL|SANT PRIM|T|01||
+|CL|SANT ROC|T|01||
+|CL|SALVADOR ESPRIU|T|01||
+|CL|SANT ANTONI MARIA CLARET|T|01||
+|CL||T|01||
+|CL|SANT JOAN BAUTISTA SALLE|T|01||
+|RD|SANT PERE|P||1a 300(01)301 a 999 i s/n(02)|
+|PG|SANTA ANNA|T|02||
+|PG|SANTA ANNA I|T|03||
+|PG|SANTA ANNA II|T|02||
+|PG|SANTA ANNA III|T|02||
+|DS|SANTA MARIA DE COMABELLA|T|02||
+|CL|SARDANA|T|01||
+|CL|SAUC|T|01||
+|PZ|SINDICAT|T|01||
+|PJ|STA ANNA|T|02||
+|CL|STA ANNA DE CLARET|T|01||
+|CL|TARRAGONA|T|01||
+|CL|TIL.LERS|T|01||
+|CL|TIMBALER DEL BRUC|T|01||
+|CL|TORRENT|T|02||
+|CL|TRAGINERS|T|01||
+|DS|TRANSFORMADOR|T|01||
+|CL|TURO|T|01||
+|CL|VALL DEL|T|01||
+|DS|VALL ESPINALT|T|01||
+|CL|VALL LA|T|01||
+|CM|VALLBONA|T|01||
+|CL|VALLS|T|01||
+|CL|VELL|T|01||
+|CL|VERGE DE MONTSERRAT|T|01||
+|CL|VERGE JUNCADELLA|T|01||
+|CL|VERGES,LES|T|02||
+|CL|XIPRER|T|01||

@@ -4,47 +4,180 @@
   "nom": "Oristà",
   "comarca": "Lluçanès",
   "provincia": "Barcelona",
-  "web": "http://www.orista.cat",
+  "web": "https://www.orista.cat",
   "slug_portal": "orista"
  },
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "http://www.orista.cat/ajuntament/perfil-de-contractant"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-18-de-juliol-de-2018.html"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "http://www.orista.cat/ajuntament/normativa"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-2-de-maig-de-2018.html"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "http://www.orista.cat/serveis-i-tramits/impostos"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-24-doctubre-de-2018.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-28-de-febrer-de-2018.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-28-de-marc-de-2018.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-4-de-juliol-de-2018.html"
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 0,
+  "total": 6,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 0,
-  "documents_text": 0,
+  "documents": 6,
+  "documents_text": 6,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 0,
+  "paraules": 2074,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 0
+  "pagines_pdf": 34
  },
- "documents": [],
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c64055",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08151",
+   "titol": "Acta Ple de 2 de maig de 2018",
+   "url": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_de_2_de_maig_de_2018.pdf",
+   "data": "2018",
+   "pdf": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_de_2_de_maig_de_2018.pdf",
+   "dins_de": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-2-de-maig-de-2018.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 330,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "521092586607873594ea9e625f5509a48a3e83d544efa0bf4a1c304ccd67f43a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c64055.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--01b2a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08151",
+   "titol": "Acta Ple de 18 de juliol de 2018",
+   "url": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_18_de_juliol_de_2018.pdf",
+   "data": "2018",
+   "pdf": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_18_de_juliol_de_2018.pdf",
+   "dins_de": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-18-de-juliol-de-2018.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 307,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1010f87e4fcf0dfa762ca844b95bf4344981d86b87349986a996cfdc2db48f36",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--01b2a2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0724b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08151",
+   "titol": "Acta Ple de 28 de febrer de 2018",
+   "url": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_28_de_febrer_de_2018.pdf",
+   "data": "2018",
+   "pdf": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_28_de_febrer_de_2018.pdf",
+   "dins_de": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-28-de-febrer-de-2018.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 247,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2738b53e1bf47638b5ad1ca813e9524f132787065bbfbc088b99d3b98c676384",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0724b2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--54652e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08151",
+   "titol": "Acta Ple de 24 d'octubre de 2018",
+   "url": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_24_doctubre_de_2018.pdf",
+   "data": "2018",
+   "pdf": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_24_doctubre_de_2018.pdf",
+   "dins_de": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-24-doctubre-de-2018.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 480,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "cccd039f12faf16b5b1b0493d0b66d567b7c07cabe87ff944bb9003e46523cf4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--54652e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86f7ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08151",
+   "titol": "Acta Ple de 28 de març de 2018",
+   "url": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_28_de_marc_de_2018.pdf",
+   "data": "2018",
+   "pdf": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_28_de_marc_de_2018.pdf",
+   "dins_de": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-28-de-marc-de-2018.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 303,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "4fdfd3cd861a7a7d8b38c89f4d57da544ef5388b68e15152fdb78e1abc63772a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86f7ae.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--95e628",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08151",
+   "titol": "Acta Ple de 4 de juliol de 2018",
+   "url": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_4_de_juliol_de_2018.pdf",
+   "data": "2018",
+   "pdf": "https://www.orista.cat/media/repository/documents_oficials/actes_del_ple/2018/acta_ple_de_4_de_juliol_de_2018.pdf",
+   "dins_de": "https://www.orista.cat/ajuntament/ple-municipal/ple-de-4-de-juliol-de-2018.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 407,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "eb08fa34e9b5bff01d8d668ea63ed06939413658cbc7ca54f338cc0c08d4213d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--95e628.md"
+  }
+ ],
  "pendents": 0
 }

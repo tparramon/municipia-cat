@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "Certificat d&#039;acord [Reconeixement de compatibilitat per a l&#039;activitat privada de professora col·laboradora de la Universitat Oberta de Catalunya a una professora de piano]"
 url: "https://puigcerda.eadministracio.cat/preview-document/da25a53c-ea07-4fd6-b061-b1ee2cdb5316"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkdrSDMtOwfn-U2QOOJ1ADxBn5O_1tNp9Ujf1TLz21FRgcfAY-XwV7nTevCyRJAQ3GxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlFWQEAbgIb3bV-PB_YvwbT-PKg50XnU0QhG7ZrV8J0BHCR6Zi0FyaQUp_muxpVjIWxBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 8
 paraules: 2950
 extraccio: "text-natiu"

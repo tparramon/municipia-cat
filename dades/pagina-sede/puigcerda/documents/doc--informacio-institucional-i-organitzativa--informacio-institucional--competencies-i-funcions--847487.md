@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2026-0807 [Reconeixement de compatibilitat per a activitat pública professional de professora associada de la Universitat de Lleida a una professora de l&#039;escola de música municipal]"
 url: "https://puigcerda.eadministracio.cat/preview-document/27bde289-ce63-4ddb-a9d6-f0dbaef84092"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiZRMMn0R6FwgJa7w8EYlFTBnABGCmQnXqG28CajNzwITop5al9bCte2WF0FTIfW4GxBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtctYZRcrmZkg94fZ1FmrPsj4dbBXiO5TCDGBVuOl6lau4vaakIGdh0XLOal_eAW9GxBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1136
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2026-0089 [Reconeixement de compatibilitat per a l&#039;activitat privada professional d&#039;assessorament comptable al tresorer municipal]"
 url: "https://puigcerda.eadministracio.cat/preview-document/1dab4a13-5235-4631-aa63-0f3df69ed8a4"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtwx6iwrljSl1yr7cSeYGFr8ajwA_RGj-a4CLQ1htGxusvazSqGULtPfEJGdBkp5dGxBcahb6P1Bdm4H3A-xDMzAaaJDeW4Iu4QfEoZSNCsEju3PNV4JrW5bVnAfoEv2ZRv5Ofb3U-dN5r2wO9cPToA.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn9joIyhJej8CsRgNADrW6V5aic5JMPQ02imTHpec55SVM_j1T1_40SryzPhUTou42xBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 5
 paraules: 1538
 extraccio: "text-natiu"

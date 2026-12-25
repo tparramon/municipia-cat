@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "CERTIFICAT SECRETARIA 2026-0087 [Reconeixement de compatibilitat per a l&#039;activitat privada de professional de l&#039;esport al tècnic d&#039;esports municipal]]"
 url: "https://puigcerda.eadministracio.cat/preview-document/7596a5d3-630c-4e84-87ab-51389af1adc4"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvb7wRpX3gCZofnSP5EVuNcOOeD2FyyA1KmhRj2EPbXMoEc2Fkq1qhfkb8j1srCs-2xBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhG9hI00T7fdUgrUbVycd7s5QqkOzllOzQOkHRrwJaKUzbjXNUVyUoGZ10jM0hJ1NGxBcahb6P1Bdm4H3A-xDMzdk1Jmbo6AJdaJarHp47Nm0KgaxXW-SCYJ1gB048X0HkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 1870
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "Certificat d&#039;acord - [Reconeixement compatibilitat activitats privades relacionats amb les competències atorgades a la professió d&#039;arquitecte]"
 url: "https://puigcerda.eadministracio.cat/preview-document/09de0527-94c7-47aa-9bb6-70f0326999ce"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjlIQ5xYOcXdSXPFAjq4ViQIV_M7Pj6Z3NcSEnPE1oISpFGcCj2t548_z4gk0i3t9WxBcahb6P1Bdm4H3A-xDMzAaaJDeW4Iu4QfEoZSNCsEju3PNV4JrW5bVnAfoEv2ZRv5Ofb3U-dN5r2wO9cPToA.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrsZWBCE-e7wqWvi6vMPvoFbH9ZExm21suNokGeTBlEV4WAJpd-yJv_f1SLIZ9tQf2xBcahb6P1Bdm4H3A-xDMwjwzbCe0hBksho3HQt_5mAJkCt22ftv_G7gDWVwvvlDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 3308
 extraccio: "text-natiu"

@@ -4,7 +4,7 @@
   "nom": "Maçanet de la Selva",
   "comarca": "Selva",
   "provincia": "Girona",
-  "web": "http://www.massanetdelaselva.cat",
+  "web": "https://www.massanetdelaselva.cat",
   "slug_portal": "macanetdelaselva"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/macanetdelaselva/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 5,
   "amb_text": 3,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 12,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2023-4804a3",
@@ -38,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/236/2023236010377.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/236/2023236010377.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/236/2023236010377.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/236/2023236010377.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -114,7 +116,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/193/202319308361.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/193/202319308361.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/193/202319308361.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/193/202319308361.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

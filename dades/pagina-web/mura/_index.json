@@ -1,0 +1,107 @@
+{
+ "municipi": {
+  "ine": "08139",
+  "nom": "Mura",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.mura.cat",
+  "slug_portal": "mura"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.mura.cat/ajuntament/participacio/Projecte-reglament-regulador-servei-subministrament-aigua.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.mura.cat/ajuntament/participacio/anunci-consulta-publica-ordenanca-reguladora-prestacio-servei-subministrament-aigua-potable.html"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 3,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 3,
+  "documents_text": 3,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 26036,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 52
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6380d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08139",
+   "titol": "anunci",
+   "url": "https://www.mura.cat/media/repository/baners_destacats/Participacio/ANUNCI_BOPB.pdf",
+   "data": null,
+   "pdf": "https://www.mura.cat/media/repository/baners_destacats/Participacio/ANUNCI_BOPB.pdf",
+   "dins_de": "https://www.mura.cat/ajuntament/participacio/Projecte-reglament-regulador-servei-subministrament-aigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 701,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5174b0f1831dde2c11e0274dcab572460988df10b43178225e97d7823bea376b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6380d3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5d7dc7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08139",
+   "titol": "Anunci",
+   "url": "https://www.mura.cat/media/repository/agenda/l_ageda/ANUNCI_CONSULTA_PUBLICA.pdf",
+   "data": null,
+   "pdf": "https://www.mura.cat/media/repository/agenda/l_ageda/ANUNCI_CONSULTA_PUBLICA.pdf",
+   "dins_de": "https://www.mura.cat/ajuntament/participacio/anunci-consulta-publica-ordenanca-reguladora-prestacio-servei-subministrament-aigua-potable.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 719,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "dc50da2a9589bd93c0d44fd55c6b188c80b032ef2db53d9fb138bc06f030ef77",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5d7dc7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--584ce6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08139",
+   "titol": "Reglament regulador del servei de subministrament d'aigua del municipi de Mura",
+   "url": "https://www.mura.cat/media/repository/baners_destacats/Participacio/PROPOSTA_REGLAMENT_SERVEI.pdf",
+   "data": null,
+   "pdf": "https://www.mura.cat/media/repository/baners_destacats/Participacio/PROPOSTA_REGLAMENT_SERVEI.pdf",
+   "dins_de": "https://www.mura.cat/ajuntament/participacio/Projecte-reglament-regulador-servei-subministrament-aigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24616,
+   "pagines": 48,
+   "extraccio": "text-natiu",
+   "sha256": "68ba769bf1c70d999a529f6d84a21940cd2a505e738ffb150d15d843f35039b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--584ce6.md"
+  }
+ ],
+ "pendents": 0
+}

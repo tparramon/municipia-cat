@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "DECRET 2018-0134 [Resolució d&#039;Alcaldia]"
 url: "https://puigcerda.eadministracio.cat/preview-document/530037a3-d93a-4a54-9d9e-e12f48297d36"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtcfF1WdjNfLKdKXseE_yS_vY28kz-V9e3LU2_OjlcKmWPnQdIbQz0Kjy-khQr10FGxBcahb6P1Bdm4H3A-xDMzAaaJDeW4Iu4QfEoZSNCsEju3PNV4JrW5bVnAfoEv2ZRv5Ofb3U-dN5r2wO9cPToA.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnD9jPMNjuqjUr2e7LQzKV8rAR4jYKN_eH1DBBHTWIB1HNC9n6k4RQ7e1RpNb4ORaWxBcahb6P1Bdm4H3A-xDMzdk1Jmbo6AJdaJarHp47Nm0KgaxXW-SCYJ1gB048X0HkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 4
 paraules: 1160
 extraccio: "text-natiu"

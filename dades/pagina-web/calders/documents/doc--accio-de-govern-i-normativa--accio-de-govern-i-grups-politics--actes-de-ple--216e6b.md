@@ -1,0 +1,385 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--216e6b"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08034"
+titol: "Acta de la Comissió de Govern del dia 10 d'octubre de 2022"
+url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2022/10._Acta_CG_10-10-2022_Censurado.pdf"
+data: "2022"
+pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2022/10._Acta_CG_10-10-2022_Censurado.pdf"
+pagines: 6
+paraules: 2502
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+HASH: 518803540b710b8320f12b01c83e186a
+
+Laura Garcia Garcia (1 de 2)
+
+Secretaria Interventora
+Data Signatura: 15/11/2022
+
+HASH: df5d7d684e895aebb4d5fd5b97cac72d
+
+Eduard Sànchez Campoy (2 de 2)
+
+ALCALDE
+Data Signatura: 15/11/2022
+
+Ra AJUNTAMENT DE CALDERS
+
+Acta de la reunió de la comissió de govern.
+
+Número de la sessió: 10/2022
+Caràcter: ordinària
+
+Data: 10 d'octubre de 2022
+Hora: de les 09:19 a les 10:47
+Lloc: Sala de plens
+
+Hi assisteixen:
+
+Eduard Sànchez i Campoy, alcalde
+Teresa Pagès i Pascual, primera tinent d'alcalde
+Mireia Catot i Tort, segona tinent d'alcalde
+
+Laura Garcia Garcia, secretària interventora.
+
+S'hi excusa d'assistir:
+Domènec Aguilar i Sala, regidor
+
+ORDRE DEL DIA
+
+1. Proposta d'aprovació de l'acta de la sessió ordinària celebrada el dia 5 de
+setembre de 2022.
+
+2. Proposta d'acord d'aprovació de la relació de factures F/10/2022.
+
+3. Deliberació d'assumptes de la competència municipal.
+
+DESENVOLUPAMENT DE LA SESSIÓ
+
+A la Sala de sessions de l'ajuntament de Calders, es reuneix la comissió de govern de
+l'Ajuntament de Calders en sessió ordinària convocada a les 09:00 hores del dia 10
+d'octubre de 2022. Constatada l'existència del quòrum necessari per a la seva vàlida
+constitució, l'alcalde obre la sessió i es passen a tractar els assumptes inclosos a l'ordre
+del dia.
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 880 90 00 . caldersQcalders.cat - vvv.calders.cat
+
+ALMAERELAELLLAAENEAEAELEANAECLAÓ A RETA DE, JUNTA DE GOVERN
+
+Codi Validació: 9SEJGD6VVDR3N9YS96HPGPM42R / Verificació: https://calders.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 1 de 6
+
+<!-- pàgina 2 -->
+
+Ra AJUNTAMENT DE CALDERS
+
+1. Proposta d'aprovació de l'acta de la sessió ordinària celebrada el dia 5 de
+
+setembre de 2022
+
+Votació: S'aprova per unanimitat dels presents.
+
+2. Proposta d'acord d'aprovació de la relació de factures F/10/2022
+
+En el període comprès entre els dies 1 de setembre de 2022 i 3 d'octubre de 2022,
+ambdós inclosos, ha tingut entrada en el registre de l'Ajuntament, les factures seguents
+
+imputables al pressupost de 2022 (F/10/2022).
+
+N. Data doc. jImport Tercer Nom Text Explicatiu Aplic.
+d'entrada total
+AMPANS MEDI AMBIENT JAOC:130635675 SERVEI RECOLLIDA (12022. — 1621
+F/2022/653 2/9/2022). —6.085,761B64307275 ÍSL PORTA A PORTA / AGOST 2022 22799
+AOC:130750698 GESTIÓ SERVEI
+PÚBLIC RECOLLIDA SELECTIVA -
+RECOLLIDA EXTRAORDINÀRIA DE
+AMPANS MEDI AMBIENT JVOLUMINOSOS EL MES D'AGOST 2022 1621
+F/2022/654 5/9/2022 535,301B64307275 (SL (29/08/2 22799
+AOC:130729598 MES DE JUNY/22: (2022 —920
+F/2022/655 5/9/2022 593,871B61046017 171 TRIA SLU ÀPATS ALUMNES 22105
+AOC:130732266 MES DE JULIOL/22:
+ÀPATS ALUMNES ESCOLA BRESSOL (2022 920
+F/2022/656 5/9/2022 436,401B61046017 71 TRIA SLU EL TREN BLAU 22105
+JOY SOL-LUCIONS
+D'AVARIES
+TELESCÒPIQUES,S.L. - AOC:130815211 LLOGUER 2022 —1532
+F/2022/659 6/9/2022 277,331B65256224 JALRYPLAT PLATAFORMES / COMBUSTIBLE 21001
+AOC:131044313 Bandera Ref.BC-67
+amb anelles per Pal Màstil - Mida
+NAVARRO SANCHEZ, bandera tèxtil : 100x150cm / 2022 1532
+F/2022/660 1. 9/9/2022 47 4 A AVIER Transport 21001
+JOSE MANUEL RICO AOC:131028494 Segona fase mural (2022. — 920
+F/2022/661/. 9/9/2022).—1.998,92) NN MARTINEZ dipòsit d'aigua El Puig (Calders) 22706
+AOC:131104869 Consum P1 ( URB
+LA GUARDIA-
+294.ENLL.PUB:08275,CALDERS:BAR
+CELONA:ESP ) / Consum P2 ( URB LAI2022 165
+F/2022/663 J. 12/9/2022 349,001A48194807/ JENDESA ENERGIA,SAU —IGUARDIA-294.ENL 22100
+AOC:131104944 Consum P3 ( LLOC
+ZONA LES ESCOMES ZONA-CAMP
+FUTBOL:08275,CALDERS:BARCELON/2022 — 165
+F/2022/664 J. 12/9/2022 134,001A81948077 ENDESA ENERGIA,SAU A5ESP ) / Consum P4 ( LLOC ZONA L 122100
+AOC:131104947 Consum Punta
+( RAVAL EDIFICI-S/N
+E.P.:08275,CALDERS,BARCELONA:E
+SP ) / Consum pla ( RAVAL EDIFICI- 12022 —165
+F/2022/665 J. 12/9/2022 132,81/A81948077 JIENDESA ENERGIA,SAU — IS/NE.P., 22100
+AOC:131104950 Consum P3
+( PLACA MAJOR 5 BXS CENTRE
+CIVIC,08275,CALDERS: BARCELONA,
+ESP ) / Consum P4 ( PLACA MAJOR 5/2022 165
+F/2022/666 J. 12/9/2022 94,421A8194807/ —JENDESA ENERGIA,SAU —IBXSC 22114
+AOC:131104960 Consum P3
+( PAISOS CATALANS CANTONADA-
+PLAÇA
+MAYOR ..:08275,CALDERS,BARCELO (2022 165
+F/2022/667 l. 12/9/2022 816,60/A81948077  lENDESA ENERGIA,SAU —INA:ESP ) / Consum P4 ( PAISOS CA 122114
+F/2022/668 J. 12/9/2022 288,661A81948077 ENDESA ENERGIA,SAU AOC:131104968 Consum P3 2022 165
+( MONTSERRAT ZONA-S/N 22100
+E.P.:08275,CALDERS, BARCELONA:E
+SP ) / Consum P4 ( MONTSERRAT
+
+
+ALMAERELAELLLAAENEAÀEAELEANAECARA CTA DE JUNTA DE GOVERN
+
+<!-- pàgina 3 -->
+
+AJUNTAMENT DE CALDERS
+
+ZONA-S/N E.P.:
+AOC:131104983 Consum Punta
+( PLAZA JUNT-N" 42
+EP,08275,CALDERS,BARCELONA,ES
+P ) / Consum pla ( PLAZA JUNT-N2 12022. — 165
+F/2022/669 J. 12/9/2022 26,741A81948077 ENDESA ENERGIA,SAU 42 EP,08275, 22100
+AQOC:131104999 Consum P3
+( MANRESA EDIFICI-22
+SN:08275:CALDERS,BARCELONA:ES
+P ) / Consum P4 ( MANRESA 2022 165
+F/2022/670 J. 12/9/2022 304,681A81948077 ENDESA ENERGIA,SAU EDIFICI-22 SN:08275, 22114
+AOC:131105016 Consum Punta
+( PLACA MAJOR ZONA-S/N
+E.P.:08275,CALDERS,BARCELONA:E
+SP ) / Consum pla ( PLACA MAJOR. 12022 — 165
+F/2022/671 J. 12/9/2022 133,531A81948077 —JENDESA ENERGIA,SAU —JZONA-S/N 22100
+AOC:131105040 Consum Punta
+( PICA
+D'ESTATS-S/N,08275,CALDERS,BAR va
+CELONA:ESP ) / Consum pla ( PICA 12022 —165 a 4
+F/2022/672 J. 12/9/2022 415,971A81948077 JENDESA ENERGIA,SAU D'ESTATS-S/N:08275,CALD 22114 LLI
+AOC:131105055 Consum Punta —
+( CAMI DE L'OLLER O
+ENLLPUBLIC,08275,CALDERS,BARCE
+LONA:ESP ) / Consum pla (CAMI DE 12022. — 165 o
+F/2022/673 l. 12/9/2022 38,461A81948077 ENDESA ENERGIA,SAU L'OLLER ENL 22100 LLI A
+AOC:131105093 Consum Punta SR
+( PLACA MAJOR O 3
+2,08275,CALDERS, BARCELONA,ESP LL ai
+) / Consum pla ( PLACA MAJOR 2022 165 — 1
+F/2022/674 J. 12/9/2022 386,871A81948077 ENDESA ENERGIA,SAU 2,08275,CALDERS:BARC 22114 — S
+AOC:131105759 Consum Punta é
+( COLÒNIA JORBA ENLLPUBLIC up)
+E.P.:08275:CALDERS,BARCELONA:E mM ua
+SP ) / Consum pla ( COLÒNIA JORBA (2022. — 165 LLI S
+F/2022/675 l. 12/9/2022 336,761A81948077 ENDESA ENERGIA,SAU EN 22100 OQ x
+AOC:131106018 Consum Punta o)
+( PAISOS CATALANS EDIFICI- LL
+CENTRE.CULTU:08275,CALDERS:BA S
+RCELONA5ESP ) / Consum pla 2022 165 €
+F/2022/676 l. 12/9/2022 216,601A81948077 ENDESA ENERGIA,SAU ( PAISOS CA 22114 LL Es
+AOC:131106659 Consum P3
+S1 ( SOT DE LA BRUIXA-SN. —
+( CEIP ),08275,CALDERS,BARCELON /2022 165 —
+F/2022/677 Í. 12/9/2022 691,081A81948077 lENDESA ENERGIASAU —lA:ESP)/C 22114 —
+AOC:131161052 SERVICIOS —
+TECNOLOGIA GESTIONA: —
+SUSCRIPCION MANTENIMIENTO 1: 12022. — 926 —
+F/2022/680 J. 13/9/2022 406,061A50878842  JAULOCE, SA GENERACIÓN 22112 —
+AOC:131227876 Tractament de —
+legionel2la als edificis municipals. ——
+Tractament efectuat els dies 10-13- (2022. — 150 —
+F/2022/682 l. 15/9/2022 2.347,401B09629585 FEM NET PLAGUES SL 14/06/2022 Neteja i 21200 —
+AOC:131352507 Clip color gris claro —
+para llave R5S.1 / X55.2, (lote 100 —
+9HPROTECTA unidades) / Clip color negro para 2022 —150 —
+F/2022/683 J. 15/9/2022 255,671B67624569 SEGURETAT INTEGRAL SL illave R5S.1 / 21200 —
+AOC:131405987 Servei comarcal de —
+CONSORCI DEL BAGES — deixalleries / Recollida selectiva de ——
+PER LA GESTIO DE vidre / Quota ens consorciats / 2022 1621 —
+F/2022/684 1. 16/9/2022 3.320,14/Q0801200G JRESIDUS Residu: 150106130 22798 —
+AOC:131451006 Ampliació de m2. (2022 1532 —
+F/2022/685 J. 16/9/2022 1.575,421B10824373 L2S 1001 SL de EPDM 21001 ———
+EXCAVACIONS PADRISA, 1AOC:131452694 Sauló Camp de 2022 1532 —
+F/2022/686 J. 16/9/2022 879,511B62306865 SL Futbol Hores Camió Dumper / Sauló 121001 —
+F/2022/687 l 16/9/2022). —2.394,92IB62306865 — JEXCAVACIONS PADRISA, 1AOC:131452850 Treballs previs 2022 — 1532 —
+SL d'excavació rasa per instal-lació 21001 —
+enllumenat Camp de Futbol Hores —É—
+—
+—
+—
+
+<!-- pàgina 4 -->
+
+AJUNTAMENT DE CALDERS
+
+Camió Dumper / Hores Gir
+AOC:131533520 X-000 - Parte no
+15176- B-431 c/MANRESA pas
+ALUMBRADOS VIARIOS lvianants / X-000 - Sistema localitzat (2022. — 920
+F/2022/689 J. 20/9/2022 290,40/A08523094 ISA rele averiat, es canvia 22706
+JOY SOL-LUCIONS
+D'AVARIES
+TELESCÒPIQUES,S.L.- —1A0C:131672586 LLOGUER 2022 — 338
+F/2022/691 Í. 21/9/2022 274,371B65256224 — lALXYPLAT PLATAFORMA / COMBUSTIBLE 22616
+AOC:131738349 Agraiment del
+poble de Calders / Plaqueta 2022. —920
+F/2022/692 Í. 21/9/2022 12,101B61762506 IMON TROFEU, SL personalitzada 22601
+AOC:131780674 MATERIAL
+INFORMÀTIC PEL CASAL / HD SSD
+BX500 240 GB / CANON DIGITAL HD
+JOSE A ONDIVIELA /RATOLIUSB /INSTAL-LACIÓ DE — 12022 — 920
+F/2022/693 l 22/9/2022 94.38 MA cnireu COM 21600
+AOC:132267346 Aportació
+econòmica per le actualització
+tecnològica de la vveb i app., servei (2022. —920
+F/2022/695 l. 29/9/2022 302,50/B65959348 NATURA LOCAL, SL de permanència, atenció i seg 22706
+AOC:132269473 CISTELLES
+ASSOCIACIÓ DE D'ALIMENTS BÀSICS ( Identificador
+TREBALLS D'ATENCIÓ A del objeto facturado: CISTELLES 2022 231
+F/2022/696 (. 29/9/2022 160,001G66351149 — JLES PERSONES D'ALIMENTS SOCIALS: ) 48000
+AOC:132270702 Repartiments a
+ASSOCIACIÓ DE diferents termes municipals
+TREBALLS D'ATENCIÓ A (Identificador del objeto facturado: 12022. — 338
+F/2022/697 Í. 29/9/2022 683,651G66351149 — ILES PERSONES PRESSUPOST 48-2022: ) 22615
+AOC:132263169 0030000000 - HP
+Color Laserjet Managed MFP E7833
+S/N:CNB1PCC2T5 N.Albarà:
+GIROCOPI SL SISTEMES 12022/5/33797 MANTENIMENT — (2022 920
+F/2022/698 (. 29/9/2022 145,031U67273987  lORGANITZACIO UTE NEGR 22000
+VALENTI BRUNET 2022 — 1532
+F/2022/699 l. 3/10/2022 al ÒÒ MANS: FAC 19789 21001
+FERRETERIA JP / JAUME 2022 — 1532
+F/2022/700 (. 3/10/2022 441,20 el PLADEVALL ROSSICH — IFAC 202200796 VARIS 21001
+SECURITAS DIRECT 2022 — 132
+F/2022/701Í. 3/10/2022 66,431A26106013 — lESPANA, SAU ALARMA OCTUBRE 22701
+FERRER TARTER, 2022 — 920
+F/2022/702 Í 29/9/2022 35,001 iViMACULADA FAC 92 RAM OFRENA 11 SET 22601
+CRISTINA RIBAS
+BRUGUER (FERRETERIA 2022 — 1532
+F/2022/703 l 29/9/2022)— 19407 MA Ganu) FAC 202200439 VARIS 21001
+FAC VF-002-224502 DIVERSOS 2022 — 1532
+F/2022/704 (. 26/9/2022 49,63)A08361446 — ÍPINTUR, SA PINTURA 21001
+2022 — 1532
+F/2022/705 Í. 23/9/2022 278,551B60099934 IMUNNÉ I MUNNÉSS.L. — IFAC 003386 VARIS 21001
+2022 — 337
+F/2022/706 Í. 26/9/2022 924,781B67111807 — ISVVORXS OUTDOOR SL IFAC F220766 ACTIVITAT 22610
+2022: — 337
+F/2022/707 Í. 26/9/2022 239,581B67111807 — ISVVORXS OUTDOOR SL —IFAC F220767 ACTIVITATS 22610
+2022 — 337
+F/2022/708 Í 26/9/2022)—1.179,081B67111807 — ISVVORXS OUTDOOR SL —IFAC F220768 CASAL CALDERS 22610
+2022 — 337
+F/2022/709 Í. 26/9/2022 500,001B67111807 — ISVVORXS OUTDOOR SL —IFAC F220756 CASAL ESTIU 22610
+FAC 140392 TREBALL FABRICA 2022 — 1532
+F/2022/710 Í 26/9/2022l.—/1.437,481B59946947 —IGRUAS RUBIO PUBILL SA JJORBA 21001
+2022 — 1532
+F/2022/711 l 26/9/2022).— 304,92 NN (CARNE ROCA, JOAN FAC 11 PARCEL-LES EL PUIG 21001
+2022 — 150
+F/2022/712 l 19/9/2022)— 1.621,221IIINNNN PeREz GiNES, AMADOR (FAC 1915 ACTUACIONS DIVERSES — 121200
+BERENGUERAS COLELL, 2022 — 338
+F/2022/713). 15/9/2022)—1.754,50 A vip cin FAC 23/22 CALDERS SALUDABLE — 122615
+ELECTRICA TOSCAS - 2022: — 134
+F/2022/714 l. 13/9/2022 20,45 IE ORDI VILA FAC 171/2022 RODA VEHICLE 21301
+F/2022/715 Í 12/09/2022). — 1.368,21I8N  IFARRAS, ANGEL - FAC 825 PODA ARBRES 2022 — 1532
+
+
+ALMAERELAELLLAAENEAÀEAELEANAECARA CTA DE JUNTA DE GOVERN
+
+<!-- pàgina 5 -->
+
+Ra AJUNTAMENT DE CALDERS
+
+JARDINERIA 21001
+2022 — 1532
+F/2022/716 7/9/2022 84,701/A43501352 (T.Q. TECNOL SA FAC FV2237775 SENYAL TRANSIT: (21001
+HAFESA ESTACIONES DE 2022 — 920
+F/2022/717 7/9/2022 474,161B87761458 ISERVICIO SLU GASOIL VEHICLES 22103
+2022 — 1532
+F/2022/718 7/9/2022 55,18IB60099934 IMUNNÉIMUNNÉ,S.L. —JFAC 003134 VARIS 21001
+MATERIALS PER A LA 2022 — 1532
+F/2022/719 5/9/2022 506,99IB58809229 ICONSTRUCCIO CASAS SL JFAC 1514 SORRA 21001
+AQUA DIRECT BLUE 2022: — 920
+F/2022/720 5/9/2022 67,651B62117783 —JPLANET, S.L. FAC 2022/A079364 FONT AIGUA 21303
+ANIMALS CLINICA 2022. 311
+F/2022/721 5/9/2022 25,711B67449298 —JVETERINARIA MOIA FAC 2022/5489 ANALITICA 22113
+ANIMALS CLINICA 2022. 311
+F/2022/722 5/9/2022 15,00/B67449298  JVETERINARIA MOIA FAC 2022/5488 VISITA CONTROL — 122113
+2022 — 920
+F/2022/723 l. 29/9/2022 883,911B17507732 —JASSESSORS FAC 185 COMPTABILITAT 22706
+2022: — 920
+F/2022/724 l 29/9/2022). —2.096,331B17507732 —JASSESSORS FAC 140 COMPTABILTIAT 22706
+2022 — 920
+F/2022/725 l 29/9/2022). —2.096,331B17507732 —JASSESSORS FAC 162 COMPTABILITA 22706
+TALLERES
+PALAUTORDERA, SA (TP 2022. —341
+F/2022/726 7/9/2022). —4.029,971A08869042 SPORT) FAC 220594 JOCS 'PORTERIES 22709
+2022. 341
+F/2022/727 l. 3/10/2022 75,991B17023995 —JFRIT RAVICH SL FAC 317326772 MATERIAL PISCINA 122105
+2022. —341
+F/2022/728 l. 3/10/2022 76,791B17023995 —IFRIT RAVICH SL MATERIAL PISCINA 22105
+2022. —341
+F/2022/729 l. 3/10/2022 136,071B17023995 —JFRIT RAVICH SL MATRIAL PISCINA 22105
+48.588,60
+
+Consta a l'expedient la conformitat d'aquestes factures, degut a que les prestacions han
+estat efectivament realitzades degudament i la fiscalització prèvia.
+
+Segons l'article 53.1 g) del Text refós de la Llei municipal i de règim local de Catalunya,
+aprovat pel Decret legislatiu 2/2003, de 28 d'abril, correspon a l'Alcalde autoritzar i
+disposar despeses, reconèixer obligacions i ordenar pagaments. La competència va ser
+delegada a la Comissió de Govern en virtut del decret núm. 103/2019, del dia 2 de juliol.
+
+En el propi decret de referència es fa constar que, a l'empara de l'article 10 de la Llei
+40/2015, d'1 d'octubre, de règim jurídic del sector públic, l'alcalde pot avocar la
+competència per a l'acompliment més adequat de les finalitats pròpies del procediment
+administratiu.
+
+Per això es proposa a la Comissió de Govern l'adopció dels seguents
+ACORDS
+
+Primer. Autoritzar, disposar i reconèixer les obligacions contingudes en la relació de
+factures que consten en la part expositiva (F/10/2022) amb càrrec al pressupost municipal
+vigent.
+
+Segon. Ordenar el pagament de les obligacions reconegudes.
+
+Votació: S'aprova per unanimitat dels presents.
+
+
+ALMAERELAELLLAAENEAEAELEANAECLAÓ A RETA DE, JUNTA DE GOVERN
+
+<!-- pàgina 6 -->
+
+AJUNTAMENT DE CALDERS
+
+L'alcalde aixeca la sessió, de la qual, com a secretaria, estenc aquesta acta.
+
+Visti plau
+L'alcalde
+
+La secretària-interventora,
+
+CCOC/TI/ST :ejea TT00-Cc0c :0OJSLUNN
+
+NUJAOJS 4d VLNNC 4d VIOV
+
+9 8p 9 euibed l euonse9 oongndss euuvo03ejeld ej 8p Sep jusL1eD1U9399J9 JeuBis JueLund0Q
+Re5'orensiuIupes'sJ8pje9//:SdNu :019E94L9A J HcrvdOdH96SAGNEMGM9AOAS6 :019PIJLA IPOJ
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 830 90 00 - caldersAicalders.cat - vvvvvv.calders.cat
+

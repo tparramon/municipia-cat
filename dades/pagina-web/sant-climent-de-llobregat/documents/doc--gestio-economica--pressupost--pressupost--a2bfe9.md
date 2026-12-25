@@ -1,0 +1,85 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--a2bfe9"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08204"
+titol: "M.C. 12/2023- GENERACIO CREDIT- SUBVENCIO ESPAI D'OCI FAMILIAR INCLUSIU"
+url: "https://www.santclimentdellobregat.cat/media/repository/modificacions_de_credit/2023/modificacions_de_credit/penjat/20230522_Resolucio_Decret_d_Alcaldia__Decret_de_Presidencia__DECRET_2023-0228__Decret_d_Alcaldia_MC_12.2023_.pdf"
+data: "2023"
+pdf: "https://www.santclimentdellobregat.cat/media/repository/modificacions_de_credit/2023/modificacions_de_credit/penjat/20230522_Resolucio_Decret_d_Alcaldia__Decret_de_Presidencia__DECRET_2023-0228__Decret_d_Alcaldia_MC_12.2023_.pdf"
+pagines: 2
+paraules: 514
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**Expedient núm.:**985/2023|
+|---|
+|**Resolució amb número i data establerts al marge**|
+|**Procediment:**Modificació de Crèdits|
+|**Data d'iniciació:**22/05/2023|
+
+
+# **DECRET D'ALCALDIA** 
+
+
+En l'exercici de les atribucions que em confereixen les Bases d'Execució del vigent Pressupost en relació amb els articles 181 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i 9.2.d), 43 i 44 del Reial decret 500/1990 de 20 d'Abril, que desenvolupa el Capítol Primer del Títol Sisè, de la Llei 39/1988, de 28 de Desembre, Reguladora de les Hisendes Locals, en Matèria de Pressupostos. 
+
+Atès que el Ple de la Diputació de Barcelona, en sessió de 22 de desembre de 2022, va aprovar la convocatòria i el règim regulador del Catàleg 2023 del Pla Xarxa de Governs Locals 2020-2023, relativa als recursos inclosos en el Catàleg de serveis 2021-2023 de la Diputació de Barcelona (AP 176/2022); convocatòria que posteriorment es va rectificar per dictamen de la Junta de Govern de 9 de febrer de 2023 (AJG 44/23), a l’empara de l’article 5.1 del seu règim regulador, per esmenar diversos errors materials. 
+
+Atès que en aquest mateix dictamen de 9 de febrer de 2023, la Junta de Govern també va modificar l’article 5.2 del règim per avançar de maig a març de 2023 el moment de l’actualització del Catàleg 2023, i assegurar d’aquesta manera que la tramitació de nous recursos no quedés afectada per la finalització del mandat. 
+
+Atès que en aquesta resolució s’atorga a l’Ajuntament de Sant Climent de Llobregat, entre d’altres, un ajut per l’actuació “Espai d’oci familiar” amb codi XGL 23/Y/342677, per un import de 1.936,91 euros. 
+
+|Vista la sol·licitud de modificació de crèdit de l’Àrea de S. Socials de data 11 de maig|
+|---|
+|de 2023 perquè es doti pressupostàriament aquest projecte.|
+
+
+|Atès que aquesta subvenció no estava prevista al pressupost 2023.|
+|---|
+
+
+|Vist l'informe d’Intervenció favorable de data 22 de maig de 2023.|
+|---|
+
+
+|**RESOLC**|
+|---|
+
+
+**PRIMER.** Aprovar l'expedient de modificació de crèdits número 12/2023, del Pressupost vigent en la modalitat de generació de crèdits, d'acord al següent detall:
+
+<!-- pàgina 2 -->
+
+|Aplicació|Nom|Consignació<br>inicial|Proposta de<br>M.C.|Consignació<br>definitiva|
+|---|---|---|---|---|
+|D 60.231.22616|<sup>Despeses espai d’oci</sup><br>familiar inclusiu|0|+1.936,91|+1.936,91|
+|I<br>46106|Diputació. Serveis<br>socials|+14.000,00|+1.936,91|+15.936,91|
+
+
+**SEGON** . Donar compte de la present resolució a l’Àrea d’Hisenda i Pressupostos i a l’Àrea de Serveis Socials per al seu coneixement i efectes. 
+
+Ho mana i ho signa l’alcalde d’aquesta Corporació, davant meu, el SecretariInterventor que en dono fe. 
+
+|A Sant Climent de Llobregat, data de signatura|
+|---|
+
+
+|**_L’Alcalde,_**|
+|---|
+
+
+|**Isidre Sierra Fusté**|
+|---|
+|Signat digitalment al marge|
+
+
+|Vist i Plau,|
+|---|
+|**_El Secretari-Interventor Acctal,_**|
+|**Ubaldo Fernández Rodríguez**|
+|Signat digitalment al marge|
+

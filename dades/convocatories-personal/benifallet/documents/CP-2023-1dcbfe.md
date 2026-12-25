@@ -1,0 +1,116 @@
+---
+id: "CP-2023-1dcbfe"
+tipus: "convocatories-personal"
+municipi: "43025"
+titol: "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova — Plaça 02.04.01 (TA 0)"
+data: "2023-10-27"
+font:
+  url: "https://tauler.seu.cat/pagDetall.do?idEdicte=459541&idens=4302520002"
+  pdf: "https://tauler.seu-e.cat/api/documents/40dd1a22-2314-4050-8822-85e09c5466c8/info?ens=4302520002"
+  format: "pdf"
+  finestra: null
+  pagines_text: 4
+  pagines: 4
+  sha256: "39d87b6455574344"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/13627974"
+---
+
+<!-- pàgina 1 -->
+
+Exp.: **4302520002-2023-000027** SECRETARIA-INTERVENCIÓ 
+
+## **ANUNCI** 
+
+Resolució de l’Alcaldia-Presidència de l’Ajuntament de Benifallet, on s’aprova i es fa pública la llista definitiva de persones admeses i excloses en la plaça **1 (UNA)** de la convocatòria del procés selectiu de **AUX. ADMINISTRATIU/VA (02.04.01)** , mitjançant concurs, torn lliure, incloses a l’oferta pública d’ocupació, en el marc del procés d’estabilització de l’ocupació temporal: 
+
+**PRIMER.-** Aprovar de forma definitiva la següent relació de persones aspirants admeses i excloses de la convocatòria referenciada: 
+
+
+(*) Ha de presentar un certificat de coneixements 'mitjans' de la JPC. 
+
+(**) Ha de presentar un certificat d'equivalència 
+
+En cas que les persones aspirants no puguin acreditar documentalment la possessió del nivell de català exigit, han de superar una fase prèvia amb la prova o l’exercici de coneixements de llengua catalana del mateix nivell al requerit. 
+
+La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, i és necessari obtenir la valoració d’apte/a per poder participar en el concurs de mèrits. 
+
+El requisit del coneixement de català es pot complir i s'ha d'acreditar, com a màxim, fins al moment d'inici de la prova de català esmentada. 
+
+# **B.- Persones excloses** : CAP 
+
+```
+SIGNAT ELECTRÒNICAMENT PER:
+Mercè Pedret Ramos - DNI ** (SIG) el dia 19/10/2023 a les 10:11:11
+```
+
+<!-- pàgina 2 -->
+
+**SEGON.** Nomenar els membres del tribunal qualificador de les proves, d’acord amb la composició que determinen les bases: 
+
+- **Presidència** : 
+
+Titular: Sr. Antoni Serret Masia, de la Unitat d’Assistència SecretariaIntervenció en l’àmbit jurídic, Econòmic i Formació del SAM De la Diputació de Tarragona. 
+
+_Suplent: Sra. Gemma Roqueta Saura, de la Unitat d’Assistència SecretariaIntervenció en l’àmbit jurídic, Econòmic i Formació del SAM De la Diputació de Tarragona._ 
+
+- 
+
+# **Vocals** : 
+
+Titular: Sr. Andrés Lechuga Quijada, de la Unitat d’Assistència SecretariaIntervenció en l’àmbit jurídic, Econòmic i Formació del SAM De la Diputació de Tarragona. 
+
+_Suplent: Sra. Marta Maymús Colomar, de la Unitat d’Assistència SecretariaIntervenció en l’àmbit jurídic, Econòmic i Formació del SAM De la Diputació de Tarragona._ 
+
+Titular: Sra. Beatriz Viñuela López, del Departament d’Empresa i Treball, ST a les Terres de l’Ebre. 
+
+_Suplent: Sra. Susana Espuny Curto, de l’Ajuntament de Tortosa_ 
+
+- **Secretaria** : L’actuació del qual/de la qual és fedatari/ària, recaurà en els membres del tribunal, el qual tindrà veu i vot. 
+
+L’òrgan selectiu pot servir-se de personal col·laborador per a la logística del procediment que es limitarà a fer tasques auxiliars en la preparació i realització del procés selectiu o en la comprovació de la documentació. Estarà subjecte al principi d’imparcialitat i sigil. El personal assessor i el col·laborador no tenen la consideració de membres dels Tribunals qualificadors: 
+
+```
+```
+
+<!-- pàgina 3 -->
+
+- **Personal assessor** : Sr. Jordi Duran, del Centre de Normalització Língüística de les Terres de l'Ebre. 
+
+- **Personal col·laborador** : Sr. Xavier Llanos, Secretaria-Intervenció de l'Ajuntament de Benifallet. 
+
+La participació en els Tribunals qualificadors dona lloc a la indemnització reglamentària, en concepte d'assistència, d'acord amb el que s'estableix el Reial Decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei. 
+
+**TERCER.-** El tribunal qualificador s’ha de constituir a **<u>Benifallet, el dijous, dia 30 de novembre de 2023, a les 12.00 hores.</u>** Les persones aspirants admeses que no han acreditat el coneixement de llengües, són convocades per a la realització de la prova de català i, en el seu cas, castellà, en el lloc i l’hora indicats: 
+
+|**COGNOMS**|**NOM**|**DNI**|**Prova de**<br>**català**|**Prova de**<br>**castellà**|
+|---|---|---|---|---|
+|PEGUEROLES CORTIELLA|VERONICA|***0108**|No<br>Acredita<br>(**)|Exempt/a|
+|BAYOT FOLQUÉ|ROSA|***0052**|No Acredita(*)|Exempt/a|
+
+
+(*) Ha de presentar un certificat de coneixements 'mitjants' de la JPC. 
+
+(**) Ha de presentar un certificat d'equivalència 
+
+**QUART.-** Qualificada la prova de català (apte o no apte), el Tribunal és reunirà a **<u>Benifallet, el dimecres, dia 13 de desembre de 2023, a les 09:00 hores,</u>** per a la sessió de baremació dels mèrits degudament acreditats en el termes indicats en les Bases de la convocatòria, pels aspirants qualificats com a aptes i la resta d'aspirants que han acreditat el nivell de català. 
+
+**CINQUÈ.-** Notificar aquesta resolució als membres del Tribunal i procedir a la seva publicació al BOPT i a la seu electrònica, la qual cosa substitueix la notificació personal als interessats tal i com es desprèn de l’article 58.4 de la Llei 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya. 
+
+Els resultats de cada una de les proves es publicaran al tauler d’edictes, i a la pàgina web de l'Ajuntament de Benifallet. 
+
+```
+```
+
+<!-- pàgina 4 -->
+
+# **Règim de recursos:** 
+
+Si es vol impugnar la present resolució, que posa fi a la via administrativa, procedeix interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Tarragona, en el termini de dos mesos a comptar de l'endemà de la seva notificació. 
+
+Alternativament i de forma potestativa, es pot interposar recurs de reposició davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar de l'endemà de la seva notificació.” 
+
+## **BENIFALLET, data i signatura electrònica al marge** , L’ACALDESSA, 
+
+```
+```

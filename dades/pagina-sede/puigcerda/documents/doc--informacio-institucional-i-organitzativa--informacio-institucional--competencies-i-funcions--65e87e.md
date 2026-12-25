@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "17141"
 titol: "DECRET 2026-0695 [Resolució PR/2026/1195 - Autorització i/o compromís de gratificacions al personal funcionari]"
 url: "https://puigcerda.eadministracio.cat/preview-document/c768ab00-9359-408c-bb99-ea65bf343418"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJusPYXBmyvPr20FFL5VxblANmVg6YMttvV-IFYQRqOeiV0PHsAsXFzm64UP3iG_GmWxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpD2MoJktedyJhHnm_ifH05BKb1PCnk7uQf-pzuq17vM_tkRL7wjVY-As8lMIDHtR2xBcahb6P1Bdm4H3A-xDMxQ5DL97Wjd-Wpi7XsHjfeJqmkmJG_spmUI_3sQloA-6i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 1905
 extraccio: "text-natiu"

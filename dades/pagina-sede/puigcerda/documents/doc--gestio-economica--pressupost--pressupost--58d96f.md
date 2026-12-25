@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "informe d&#039;intervencio d&#039;avaluació del compliment de l&#039;objectiu d&#039;estabilitat pressupostària i regla de la despesa en motiu de la liquidació de l&#039;exercici 2016"
 url: "https://puigcerda.eadministracio.cat/preview-document/db5327a9-6fa9-4129-a55e-ad39b165e64c"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq7wn4IIQBCNXnIR6cQvgkap8oJwbZP3L0T7CWSozMB2K_6n-E8vPF4H4mf7lmzybmxBcahb6P1Bdm4H3A-xDMzAaaJDeW4Iu4QfEoZSNCsEju3PNV4JrW5bVnAfoEv2ZRv5Ofb3U-dN5r2wO9cPToA.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqrIyYVYVpA62Ep0vUIBNyc0d3175VLefokCsXUrIKXRbcw10G8sP_zsm1DSYI3jRWxBcahb6P1Bdm4H3A-xDMzdk1Jmbo6AJdaJarHp47Nm0KgaxXW-SCYJ1gB048X0HkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 9
 paraules: 3222
 extraccio: "text-natiu"

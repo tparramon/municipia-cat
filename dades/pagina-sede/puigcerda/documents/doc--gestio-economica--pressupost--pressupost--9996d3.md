@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "decret d&#039;aprovació de la liquidació del pressupost general de l&#039;exercici 2020"
 url: "https://puigcerda.eadministracio.cat/preview-document/d5b31ba4-3566-4047-bda8-a8d3a6879c07"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp2BtTw47DpX38nmIfu6nZ8dQsDk48bq5pcFQwzS1ZJpWZHdDgNmeu-Mqv_VVD3TK2xBcahb6P1Bdm4H3A-xDMzAaaJDeW4Iu4QfEoZSNCsEju3PNV4JrW5bVnAfoEv2ZRv5Ofb3U-dN5r2wO9cPToA.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJouuvyl8cGq444oYzEddcCvmhYF44boxrfqMsgtuPY5Yjt49ukOecBoOyOFMNEAET2xBcahb6P1Bdm4H3A-xDMwjwzbCe0hBksho3HQt_5mAJkCt22ftv_G7gDWVwvvlDy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 17
 paraules: 6698
 extraccio: "text-natiu"

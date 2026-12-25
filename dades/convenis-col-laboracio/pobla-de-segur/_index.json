@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 52,
-  "amb_text": 11,
+  "total": 54,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 41,
+  "pendent_ocr": 42,
   "errors": 0,
-  "pagines": 240,
+  "pagines": 249,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-a9f73b",
@@ -1013,6 +1013,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-f3751f",
+   "titol": "Conveni de gestió entre el Departament d'Agricultura, Ramaderia, Pesca i Alimentació i l'Ajuntament de Pobla de Segur per tal de realitzar la gestió forestal a les forests de la seva titularitat de forma conjunta amb les forests de titularitat del Departament d'Agricultura, Ramaderia, Pesca i Alimentació.",
+   "data": "2017-03-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0303/2017_5_0303_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0303/2017_5_0303_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "45bf3f912dc7009e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-b95cc3",
+   "titol": "Conveni entre el Servei Meteorològic de Catalunya (SMC) i l'Ajuntament de la Pobla de Segur, referent a la col·laboració en el suport i manteniment de l'estació meteorològica automàtica La Pobla de Segur.",
+   "data": "2016-08-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0562/2016_5_0562_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0562/2016_5_0562_0.pdf",
+   "fitxer": "documents/CVL-2016-b95cc3.md",
+   "pagines": 4,
+   "paraules": 294,
+   "sha256": "d94e94b495e5b419",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   }

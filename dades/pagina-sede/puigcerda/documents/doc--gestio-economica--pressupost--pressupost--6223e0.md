@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "ANUNCIS I EDICTES 2026-0084 [Anunci en el Butlletí Oficial de la Província del Pla Econòmic Financer 2026-2027]"
 url: "https://puigcerda.eadministracio.cat/preview-document/ecae85aa-0351-4a6f-96e7-9061c548477d"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgC3NbwVsSwZ5tcoAg1j8hHT7jx1QUw0RBYVQ_f42_-mKsQn1eRL33ReN5nnHVPlHGxBcahb6P1Bdm4H3A-xDMwMp0QojYb7gFFE09fSdkIwBX9J2txzA4jMfrXRBarfD4LYmu4YggO-ZW7JZ4D-eN4.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhUmUQ8bvXG5zh-DicAH-5K2GvII1zEy5lsuHk-_PMyTp_r92ym6tyQeFgJgquJjg2xBcahb6P1Bdm4H3A-xDMwFFT3xO9XNiF678uBJhatkLOdcxULcjccP4CWlAG8_6EI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 178
 extraccio: "text-natiu"

@@ -1,0 +1,20 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eed16d"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08281"
+titol: "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Modificació de les mesures preventives a adoptar en les passejades amb gossos, per tal d'evitar la propagació de la infecció COVID-19 (TA 0)"
+url: "https://tauler.seu.cat/pagDetall.do?idEdicte=246867&idens=828190004"
+data: "2020-05-07"
+pdf: "https://tauler.seu-e.cat/api/documents/40a80230-ed05-44ea-becf-a9420cef5d45/info?ens=828190004"
+fitxa: "https://cido.diba.cat/normativa_local/10034654"
+pagines: 1
+paraules: 542
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+JOSE MARIA BLANCO CIURANA, secretari de l'Ajuntament de la Vila de Teià CERTIFICO: que per Resolució de l’Alcaldia núm. 2020/286, de data 5 de maig de 2020, s’ha disposat el següent: _""_ **Assumpte:** <mark>MODIFICACIÓ DE LES MESURES RESTRICTIVES DE MOVIMENTS ESTABLERTES PER LES RESOLUCIONS DE L´ALCALDIA 2020/173</mark> I <mark>2020/196 Atès que</mark> en <mark>data del passat dia</mark> 2 de <mark>maig s´ha donat inici</mark> a la <mark>desescalada</mark> de <mark>les mesures restrictives</mark> de <mark>moviments establertes pel Reial Decret 463/2020,</mark> de 14 de <mark>març</mark> , <mark>per</mark> la <mark>qual</mark> es <mark>declara l´estat d´alarma per</mark> a la <mark>gestió</mark> de la <mark>situació</mark> de <mark>crisi sanitària ocasionada pel COVID-19,</mark> la <mark>qual cosa obliga</mark> a <mark>deixar sense efecte les Resolucions</mark> de <mark>l´Alcaldia núm. 2020/173,</mark> de 16 de <mark>març</mark> , <mark>referent</mark> a <mark>les mesures preventives per evitar</mark> la <mark>propagació</mark> de la <mark>infecció COVID-19, així com</mark> la <mark>Resolució</mark> de <mark>l´Alcaldia núm. 2020/196,</mark> de 23 de <mark>març</mark> , <mark>sobre mesures preventives</mark> a <mark>adoptar</mark> en <mark>les passejades d</mark> e <mark>gossos, per</mark> tal <mark>d´evitar l</mark> a <mark>propagació d</mark> e <mark>l</mark> a <mark>infecció COVID-19. Aquesta Alcaldia,</mark> en ús de <mark>les atribucions conferides per</mark> la <mark>legislació vigent, adopta</mark> la <mark>següent, RESOLUCIÓ: PRIMER.</mark> - <mark>DEIXAR sense efecte</mark> la <mark>Resolució</mark> de <mark>l´Alcaldia núm. 2020/173,</mark> de <mark>data</mark> 16 de <mark>març</mark> , <mark>referent</mark> a <mark>les mesures preventives per evitar</mark> la <mark>propagació</mark> de la <mark>infecció COVID-19,</mark> a <mark>excepció</mark> de la <mark>restricció establerta per</mark> a <mark>l´accés a</mark> l <mark>medi natural amb qualsevol mitjà d</mark> e <mark>transport, bicicletes incloses, tret dels residents d´aquest àmbit natural,</mark> la <mark>qual</mark> es <mark>mantindrà fins</mark> a <mark>nova ordre. SEGON.- DEIXAR sense efecte</mark> la <mark>Resolució</mark> de <mark>l´Alcaldia núm. 2020/196,</mark> de 23 de <mark>març, sobre mesures preventives</mark> a <mark>adoptar</mark> en <mark>les passejades amb gossos, per</mark> tal <mark>d´evitar</mark> la <mark>propagació</mark> de la <mark>infecció COVID-19. TERCE.- ORDENAR</mark> la <mark>publicació d´aquesta Resolució per</mark> a <mark>general coneixement</mark> de la <mark>població, mitjançant</mark> la <mark>seva col·locació</mark> en <mark>cartelleres</mark> i <mark>expositors municipals, així com</mark> a la <mark>web d´aquest Ajuntament.</mark> _""_ I perquè consti, signo aquest certificat amb el vist i plau del Sr. Alcalde-President Teià, a data de signatura electrònica El secretari  /   Vist i plau: L’alcalde **Per comprovar la validesa d'aquest document pot accedir a la següent URL Codi Segur de Validació 34968b1b4a434842addd1a355dd097a0001 Url de validació** _http://oac.teia.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp_ **Metadades Classificador:Certificat_  -**
+

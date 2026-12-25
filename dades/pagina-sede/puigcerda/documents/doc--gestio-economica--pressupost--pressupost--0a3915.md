@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "17141"
 titol: "Memòria"
 url: "https://puigcerda.eadministracio.cat/preview-document/e0f71fba-4dfb-4fa4-95a8-5addbb0c19aa"
-pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJngyvYu3kDpJQnpvosBd8TVhg6dM5gEBLeb55BEMah_bKAMWiCYI4xAd95pCwJupeWxBcahb6P1Bdm4H3A-xDMyEYYEcLMRF9xkfb6iteWlD562QyvLIa-2h7892v0khGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs6RQ1vRYMrK2YdciYrzVQ53pCOLq6J2AYoYN33_sNrNzp92wCCx5zqP2aVgnqyebmxBcahb6P1Bdm4H3A-xDMxQ5DL97Wjd-Wpi7XsHjfeJqmkmJG_spmUI_3sQloA-6i8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 8
 paraules: 4115
 extraccio: "text-natiu"

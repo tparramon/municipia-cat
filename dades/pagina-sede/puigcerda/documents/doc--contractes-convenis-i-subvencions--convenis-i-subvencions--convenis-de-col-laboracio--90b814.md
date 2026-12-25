@@ -1,0 +1,40 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--90b814"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "17141"
+titol: "subvencions 2017"
+url: "https://puigcerda.eadministracio.cat/preview-document/c0ff3e85-d06b-4144-8923-6084c0b705f8"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq33Rbzem9lEzRIf6f694tiqW6MEIqV_G8ZGZz9L7pfxVlmOGlbsgfAXmTl-WJJCO2xBcahb6P1Bdm4H3A-xDMwwscz8E-Fend2j1zZFyd_z92FiIEMQSzS5t2lnfIqMX0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 176
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# Relació subvencions concedides per apliació pressupostària  ‐ Exercici 2017 
+
+||||Obligacions|
+|---|---|---|---|
+|Pro.|Ec|o.<br>Descripció|reconegudes|
+||136|4800201 SUBVENCIO ASSOCIACIO BOMBERS VOLUNTARIS DE PUIGCERDA|5.000,00|
+||231|4800100 ATENCIO TRANSEUNTS I FAMILIES|36.152,18|
+||231|4800101 SUBVENCIO L'ALIGA ‐ ACASC|1.500,00|
+||231|4800105 SUBVENCIO FUNDACIO ADIS|12.000,00|
+||312|4800901 SUBVENCIO ACCIONS FORMATIVES SALUT|1.300,00|
+||326|4800401 SUBVENCIONS ENSENYAMENT|3.090,00|
+||326|4800404 SUBVENCIONS ENSENYAMENT ‐ AJUT LLIBRES|36.000,00|
+||333|41004 TRANSFERENCIES AL MUSEU CERDA|39.169,64|
+||334|4800802 GRUP DE RECERCA DE CERDANYA|5.000,00|
+||334|4800803 SUBVENCIONS CULTURA|6.016,25|
+||334|4800804 UNIVERSITAT D'ESTIU RAMON LLULL|10.851,85|
+||334|4800805 FESTIVAL ESTIU MUSICA ANTIGA DELS PIRINEUS|6.000,00|
+||338|4801101 SUBVENCIONS DINAMITZACIO NUCLIS AGREGATS|3.000,00|
+||341|4800701 SUBVENCIONS A ENTITATS ESPORTIVES|109.708,29|
+||342|4800702 TRANSFERENCIA CORRENT CLUB POLIESPORTIU PUIGCERDA|95.000,00|
+||430|4801001 SUBVENCIONS PROMOCIO DEL COMERÇ|12.000,00|
+||432|41002 SUBVENCIO AL PATRONAT DE TURISME|33.400,00|
+||||415.188,21|
+

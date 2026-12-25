@@ -1,0 +1,597 @@
+{
+ "municipi": {
+  "ine": "43072",
+  "nom": "Lloar",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://lloar.altanet.org",
+  "slug_portal": "ellloar"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://lloar.altanet.org/organitzacio/ordenances-i-reglaments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://lloar.altanet.org/urbanisme"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://lloar.altanet.org/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://lloar.altanet.org/reglaments-i-ordenances-no-fiscals"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 20,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 20,
+  "documents_text": 20,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 174402,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 405
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac504e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43072",
+   "titol": "REGLAMENT DEL SERVEI DE CEMENTIRI MUNICIPAL",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/avantprojecte_reglament_cementiri.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/avantprojecte_reglament_cementiri.pdf",
+   "dins_de": "https://lloar.altanet.org/organitzacio/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4581,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "f25af0241e423fb2a89b6c1f9f03df6443287598f9cc0ef484d81f135c19b2bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac504e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--efc904",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "Estudi-geolgic-El-Lloar",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/estudi-geolgic-el-lloar.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/estudi-geolgic-el-lloar.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2297,
+   "pagines": 14,
+   "extraccio": "mixt",
+   "sha256": "dcd0ec59219ecbefd3a9290591ab2aeeee95b6ff897eefd26150652b6d06c47c",
+   "format": "pdf",
+   "avisos": "1 de 14 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--efc904.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6bbedb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "Informe-de-participaci-institucional-i-pblica-Camp-de-Tarragona",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/informe-de-participaci-institucional-i-pblica-camp-de-tarragona.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/informe-de-participaci-institucional-i-pblica-camp-de-tarragona.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18918,
+   "pagines": 38,
+   "extraccio": "text-natiu",
+   "sha256": "0592fd37a332b59cf04276ee55896e92d8202f099f0b3ddb1b5a9e671a3f706b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6bbedb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--326836",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "Estudi-dinundabilitat-El-Lloar",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/estudi-dinundabilitat-el-lloar.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/estudi-dinundabilitat-el-lloar.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24620,
+   "pagines": 61,
+   "extraccio": "mixt",
+   "sha256": "8cc860f4f82c3e95058c0fc4de02b99077d6f7057db83dbe18570185da0b6da1",
+   "format": "pdf",
+   "avisos": "2 de 61 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--326836.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--efe8df",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "Memria-i-normativa-especfica-El-Lloar-",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/memria-i-normativa-especfica-el-lloar-.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/memria-i-normativa-especfica-el-lloar-.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3220,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "ad0fcfabeed573d15e35381ae6ac20ca5a85067e8afedd684438718e967437ad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--efe8df.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1c2011",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "Memria-general-Camp-de-Tarragona",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/memria-general-camp-de-tarragona.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/memria-general-camp-de-tarragona.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24329,
+   "pagines": 54,
+   "extraccio": "text-natiu",
+   "sha256": "ac4fb23cd4ee6a4a398d9dbe27c0fd6366b96f3552a8e7c3c3cf0e9cb6519b10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1c2011.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--495d78",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "Ortofoto-O3",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ortofoto-o3.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ortofoto-o3.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 126,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6bc7e3d66e2bde777bdef4fe9b908f9c2aaf7a49f5f4b6c31d5edbaf1ee51769",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--495d78.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a13c2e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "sol_no_urbanitzable-O1",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/sol_no_urbanitzable-o1.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/sol_no_urbanitzable-o1.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11810,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "87ec0b3c45331a5e690906287bc8b32f742917d02a009d68a95c03853c8502a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a13c2e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9d6030",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "SU-O2",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/su-o2.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/su-o2.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1706,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2b2cb1251815180c1dfa84c6e24f53b787b288eaa48f47032789074e6fed0286",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9d6030.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3c11fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "1.- Ordenança fiscal núm. 1 reguladora de l'Impost de Béns Immobles",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_ibi.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_ibi.pdf",
+   "dins_de": "https://lloar.altanet.org/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5654,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "4166e939c9bb99fb0ba7b208c7df11acb647d60d251eb86e61f49258810eec9f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3c11fb.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "1.- Ordenança fiscal núm. 1 reguladora de l'Impost de Béns Immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11be93",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "2.- Ordenança fiscal núm. 3 reguladora de l'Impost de vehícles de tracció mecànica",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_ivtm.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_ivtm.pdf",
+   "dins_de": "https://lloar.altanet.org/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3471,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "0071ea4069c09d75d702347f5e97694eae65a3b88d9d929e14fa07f951610773",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11be93.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "2.- Ordenança fiscal núm. 3 reguladora de l'Impost de vehícles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a148a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "3.- Ordenança fiscal núm. 4 reguladora de l'Impost de construccions, instal.lacions i obres",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_icio_0.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_icio_0.pdf",
+   "dins_de": "https://lloar.altanet.org/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4134,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "74a595d96f1f120d653e96d1c663b2c0f8e863e25da6a893848b815d4051dc0f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a148a7.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "3.- Ordenança fiscal núm. 4 reguladora de l'Impost de construccions, instal.lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a88e65",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "4.- Ordenança fiscal núm. 5 reguladora de l'impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_iivtnupdf.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_iivtnupdf.pdf",
+   "dins_de": "https://lloar.altanet.org/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4115,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "860ac2d5de81c6466787a0d10a6df334a6284b01271db9840f0f3390eeb870fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a88e65.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "detall": "4.- Ordenança fiscal núm. 5 reguladora de l'impost sobre l'increment del valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d363f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "5.- Ordenança fiscal núm. 6 reguladora dels residus municipals",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_6_residus.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_6_residus.pdf",
+   "dins_de": "https://lloar.altanet.org/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 897,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1a2658ab59c8b6ef7e8342fa8b5281ab977d08ad480b2cfcf3e56645d7a370f6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d363f3.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "detall": "5.- Ordenança fiscal núm. 6 reguladora dels residus municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f25818",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "6.- Ordenança fiscal núm. 7 reguladora del servei de clavegueram",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_7_clavegueram.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_7_clavegueram.pdf",
+   "dins_de": "https://lloar.altanet.org/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1434,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4ab6190d87769703a2dc333f6ada7c7e5fd23358da86b02c57f3a3a7114315ea",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f25818.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
+    "detall": "6.- Ordenança fiscal núm. 7 reguladora del servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e5b49",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "7.- Ordenança fiscal núm. 9 reguladora del subministrament d'aigua potable",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_9_aigua.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_9_aigua.pdf",
+   "dins_de": "https://lloar.altanet.org/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1293,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "178eb285ae0f1e1d497a916a236c29b531eed86222ad494277b5ae1d207e61a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e5b49.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ]
+    },
+    "detall": "7.- Ordenança fiscal núm. 9 reguladora del subministrament d'aigua potable"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1423b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "8.- Modificació Ordenança fiscal núm. 5 IIVTNU",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_mod_iivtnupdf.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_mod_iivtnupdf.pdf",
+   "dins_de": "https://lloar.altanet.org/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6400,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "0c923737a1916ddda43890f6ef65d6cebeedbd32891f62f6294abe0fa80c4319",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1423b.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "8.- Modificació Ordenança fiscal núm. 5 IIVTNU"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--043350",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "Ordenança de Civisme i us dels espais públics",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_civisme.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/ord_civisme.pdf",
+   "dins_de": "https://lloar.altanet.org/reglaments-i-ordenances-no-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9681,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "37c1db3cd4a3393f488c3766a173286e81647573e4f9f01b7ad90d83d9149b7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--043350.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenança de Civisme i us dels espais públics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d874c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43072",
+   "titol": "Reglament del Cementiri Municipal",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/reg_cementiri.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/reg_cementiri.pdf",
+   "dins_de": "https://lloar.altanet.org/reglaments-i-ordenances-no-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4505,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "4abaa9bccc2e47c3a50821c6a04017c2c1b4fa8a66d4be461c977752d38f657f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d874c6.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "detall": "Reglament del Cementiri Municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f58503",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43072",
+   "titol": "Normativa-urbanstica-Camp-de-Tarragona-",
+   "url": "https://lloar.altanet.org/sites/lloar/files/recursos/normativa-urbanstica-camp-de-tarragona-.pdf",
+   "data": null,
+   "pdf": "https://lloar.altanet.org/sites/lloar/files/recursos/normativa-urbanstica-camp-de-tarragona-.pdf",
+   "dins_de": "https://lloar.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 41211,
+   "pagines": 102,
+   "extraccio": "text-natiu",
+   "sha256": "913e0a441de1e95cba9e317d5975c9816c10997d0da61d28884916e2267b21c7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f58503.md"
+  }
+ ],
+ "pendents": 0
+}
