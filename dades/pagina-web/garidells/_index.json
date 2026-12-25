@@ -1,0 +1,127 @@
+{
+ "municipi": {
+  "ine": "43066",
+  "nom": "Garidells",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "https://www.elsgaridells.cat",
+  "slug_portal": "garidells"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.elsgaridells.cat/subvencions-que-concedeix-lajuntament-als-veins-dels-garidells"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.elsgaridells.cat/atorgament-subvencio-puosc-anualitat-2020-2024"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 4,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 108115,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 135
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3b2a86",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43066",
+   "titol": "Bases subvencions de l'ajuntament dels Garidells.",
+   "url": "https://www.elsgaridells.cat/sites/garidells/files/recursos/bases_ajudes_individuals_modificades.pdf",
+   "data": null,
+   "pdf": "https://www.elsgaridells.cat/sites/garidells/files/recursos/bases_ajudes_individuals_modificades.pdf",
+   "dins_de": "https://www.elsgaridells.cat/subvencions-que-concedeix-lajuntament-als-veins-dels-garidells",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1118,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d7c351db76c099d7298db79f3576073723dbc78de72af7e00555a9b714c693a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3b2a86.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4cef76",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43066",
+   "titol": "Bases energies renovables.",
+   "url": "https://www.elsgaridells.cat/sites/garidells/files/recursos/bases_renovables_modificades.pdf",
+   "data": null,
+   "pdf": "https://www.elsgaridells.cat/sites/garidells/files/recursos/bases_renovables_modificades.pdf",
+   "dins_de": "https://www.elsgaridells.cat/subvencions-que-concedeix-lajuntament-als-veins-dels-garidells",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1094,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2ece9f604ebe6c2fed4e4524d9214b922df595375677400ee6c2244f82a870dd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4cef76.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b84e42",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43066",
+   "titol": "Bases particulares arranjament de façanes.",
+   "url": "https://www.elsgaridells.cat/sites/garidells/files/recursos/bases_facanes_modificades.pdf",
+   "data": null,
+   "pdf": "https://www.elsgaridells.cat/sites/garidells/files/recursos/bases_facanes_modificades.pdf",
+   "dins_de": "https://www.elsgaridells.cat/subvencions-que-concedeix-lajuntament-als-veins-dels-garidells",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1139,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "719f78c614e9b376ee6aa040e240ed089517485906ab4e5881dbb6bf21c23b0e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b84e42.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--46fe6b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43066",
+   "titol": "Concessió subvenció puosc 2020-2024",
+   "url": "https://www.elsgaridells.cat/sites/garidells/files/recursos/res_concessio_sub_puosc_20-24.pdf",
+   "data": "2020",
+   "pdf": "https://www.elsgaridells.cat/sites/garidells/files/recursos/res_concessio_sub_puosc_20-24.pdf",
+   "dins_de": "https://www.elsgaridells.cat/atorgament-subvencio-puosc-anualitat-2020-2024",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 104764,
+   "pagines": 124,
+   "extraccio": "text-natiu",
+   "sha256": "4abd9310602780b3e7102b493de12b8a7586bf828be7d084e0fa047b936b98d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--46fe6b.md"
+  }
+ ],
+ "pendents": 0
+}
