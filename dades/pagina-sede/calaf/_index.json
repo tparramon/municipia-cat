@@ -788,21 +788,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 343,
+  "total": 349,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 343,
-  "documents_text": 268,
-  "sense_text": 3,
+  "documents": 349,
+  "documents_text": 273,
+  "sense_text": 4,
   "errors": 51,
-  "paraules": 6563172,
+  "paraules": 6595983,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 12735
+  "pagines_pdf": 12825
  },
  "documents": [
   {
@@ -903,6 +903,26 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bccac1.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--daf2ce",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08031",
+   "titol": "ORGANIGRAMA AJ. CALAF 2023-2027",
+   "url": "https://calaf.eadministracio.cat/preview-document/0e597715-4d62-4472-9f67-31f903587097",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/c82af194-349c-48fd-aed3-927e0e0f76c9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 76,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "407b2085c708e3f1dee23dc7b287e2b70f132dd2a38de9d8dc2b2afb7e57aaf2",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--daf2ce.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2cb01f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -920,25 +940,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2cb01f.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b0e09",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08031",
-   "titol": "Laura Sòria_cv_regidora (2023-27)",
-   "url": "https://calaf.eadministracio.cat/preview-document/6bd6b75d-9ce3-45e3-8d21-0dc3aecb2b5e",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/98ae815e-2009-4e02-93a6-2a7df1fb9567/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 157,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f89387bd47cc99bffc929a2e50f409e31588b9f1c4675cbeccdc14ab1c13900f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b0e09.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--335027",
@@ -960,24 +961,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--335027.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--daf2ce",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b0e09",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08031",
-   "titol": "ORGANIGRAMA AJ. CALAF 2023-2027",
-   "url": "https://calaf.eadministracio.cat/preview-document/0e597715-4d62-4472-9f67-31f903587097",
+   "titol": "Laura Sòria_cv_regidora (2023-27)",
+   "url": "https://calaf.eadministracio.cat/preview-document/6bd6b75d-9ce3-45e3-8d21-0dc3aecb2b5e",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/c82af194-349c-48fd-aed3-927e0e0f76c9/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/98ae815e-2009-4e02-93a6-2a7df1fb9567/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 76,
+   "paraules": 157,
    "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "407b2085c708e3f1dee23dc7b287e2b70f132dd2a38de9d8dc2b2afb7e57aaf2",
+   "extraccio": "text-natiu",
+   "sha256": "f89387bd47cc99bffc929a2e50f409e31588b9f1c4675cbeccdc14ab1c13900f",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--daf2ce.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b0e09.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7d92a4",
@@ -1469,6 +1469,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9e4d7b.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5a4a6b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08031",
+   "titol": "Proposta portada Cemetiri Calaf 21",
+   "url": "https://calaf.eadministracio.cat/preview-document/60aff9b7-2780-4efe-b48f-1f13aea5adcf",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/81c741b5-bd68-4623-860c-08a31d53e7cd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3651,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "122716fd9620b157d0908571f4e42f19e25cb1025136aeaa000a5097e6233f36",
+   "format": "pdf",
+   "avisos": "11 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5a4a6b.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7a555a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1487,25 +1507,6 @@
    "avisos": "12 de 193 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7a555a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--902bda",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08031",
-   "titol": "2. Edicte aprovació Projecte bàsic i d&#039;execució. Casetes dels mestres, c/ del Doctor Llorens, núm. 26-28",
-   "url": "https://calaf.eadministracio.cat/preview-document/2f297188-7120-45a2-8a46-d9bd2960475f",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/81c741b5-bd68-4623-860c-08a31d53e7cd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 160,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6da4f5af90b1f4a92cf8c11a0914dcb27c2549a73bb79cccc15bdaf7fab0cfdc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--902bda.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4dada9",
@@ -1528,103 +1529,23 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fb7695)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5a4a6b",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--902bda",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "08031",
-   "titol": "Proposta portada Cemetiri Calaf 21",
-   "url": "https://calaf.eadministracio.cat/preview-document/60aff9b7-2780-4efe-b48f-1f13aea5adcf",
+   "titol": "2. Edicte aprovació Projecte bàsic i d&#039;execució. Casetes dels mestres, c/ del Doctor Llorens, núm. 26-28",
+   "url": "https://calaf.eadministracio.cat/preview-document/2f297188-7120-45a2-8a46-d9bd2960475f",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/81c741b5-bd68-4623-860c-08a31d53e7cd/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3651,
-   "pagines": 16,
-   "extraccio": "mixt",
-   "sha256": "122716fd9620b157d0908571f4e42f19e25cb1025136aeaa000a5097e6233f36",
-   "format": "pdf",
-   "avisos": "11 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5a4a6b.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb3f63",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08031",
-   "titol": "Edicte aprovació projecte residència",
-   "url": "https://calaf.eadministracio.cat/preview-document/8bab655b-ba2f-4439-9162-a6eee063bd48",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/81c741b5-bd68-4623-860c-08a31d53e7cd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 151,
+   "paraules": 160,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "71c14213b989866a3a22e4535d286835efa36d3b9c16a9a57ef7823ca909dde7",
+   "sha256": "6da4f5af90b1f4a92cf8c11a0914dcb27c2549a73bb79cccc15bdaf7fab0cfdc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb3f63.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5df9ba",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08031",
-   "titol": "PROJECTE EXECUTIU I PLA DE SEGURETAT I SALUT RESIDÈNCIA DE CALAF",
-   "url": "https://calaf.eadministracio.cat/preview-document/987083b7-dd3b-406e-ac37-3a5a87c92c12",
-   "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--496fa2",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 714445,
-   "pagines": 1443,
-   "extraccio": "text-natiu",
-   "sha256": "275a95478d66c4d7df0e0fc42468cb3218a832c0f65fb036f817d106de6af245",
-   "format": "pdf",
-   "avisos": "Document gran (1443 pàgines, plànols o imatges): 123 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--496fa2)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f80511",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08031",
-   "titol": "Memoria justificativa alteració termes municipals anonimitzada",
-   "url": "https://calaf.eadministracio.cat/preview-document/b4962e2e-cec4-474e-ae2f-cad763fb4ecf",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/81c741b5-bd68-4623-860c-08a31d53e7cd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1160,
-   "pagines": 10,
-   "extraccio": "mixt",
-   "sha256": "bd8a84b43fdb3e688b6cb8ecc88521a7d77e32d90f270e3938a2a422155a356c",
-   "format": "pdf",
-   "avisos": "7 de 10 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f80511.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--912d8d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08031",
-   "titol": "2022-07-20_Escritura_elevación_publico_PRV_SUD-3_Calaf_r",
-   "url": "https://calaf.eadministracio.cat/preview-document/673f4776-7e51-458d-b268-2675ea4c2ff9",
-   "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c7cc4a",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 141936,
-   "pagines": 476,
-   "extraccio": "text-natiu",
-   "sha256": "f92d50e4e2997b69e31f3c461f5d08364ce328f1a283b23e04f530c6af209932",
-   "format": "pdf",
-   "avisos": "Document gran (476 pàgines, plànols o imatges): 6 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c7cc4a)."
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--902bda.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--496fa2",
@@ -1647,6 +1568,65 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--496fa2.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5df9ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08031",
+   "titol": "PROJECTE EXECUTIU I PLA DE SEGURETAT I SALUT RESIDÈNCIA DE CALAF",
+   "url": "https://calaf.eadministracio.cat/preview-document/987083b7-dd3b-406e-ac37-3a5a87c92c12",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--496fa2",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 714445,
+   "pagines": 1443,
+   "extraccio": "text-natiu",
+   "sha256": "275a95478d66c4d7df0e0fc42468cb3218a832c0f65fb036f817d106de6af245",
+   "format": "pdf",
+   "avisos": "Document gran (1443 pàgines, plànols o imatges): 123 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--496fa2)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb3f63",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08031",
+   "titol": "Edicte aprovació projecte residència",
+   "url": "https://calaf.eadministracio.cat/preview-document/8bab655b-ba2f-4439-9162-a6eee063bd48",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/81c741b5-bd68-4623-860c-08a31d53e7cd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 151,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "71c14213b989866a3a22e4535d286835efa36d3b9c16a9a57ef7823ca909dde7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb3f63.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--912d8d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08031",
+   "titol": "2022-07-20_Escritura_elevación_publico_PRV_SUD-3_Calaf_r",
+   "url": "https://calaf.eadministracio.cat/preview-document/673f4776-7e51-458d-b268-2675ea4c2ff9",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c7cc4a",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 141936,
+   "pagines": 476,
+   "extraccio": "text-natiu",
+   "sha256": "f92d50e4e2997b69e31f3c461f5d08364ce328f1a283b23e04f530c6af209932",
+   "format": "pdf",
+   "avisos": "Document gran (476 pàgines, plànols o imatges): 6 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c7cc4a)."
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1ad8fa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1665,6 +1645,25 @@
    "avisos": "Document gran (264 pàgines, plànols o imatges): 30 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1ad8fa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fc4458",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08031",
+   "titol": "EDICTE informació pública",
+   "url": "https://calaf.eadministracio.cat/preview-document/b7d59637-71e4-4530-a3cb-5c7da43f28b5",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/81c741b5-bd68-4623-860c-08a31d53e7cd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 147,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2c92924b89abf999ea78af720a08816a68479c0d1a9fb9bb1eb1ee0371ef2a0d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fc4458.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--441343",
@@ -1686,23 +1685,43 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--441343.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fc4458",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f80511",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "08031",
-   "titol": "EDICTE informació pública",
-   "url": "https://calaf.eadministracio.cat/preview-document/b7d59637-71e4-4530-a3cb-5c7da43f28b5",
+   "titol": "Memoria justificativa alteració termes municipals anonimitzada",
+   "url": "https://calaf.eadministracio.cat/preview-document/b4962e2e-cec4-474e-ae2f-cad763fb4ecf",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/81c741b5-bd68-4623-860c-08a31d53e7cd/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 147,
-   "pagines": 1,
+   "paraules": 1160,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "bd8a84b43fdb3e688b6cb8ecc88521a7d77e32d90f270e3938a2a422155a356c",
+   "format": "pdf",
+   "avisos": "7 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f80511.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--94a8ce",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "08031",
+   "titol": "Carta de serveis de joventut",
+   "url": "https://calaf.eadministracio.cat/preview-document/c636bbb5-4dab-4daf-a380-a77a92644b3a",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/658d7185-809d-4f78-888b-1f94b9328a9c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1866,
+   "pagines": 11,
    "extraccio": "text-natiu",
-   "sha256": "2c92924b89abf999ea78af720a08816a68479c0d1a9fb9bb1eb1ee0371ef2a0d",
+   "sha256": "02e787ba3c2735f67fb866ecd23727694bc715c59c26ed4f707dc74e9d242101",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fc4458.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--94a8ce.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--848cb1",
@@ -1743,25 +1762,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--399a00.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--94a8ce",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "08031",
-   "titol": "Carta de serveis de joventut",
-   "url": "https://calaf.eadministracio.cat/preview-document/c636bbb5-4dab-4daf-a380-a77a92644b3a",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/658d7185-809d-4f78-888b-1f94b9328a9c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1866,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "02e787ba3c2735f67fb866ecd23727694bc715c59c26ed4f707dc74e9d242101",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--94a8ce.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--626d59",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1800,25 +1800,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--daeadb.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e0eac5",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08031",
-   "titol": "Acta comitè antifrau 30_01_25",
-   "url": "https://calaf.eadministracio.cat/preview-document/ad32211b-8f66-4705-9d3f-34f69c5bf905",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/d62057a1-adf1-44da-b4f7-44347a95bd73/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 939,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "8b5a8d428a36d66ae0078ff8f59c6247cb658760484bbed2f4dee5aa73a3f243",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e0eac5.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7e809f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1837,6 +1818,25 @@
    "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7e809f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e0eac5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08031",
+   "titol": "Acta comitè antifrau 30_01_25",
+   "url": "https://calaf.eadministracio.cat/preview-document/ad32211b-8f66-4705-9d3f-34f69c5bf905",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/d62057a1-adf1-44da-b4f7-44347a95bd73/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 939,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8b5a8d428a36d66ae0078ff8f59c6247cb658760484bbed2f4dee5aa73a3f243",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e0eac5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--908d91",
@@ -1916,25 +1916,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--e7aa77.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--842c05",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "08031",
-   "titol": "AVANÇ DE POUM AvCALAF_Memoria_s-D",
-   "url": "https://calaf.eadministracio.cat/preview-document/a366b670-727f-48e5-a7ce-6ba9ee6f1210",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/a4b69c86-46e9-42d2-ad8c-564e2238b3f4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 65835,
-   "pagines": 156,
-   "extraccio": "text-natiu",
-   "sha256": "31bb15a51a40da61d930461e3883a227e637361f0675262b8f92422897744c3b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--842c05.md"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--1c944c",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -1952,6 +1933,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--1c944c.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--842c05",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "08031",
+   "titol": "AVANÇ DE POUM AvCALAF_Memoria_s-D",
+   "url": "https://calaf.eadministracio.cat/preview-document/a366b670-727f-48e5-a7ce-6ba9ee6f1210",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/a4b69c86-46e9-42d2-ad8c-564e2238b3f4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 65835,
+   "pagines": 156,
+   "extraccio": "text-natiu",
+   "sha256": "31bb15a51a40da61d930461e3883a227e637361f0675262b8f92422897744c3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--842c05.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--447c12",
@@ -2345,6 +2345,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a9e287.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d3e91",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08031",
+   "titol": "Catàleg retributiu 2026",
+   "url": "https://calaf.eadministracio.cat/preview-document/ff32475f-f07b-44bf-8634-57666fc41caf",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/8017a313-3460-4d3b-a8a9-26b41d3d9612/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1368,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "738fb2fbee33706386cdcbe25ec2ea8d2a49ff9496f07e496419718d7ccab35d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d3e91.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--03a553",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -2385,23 +2404,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c2a743.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d3e91",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3dc270",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08031",
-   "titol": "Catàleg retributiu 2026",
-   "url": "https://calaf.eadministracio.cat/preview-document/ff32475f-f07b-44bf-8634-57666fc41caf",
+   "titol": "Catàleg retributiu 2023",
+   "url": "https://calaf.eadministracio.cat/preview-document/eb9ad8da-0e17-4da4-bd55-338ecfab4a53",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/8017a313-3460-4d3b-a8a9-26b41d3d9612/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1368,
-   "pagines": 5,
+   "paraules": 1341,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "738fb2fbee33706386cdcbe25ec2ea8d2a49ff9496f07e496419718d7ccab35d",
+   "sha256": "a2287279f0a48645e09e61ec26a425bee0a1a4cf6dc0fd9c6a784a82f35a9a8a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d3e91.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3dc270.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--723e2e",
@@ -2443,23 +2462,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--911fe1.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3dc270",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--13f820",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08031",
-   "titol": "Catàleg retributiu 2023",
-   "url": "https://calaf.eadministracio.cat/preview-document/eb9ad8da-0e17-4da4-bd55-338ecfab4a53",
+   "titol": "Informació del terme municipal",
+   "url": "https://calaf.eadministracio.cat/preview-document/dd113bbc-1e50-4b0c-9a30-677f4b4d047f",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/8017a313-3460-4d3b-a8a9-26b41d3d9612/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/dd982f60-e207-47ef-9872-0600f05f7e1f/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1341,
-   "pagines": 3,
+   "paraules": 118,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "a2287279f0a48645e09e61ec26a425bee0a1a4cf6dc0fd9c6a784a82f35a9a8a",
+   "sha256": "c82457afda2b3c87c43e5df23e5e7f2b2f5ec91887047013b4c150653d73f704",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3dc270.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--13f820.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--961423",
@@ -2626,23 +2645,147 @@
    }
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--13f820",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cef46e",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08031",
-   "titol": "Informació del terme municipal",
-   "url": "https://calaf.eadministracio.cat/preview-document/dd113bbc-1e50-4b0c-9a30-677f4b4d047f",
+   "titol": "Ordenances Fiscals 2024 (DEFINITIVES)",
+   "url": "https://calaf.eadministracio.cat/preview-document/cc7892fd-e32e-4b8a-8685-d4097414e3d0",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/dd982f60-e207-47ef-9872-0600f05f7e1f/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/c08230ae-3b27-47f5-bce9-8d4587884f3b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 118,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c82457afda2b3c87c43e5df23e5e7f2b2f5ec91887047013b4c150653d73f704",
+   "paraules": 95437,
+   "pagines": 199,
+   "extraccio": "mixt",
+   "sha256": "4b909a347cc86e6c474e85cd7138769a3e9581c15b0b2976b6a46c944a762475",
    "format": "pdf",
+   "avisos": "1 de 199 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--13f820.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cef46e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "29"
+     ],
+     "TX-RESIDUS": [
+      "21",
+      "25"
+     ],
+     "TX-CLAVEGUERAM": [
+      "36"
+     ],
+     "TX-AIGUA": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ],
+     "TX-URBANISME": [
+      "18"
+     ],
+     "TX-ACTIVITATS": [
+      "19"
+     ],
+     "TX-GUALS": [
+      "11"
+     ],
+     "TX-TAULES": [
+      "12",
+      "28"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-RASES": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPORTS": [
+      "16",
+      "24"
+     ],
+     "TX-ENSENYAMENT": [
+      "22"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "30",
+      "31",
+      "37"
+     ],
+     "PP-EQUIPAMENTS": [
+      "39"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "Ordenances Fiscals 2024 (DEFINITIVES)"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1a4b2",
@@ -2930,24 +3073,24 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cef46e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--32de08",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08031",
-   "titol": "Ordenances Fiscals 2024 (DEFINITIVES)",
-   "url": "https://calaf.eadministracio.cat/preview-document/cc7892fd-e32e-4b8a-8685-d4097414e3d0",
+   "titol": "2021_Ordenances Fiscals",
+   "url": "https://calaf.eadministracio.cat/preview-document/5ee936cf-a02d-42fb-9828-8beaba855030",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/c08230ae-3b27-47f5-bce9-8d4587884f3b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 95437,
-   "pagines": 199,
+   "paraules": 92806,
+   "pagines": 197,
    "extraccio": "mixt",
-   "sha256": "4b909a347cc86e6c474e85cd7138769a3e9581c15b0b2976b6a46c944a762475",
+   "sha256": "782326531cdb4af74edccf016b6ec1464821b1de4567ab0c23d489cd9a16cf68",
    "format": "pdf",
-   "avisos": "1 de 199 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "1 de 197 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cef46e.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--32de08.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -3068,8 +3211,8 @@
       "39"
      ]
     },
-    "exercici": 2024,
-    "detall": "Ordenances Fiscals 2024 (DEFINITIVES)"
+    "exercici": 2021,
+    "detall": "2021_Ordenances Fiscals"
    }
   },
   {
@@ -3359,24 +3502,23 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--32de08",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58c88c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08031",
-   "titol": "2021_Ordenances Fiscals",
-   "url": "https://calaf.eadministracio.cat/preview-document/5ee936cf-a02d-42fb-9828-8beaba855030",
+   "titol": "2018_Ordenances Fiscals",
+   "url": "https://calaf.eadministracio.cat/preview-document/3aef811e-c1ec-4ae3-b840-98952ba73009",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/c08230ae-3b27-47f5-bce9-8d4587884f3b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 92806,
-   "pagines": 197,
-   "extraccio": "mixt",
-   "sha256": "782326531cdb4af74edccf016b6ec1464821b1de4567ab0c23d489cd9a16cf68",
+   "paraules": 90595,
+   "pagines": 196,
+   "extraccio": "text-natiu",
+   "sha256": "37e9fb8256f95c9ef03b8a2434d04b3235a9660cfd22eee3673496e9e59dece8",
    "format": "pdf",
-   "avisos": "1 de 197 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--32de08.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58c88c.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -3497,8 +3639,8 @@
       "39"
      ]
     },
-    "exercici": 2021,
-    "detall": "2021_Ordenances Fiscals"
+    "exercici": 2018,
+    "detall": "2018_Ordenances Fiscals"
    }
   },
   {
@@ -3783,23 +3925,23 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58c88c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faf6f5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08031",
-   "titol": "2018_Ordenances Fiscals",
-   "url": "https://calaf.eadministracio.cat/preview-document/3aef811e-c1ec-4ae3-b840-98952ba73009",
+   "titol": "2015_Ordenances Fiscals",
+   "url": "https://calaf.eadministracio.cat/preview-document/dda9b54f-71ba-4bd7-831a-62f2c095a6b6",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/c08230ae-3b27-47f5-bce9-8d4587884f3b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 90595,
-   "pagines": 196,
+   "paraules": 87643,
+   "pagines": 176,
    "extraccio": "text-natiu",
-   "sha256": "37e9fb8256f95c9ef03b8a2434d04b3235a9660cfd22eee3673496e9e59dece8",
+   "sha256": "7ad3f57e6cc69775f100736eab507f6d26a8c5666086a68e6c2add3d51a0a70e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58c88c.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faf6f5.md",
    "classificacio": {
     "codis": [
      "IBI",
@@ -3827,9 +3969,7 @@
      "TX-ESPORTS",
      "TX-ENSENYAMENT",
      "TX-AUTOTAXI",
-     "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS",
-     "PP-EQUIPAMENTS"
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -3913,15 +4053,11 @@
      ],
      "TX-SERVEIS-SOCIALS": [
       "30",
-      "31",
-      "37"
-     ],
-     "PP-EQUIPAMENTS": [
-      "39"
+      "31"
      ]
     },
-    "exercici": 2018,
-    "detall": "2018_Ordenances Fiscals"
+    "exercici": 2015,
+    "detall": "2015_Ordenances Fiscals"
    }
   },
   {
@@ -4198,44 +4334,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faf6f5",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29cecf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08031",
-   "titol": "2015_Ordenances Fiscals",
-   "url": "https://calaf.eadministracio.cat/preview-document/dda9b54f-71ba-4bd7-831a-62f2c095a6b6",
+   "titol": "2011_Ordenances Fiscals",
+   "url": "https://calaf.eadministracio.cat/preview-document/eb385b1b-7691-4727-8f3c-46079edd8172",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/c08230ae-3b27-47f5-bce9-8d4587884f3b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 87643,
-   "pagines": 176,
+   "paraules": 30071,
+   "pagines": 84,
    "extraccio": "text-natiu",
-   "sha256": "7ad3f57e6cc69775f100736eab507f6d26a8c5666086a68e6c2add3d51a0a70e",
+   "sha256": "af7c7ba4ee045eca9f07a9d0af0db93bcc16ea81683374373470a256469cd9e5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faf6f5.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29cecf.md",
    "classificacio": {
     "codis": [
      "IBI",
-     "IAE",
      "IVTM",
      "ICIO",
      "IIVTNU",
-     "CE",
      "OGGIR",
      "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
      "TX-AIGUA",
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
      "TX-TAULES",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
      "TX-RASES",
      "TX-GRUA",
      "TX-ESCOLA-BRESSOL",
@@ -4252,9 +4380,6 @@
      "IBI": [
       "1"
      ],
-     "IAE": [
-      "2"
-     ],
      "IVTM": [
       "3"
      ],
@@ -4264,15 +4389,9 @@
      "IIVTNU": [
       "4"
      ],
-     "CE": [
-      "29"
-     ],
      "TX-RESIDUS": [
       "21",
       "25"
-     ],
-     "TX-CLAVEGUERAM": [
-      "36"
      ],
      "TX-AIGUA": [
       "15"
@@ -4286,24 +4405,9 @@
      "TX-URBANISME": [
       "18"
      ],
-     "TX-ACTIVITATS": [
-      "19"
-     ],
-     "TX-GUALS": [
-      "11"
-     ],
      "TX-TAULES": [
       "12",
       "28"
-     ],
-     "TX-OVP-MATERIALS": [
-      "10"
-     ],
-     "TX-PARADES": [
-      "13"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "6"
      ],
      "TX-RASES": [
       "9"
@@ -4325,13 +4429,89 @@
       "7"
      ],
      "TX-SERVEIS-SOCIALS": [
-      "30",
       "31"
      ]
     },
-    "exercici": 2015,
-    "detall": "2015_Ordenances Fiscals"
+    "exercici": 2011,
+    "detall": "2011_Ordenances Fiscals"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91d01a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Pla Estratègic 2019 - 2029",
+   "url": "https://calaf.eadministracio.cat/preview-document/ae711148-94e7-4f1a-8933-bf4131beb86f",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc3ad4",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 15131,
+   "pagines": 73,
+   "extraccio": "text-natiu",
+   "sha256": "f2ca2417ad79a40bf4ae78b2b4eb055533a0ed1e29b441235184ce7d9e726b8e",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc3ad4)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--919f72",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Pla Local Joventut Calaf 21-24 (novembre2020)",
+   "url": "https://calaf.eadministracio.cat/preview-document/eb145aed-139f-4a5f-bb9d-c480d75d74b7",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6da972",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 34770,
+   "pagines": 135,
+   "extraccio": "mixt",
+   "sha256": "0c74270f0729580f61bd9804b6a603992b0676168edc0c715f730238118b82b4",
+   "format": "pdf",
+   "avisos": "3 de 135 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6da972)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--135e32",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Pla de control i gestió ètics de les colònies felines de Calaf 2024",
+   "url": "https://calaf.eadministracio.cat/preview-document/3c6cf7c2-c880-4e50-8f49-dd4823d34a34",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/641949a9-073a-45c2-b1ea-84ae64218013/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3319,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "aa280705d597412f8a9def4f7346fba563c822a02e310bdb43b43431a2b4e6bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--135e32.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b76d44",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "PLP_Calaf",
+   "url": "https://calaf.eadministracio.cat/preview-document/c448d4ff-65f7-4842-871f-09aad493f403",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/641949a9-073a-45c2-b1ea-84ae64218013/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 34261,
+   "pagines": 110,
+   "extraccio": "text-natiu",
+   "sha256": "5087c1002e66cedb4dd564d8690700385c28f85d6b59b3488813d2b4759c7be5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b76d44.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--408520",
@@ -4471,167 +4651,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91d01a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Pla Estratègic 2019 - 2029",
-   "url": "https://calaf.eadministracio.cat/preview-document/ae711148-94e7-4f1a-8933-bf4131beb86f",
-   "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc3ad4",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 15131,
-   "pagines": 73,
-   "extraccio": "text-natiu",
-   "sha256": "f2ca2417ad79a40bf4ae78b2b4eb055533a0ed1e29b441235184ce7d9e726b8e",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc3ad4)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--919f72",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Pla Local Joventut Calaf 21-24 (novembre2020)",
-   "url": "https://calaf.eadministracio.cat/preview-document/eb145aed-139f-4a5f-bb9d-c480d75d74b7",
-   "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6da972",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 34770,
-   "pagines": 135,
-   "extraccio": "mixt",
-   "sha256": "0c74270f0729580f61bd9804b6a603992b0676168edc0c715f730238118b82b4",
-   "format": "pdf",
-   "avisos": "3 de 135 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6da972)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--135e32",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Pla de control i gestió ètics de les colònies felines de Calaf 2024",
-   "url": "https://calaf.eadministracio.cat/preview-document/3c6cf7c2-c880-4e50-8f49-dd4823d34a34",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/641949a9-073a-45c2-b1ea-84ae64218013/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3319,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "aa280705d597412f8a9def4f7346fba563c822a02e310bdb43b43431a2b4e6bd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--135e32.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29cecf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08031",
-   "titol": "2011_Ordenances Fiscals",
-   "url": "https://calaf.eadministracio.cat/preview-document/eb385b1b-7691-4727-8f3c-46079edd8172",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/c08230ae-3b27-47f5-bce9-8d4587884f3b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 30071,
-   "pagines": 84,
-   "extraccio": "text-natiu",
-   "sha256": "af7c7ba4ee045eca9f07a9d0af0db93bcc16ea81683374373470a256469cd9e5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29cecf.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-TAULES",
-     "TX-RASES",
-     "TX-GRUA",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-ENSENYAMENT",
-     "TX-AUTOTAXI",
-     "TX-SERVEIS-SOCIALS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "21",
-      "25"
-     ],
-     "TX-AIGUA": [
-      "15"
-     ],
-     "TX-CEMENTIRI": [
-      "14"
-     ],
-     "TX-DOCUMENTS": [
-      "17"
-     ],
-     "TX-URBANISME": [
-      "18"
-     ],
-     "TX-TAULES": [
-      "12",
-      "28"
-     ],
-     "TX-RASES": [
-      "9"
-     ],
-     "TX-GRUA": [
-      "20"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "23"
-     ],
-     "TX-ESPORTS": [
-      "16",
-      "24"
-     ],
-     "TX-ENSENYAMENT": [
-      "22"
-     ],
-     "TX-AUTOTAXI": [
-      "7"
-     ],
-     "TX-SERVEIS-SOCIALS": [
-      "31"
-     ]
-    },
-    "exercici": 2011,
-    "detall": "2011_Ordenances Fiscals"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--87c2b2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -4650,63 +4669,6 @@
    "avisos": "5 de 125 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--87c2b2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cd0055",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Pla de Mesures Antifrau de l&#039;Ajuntament de Calaf",
-   "url": "https://calaf.eadministracio.cat/preview-document/c7bb4492-85e7-4573-9be0-aef9583c6d5d",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/641949a9-073a-45c2-b1ea-84ae64218013/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 13393,
-   "pagines": 34,
-   "extraccio": "text-natiu",
-   "sha256": "a5d03ea8834eac475101f952d496f2a0f207182ba3f4fd84b94eb6e681421a79",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cd0055.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b76d44",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "PLP_Calaf",
-   "url": "https://calaf.eadministracio.cat/preview-document/c448d4ff-65f7-4842-871f-09aad493f403",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/641949a9-073a-45c2-b1ea-84ae64218013/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 34261,
-   "pagines": 110,
-   "extraccio": "text-natiu",
-   "sha256": "5087c1002e66cedb4dd564d8690700385c28f85d6b59b3488813d2b4759c7be5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b76d44.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3823d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Pla_Igualtat_Calaf_23-26_DIAGNOSI",
-   "url": "https://calaf.eadministracio.cat/preview-document/afddec0e-9096-4f1c-ae0e-15981a8cdb09",
-   "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7f049d",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 20975,
-   "pagines": 64,
-   "extraccio": "text-natiu",
-   "sha256": "24b6fb32015c54146ece463286a8380f8852cdd7ef62c2206d54efca4806c34f",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7f049d)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7698a7",
@@ -4729,24 +4691,42 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7698a7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b54f3c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3823d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08031",
-   "titol": "Protocol violencies sexuals en espais d&#039;oci Calaf (desembre 2020)",
-   "url": "https://calaf.eadministracio.cat/preview-document/1216cd7e-ab80-4633-a24f-128815cab25e",
+   "titol": "Pla_Igualtat_Calaf_23-26_DIAGNOSI",
+   "url": "https://calaf.eadministracio.cat/preview-document/afddec0e-9096-4f1c-ae0e-15981a8cdb09",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7f049d",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 20975,
+   "pagines": 64,
+   "extraccio": "text-natiu",
+   "sha256": "24b6fb32015c54146ece463286a8380f8852cdd7ef62c2206d54efca4806c34f",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7f049d)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cd0055",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Pla de Mesures Antifrau de l&#039;Ajuntament de Calaf",
+   "url": "https://calaf.eadministracio.cat/preview-document/c7bb4492-85e7-4573-9be0-aef9583c6d5d",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/641949a9-073a-45c2-b1ea-84ae64218013/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 16249,
-   "pagines": 73,
-   "extraccio": "mixt",
-   "sha256": "1e8bcbafb69c164db0518a4d83798b2540d7aa91ee688b58a5ce92d2b5d12427",
+   "paraules": 13393,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "a5d03ea8834eac475101f952d496f2a0f207182ba3f4fd84b94eb6e681421a79",
    "format": "pdf",
-   "avisos": "7 de 73 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b54f3c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cd0055.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--493671",
@@ -4768,25 +4748,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--493671.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--caf26d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Protocol gestió colònies de gats",
-   "url": "https://calaf.eadministracio.cat/preview-document/b7a4d223-d11c-4841-9beb-900613e644a8",
-   "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c45c63",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1521,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "089ff201e452858074e3dd98168db5aac1dbf09d283d9eecf6de599f37e828be",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c45c63)."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03c816",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -4806,24 +4767,43 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03c816.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaca04",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--caf26d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08031",
-   "titol": "Codi de conducta d&#039;alts càrrecs i de bon govern",
-   "url": "https://calaf.eadministracio.cat/preview-document/5c096e9c-8071-443d-b1a7-6d76c687e023",
+   "titol": "Protocol gestió colònies de gats",
+   "url": "https://calaf.eadministracio.cat/preview-document/b7a4d223-d11c-4841-9beb-900613e644a8",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/1da3ba73-d41b-4698-943f-b9e606627752/",
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c45c63",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3714,
-   "pagines": 12,
-   "extraccio": "ocr",
-   "sha256": "9b8f69e797b2445e7559a02fecc1e1d5616aee87017ef660e98b570abc93cfdf",
+   "paraules": 1521,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "089ff201e452858074e3dd98168db5aac1dbf09d283d9eecf6de599f37e828be",
    "format": "pdf",
-   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c45c63)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b54f3c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Protocol violencies sexuals en espais d&#039;oci Calaf (desembre 2020)",
+   "url": "https://calaf.eadministracio.cat/preview-document/1216cd7e-ab80-4633-a24f-128815cab25e",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/641949a9-073a-45c2-b1ea-84ae64218013/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 16249,
+   "pagines": 73,
+   "extraccio": "mixt",
+   "sha256": "1e8bcbafb69c164db0518a4d83798b2540d7aa91ee688b58a5ce92d2b5d12427",
+   "format": "pdf",
+   "avisos": "7 de 73 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaca04.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b54f3c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8eef7b",
@@ -4865,23 +4845,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--652dcb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--facb61",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaca04",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08031",
-   "titol": "Instrucció de funcionament del sistema intern d’informació Calaf",
-   "url": "https://calaf.eadministracio.cat/preview-document/2204395b-7736-419d-8ae4-fc4e39631033",
+   "titol": "Codi de conducta d&#039;alts càrrecs i de bon govern",
+   "url": "https://calaf.eadministracio.cat/preview-document/5c096e9c-8071-443d-b1a7-6d76c687e023",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/3c2b2be7-f4eb-4fba-aa60-0bba2bb0d102/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/1da3ba73-d41b-4698-943f-b9e606627752/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 5294,
+   "paraules": 3714,
    "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "b45ea1e06ada060f7a3a3d65f3055c3e49b98e9f0001667560bd0f29ee94fb3b",
+   "extraccio": "ocr",
+   "sha256": "9b8f69e797b2445e7559a02fecc1e1d5616aee87017ef660e98b570abc93cfdf",
    "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--facb61.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaca04.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3beb41",
@@ -4922,24 +4903,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b42ec0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0439d6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--facb61",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08031",
-   "titol": "Anunci normativa xarxes socials",
-   "url": "https://calaf.eadministracio.cat/preview-document/7a384ca6-29d4-4474-90bc-8508e962b217",
+   "titol": "Instrucció de funcionament del sistema intern d’informació Calaf",
+   "url": "https://calaf.eadministracio.cat/preview-document/2204395b-7736-419d-8ae4-fc4e39631033",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/8f96caa0-8ac2-4785-ae2c-bb9facc0c3b0/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/3c2b2be7-f4eb-4fba-aa60-0bba2bb0d102/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1327,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "8003d6e84f589a5c76e9389c8a712bfc758c89528d19425dcb6bf698d16bc218",
+   "paraules": 5294,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "b45ea1e06ada060f7a3a3d65f3055c3e49b98e9f0001667560bd0f29ee94fb3b",
    "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0439d6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--facb61.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8bf449",
@@ -4959,6 +4939,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8bf449.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a98f1e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "DECRET 2026-0320 [Resolució PR/2026/356 - GENERAL - Decret sense fiscalització]",
+   "url": "https://calaf.eadministracio.cat/preview-document/92b4a7bc-0bd7-4f2c-a3fb-1483f15440d5",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/8f96caa0-8ac2-4785-ae2c-bb9facc0c3b0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1000,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "056ba4c421ecd0cf532da2bc9d2e75e0ee5d6bcfdd1aa2d54a78a9240eb7988d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a98f1e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f9ee2d",
@@ -5020,59 +5019,43 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--257c56)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a98f1e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0439d6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08031",
-   "titol": "DECRET 2026-0320 [Resolució PR/2026/356 - GENERAL - Decret sense fiscalització]",
-   "url": "https://calaf.eadministracio.cat/preview-document/92b4a7bc-0bd7-4f2c-a3fb-1483f15440d5",
+   "titol": "Anunci normativa xarxes socials",
+   "url": "https://calaf.eadministracio.cat/preview-document/7a384ca6-29d4-4474-90bc-8508e962b217",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/8f96caa0-8ac2-4785-ae2c-bb9facc0c3b0/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1000,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "056ba4c421ecd0cf532da2bc9d2e75e0ee5d6bcfdd1aa2d54a78a9240eb7988d",
+   "paraules": 1327,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "8003d6e84f589a5c76e9389c8a712bfc758c89528d19425dcb6bf698d16bc218",
    "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a98f1e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0439d6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a0b7f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c0bf7",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08031",
-   "titol": "Sentència 2395.2022 a favor de l&#039;Ajuntament de Calaf. Recurs contenciós administratiu interposat per Red Elèctrica Española contra l&#039;Ordenança Fiscal nº8",
-   "url": "https://calaf.eadministracio.cat/preview-document/5822a7a8-5c88-4f39-8921-f13ed016177d",
+   "titol": "Sentencia 246.2022 A favor de l&#039;Ajuntament de Calaf. Contra el recurs contenciós administratiu presentat per J.G.C davant el Decret d&#039;Alcaldía 317.2021",
+   "url": "https://calaf.eadministracio.cat/preview-document/9e2fb9e5-43f0-4d40-ad51-fcbce22578df",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/105cb433-0564-454d-b0f0-cee17bd768d7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1951,
-   "pagines": 6,
-   "extraccio": "ocr",
-   "sha256": "4cdf33e69c23f327f8bb03b12efe79c41918354bab8cc8ccc5a982609aedd045",
+   "paraules": 3046,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ebde40c77b6879736868d7183bc1b7cce33ff14985370de6fc077093f544f369",
    "format": "pdf",
-   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a0b7f.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.7,
-    "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "8"
-     ]
-    },
-    "exercici": 2022,
-    "detall": "Sentència 2395.2022 a favor de l'Ajuntament de Calaf. Recurs contenciós administratiu interposat per Red Elèctrica Española contra l'Ordenança Fiscal nº8"
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c0bf7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--440de3",
@@ -5094,23 +5077,24 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--cb6a4a)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c0bf7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eecda1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08031",
-   "titol": "Sentencia 246.2022 A favor de l&#039;Ajuntament de Calaf. Contra el recurs contenciós administratiu presentat per J.G.C davant el Decret d&#039;Alcaldía 317.2021",
-   "url": "https://calaf.eadministracio.cat/preview-document/9e2fb9e5-43f0-4d40-ad51-fcbce22578df",
+   "titol": "Sentència 222.10 A favor de l&#039;Ajuntament de Calaf i altres interessats. Per danys causats contra béns i immobles per part de M.B",
+   "url": "https://calaf.eadministracio.cat/preview-document/f42d72c9-d1bb-4352-b6a1-e00afbe67e22",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/105cb433-0564-454d-b0f0-cee17bd768d7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3046,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "ebde40c77b6879736868d7183bc1b7cce33ff14985370de6fc077093f544f369",
+   "paraules": 2632,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "3c142daf9ae7787d9877ce0f619a8d9e90f845f83ac4a9808997f56c1beb1e7b",
    "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c0bf7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eecda1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--07b872",
@@ -5153,24 +5137,40 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--e3a405)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eecda1",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a0b7f",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08031",
-   "titol": "Sentència 222.10 A favor de l&#039;Ajuntament de Calaf i altres interessats. Per danys causats contra béns i immobles per part de M.B",
-   "url": "https://calaf.eadministracio.cat/preview-document/f42d72c9-d1bb-4352-b6a1-e00afbe67e22",
+   "titol": "Sentència 2395.2022 a favor de l&#039;Ajuntament de Calaf. Recurs contenciós administratiu interposat per Red Elèctrica Española contra l&#039;Ordenança Fiscal nº8",
+   "url": "https://calaf.eadministracio.cat/preview-document/5822a7a8-5c88-4f39-8921-f13ed016177d",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/105cb433-0564-454d-b0f0-cee17bd768d7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2632,
-   "pagines": 8,
+   "paraules": 1951,
+   "pagines": 6,
    "extraccio": "ocr",
-   "sha256": "3c142daf9ae7787d9877ce0f619a8d9e90f845f83ac4a9808997f56c1beb1e7b",
+   "sha256": "4cdf33e69c23f327f8bb03b12efe79c41918354bab8cc8ccc5a982609aedd045",
    "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eecda1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a0b7f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "Sentència 2395.2022 a favor de l'Ajuntament de Calaf. Recurs contenciós administratiu interposat per Red Elèctrica Española contra l'Ordenança Fiscal nº8"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4b47ad",
@@ -6019,44 +6019,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8e07ae.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--cfca5d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08031",
-   "titol": "Dictamen Comissió Especial de Comptes",
-   "url": "https://calaf.eadministracio.cat/preview-document/3255f352-49d0-44aa-96f3-005fc001b7ba",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/27b5eef6-b6e9-477b-b3cf-a91411c131d4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 301,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "0fee5214e7a449e39f694245a335144bbd79b3a4fd160de9c221700387fc7900",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cfca5d.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--672629",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08031",
-   "titol": "Romanent de tresoreria",
-   "url": "https://calaf.eadministracio.cat/preview-document/9cb9ee02-e6bd-4b4b-baf0-9627d8d5b22c",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/27b5eef6-b6e9-477b-b3cf-a91411c131d4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 281,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "92e2100f6eaca7f53cf4b6d660ca412367c80178f04addf51ce436c021ccc8c0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--672629.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--448fff",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -6074,6 +6036,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--448fff.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--cfca5d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08031",
+   "titol": "Dictamen Comissió Especial de Comptes",
+   "url": "https://calaf.eadministracio.cat/preview-document/3255f352-49d0-44aa-96f3-005fc001b7ba",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/27b5eef6-b6e9-477b-b3cf-a91411c131d4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 301,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0fee5214e7a449e39f694245a335144bbd79b3a4fd160de9c221700387fc7900",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cfca5d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--25d2c6",
@@ -6095,23 +6076,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--25d2c6.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--3e61b5",
+   "id": "doc--gestio-economica--pressupost--pressupost--672629",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "INFORME DE SECRETARIA 2023-0031 [Informe Sec-Inter Econòmic Patrimonial Compte Gral 2022]",
-   "url": "https://calaf.eadministracio.cat/preview-document/ca065da7-bdc2-4c5e-9901-3849cd7786ae",
+   "titol": "Romanent de tresoreria",
+   "url": "https://calaf.eadministracio.cat/preview-document/9cb9ee02-e6bd-4b4b-baf0-9627d8d5b22c",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/8b10a25a-fd17-4883-9385-bc2a07dc735c/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/27b5eef6-b6e9-477b-b3cf-a91411c131d4/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 5535,
-   "pagines": 15,
+   "paraules": 281,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "53c264897eb14048b7f08718e0199893fdaae6f142834e512d6720e75e4d2ee7",
+   "sha256": "92e2100f6eaca7f53cf4b6d660ca412367c80178f04addf51ce436c021ccc8c0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3e61b5.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--672629.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a7151a",
@@ -6152,24 +6133,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cc446f.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--ec3e0d",
+   "id": "doc--gestio-economica--pressupost--pressupost--3e61b5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "Certificat acord CEC",
-   "url": "https://calaf.eadministracio.cat/preview-document/2808c451-2c97-4190-8428-47daf3c422a8",
+   "titol": "INFORME DE SECRETARIA 2023-0031 [Informe Sec-Inter Econòmic Patrimonial Compte Gral 2022]",
+   "url": "https://calaf.eadministracio.cat/preview-document/ca065da7-bdc2-4c5e-9901-3849cd7786ae",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/8b10a25a-fd17-4883-9385-bc2a07dc735c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 457,
-   "pagines": 2,
-   "extraccio": "mixt",
-   "sha256": "16370361b4434f626c49ac1b43c5fcdea0b7a0fc16029a889d9d2fd247db3be7",
+   "paraules": 5535,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "53c264897eb14048b7f08718e0199893fdaae6f142834e512d6720e75e4d2ee7",
    "format": "pdf",
-   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ec3e0d.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3e61b5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--f7b2f0",
@@ -6210,23 +6190,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2ab600.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--a52f9c",
+   "id": "doc--gestio-economica--pressupost--pressupost--ec3e0d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "Resultat Pressupostàri",
-   "url": "https://calaf.eadministracio.cat/preview-document/d6a5e6be-4277-4e23-9101-c0b3fb711c4f",
+   "titol": "Certificat acord CEC",
+   "url": "https://calaf.eadministracio.cat/preview-document/2808c451-2c97-4190-8428-47daf3c422a8",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/8b10a25a-fd17-4883-9385-bc2a07dc735c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 183,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c9ef8bc13b8b559bfe11b9a9f2da70684af45338da05e8062397fcfe5f3652af",
+   "paraules": 457,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "16370361b4434f626c49ac1b43c5fcdea0b7a0fc16029a889d9d2fd247db3be7",
    "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a52f9c.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ec3e0d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--ea0c75",
@@ -6267,23 +6248,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--460289.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--1acdd5",
+   "id": "doc--gestio-economica--pressupost--pressupost--a52f9c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "Balanç de situació",
-   "url": "https://calaf.eadministracio.cat/preview-document/14740831-13d5-4f58-ab07-951e3e86cdfb",
+   "titol": "Resultat Pressupostàri",
+   "url": "https://calaf.eadministracio.cat/preview-document/d6a5e6be-4277-4e23-9101-c0b3fb711c4f",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/8b10a25a-fd17-4883-9385-bc2a07dc735c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 712,
+   "paraules": 183,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "05dfbbb3ae16d4894656482eb53d1b84a95a23b855123e27b24cfe92969c3e23",
+   "sha256": "c9ef8bc13b8b559bfe11b9a9f2da70684af45338da05e8062397fcfe5f3652af",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1acdd5.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a52f9c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--453ea3",
@@ -6324,23 +6305,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--33e7e2.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--8f7471",
+   "id": "doc--gestio-economica--pressupost--pressupost--1acdd5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "Acta d&#039;Arqueig",
-   "url": "https://calaf.eadministracio.cat/preview-document/54f2a9d2-95f0-4be0-9803-1fba64759551",
+   "titol": "Balanç de situació",
+   "url": "https://calaf.eadministracio.cat/preview-document/14740831-13d5-4f58-ab07-951e3e86cdfb",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/1da55af1-306d-4883-9fed-da59d557fa06/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/8b10a25a-fd17-4883-9385-bc2a07dc735c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1075,
-   "pagines": 4,
+   "paraules": 712,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "7d2583a605d32a9fdd703bd77e6b0197f278367655ce4e523182a792e7f3ee9f",
+   "sha256": "05dfbbb3ae16d4894656482eb53d1b84a95a23b855123e27b24cfe92969c3e23",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8f7471.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1acdd5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--c0bc59",
@@ -6381,23 +6362,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d310d0.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--f1ba01",
+   "id": "doc--gestio-economica--pressupost--pressupost--8f7471",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "Balanç de situació",
-   "url": "https://calaf.eadministracio.cat/preview-document/d9e4e7d0-c9fa-4088-a77c-e9c6aedb1fd1",
+   "titol": "Acta d&#039;Arqueig",
+   "url": "https://calaf.eadministracio.cat/preview-document/54f2a9d2-95f0-4be0-9803-1fba64759551",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/1da55af1-306d-4883-9fed-da59d557fa06/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1147,
-   "pagines": 2,
+   "paraules": 1075,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "468eded3584426f113d677ff7ebf864e0526a244fecb8640786b5a6d81e64547",
+   "sha256": "7d2583a605d32a9fdd703bd77e6b0197f278367655ce4e523182a792e7f3ee9f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f1ba01.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8f7471.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--e5bc9c",
@@ -6438,23 +6419,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3dcd17.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--c2bca9",
+   "id": "doc--gestio-economica--pressupost--pressupost--f1ba01",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://calaf.eadministracio.cat/preview-document/7f4d5b79-cd0f-4e93-a554-507c2380f3da",
+   "titol": "Balanç de situació",
+   "url": "https://calaf.eadministracio.cat/preview-document/d9e4e7d0-c9fa-4088-a77c-e9c6aedb1fd1",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/1da55af1-306d-4883-9fed-da59d557fa06/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 421,
-   "pagines": 3,
+   "paraules": 1147,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "ccf016cfccfa3f002490256ae67791556ee7e37cb20e7351f746d9c1a9eca52e",
+   "sha256": "468eded3584426f113d677ff7ebf864e0526a244fecb8640786b5a6d81e64547",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c2bca9.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f1ba01.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--5b87f0",
@@ -6495,23 +6476,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2f86d1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--8b4210",
+   "id": "doc--gestio-economica--pressupost--pressupost--c2bca9",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "Estat de canvis en el Patrimoni net",
-   "url": "https://calaf.eadministracio.cat/preview-document/8554aecc-53f8-4d9c-9176-f505ba66ecd8",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://calaf.eadministracio.cat/preview-document/7f4d5b79-cd0f-4e93-a554-507c2380f3da",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/1da55af1-306d-4883-9fed-da59d557fa06/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 225,
-   "pagines": 1,
+   "paraules": 421,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "b763b92dd9129e89d76158dbb1d45e0879c1711487764419d279c05f1f729499",
+   "sha256": "ccf016cfccfa3f002490256ae67791556ee7e37cb20e7351f746d9c1a9eca52e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8b4210.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c2bca9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--c9238d",
@@ -6552,23 +6533,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--760461.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--46c72c",
+   "id": "doc--gestio-economica--pressupost--pressupost--8b4210",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "Informe Sec-Inter Econòmic Patrimonial Compte Gral 2020",
-   "url": "https://calaf.eadministracio.cat/preview-document/6f0d1878-a652-4391-8847-7ee5c65d3a22",
+   "titol": "Estat de canvis en el Patrimoni net",
+   "url": "https://calaf.eadministracio.cat/preview-document/8554aecc-53f8-4d9c-9176-f505ba66ecd8",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/f40625fc-4558-420e-86d3-0cca1b0b82b3/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/1da55af1-306d-4883-9fed-da59d557fa06/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4293,
-   "pagines": 14,
+   "paraules": 225,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "a3c5c6b757abd73cf4927e7b99358af57718a5eddd1788a9c1306edaa313d5f4",
+   "sha256": "b763b92dd9129e89d76158dbb1d45e0879c1711487764419d279c05f1f729499",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--46c72c.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8b4210.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--436354",
@@ -6609,6 +6590,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f4dce0.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--46c72c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08031",
+   "titol": "Informe Sec-Inter Econòmic Patrimonial Compte Gral 2020",
+   "url": "https://calaf.eadministracio.cat/preview-document/6f0d1878-a652-4391-8847-7ee5c65d3a22",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/f40625fc-4558-420e-86d3-0cca1b0b82b3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4293,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "a3c5c6b757abd73cf4927e7b99358af57718a5eddd1788a9c1306edaa313d5f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--46c72c.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--7f9c79",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -6645,6 +6645,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--07a628.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--c27c1b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08031",
+   "titol": "MEM1",
+   "url": "https://calaf.eadministracio.cat/preview-document/e46c1203-d829-46fd-866d-5fbd9f903f64",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/f40625fc-4558-420e-86d3-0cca1b0b82b3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4674,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "eeee117e0ec9a65c3ea86e0d6df59173ce203e18099be6f88678a1f2989cb09c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c27c1b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--92aade",
@@ -6685,42 +6704,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e4816a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--c27c1b",
+   "id": "doc--gestio-economica--pressupost--pressupost--d2fea5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "MEM1",
-   "url": "https://calaf.eadministracio.cat/preview-document/e46c1203-d829-46fd-866d-5fbd9f903f64",
+   "titol": "RESULTAT PRESUPOSTARI",
+   "url": "https://calaf.eadministracio.cat/preview-document/5032f6b9-c9c0-4c31-a3a4-2b27a6a14046",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/f40625fc-4558-420e-86d3-0cca1b0b82b3/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4674,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "eeee117e0ec9a65c3ea86e0d6df59173ce203e18099be6f88678a1f2989cb09c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c27c1b.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--be5e3f",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08031",
-   "titol": "MEM2",
-   "url": "https://calaf.eadministracio.cat/preview-document/79da4787-9c41-4a76-91d7-f8b453b3dbdc",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/f40625fc-4558-420e-86d3-0cca1b0b82b3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 361,
+   "paraules": 175,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "cd1da2c4d3abae34fd2eb01a954d944e4eeb6700f554d91b22e11ef74be31166",
+   "sha256": "49d695e8a98be4f69b3877dbc4b4aa4d9814f45500d87504863e99f88c1aba07",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--be5e3f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d2fea5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--5e873f",
@@ -6742,23 +6742,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--5e873f.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--d2fea5",
+   "id": "doc--gestio-economica--pressupost--pressupost--be5e3f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "RESULTAT PRESUPOSTARI",
-   "url": "https://calaf.eadministracio.cat/preview-document/5032f6b9-c9c0-4c31-a3a4-2b27a6a14046",
+   "titol": "MEM2",
+   "url": "https://calaf.eadministracio.cat/preview-document/79da4787-9c41-4a76-91d7-f8b453b3dbdc",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/f40625fc-4558-420e-86d3-0cca1b0b82b3/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 175,
+   "paraules": 361,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "49d695e8a98be4f69b3877dbc4b4aa4d9814f45500d87504863e99f88c1aba07",
+   "sha256": "cd1da2c4d3abae34fd2eb01a954d944e4eeb6700f554d91b22e11ef74be31166",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d2fea5.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--be5e3f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--f8ec48",
@@ -6989,6 +6989,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e8b13c.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--85a06c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08031",
+   "titol": "INFORME DE SECRETARIA 2020-0048 [Informe Sec-Inter Compte Gral 2019]",
+   "url": "https://calaf.eadministracio.cat/preview-document/aafab415-b0a4-497d-a16d-674c724ce68a",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/23259cdf-d641-422f-b361-2d8d62d6c7a7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1320,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "fc19176635a10cffe18e7b667f8fe8be9434ea418bbdc671f7a96fd77edea3ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--85a06c.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--ea501a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -7006,25 +7025,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ea501a.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--bab1de",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08031",
-   "titol": "9.-RESULTAT PRESSUPOSTARI",
-   "url": "https://calaf.eadministracio.cat/preview-document/f7725a1d-656d-452f-948d-7e3fb544f2f5",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/23259cdf-d641-422f-b361-2d8d62d6c7a7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 183,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "3e677fb230811635e2de4f8b3d99c91c32b4b2e84f110721b3aa2004748e7ded",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--bab1de.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--5921b7",
@@ -7046,42 +7046,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--5921b7.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--85a06c",
+   "id": "doc--gestio-economica--pressupost--pressupost--bab1de",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "INFORME DE SECRETARIA 2020-0048 [Informe Sec-Inter Compte Gral 2019]",
-   "url": "https://calaf.eadministracio.cat/preview-document/aafab415-b0a4-497d-a16d-674c724ce68a",
+   "titol": "9.-RESULTAT PRESSUPOSTARI",
+   "url": "https://calaf.eadministracio.cat/preview-document/f7725a1d-656d-452f-948d-7e3fb544f2f5",
    "data": null,
    "dins_de": "https://calaf.eadministracio.cat/transparency/23259cdf-d641-422f-b361-2d8d62d6c7a7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1320,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "fc19176635a10cffe18e7b667f8fe8be9434ea418bbdc671f7a96fd77edea3ee",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--85a06c.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--aa8f19",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08031",
-   "titol": "4.-ESTAT DE FLUXOS",
-   "url": "https://calaf.eadministracio.cat/preview-document/b834ecee-0314-4f2e-bd72-b9eb74e9080a",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/23259cdf-d641-422f-b361-2d8d62d6c7a7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 434,
+   "paraules": 183,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "614ab858dabc7f341bd00bb1c6837474fd9891a3f826945728e29951a2192bf7",
+   "sha256": "3e677fb230811635e2de4f8b3d99c91c32b4b2e84f110721b3aa2004748e7ded",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--aa8f19.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--bab1de.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--e57885",
@@ -7122,23 +7103,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2b875d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--41f458",
+   "id": "doc--gestio-economica--pressupost--pressupost--aa8f19",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "INFORME DE SECRETARIA 2026-0042 [Informe d&#039;intervenció PMP 1TRIM_2026]_Censurat",
-   "url": "https://calaf.eadministracio.cat/preview-document/88f2b1ea-1aa5-4df3-b710-356aa418a6ad",
+   "titol": "4.-ESTAT DE FLUXOS",
+   "url": "https://calaf.eadministracio.cat/preview-document/b834ecee-0314-4f2e-bd72-b9eb74e9080a",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/fc32247c-784d-4aad-b76d-fb13b1dade0d/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/23259cdf-d641-422f-b361-2d8d62d6c7a7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 702,
-   "pagines": 2,
+   "paraules": 434,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "d2b7b9e524f57d9697ae2b77cc13c8a1da3bf1b53ae51856429e5015d7fe9c94",
+   "sha256": "614ab858dabc7f341bd00bb1c6837474fd9891a3f826945728e29951a2192bf7",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--41f458.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--aa8f19.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--df9d66",
@@ -7179,24 +7160,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--26b818.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--255c33",
+   "id": "doc--gestio-economica--pressupost--pressupost--41f458",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "INFORME DE SECRETARIA 2026-0006 [Informe d&#039;intervenció PMP 4rt TRIM 2025]",
-   "url": "https://calaf.eadministracio.cat/preview-document/9f2fbf14-5096-44f6-b179-d3de44be5202",
+   "titol": "INFORME DE SECRETARIA 2026-0042 [Informe d&#039;intervenció PMP 1TRIM_2026]_Censurat",
+   "url": "https://calaf.eadministracio.cat/preview-document/88f2b1ea-1aa5-4df3-b710-356aa418a6ad",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/301d865e-d9ce-49c3-9e32-5c8a24e680af/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/fc32247c-784d-4aad-b76d-fb13b1dade0d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 773,
+   "paraules": 702,
    "pagines": 2,
-   "extraccio": "mixt",
-   "sha256": "2539f2ded94f5f4088a175cf0d19a817b6781feb99f3323fe172a64f0cc62759",
+   "extraccio": "text-natiu",
+   "sha256": "d2b7b9e524f57d9697ae2b77cc13c8a1da3bf1b53ae51856429e5015d7fe9c94",
    "format": "pdf",
-   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--255c33.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--41f458.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--c9640f",
@@ -7238,24 +7218,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--711dca.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--67b26a",
+   "id": "doc--gestio-economica--pressupost--pressupost--255c33",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "INFORME DE SECRETARIA 2024-0104 [Informe d&#039;intervenció PMP 1r TRIM 2024 (1)]",
-   "url": "https://calaf.eadministracio.cat/preview-document/dd6f081a-0b10-4c84-8b1e-b44b9970eab1",
+   "titol": "INFORME DE SECRETARIA 2026-0006 [Informe d&#039;intervenció PMP 4rt TRIM 2025]",
+   "url": "https://calaf.eadministracio.cat/preview-document/9f2fbf14-5096-44f6-b179-d3de44be5202",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/a203c130-7d27-4f80-8983-675102c357ac/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/301d865e-d9ce-49c3-9e32-5c8a24e680af/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 723,
+   "paraules": 773,
    "pagines": 2,
    "extraccio": "mixt",
-   "sha256": "d2017f8d650995b80aa8a55f468e5163c44a6aecdfa22bc1bce815767d416448",
+   "sha256": "2539f2ded94f5f4088a175cf0d19a817b6781feb99f3323fe172a64f0cc62759",
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--67b26a.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--255c33.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--05e587",
@@ -7298,24 +7278,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d2d817.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--b32394",
+   "id": "doc--gestio-economica--pressupost--pressupost--67b26a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08031",
-   "titol": "INFORME DE SECRETARIA 2023-0625 [Informe d&#039;intervenció PMP 1R TRIM 2023]",
-   "url": "https://calaf.eadministracio.cat/preview-document/497789d8-d384-41b9-a383-52d9dc9bfe1f",
+   "titol": "INFORME DE SECRETARIA 2024-0104 [Informe d&#039;intervenció PMP 1r TRIM 2024 (1)]",
+   "url": "https://calaf.eadministracio.cat/preview-document/dd6f081a-0b10-4c84-8b1e-b44b9970eab1",
    "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/16176d27-e24a-4cf2-b85b-60a46ea02a3a/",
+   "dins_de": "https://calaf.eadministracio.cat/transparency/a203c130-7d27-4f80-8983-675102c357ac/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 760,
+   "paraules": 723,
    "pagines": 2,
    "extraccio": "mixt",
-   "sha256": "ddf41736e96a4ea41542e8b74da0156a4ae5e87ba3ca591c0fa1b5ffe6117b73",
+   "sha256": "d2017f8d650995b80aa8a55f468e5163c44a6aecdfa22bc1bce815767d416448",
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b32394.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--67b26a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--dff127",
@@ -7338,6 +7318,26 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dff127.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--b32394",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08031",
+   "titol": "INFORME DE SECRETARIA 2023-0625 [Informe d&#039;intervenció PMP 1R TRIM 2023]",
+   "url": "https://calaf.eadministracio.cat/preview-document/497789d8-d384-41b9-a383-52d9dc9bfe1f",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/16176d27-e24a-4cf2-b85b-60a46ea02a3a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 760,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "ddf41736e96a4ea41542e8b74da0156a4ae5e87ba3ca591c0fa1b5ffe6117b73",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b32394.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--ee6246",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -7356,26 +7356,6 @@
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ee6246.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--654e28",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08031",
-   "titol": "INFORME DE SECRETARIA 2024-0009 [Informe d&#039;intervenció PMP 4rt TRIM 2023]",
-   "url": "https://calaf.eadministracio.cat/preview-document/fcb8f1db-f6e2-43df-bb7a-db7b7b3ff89f",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/16176d27-e24a-4cf2-b85b-60a46ea02a3a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 709,
-   "pagines": 2,
-   "extraccio": "mixt",
-   "sha256": "336630c5a4fc3b537ebe696c170a43640607453b8f8aa7d827e5caa4c7d92f80",
-   "format": "pdf",
-   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--654e28.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--69df75",
@@ -7416,6 +7396,26 @@
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ed9e8b.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--654e28",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08031",
+   "titol": "INFORME DE SECRETARIA 2024-0009 [Informe d&#039;intervenció PMP 4rt TRIM 2023]",
+   "url": "https://calaf.eadministracio.cat/preview-document/fcb8f1db-f6e2-43df-bb7a-db7b7b3ff89f",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/16176d27-e24a-4cf2-b85b-60a46ea02a3a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 709,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "336630c5a4fc3b537ebe696c170a43640607453b8f8aa7d827e5caa4c7d92f80",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--654e28.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a78ddd",
@@ -8056,6 +8056,120 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d74745.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c1a8f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Certificat d&#039;acord aprovació del Pla anual normatiu 2026",
+   "url": "https://calaf.eadministracio.cat/preview-document/bfc99d1d-834f-4066-ae5a-b669045531f8",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 336,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3a72cbf8609a97ad543d8ddd02908f43bd983eeadddd1f99069b9fd3ac0c53de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c1a8f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5b3fd4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Certificat d&#039;acord aprovació del Pla anual normatiu 2024",
+   "url": "https://calaf.eadministracio.cat/preview-document/1bf2cfad-8d64-4f1b-9f0e-10e78e50183e",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 325,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2447112c50a5e7a3d74e4d2c0247c60a24178f4b866e5f474e65c116e4d263b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5b3fd4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24a3d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Certificat d&#039;acord aprovació del Pla anual normatiu 2025",
+   "url": "https://calaf.eadministracio.cat/preview-document/513ee8eb-2da1-4335-a151-86a1bf8ca9fd",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 325,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1734469682f0d2e342f00ab98c0f284b4bfbd24c16ac603b39e3aaba3ca49c04",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24a3d3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--589656",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Certificat d&#039;acord de JGL Pla Anual normatiu 2023",
+   "url": "https://calaf.eadministracio.cat/preview-document/5217e8c4-e775-49e5-b27c-11d397433a3a",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 319,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "32179f424a8ca21153065e0f0f44cf2cb94b42e982810f0cf8cda343dce867f9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--589656.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0d147",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Certificat d&#039;acord de l&#039;aprovació del Pla Anual Normatiu per al 2021.",
+   "url": "https://calaf.eadministracio.cat/preview-document/a1e8ab6b-5053-4b16-ab7d-6328f64f7564",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 352,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ec651dd021330a0b4645a82be8075bb8d71655a4b332ce0b4851f528fd3bead2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0d147.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d64691",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "Certificat d&#039;acord de JGL Pla Anual normatiu 2022",
+   "url": "https://calaf.eadministracio.cat/preview-document/f8daa23a-fc63-405e-90c8-445d35a4e7f6",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 310,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7e2838ed0d6a1f58e49bd0f638f14d6b330e85d97fc27b5d8696299af7add920",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d64691.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--525f1c",
@@ -8934,120 +9048,6 @@
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c1a8f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Certificat d&#039;acord aprovació del Pla anual normatiu 2026",
-   "url": "https://calaf.eadministracio.cat/preview-document/bfc99d1d-834f-4066-ae5a-b669045531f8",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 336,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3a72cbf8609a97ad543d8ddd02908f43bd983eeadddd1f99069b9fd3ac0c53de",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c1a8f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5b3fd4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Certificat d&#039;acord aprovació del Pla anual normatiu 2024",
-   "url": "https://calaf.eadministracio.cat/preview-document/1bf2cfad-8d64-4f1b-9f0e-10e78e50183e",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 325,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "2447112c50a5e7a3d74e4d2c0247c60a24178f4b866e5f474e65c116e4d263b3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5b3fd4.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24a3d3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Certificat d&#039;acord aprovació del Pla anual normatiu 2025",
-   "url": "https://calaf.eadministracio.cat/preview-document/513ee8eb-2da1-4335-a151-86a1bf8ca9fd",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 325,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "1734469682f0d2e342f00ab98c0f284b4bfbd24c16ac603b39e3aaba3ca49c04",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24a3d3.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--589656",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Certificat d&#039;acord de JGL Pla Anual normatiu 2023",
-   "url": "https://calaf.eadministracio.cat/preview-document/5217e8c4-e775-49e5-b27c-11d397433a3a",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 319,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "32179f424a8ca21153065e0f0f44cf2cb94b42e982810f0cf8cda343dce867f9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--589656.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d64691",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Certificat d&#039;acord de JGL Pla Anual normatiu 2022",
-   "url": "https://calaf.eadministracio.cat/preview-document/f8daa23a-fc63-405e-90c8-445d35a4e7f6",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 310,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "7e2838ed0d6a1f58e49bd0f638f14d6b330e85d97fc27b5d8696299af7add920",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d64691.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0d147",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08031",
-   "titol": "Certificat d&#039;acord de l&#039;aprovació del Pla Anual Normatiu per al 2021.",
-   "url": "https://calaf.eadministracio.cat/preview-document/a1e8ab6b-5053-4b16-ab7d-6328f64f7564",
-   "data": null,
-   "dins_de": "https://calaf.eadministracio.cat/transparency/4866e6dd-2e04-4514-8f20-fb829589b537/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 352,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "ec651dd021330a0b4645a82be8075bb8d71655a4b332ce0b4851f528fd3bead2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0d147.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b14a54",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -9066,10 +9066,130 @@
    "avisos": "9 de 31 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b14a54.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--86c25c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0002 [Acta sessió ordinària 16-02-2026]_Censurat",
+   "url": "https://calaf.eadministracio.cat/preview-document/ab1fd5f0-74b7-4db9-b31b-8cd31e20773e",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/86dfedb8-ff4c-455d-ad67-51164d835830/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5549,
+   "pagines": 15,
+   "extraccio": "ocr",
+   "sha256": "ad654e22d85b60cb9689309f7073911ed38773257028f00289ed1dbf083b333d",
+   "format": "pdf",
+   "avisos": "15 de 15 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--86c25c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b381d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0003 [Acta sessió ordinària 26-03-2026]_Censurat",
+   "url": "https://calaf.eadministracio.cat/preview-document/123011b2-6a5b-48b8-b60c-e7e59089e030",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/86dfedb8-ff4c-455d-ad67-51164d835830/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11962,
+   "pagines": 33,
+   "extraccio": "ocr",
+   "sha256": "5fa46600580a20f1fc1e3b297cd62bdbda7d1947cee6dd5a4d58d48213c3bcd4",
+   "format": "pdf",
+   "avisos": "33 de 33 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b381d3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a0f6ea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0004 [Acta sessió ordinària 27-04-2026]_Censurat",
+   "url": "https://calaf.eadministracio.cat/preview-document/4424328e-d67f-4041-bd28-81c7a54d69e2",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/86dfedb8-ff4c-455d-ad67-51164d835830/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9342,
+   "pagines": 25,
+   "extraccio": "ocr",
+   "sha256": "3ff70275025228fa5f43a43477c1f80aebefd8481802a31d928699c251d48a7f",
+   "format": "pdf",
+   "avisos": "25 de 25 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a0f6ea.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c1b609",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0005 [Acta sessió ordinària 25-05-2026]_Censurat",
+   "url": "https://calaf.eadministracio.cat/preview-document/15814c02-770a-4634-895e-cd0603a31157",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/86dfedb8-ff4c-455d-ad67-51164d835830/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3327,
+   "pagines": 10,
+   "extraccio": "ocr",
+   "sha256": "63a1fc6f27addb0694c20947a32716cb4e988ccf5a1a1cc637e45cfc77dc418e",
+   "format": "pdf",
+   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c1b609.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--85e502",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0007 [Acta sessió ordinària 20-07-2026]_Censurat",
+   "url": "https://calaf.eadministracio.cat/preview-document/6931d964-94de-4c6c-8f7c-fcd141c6ca58",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/86dfedb8-ff4c-455d-ad67-51164d835830/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "ecee1b4a3cbd921811a5ff409b9c014e2178d4da7fdd76c80e3950948ac21597",
+   "format": "pdf",
+   "avisos": "Document gran (29 pàgines, plànols o imatges): 29 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ed2464",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08031",
+   "titol": "ACTA DE JUNTA DE GOVERN 2026-0006 [Acta sessió ordinària 29-06-2026]_Censurat",
+   "url": "https://calaf.eadministracio.cat/preview-document/467190c7-9b29-423b-b9d8-5cbb04d12e2a",
+   "data": null,
+   "dins_de": "https://calaf.eadministracio.cat/transparency/86dfedb8-ff4c-455d-ad67-51164d835830/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2631,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "a3153b0ba824688f94b1116c924cdd1fd53004d1693d1696cee00754658c2a12",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ed2464.md"
   }
  ],
- "pendents": 789,
+ "pendents": 783,
  "avisos": [
-  "calaf: 738 dels 798 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "calaf: 732 dels 792 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
