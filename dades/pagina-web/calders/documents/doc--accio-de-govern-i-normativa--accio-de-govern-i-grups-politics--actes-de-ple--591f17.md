@@ -1,0 +1,811 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--591f17"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08034"
+titol: "Acta de la CG del dia 09-05-2023"
+url: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2023/4._Acta_CG_09-05-2023_Censurado.pdf"
+data: "2023-05-09"
+pdf: "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2023/4._Acta_CG_09-05-2023_Censurado.pdf"
+pagines: 6
+paraules: 2851
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+HASH: 518803540b710b8320f12b01c83e186a
+
+Laura Garcia Garcia (1 de 2)
+
+Secretaria Interventora
+Data Signatura: 15/06/2023
+
+HASH: df5d7d684e895aebb4d5fd5b97cac72d
+
+Eduard Sànchez Campoy (2 de 2)
+
+ALCALDE
+Data Signatura: 15/06/2023
+
+ea
+
+du AJUNTAMENT DE CALDERS
+
+Acta de la reunió de la comissió de govern.
+
+Número de la sessió: 4/2023
+Caràcter: ordinària
+
+Data: 9 de maig de 2023
+Hora: de les 09:00 a les 09:40
+Lloc: Sala de plens
+
+Hi assisteixen:
+
+Eduard Sànchez i Campoy, alcalde
+Teresa Pagès i Pascual, primera tinent d'alcalde
+Mireia Catot i Tort, segona tinent d'alcalde
+
+Laura Garcia Garcia, secretària interventora.
+
+S'hi excusa d'assistir:
+Domènec Aguilar i Sala, regidor
+
+ORDRE DEL DIA
+
+1. Proposta d'aprovació de l'acta de la sessió ordinària celebrada el dia 11 d'abril de
+2023.
+
+Proposta d'acord d'aprovació de la relació de factures F/4/2023.
+
+Deliberació d'assumptes de la competència municipal.
+
+ACTA DE JUNTA DE GOVERN
+
+Número: 2023-0004 Data: 15/06/2023
+
+GN
+
+DESENVOLUPAMENT DE LA SESSIÓ
+
+A la sala de sessions de l'ajuntament de Calders, es reuneix la comissió de govern de
+l'Ajuntament de Calders en sessió ordinària convocada a les 09:00 hores del dia 9 de
+maig de 2023. Constatada l'existència del quòrum necessari per a la seva vàlida
+constitució, l'alcalde obre la sessió i es passen a tractar els assumptes inclosos a l'ordre
+del dia.
+
+1. Proposta d'aprovació de l'acta de la sessió ordinària celebrada el dia 11 d'abril
+de 2023.
+
+Votació: S'aprova per unanimitat dels presents.
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 1 de 6
+
+a
+N
+x
+La
+-
+a
+Es
+81
+N
+I
+x
+La
+a)
+x
+2)
+N
+E
+3
+HN
+a
+N
+14
+al
+3
+o
+io
+pe)
+Qj
+5
+bol
+8)
+
+x
+2
+5)
+io
+È
+0
+E
+€
+ho)
+cc
+2
+(0)
+el
+Ç
+
+Es
+Q
+
+z
+
+re
+
+5)
+Ç
+
+e
+
+ES
+EB)
+
+5
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 880 90 00 - caldersQcalders.cat - vmyv.calders.cat
+
+<!-- pàgina 2 -->
+
+ea
+
+du AJUNTAMENT DE CALDERS
+
+2. Proposta d'acord d'aprovació de la relació de factures F/4/2023
+
+En el període comprès entre els dies 28 de març de 2022 i 4 de maig de 2023, ambdós
+inclosos, ha tingut entrada en el registre de l'Ajuntament, les factures seguents
+imputables al pressupost de 2023 (F/4/2023).
+
+N. d'entrada Í Data doc. Import total J Tercer Nom Text Explicatiu Aplic.
+MASQUE BARRI, AOC:144986272 Actuació 2023
+F/2023/236 j 10/3/2023 495,00 IE i AUME de Jaume Barri 338 22614
+AQOC:145987028
+0030000000 - HP Color
+GIROCOPI SL Laserjet Managed MFP
+SISTEMES E7833 S/N:CNB1PCC2T5
+ORGANITZACIO N.Albarà: 2023/5/10064 2023
+F/2023/237 27/3/2023 134,46) U67273987 UTE MANTENIMENT NEGR 920 22000
+AOC:146155281 CADENA
+915 / Cierre del depósito /
+Mànec de lima / OLI
+CADENA STIHL FOREST
+MAQUINARIA PLUS 5 L / TASA 2023
+F/2023/238 29/3/2023 145,04 I B64672744 LLIRO, S.L. LUBRICANTS R. D 920 21300
+AOC:146332956 SERVEI
+AMPANS MEDI RECOLLIDA PORTA A 2023
+F/2023/240 31/3/2023 6.760,09 l B64307275 AMBIENT SL PORTA / MARÇ 2023 1621 22799
+AOC:146348002
+PREMSA D'OSONA I Ajuntament de Calders - 2023
+F/2023/241 31/3/2023 94,38 1 A08447369 SA Genèric 2x3 20/03/2023 J 920 22001
+AOC:146398344 SERVEI
+NETEJA DEPENDENCIES
+MANT.INETEGES J MUNICIPALS MES DE 2023
+F/2023/242 31/3/2023 5.430,24 J B63024731 ALSI SL MARÇ 920 22703
+2023
+F/2023/243 31/3/2023 0,94) A08663619 SERVITRANSFER, SL l AOC:146430329 CORREO 926 22201
+AOC:146476572
+CONTRACTE DE SERVEIS
+DE HARDVVARE, S.OP.I
+OFIMÀTICA. QUOTA DEL
+JOSE A ONDIVIELA J SEGON TRIMESTRE DE 2023
+F/2023/244 1. 3/4/2023 904,65 III crien 2023 920 21600
+SOFTNEOS
+ENGINEERING AND /J AOC:146488349 QUOTA
+COMPUTER RESERVAPLAY TRIMESTRAL / 2023
+F/2023/245 1/4/2023 363,00 J B67137034 SERVICES SL (trimestre vençut) 920 22706
+AOQC:146939567
+COMMENT (Piscina
+Municipal Calders J 9 /
+PREVENTIVO M 3946 /
+COREMA COSTA Subministre de producte / J 2023
+F/2023/246 31/3/2023 416,18 Il B66661075 2006 SL ASSISTENCIA ORDINARI 150 21200
+AOC:146994029 Consum
+Punta ( COLÒNIA JORBA
+ENLLPUBLIC
+E.P.:08275,CALDERS,BARC
+ENDESA ELONA:ESP ) / Consum pla /J 2023
+F/2023/247 10/4/2023 369,80 I) A81948077 ENERGIA,SAU ( COLÒNIA JORBA EN 165 22100
+F/2023/248 4/4/2023 660,53) A81948077 ENDESA AOC:147021221 Consum 2023
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 830 90 00 - caldersAcalders.cat - vamyv.calders.cat
+
+ACTA DE JUNTA DE GOVERN
+
+Número: 2023-0004 Data: 15/06/2023
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 6
+
+a
+N
+x
+La
+-
+a
+Es
+81
+N
+I
+x
+La
+a)
+x
+2)
+N
+E
+3
+HN
+a
+N
+dx
+al
+3
+io
+pe)
+Qj
+5
+8)
+
+Verificació: https://calders.eadministracio.cat/
+
+<!-- pàgina 3 -->
+
+ea
+
+du AJUNTAMENT DE CALDERS
+
+ENERGIA,SAU
+
+P2 ( URB LA GUARDIA-
+294.ENLL.PUB:08275:CALD
+ERS,BARCELONA5ESP ) /
+Consum P3 ( URB LA
+GUARDIA-294.ENL
+
+165 22100
+
+F/2023/249
+
+10/4/2023
+
+317,09
+
+A81948077
+
+ENDESA
+ENERGIA,SAU
+
+AOC:147021852 Consum
+P2 ( MONTSERRAT ZONA-
+S/N
+E.P.,08275,CALDERS,BARC
+ELONA:ESP ) / Consum P3 (
+MONTSERRAT ZONA-S/N
+E.P.,
+
+2023
+165 22100
+
+F/2023/250
+
+10/4/2023
+
+152,23
+
+A81948077
+
+ENDESA
+ENERGIA,SAU
+
+AOC:147021864 Consum
+Punta ( RAVAL EDIFICI-S/N
+E.P.:08275,CALDERS,BARC
+ELONA:ESP ) / Consum pla
+( RAVAL EDIFICI-S/N E.P.,
+
+2023
+165 22100
+
+F/2023/251
+
+10/4/2023
+
+22,88
+
+A81948077
+
+ENDESA
+ENERGIA,SAU
+
+AOC:147022849 Consum
+Punta ( PLAZA JUNT-NP 42
+EP:08275:CALDERS:BARCE
+LONA:ESP ) / Consum pla
+( PLAZA JUNT-N2 42
+EP:08275,
+
+2023
+165 22100
+
+F/2023/252
+
+10/4/2023
+
+39,34
+
+A81948077
+
+ENDESA
+ENERGIA,SAU
+
+AOC:147022970 Consum
+Punta ( CAMI DE L'OLLER
+ENLLPUBLIC:08275:CALDE
+RS:BARCELONA:ESP ) /
+Consum pla ( CAMI DE
+L'OLLER ENL
+
+2023
+165 22100
+
+F/2023/253
+
+10/4/2023
+
+147,60
+
+A81948077
+
+ENDESA
+ENERGIA,SAU
+
+AOC:147023113 Consum
+Punta ( PLACA MAJOR
+ZONA-S/N
+E.P.:08275:CALDERS:BARC
+ELONA:ESP ) / Consum pla
+( PLACA MAJOR ZONA-S/N
+
+2023
+165 22100
+
+F/2023/254
+
+31/3/2023
+
+525,21
+
+B6430/2/5
+
+AMPANS MEDI
+AMBIENT SL
+
+AOC:147061731 GESTIÓ
+SERVEI PÚBLIC RECOLLIDA
+SELECTIVA - RECOLLIDA
+EXTRAORDINÀRIA DE
+VOLUMINOSOS el
+27/03/2023
+
+2023
+1621 22799
+
+F/2023/255
+
+31/3/2023
+
+3.929,44
+
+B6430/275
+
+AMPANS MEDI
+AMBIENT SL
+
+AOC:147061729 GESTIÓ
+SERVEI PÚBLIC RECOLLIDA
+SELECTIVA - GESTIÓ DE LA
+CONSTRUCCIÓ DEL PUNT
+D'APORTACIÓ DE LES
+HECTÀREES
+
+2023
+1621 22799
+
+F/2023/257
+
+12/4/2023
+
+584,87
+
+B61046017
+
+7 1 TRIA SLU
+
+AOC:147080462 MES DE
+MARÇ: ÀPATS ALUMNES
+ESCOLA BRESSOL EL TREN
+BLAU
+
+2023
+920 22105
+
+F/2023/259
+
+31/3/2023
+
+1.740,97
+
+G28029643
+
+SOCIEDAD
+GENERAL DE
+AUTORES Y
+EDITORES - SGAE
+
+AOC:147251972 Tarifa
+anual por derechos de
+autor con motivo de la
+comunicación pública del
+repertorio SGAE, conforme
+al
+
+2023
+338 22614
+
+F/2023/260
+
+5/4/2023
+
+3.172,65
+
+Q0801200G
+
+CONSORCI DEL
+BAGES PER LA
+GESTIO DE
+RESIDUS
+
+AOC:147449570 Servei
+comarcal de deixalleries /
+Recollida selectiva de vidre
+/ Quota ens consorciats /
+
+2023
+1621 22798
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 880 90 00 - caldersQcalders.cat - vmyv.calders.cat
+
+ACTA DE JUNTA DE GOVERN
+
+Número: 2023-0004 Data: 15/06/2023
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 6
+
+a
+N
+x
+La
+-
+a
+Es
+81
+N
+I
+x
+La
+a)
+x
+2)
+N
+E
+3
+HN
+a
+N
+14
+al
+3
+io
+pe)
+Qj
+5
+8)
+
+<!-- pàgina 4 -->
+
+ea
+
+du AJUNTAMENT DE CALDERS
+
+Residu: 150106130
+
+AOC:147922319
+PROCEDIMENT DE
+
+IMPUGNACIO I
+RECLAMACIO DE COSTES
+35/2022 DAVANT EL
+MANUEL BUSQUET /( JUTJAT CONTENCIOS N23 / 2023
+F/2023/264 Í 25/4/2023 36300 IA i ARRUFAT DE BARCELONA, CON 920 22604
+AOC:147923519
+0030000000 - HP Color
+GIROCOPI SL Laserjet Managed MFP
+SISTEMES E7833 S/N:CNB1PCC2T5
+ORGANITZACIO — Il N.Albarà: 2023/5/14663 —/ 2023
+F/2023/265 Í 25/4/2023 233,09 1 U67273987  l UTE MANTENIMENT NEGR 920 22000
+ANIMALS CLINICA
+VETERINARIA 2023
+F/2023/274 l 17/4/2023 78,65 1B67449298 J MOIA FAC 2023/2410 31122113
+ANIMALS CLINICA
+VETERINARIA 2023
+F/2023/275 l 12/4/2023 78,65 1B67449298 J MOIA FAC 2023/2316 311 22113
+ANIMALS CLINICA
+VETERINARIA 2023
+F/2023/276 l 20/4/2023 25,001 B67449298 J MOIA FAC 2023/2467 311 22113
+ANIMALS CLINICA
+VETERINARIA 2023
+F/2023/277 l 2/5/2023 78,65 1B67449298 J MOIA FAC 2023/2653 311 22113
+FERRETERIA JP /
+JAUME PLADEVALL / FACC 202300310 2023
+F/2023/278 l 30/4/2023 447 85 IE i ROSSICH MATERIAL DIVERS 1532 21001
+ESTACIO SERVEI 2023
+F/2023/279 l 30/4/2023 141,631B61812426 I ARTES FAC 23E100240 GASOIL —/92022103
+ESTACIO SERVEI 2023
+F/2023/280 Í 30/4/2023 230,541B61812426 l ARTES FAC 23E100239 GASOIL —/ 92022103
+ESTACIO SERVEI 2023
+F/2023/281 l 30/4/2023 290,281B61812426 l ARTES FAC 23E100238 GASOIL —/ 92022103
+ESTACIO SERVEI 2023
+F/2023/282 l 31/3/2023 243,39 1B61812426  l ARTES FAC E2300176 GASOIL 920 22103
+ESTACIO SERVEI 2023
+F/2023/283 l 31/3/2023 113,26 1 B61812426 I ARTES FAC E2300177 GASOIL 920 22103
+ANIMALS CLINICA
+VETERINARIA 2023
+F/2023/284 l.—4/4/2023 45,981 B67449298. J MOIA FAC 2023/2181 311 22113
+SECURITAS DIRECT 2023
+F/2023/285 l.—1/5/2023 66,431 426106013 l ESPANA, SAU ALARMA MAIG 132 22701
+AQUA DIRECT FAC 2023/A032354 AIGUA ( 2023
+F/2023/286 l 30/4/2023 44,171 62117783 l BLUE PLANET, S.L. J FONT 920 21303
+FAC 276/2023
+XAVIER PICANYOL 1 ARREBOSSAR PARET 2023
+F/2023/287 Í 21/4/2023 491,26 MA ius FIGUERETA 1532 21001
+XAVIER PICANYOL Í FAC 277/2023 ESCALA 2023
+F/2023/288 j 28/4/2023) —4.477.00 MM Rius ZONA HORTS 1532 21001
+FAC VF-002-231868 2023
+F/2023/289 Í 15/4/2023 382,711A08361446 l PINTUR, SA PINTURA 150 21200
+PEREZ GINES, 2023
+F/2023/290 l 25/4/2023) —2.601,50 MA AvADOR FAC 1956 ENLLUMENAT — 115021200
+SVVORHS 2023
+F/2023/291 Í 25/4/2023 658,85 1 B67111807.J OUTDOOR SL FAC F230252 PILATES 337 22610
+SVVORXS FAC F230254 GESTIO 2023
+F/2023/292 l 25/4/2023) —1.179,08/) B67111807 lOUTDOORSL CASAL 337 22610
+F/2023/293 Í 25/4/2023 239,581B67111807 J SVVORXS FAC F230253 GIMASTICA / 2023
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 830 90 00 - caldersAcalders.cat - vamyv.calders.cat
+
+ACTA DE JUNTA DE GOVERN
+
+Número: 2023-0004 Data: 15/06/2023
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 4 de 6
+
+a
+N
+x
+La
+-
+a
+Es
+81
+N
+I
+x
+La
+a)
+x
+2)
+N
+E
+3
+HN
+a
+N
+dx
+al
+3
+io
+pe)
+Qj
+5
+8)
+
+<!-- pàgina 5 -->
+
+54
+
+AJUNTAMENT DE CALDERS
+
+OUTDOOR SL 337 22610
+ROIG SOLE, FAC 18/2023 SUPORT 2023
+F/2023/294 1 30/4/2023) —1.212,42 MA RAMON COMPTABLE ABRIL 920 22706
+MUNNÉ I FAC 001339 MATERIAL 2023
+F/2023/295 j 15/4/2023 439,08 B60099934 — l MUNNÉ,S.L. DIVERS 1532 21001
+2023
+F/2023/296 l 20/4/2023 928,11/ B17507732 1 ASSESSORS FAC 69 PLATAFORMES 920 22706
+REINPE BAIX 2023
+F/2023/297 Í 20/4/2023 102,971 B59093211 —J LLOBREGAT SL FAC 23/1714 COPIES 1532 21001
+XENIA SELLARES —Í FAC 8/2023 OBRA 2023
+F/2023/298 Í 24/4/2023) — 1.158,30 BA GONZALEZ TEATRAL COM DIR-HO2 338 22616
+NET I POLIT-
+NETEGESI FAC A/2023290 NETEJA — 12023
+F/2023/299 J 31/3/2023 254,10Í B72894660 1 MANTENIMENT SL J BAR MIRADOR 920 22703
+SALLENT DE FAC F300253 GASOIL 2023
+F/2023/300 Í 17/4/20231 —1.042,651 58654880 Í SERVEIS,S.L. BONIFICAT 920 22109
+CRISTINA RIBAS
+BRUGUER
+(FERRETERIA FAC 202300157 MATERIAL / 2023
+F/2023/301 l 31/3/2023 100,95 IA can) DIVERS 1532 21001
+MUNNÉ I FAC 001125 MATERIAL 2023
+F/2023/302 J 30/3/2023 96,801 B60099934  J MUNNÉ,S.L. DIVERS 1532 21001
+FAC ACT-12901 CONCERT (l 2023
+F/2023/303 l.—8/4/2023 946,20 1 B65758427 I ACTURA 12 SL MIOPS 338 22614
+FAC 04/23 ARBRES 2023
+F/2023/304 1 4/4/2023) — 1.089,00 IM PERE PUNTI ORTIZ DARRERA CAMP DE FUTOL l 1532 21001
+AGROMECANICA —Í FAC A-230128 2023
+F/2023/305 J 31/3/2023 357051 B08677239  Í ARTES, S.L. MAQUINARIA 920 21300
+ESTACIO SERVEI —Í FAC E2300175 GASOIL 2023
+F/2023/306 J 31/3/2023 289,04 1 B61812426 1 ARTES VEHICLES 920 22103
+MORERA FAC 230005 ARQUITECTA (l 2023
+F/2023/307 Í 31/3/2023 33759 MA sinciirz joDi i TECNIC MARÇ 920 22706
+MORERA FAC 230004 ARQUITECTA l 2023
+F/2023/308 Í 28/2/2023 393,86 MA i SANCHEZ, JORDI —) TECNIC FEBRER 920 22706
+MORERA FAC 230003 ARQUITECTA Í 2023
+F/2023/309 j 31/1/2023 431,37 ( IR i SANCHEZ JORDI —J TECNIC GENER 920 22706
+MORERA FAC 230002 ARQUITECTA 2023
+F/2023/310 Í 31/1/2023 525,14 ME SANCHEZ, JORDI — Í TECNIC DESEMBRE 920 22706
+FERRETERIA JP /
+JAUME PLADEVALL / FAC 202300201 MATERIAL / 2023
+F/2023/311 J 31/3/2023 276,27 (MA i RoSsiCH DIVERS 1532 21001
+PERRUQUERIA 2023
+F/2023/312 Í 24/3/2023 162,14 I cia FAC PERRUQUES REIS 338 22614
+AQUA DIRECT FAC 2023/A021663 FONS 12023
+F/2023/313 Í 31/3/2023 62,321 B62117783  Í BLUE PLANET, S.L. l AIGUA 920 21303
+SECURITAS DIRECT 2023
+F/2023/314 l.—1/4/2023 66,431 A26106013  l ESPANA, SAU ALARMA ESCOLA ABRIL 132 22701
+EVERSOL -
+ENERGIA VERDAL
+DEL 2023
+F/2023/315 J 31/3/2023) —/1.077,631 B25789983 I SOLSOLNÈS,S.L. FAC 3741 ESTELLA 920 22199
+TEMPORAL 65, SL -
+RAMON CIURO FAC A8669 PROTECCIO 2023
+F/2023/316 l 31/3/2023 842,16 B63838247 — l GUARDIOLA DITS ESCOLA 150 21200
+TEMPORAL 65, SL -
+RAMON CIURO 2023
+F/2023/317 l 31/3/2023 165,77 1 B63838247 —J GUARDIOLA FAC A8670 CANVI VIDRE — 115021200
+FAC 47 PLATAFORMES 2023
+F/2023/318 Í 20/3/2023 928,111 B17507732  J ASSESSORS MARÇ 920 22706
+F/2023/319 Í 30/4/2022 56,651 B62117783  l AQUA DIRECT FAC 2022/A031706 2023
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 830 90 00 - caldersAcalders.cat - vamyv.calders.cat
+
+ACTA DE JUNTA DE GOVERN
+
+Número: 2023-0004 Data: 15/06/2023
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 6
+
+a
+N
+x
+La
+-
+a
+Es
+81
+N
+I
+x
+La
+a)
+x
+2)
+N
+E
+3
+HN
+a
+N
+dx
+al
+3
+io
+pe)
+Qj
+5
+8)
+
+<!-- pàgina 6 -->
+
+Ra AJUNTAMENT DE CALDERS
+
+BLUE PLANET, S.L. 920 21303
+
+GERMANS
+
+IGLESIAS
+
+RECUPERADORS, FAC 23.209 RECOLLIS 2023
+F/2023/320 Í 28/4/2023 337,15 1 B61836359 (SL RESIDUS 1621 22799
+
+52.496,40
+
+Consta a l'expedient la conformitat d'aquestes factures, degut a que les prestacions han
+estat efectivament realitzades degudament i la fiscalització prèvia.
+
+Segons l'article 53.1 g) del Text refós de la Llei municipal i de règim local de Catalunya,
+aprovat pel Decret legislatiu 2/2003, de 28 d'abril, correspon a l'Alcalde autoritzar i
+disposar despeses, reconèixer obligacions i ordenar pagaments. La competència va ser
+delegada a la Comissió de Govern en virtut del decret núm. 103/2019, del dia 2 de juliol.
+
+En el propi decret de referència es fa constar que, a l'empara de l'article 10 de la Llei
+40/2015, d'1 d'octubre, de règim jurídic del sector públic, l'alcalde pot avocar la
+competència per a l'acompliment més adequat de les finalitats pròpies del procediment
+administratiu.
+
+Per això es proposa a la Comissió de Govern l'adopció dels seguents
+
+ACORDS
+
+Primer. Autoritzar, disposar i reconèixer les obligacions contingudes en la relació de
+factures que consten en la part expositiva (F/4/2023) amb càrrec al pressupost municipal
+vigent.
+
+Segon. Ordenar el pagament de les obligacions reconegudes.
+
+Votació: S'aprova per unanimitat dels presents.
+L'alcalde aixeca la sessió, de la qual, com a secretaria, estenc aquesta acta.
+
+La secretària-interventora, Vist i plau
+L'alcalde
+
+Plaça Major, 1 - 08275 Calders - Telèfon 93 880 90 00 - caldersQcalders.cat - vmyv.calders.cat
+
+ACTA DE JUNTA DE GOVERN
+
+Número: 2023-0004 Data: 15/06/2023
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 6
+
+a
+N
+x
+La
+-
+a
+Es
+81
+N
+I
+x
+La
+a)
+x
+2)
+N
+E
+3
+HN
+a
+N
+14
+al
+3
+io
+pe)
+Qj
+5
+8)
+
