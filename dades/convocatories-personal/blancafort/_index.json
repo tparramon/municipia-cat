@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 55,
-  "amb_text": 49,
+  "total": 57,
+  "amb_text": 51,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 1,
-  "pagines": 376,
+  "pagines": 383,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-fd7aa9",
@@ -1070,6 +1070,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8217186"
+  },
+  {
+   "id": "CP-2018-de869d",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació de municipis de Blancafort, Rocafort de Queralt i Senan — Convocatòria (DOGC 7741)",
+   "data": "2018-11-06",
+   "url": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=833718&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=833718&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2018-de869d.md",
+   "pagines": 1,
+   "paraules": 239,
+   "sha256": "cb9c33bd4698bc2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8217186"
+  },
+  {
+   "id": "CP-2018-d4f5a8",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació de municipis de Blancafort, Rocafort de Queralt i Senan — Bases específiques. Convocatòria (BOPT 211)",
+   "data": "2018-11-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181105&anyp=2018&num=09163&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181105&anyp=2018&num=09163&v=i",
+   "fitxer": "documents/CP-2018-d4f5a8.md",
+   "pagines": 6,
+   "paraules": 4340,
+   "sha256": "e7085d74e40f4c13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8217186"
   }
