@@ -1,0 +1,432 @@
+{
+ "municipi": {
+  "ine": "08042",
+  "nom": "Cànoves i Samalús",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.canovesisamalus.cat",
+  "slug_portal": "canovesisamalus"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/actualitat/avisos/http://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials/subvencions-transport-estudis-postobligatoris.html.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/1-ajuntament/anuncis-oficials/anuncis-oficials-historics/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/4920-actes-de-junta-de-govern-local-2025.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2017.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2021.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2022.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2018.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2023.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2019.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2024.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2014.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2015.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2020.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2012.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2013.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/ordenances-i-reglaments/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/ordenances-i-reglaments/reglaments-municipals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "http://www.canovesisamalus.cat/1-ajuntament/urbanisme/projectes-urbanistics-municipals-en-curs/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/urbanisme/planejament-urbanistic-municipal-poum"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.canovesisamalus.cat/municipi/escola-bressol-la-petita-estelada/normativa-dinteres"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/gestio-economica/subvencions"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/ordenances-i-reglaments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials?pag=10"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials?pag=4"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials?pag=5"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials?pag=2"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials?pag=3"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials?pag=6"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials?pag=7"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/urbanisme"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/participacio-ciutadana-rom-"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 13,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 13,
+  "documents_text": 13,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 52732,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 165
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--b8eea1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08042",
+   "titol": "Formulari sol·licitud",
+   "url": "https://www.canovesisamalus.cat/media/repository/formulari-subvencio-transports-online_CiS__1__ok.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/formulari-subvencio-transports-online_CiS__1__ok.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/actualitat/avisos/http://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials/subvencions-transport-estudis-postobligatoris.html.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 200,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "33f3e212c4c0ae88d1edd8b1ab0c146f7677f961f17a5f0fe5700784a65e7922",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--b8eea1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--ea9ed3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08042",
+   "titol": "Bases reguladores",
+   "url": "https://www.canovesisamalus.cat/media/repository/20260925_subvencions_transport_octubre__2026.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/20260925_subvencions_transport_octubre__2026.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/actualitat/avisos/http://www.canovesisamalus.cat/1-ajuntament/anuncis-oficials/subvencions-transport-estudis-postobligatoris.html.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2564,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "7b7d955035797c53b270bf22035ad80d3912400ceda7986a8345149b1de3a155",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--ea9ed3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--42d66b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-1",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no1__18-1-2016_extraordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no1__18-1-2016_extraordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3268,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "e3b125945c9d13029e0347a852c67898e4dcc6e646c9a4ea18008dd3b8a7f2b1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--42d66b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bcb620",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-2",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no2__25-1-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no2__25-1-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2274,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "63411706f2ca4616a6e174d43bac1afe98e05d2ceb86693016e9113173b4537a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bcb620.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--396d31",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-3",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no3__8-2-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no3__8-2-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5093,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "daddbc8c7cfa10c035a60fa77bcd9ecba8357990340d8bc181942ea21f9b5093",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--396d31.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0c72e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-4",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no4__22-2-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no4__22-2-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4482,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "b5d2ea123e2aeb2c1f99ea15d7f32c70c8a57c846834d9bd4e37ceb720fc9646",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0c72e2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fe7be6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-5",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no5__7-3-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no5__7-3-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3878,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "a4da0d0daeb2e410ba6a5decaf51dd1c9e3a391f9b9e7811d07f90c4805b70c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fe7be6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b528f9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-7",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no7__4-4-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no7__4-4-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1296,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "229a1ac8e78dff63700be76154eed0c567b333710def2d10dbcf568d82161629",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b528f9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7a9459",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-6",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no6__21-3-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no6__21-3-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6638,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "ad00d87d560569cc9ab6b7aaf35c247eccad3cf615bc160a0f95261a616a426b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7a9459.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--90fe52",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-8",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no8__18-4-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no8__18-4-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4230,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "7c7c947c662b1ac8b185bd15966cd3149022ea31f034fe2c36bedf963fff63ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--90fe52.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--013e1a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-9",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no9__2-5-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no9__2-5-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3762,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "c502acce7c46c48df666d5ced8c09c24ce4ba3688a76295fea2c97235a1bf68e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--013e1a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--30132c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-10",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no10__17-5-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no10__17-5-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11647,
+   "pagines": 35,
+   "extraccio": "text-natiu",
+   "sha256": "be8c1f11a506e13bb1a6ccba556f6cf276731b32e2e30aaa5542eba330e6779d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--30132c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--167d16",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08042",
+   "titol": "Acta-12",
+   "url": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no12__13-6-2016_ordinaria.pdf",
+   "data": null,
+   "pdf": "https://www.canovesisamalus.cat/media/repository/documents_oficials/actes_jgl/JGL_2016/acta_jgl_no12__13-6-2016_ordinaria.pdf",
+   "dins_de": "https://www.canovesisamalus.cat/1-ajuntament/consistori-i-govern/juntes-de-govern-local/actes-de-junta-de-govern-local-2016.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3400,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "ad41c001cedd395bfdd2374a64d5ebf1a7c09f4d400266711b492e047a0da935",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--167d16.md"
+  }
+ ],
+ "pendents": 426,
+ "en_curs": true
+}

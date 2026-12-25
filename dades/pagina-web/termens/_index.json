@@ -37,21 +37,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 9,
+  "total": 48,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 9,
-  "documents_text": 9,
+  "documents": 48,
+  "documents_text": 48,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 19494,
+  "paraules": 106187,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 89
+  "pagines_pdf": 353
  },
  "documents": [
   {
@@ -271,8 +271,1209 @@
     "contingut": "base",
     "detall": "O.F. núm. 5: Impost sobre construccions, obres i instal·lacions."
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f67f3c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F. núm. 3: Impost sobre vehicles de tracció mecànica.",
+   "url": "https://www.termens.cat/ajuntament/o-f-num-3-impost-sobre-vehicles-de-traccio-mecanica.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/o-f-num-3-impost-sobre-vehicles-de-traccio-mecanica.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3956,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "59010e6189d72187312276add884f4047ce43ebbb3d3aa3a55489f17729bc726",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f67f3c.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "O.F. núm. 3: Impost sobre vehicles de tracció mecànica."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1c5e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.7: Taxa expedicio autoritzacions i control previ o posterior.",
+   "url": "https://www.termens.cat/ajuntament/o-f-num-7-taxa-expedicio-autoritzacions-i-control-previ-o-posterior.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/o-f-num-7-taxa-expedicio-autoritzacions-i-control-previ-o-posterior.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3424,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "53a462a09c1ad82f523d73395e078d087e1b3ea57cdb82d8b058ff07a7293f97",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1c5e7.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "7"
+     ]
+    },
+    "detall": "O.F.núm.7: Taxa expedicio autoritzacions i control previ o posterior."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--050d5b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 6: Taxa per atorgament de llicències urbanístiques i instal·lacions.",
+   "url": "https://www.termens.cat/ajuntament/6-taxa-atorgament-llicenc-urbanistiques-i-instal-lacions.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/6-taxa-atorgament-llicenc-urbanistiques-i-instal-lacions.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5061,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "52a452183c826488286f61b0561ddcda50090d28c10a81c6b78233e8efb53c4a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--050d5b.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "6"
+     ]
+    },
+    "detall": "O.F.núm. 6: Taxa per atorgament de llicències urbanístiques i instal·lacions."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd3c75",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 9: Taxa per servei de clavegueram.",
+   "url": "https://www.termens.cat/ajuntament/9_-taxa-per-servei-de-clavegueram.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/9_-taxa-per-servei-de-clavegueram.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1120,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "286ecc044ed5f26197cbffc1685db079ba115e778f0bd557aad9de926c19f108",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd3c75.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
+    "detall": "O.F.núm. 9: Taxa per servei de clavegueram."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51909f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 8: Taxa per servei recollida residus urbans.",
+   "url": "https://www.termens.cat/ajuntament/8-taxa-servei-recollida-residus-urbans-1.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/8-taxa-servei-recollida-residus-urbans-1.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1564,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "34f1c5e2ce3db50f0610eb19cd6f5acc91c470ce07ba36465f80176b0e4ec9a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51909f.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "detall": "O.F.núm. 8: Taxa per servei recollida residus urbans."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--839b90",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.10: Taxa per conservació cementiri.",
+   "url": "https://www.termens.cat/ajuntament/10-taxa-per-conservacio-de-cementiri.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/10-taxa-per-conservacio-de-cementiri.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1289,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e23cca0f83e4972ecf228c59ec34846ede3207ce3d82c3387a311d06dd1e9fdd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--839b90.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
+    "detall": "O.F.núm.10: Taxa per conservació cementiri."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8de28b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.12: Taxa per la prestació del servei de veu pública",
+   "url": "https://www.termens.cat/ajuntament/12_-taxa-prestacio-servei-veu-publica.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/12_-taxa-prestacio-servei-veu-publica.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 478,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "213d977767ef97af48480ef60bd442d6a2f22c1c56f4640fa3cf99d6ea6537e4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8de28b.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "12"
+     ]
+    },
+    "detall": "O.F.núm.12: Taxa per la prestació del servei de veu pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62176f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.11: Taxa pel servei de subministrament d’aigua potable",
+   "url": "https://www.termens.cat/ajuntament/11_-taxa-subministrament-aigua-potable.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/11_-taxa-subministrament-aigua-potable.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3082,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "9fdd039a0a151df0329b890b4b4af0a4ea86e6c9536bc8fb281a9090ae9f5444",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62176f.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
+    "detall": "O.F.núm.11: Taxa pel servei de subministrament d’aigua potable"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd4695",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.13: Taxa per aprofitament especial del domini públic local a favor d’empreses o entitats que utilitzen el domini públic per a prestar els serveis de subministraments",
+   "url": "https://www.termens.cat/ajuntament/13_-taxa-aprofitament-especial-domini-public.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/13_-taxa-aprofitament-especial-domini-public.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2125,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "259f7a2601295347c518dfa6ae48d0930b7e44f46bff1ceed01dbfdc1108474c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd4695.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "13"
+     ]
+    },
+    "detall": "O.F.núm.13: Taxa per aprofitament especial del domini públic local a favor d’empreses o entitats que utilitzen el domini públic per a prestar els serveis de subministraments"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a66b95",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.14: Taxa per ocupacions del subsòl, el sòl i la volada de la via pública.",
+   "url": "https://www.termens.cat/ajuntament/14_-taxa-per-ocupacio-de-sol-subsol-i-volada.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/14_-taxa-per-ocupacio-de-sol-subsol-i-volada.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1764,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "6964a086480b3190f693ec4071938ca6375cabfbc366775872ee282fc49a3c3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a66b95.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "14"
+     ]
+    },
+    "detall": "O.F.núm.14: Taxa per ocupacions del subsòl, el sòl i la volada de la via pública."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf4db8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.16: Taxa per l’obertura de sondatges o rases en terrenys d´ús públic i qualsevol remoguda en la via pública del paviment de les vorere",
+   "url": "https://www.termens.cat/ajuntament/16_-taxa-per-obertura-de-sondatges.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/16_-taxa-per-obertura-de-sondatges.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1251,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "58a89725ff56145c89db034fd01029176c996621cdc2cceb328d14ad6bceb8cd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf4db8.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "16"
+     ]
+    },
+    "detall": "O.F.núm.16: Taxa per l’obertura de sondatges o rases en terrenys d´ús públic i qualsevol remoguda en la via pública del paviment de les vorere"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--80e19e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.15: Taxa per serveis d'instal·lacions municipals, esportives i piscines.",
+   "url": "https://www.termens.cat/ajuntament/15-taxa-per-serveis-dinstal-lacions-municipals-esportives-i-piscines-1.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/15-taxa-per-serveis-dinstal-lacions-municipals-esportives-i-piscines-1.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1456,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3e45eb9c3496112d320e3401ccfd7df866bc5b34efac36bc4af46861b9578599",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--80e19e.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "detall": "O.F.núm.15: Taxa per serveis d'instal·lacions municipals, esportives i piscines."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--012791",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.17: Taxa per la instal·lació de plaques identificadores de les finques urbanes.",
+   "url": "https://www.termens.cat/ajuntament/17_-taxa-instal-lacio-plaques-identificadores.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/17_-taxa-instal-lacio-plaques-identificadores.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 673,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4aa1eeb848881c64970d6cc85cae07c4ea8eef9dbdad2569f2990b4556a9d073",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--012791.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
+    "detall": "O.F.núm.17: Taxa per la instal·lació de plaques identificadores de les finques urbanes."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00207f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.18: Taxa per l’ocupació de terrenys d’us públic amb mercaderies, materials de construcció, runes, tanques, puntals, estíntols, bastides i altres instal·lacions anàlogues.",
+   "url": "https://www.termens.cat/ajuntament/18_-taxa-ocupacio-terrenys-us-public.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/18_-taxa-ocupacio-terrenys-us-public.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1625,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "659f8513daf8df0c0f96125f30c79c9f320a4a9576d030510a36b2590d762746",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00207f.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "18"
+     ]
+    },
+    "detall": "O.F.núm.18: Taxa per l’ocupació de terrenys d’us públic amb mercaderies, materials de construcció, runes, tanques, puntals, estíntols, bastides i altres instal·lacions anàlogues."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e3f7b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm.19: Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d’ús públic i indústries del carrer i ambulants i rodatges cinematogràfics.",
+   "url": "https://www.termens.cat/ajuntament/19_-taxa-de-parades-i-barraques.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/19_-taxa-de-parades-i-barraques.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1323,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d7f00a3a8f823c32cbc6ba2ec593391f5c4b51ebf7fd54d4a5a2e5c19e1bc59f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e3f7b.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "19"
+     ]
+    },
+    "detall": "O.F.núm.19: Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d’ús públic i indústries del carrer i ambulants i rodatges cinematogràfics."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c27020",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 20: Taxa per trànsit de ramats.",
+   "url": "https://www.termens.cat/ajuntament/20_-taxa-per-transit-de-ramats.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/20_-taxa-per-transit-de-ramats.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 877,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7e5031eb0436eefca1b69d2eff9729ded4ffd7f08b3a713be82cf2ec8e504ea6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c27020.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "20"
+     ]
+    },
+    "detall": "O.F.núm. 20: Taxa per trànsit de ramats."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a7d72",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 21: Taxa per la tramitació i expedició de documents, autoritzacions administratives i llicències.",
+   "url": "https://www.termens.cat/ajuntament/21_-taxa-tramitacio-i-expedicio-de-documents_-autoritzacions-administraves-i-llicencies.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/21_-taxa-tramitacio-i-expedicio-de-documents_-autoritzacions-administraves-i-llicencies.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 917,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ece81e36a4b27c998814548982caa87711a03ada3086e5bd1a9aa2fe1275e49c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a7d72.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "21"
+     ]
+    },
+    "detall": "O.F.núm. 21: Taxa per la tramitació i expedició de documents, autoritzacions administratives i llicències."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4f4f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 23: Ordenança fiscal reguladora de la tinença d’animals potencialment perillosos i atorgament de llicències de tinença.",
+   "url": "https://www.termens.cat/ajuntament/23_-taxa-tinenca-animals-cast_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/23_-taxa-tinenca-animals-cast_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1812,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "029410b72e6691498b1656b8388a753f513343271142939b88ce9908d9dff678",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4f4f3.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "23"
+     ]
+    },
+    "detall": "O.F.núm. 23: Ordenança fiscal reguladora de la tinença d’animals potencialment perillosos i atorgament de llicències de tinença."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4f4f2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 22: Taxa per les entrades de vehicles a través de les voreres i les reserves de la via pública per aparcament, càrrega i descàrrega de mercaderies de qualsevol mena.",
+   "url": "https://www.termens.cat/ajuntament/22_-taxa-per-entrada-vehicles-a-traves-de-voreres.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/22_-taxa-per-entrada-vehicles-a-traves-de-voreres.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2188,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "12055480566c462ec4cd4a366fa97871083fd7451cc91da72d4fe22c1ffc0776",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4f4f2.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "22"
+     ]
+    },
+    "detall": "O.F.núm. 22: Taxa per les entrades de vehicles a través de les voreres i les reserves de la via pública per aparcament, càrrega i descàrrega de mercaderies de qualsevol mena."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--924e79",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 24: Ordenança general d’imposició de contribucions especials.",
+   "url": "https://www.termens.cat/ajuntament/24_-orden_-imposicio-contrib_-especials.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/24_-orden_-imposicio-contrib_-especials.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3476,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "16116b938a602b82081276d9e56bc4c3aa9a8423135cc4c950db0af533606a11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--924e79.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "24"
+     ]
+    },
+    "detall": "O.F.núm. 24: Ordenança general d’imposició de contribucions especials."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e3b6b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 25: Ordenança reguladora del servei de taxi.",
+   "url": "https://www.termens.cat/ajuntament/25_-orden_-servei-de-taxi.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/25_-orden_-servei-de-taxi.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3090,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "ab4a7f48f5b1d9c355129573031e8d131a42c6a2352dcf3406d5ff83757ebe02",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e3b6b.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "O.F.núm. 25: Ordenança reguladora del servei de taxi."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5f1a89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "Prestacio servei xarxa wireless",
+   "url": "https://www.termens.cat/ajuntament/26-prestacio-servei-xarxa-wireless.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/26-prestacio-servei-xarxa-wireless.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1161,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "cf79fcd76c0688d3bd3d1c21319c815c23710693b8b940aa78e8fbc13c38f1fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5f1a89.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "26"
+     ]
+    },
+    "detall": "Prestacio servei xarxa wireless"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fb903",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 27: Ordenança reguladora del preu públic prestació servei llar d’infants en el centre “Lo Carrilet”.",
+   "url": "https://www.termens.cat/ajuntament/o-f-num-27-ordenanca-reguladora-del-preu-public-prestacio-servei-llar-d2019infants-en-el-centre-201clo-carrilet201d.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/o-f-num-27-ordenanca-reguladora-del-preu-public-prestacio-servei-llar-d2019infants-en-el-centre-201clo-carrilet201d.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1102,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "79b0aa1f123512a4fe5d7bc3b9212eea38b825a45cc422025343eab15e515c04",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fb903.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "O.F.núm. 27: Ordenança reguladora del preu públic prestació servei llar d’infants en el centre “Lo Carrilet”."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6e1aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 28: Ordenança reguladora de la taxa per ocupació del domini públic local amb taules, cadires, tribunes, taulats i altres elements anàlegs amb finalitat lucrativa.",
+   "url": "https://www.termens.cat/ajuntament/28_-taxa-per-ocupacio-del-domini-public-locals-amb-taules_-cadires_-tribunes_-taulats-i-altres-elements-analegs-amb-finalitat-lucrativa.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/28_-taxa-per-ocupacio-del-domini-public-locals-amb-taules_-cadires_-tribunes_-taulats-i-altres-elements-analegs-amb-finalitat-lucrativa.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1331,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f453c90cca1afcedadbad40a478b06d0278c1f429e60c8720f13b7a40e1eca70",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6e1aa.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "28"
+     ]
+    },
+    "detall": "O.F.núm. 28: Ordenança reguladora de la taxa per ocupació del domini públic local amb taules, cadires, tribunes, taulats i altres elements anàlegs amb finalitat lucrativa."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67dcfa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 30: Taxa per drets d’examen per a les proves d’accés a les places convocades",
+   "url": "https://www.termens.cat/ajuntament/30-taxa-per-drets-d2019examen-per-a-les-proves-d2019acces-a-les-places-convocades.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/30-taxa-per-drets-d2019examen-per-a-les-proves-d2019acces-a-les-places-convocades.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 601,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c7d6482b1403f3465cb40c87c4c73c3a30b1aa1ec00bd9fdbfceb8934f0f9bcf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67dcfa.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "30"
+     ]
+    },
+    "detall": "O.F.núm. 30: Taxa per drets d’examen per a les proves d’accés a les places convocades"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac1085",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 29: Celebració matrimoni civil.",
+   "url": "https://www.termens.cat/ajuntament/29_-celebracio-matrimoni-civil_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/29_-celebracio-matrimoni-civil_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 602,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "05643c6f422644b104b3adfa0b5f632608a613ce48059ea70762efa4b4493bc1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac1085.md",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "29"
+     ]
+    },
+    "detall": "O.F.núm. 29: Celebració matrimoni civil."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af40be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 31: Preu públic per a la inscripció i assitència als cursos, tallers, seminaris i altres activitats formatives organitzades per l'Ajuntament de Térmens.",
+   "url": "https://www.termens.cat/ajuntament/31_-preu-public-per-a-la-inscripcio-i-assistencia-als-cursos-i-tallers-organitzades-per-l2019ajuntament-de-termens.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/31_-preu-public-per-a-la-inscripcio-i-assistencia-als-cursos-i-tallers-organitzades-per-l2019ajuntament-de-termens.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 896,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "14f58d7c0ae5416ee41dd6369bf1f621921296b17994a04bac67d1f776b59dc3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af40be.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "31"
+     ]
+    },
+    "detall": "O.F.núm. 31: Preu públic per a la inscripció i assitència als cursos, tallers, seminaris i altres activitats formatives organitzades per l'Ajuntament de Térmens."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--279844",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25220",
+   "titol": "O.F.núm. 32: Preu públic per la prestació dels serveis de la plataforma elevadora.",
+   "url": "https://www.termens.cat/ajuntament/32_-ordenanca-pp-lloguer-plataforma-elevadora-1.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/32_-ordenanca-pp-lloguer-plataforma-elevadora-1.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2054,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "546c4980bca654f6332097687b3ffed8e2c25c447741163f68dbd627caed83df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--279844.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "32"
+     ]
+    },
+    "detall": "O.F.núm. 32: Preu públic per la prestació dels serveis de la plataforma elevadora."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aacebe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "1. Acta de la sessió de constitució de la nova corporació 2015-2019",
+   "url": "https://www.termens.cat/ajuntament/1_constitucio.pdf",
+   "data": "2015",
+   "pdf": "https://www.termens.cat/ajuntament/1_constitucio.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1646,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "caf889976b7b003dc5c5cca5617634350acdb4c1289b10352b708fc3a792b27b",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aacebe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--da562f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "2. Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/2_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/2_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2018,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "3ea97daa3b81dc569cffe350e18aac727fbbb77c49a6fa3b3e00665d38fbcd38",
+   "format": "pdf",
+   "avisos": "6 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--da562f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--015478",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "4.Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/4_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/4_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2531,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "c239ba54cc2b0b038d3aa7f13808c64e98e882102ce5f232e9e5f48a68d93e39",
+   "format": "pdf",
+   "avisos": "6 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--015478.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e4012e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "3. Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/3_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/3_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5545,
+   "pagines": 14,
+   "extraccio": "mixt",
+   "sha256": "317bb8506a84e60806878da805d964252a32c7a843d248bf1ce1ae6adadfffb2",
+   "format": "pdf",
+   "avisos": "13 de 14 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e4012e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd8b29",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "5.Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/5_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/5_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4155,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "a526ff5d4c860e35cb9de53e1aed1f567b3a3db8a80baa346888776c7ecb1b0d",
+   "format": "pdf",
+   "avisos": "9 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd8b29.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d163a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "6.Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/6_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/6_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4653,
+   "pagines": 12,
+   "extraccio": "mixt",
+   "sha256": "aebf53be27cd7b24c3cdcf5ca7c0313a75b7333dfd531d02863769a3ec9164dd",
+   "format": "pdf",
+   "avisos": "10 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d163a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8b5a0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "7.Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/7_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/7_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3550,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "8e800553f1de017ae7295c5bd156175eb4e99a3a9b37046634d91d217be5c15d",
+   "format": "pdf",
+   "avisos": "8 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8b5a0b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--925ae3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "8.Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/8_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/8_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1136,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "bdfbbf5a35351daf5aa49c7ea5e100a35a69446709288b6cbf8d909c4194a3eb",
+   "format": "pdf",
+   "avisos": "4 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--925ae3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cb47ef",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "9.Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/9_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/9_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2928,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "c72714532141be969f489f66142019d75f5c5923856e9649329810e49c1a5313",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cb47ef.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8e3f73",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "10.Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/10_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/10_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3167,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "98f6e00427125b54fc21ff8c21628d60e5e3b0fe533653b7a8f7f549cecbe6b1",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8e3f73.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c067a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25220",
+   "titol": "12.Acta de la sessió plenària",
+   "url": "https://www.termens.cat/ajuntament/12_.pdf",
+   "data": null,
+   "pdf": "https://www.termens.cat/ajuntament/12_.pdf",
+   "dins_de": "https://www.termens.cat/ajuntament/actes-del-plens",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5066,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "8905c38cd38f6ab85e3c0fe8db7a31956f1e93096de0df2e74c834a4f0edb42c",
+   "format": "pdf",
+   "avisos": "15 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c067a1.md"
   }
  ],
- "pendents": 291,
+ "pendents": 252,
  "en_curs": true
 }

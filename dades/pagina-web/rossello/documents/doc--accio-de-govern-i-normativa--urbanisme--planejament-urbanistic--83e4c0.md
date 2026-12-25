@@ -1,0 +1,208 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--83e4c0"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25189"
+titol: "10DETALLSCONSTRUCTIUS"
+url: "https://www.rossello.cat/fitxers/urbanisme/obertura-nou-vial-sector-sud-1/10DETALLSCONSTRUCTIUS.pdf"
+pdf: "https://www.rossello.cat/fitxers/urbanisme/obertura-nou-vial-sector-sud-1/10DETALLSCONSTRUCTIUS.pdf"
+pagines: 1
+paraules: 424
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+SECCIÓ TIPUS
+
+Il DESGUÀS NATURAL
+
+Escala: 1/25
+
+XARXA DEREG Ò SECCIÓ TRANSVERSAL EN TERRAPLENAT — One DS TIPUS
+
+'
+DOBLE TRACTAMENT SUPERFICIAL 29 29
+DTS TRES GRAVETES Il EMULSIÓ EN DOS REGS —t— —o
+RASANT NOU VIAL AMB BASE TOT-Ú ARTIFICIAL Va /
+
+BASE NOU VIAL AMB TOT-Ú ARTIFICIAL
+BASE 30 cm. COMPACTAT 9890 PM
+
+SÒL SELECCIONAT DE L'EXCAVACIÓ
+COMPACTAT AL 9599 PM.
+
+CANONADA DE POLIETILÈ QZ 400 mm. DN.
+
+DOBLE CAPA, CORRUGAT EXTERIOR, LLIS INTERIOR (::..
+SAULÓ GARBELLAT 9599 PM È
+
+BASE 30 cm. COMPACTAT 9806 PM VA — 3
+SL Sa a a nt mana Teia et ETA, 2
+
+, TERRAPLÈ AMB MATERIAL D'APORTACIÓ Dra rarna
+
+77
+
+EN TONGADES em CONTACTA IEC NIT IE EET EE NET IE ET ET NEE ET EE Net RT
+Es a a
+RA EI EE A EE ES A
+AA TE P EE EE L i ISISISIRIROIXXOXXII
+
+TERRENY NATURAL
+NETEJA 1 ESBROSADA DEL TERRENY. 30 cm. DE FONDÀRIA
+
+- : NN RT IS Ç
+MN EN 2 IS IP SS PSI SS IS IS UES L NN NN i / SIS SIS
+
+DOBLE TRACTAMENT SUPERFICIAL
+
+DTS TRES GRAVETES I EMULSIÓ EN DOS REGS
+
+SECCIÓ TRANSVERSAL EN EXCAVACIÓ
+
+l RASANT NOU VIAL AMB BASE TOT-Ú ARTIFICIAL
+BASE 30 cm. COMPACTAT 9890 PM
+
+NETEJA 1 ESBROSADA DEL TERRENY. 30 cm. DE FONDÀRIA
+
+NOU COL.LECTOR EXCAVACIÓ PER A CAIXA DE PAVIMENT:/N La res A
+D'AIGUES PLUVIALS N — /
+PE G400mm. DN. UC el /
+SR 1
+
+-- CUNETA FORMIGÓ
+
+ni
+
+a re Vera
+Tm
+
+RUA qai y—
+
+// CUNETA DESGUÀS
+
+VIAL
+
+DETALL CUNETA DESGUÀS
+
+Escala: 1/20
+
+calçada 7m
+
+-— FD -——- —-——- XV
+
+Escala: 1/100
+
+PE i 8400mm. DN.
+TRONETA DE RECOLLIDA /
+
+SECCIÓ DESVIAMENT DESGUÀS NATURAL
+
+EIX NOU VIAL
+
+AL.
+
+DETALL BROQUET D'ENTRADA
+Il SORTIDA EN TERRAPLÈ
+
+70
+DA
+
+Escala:
+
+G4dom
+
+CI
+
+TT eeT———— 20
+
+i
+EA Alçat sortida broquet
+I os
+
+20 I
+
+T
+'
+
+l PE g400mm. DN.
+
+ES e
+
+T——E—— —
+
+70
+
+I DE 20
+
+Tim.
+
+ela DD A A
+
+I , -
+PLANTA DESVIAMENT DESGUÀS NATURAL DETALL SECCIÓ A os romnat menar tas roRMSÓ JAcER
+
+Escala: 1/100
+
+DS Planta broquet
+
+QL
+
+EU
+
+1/40
+
+si
+
+A
+I. g40cm
+
+60
+
+20
+
+Secció A
+
+QUADRE DE CARECTERÍSTIQUES
+
+I 20
+MATERIALS
+
+TIPUS DE CONTROL
+
+COEFICIENTS SEGURETAT
+
+FORMIGÓ
+
+ACER
+
+EXECUCIÓ
+
+FORMIGÓ JACER J ESFORÇ
+
+Escala: 1/25 HA-25-P20lla J B5008
+
+ESTADISTIC
+
+NORMAL
+
+NORMAL
+
+as 1,50 ass115/ 8s-1,50
+
+sy AJUNTAMENT DE
+
+ROSSELLÓ Obertura nou vial sector SUD-1
+
+Projecte d' Urbanització VALERI MAS I BOLDÚ :: ARQUITECTE Obertura nou vial sector SUD-1
+
+DETALLS CONSTRUCTIUS
+
+10
+
+ROSSELLÓ - ABRIL 2016
+
+é
+

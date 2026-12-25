@@ -189,21 +189,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 112,
+  "total": 138,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 112,
-  "documents_text": 108,
+  "documents": 138,
+  "documents_text": 134,
   "sense_text": 0,
   "errors": 2,
-  "paraules": 337892,
+  "paraules": 426513,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 676
+  "pagines_pdf": 843
  },
  "documents": [
   {
@@ -3712,8 +3712,757 @@
     },
     "detall": "Taxa per l'ocupació de terrenys d'us públic amb taules i cadires amb finalitat lucrativa"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e9824",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per expedició de documents administratius",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_16_-_Taxa_per_expedicio_de_documents_administratius.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_16_-_Taxa_per_expedicio_de_documents_administratius.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1013,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2998fa04b6a383105218cae3fc11897e1cf0cc4a98cc6b9dcd6ef5c43f968057",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e9824.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
+    "detall": "Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9376b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per la llicència d'autotaxi",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_18_-_Taxa_per_llicencia_autotaxi.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_18_-_Taxa_per_llicencia_autotaxi.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 774,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "43300cdde1aecfaeebee83278bc2f1f2f1822aea7e4b7e92c2b9932447a01365",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9376b.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
+    "detall": "Taxa per la llicència d'autotaxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1dc97e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per llicències o comprovació d'actes o actuacions comunicades en matèria d'urbanisme",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_20_-_taxa_per_llicencies_o_comprovacio_activitats_en_materia_durbanisme.2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_20_-_taxa_per_llicencies_o_comprovacio_activitats_en_materia_durbanisme.2025.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2315,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f2a06b0815c6569cdad2f735937ab55c33486cd5e330f51899ee315709d2540a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1dc97e.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
+    "detall": "Taxa per llicències o comprovació d'actes o actuacions comunicades en matèria d'urbanisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b408e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per la prestació dels serveis intervenció administrativa en l'activitat del ciutadans i les empreses a través del sotmetiment a llicència o comunicació, així com pels controls posteriors a l'inici de l'activitat, els controls periòdics i les revisions periòdiques",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_21_-_taxa_per_la_prestacio_dels_serveis_intervencio_administrativa.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_21_-_taxa_per_la_prestacio_dels_serveis_intervencio_administrativa.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1950,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "86426968af4915a726ddddda3a8041c5a77245fe09bdd828ec04bdd27c819e10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b408e7.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
+    "detall": "Taxa per la prestació dels serveis intervenció administrativa en l'activitat del ciutadans i les empreses a través del sotmetiment a llicència o comunicació, així com pels controls posteriors a l'inici de l'activitat, els controls periòdics i les revisions periòdiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ee6ee1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per la prestació servei escola bressol",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_24_-__taxa_per_la_prestacio_servei_escola_bressol.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_24_-__taxa_per_la_prestacio_servei_escola_bressol.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1033,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "70029b0b330150a455989ea6d62e18da5abe57c3bc6898b20a835a2d95a1fa07",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ee6ee1.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "detall": "Taxa per la prestació servei escola bressol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6bf8c5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per prestació de serveis de cementiris",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_26_-_taxa_per_prestacio_de_serveis_de_cementiris.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_26_-_taxa_per_prestacio_de_serveis_de_cementiris.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1224,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "808f02a3c78ddf11474fe45c39fc9a7e6ea26760e4f2f7de557a586c8bc3afcb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6bf8c5.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "26"
+     ]
+    },
+    "detall": "Taxa per prestació de serveis de cementiris"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--048d5f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa pel servei de clavegueram",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_27_-_Taxa_pel_servei_de_clavegueram.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_27_-_Taxa_pel_servei_de_clavegueram.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1388,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8dc63f823a1c7a91050c748e55c6306adb79f5f7889b52985169332d7ec3f732",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--048d5f.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "27"
+     ]
+    },
+    "detall": "Taxa pel servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d1e71",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per prestació del servei de gestió de residus municipals",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_28_-_taxa_per_prestacio_del_servei_de_gestio_de_residus_municipals_avancat.2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_28_-_taxa_per_prestacio_del_servei_de_gestio_de_residus_municipals_avancat.2025.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3069,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c239aa46da900e52b807642c35377e5fd1687f71352f050397eb00f786ae9204",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d1e71.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "28"
+     ]
+    },
+    "detall": "Taxa per prestació del servei de gestió de residus municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b4066",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa pel subministrament aigua",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_29_-_taxa_pel_subministrament_aigua.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_29_-_taxa_pel_subministrament_aigua.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1352,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5349279d1010d327a3af4272b1108b284e6dcbdb4cd436c365a64193ac179352",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b4066.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
+    "detall": "Taxa pel subministrament aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e1259",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_32_-_taxa_per_retirada_de_vehicles.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_32_-_taxa_per_retirada_de_vehicles.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 580,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fdf89e511262d72ed686d3ec2281b3af2816f236b6a3130144760572be2d3dae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e1259.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "32"
+     ]
+    },
+    "detall": "Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f94fc9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Preu públic per la prestació del servei d'atenció domiciliària",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_38_-_preu_public_prestacio_del_servei_datencio_domiciliaria.2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_38_-_preu_public_prestacio_del_servei_datencio_domiciliaria.2025.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1982,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8ee937d24ff1c60bdaff205c0a9674c6bbedd96862b02618bf2d542705f707fa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f94fc9.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "38"
+     ]
+    },
+    "detall": "Preu públic per la prestació del servei d'atenció domiciliària"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e60a3c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Ordenança fiscal general reguladora de contribucions especials",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_37_-_Ordenanca_general_reguladora_de_contribucions_especials.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_37_-_Ordenanca_general_reguladora_de_contribucions_especials.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3849,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5f140db2afa33ab3f63579cc860043589f7a3c45da8c286c60b52a21c83068ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e60a3c.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "37"
+     ]
+    },
+    "detall": "Ordenança fiscal general reguladora de contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d37a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Taxa per la utilització instal·lacions municipals",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_41_-__taxa_instal.lacions_municipals.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_41_-__taxa_instal.lacions_municipals.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 373,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "38f4f678161a90b0699e9df44f4117c8e19cf33ecafc097fc3cf99beb657f9d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d37a2.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "41"
+     ]
+    },
+    "detall": "Taxa per la utilització instal·lacions municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c88e51",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Ordenança fiscal recàrrec sobre l'Ibi dels immobles d'ús residencial que es troben desocupats amb caràcter permanent",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_40_-_ordenanca_fiscal_recarrec_ibi_sobre_habitages_desocupats_permane.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_40_-_ordenanca_fiscal_recarrec_ibi_sobre_habitages_desocupats_permane.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2164,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b612a585a5db4940cc4bdd4579589d39af599354acec59e61933e28d6cff0d74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c88e51.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "40"
+     ]
+    },
+    "detall": "Ordenança fiscal recàrrec sobre l'Ibi dels immobles d'ús residencial que es troben desocupats amb caràcter permanent"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--edf73f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08306",
+   "titol": "Ordenança general reguladora dels Preu públic",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_42_-_preu_public_.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_fiscal/2025/of_42_-_preu_public_.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenances-fiscals-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 642,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c646ca4fd87dedf47e479b62c62144fabae523bf0b12262404b355a80d90ea48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--edf73f.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "42"
+     ]
+    },
+    "detall": "Ordenança general reguladora dels Preu públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e30d55",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament horts urbans",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_horts_urbans_Vilalba_Sasserra.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_horts_urbans_Vilalba_Sasserra.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3470,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "8b133e6b717fa7160245b8c1c376b0cd1fb47b4bcd962f2f217801e8e7e69461",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e30d55.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dd7cc8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament Mercat Municipal",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/reglament_mercat.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/reglament_mercat.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5156,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "2c8427062ab03660994284a53b98ccecd621df8a0cf889f81c9d18fafded8dd0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dd7cc8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c34e58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament municipal d'aigües",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/REGLAMENT_MUNICIPAL_D_AIGuES__ultima_versio_.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/REGLAMENT_MUNICIPAL_D_AIGuES__ultima_versio_.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 16332,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "2e7bd4439926a3dc5a1fa1fa2ffd1c06d493506e993fc3cf033a2c1244a9b1a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c34e58.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7a21b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament arxiu municipal",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_arxiu_municipal.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_arxiu_municipal.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5490,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "af79d9f52d6cd45535805cdf7ebf38e024e5ed11d297bf304b804cda273eb31b",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7a21b0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0cac7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament regulador del servei de la llar d'infants",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/REGLAMENT_REGULADOR_DEL_SERVEI_DE_LA_LLAR_D_INFANTS_EL_DEFINITIU.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/REGLAMENT_REGULADOR_DEL_SERVEI_DE_LA_LLAR_D_INFANTS_EL_DEFINITIU.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1042,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7028667b5580bdb2930a148378b4d7444c519e6a1fb804c41e28ca8235aa6b90",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0cac7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7f8b98",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament de creació i funcionament de la seu electrònica",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_de_creacio_i_funcionament_de_la_seu_electronica.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_de_creacio_i_funcionament_de_la_seu_electronica.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1020,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b697a21560a9311823ae127c0a8a229545b4f87fc56b612a81955c5be4e5115c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7f8b98.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--023a6b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament de funcionament del servei d'atenció domiciliària",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_del_servei_d_atencio_domiciliaria.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_del_servei_d_atencio_domiciliaria.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6623,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "8f31884e61c33e025def3054bcdda0f285e7d83d038dd51efd3aa9d999f787c1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--023a6b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ce339",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament cementiri municipal",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_cementiri_municipal.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_cementiri_municipal.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4340,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "fbd2b6e0e281ca7e93c70149a9c3fbba7ff1f2945519c22d03fde98a38d4b17c",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ce339.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--70420a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Reglament taxi",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_Taxi.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Reglament_Taxi.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4140,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "d1a1022912e9ec04c43e13d478e96b1e012e721e1fdf1adc691b03565f8763b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--70420a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3812e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Ordenança municipal reguladora del civisme i la convivència",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Ordenanca_Civisme_i_Convivencia.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Ordenanca_Civisme_i_Convivencia.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10222,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "fa2f43628fcd1120ecadb8758fc34391580a0a3ce1b037ff6f96392d5847b13a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3812e2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--82fe21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08306",
+   "titol": "Ordenança reguladora de la tinença d'animals de companyia i especial regulació de la tinença de gossos potencialment perillosos",
+   "url": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Ordenanca_Reguladora_de_la_tinenca_d_animals_de_companyia_i_especial_regulacio_de_la_tinenca_de_gossos_perillosos.pdf",
+   "data": null,
+   "pdf": "https://www.vilalbasasserra.cat/media/repository/documents_oficials/normativa_general/Ordenanca_Reguladora_de_la_tinenca_d_animals_de_companyia_i_especial_regulacio_de_la_tinenca_de_gossos_perillosos.pdf",
+   "dins_de": "https://www.vilalbasasserra.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments/ordenances-reguladores-i-reglaments.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7078,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "6725c059b2fff67b04c97ddc024f30c65d7cc8f20b2e93786941d8eb60eaca87",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--82fe21.md"
   }
  ],
- "pendents": 218,
+ "pendents": 192,
  "en_curs": true
 }

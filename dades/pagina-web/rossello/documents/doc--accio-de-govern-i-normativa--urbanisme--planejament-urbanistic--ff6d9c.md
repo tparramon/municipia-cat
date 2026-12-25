@@ -1,0 +1,106 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ff6d9c"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25189"
+titol: "05bDEFINICIGEOMTRICAEST"
+url: "https://www.rossello.cat/fitxers/urbanisme/obertura-nou-vial-sector-sud-1/05bDEFINICIGEOMTRICAEST.pdf"
+pdf: "https://www.rossello.cat/fitxers/urbanisme/obertura-nou-vial-sector-sud-1/05bDEFINICIGEOMTRICAEST.pdf"
+pagines: 1
+paraules: 377
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+255.24
+
+267.504 Lo
+mDT -—
+o u
+xx y
+
+———éeÉ——-l—I— SL ——
+
+8N 257, 5N 4
+ç 6N 297,66 NA gocomm. 1
+T 257 01,66 u 25727 NH
+c 250,51 ' . . ALINEA L 255.19
+amena TA Te. buneres desguàs N-230
+Llums -- X I . Tue, existents
+N summa Tm - N i RS h:
+m-— -—— A y v N
+Luueeeet Ç EN S/e $
+m———— : h Ú te Ei N
+2595 N
+/ X 1 Q dl N
+259.50 , I
+I I 4 3 N
+i S si N
+I I G/s ,
+N I E/ E: :
+I N I N
+l N o
+259.54 hi
+, 255.18
+RX 257.68 l 257.6 i
+LLEGENDA PROPOSTA LLEGENDA SENYALITZACIÓ VERTICAL LLEGENDA SERVEIS EXISTENTS P
+—————— , , mama — COLLECTORS UNITARIS EXISTENTS I
+BASE 30cm. AMB TOTU ARTIFICIAL, 9890 PM SENYALITZACIÓ EXISTENT Te) POU DE REGISTRE EXISTENT
+acabat DOBLE TRACTAMENT SUPERFICIAL nm — — — XARXA DRENATGE N-230 EXISTENT I
+. N / R-1 CEDIU EL PAS mana XARXA DE REG EXISTENT I
+— — — — TRAMS AMB CUNETA DE DESGUÀS de formigó 1m EE — CANONADA XARXA DE REG A DESVIAR I
+R-402: INTERSECCIÓ DE SENTIT GIRATORI OBLIGAT l
+PROPOSTA CANONADA XARXA DE REG 0) XARXA D'ABASTAMENT D'AIGUA Ú
+Jr és —s— CANONADA DESGUÀS . as CANONADA AIGUA LLEIDA VELLA g 1000 mm. I
+SENYALITZACIÓ PROPOSADA de 135 cm costat, reflexiva nivell II CANONADA AIGUA LLEIDA NOVA g 200 mm. I
+. I
+LLEGENDA MOVIMENT DE TERRES XV Ri CEDIUELPAS XARXA DE MITJA I BAIXA TENSIÓ
+—— — —/— LÍNIA AÈRIA DE MITJA TENSIÓ 55.40
+a —24005 — COTA PROPOSTA RASANT En R-2 ATURADA OBLIGATORIA —  LÍNA SOTERRADA DE MITJA TENSIÓ
+240,10 COTA TERRENY NATURAL . be ESTACIÓ TRANSFORMADORA EXISTENT
+111098 PENDENT PROPOSADA R301 —VELOCITAT MAXIMA XARXA DE TELECOMUNICACIONS
+TERRAPLÈ SECCIÓ TRANSVERSAL 3 R401a PAS OBLIGATORI mm mt LÍNASOTERRADA FIBRA ÒPTICA
+—umn mn LÍNIA AÈRIA EXISTENT TELEFONIA
+DESMUNT 5 —é— — LÍNIA SOTERRADA EXISTENT TELEFONIA I
+
+CEDIU EL PAS /
+SENYAL EXISTENT
+
+SENTIT GIRATORI
+SENYAL EXISTENT
+
+254.
+
+L
+
+VUA1LAHYHVO
+
+sy AJUNTAMENT DE
+
+a a ROSSELLÓ
+
+Projecte d' Urbanització
+
+Obertura nou vial sector SUD-1
+
+VALERI MAS I BOLDÚ :: ARQUITECTE
+
+Obertura nou vial sector SUD-1
+
+ROSSELLÓ - ABRIL 2016
+
+ESCALA GRÀFICA 1/500
+
+A3
+
+En El 1 I
+0 5 10m
+
+20m
+
+T
+
+V-5
+

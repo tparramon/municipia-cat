@@ -4,60 +4,61 @@
   "nom": "Benavent de Segrià",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.benaventdesegria.cat",
+  "web": "https://www.benaventdesegria.cat",
   "slug_portal": "benaventdesegria"
  },
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-    "url": "https://www.benaventdesegria.cat/ajuntament/nnss-planejament-urbanistic-de-benavent-de-segria"
-   },
-   {
-    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-    "url": "https://www.benaventdesegria.cat/ajuntament/actes-plens"
-   },
-   {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "https://www.benaventdesegria.cat/ajuntament/reglaments-ordenances-i-normatives"
-   },
-   {
-    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "https://www.benaventdesegria.cat/tramits/perfil-contractant"
-   },
-   {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "https://www.benaventdesegria.cat/actualitat/noticies/l2019ajuntament-de-benavent-de-segria-mante-les-ordenances-fiscals-per-al-2027-i-incorpora-noves-bonificacions-a-la-plusvalua"
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.benaventdesegria.cat/pressupostos-participatius-2021"
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 0,
+  "total": 1,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 0,
-  "documents_text": 0,
+  "documents": 1,
+  "documents_text": 1,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 0,
+  "paraules": 307,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 0
+  "pagines_pdf": 2
  },
- "documents": [],
- "pendents": 0,
- "avisos": [
-  "https://www.benaventdesegria.cat/ajuntament/nnss-planejament-urbanistic-de-benavent-de-segria: ValueError: https://www.benaventdesegria.cat/ajuntament/nnss-planejament-urbanistic-de-benavent-de-segria: els 13 documents que enllaca són fora de la seva carpeta (/ajuntament/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica.",
-  "https://www.benaventdesegria.cat/ajuntament/reglaments-ordenances-i-normatives: ValueError: https://www.benaventdesegria.cat/ajuntament/reglaments-ordenances-i-normatives: els 13 documents que enllaca són fora de la seva carpeta (/ajuntament/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica.",
-  "https://www.benaventdesegria.cat/actualitat/noticies/l2019ajuntament-de-benavent-de-segria-mante-les-ordenances-fiscals-per-al-2027-i-incorpora-noves-bonificacions-a-la-plusvalua: ValueError: https://www.benaventdesegria.cat/actualitat/noticies/l2019ajuntament-de-benavent-de-segria-mante-les-ordenances-fiscals-per-al-2027-i-incorpora-noves-bonificacions-a-la-plusvalua: els 13 documents que enllaca són fora de la seva carpeta (/actualitat/noticies/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica."
- ]
+ "documents": [
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--a2ece8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25053",
+   "titol": "Tríptic informatiu",
+   "url": "https://www.benaventdesegria.cat/pressupostos-participatius-2021/contingut-triptic-difusio-pres-part-benavent_v22.pdf",
+   "data": "2021",
+   "pdf": "https://www.benaventdesegria.cat/pressupostos-participatius-2021/contingut-triptic-difusio-pres-part-benavent_v22.pdf",
+   "dins_de": "https://www.benaventdesegria.cat/pressupostos-participatius-2021",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 307,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "86a4c060c92a59a7aa63fa8e1d1f3d27a0d400e215dc52255103c8b3dc3e12d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a2ece8.md"
+  }
+ ],
+ "pendents": 95,
+ "en_curs": true
 }
