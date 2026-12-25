@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 1135,
@@ -3818,18 +3818,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d5cb65.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fecf0d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--91c7d0",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "43024",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf",
-   "data": "2017",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf (https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf: HTTP Error 404: Not Found)"
+   "titol": "JGL 28_01_2016",
+   "url": "https://seu-e.cat/documents/2021878/4080421/JGL+28_01_2016/2c684827-591b-4f77-a2e8-8172352b75b4",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2021878/4080421/JGL+28_01_2016/2c684827-591b-4f77-a2e8-8172352b75b4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 420,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bb73c493e8eecf76b670da7f27262ac5c216117ef9c2c813b5b8efcfc6945368",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--91c7d0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--90f478",
@@ -4184,18 +4188,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--13468c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d1ef6",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fecf0d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf",
-   "data": "2014",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf",
+   "data": "2017",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf (https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf (https://media.seu-e.cat/acteca/4302490004/2017/1dd1ba22-dcf1-48db-b393-6f6799fc01a7/ACTA%20DEL%20PLE%202017-0005%20[Acta%20del%20Ple%20sessi%f3%20ordinária%2013072017].pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4b282d",
@@ -4234,18 +4238,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ccfa0d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1d99aa",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d1ef6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2014/6d49d7bb-f85a-41cf-8e95-76b1cd09a1d5/5%20Ple%20Extraordinari%20del%2025%%20de%2029%20d%27abril%20de%202014.pdf",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf",
    "data": "2014",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2014/6d49d7bb-f85a-41cf-8e95-76b1cd09a1d5/5%20Ple%20Extraordinari%20del%2025%%20de%2029%20d%27abril%20de%202014.pdf (https://media.seu-e.cat/acteca/4302490004/2014/6d49d7bb-f85a-41cf-8e95-76b1cd09a1d5/5%20Ple%20Extraordinari%20del%2025%%20de%2029%20d%27abril%20de%202014.pdf: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf (https://media.seu-e.cat/acteca/4302490004/2014/c081b5a2-6a46-4ee2-9dca-20ab39c45d23/9%20Ple%20Extraordinari%20del%2025%%20de%2025%20de%20setembre%20de%202014.pdf: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d7cc5a",
@@ -4338,18 +4342,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f5c13c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9195a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1d99aa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf",
-   "data": "2013",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2014/6d49d7bb-f85a-41cf-8e95-76b1cd09a1d5/5%20Ple%20Extraordinari%20del%2025%%20de%2029%20d%27abril%20de%202014.pdf",
+   "data": "2014",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf (https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2014/6d49d7bb-f85a-41cf-8e95-76b1cd09a1d5/5%20Ple%20Extraordinari%20del%2025%%20de%2029%20d%27abril%20de%202014.pdf (https://media.seu-e.cat/acteca/4302490004/2014/6d49d7bb-f85a-41cf-8e95-76b1cd09a1d5/5%20Ple%20Extraordinari%20del%2025%%20de%2029%20d%27abril%20de%202014.pdf: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f9957f",
@@ -4478,18 +4482,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9c453c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--438435",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9195a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf",
-   "data": "2012",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf",
+   "data": "2013",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf (https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf (https://media.seu-e.cat/acteca/4302490004/2013/2a891154-170b-408d-8254-596e3dd8ab89/6%20Ple%20Extraordinari%20del%2025%%20de%2010%20d%27octubre%20de%202013.pdf: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7bb63c",
@@ -4862,18 +4866,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--52a7f4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental--baddd0",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--438435",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43024",
-   "titol": "criteris marcats per la CNAATD",
-   "url": "http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf",
-   "data": null,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf",
+   "data": "2012",
    "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf (http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf (https://media.seu-e.cat/acteca/4302490004/2012/0be589e2-6755-4cb3-af37-60ac5887fb8f/7%20Ple%20Extraordinari%20del%2025%%20de%204%20de%20desembre%20de%202012.pdf: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--55b2d6",
@@ -18146,22 +18150,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a683f0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--91c7d0",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc22a9",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43024",
-   "titol": "JGL 28_01_2016",
-   "url": "https://seu-e.cat/documents/2021878/4080421/JGL+28_01_2016/2c684827-591b-4f77-a2e8-8172352b75b4",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2021878/4080421/JGL+28_01_2016/2c684827-591b-4f77-a2e8-8172352b75b4",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 420,
-   "pagines": 2,
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (DOGC 5122)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/04/20080430/08114133.pdf&fea2416a1f4d46489a67123f6afe22fb2c82b12221bb5f7fa8b2275dfd5f296c",
+   "data": "2008-04-30",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_04_20080430_08114133.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/298672",
+   "paraules": 821,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "bb73c493e8eecf76b670da7f27262ac5c216117ef9c2c813b5b8efcfc6945368",
+   "sha256": "78b8001481487cc8e83c039e1cad42c080df185cae3ef74fd1f1c73c43c81a92",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--91c7d0.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc22a9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ff682",
@@ -20048,23 +20058,18 @@
    "motiu": "ValueError: No s'ha pogut llegir https://bellvei.eadministracio.cat/preview-document/fce00b26-1753-4248-a933-4bebbe989399/ (https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgWqqqxeknI3hBNObDoA_HHxAoOlrbEA7_O_4CsQYdcSt_kLZH4Hse6NzOvs5hGDTGxBcahb6P1Bdm4H3A-xDMx-sSBkmBOEB9JRua3bzP5E26_Y_F06Uj2SNhHrJhhpcUI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8afead",
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental--baddd0",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental",
    "ine": "43024",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
-   "url": "https://bellvei.eadministracio.cat/preview-document/3272a4b4-d8ae-42dd-94ba-57f47f5bd7b3/",
-   "data": "2024-11-05",
+   "titol": "criteris marcats per la CNAATD",
+   "url": "http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf",
+   "data": null,
    "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/17642995",
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bellvei.eadministracio.cat/preview-document/3272a4b4-d8ae-42dd-94ba-57f47f5bd7b3/ (https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu58DviWwv9mwuhHNKOKmyl0qap0PtUNtRbw_b1bGlHoIiuF75-YqzwirJBeMq9Au2xBcahb6P1Bdm4H3A-xDMwl96TEovXDGXTr9MVHZ7pX4ShtoP9iovTCsLPE5gLvFUI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf (http://cultura.gencat.cat/web/.content/dgpc/arxius_i_gestio_documental/03_cnaatd/02_acces/Suposits_acces/Suposits-acces-Lleis-transparencia-def..pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--222915",
@@ -20615,23 +20620,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--40450d.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4573fa",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8afead",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43024",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "http://www.bellvei.cat/sites/bellvei/files/recursos/20211122_publicacio_edicte.pdf",
-   "data": "2021-11-22",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
+   "url": "https://bellvei.eadministracio.cat/preview-document/3272a4b4-d8ae-42dd-94ba-57f47f5bd7b3/",
+   "data": "2024-11-05",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/12345042",
+   "fitxa": "https://cido.diba.cat/oposicions/17642995",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.bellvei.cat/sites/bellvei/files/recursos/20211122_publicacio_edicte.pdf (http://www.bellvei.cat/sites/bellvei/files/recursos/20211122_publicacio_edicte.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir https://bellvei.eadministracio.cat/preview-document/3272a4b4-d8ae-42dd-94ba-57f47f5bd7b3/ (https://bellvei.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu58DviWwv9mwuhHNKOKmyl0qap0PtUNtRbw_b1bGlHoIiuF75-YqzwirJBeMq9Au2xBcahb6P1Bdm4H3A-xDMwl96TEovXDGXTr9MVHZ7pX4ShtoP9iovTCsLPE5gLvFUI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7b636f",
@@ -22167,28 +22172,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--18f6dc.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc22a9",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d82b85",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "ine": "43024",
-   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (DOGC 5122)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/04/20080430/08114133.pdf&fea2416a1f4d46489a67123f6afe22fb2c82b12221bb5f7fa8b2275dfd5f296c",
-   "data": "2008-04-30",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_04_20080430_08114133.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Junta de Govern Local i tinències d'Alcaldia (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220831&anyp=2022&num=07558&v=i",
+   "data": "2022-08-31",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220831&anyp=2022&num=07558&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
    "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/298672",
-   "paraules": 821,
-   "pagines": 3,
+   "fitxa": "https://cido.diba.cat/normativa_local/9059894",
+   "paraules": 146,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "78b8001481487cc8e83c039e1cad42c080df185cae3ef74fd1f1c73c43c81a92",
+   "sha256": "2f52948981773a190cbd47c9823d61b20aa7a828922de8465c9f6ac84eea7a3e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc22a9.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d82b85.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2777b2",
@@ -22726,27 +22730,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--tramits--instancia-generica--0f2d2e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d82b85",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4573fa",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43024",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Junta de Govern Local i tinències d'Alcaldia (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220831&anyp=2022&num=07558&v=i",
-   "data": "2022-08-31",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220831&anyp=2022&num=07558&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "http://www.bellvei.cat/sites/bellvei/files/recursos/20211122_publicacio_edicte.pdf",
+   "data": "2021-11-22",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9059894",
-   "paraules": 146,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "2f52948981773a190cbd47c9823d61b20aa7a828922de8465c9f6ac84eea7a3e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d82b85.md"
+   "fitxa": "https://cido.diba.cat/oposicions/12345042",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.bellvei.cat/sites/bellvei/files/recursos/20211122_publicacio_edicte.pdf (http://www.bellvei.cat/sites/bellvei/files/recursos/20211122_publicacio_edicte.pdf: HTTP Error 404: Not Found)"
   }
  ],
  "pendents": 17
