@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 47,
+  "pagines": 235,
   "publicacions": 14,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "publicacions_text": 14,
+  "amb_text": 14
  },
  "exercicis": [
   2025,
@@ -44,25 +44,40 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances sobre impostos i 1 sobre taxes / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2024-08-12",
    "url": "http://bop.diba.cat/anunci/3666858",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3666858",
+   "fitxer": "documents/OF-2024-788004.md",
+   "pagines": 2,
+   "paraules": 557,
+   "sha256": "d6e7fc579dccbfb8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/17938548",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IVTM",
+     "IIVTNU",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -78,25 +93,32 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació (BOPB 0)",
    "data": "2024-10-09",
    "url": "http://bop.diba.cat/anunci/3680426",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3680426",
+   "fitxer": "documents/OF-2024-bc3c3e.md",
+   "pagines": 68,
+   "paraules": 42009,
+   "sha256": "fdb3ac28382cbd81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (68 pàgines). S'ha transcrit el que fa referència a Santa Cecília de Voltregà (pàg. 1–68); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–68",
+   "pagines_text": 68,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/17938548",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -111,19 +133,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 9/10/2024 / OF núm. 1, impost sobre béns immobles (BOPB 0)",
    "data": "2025-02-05",
    "url": "http://bop.diba.cat/anunci/3726801",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3726801",
+   "fitxer": "documents/OF-2025-c5b8cf.md",
+   "pagines": 1,
+   "paraules": 219,
+   "sha256": "aef72a1b8702023f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/17938548",
    "classificacio": {
     "codis": [
      "IBI"
@@ -151,25 +173,40 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2025-08-11",
    "url": "http://bop.diba.cat/anunci/3807007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3807007",
+   "fitxer": "documents/OF-2025-fc812f.md",
+   "pagines": 2,
+   "paraules": 530,
+   "sha256": "4543c1ae4630823f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/19948655",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -185,25 +222,32 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-10-08",
    "url": "http://bop.diba.cat/anunci/3822571",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3822571",
+   "fitxer": "documents/OF-2025-48b590.md",
+   "pagines": 59,
+   "paraules": 35199,
+   "sha256": "45770a0b4e6d3b3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (59 pàgines). S'ha transcrit el que fa referència a Santa Cecília de Voltregà (pàg. 1–59); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–59",
+   "pagines_text": 59,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/19948655",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -219,25 +263,52 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 4 sobre taxes / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2026-07-31",
    "url": "http://bop.diba.cat/anunci/3978186",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3978186",
+   "fitxer": "documents/OF-2026-024e57.md",
+   "pagines": 2,
+   "paraules": 588,
+   "sha256": "ac8e97a488fed90b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22022120",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ],
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -253,25 +324,60 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 4 sobre taxes (BOPB 0)",
    "data": "2026-11-16",
    "url": "http://bop.diba.cat/anunci/4013769",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 8 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4013769",
+   "fitxer": "documents/OF-2026-95e1ec.md",
+   "pagines": 54,
+   "paraules": 32145,
+   "sha256": "c06f8338c9f6e6ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (54 pàgines). S'ha transcrit el que fa referència a Santa Cecília de Voltregà (pàg. 1–54); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–54",
+   "pagines_text": 54,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22022120",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ],
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

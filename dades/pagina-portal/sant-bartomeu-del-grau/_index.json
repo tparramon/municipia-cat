@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 762,
   "pagines": 135,
   "pagines_text": 46,
   "documents": 627,
-  "documents_text": 581,
+  "documents_text": 597,
   "sense_text": 89,
-  "errors": 37,
-  "paraules": 3590701,
+  "errors": 21,
+  "paraules": 3618878,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 44,
   "seccions_antigues": 1,
   "actualitzat_propi": "2025-07-08",
   "seccions_propies_amb_data": 8,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 7235
+  "pagines_pdf": 7303
  },
  "documents": [
   {
@@ -6657,12 +6657,16 @@
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal (BOPB 0)",
    "url": "http://bop.diba.cat/anuncio/3229730",
    "data": "2022-05-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3229730",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/6647440",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 368,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4c14ab8f12b2dea3def957b4145287fcaacadafd89f1e8fc211baf9aa8443e1f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad204c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8eb711",
@@ -7033,12 +7037,16 @@
    "titol": "Pla local de salut — Aprovació definitiva — 2025-2028 (TA 0)",
    "url": "http://tauler.seu-e.cat/detall?idEns=819950006&idEdicte=561748",
    "data": "2025-05-03",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/e49de645-6c91-4a22-b2d7-c3ef3d1ccf5c/info?ens=819950006",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/19048637",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=819950006&idEdicte=561748"
+   "paraules": 72,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6ea292c1cdb2464a05fe6c6fb9038ebdf18fdb5cb0734fab6246eab6c97a65c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b8e99.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--87c549",
@@ -8483,7 +8491,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/70943",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/07/20020725/DOGC_20020725_054_054.pdf&f590a173aac13340db3d23713a38ddcbc7bc714317aa3ee43171fafbb971889a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/07/20020725/DOGC_20020725_054_054.pdf&f590a173aac13340db3d23713a38ddcbc7bc714317aa3ee43171fafbb971889a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/07/20020725/DOGC_20020725_054_054.pdf&f590a173aac13340db3d23713a38ddcbc7bc714317aa3ee43171fafbb971889a: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5e579b",
@@ -8498,7 +8506,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/70943",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021021/BOPB_20021021_072_074.pdf&3d0c05bd47e9271b6cc6f0c159b5bcb948f9611d7ac4e1830a08ab999dba6405 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021021/BOPB_20021021_072_074.pdf&3d0c05bd47e9271b6cc6f0c159b5bcb948f9611d7ac4e1830a08ab999dba6405 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021021/BOPB_20021021_072_074.pdf&3d0c05bd47e9271b6cc6f0c159b5bcb948f9611d7ac4e1830a08ab999dba6405: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--23833e",
@@ -13880,16 +13888,20 @@
    "titol": "1 plaça de Secretari-Interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=819950006&idEdicte=586746",
    "data": "2025-09-19",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/d3802ca6-ea35-4404-9bd4-7d9044ec7753/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19991738",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=819950006&idEdicte=586746"
+   "paraules": 873,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ccc434961904f453dad3e60315807425a2e29aecfd65ac00406c1c2de2b9efee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--49d64a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--086b27",
@@ -13899,16 +13911,20 @@
    "titol": "1 plaça de Secretari-Interventor — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=819950006&idEdicte=590778",
    "data": "2025-10-13",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/30cdfa99-126d-43c7-94f7-b7a31bf09561/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19991738",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=819950006&idEdicte=590778"
+   "paraules": 293,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b7d939785cbe5e1dfcc54b6b6e0959f9f04d7c5d118f9df43bcadf5bf318f3a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--086b27.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b86be2",
@@ -14113,7 +14129,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/16769349",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=485333&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=485333&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2d92d0",
@@ -14132,7 +14148,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/16769349",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=491681&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=491681&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4a49fd",
@@ -14151,7 +14167,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/16769349",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=494552&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=494552&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--09dbe4",
@@ -14170,7 +14186,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/16769349",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=498329&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=498329&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--191e93",
@@ -14189,7 +14205,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/16769349",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=505917&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=505917&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25a1a8",
@@ -14222,16 +14238,20 @@
    "titol": "1 plaça de Peó de la brigada municipal, Pla local d'ocupació 2024 (PFO) — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=504714&idens=819950006",
    "data": "2024-06-17",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/4be53e3d-2169-41c0-8ca6-9a1db3d1b961/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17455985",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=504714&idens=819950006"
+   "paraules": 152,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f5617bfba4b2ac9739e711ea7fdb7c99b17cc5486a823277aae7d958e237959b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a2bc30.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6642f2",
@@ -14289,16 +14309,20 @@
    "titol": "1 plaça de Subaltern — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=419664&idens=819950006",
    "data": "2023-03-30",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/e0e9cd68-c7d2-4477-8410-8cad1f41bf1e/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13416517",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=419664&idens=819950006"
+   "paraules": 1475,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c7ea3644f6314d91639cd4971c234149c9b48833000ccfb30ebd5bb33a20ebdd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aeea02.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1c0059",
@@ -14308,16 +14332,20 @@
    "titol": "1 plaça de Subaltern — Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=475623&idens=819950006",
    "data": "2024-01-23",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/fb579b82-308a-4b64-9a92-9c32443f451a/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13416517",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=475623&idens=819950006"
+   "paraules": 260,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "46306b5646318787f6c2a0ec93684db719c0412cd9162b30ccb61533982364c1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1c0059.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--414b96",
@@ -14336,7 +14364,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/13416517",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=479885&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=479885&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3d6c1f",
@@ -14355,7 +14383,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/13416517",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=482303&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=482303&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d0061e",
@@ -14365,16 +14393,21 @@
    "titol": "2 places d'Auxiliar d'escola bressol — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=400432&idens=819950006",
    "data": "2022-12-28",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/2deefc0e-a845-42c0-aca4-bc9ddc142ed5/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492839",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=400432&idens=819950006"
+   "paraules": 17618,
+   "pagines": 39,
+   "extraccio": "mixt",
+   "sha256": "7df7c842c5340567d728972096a7c9eb6bd6bf56b7987438ac883fa0dd928994",
+   "format": "pdf",
+   "avisos": "4 de 39 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d0061e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cd3c93",
@@ -14384,16 +14417,20 @@
    "titol": "2 places d'Auxiliar d'escola bressol — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=409768&idens=819950006",
    "data": "2023-02-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/4fe871d6-6f3a-40ba-b949-da8657be936c/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492839",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=409768&idens=819950006"
+   "paraules": 1152,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d2596eda4a3d48efa0f4a0cc01230f623fd8c04ebc0735dc6ea5fa250035345e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cd3c93.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8f1e70",
@@ -14403,16 +14440,20 @@
    "titol": "2 places d'Auxiliar d'escola bressol — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=418444&idens=819950006",
    "data": "2023-03-27",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/e5549399-b901-4d05-94dd-a028448c100c/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492839",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=418444&idens=819950006"
+   "paraules": 1751,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ae72944c224bf90ed4a29227c172873c4be7ed3d96a87a1c1dfbbbe8ea029548",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8f1e70.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a3f240",
@@ -14422,16 +14463,20 @@
    "titol": "2 places d'Auxiliar d'escola bressol — Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=419662&idens=819950006",
    "data": "2023-03-30",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/0eb9c26d-59fe-447b-8023-39a79a87f7ee/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492839",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=419662&idens=819950006"
+   "paraules": 1314,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5f784d7ab22113ee98f1d0b851ff9b2107a9fee7245b98c0ac234a2b74f45903",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a3f240.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eeaff9",
@@ -14441,16 +14486,20 @@
    "titol": "2 places d'Auxiliar d'escola bressol — Modificació — Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=468629&idens=819950006",
    "data": "2023-12-12",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/6c666f50-2e90-4e6d-968f-1492cf1e3a87/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492839",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=468629&idens=819950006"
+   "paraules": 1280,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b6cc6ef1712b534671d4959cf887c411ec7f06e322518d537f5b06be942b30bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eeaff9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--16e420",
@@ -14469,7 +14518,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/12492839",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=470664&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=470664&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--21bffe",
@@ -14488,7 +14537,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/12492839",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=474906&idens=819950006"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=474906&idens=819950006"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f60425",
@@ -14544,16 +14593,20 @@
    "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=410603&idens=819950006",
    "data": "2023-02-20",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/3abebc02-c87c-498b-9a67-f18d067eb9da/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492812",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=410603&idens=819950006"
+   "paraules": 409,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "85f759137e4bfb5c46ca71e63bdd90fccd1de6dcbfc516aa9bc3cbc6ef620401",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3db1d4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d5b986",
@@ -14609,16 +14662,20 @@
    "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=434020&idens=819950006",
    "data": "2023-06-07",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/924a5a4a-8b9c-4376-a840-676207b2c984/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492812",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=434020&idens=819950006"
+   "paraules": 688,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a755deccb13388e2f74558c43e14d29f042452abd6812687e705034b7f34472f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a1d3be.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3c182a",
@@ -14628,16 +14685,20 @@
    "titol": "1 plaça d'Arquitecte — Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=437592&idens=819950006",
    "data": "2023-06-22",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/a6bf7979-3ab0-48f1-8904-a19f3b5ec96f/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492812",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=437592&idens=819950006"
+   "paraules": 252,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "06dd1a9e179c24ef24d638b3fb3290afa2cd3a5dbfe76fb996a195bdc9e02c10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3c182a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--744c07",
@@ -14647,16 +14708,20 @@
    "titol": "1 plaça d'Arquitecte — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=440271&idens=819950006",
    "data": "2023-07-05",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/78a783d8-107b-47bd-9bfa-4feb30f9a8ba/info?ens=819950006",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12492812",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=440271&idens=819950006"
+   "paraules": 220,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b7344e5cc17861edc9379f37b24542915efc953766c5ce23342106af892737ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--744c07.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7ae7c0",
@@ -15446,5 +15511,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--96488a.md"
   }
  ],
- "pendents": 37
+ "pendents": 35,
+ "en_curs": true
 }
