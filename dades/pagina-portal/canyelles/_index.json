@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-21",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 700,
+  "total": 734,
   "pagines": 135,
   "pagines_text": 46,
-  "documents": 565,
-  "documents_text": 532,
+  "documents": 599,
+  "documents_text": 568,
   "sense_text": 91,
-  "errors": 28,
-  "paraules": 5672146,
+  "errors": 26,
+  "paraules": 5811647,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 42,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-02-23",
   "seccions_propies_amb_data": 6,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 11488
+  "pagines_pdf": 11911
  },
  "documents": [
   {
@@ -9264,7 +9264,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6671800",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anuncio/3219022"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--0bf367",
@@ -9621,7 +9621,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/3526",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/06/19970618/BOPB_19970618_025_025.pdf&c195144a310648b6327c14be8068661ebf08ee527104e132e920bc9671c29235 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/06/19970618/BOPB_19970618_025_025.pdf&c195144a310648b6327c14be8068661ebf08ee527104e132e920bc9671c29235 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/06/19970618/BOPB_19970618_025_025.pdf&c195144a310648b6327c14be8068661ebf08ee527104e132e920bc9671c29235: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8cea4",
@@ -9636,7 +9636,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/3526",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/08/19970814/BOPB_19970814_022_024.pdf&d3d0544636475eeabc40f65491b60987c8251d8950b0cd3ec5440fc353f55567 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/08/19970814/BOPB_19970814_022_024.pdf&d3d0544636475eeabc40f65491b60987c8251d8950b0cd3ec5440fc353f55567 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/08/19970814/BOPB_19970814_022_024.pdf&d3d0544636475eeabc40f65491b60987c8251d8950b0cd3ec5440fc353f55567: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--99c928",
@@ -9651,7 +9651,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/3526",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/11/20001125/BOPB_20001125_032_032.pdf&d6a16bfd3afe4c2f0b265e5b09433f97de05684f77471dd1afebbafeb7e48a73 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/11/20001125/BOPB_20001125_032_032.pdf&d6a16bfd3afe4c2f0b265e5b09433f97de05684f77471dd1afebbafeb7e48a73 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/11/20001125/BOPB_20001125_032_032.pdf&d6a16bfd3afe4c2f0b265e5b09433f97de05684f77471dd1afebbafeb7e48a73: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6dfe5e",
@@ -9666,7 +9666,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/3526",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/04/20010424/BOPB_20010424_065_070.pdf&2fbf6867b9d10e50a4d5febc0ff875bd3db7eb33b6facc15651d31e1e7926ffb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/04/20010424/BOPB_20010424_065_070.pdf&2fbf6867b9d10e50a4d5febc0ff875bd3db7eb33b6facc15651d31e1e7926ffb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/04/20010424/BOPB_20010424_065_070.pdf&2fbf6867b9d10e50a4d5febc0ff875bd3db7eb33b6facc15651d31e1e7926ffb: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--11d2f2",
@@ -10291,7 +10291,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/139633",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050112/BOPB_20050112_041_041.pdf&3c99c905e63206e2ebb8d58c3f9c04cc4e5beaede7f5d55e93c161b5cece5aae (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050112/BOPB_20050112_041_041.pdf&3c99c905e63206e2ebb8d58c3f9c04cc4e5beaede7f5d55e93c161b5cece5aae (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050112/BOPB_20050112_041_041.pdf&3c99c905e63206e2ebb8d58c3f9c04cc4e5beaede7f5d55e93c161b5cece5aae: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7d180d",
@@ -10306,7 +10306,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/139633",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050305/BOPB_20050305_041_051.pdf&6c7ce90925973d7db5cb0932528f8c94d37337dcad8431b742f55d23523e5e2c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050305/BOPB_20050305_041_051.pdf&6c7ce90925973d7db5cb0932528f8c94d37337dcad8431b742f55d23523e5e2c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050305/BOPB_20050305_041_051.pdf&6c7ce90925973d7db5cb0932528f8c94d37337dcad8431b742f55d23523e5e2c: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--305a8e",
@@ -10642,12 +10642,16 @@
    "titol": "Declaració institucional de lluita contra el frau — Aprovació definitiva (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=375436&idens=804310007",
    "data": "2022-07-29",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/3aa8b05e-e0e9-4dff-9a84-14b200955e89/info?ens=804310007",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/13791505",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=375436&idens=804310007"
+   "paraules": 489,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "172eaad19368ffb8d99648cdb729a0799b1ce9bd254f65a8818bd02d39a7513d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8f69e7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4b3fca",
@@ -10662,7 +10666,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73771",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981123/BOPB_19981123_007_007.pdf&ef46ed207077269dcd204d88a12e37e405e25302c63dbdc9daafd1df7c97f184 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981123/BOPB_19981123_007_007.pdf&ef46ed207077269dcd204d88a12e37e405e25302c63dbdc9daafd1df7c97f184 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981123/BOPB_19981123_007_007.pdf&ef46ed207077269dcd204d88a12e37e405e25302c63dbdc9daafd1df7c97f184: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--450e8f",
@@ -10753,7 +10757,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73771",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anuncio/3218985"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--de0841",
@@ -10825,7 +10829,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/13187774",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anuncio/3219175"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--efd5f3",
@@ -11253,12 +11257,16 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Modificació del calendari fiscal 2020 (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=245578&idens=804310007",
    "data": "2020-04-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/75f7448c-ae6e-4ce0-b8c3-066a2d943f7f/info?ens=804310007",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/10034991",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=245578&idens=804310007"
+   "paraules": 279,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3d898f5616d9f9db3f6ac39450b28b43e22dc54539a2269b291abb94577a2183",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5f6d10.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0bc403",
@@ -11311,7 +11319,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/308083",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080711/08189034.pdf&c790423623334c5f9193d9bbd5d0d8ac7682983e567e14198fe0f8b26ff26625 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080711/08189034.pdf&c790423623334c5f9193d9bbd5d0d8ac7682983e567e14198fe0f8b26ff26625 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080711/08189034.pdf&c790423623334c5f9193d9bbd5d0d8ac7682983e567e14198fe0f8b26ff26625: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac0f18",
@@ -11326,7 +11334,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/308083",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080712/BOPB_20080712_035_035.pdf&c3ed027a66573647e50012b99978d465a3b654cb0acf97f92e8b6b3222a9eb4a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080712/BOPB_20080712_035_035.pdf&c3ed027a66573647e50012b99978d465a3b654cb0acf97f92e8b6b3222a9eb4a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080712/BOPB_20080712_035_035.pdf&c3ed027a66573647e50012b99978d465a3b654cb0acf97f92e8b6b3222a9eb4a: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eaf160",
@@ -11550,7 +11558,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/365435",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101011/10278144.pdf&a1d85d5ec4f9d9a68290a647507088f2817e85d395d7167c70deee2f193788e5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101011/10278144.pdf&a1d85d5ec4f9d9a68290a647507088f2817e85d395d7167c70deee2f193788e5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101011/10278144.pdf&a1d85d5ec4f9d9a68290a647507088f2817e85d395d7167c70deee2f193788e5: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf465c",
@@ -11603,7 +11611,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/133598",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041215/BOPB_20041215_028_029.pdf&76292040abb30e73b118cc7b69b04d6dcd3d9f16c78c90af640028aff0364952 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041215/BOPB_20041215_028_029.pdf&76292040abb30e73b118cc7b69b04d6dcd3d9f16c78c90af640028aff0364952 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041215/BOPB_20041215_028_029.pdf&76292040abb30e73b118cc7b69b04d6dcd3d9f16c78c90af640028aff0364952: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b7348",
@@ -11618,7 +11626,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/133598",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090718/BOPB_20090718_098_101.pdf&aa48acbe34847252fa1fda40603358242ea0d312128129a8d0ceb6ff66092755 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090718/BOPB_20090718_098_101.pdf&aa48acbe34847252fa1fda40603358242ea0d312128129a8d0ceb6ff66092755 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090718/BOPB_20090718_098_101.pdf&aa48acbe34847252fa1fda40603358242ea0d312128129a8d0ceb6ff66092755: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ef363d",
@@ -11671,7 +11679,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/362478",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/08/20100810/10216066.pdf&7d9fb930f599bbf712f5b5d6f81b8df1a9e5599c6c49dbb4a29367c9f58af6a6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/08/20100810/10216066.pdf&7d9fb930f599bbf712f5b5d6f81b8df1a9e5599c6c49dbb4a29367c9f58af6a6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/08/20100810/10216066.pdf&7d9fb930f599bbf712f5b5d6f81b8df1a9e5599c6c49dbb4a29367c9f58af6a6: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e98da",
@@ -11686,7 +11694,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/362478",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100930/10266087.pdf&d07193c182507e734f81e65c2c179a08388b627ae9574eaa86200707991c3331 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100930/10266087.pdf&d07193c182507e734f81e65c2c179a08388b627ae9574eaa86200707991c3331 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/09/20100930/10266087.pdf&d07193c182507e734f81e65c2c179a08388b627ae9574eaa86200707991c3331: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--299d19",
@@ -11720,7 +11728,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/298669",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/03/20080306/BOPB_20080306_045_045.pdf&6ed4e35b2e99bb1406c92b5d5a130e5dd920e46629d8efe776b509ad44007a3b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/03/20080306/BOPB_20080306_045_045.pdf&6ed4e35b2e99bb1406c92b5d5a130e5dd920e46629d8efe776b509ad44007a3b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/03/20080306/BOPB_20080306_045_045.pdf&6ed4e35b2e99bb1406c92b5d5a130e5dd920e46629d8efe776b509ad44007a3b: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--156088",
@@ -11735,7 +11743,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/298669",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080430/BOPB_20080430_045_047.pdf&0249098c120668ebbfe9a37fc3945805cec0f8cb4ac7dd9d95b63d766aa1e1fe (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080430/BOPB_20080430_045_047.pdf&0249098c120668ebbfe9a37fc3945805cec0f8cb4ac7dd9d95b63d766aa1e1fe (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080430/BOPB_20080430_045_047.pdf&0249098c120668ebbfe9a37fc3945805cec0f8cb4ac7dd9d95b63d766aa1e1fe: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--011101",
@@ -11769,7 +11777,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/133620",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/02/20050210/BOPB_20050210_037_041.pdf&8c50525bcabaf65ab1c2ef4eda5fee8952a1d4e82aba9dbf5fd4b02afd9b4f8e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/02/20050210/BOPB_20050210_037_041.pdf&8c50525bcabaf65ab1c2ef4eda5fee8952a1d4e82aba9dbf5fd4b02afd9b4f8e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/02/20050210/BOPB_20050210_037_041.pdf&8c50525bcabaf65ab1c2ef4eda5fee8952a1d4e82aba9dbf5fd4b02afd9b4f8e: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a2576b",
@@ -11784,7 +11792,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/133620",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041215/BOPB_20041215_029_029.pdf&9e1bb182d79be59d0081e56b5f077df942930ad92a2e88581b6a6730dbbdfaf4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041215/BOPB_20041215_029_029.pdf&9e1bb182d79be59d0081e56b5f077df942930ad92a2e88581b6a6730dbbdfaf4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041215/BOPB_20041215_029_029.pdf&9e1bb182d79be59d0081e56b5f077df942930ad92a2e88581b6a6730dbbdfaf4: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--afbee1",
@@ -11799,7 +11807,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/66971",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040709/BOPB_20040709_028_044.pdf&f0ed130aa5a5e94266261401f3b1922692e29c1aad5cb3b5a03f950959c334ff (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040709/BOPB_20040709_028_044.pdf&f0ed130aa5a5e94266261401f3b1922692e29c1aad5cb3b5a03f950959c334ff (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040709/BOPB_20040709_028_044.pdf&f0ed130aa5a5e94266261401f3b1922692e29c1aad5cb3b5a03f950959c334ff: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e290c0",
@@ -11814,7 +11822,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/31760",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/03/20020313/BOPB_20020313_029_029.pdf&5fa6fb44e0fb6af6d3b6c20b66a74c69dc32552811ba84735528a7b37c5745a8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/03/20020313/BOPB_20020313_029_029.pdf&5fa6fb44e0fb6af6d3b6c20b66a74c69dc32552811ba84735528a7b37c5745a8 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/03/20020313/BOPB_20020313_029_029.pdf&5fa6fb44e0fb6af6d3b6c20b66a74c69dc32552811ba84735528a7b37c5745a8: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--40d1f1",
@@ -11835,7 +11843,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/66971",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030401/BOPB_20030401_035_035.pdf&69c90046375c5bce1d109ea3a036503663f08f8d0997922a1841988f5ca12aef (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030401/BOPB_20030401_035_035.pdf&69c90046375c5bce1d109ea3a036503663f08f8d0997922a1841988f5ca12aef (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030401/BOPB_20030401_035_035.pdf&69c90046375c5bce1d109ea3a036503663f08f8d0997922a1841988f5ca12aef: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--283a7e",
@@ -11850,7 +11858,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1718",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/01/20010106/BOPB_20010106_010_010.pdf&dc756660f729f16583a22fa98145f6c4c67f266fc7cc3327ac859dcc0a08e7ec (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/01/20010106/BOPB_20010106_010_010.pdf&dc756660f729f16583a22fa98145f6c4c67f266fc7cc3327ac859dcc0a08e7ec (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/01/20010106/BOPB_20010106_010_010.pdf&dc756660f729f16583a22fa98145f6c4c67f266fc7cc3327ac859dcc0a08e7ec: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b0d02",
@@ -11865,7 +11873,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/31760",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/05/20020506/BOPB_20020506_015_015.pdf&010983598793de419b5428ea9b660bc7e2f489c3905f11a796327e95577b147c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/05/20020506/BOPB_20020506_015_015.pdf&010983598793de419b5428ea9b660bc7e2f489c3905f11a796327e95577b147c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/05/20020506/BOPB_20020506_015_015.pdf&010983598793de419b5428ea9b660bc7e2f489c3905f11a796327e95577b147c: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--76d81c",
@@ -12927,7 +12935,641 @@
    "avisos": "33 de 34 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ab6e69.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--faa106",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2365/2020_11_2365_0.pdf",
+   "data": "2020",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2365/2020_11_2365_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1206,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "507309695471d04fdf251c5b75c267c39b29bb3d46602a99fc6ae2137f864530",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--faa106.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e86be3",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0668/2020_11_0668_0.pdf",
+   "data": "2020",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0668/2020_11_0668_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 766,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4b87e568bd66d906eab92b6777e92dd4fccb0b50c64fdb3fbf43abbaf3673679",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e86be3.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f2d0ce",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2397/2020_11_2397_0.pdf",
+   "data": "2020",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2397/2020_11_2397_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 5701,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "4518c4df7935dbe2a36d838fcdf8be3714d8c73f783cc1aed2c5af79afa55697",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f2d0ce.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7ec019",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3142/2020_11_3142_0.pdf",
+   "data": "2020",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3142/2020_11_3142_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 765,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5611fe777572645f98b3d605ccda24d8173f5b6b4aa4cd135ed4c0127184a07f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7ec019.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0328c1",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1665/2020_11_1665_0.pdf",
+   "data": "2020",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1665/2020_11_1665_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 10604,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "f36c235ffed012178a628c6c39bb016ae64409acc836d4f094509279b10f9807",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0328c1.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9f678",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1205/2020_11_1205_0.pdf",
+   "data": "2020",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1205/2020_11_1205_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 5892,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "ffefa33ecce6e4c0b5e857af441abdb30144e29ea010272b1310f3ef2b4cdea4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b9f678.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a60602",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2620/2019_11_2620_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2620/2019_11_2620_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 4130,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "25589505ed289aa26daae28f4c3e9ed850e1e5cb6dfffdff05651732970d38d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a60602.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--70fdd6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0061/2020_11_0061_0.pdf",
+   "data": "2020",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0061/2020_11_0061_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 4621,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "3d93ab07df216432d0c3e1281abbcf27ba94a1f849815687ed8408943b7507f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--70fdd6.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b58362",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_0552/2019_11_0552_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_0552/2019_11_0552_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 722,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "dc770ff52d9ccfe6adf4207a30933a7ebc7da92b7c1841bd34ebed7105bc6601",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b58362.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bd25dd",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2691/2019_11_2691_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2691/2019_11_2691_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 4687,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "5f0f113cecd4893542b37afb80723d4a080bda3ff24b5864fb1f74aa8c5fcb85",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bd25dd.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--039e57",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1241/2019_11_1241_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1241/2019_11_1241_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 5130,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "00d967c6dc0fd7e45998dc8731f2bd7daafb9d44ca99aceb74aff1187a1a19ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--039e57.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5a4df1",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1238/2019_11_1238_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_1238/2019_11_1238_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 5257,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "2c889762f46c7338d86540fa1725518a613ba5ffbffe90a09fc9a84bc8e0ac67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5a4df1.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b5679c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_3050/2019_11_3050_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_3050/2019_11_3050_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 3049,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "08f99c3cb9136f5d08c3c11d1e85807666df126a03a3c06cec39d2f579343576",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b5679c.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--39d586",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2778/2019_11_2778_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_2778/2019_11_2778_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 5004,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "ed968b2a98d20a34470a15f432d274b5787020de19bf71e9d9667bc65c1a9b75",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--39d586.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ef62cd",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_0459/2019_11_0459_0.pdf",
+   "data": "2019",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2019/2019_11_0459/2019_11_0459_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 3036,
+   "pagines": 10,
+   "extraccio": "ocr",
+   "sha256": "7286c1fee62eb476ff8a98b89064effdfd3be45bde9e9ccf5d0eeaf93c1dde89",
+   "format": "pdf",
+   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ef62cd.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f428bd",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0745/2018_11_0745_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0745/2018_11_0745_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 727,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "40c2443736b741092ee3a714d0f1c7c37ee640704611f0084fec7430787dcad8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f428bd.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a44d35",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0838/2018_11_0838_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0838/2018_11_0838_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 6314,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "9ef5f8137927073e307a236c4b8e6b01ac32dbfc2b7b455f8d77d182f5741028",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a44d35.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8c63c9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2095/2018_11_2095_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2095/2018_11_2095_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 4498,
+   "pagines": 12,
+   "extraccio": "ocr",
+   "sha256": "436621b238d70f1173189b58c62f6b94ed675c183ce6a5c231744f9600a84caa",
+   "format": "pdf",
+   "avisos": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8c63c9.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cfb9fb",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2107/2018_11_2107_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2107/2018_11_2107_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1572,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "aab7a3833fe80e9af7b232040d3043ccd9376985bc9965047b0037d581823923",
+   "format": "pdf",
+   "avisos": "1 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cfb9fb.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6f1ae2",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2106/2018_11_2106_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2106/2018_11_2106_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2356,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "e06e7ecc5d309e7e13a4fd47134ad58438f02696dd3c0ccc2f745e32c353ea6f",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6f1ae2.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ebff02",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2462/2018_11_2462_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2462/2018_11_2462_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2053,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "082b9d3b2abac7aa5e12fb0e58fb5366eae28fbc3c7c7185935d83b120c13b4b",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ebff02.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4a2458",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2100/2018_11_2100_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2100/2018_11_2100_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 3865,
+   "pagines": 11,
+   "extraccio": "ocr",
+   "sha256": "e3f0150109be812c22ff7d7f7d00cc80936566a133859709221911f1fd78482c",
+   "format": "pdf",
+   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4a2458.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--00d443",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0330/2018_11_0330_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0330/2018_11_0330_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1194,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "b06dc01c6febfd543568cc0097c00a111bdb58bfd6b86921f1076abc7799482e",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--00d443.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--74f796",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1535/2017_11_1535_0.pdf",
+   "data": "2017",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1535/2017_11_1535_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1463,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "4c11ae3e8a3de46f5c85af63dee32903dd6017337cfd655c1f17f15bb0635754",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--74f796.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0ec4ad",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0771/2017_11_0771_0.pdf",
+   "data": "2017",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0771/2017_11_0771_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2713,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "cbdf0d59d454a919254514df6093efce2871fbfe2812b710273757e98718b0d2",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0ec4ad.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--843ac6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0774/2017_11_0774_0.pdf",
+   "data": "2017",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0774/2017_11_0774_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 3115,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "9bfd2cb13bfaed99790e96ad9b477ab5afb81b716ae641f5c5138e9b2332fd6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--843ac6.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e03a2b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0772/2017_11_0772_0.pdf",
+   "data": "2017",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0772/2017_11_0772_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1961,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "c26fb0695855d78261498142cd933a16988d4c912b826024369a2f23d31d1761",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e03a2b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6e5246",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1161/2017_11_1161_0.pdf",
+   "data": "2017",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1161/2017_11_1161_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2123,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "3163f60a39de639f913f4a5b103311097c2d10c7725fe0daaf29f761372dc88e",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6e5246.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4b8ec8",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08043",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0022/2015_11_0022_0.pdf",
+   "data": "2015",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0022/2015_11_0022_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1903,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "a101fe3aa0605a28080187747094aefca94fe09b8281dc02cdbccb848029bf84",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4b8ec8.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--f1b771",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
+   "ine": "08043",
+   "titol": "Conveni CM",
+   "url": "https://seu-e.cat/documents/28721/11607859/Conveni+CM/0d964bc9-b26a-4c4a-9331-81d777271f55",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28721/11607859/Conveni+CM/0d964bc9-b26a-4c4a-9331-81d777271f55",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics",
+   "paraules": 2901,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "9fbd41fd5ce328895b9eba563b623c5d0233cbd7dd20e1a63a50fc4e1ed6bb22",
+   "format": "pdf",
+   "avisos": "Document gran (16 pàgines, plànols o imatges): 7 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--f1b771.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--001fa2",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
+   "ine": "08043",
+   "titol": "Conveni OyULP",
+   "url": "https://seu-e.cat/documents/28721/11607859/Conveni+OyULP/1d31a7a4-52b4-4320-8b69-61c6ccab02dd",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28721/11607859/Conveni+OyULP/1d31a7a4-52b4-4320-8b69-61c6ccab02dd",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics",
+   "paraules": 4115,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "8c2df62cf447c5e9072a9243c466b9817b9ef0f5cfb80bb94290e5ddf246f791",
+   "format": "pdf",
+   "avisos": "Document gran (18 pàgines, plànols o imatges): 7 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--001fa2.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--7fba68",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
+   "ine": "08043",
+   "titol": "Certificat+error+material_LOPDPigdd",
+   "url": "https://seu-e.cat/documents/28721/11607859/Certificat%2Berror%2Bmaterial_LOPDPigdd/53c8f6c3-2457-4544-84ae-b158de8ec14e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28721/11607859/Certificat%2Berror%2Bmaterial_LOPDPigdd/53c8f6c3-2457-4544-84ae-b158de8ec14e",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics",
+   "paraules": 358,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "a71fb702c3f493bcc9b56d20b85babdbeefa57604bf83a26aaa105d9d44c5ddd",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-urbanistics--7fba68.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--745eff",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/indicadors-de-gestio-economica",
+   "ine": "08043",
+   "titol": "Informe Pla Viabilitat Econòmica 2020",
+   "url": "https://seu-e.cat/documents/28721/0/Informe+Pla+Viabilitat+Econ%C3%B2mica+2020/e45be760-2c22-4b1e-bc30-9625ec90cc41",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/28721/0/Informe+Pla+Viabilitat+Econ%C3%B2mica+2020/e45be760-2c22-4b1e-bc30-9625ec90cc41",
+   "dins_de": "pagina--gestio-economica--gestio-economica--indicadors-de-gestio-economica",
+   "paraules": 8377,
+   "pagines": 28,
+   "extraccio": "mixt",
+   "sha256": "1db567d8b02e582efdaf4f225107ed30d0f668a6bbe66a6f420b2a72a2966085",
+   "format": "pdf",
+   "avisos": "1 de 28 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--745eff.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--11aec7",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/indicadors-de-gestio-economica",
+   "ine": "08043",
+   "titol": "Expedient Compte General exercici 2020",
+   "url": "https://seu-e.cat/documents/28721/0/Expedient+Compte+General+exercici+2020/38cbd9b6-6cf3-49b8-881b-c8c9aa606f24",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/28721/0/Expedient+Compte+General+exercici+2020/38cbd9b6-6cf3-49b8-881b-c8c9aa606f24",
+   "dins_de": "pagina--gestio-economica--gestio-economica--indicadors-de-gestio-economica",
+   "seccions": [
+    "gestio-economica/gestio-economica/indicadors-de-gestio-economica",
+    "gestio-economica/pressupost/compte-general"
+   ],
+   "paraules": 26555,
+   "pagines": 97,
+   "extraccio": "mixt",
+   "sha256": "68ff50c3dc9ba08b57b688d3df10880eb6c852eb4f22d5ee076a434dcc74956a",
+   "format": "pdf",
+   "avisos": "76 de 97 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--11aec7.md"
   }
  ],
- "pendents": 542
+ "pendents": 480,
+ "en_curs": true
 }
