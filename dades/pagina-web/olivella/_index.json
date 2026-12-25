@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "08148",
+  "nom": "Olivella",
+  "comarca": "Garraf",
+  "provincia": "Barcelona",
+  "web": "https://www.olivella.cat",
+  "slug_portal": "olivella"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.olivella.cat/ajuntament/organitzacio-municipal/ple-municipal/arxiu-dels-plens"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.olivella.cat/ajuntament/organitzacio-municipal/ple-municipal/preguntes-del-ple"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.olivella.cat/ajuntament/organitzacio-municipal/ple-municipal/informacio-sobre-el-ple"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.olivella.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.olivella.cat/ajuntament/informacio-oficial/ordenances-reguladores-i-reglaments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.olivella.cat/actualitat/avisos/oberta-la-consulta-publica-per-laprovacio-del-reglament-del-centre-diniciatives-economiques.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.olivella.cat/ajuntament/informacio-oficial/urbanisme"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://www.olivella.cat/serveis-i-tramits/convocatories-de-personal-"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 177,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 1
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3e02fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08148",
+   "titol": "Convocatòria ple extraordinari i urgent 3 de juny 2025",
+   "url": "https://www.olivella.cat/media/repository/Convocatoria_Ple_extraordinari_i_urgent_3_de_juny_de_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.olivella.cat/media/repository/Convocatoria_Ple_extraordinari_i_urgent_3_de_juny_de_2025.pdf",
+   "dins_de": "https://www.olivella.cat/ajuntament/organitzacio-municipal/ple-municipal/arxiu-dels-plens/ple-extraordinari-i-urgent-3-de-juny-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 177,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0b2c775e41043ee153222e167a70831489b600571b80ad5c43299574bea2277e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3e02fd.md"
+  }
+ ],
+ "pendents": 42,
+ "en_curs": true
+}

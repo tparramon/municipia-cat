@@ -173,21 +173,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 101,
+  "total": 139,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 101,
-  "documents_text": 101,
+  "documents": 139,
+  "documents_text": 139,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 243878,
+  "paraules": 404061,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 623
+  "pagines_pdf": 987
  },
  "documents": [
   {
@@ -2230,8 +2230,1247 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--197142.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--d7c145",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08165",
+   "titol": "Acta del Ple ordinari del 18 d'octubre de 2017",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-ordinari-18-doctubre-de-2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-ordinari-18-doctubre-de-2017.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/organs-de-govern-/plens-municipals/plens-municipals-2017/ple-ordinari-del-18-doctubre-de-2017.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9779,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "223db6cbd8bea976278389f73f29d3640d8f3033d956256420f8dce4b738e786",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--d7c145.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--3de751",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08165",
+   "titol": "Acta del Ple ordinari del 26 de juliol de 2017",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-ordinari-26-de-juliol-de-2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-ordinari-26-de-juliol-de-2017.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/organs-de-govern-/plens-municipals/plens-municipals-2017/ple-ordinari-del-26-de-juliol-de-2017.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14593,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "d4cce8a6c715587e2ddf1aff7b0d56d29cca50f15b32b9944f701de31c3f2bc9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--3de751.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--5372e9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08165",
+   "titol": "Acta del Ple extraordinari del 22 de setembre de 2017",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-extraordinari-22-de-setembre-de-2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-extraordinari-22-de-setembre-de-2017.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/organs-de-govern-/plens-municipals/plens-municipals-2017/ple-extraordinari-del-22-de-setembre-de-2017.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 28161,
+   "pagines": 67,
+   "extraccio": "text-natiu",
+   "sha256": "b83af801cf47c7b00aafb57e349ce3539816602edb09c8fd0c2ce7ba624b6e66",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--5372e9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--10c351",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08165",
+   "titol": "Acta del Ple ordinari del 26 d'abril de 2017",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-ordinari-26-dabril-de-2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-ordinari-26-dabril-de-2017.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/organs-de-govern-/plens-municipals/plens-municipals-2017/ple-ordinari-del-26-dabril-de-2017.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 20960,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "fa540b19c424a71689ed4606f97eb8c59ca04587eb0d87ce2cc724aa470bca0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--10c351.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6fdd9f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 1. IMPOST SOBRE BÉNS IMMOBLES",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/ajuntament/Ordenances/OF_1._Impost_sobre_bens_immobles.pdf",
+   "data": null,
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/ajuntament/Ordenances/OF_1._Impost_sobre_bens_immobles.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7724,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "597f01a14183123ff68d7aa128733688ac74268d9d3ca06b6109775de7abffaa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6fdd9f.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "OF 1. IMPOST SOBRE BÉNS IMMOBLES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6417e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 2. IMPOST SOBRE ACTIVITATS ECONOÌ€MIQUES",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_2._IMPOST_SOBRE_ACTIVITATS_ECONOMIQUES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_2._IMPOST_SOBRE_ACTIVITATS_ECONOMIQUES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5316,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "6cb2604a310b7396e67fd93f65f47eb27f7b21f6a3c645f06cded62a335f4910",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6417e.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "OF 2. IMPOST SOBRE ACTIVITATS ECONOÌ€MIQUES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a932b7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 3. IMPOST SOBRE VEHICLES DE TRACCIÓ MECAÌ€NICA",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_3._IMPOST_SOBRE_VEHICLES_DE_TRACCIO_MECANICA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_3._IMPOST_SOBRE_VEHICLES_DE_TRACCIO_MECANICA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3900,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "e0a1a9ed549fc4dfa63f57c44cddb8863aab0d354540746a2a58becbfb8434ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a932b7.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "OF 3. IMPOST SOBRE VEHICLES DE TRACCIÓ MECAÌ€NICA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c30a80",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 4. IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_4._IMPOST_SOBRE_L_INCREMENT_DE_VALOR_DELS_TERRENYS_DE_NATURALESA_URBANA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_4._IMPOST_SOBRE_L_INCREMENT_DE_VALOR_DELS_TERRENYS_DE_NATURALESA_URBANA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7183,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "561293de1afa27e243cd02eea63019019884f8341971a31c3fb2ed4e849c126a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c30a80.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OF 4. IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2b103",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 5. IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_5._IMPOST_SOBRE_CONSTRUCCIONS__INSTAL.LACIONS_I_OBRES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_5._IMPOST_SOBRE_CONSTRUCCIONS__INSTAL.LACIONS_I_OBRES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5125,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "4d94b699bc4916c3b16fc914aa66127d30c9f0111cdcb2839043d5f3307e6068",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2b103.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "OF 5. IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--50d46d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08165",
+   "titol": "Acta del Ple ordinari del 26 de gener de 2017",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-ordinari-26-de-gener-de-2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/import/documents/activities/acta-ple-ordinari-26-de-gener-de-2017.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/organs-de-govern-/plens-municipals/plens-municipals-2017/ple-ordinari-del-26-de-gener-de-2017.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11509,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "08059b792a8d326feed6e9260697db42d6b8ad88a018e86e89731f87c2daeefb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--50d46d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09cf16",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 7. TAXA PER OCUPACIONS DEL SUBSOÌ€L, EL SOÌ€L I LA VOLADA DELA VIA PUBLICA",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_7._TAXA_PER_OCUPACIONS_DEL_SUBSOL__EL_SOL_I_LA_VOLADA_DELA_VIA_PUBLICA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_7._TAXA_PER_OCUPACIONS_DEL_SUBSOL__EL_SOL_I_LA_VOLADA_DELA_VIA_PUBLICA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3244,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "52ea3b9dc535ec36aee6f1866a7c667b00a8f91e04e4d23afbaf83c05059e95f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09cf16.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "7"
+     ]
+    },
+    "detall": "OF 7. TAXA PER OCUPACIONS DEL SUBSOÌ€L, EL SOÌ€L I LA VOLADA DELA VIA PUBLICA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bed967",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 6. CONTRIBUCIONS ESPECIALS",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_6._CONTRIBUCIONS_ESPECIALS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_6._CONTRIBUCIONS_ESPECIALS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7061,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "baa46b3d4bf9c8270f26eeb093a871b5d367ca0c973b1600a0ee3a4268d08fc5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bed967.md",
+   "classificacio": {
+    "codis": [
+     "CE",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "7"
+     ]
+    },
+    "detall": "OF 6. CONTRIBUCIONS ESPECIALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69c3e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 8. TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTEREÌ€S GENERAL.",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_8._TAXA_PER_APROFITAMENT_ESPECIAL_DEL_DOMINI_PUBLIC_LOCAL__A_FAVOR_DEMPRESES_EXPLOTADORES_DE_SERVEIS_DE_SUBMINISTRAMENTS_DINTERES_GENERAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_8._TAXA_PER_APROFITAMENT_ESPECIAL_DEL_DOMINI_PUBLIC_LOCAL__A_FAVOR_DEMPRESES_EXPLOTADORES_DE_SERVEIS_DE_SUBMINISTRAMENTS_DINTERES_GENERAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2476,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8c8cffd6c68c9636fb309d498357f5546af201e4e8cb8d6cfff82c58f2482de5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69c3e2.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "8"
+     ]
+    },
+    "detall": "OF 8. TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTEREÌ€S GENERAL."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f645cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 9. TAXA PER OBERTURA DE SONDATGES O RASES EN TERRENYS D'US PUBLIC I QUALSEVOL TIPUS DE REMOGUDA A LA VIA PÚBLICA DEL PAVIMENT VORERES.",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_9._TAXA_PER_OBERTURA_DE_SONDATGES_O_RASES_EN_TERRENYS_DUS_PUBLIC_I_QUALSEVOL_TIPUS_DE_REMOGUDA_A_LA_VIA_PUBLICA_DEL_PAVIMENT_VORERES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_9._TAXA_PER_OBERTURA_DE_SONDATGES_O_RASES_EN_TERRENYS_DUS_PUBLIC_I_QUALSEVOL_TIPUS_DE_REMOGUDA_A_LA_VIA_PUBLICA_DEL_PAVIMENT_VORERES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1659,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8997323032a77cec40d8a59661b93aa50e6445a58b6c2da19ad5cd34bd4b264e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f645cb.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "9"
+     ]
+    },
+    "detall": "OF 9. TAXA PER OBERTURA DE SONDATGES O RASES EN TERRENYS D'US PUBLIC I QUALSEVOL TIPUS DE REMOGUDA A LA VIA PÚBLICA DEL PAVIMENT VORERES."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1cd56",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 11. TAXA PER A LES ENTRADES DE VEHICLES A TRAVÉS DE L'ESAPAÌ€I PUBLIC I LES RESERVES DE VIA PUBLICA",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_11._TAXA_PER_A_LES_ENTRADES_DE_VEHICLES_A_TRAVES_DE_LESAPAI_PUBLIC_I_LES_RESERVES_DE_VIA_PUBLICA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_11._TAXA_PER_A_LES_ENTRADES_DE_VEHICLES_A_TRAVES_DE_LESAPAI_PUBLIC_I_LES_RESERVES_DE_VIA_PUBLICA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2152,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "abcdb148d25dcddd0823b04f001f942285a1dd2c4f7642369a472d802202049b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1cd56.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "11"
+     ]
+    },
+    "detall": "OF 11. TAXA PER A LES ENTRADES DE VEHICLES A TRAVÉS DE L'ESAPAÌ€I PUBLIC I LES RESERVES DE VIA PUBLICA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6eec8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 10. TAXA PER L'OCUPACIÓ DE TERRENYS D'US PÚBLIC AMB MERCADERIES, MATERIALS DE CONSTRUCCIÓ, RBASTIDES I ALTRES INSTAL·LACIONS ANAÌ€LOGUES.",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_10._TAXA_PER_LOCUPACIO_DE_TERRENYS_DUS_PUBLIC_AMB_MERCADERIES__MATERIALS_DE_CONSTRUCCIO__RBASTIDES_I_ALTRES_INSTAL.LACIONS_ANALOGUES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_10._TAXA_PER_LOCUPACIO_DE_TERRENYS_DUS_PUBLIC_AMB_MERCADERIES__MATERIALS_DE_CONSTRUCCIO__RBASTIDES_I_ALTRES_INSTAL.LACIONS_ANALOGUES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1864,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2fcbd8ccc41bb9b42251292fef423344eb825906d3cd7d485c98071d30cc55bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6eec8.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "10"
+     ]
+    },
+    "detall": "OF 10. TAXA PER L'OCUPACIÓ DE TERRENYS D'US PÚBLIC AMB MERCADERIES, MATERIALS DE CONSTRUCCIÓ, RBASTIDES I ALTRES INSTAL·LACIONS ANAÌ€LOGUES."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52bd52",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 12. TAXA PER L'OCUPACIÓ DE TERRENYS D'US PUBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_12._TAXA_PER_LOCUPACIO_DE_TERRENYS_DUS_PUBLIC_AMB_TAULES_I_CADIRES_AMB_FINALITAT_LUCRATIVA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_12._TAXA_PER_LOCUPACIO_DE_TERRENYS_DUS_PUBLIC_AMB_TAULES_I_CADIRES_AMB_FINALITAT_LUCRATIVA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1419,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "af35fc3161b9682fbb3c7a6ed75906effac4088e1fd45d576e4cd28755d60c8d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52bd52.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "12"
+     ]
+    },
+    "detall": "OF 12. TAXA PER L'OCUPACIÓ DE TERRENYS D'US PUBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c11ee4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 13. TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS I ALTRES",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_13._TAXA_PER_EXPEDICIO_DE_DOCUMENTS_ADMINISTRATIUS_I_ALTRES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_13._TAXA_PER_EXPEDICIO_DE_DOCUMENTS_ADMINISTRATIUS_I_ALTRES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1540,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "dd70733b33e92534c1b75e4b35b14be1a77c34a9ce21d4295f680c70b665e0e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c11ee4.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "13"
+     ]
+    },
+    "detall": "OF 13. TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS I ALTRES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d74103",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 14. TAXA PER LA LLICEÌ€NCIA D'AUTOTAXI I ALTRES VEHICLES DE LLOGUER",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_14._TAXA_PER_LA_LLICENCIA_DAUTOTAXI_I_ALTRES_VEHICLES_DE_LLOGUER-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_14._TAXA_PER_LA_LLICENCIA_DAUTOTAXI_I_ALTRES_VEHICLES_DE_LLOGUER-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 879,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "941996d08fdd0262f45fb8411b272e24269025f74f4be2bde14da392da8d4808",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d74103.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "14"
+     ]
+    },
+    "detall": "OF 14. TAXA PER LA LLICEÌ€NCIA D'AUTOTAXI I ALTRES VEHICLES DE LLOGUER"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc5a04",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 15. TAXA PER LLICEÌ€NCIES O LA COMPROVACIÓ D'ACTIVITATS COMUNICADES EN MATEÌ€RIA D'URBANISME",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_15._TAXA_PER_LLICENCIES_O_LA_COMPROVACIO_DACTIVITATS_COMUNICADES_EN_MATERIA_DURBANISME-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_15._TAXA_PER_LLICENCIES_O_LA_COMPROVACIO_DACTIVITATS_COMUNICADES_EN_MATERIA_DURBANISME-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2314,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "654a86fd46a67aba2a9842f81dfd5000d4af7a72b07926d88f44aeaec45be446",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc5a04.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "15"
+     ]
+    },
+    "detall": "OF 15. TAXA PER LLICEÌ€NCIES O LA COMPROVACIÓ D'ACTIVITATS COMUNICADES EN MATEÌ€RIA D'URBANISME"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a49514",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 16. TAXA PER LA PRESTACIÓ DELS SERVEIS D'INTERVENCIÓ ADMINISTRATIVA EN L'ACTIVITATS",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_16._TAXA_PER_LA_PRESTACIO_DELS_SERVEIS_D_INTERVENCIO_ADMINISTRATIVA_EN_LACTIVITATS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_16._TAXA_PER_LA_PRESTACIO_DELS_SERVEIS_D_INTERVENCIO_ADMINISTRATIVA_EN_LACTIVITATS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2978,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d0f79040dbd082ad6ddbbe5880812080382bf037f10692e45cb0c1c1a1d991b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a49514.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "16"
+     ]
+    },
+    "detall": "OF 16. TAXA PER LA PRESTACIÓ DELS SERVEIS D'INTERVENCIÓ ADMINISTRATIVA EN L'ACTIVITATS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbd12b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 18. TAXA PER A LA PRESTACIÓ DELS SERVEIS RELATIUS A LÚS I APROFITAMENT D'INSTAL·LACIONS ESPORTIVES MUNICIPALS I A LA PARTICIPACIÓ EN PROGRAMES ESPORTIUS",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_18._TAXA_PER_A_LA_PRESTACIO_DELS_SERVEIS_RELATIUS_A_LUS__I_APROFITAMENT_DINSTAL.LACIONS_ESPORTIVES_MUNICIPALS_I_A_LA_PARTICIPACIO_EN_PROGRAMES_ESPORTIUS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_18._TAXA_PER_A_LA_PRESTACIO_DELS_SERVEIS_RELATIUS_A_LUS__I_APROFITAMENT_DINSTAL.LACIONS_ESPORTIVES_MUNICIPALS_I_A_LA_PARTICIPACIO_EN_PROGRAMES_ESPORTIUS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 709,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2406b748ffc3a71f00b753f3ee54b97f23410d1c77f795d6f3247d53a7f0205d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbd12b.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "18"
+     ]
+    },
+    "detall": "OF 18. TAXA PER A LA PRESTACIÓ DELS SERVEIS RELATIUS A LÚS I APROFITAMENT D'INSTAL·LACIONS ESPORTIVES MUNICIPALS I A LA PARTICIPACIÓ EN PROGRAMES ESPORTIUS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d0063",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 17. TAXA PER LA PRESTACIO DEL SERVEI DE LA LLAR D'INFANTS “SOL SOLET”",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_17._TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE__LA_LLAR_DINFANTS_SOL_SOLET-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_17._TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE__LA_LLAR_DINFANTS_SOL_SOLET-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1667,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d3336a8c14db9b726a3d2e996ab68a9d3f73c1a89b098bda4619dc5c81050123",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d0063.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ]
+    },
+    "detall": "OF 17. TAXA PER LA PRESTACIO DEL SERVEI DE LA LLAR D'INFANTS “SOL SOLET”"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e10bb0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 20. TAXA CEMENTIRI MUNICIPAL",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_20._TAXA_CEMENTIRI_MUNICIPAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_20._TAXA_CEMENTIRI_MUNICIPAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1414,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d1d4fb4d14f011b71d09fd92ebf8bf53a83a37b44f529a99e33e872ac92ff527",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e10bb0.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "20"
+     ]
+    },
+    "detall": "OF 20. TAXA CEMENTIRI MUNICIPAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7bc3ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 21. TAXA PEL SERVEI DE CLAVEGUERAM",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_21._TAXA_PEL_SERVEI_DE_CLAVEGUERAM-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_21._TAXA_PEL_SERVEI_DE_CLAVEGUERAM-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1579,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "56e6f040601bdcddf8645f36ee2c08fa160fd9abe503671c3cbacdf18cc1651f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7bc3ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "21"
+     ]
+    },
+    "detall": "OF 21. TAXA PEL SERVEI DE CLAVEGUERAM"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f48eec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 22. TAXES PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_22._TAXES__PER_LA_PRESTACIO_DEL_SERVEI_DE_GESTIO_DE_RESIDUS_MUNICIPALS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_22._TAXES__PER_LA_PRESTACIO_DEL_SERVEI_DE_GESTIO_DE_RESIDUS_MUNICIPALS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3094,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "187f5bf21970fe160d6a461fbf1b71df2e55dc39795e66fddeb5d93205de30f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f48eec.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "22"
+     ]
+    },
+    "detall": "OF 22. TAXES PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42719f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 23. TAXA PER LA PRESTACIÓ DEL SERVEI DE CLASSES D'ANGLEÌ€S",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_23._TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE_CLASSES_DANGLES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_23._TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE_CLASSES_DANGLES-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 321,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "be546d684d833fa2e50c1afdc41914764683d03a890e51a6338cadd22aadca2d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42719f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
+    "detall": "OF 23. TAXA PER LA PRESTACIÓ DEL SERVEI DE CLASSES D'ANGLEÌ€S"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--292d0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 19. REGULADORA DE LA PRESTACIÓ DE SERVEIS EN LA PISCINA MUNICIPAL",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_19._REGULADORA_DE_LA_PRESTACIO_DE_SERVEIS_EN_LA_PISCINA_MUNICIPAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_19._REGULADORA_DE_LA_PRESTACIO_DE_SERVEIS_EN_LA_PISCINA_MUNICIPAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 977,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ca93f54a7a25dc278070908027b041c8bd226b9e218d113520f6e9a7a9f1aded",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--292d0b.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OF 19. REGULADORA DE LA PRESTACIÓ DE SERVEIS EN LA PISCINA MUNICIPAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b458d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 24. TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT A LA VIA PÚBLICA",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_24._TAXA_PER_RETIRADA_DE_VEHICLES_ABANDONATS_O_ESTACIONATS_DEFECTUOSAMENT_O_ABUSIVAMENT_A_LA_VIA_PUBLICA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_24._TAXA_PER_RETIRADA_DE_VEHICLES_ABANDONATS_O_ESTACIONATS_DEFECTUOSAMENT_O_ABUSIVAMENT_A_LA_VIA_PUBLICA-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 692,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6bc12e736ef0d3207648337d9b2fe00be2ba71f03d72d9b97ad3fccf9a48135a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b458d.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "24"
+     ]
+    },
+    "detall": "OF 24. TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT A LA VIA PÚBLICA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--55fef2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 25. TAXA PER LA PRESTACIÓ DE SERVEIS i LA REALITZACIÓ D'ACTIVITATS D'INTEREÌ€S GENERAL",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_25._TAXA_PER_LA_PRESTACIO_DE_SERVEIS_i_LA_REALITZACIO_DACTIVITATS_DINTERES_GENERAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_25._TAXA_PER_LA_PRESTACIO_DE_SERVEIS_i_LA_REALITZACIO_DACTIVITATS_DINTERES_GENERAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 686,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "893d1b81b0e49aca721a4c51ec67f060d2dfe57f127e320211cd71d95c84aaa9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--55fef2.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "25"
+     ]
+    },
+    "detall": "OF 25. TAXA PER LA PRESTACIÓ DE SERVEIS i LA REALITZACIÓ D'ACTIVITATS D'INTEREÌ€S GENERAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb385e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 27. TAXA PER A LA UTILITZACIO DE LES INSTAL.LACIONS MUNICIPALS",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_27._TAXA_PER_A_LA_UTILITZACIO_DE_LES_INSTAL.LACIONS_MUNICIPALS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_27._TAXA_PER_A_LA_UTILITZACIO_DE_LES_INSTAL.LACIONS_MUNICIPALS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 747,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e644a22a5ef07449dacc6508f7a6ea23d0d75de93d298c2e2e16931f599f1bd5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb385e.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "detall": "OF 27. TAXA PER A LA UTILITZACIO DE LES INSTAL.LACIONS MUNICIPALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--747fca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 26. TAXA PER LA PRESTACIÓ DE SERVEIS I LA REALITZACIÓ D'ACTIVITATS PER A LA INFAÌ€NCIA I LA JOVENTUT",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_26._TAXA_PER_LA_PRESTACIO_DE_SERVEIS_I_LA_REALITZACIO_DACTIVITATS_PER_A_LA_INFANCIA_I_LA_JOVENTUT-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_26._TAXA_PER_LA_PRESTACIO_DE_SERVEIS_I_LA_REALITZACIO_DACTIVITATS_PER_A_LA_INFANCIA_I_LA_JOVENTUT-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1088,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7cbfa06cc33b58bd18197496ea21528657f1ed8991685b803c487f971befcbe5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--747fca.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "26"
+     ]
+    },
+    "detall": "OF 26. TAXA PER LA PRESTACIÓ DE SERVEIS I LA REALITZACIÓ D'ACTIVITATS PER A LA INFAÌ€NCIA I LA JOVENTUT"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--591d69",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 28.TAXA PER LA UTILITZACIÓ DEL CASTELL DE CLARAMUNT",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_28.TAXA_PER_LA_UTILITZACIO_DEL_CASTELL_DE_CLARAMUNT-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_28.TAXA_PER_LA_UTILITZACIO_DEL_CASTELL_DE_CLARAMUNT-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 642,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ffb2d321c7590f7ccbe7b5c1307c59d5f5a2f2658183248fbc0c775e823176e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--591d69.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "28"
+     ]
+    },
+    "detall": "OF 28.TAXA PER LA UTILITZACIÓ DEL CASTELL DE CLARAMUNT"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--505a28",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 29. TAXA REGULADORA DEL PREU PÚBLIC PER A L'UTILITZACIÓ D'ELEMENTS DEL MOBILIARI MUNICIPAL",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_29._TAXA_REGULADORA_DEL_PREU_PUBLIC_PER_A_LUTILITZACIO_DELEMENTS_DEL_MOBILIARI_MUNICIPAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_29._TAXA_REGULADORA_DEL_PREU_PUBLIC_PER_A_LUTILITZACIO_DELEMENTS_DEL_MOBILIARI_MUNICIPAL-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 780,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b80b73ce5c95be8d8d97ab96ea24987fe1da8b4cdaed07d9b9ae2832e34e8f8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--505a28.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "29"
+     ]
+    },
+    "detall": "OF 29. TAXA REGULADORA DEL PREU PÚBLIC PER A L'UTILITZACIÓ D'ELEMENTS DEL MOBILIARI MUNICIPAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0adfc0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 31. GENERAL REGULADORA DELS PREUS PÚBLICS.",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_31._GENERAL_REGULADORA_DELS_PREUS_PUBLICS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_31._GENERAL_REGULADORA_DELS_PREUS_PUBLICS-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 746,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6a485b6c07ec03c93faef72514f3fd6270eeaadf82582b2fb5df94d024b94724",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0adfc0.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "31"
+     ]
+    },
+    "detall": "OF 31. GENERAL REGULADORA DELS PREUS PÚBLICS."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8cad64",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 32. TAXA PER A LA RECOLLIDA D'ANIMALS DOMÈSTICS ABANDONATS",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_32_TAXA_PER_LA_RECOLLIDA_D_ANIMAS_DOMESTICS_ABANDONATS.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_32_TAXA_PER_LA_RECOLLIDA_D_ANIMAS_DOMESTICS_ABANDONATS.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 368,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d9ef744ca2eafd2bd875a0043552a68203710d257fd5b46283b12eca38d10714",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8cad64.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "32"
+     ]
+    },
+    "detall": "OF 32. TAXA PER A LA RECOLLIDA D'ANIMALS DOMÈSTICS ABANDONATS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78461d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08165",
+   "titol": "OF 30. TAXES PER PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES O ATRACCIONS SITUATS EN TERRENYS D'ÚS PÚBLIC",
+   "url": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_30._TAXES__PER_PARADES__BARRAQUES__CASETES_DE_VENDA__ESPECTACLES_O_ATRACCIONS_SITUATS_EN_TERRENYS_DUS_PUBLIC-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "data": "2025",
+   "pdf": "https://www.lapobladeclaramunt.cat/media/repository/documents_oficials/ordenances_fiscals/2025/OF_30._TAXES__PER_PARADES__BARRAQUES__CASETES_DE_VENDA__ESPECTACLES_O_ATRACCIONS_SITUATS_EN_TERRENYS_DUS_PUBLIC-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt-Ajuntament_La_Pobla_de_Claramunt.pdf",
+   "dins_de": "https://www.lapobladeclaramunt.cat/ajuntament/informacio-oficial/238-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1720,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0accc41863cc98ee8c23d7cbc8d2d9a4265d5e609ffec88c881c0bd022ab6a87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78461d.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "30"
+     ]
+    },
+    "detall": "OF 30. TAXES PER PARADES, BARRAQUES, CASETES DE VENDA, ESPECTACLES O ATRACCIONS SITUATS EN TERRENYS D'ÚS PÚBLIC"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--a55449",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08165",
+   "titol": "Programa festa major la pobla de claramunt",
+   "url": "https://www.lapobladeclaramunt.cat//media/repository/noticies/noticies_2024/FestaMajor/Programa_festa_major_la_pobla_de_claramunt.pdf",
+   "data": "2024-06-24",
+   "pdf": "https://www.lapobladeclaramunt.cat//media/repository/noticies/noticies_2024/FestaMajor/Programa_festa_major_la_pobla_de_claramunt.pdf",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1117,
+   "pagines": 12,
+   "extraccio": "mixt",
+   "sha256": "ba285a48f5914eed10b55639a6725522457966b3e801cebec3e0a189df5d90c3",
+   "format": "pdf",
+   "avisos": "1 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--a55449.md"
   }
  ],
- "pendents": 38,
- "en_curs": true
+ "pendents": 0
 }
