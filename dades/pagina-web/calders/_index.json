@@ -161,21 +161,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 198,
+  "total": 200,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 198,
-  "documents_text": 182,
+  "documents": 200,
+  "documents_text": 184,
   "sense_text": 15,
   "errors": 1,
-  "paraules": 1009065,
+  "paraules": 1037755,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2207
+  "pagines_pdf": 2265
  },
  "documents": [
   {
@@ -4481,8 +4481,48 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dac018.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d36f6a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08034",
+   "titol": "Acta de la Comissió de Govern del dia 15 de gener de 2018",
+   "url": "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2018/1-acta-cg-15-01-2018-web.pdf",
+   "data": "2018",
+   "pdf": "https://www.calders.cat/media/repository/Juntes_de_govern/juntes_govern_2018/1-acta-cg-15-01-2018-web.pdf",
+   "dins_de": "https://www.calders.cat/ajuntament/ple-municipal/comissio-de-govern-del-dia-15-de-gener-de-2018.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3323,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b68acf5677c86bd299f91a89ae5cd99887fe5aed6735ade1cccb3f708689c2c7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d36f6a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ffb64f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08034",
+   "titol": "Acta del Ple Ordinari dia 19-01-2022",
+   "url": "https://www.calders.cat/media/repository/Plens/plens_2022/2._Acta_Ple_Ordinari_19-01-2022_Censurado.pdf",
+   "data": "2022-01-19",
+   "pdf": "https://www.calders.cat/media/repository/Plens/plens_2022/2._Acta_Ple_Ordinari_19-01-2022_Censurado.pdf",
+   "dins_de": "https://www.calders.cat/ajuntament/ple-municipal/ple-ordinari-19012022.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 25367,
+   "pagines": 51,
+   "extraccio": "ocr",
+   "sha256": "6a20c99e0333ee3ebed37c56b9d06da29a9fde4d2a5f63a2376ed6a509797d75",
+   "format": "pdf",
+   "avisos": "51 de 51 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ffb64f.md"
   }
  ],
- "pendents": 26,
- "en_curs": true
+ "pendents": 24
 }
