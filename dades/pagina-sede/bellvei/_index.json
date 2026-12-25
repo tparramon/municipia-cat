@@ -997,45 +997,26 @@
    }
   ]
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 629,
+  "total": 669,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 629,
-  "documents_text": 603,
+  "documents": 669,
+  "documents_text": 633,
   "sense_text": 3,
   "errors": 17,
-  "paraules": 3649214,
+  "paraules": 3799528,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 11526
+  "pagines_pdf": 11845
  },
  "documents": [
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--133c7a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43024",
-   "titol": "DECRET 2023-1543 INSTRUCCIÓ de funcionament del sistema intern d’alertes d’aquest Ajuntament",
-   "url": "https://bellvei.eadministracio.cat/preview-document/3424e16a-f7d5-4d2b-af35-54eb4af2550f",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/8244ce18-5c13-4d3d-b676-bd966868891e/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 6699,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "24f970e610c6302ec005dac084f3eb8df770490edbea9dc207ef92e14845d2eb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--133c7a.md"
-  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d9744",
    "classe": "document",
@@ -1056,23 +1037,42 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d9744.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc3cc9",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--170a1c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43024",
-   "titol": "Certificat acord Ple APROVACIÓ PER DETERMINAR LA PERIODICITAT DE LES SESSIONS AL PLE ORDINÀRIES",
-   "url": "https://bellvei.eadministracio.cat/preview-document/bb67fbf7-1de6-4297-9da9-ebaec6eab58e",
+   "titol": "DECRET 2024-0040 [Resolució PR/2024/31 - Resolucions per Decret] Aprovació del responsable del funcionament Sistema intern d&#039;alertes",
+   "url": "https://bellvei.eadministracio.cat/preview-document/287f4634-55ba-44f0-901c-a49e369a71b0",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/743c3ffb-472d-41fb-bbb7-0a56585738ad/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/8244ce18-5c13-4d3d-b676-bd966868891e/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 743,
-   "pagines": 2,
+   "paraules": 1396,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "8b03de6297d43d80325b40fb27edd7b572171639973e025bd985acdf3af49f23",
+   "sha256": "b6198b01d0f63d2f263e5b8c00c6f85e140a653324fd1e75725d92d3dc762b5a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc3cc9.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--170a1c.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--133c7a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43024",
+   "titol": "DECRET 2023-1543 INSTRUCCIÓ de funcionament del sistema intern d’alertes d’aquest Ajuntament",
+   "url": "https://bellvei.eadministracio.cat/preview-document/3424e16a-f7d5-4d2b-af35-54eb4af2550f",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/8244ce18-5c13-4d3d-b676-bd966868891e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6699,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "24f970e610c6302ec005dac084f3eb8df770490edbea9dc207ef92e14845d2eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--133c7a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e3cf3f",
@@ -1437,24 +1437,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--587029.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--071e94",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc3cc9",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43024",
-   "titol": "DECRET 2025-0667 [Resolució PR/2025/719 - Resolucions per Decret (via Notificació MANUAL)]",
-   "url": "https://bellvei.eadministracio.cat/preview-document/4e4d49f2-6ae0-4e6a-bdb1-b7a5c3afd198",
+   "titol": "Certificat acord Ple APROVACIÓ PER DETERMINAR LA PERIODICITAT DE LES SESSIONS AL PLE ORDINÀRIES",
+   "url": "https://bellvei.eadministracio.cat/preview-document/bb67fbf7-1de6-4297-9da9-ebaec6eab58e",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/29000bd2-9862-459a-aeba-4b999008c47a/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/743c3ffb-472d-41fb-bbb7-0a56585738ad/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 9024,
-   "pagines": 42,
-   "extraccio": "mixt",
-   "sha256": "0ff6211aacf34145e2c5bf2293c83a0159a2370815a7d3c6b7080950d05ed6e1",
+   "paraules": 743,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8b03de6297d43d80325b40fb27edd7b572171639973e025bd985acdf3af49f23",
    "format": "pdf",
-   "avisos": "1 de 42 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--071e94.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc3cc9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--46ae3a",
@@ -1977,23 +1976,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7c351e.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e3408",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--071e94",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43024",
-   "titol": "PUBLICACIÓ SUBVENCIÓ E-CATALEG 2025",
-   "url": "https://bellvei.eadministracio.cat/preview-document/446961eb-fd7a-4e0e-9a31-ed99b0bac2e1",
+   "titol": "DECRET 2025-0667 [Resolució PR/2025/719 - Resolucions per Decret (via Notificació MANUAL)]",
+   "url": "https://bellvei.eadministracio.cat/preview-document/4e4d49f2-6ae0-4e6a-bdb1-b7a5c3afd198",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/aaf03f4f-56f1-4d66-b860-47e67b1f4288/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/29000bd2-9862-459a-aeba-4b999008c47a/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 70,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "82f10a7aa9148700380dcaa2f504c4ddd07121185a2d1d425741b2d8b992de8f",
+   "paraules": 9024,
+   "pagines": 42,
+   "extraccio": "mixt",
+   "sha256": "0ff6211aacf34145e2c5bf2293c83a0159a2370815a7d3c6b7080950d05ed6e1",
    "format": "pdf",
+   "avisos": "1 de 42 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e3408.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--071e94.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--60f6c7",
@@ -2951,23 +2951,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f6859e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5857d6",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e3408",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "43024",
-   "titol": "2.FEBRER 2021",
-   "url": "https://bellvei.eadministracio.cat/preview-document/3db49df9-83dd-44e5-bb72-094b5426df2e",
+   "titol": "PUBLICACIÓ SUBVENCIÓ E-CATALEG 2025",
+   "url": "https://bellvei.eadministracio.cat/preview-document/446961eb-fd7a-4e0e-9a31-ed99b0bac2e1",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/2e4a33ab-8586-4fa7-b41c-7bdab9d05b0c/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/aaf03f4f-56f1-4d66-b860-47e67b1f4288/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 165,
+   "paraules": 70,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "aec7b187819773946d01b255f0fae8de5655ec35090f9265117603e6f7709b0d",
+   "sha256": "82f10a7aa9148700380dcaa2f504c4ddd07121185a2d1d425741b2d8b992de8f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5857d6.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7e3408.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--661e29",
@@ -3084,23 +3084,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--002e50.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--170a1c",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ac644c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43024",
-   "titol": "DECRET 2024-0040 [Resolució PR/2024/31 - Resolucions per Decret] Aprovació del responsable del funcionament Sistema intern d&#039;alertes",
-   "url": "https://bellvei.eadministracio.cat/preview-document/287f4634-55ba-44f0-901c-a49e369a71b0",
+   "titol": "9. SETEMBRE",
+   "url": "https://bellvei.eadministracio.cat/preview-document/2ddef39f-8d5f-404c-ab8a-2c3c4284675c",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/8244ce18-5c13-4d3d-b676-bd966868891e/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/2e4a33ab-8586-4fa7-b41c-7bdab9d05b0c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1396,
-   "pagines": 4,
+   "paraules": 281,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "b6198b01d0f63d2f263e5b8c00c6f85e140a653324fd1e75725d92d3dc762b5a",
+   "sha256": "448f699065105d96681be81bacb534815e66bb6d50f6eaf0922ff0b5603077ba",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--170a1c.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ac644c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--831736",
@@ -3313,23 +3313,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f47035.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b91f",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5857d6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43024",
-   "titol": "SETEMBRE 2022",
-   "url": "https://bellvei.eadministracio.cat/preview-document/ef9d5938-e9d2-426c-b69c-b0f03c8d1040",
+   "titol": "2.FEBRER 2021",
+   "url": "https://bellvei.eadministracio.cat/preview-document/3db49df9-83dd-44e5-bb72-094b5426df2e",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/07c6bd5e-7d92-4881-9eb9-b9a59c84e712/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/2e4a33ab-8586-4fa7-b41c-7bdab9d05b0c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 261,
+   "paraules": 165,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "5305a62730cde1b18411baa07a3569e0dd32584339d62a3b7d2fe7598502ec88",
+   "sha256": "aec7b187819773946d01b255f0fae8de5655ec35090f9265117603e6f7709b0d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b91f.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5857d6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dc1bb6",
@@ -3371,23 +3371,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--839da4.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--34ca84",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b91f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43024",
-   "titol": "DESEMBRE 2022",
-   "url": "https://bellvei.eadministracio.cat/preview-document/f262f05d-ea4b-4b7b-8a8d-c3725527e883",
+   "titol": "SETEMBRE 2022",
+   "url": "https://bellvei.eadministracio.cat/preview-document/ef9d5938-e9d2-426c-b69c-b0f03c8d1040",
    "data": null,
    "dins_de": "https://bellvei.eadministracio.cat/transparency/07c6bd5e-7d92-4881-9eb9-b9a59c84e712/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 146,
+   "paraules": 261,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "1138bd1c427d2eff62422f88483e6902650bf052ae69df4791a72298d470ecc1",
+   "sha256": "5305a62730cde1b18411baa07a3569e0dd32584339d62a3b7d2fe7598502ec88",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--34ca84.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c3b91f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8286f8",
@@ -3618,23 +3618,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fa582f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--93768d",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--34ca84",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43024",
-   "titol": "AGENDA GENER 2024",
-   "url": "https://bellvei.eadministracio.cat/preview-document/e019fe6e-367d-4502-9c5e-2c482d2636bc",
+   "titol": "DESEMBRE 2022",
+   "url": "https://bellvei.eadministracio.cat/preview-document/f262f05d-ea4b-4b7b-8a8d-c3725527e883",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/11b5f6ba-2018-49bc-9ce0-e1d25ad911ad/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/07c6bd5e-7d92-4881-9eb9-b9a59c84e712/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 266,
+   "paraules": 146,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "40b888e95faf5735e9ff75f3895e2194ae831ddb2839f77402038ca9b1965c1e",
+   "sha256": "1138bd1c427d2eff62422f88483e6902650bf052ae69df4791a72298d470ecc1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--93768d.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--34ca84.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6f2560",
@@ -4055,23 +4055,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d73ac.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0bf966",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--93768d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43024",
-   "titol": "DESEMBRE 2025",
-   "url": "https://bellvei.eadministracio.cat/preview-document/308ec478-4272-41ff-a02f-0cef1acba443",
+   "titol": "AGENDA GENER 2024",
+   "url": "https://bellvei.eadministracio.cat/preview-document/e019fe6e-367d-4502-9c5e-2c482d2636bc",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/cc6da878-981a-42f9-8cd7-ad54f5aac75c/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/11b5f6ba-2018-49bc-9ce0-e1d25ad911ad/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 134,
+   "paraules": 266,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "3d3aac9720dc4ea382f1c040811d0d4a51a1dc3f6d6ddae839d8709ef44c7c99",
+   "sha256": "40b888e95faf5735e9ff75f3895e2194ae831ddb2839f77402038ca9b1965c1e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0bf966.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--93768d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dd6bc8",
@@ -4339,6 +4339,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ed537f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--68c4f3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43024",
+   "titol": "Resolució d&#039;Alcaldia Determinar que realitzaran les seves funcions amb règim de dedicació exclusiva o parcial als regidors",
+   "url": "https://bellvei.eadministracio.cat/preview-document/62e37fda-b4fc-4cd7-872b-bb5efaa36e9a",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/118af2f1-32c3-44c0-9e7d-d1aea865d37e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 819,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "35b58248169fd97ff93e0eec50612fed6ab0f8440ca7cfb4525e5c941394acbc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--68c4f3.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8a544f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43024",
+   "titol": "Anunci en el BOPT Determinar que realitzaran les seves funcions amb règim de dedicació exclusiva o parcial els següents membres de la corporació",
+   "url": "https://bellvei.eadministracio.cat/preview-document/69128d84-1956-4c88-accb-1ff58203ffda",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/118af2f1-32c3-44c0-9e7d-d1aea865d37e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 293,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "da0c63d9215273e0e4fab01e7c83f0e78729fc65b16e01ebab0a5bf834dac6fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8a544f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7bd2b",
@@ -4802,88 +4840,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4079e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aefcd6",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0bf966",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43024",
-   "titol": "llibre d&#039;ordenances fiscals any 2017",
-   "url": "https://bellvei.eadministracio.cat/preview-document/7966b607-e5b8-4f8c-bb6e-f26217b3c87d",
+   "titol": "DESEMBRE 2025",
+   "url": "https://bellvei.eadministracio.cat/preview-document/308ec478-4272-41ff-a02f-0cef1acba443",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/3001b222-1e21-4d78-a9c0-9fb0a7c78b44/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/cc6da878-981a-42f9-8cd7-ad54f5aac75c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 115010,
-   "pagines": 312,
+   "paraules": 134,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "e5ed0ff76e55925491a227924d670944bbf23f607d7ca194a510fe0cf6003308",
+   "sha256": "3d3aac9720dc4ea382f1c040811d0d4a51a1dc3f6d6ddae839d8709ef44c7c99",
    "format": "pdf",
-   "avisos": "S'ha fet OCR de 0 pagines i 2 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aefcd6.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-URBANISME",
-     "TX-GUALS",
-     "TX-PARADES",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1.1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "CE": [
-      "2.1",
-      "3.1"
-     ],
-     "TX-CLAVEGUERAM": [
-      "2.12",
-      "2.14"
-     ],
-     "TX-URBANISME": [
-      "2.2"
-     ],
-     "TX-GUALS": [
-      "2.11",
-      "2.13"
-     ],
-     "TX-PARADES": [
-      "2.6"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "2.10"
-     ],
-     "TX-ESPORTS": [
-      "2.15"
-     ]
-    },
-    "exercici": 2017,
-    "detall": "llibre d'ordenances fiscals any 2017"
-   }
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0bf966.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09ebb7",
@@ -4977,23 +4950,108 @@
    }
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ac644c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6fb54",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "9. SETEMBRE",
-   "url": "https://bellvei.eadministracio.cat/preview-document/2ddef39f-8d5f-404c-ab8a-2c3c4284675c",
+   "titol": "ORDENANCES FISCALS 2019",
+   "url": "https://bellvei.eadministracio.cat/preview-document/203f36a9-67e2-495c-b807-c5eda80a7039",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/2e4a33ab-8586-4fa7-b41c-7bdab9d05b0c/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/b81923fe-4914-4115-8c24-90cf139f0f0d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 281,
-   "pagines": 2,
+   "paraules": 143227,
+   "pagines": 366,
    "extraccio": "text-natiu",
-   "sha256": "448f699065105d96681be81bacb534815e66bb6d50f6eaf0922ff0b5603077ba",
+   "sha256": "abd6d1ccf243f7ce786cffa85034a43aba61f9a28866ca373985a3c690340f89",
    "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 3 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ac644c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6fb54.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1",
+      "1.1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "2.1",
+      "3.1"
+     ],
+     "TX-RESIDUS": [
+      "2.5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.12",
+      "2.14"
+     ],
+     "TX-CEMENTIRI": [
+      "2.3",
+      "2.4"
+     ],
+     "TX-DOCUMENTS": [
+      "2.17"
+     ],
+     "TX-URBANISME": [
+      "2.2"
+     ],
+     "TX-GUALS": [
+      "2.11",
+      "2.13"
+     ],
+     "TX-TAULES": [
+      "17"
+     ],
+     "TX-PARADES": [
+      "2.6"
+     ],
+     "TX-PUBLICITAT": [
+      "17"
+     ],
+     "TX-ESPORTS": [
+      "2.15"
+     ]
+    },
+    "exercici": 2019,
+    "detall": "ORDENANCES FISCALS 2019"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--747438",
@@ -6046,23 +6104,88 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--455ce5.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--b5142b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aefcd6",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "Certificat acord Ple 9. DONAR COMPTE DE L’ESTAT D’EXECUCIÓ DE LA DESPESA 1R TRIMESTRE DE 2020 (EXP. 585/2020)",
-   "url": "https://bellvei.eadministracio.cat/preview-document/583aa596-bc29-4482-8b0e-22346794fb85",
+   "titol": "llibre d&#039;ordenances fiscals any 2017",
+   "url": "https://bellvei.eadministracio.cat/preview-document/7966b607-e5b8-4f8c-bb6e-f26217b3c87d",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/48a70cab-93dd-44e0-8b8c-08b3003791a8/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/3001b222-1e21-4d78-a9c0-9fb0a7c78b44/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 6653,
-   "pagines": 25,
+   "paraules": 115010,
+   "pagines": 312,
    "extraccio": "text-natiu",
-   "sha256": "91bc7524239feee2d93051f4071997d5e628c19c137427da5eb9b2bc6dece5ca",
+   "sha256": "e5ed0ff76e55925491a227924d670944bbf23f607d7ca194a510fe0cf6003308",
    "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 2 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b5142b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aefcd6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "2.1",
+      "3.1"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.12",
+      "2.14"
+     ],
+     "TX-URBANISME": [
+      "2.2"
+     ],
+     "TX-GUALS": [
+      "2.11",
+      "2.13"
+     ],
+     "TX-PARADES": [
+      "2.6"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.10"
+     ],
+     "TX-ESPORTS": [
+      "2.15"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "llibre d'ordenances fiscals any 2017"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--848ab1",
@@ -6466,23 +6589,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fd8a4d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--167d43",
+   "id": "doc--gestio-economica--pressupost--pressupost--b5142b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "43024",
-   "titol": "Certificat d&#039;acord Pla anual 2026 de control financer d&#039;intervenció règim de control simplificat",
-   "url": "https://bellvei.eadministracio.cat/preview-document/dda2424f-00db-4291-988b-28817e452ae1",
+   "titol": "Certificat acord Ple 9. DONAR COMPTE DE L’ESTAT D’EXECUCIÓ DE LA DESPESA 1R TRIMESTRE DE 2020 (EXP. 585/2020)",
+   "url": "https://bellvei.eadministracio.cat/preview-document/583aa596-bc29-4482-8b0e-22346794fb85",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/c552d67c-ae90-483b-93be-410a5be46542/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/48a70cab-93dd-44e0-8b8c-08b3003791a8/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 898,
-   "pagines": 3,
+   "paraules": 6653,
+   "pagines": 25,
    "extraccio": "text-natiu",
-   "sha256": "26af6b1ccc018d46a71532dd01d2f1a957e6f378f3476f125ba7e2d1989ea776",
+   "sha256": "91bc7524239feee2d93051f4071997d5e628c19c137427da5eb9b2bc6dece5ca",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--167d43.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b5142b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--b02cc9",
@@ -6963,108 +7086,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--aa3671.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6fb54",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8d0fe6",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43024",
-   "titol": "ORDENANCES FISCALS 2019",
-   "url": "https://bellvei.eadministracio.cat/preview-document/203f36a9-67e2-495c-b807-c5eda80a7039",
+   "titol": "Bases Reguladores convocatòria transport escolar Baronia-escola curs 2022-2023",
+   "url": "https://bellvei.eadministracio.cat/preview-document/75d34e27-92c1-46be-a55a-4062f839b02b",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/b81923fe-4914-4115-8c24-90cf139f0f0d/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/b87ba3d4-bbf7-4749-8fb7-0ab043202c6a/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 143227,
-   "pagines": 366,
+   "paraules": 779,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "abd6d1ccf243f7ce786cffa85034a43aba61f9a28866ca373985a3c690340f89",
+   "sha256": "1630ba63370e49671e55cee5bfa16857bf5a749fbe979729e9dc95a0f12ffeba",
    "format": "pdf",
-   "avisos": "S'ha fet OCR de 0 pagines i 3 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6fb54.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-PARADES",
-     "TX-PUBLICITAT",
-     "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1",
-      "1.1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "CE": [
-      "2.1",
-      "3.1"
-     ],
-     "TX-RESIDUS": [
-      "2.5"
-     ],
-     "TX-CLAVEGUERAM": [
-      "2.12",
-      "2.14"
-     ],
-     "TX-CEMENTIRI": [
-      "2.3",
-      "2.4"
-     ],
-     "TX-DOCUMENTS": [
-      "2.17"
-     ],
-     "TX-URBANISME": [
-      "2.2"
-     ],
-     "TX-GUALS": [
-      "2.11",
-      "2.13"
-     ],
-     "TX-TAULES": [
-      "17"
-     ],
-     "TX-PARADES": [
-      "2.6"
-     ],
-     "TX-PUBLICITAT": [
-      "17"
-     ],
-     "TX-ESPORTS": [
-      "2.15"
-     ]
-    },
-    "exercici": 2019,
-    "detall": "ORDENANCES FISCALS 2019"
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8d0fe6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--645c94",
@@ -12259,6 +12297,978 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cef6dd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "2.1 Taxa per Llicències urbanístiques",
+   "url": "https://bellvei.eadministracio.cat/preview-document/35daf508-c6ca-497d-97ee-94ef34b6d40c",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2344,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "32d49a92521fff3dfdc41532714dae6401a043050b876a622a09499f81da856c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cef6dd.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "2.1 Taxa per Llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eea188",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "1.5 Ordenança fiscal 5. Sobre increment dels terrenys de naturalesa urbana",
+   "url": "https://bellvei.eadministracio.cat/preview-document/61a1be24-d675-4333-9e5d-93f7bfdb7545",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3945,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "03c44b399f2c82a1e2e79452071a35c6ce9c42556c7948ab212096a8e2ed8cd4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eea188.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "detall": "1.5 Ordenança fiscal 5. Sobre increment dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4644a5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "2.5 Taxa retirada de vehicles abandonats o estacionats a la via publica",
+   "url": "https://bellvei.eadministracio.cat/preview-document/b43082c9-7eb9-433c-bfe7-2f29dbe8df0a",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 696,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1f9acff99a2d5ec30e93ba4e2523e1496c8bc5eb240977c15ee5a86edced90e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4644a5.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "2.5 Taxa retirada de vehicles abandonats o estacionats a la via publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d84689",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "2.7 Taxa ocupació via publica i equipaments municipals",
+   "url": "https://bellvei.eadministracio.cat/preview-document/aee6edd4-8079-4de1-a51c-28ea87370928",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 752,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5263ccef592aacee683ebd0e23efb74508e953dfa9766bae20502cda46d6a19c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d84689.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "2.7 Taxa ocupació via publica i equipaments municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97d9f6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "2.10 Taxa Llar Infants",
+   "url": "https://bellvei.eadministracio.cat/preview-document/4e4c0237-88ee-48ad-9b20-a49a8ae722f6",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 522,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c3e33cc59730ba5b8a3777db3695538f3803afe0ba4d36aa0b035661943d4cb9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97d9f6.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "2.10 Taxa Llar Infants"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a28bdf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "2.15 Taxa expedicio documents administratius",
+   "url": "https://bellvei.eadministracio.cat/preview-document/19d11b3b-8fe1-4cbf-99fb-c064880cae2e",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1188,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "af7530e31e0fb744bd818b3e21c8ed1f8e43684dd4e41c9400cf80aff3d4d8ed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a28bdf.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "2.15 Taxa expedicio documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e64b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Ordenança_Taxa recollida d&#039;escombraries (2ª modificació exp 1291/20 noves tarifes per any 2021)",
+   "url": "https://bellvei.eadministracio.cat/preview-document/9121bfdf-65be-4507-beb4-4a65d6cfd013",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2030,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "3f5b29b260e7ee729e9cb686db1747425fa6060998aa49c9e26ccea216f3dc51",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e64b0.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2021,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Ordenança_Taxa recollida d'escombraries (2ª modificació exp 1291/20 noves tarifes per any 2021)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--571de2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Ordenança fiscal impost sobre vehicles traccio mecànica",
+   "url": "https://bellvei.eadministracio.cat/preview-document/d60237fc-6bb2-44b9-9ea8-ae429523eaee",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3317,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "c0915d88ff9512442d94d37f4b492b8af10db7aa5868c8d58097ee10efb24ef4",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--571de2.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal impost sobre vehicles traccio mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca5641",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Ordenança impost sobre Construccions, instal·lacions i obres",
+   "url": "https://bellvei.eadministracio.cat/preview-document/6e314505-2502-4a7f-84c6-b74cbdc04b27",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6219,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "17b329824d0241dafb30e4937d465100f11c319e330abf8f8f35b3476b32128d",
+   "format": "pdf",
+   "avisos": "15 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca5641.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança impost sobre Construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a03f1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa instal·lacio de parades, barraques, casetes de venda, espectacles o atraccions..",
+   "url": "https://bellvei.eadministracio.cat/preview-document/a592cdbc-c52f-45a3-86d8-6f032f21de58",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 555,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "3256f54a8500a5d2ae22e16de31b6f8c80730493e9f4596b9ae2f45540231c26",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a03f1.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa instal·lacio de parades, barraques, casetes de venda, espectacles o atraccions.."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--085d8c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa pel servei de clavegueram",
+   "url": "https://bellvei.eadministracio.cat/preview-document/adc51a21-6b5b-4f46-9228-72eebe0c7be6",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 474,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "3e7ac6dc90df8229eff6850692ed2255a81862e69e58c1f6c313ce0a4f8e8a7a",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--085d8c.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa pel servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e666fc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa atorgament llicències activitats regim intervencio integral administracio local",
+   "url": "https://bellvei.eadministracio.cat/preview-document/043b128b-f2d4-4cfa-93ae-31932d7ac3ae",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1195,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "31ccc4678e357fdae5a756a69cfc09dd78453befe140d9684295d6e71d9b1936",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e666fc.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa atorgament llicències activitats regim intervencio integral administracio local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a34c9b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Ordenança fiscal taxa utilitzacio privativa o aprofitament especial domini public local",
+   "url": "https://bellvei.eadministracio.cat/preview-document/f81c4f51-a67e-4bf2-8904-be9864b3d526",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2400,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "62881413dc97a341a3153e24517ecdd9f7f1c75c595022827d4e222bf17e02bb",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a34c9b.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenança fiscal taxa utilitzacio privativa o aprofitament especial domini public local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443541",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa entrada vehicles a traves de les voreres i reserves aparcament",
+   "url": "https://bellvei.eadministracio.cat/preview-document/7b2e56c1-fc1e-434c-abc8-84f380af8f28",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1241,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "edd43bf20ed03846f2b870466ba72a116071157ae447a252ab90efed02f38d60",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443541.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa entrada vehicles a traves de les voreres i reserves aparcament"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c19dcc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa serveis piscina municipal, instal·lacions esportives i altres serveis anàlegs",
+   "url": "https://bellvei.eadministracio.cat/preview-document/5801c334-d04d-477c-b754-1e438a8d42c9",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 788,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "c6b5c692eb0771b494fa53ac47e565966bb75eb2051765ea59ea2d5e19a1db26",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c19dcc.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa serveis piscina municipal, instal·lacions esportives i altres serveis anàlegs"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57d0be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa Cementiri Municipal",
+   "url": "https://bellvei.eadministracio.cat/preview-document/38325133-090a-4d84-a1ea-b7fd077a5603",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 869,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "76a4071712bcafcdc2ab7f9954bb3a363f90d8ece469712e678f6ed86a962102",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57d0be.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa Cementiri Municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9208af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa drets connexio xarxa general sectors nou planejament urbanístic municipal",
+   "url": "https://bellvei.eadministracio.cat/preview-document/d80e8bfc-b3d6-428f-b04e-7ff0b0f763f9",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 537,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "056cd8db599e84c7d793409508fd8e742d213ba04bb2c8a044e254c8a9aa8833",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9208af.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "2.9"
+     ]
+    },
+    "detall": "Taxa drets connexio xarxa general sectors nou planejament urbanístic municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a47fdc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa prestacio servei instal·lacions poliesportiu municipal",
+   "url": "https://bellvei.eadministracio.cat/preview-document/8466f06b-0d36-4d6f-9df0-e5137ff8b76a",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1133,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "8b4aceeffd84e4d647e6c37d0c22f137e5787e067dcbce31d6309141c57c9f95",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a47fdc.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa prestacio servei instal·lacions poliesportiu municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32756f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament Llar d&#039;Infants Els Cargolins",
+   "url": "https://bellvei.eadministracio.cat/preview-document/0dce12c2-db52-4ce9-9105-af5d493d2f6e",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2277,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "33f539deab0fc70e0b38202235f2fb47199fac26d5a93ad44bf591c0759689f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32756f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9560e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament de Registre Municipal d&#039;Entitats i Associacions sense ànim de lucre",
+   "url": "https://bellvei.eadministracio.cat/preview-document/989869c8-f0bf-4377-a5f9-a1a5de2a6d32",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2321,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "a173b14d769cf390d1a1f46ba0fe6c2ee2f1044537ad02bb4de8e9f0e6d2bb68",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9560e6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c2c9ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament General de Subvencions",
+   "url": "https://bellvei.eadministracio.cat/preview-document/1a77e97c-552d-4198-8d2e-6a855937eadc",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6421,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "8b7c1b8d1231e570c7fd4c7ce61d97cd52007cd4265e236c961b491e2ddb7ab8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c2c9ab.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81b79c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament tipus regulador llicències municipals obertura establiments annex III",
+   "url": "https://bellvei.eadministracio.cat/preview-document/00728363-bd7d-4fcd-aafd-870e5b8dd220",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5688,
+   "pagines": 14,
+   "extraccio": "mixt",
+   "sha256": "cdaf3aec65509961157064968e950e158ccdf76c941d5fce94e6de307d00e4b2",
+   "format": "pdf",
+   "avisos": "13 de 14 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81b79c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--99f857",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament servei abastament aigua potable",
+   "url": "https://bellvei.eadministracio.cat/preview-document/adbe60c6-4515-4189-9422-65399c9165ee",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7789,
+   "pagines": 16,
+   "extraccio": "ocr",
+   "sha256": "36183b9a29d62c276a3c1e01ea204969476ea1c1ad14e05fc7e87c0912bff519",
+   "format": "pdf",
+   "avisos": "16 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--99f857.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--279391",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament general de subvencions",
+   "url": "https://bellvei.eadministracio.cat/preview-document/b668f4d4-7c89-44f0-abb2-0fdc1b6dbef4",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5822,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "122765b0ea992c09e7ee6d93aad2051fa2aa055fc6cbdfde7c8e1cde41ae93b4",
+   "format": "pdf",
+   "avisos": "15 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--279391.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--abc304",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament de parelles estables de l&#039;Ajuntament de Bellvei",
+   "url": "https://bellvei.eadministracio.cat/preview-document/6de43781-67ae-428d-ae07-dbaa8a0a89b3",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1099,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "afb07af289b367d405c2713997838ce3d94a0842afe1a6368c3a83dcc02ddf80",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--abc304.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6fdcfc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament registre municipal entitats i associacions municipals",
+   "url": "https://bellvei.eadministracio.cat/preview-document/14d7442a-694d-441b-9a5b-a532b732a0c1",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2116,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "04da5bfce641a2aff2f719f3995c0b650c149f31412593ca111d517ef725cfac",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6fdcfc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5d8daa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament de participacio popular de Bellvei",
+   "url": "https://bellvei.eadministracio.cat/preview-document/ad94039c-0233-458d-9dcc-f7c7bc330c0c",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2887,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "3ddc5e6885f4a75e4c827251d03b36f25b6e3a5105c6ac0923ca579105271e5f",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5d8daa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a5bec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament règim intern Llar Infants municipal &quot;Els Cargolins&quot;",
+   "url": "https://bellvei.eadministracio.cat/preview-document/d4ab010f-0a49-4112-bc0e-e8e79aa7fe73",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1951,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "a438cba0eafba5f76f6167223a209c5e2af1df612c37f9d7ab07d8be91c2d3d0",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a5bec.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e26de",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament servei municipal de Clavegueram",
+   "url": "https://bellvei.eadministracio.cat/preview-document/9c9d1ee2-de46-4111-ba82-e3aa9b05c810",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6038,
+   "pagines": 14,
+   "extraccio": "ocr",
+   "sha256": "4f871872bfc8c472704ee2946134e603b673671ea9c165d555802b80e76adbf6",
+   "format": "pdf",
+   "avisos": "14 de 14 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e26de.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9124a4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament intern funcionament mitjans comunicacio municipal Revista Pòrtic i Emissora Radio Bellvei",
+   "url": "https://bellvei.eadministracio.cat/preview-document/defe0b10-afbf-461e-870b-75053faa9891",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 710,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "efd0e448fc3b1150ef2f12d571e83f51894a30934c560ad364a9dc2de617cfda",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9124a4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2631ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament aparcament camions, regim intern Els Masets de Bellvei",
+   "url": "https://bellvei.eadministracio.cat/preview-document/820f76e6-5b56-4730-9e70-667917919e3e",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2010,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "f20708bfa33908b26af30328653fa6f7fb118c40a036929325ffefca3bc96238",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2631ff.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2011bd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament regulador gravacions de les sessions plènàries i actes en suport electrònic",
+   "url": "https://bellvei.eadministracio.cat/preview-document/51892946-1099-45af-b9f4-5d846d60db02",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1481,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "e81586b549b6d0415defe7bfc95603b141a54b2ee5d5f8a555c2fe418d8c1918",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2011bd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b99f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament de Protecció civil de Bellvei",
+   "url": "https://bellvei.eadministracio.cat/preview-document/cc244f3c-7de4-4cd6-84bd-ad573da2c278",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2193,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d79c2c9265d094e8c1c81ef6c57e7c245fe973b895c6cbb89c190ae94fd98d69",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b99f3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98fe4a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament del Servei d&#039;Ocupació Municipal de Bellvei.",
+   "url": "https://bellvei.eadministracio.cat/preview-document/3810e8c5-0178-4265-896a-9ee7b1f91524",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3830,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "c488082c7adb123477053a14d02b8ae28669542899b641a623694ea4e85d0573",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98fe4a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--919687",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament municipal de voluntariat",
+   "url": "https://bellvei.eadministracio.cat/preview-document/198e0c58-ed6c-4666-bb33-36a0134b9c21",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2857,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "eb6f3924f0ddb64a9f7be6df6c4a6e05d8715e2498d876166b7e3482603a356a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--919687.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e31789",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Reglament intern Piscina municipal",
+   "url": "https://bellvei.eadministracio.cat/preview-document/a5a0eadc-6a61-4e44-a0e7-95ae0337151d",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3876,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "617cbff50e8af414d7bde6b00dcbf1517095a1765b251d146bb731aca6b3b68e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e31789.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11dd6c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Ordenança reguladora preus public serveis esportius,culturals i ludics",
+   "url": "https://bellvei.eadministracio.cat/preview-document/eb53154f-cac4-415a-8b9d-3ad2338641d0",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/85f97088-14e6-4d86-8ff5-795d2cf9d262/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1511,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "5fcba412e2a3d258b0c51ca34aec63f079d3392d8d4ebcf2670989a75169d8bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11dd6c.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Ordenança reguladora preus public serveis esportius,culturals i ludics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71095f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "4.1 Ordenança reguladora preus publics",
+   "url": "https://bellvei.eadministracio.cat/preview-document/4c9bce9f-0e6b-4c35-9cfd-39ae6c9bc006",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/85f97088-14e6-4d86-8ff5-795d2cf9d262/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 952,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3206c407632155fec905ece10d08226f334e4fa9a7c4088397a5a6102ffb5452",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71095f.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "4.1"
+     ]
+    },
+    "detall": "4.1 Ordenança reguladora preus publics"
+   }
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--31bfad",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -12341,44 +13351,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8d0fe6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43024",
-   "titol": "Bases Reguladores convocatòria transport escolar Baronia-escola curs 2022-2023",
-   "url": "https://bellvei.eadministracio.cat/preview-document/75d34e27-92c1-46be-a55a-4062f839b02b",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/b87ba3d4-bbf7-4749-8fb7-0ab043202c6a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 779,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "1630ba63370e49671e55cee5bfa16857bf5a749fbe979729e9dc95a0f12ffeba",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8d0fe6.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8a544f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43024",
-   "titol": "Anunci en el BOPT Determinar que realitzaran les seves funcions amb règim de dedicació exclusiva o parcial els següents membres de la corporació",
-   "url": "https://bellvei.eadministracio.cat/preview-document/69128d84-1956-4c88-accb-1ff58203ffda",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/118af2f1-32c3-44c0-9e7d-d1aea865d37e/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 293,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "da0c63d9215273e0e4fab01e7c83f0e78729fc65b16e01ebab0a5bf834dac6fc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8a544f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47be7c",
@@ -12638,254 +13610,429 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--68c4f3",
+   "id": "doc--gestio-economica--pressupost--pressupost--167d43",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "43024",
-   "titol": "Resolució d&#039;Alcaldia Determinar que realitzaran les seves funcions amb règim de dedicació exclusiva o parcial als regidors",
-   "url": "https://bellvei.eadministracio.cat/preview-document/62e37fda-b4fc-4cd7-872b-bb5efaa36e9a",
+   "titol": "Certificat d&#039;acord Pla anual 2026 de control financer d&#039;intervenció règim de control simplificat",
+   "url": "https://bellvei.eadministracio.cat/preview-document/dda2424f-00db-4291-988b-28817e452ae1",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/118af2f1-32c3-44c0-9e7d-d1aea865d37e/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/c552d67c-ae90-483b-93be-410a5be46542/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 819,
+   "paraules": 898,
    "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "35b58248169fd97ff93e0eec50612fed6ab0f8440ca7cfb4525e5c941394acbc",
+   "sha256": "26af6b1ccc018d46a71532dd01d2f1a957e6f378f3476f125ba7e2d1989ea776",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--68c4f3.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--167d43.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cef6dd",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13853b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "2.1 Taxa per Llicències urbanístiques",
-   "url": "https://bellvei.eadministracio.cat/preview-document/35daf508-c6ca-497d-97ee-94ef34b6d40c",
+   "titol": "Ordenança reguladora preu public servei de podologia",
+   "url": "https://bellvei.eadministracio.cat/preview-document/c5a44ebd-fea8-4f38-8b8f-02369a4d44fa",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/85f97088-14e6-4d86-8ff5-795d2cf9d262/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2344,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "32d49a92521fff3dfdc41532714dae6401a043050b876a622a09499f81da856c",
+   "paraules": 454,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "5486d511ac1b6353c0541f1a2722d45f764725c9c49ae4a9dffacc2decfeea44",
    "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cef6dd.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13853b.md",
    "classificacio": {
     "codis": [
-     "TX-URBANISME"
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "Ordenança reguladora preu public servei de podologia"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a3c422",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Ordenança reguladora preu públic per a la inserció de publicitat a la revista el Pòrtic",
+   "url": "https://bellvei.eadministracio.cat/preview-document/575b2176-5ee8-4789-be08-672acf683241",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/85f97088-14e6-4d86-8ff5-795d2cf9d262/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 705,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ff13f7377882cc13f41ab21ee642ad4ce119013fdc3bc2f3390d5c3904066b1e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a3c422.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
-    "detall": "2.1 Taxa per Llicències urbanístiques"
+    "detall": "Ordenança reguladora preu públic per a la inserció de publicitat a la revista el Pòrtic"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eea188",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09476b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "1.5 Ordenança fiscal 5. Sobre increment dels terrenys de naturalesa urbana",
-   "url": "https://bellvei.eadministracio.cat/preview-document/61a1be24-d675-4333-9e5d-93f7bfdb7545",
+   "titol": "Ordenança reguladora preus pulbics serveis esportius, culturals i ludics",
+   "url": "https://bellvei.eadministracio.cat/preview-document/5f278afb-3806-43f3-a914-7197144d8a92",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/85f97088-14e6-4d86-8ff5-795d2cf9d262/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3945,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "03c44b399f2c82a1e2e79452071a35c6ce9c42556c7948ab212096a8e2ed8cd4",
+   "paraules": 1379,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "98fd3b8856f3da642c253642bb6cd70cc48065cfc9b17cb292cfabe1aa109da8",
    "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eea188.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09476b.md",
    "classificacio": {
     "codis": [
-     "IIVTNU"
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Ordenança reguladora preus pulbics serveis esportius, culturals i ludics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3233c1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança reguladora Bases Subvenció Menjadors escolars",
+   "url": "https://bellvei.eadministracio.cat/preview-document/bbd13b41-bebd-46ca-ad06-bfd4b4ca1092",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1798,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7f85a976827e1eeac37adfadb6897079bd0f339cd1e8ef79a81a252c3f2592db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3233c1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91d9b9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança reguladora Bases Subvencions Servei Teleassistència domiciliaria",
+   "url": "https://bellvei.eadministracio.cat/preview-document/401af553-96f1-4727-9c3b-e93565a1f24e",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2036,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "109be2a66394ed1ac4148a3a331b146c1ac81354f37a7a7b956b14b0523b4d18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91d9b9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b73bed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança municipal reguladora de les ajudes d&#039;emergència social",
+   "url": "https://bellvei.eadministracio.cat/preview-document/b7fb0524-6169-4540-97b8-b617eb79262c",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2917,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "b06653a767300f25d61dd696ff73168e9d3b5fce7df1cad191904ddbfdbc8c1b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b73bed.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9f8126",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança Municipal reguladora de terrasses, retols i tendals en vigor",
+   "url": "https://bellvei.eadministracio.cat/preview-document/c80e740f-5e24-4459-aa2d-2054b9d48afb",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11960,
+   "pagines": 35,
+   "extraccio": "text-natiu",
+   "sha256": "f640c3e5f4b888d99c0d4e96263a77f887ec5226d9cc82d4492702fd2591e8d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9f8126.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--571b44",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança reguladora bases subvencions transport escolar intramunicipal",
+   "url": "https://bellvei.eadministracio.cat/preview-document/21b58c3b-ddd8-43fa-8619-829a0a1ebeb2",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1049,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "16861bb5eaa37faa51030010d7dfa46f99ba3fefcc60e4961906b76114efe665",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--571b44.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee83ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança reguladora de neteja de terrenys i solars",
+   "url": "https://bellvei.eadministracio.cat/preview-document/614ce841-b8f0-4f23-b4df-bd9651eee056",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2109,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "eec383ab39ca0666ec65c93ddaadb8cc1a08e8fddd26e3b644c78a04f85c8cd4",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee83ca.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--703afd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança bases subvenció ajut economic material escolar CEIP La Muntanyeta",
+   "url": "https://bellvei.eadministracio.cat/preview-document/de535de6-8256-4e0f-82ff-fc2d1abf8d4b",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1615,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "6af2f1b4f1d1b75aeea99f805579e7637ca3cc239f933fef101fd6446c5c3067",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--703afd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c96605",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança creació fitxers de dades de caracter personal",
+   "url": "https://bellvei.eadministracio.cat/preview-document/83a794a7-10c2-4e70-a475-bcb5479c87f4",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1819,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "627fbd915834198f2905931dde61f439bd53453e63dfb5006db077c54290db8e",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c96605.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--153773",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança reguladora bases subvencions per entitats sense anim de lucre",
+   "url": "https://bellvei.eadministracio.cat/preview-document/b7e13af0-8582-4d26-a8a0-91f813e64984",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1982,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "8f805abf001294908d08c5d3fb5e3b3341ee788f667c20667552c4f783aba6f9",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--153773.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--183fff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança reguladora obres subjectes regim de comunicacio previa",
+   "url": "https://bellvei.eadministracio.cat/preview-document/92779354-ee9e-4310-b510-bf3c305762ae",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3112,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "5d9fc5955c8869c89b731f0d7cf9c9f74ef1ddc5f3d155dad745f3a25b3615f7",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--183fff.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f5c27",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança municipal de Policia i bon govern",
+   "url": "https://bellvei.eadministracio.cat/preview-document/2a4b89e9-3d9f-4b0e-885d-782a88de00ba",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9415,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "ab42de098583bb474e5530b9a78f552e57b26d0cca344d9e8f825a05e6d78204",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f5c27.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8349cc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança de Protecció, control i tenença d&#039;animals al terme municipal de Bellvei",
+   "url": "https://bellvei.eadministracio.cat/preview-document/56d4477c-8ebe-47df-bb9e-dda9816db788",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19782,
+   "pagines": 56,
+   "extraccio": "text-natiu",
+   "sha256": "36de66fee4ffb8936827f3fdcabf8797c692ab62148115cfdbb3978182649736",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8349cc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a959ef",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Ordenança Impost IBI",
+   "url": "https://bellvei.eadministracio.cat/preview-document/3d52e49e-1cb9-46fc-9e5b-5231b6888984",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6488,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "cb0ca7401e9848a8b2d07608032c4032298f814949ce704e06cdec2d608f50e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a959ef.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IIVTNU": [
-      "5"
+     "IBI": [
+      "1"
      ]
     },
-    "detall": "1.5 Ordenança fiscal 5. Sobre increment dels terrenys de naturalesa urbana"
+    "detall": "Ordenança Impost IBI"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4644a5",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e855d3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "2.5 Taxa retirada de vehicles abandonats o estacionats a la via publica",
-   "url": "https://bellvei.eadministracio.cat/preview-document/b43082c9-7eb9-433c-bfe7-2f29dbe8df0a",
+   "titol": "IMPOST IAE",
+   "url": "https://bellvei.eadministracio.cat/preview-document/b355d5c8-e62a-4ebf-96ef-5879529526f0",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--197d0f",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 696,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "1f9acff99a2d5ec30e93ba4e2523e1496c8bc5eb240977c15ee5a86edced90e9",
+   "paraules": 5409,
+   "pagines": 12,
+   "extraccio": "mixt",
+   "sha256": "e028a7b5184b3604de9b315466d15ccd86000d7c50130f8f0f4de2f9061e5af9",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4644a5.md",
+   "avisos": "11 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--197d0f).",
    "classificacio": {
     "codis": [
-     "TX-GRUA"
+     "IAE"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
-    "detall": "2.5 Taxa retirada de vehicles abandonats o estacionats a la via publica"
+    "detall": "IMPOST IAE"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d84689",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3fd8e1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "2.7 Taxa ocupació via publica i equipaments municipals",
-   "url": "https://bellvei.eadministracio.cat/preview-document/aee6edd4-8079-4de1-a51c-28ea87370928",
+   "titol": "Ordenança Impost sobre vehicles de tracció mecànica",
+   "url": "https://bellvei.eadministracio.cat/preview-document/abd314fd-5ad6-40d3-a465-21e3fbd8b72e",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 752,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "5263ccef592aacee683ebd0e23efb74508e953dfa9766bae20502cda46d6a19c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d84689.md",
-   "classificacio": {
-    "codis": [
-     "TX-OVP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "detall": "2.7 Taxa ocupació via publica i equipaments municipals"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97d9f6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "2.10 Taxa Llar Infants",
-   "url": "https://bellvei.eadministracio.cat/preview-document/4e4c0237-88ee-48ad-9b20-a49a8ae722f6",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 522,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "c3e33cc59730ba5b8a3777db3695538f3803afe0ba4d36aa0b035661943d4cb9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97d9f6.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "2.10 Taxa Llar Infants"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a28bdf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "2.15 Taxa expedicio documents administratius",
-   "url": "https://bellvei.eadministracio.cat/preview-document/19d11b3b-8fe1-4cbf-99fb-c064880cae2e",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1188,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "af7530e31e0fb744bd818b3e21c8ed1f8e43684dd4e41c9400cf80aff3d4d8ed",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a28bdf.md",
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "2.15 Taxa expedicio documents administratius"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e64b0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "Ordenança_Taxa recollida d&#039;escombraries (2ª modificació exp 1291/20 noves tarifes per any 2021)",
-   "url": "https://bellvei.eadministracio.cat/preview-document/9121bfdf-65be-4507-beb4-4a65d6cfd013",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2030,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "3f5b29b260e7ee729e9cb686db1747425fa6060998aa49c9e26ccea216f3dc51",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e64b0.md",
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "exercici": 2021,
-    "fase": "modificacio",
-    "modificacio": true,
-    "detall": "Ordenança_Taxa recollida d'escombraries (2ª modificació exp 1291/20 noves tarifes per any 2021)"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--571de2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "Ordenança fiscal impost sobre vehicles traccio mecànica",
-   "url": "https://bellvei.eadministracio.cat/preview-document/d60237fc-6bb2-44b9-9ea8-ae429523eaee",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3317,
+   "paraules": 3361,
    "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "c0915d88ff9512442d94d37f4b492b8af10db7aa5868c8d58097ee10efb24ef4",
+   "extraccio": "text-natiu",
+   "sha256": "e02e1686920c86729a60cf66ac86c6f5c61abf8961a96ea1f1ea30ef741ec2a1",
    "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--571de2.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3fd8e1.md",
    "classificacio": {
     "codis": [
      "IVTM"
@@ -12899,118 +14046,27 @@
       "3"
      ]
     },
-    "detall": "Ordenança fiscal impost sobre vehicles traccio mecànica"
+    "detall": "Ordenança Impost sobre vehicles de tracció mecànica"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a03f1",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d711a8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "Taxa instal·lacio de parades, barraques, casetes de venda, espectacles o atraccions..",
-   "url": "https://bellvei.eadministracio.cat/preview-document/a592cdbc-c52f-45a3-86d8-6f032f21de58",
+   "titol": "Ordenança Impost sobre Construccions, instal·lacions i Obres",
+   "url": "https://bellvei.eadministracio.cat/preview-document/6f58a354-d962-42a4-a3b9-9d80243817fe",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 555,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "3256f54a8500a5d2ae22e16de31b6f8c80730493e9f4596b9ae2f45540231c26",
+   "paraules": 6772,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "464a2e407d47c0c903a6cc23b1a26ca79f2b98883e1c45e6471979f58c806469",
    "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a03f1.md",
-   "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "Taxa instal·lacio de parades, barraques, casetes de venda, espectacles o atraccions.."
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--085d8c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "Taxa pel servei de clavegueram",
-   "url": "https://bellvei.eadministracio.cat/preview-document/adc51a21-6b5b-4f46-9228-72eebe0c7be6",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 474,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "3e7ac6dc90df8229eff6850692ed2255a81862e69e58c1f6c313ce0a4f8e8a7a",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--085d8c.md",
-   "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "Taxa pel servei de clavegueram"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e666fc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "Taxa atorgament llicències activitats regim intervencio integral administracio local",
-   "url": "https://bellvei.eadministracio.cat/preview-document/043b128b-f2d4-4cfa-93ae-31932d7ac3ae",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1195,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "31ccc4678e357fdae5a756a69cfc09dd78453befe140d9684295d6e71d9b1936",
-   "format": "pdf",
-   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e666fc.md",
-   "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "Taxa atorgament llicències activitats regim intervencio integral administracio local"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca5641",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "Ordenança impost sobre Construccions, instal·lacions i obres",
-   "url": "https://bellvei.eadministracio.cat/preview-document/6e314505-2502-4a7f-84c6-b74cbdc04b27",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 6219,
-   "pagines": 16,
-   "extraccio": "mixt",
-   "sha256": "17b329824d0241dafb30e4937d465100f11c319e330abf8f8f35b3476b32128d",
-   "format": "pdf",
-   "avisos": "15 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca5641.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d711a8.md",
    "classificacio": {
     "codis": [
      "ICIO"
@@ -13024,153 +14080,86 @@
       "4"
      ]
     },
-    "detall": "Ordenança impost sobre Construccions, instal·lacions i obres"
+    "detall": "Ordenança Impost sobre Construccions, instal·lacions i Obres"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443541",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c3209",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "Taxa entrada vehicles a traves de les voreres i reserves aparcament",
-   "url": "https://bellvei.eadministracio.cat/preview-document/7b2e56c1-fc1e-434c-abc8-84f380af8f28",
+   "titol": "Taxa per llicències urbanístiques",
+   "url": "https://bellvei.eadministracio.cat/preview-document/2ab267c1-7cf5-494b-9851-d981b931f7da",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1241,
+   "paraules": 2374,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1f3a83e7d0e0c6dbbc7298d35754a9dc405f28fd6ce2493f5319fcf2b80e47f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c3209.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa per llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e226dd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa atorgament llicències activitats regim intervencio integral administracio local",
+   "url": "https://bellvei.eadministracio.cat/preview-document/1d9487cd-ff51-41e5-9f03-35e630e95c51",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e666fc",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1195,
    "pagines": 4,
    "extraccio": "mixt",
-   "sha256": "edd43bf20ed03846f2b870466ba72a116071157ae447a252ab90efed02f38d60",
+   "sha256": "31ccc4678e357fdae5a756a69cfc09dd78453befe140d9684295d6e71d9b1936",
    "format": "pdf",
    "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443541.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e666fc).",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-ACTIVITATS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
-    "detall": "Taxa entrada vehicles a traves de les voreres i reserves aparcament"
+    "detall": "Taxa atorgament llicències activitats regim intervencio integral administracio local"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a34c9b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "Ordenança fiscal taxa utilitzacio privativa o aprofitament especial domini public local",
-   "url": "https://bellvei.eadministracio.cat/preview-document/f81c4f51-a67e-4bf2-8904-be9864b3d526",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2400,
-   "pagines": 6,
-   "extraccio": "ocr",
-   "sha256": "62881413dc97a341a3153e24517ecdd9f7f1c75c595022827d4e222bf17e02bb",
-   "format": "pdf",
-   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a34c9b.md",
-   "classificacio": {
-    "codis": [
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "Ordenança fiscal taxa utilitzacio privativa o aprofitament especial domini public local"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c19dcc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "Taxa serveis piscina municipal, instal·lacions esportives i altres serveis anàlegs",
-   "url": "https://bellvei.eadministracio.cat/preview-document/5801c334-d04d-477c-b754-1e438a8d42c9",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 788,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "c6b5c692eb0771b494fa53ac47e565966bb75eb2051765ea59ea2d5e19a1db26",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c19dcc.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "Taxa serveis piscina municipal, instal·lacions esportives i altres serveis anàlegs"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9208af",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43024",
-   "titol": "Taxa drets connexio xarxa general sectors nou planejament urbanístic municipal",
-   "url": "https://bellvei.eadministracio.cat/preview-document/d80e8bfc-b3d6-428f-b04e-7ff0b0f763f9",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 537,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "056cd8db599e84c7d793409508fd8e742d213ba04bb2c8a044e254c8a9aa8833",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9208af.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "2.9"
-     ]
-    },
-    "detall": "Taxa drets connexio xarxa general sectors nou planejament urbanístic municipal"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57d0be",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--813908",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
    "titol": "Taxa Cementiri Municipal",
-   "url": "https://bellvei.eadministracio.cat/preview-document/38325133-090a-4d84-a1ea-b7fd077a5603",
+   "url": "https://bellvei.eadministracio.cat/preview-document/42b831db-696d-4560-b483-f55720004e6d",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 869,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "76a4071712bcafcdc2ab7f9954bb3a363f90d8ece469712e678f6ed86a962102",
+   "paraules": 926,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6bb948551da65a0bd51bd5b0b224bc6d6bfcc0c956c974ad1355679942cb454d",
    "format": "pdf",
-   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57d0be.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--813908.md",
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -13183,14 +14172,250 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a47fdc",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--474cea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa per recollida d&#039;escombraries",
+   "url": "https://bellvei.eadministracio.cat/preview-document/55791b7d-028c-432f-ba95-9ef75aeec41f",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2025,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "a4cbb8c27a89466bf5e36a23fe88e0c3d0ee45085bfde891d009c5c5d2207284",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--474cea.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa per recollida d'escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b59a93",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa instal·lacio de parades, barraques, casetes de venda, espectacles o atraccions..",
+   "url": "https://bellvei.eadministracio.cat/preview-document/65a15c40-3b40-4790-8f54-f66592b0f66d",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a03f1",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 555,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "3256f54a8500a5d2ae22e16de31b6f8c80730493e9f4596b9ae2f45540231c26",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a03f1).",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa instal·lacio de parades, barraques, casetes de venda, espectacles o atraccions.."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84e30f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "2.7 Taxa ocupació via publica i equipaments municipals",
+   "url": "https://bellvei.eadministracio.cat/preview-document/35f34561-4f0b-4d45-a92d-05fafc69e5d7",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 752,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "919e8633313f82895124348d4bdc2cd8f35e578d6850209fe43491038171b218",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84e30f.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "2.7 Taxa ocupació via publica i equipaments municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--435ee1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Ordenança fiscal taxa utilitzacio privativa o aprofitament especial domini public local",
+   "url": "https://bellvei.eadministracio.cat/preview-document/5c73b86e-9b6c-4d7f-b93c-9808d4aee900",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a34c9b",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2400,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "62881413dc97a341a3153e24517ecdd9f7f1c75c595022827d4e222bf17e02bb",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a34c9b).",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenança fiscal taxa utilitzacio privativa o aprofitament especial domini public local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d86d7b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa drets connexio xarxa general sectors nou planejament urbanístic municipal",
+   "url": "https://bellvei.eadministracio.cat/preview-document/fe0aa074-870e-49b7-85f4-6a55e604c1be",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9208af",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 537,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "056cd8db599e84c7d793409508fd8e742d213ba04bb2c8a044e254c8a9aa8833",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9208af).",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "Taxa drets connexio xarxa general sectors nou planejament urbanístic municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7bee5a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa pel Servei de Clavegueram",
+   "url": "https://bellvei.eadministracio.cat/preview-document/01783361-079e-440a-8a5b-3602f450d07d",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 597,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "06f210464abe6489f2f83d96504680e5102a47871f764bc552a39955b49e8f3e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7bee5a.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa pel Servei de Clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c677aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa entrada vehicles a traves de les voreres i reserves aparcament",
+   "url": "https://bellvei.eadministracio.cat/preview-document/36881871-346c-4f8a-8064-9f37866ba858",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443541",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1241,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "edd43bf20ed03846f2b870466ba72a116071157ae447a252ab90efed02f38d60",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443541).",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa entrada vehicles a traves de les voreres i reserves aparcament"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5787a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa per la prestació de serveis a la piscina municipal, instal·lacions esportives i altres serveis anàlegs",
+   "url": "https://bellvei.eadministracio.cat/preview-document/7b6946b3-fde9-4d91-8f56-300b87d6b245",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 945,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0aa9ef32f0e8623d908c1a007e41bbce1518d62ade901c4638dda675d8ac513b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5787a0.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa per la prestació de serveis a la piscina municipal, instal·lacions esportives i altres serveis anàlegs"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e8568",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
    "titol": "Taxa prestacio servei instal·lacions poliesportiu municipal",
-   "url": "https://bellvei.eadministracio.cat/preview-document/8466f06b-0d36-4d6f-9df0-e5137ff8b76a",
+   "url": "https://bellvei.eadministracio.cat/preview-document/bdf99bd0-ea72-4138-b4a3-d881e5836541",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/baf14c21-f7f8-47be-97dc-abbd0aada399/",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a47fdc",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 1133,
@@ -13199,8 +14424,8 @@
    "sha256": "8b4aceeffd84e4d647e6c37d0c22f137e5787e067dcbce31d6309141c57c9f95",
    "format": "pdf",
    "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a47fdc.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a47fdc).",
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -13213,424 +14438,235 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32756f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1c7ae2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43024",
-   "titol": "Reglament Llar d&#039;Infants Els Cargolins",
-   "url": "https://bellvei.eadministracio.cat/preview-document/0dce12c2-db52-4ce9-9105-af5d493d2f6e",
+   "titol": "Ordenança reguladora de soroll i les vibracions",
+   "url": "https://bellvei.eadministracio.cat/preview-document/2cb3653c-9dec-4d50-8fa8-c6d4115974a8",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/a8151127-396d-4f79-aa47-64f6bf68dc03/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2277,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "33f539deab0fc70e0b38202235f2fb47199fac26d5a93ad44bf591c0759689f0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32756f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9560e6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament de Registre Municipal d&#039;Entitats i Associacions sense ànim de lucre",
-   "url": "https://bellvei.eadministracio.cat/preview-document/989869c8-f0bf-4377-a5f9-a1a5de2a6d32",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2321,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "a173b14d769cf390d1a1f46ba0fe6c2ee2f1044537ad02bb4de8e9f0e6d2bb68",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9560e6.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c2c9ab",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament General de Subvencions",
-   "url": "https://bellvei.eadministracio.cat/preview-document/1a77e97c-552d-4198-8d2e-6a855937eadc",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 6421,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "8b7c1b8d1231e570c7fd4c7ce61d97cd52007cd4265e236c961b491e2ddb7ab8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c2c9ab.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81b79c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament tipus regulador llicències municipals obertura establiments annex III",
-   "url": "https://bellvei.eadministracio.cat/preview-document/00728363-bd7d-4fcd-aafd-870e5b8dd220",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5688,
-   "pagines": 14,
+   "paraules": 17427,
+   "pagines": 40,
    "extraccio": "mixt",
-   "sha256": "cdaf3aec65509961157064968e950e158ccdf76c941d5fce94e6de307d00e4b2",
+   "sha256": "73b508ca27cb22063c45155b216b71329c60fc56c50b798b1ddebe1966c812f9",
    "format": "pdf",
-   "avisos": "13 de 14 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "38 de 40 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81b79c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1c7ae2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--99f857",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament servei abastament aigua potable",
-   "url": "https://bellvei.eadministracio.cat/preview-document/adbe60c6-4515-4189-9422-65399c9165ee",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 7789,
-   "pagines": 16,
-   "extraccio": "ocr",
-   "sha256": "36183b9a29d62c276a3c1e01ea204969476ea1c1ad14e05fc7e87c0912bff519",
-   "format": "pdf",
-   "avisos": "16 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--99f857.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--abc304",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament de parelles estables de l&#039;Ajuntament de Bellvei",
-   "url": "https://bellvei.eadministracio.cat/preview-document/6de43781-67ae-428d-ae07-dbaa8a0a89b3",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1099,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "afb07af289b367d405c2713997838ce3d94a0842afe1a6368c3a83dcc02ddf80",
-   "format": "pdf",
-   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--abc304.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--279391",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament general de subvencions",
-   "url": "https://bellvei.eadministracio.cat/preview-document/b668f4d4-7c89-44f0-abb2-0fdc1b6dbef4",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5822,
-   "pagines": 16,
-   "extraccio": "mixt",
-   "sha256": "122765b0ea992c09e7ee6d93aad2051fa2aa055fc6cbdfde7c8e1cde41ae93b4",
-   "format": "pdf",
-   "avisos": "15 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--279391.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6fdcfc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament registre municipal entitats i associacions municipals",
-   "url": "https://bellvei.eadministracio.cat/preview-document/14d7442a-694d-441b-9a5b-a532b732a0c1",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2116,
-   "pagines": 6,
-   "extraccio": "mixt",
-   "sha256": "04da5bfce641a2aff2f719f3995c0b650c149f31412593ca111d517ef725cfac",
-   "format": "pdf",
-   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6fdcfc.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a5bec",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament règim intern Llar Infants municipal &quot;Els Cargolins&quot;",
-   "url": "https://bellvei.eadministracio.cat/preview-document/d4ab010f-0a49-4112-bc0e-e8e79aa7fe73",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1951,
-   "pagines": 6,
-   "extraccio": "mixt",
-   "sha256": "a438cba0eafba5f76f6167223a209c5e2af1df612c37f9d7ab07d8be91c2d3d0",
-   "format": "pdf",
-   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a5bec.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5d8daa",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament de participacio popular de Bellvei",
-   "url": "https://bellvei.eadministracio.cat/preview-document/ad94039c-0233-458d-9dcc-f7c7bc330c0c",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2887,
-   "pagines": 8,
-   "extraccio": "mixt",
-   "sha256": "3ddc5e6885f4a75e4c827251d03b36f25b6e3a5105c6ac0923ca579105271e5f",
-   "format": "pdf",
-   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5d8daa.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9124a4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament intern funcionament mitjans comunicacio municipal Revista Pòrtic i Emissora Radio Bellvei",
-   "url": "https://bellvei.eadministracio.cat/preview-document/defe0b10-afbf-461e-870b-75053faa9891",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 710,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "efd0e448fc3b1150ef2f12d571e83f51894a30934c560ad364a9dc2de617cfda",
-   "format": "pdf",
-   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9124a4.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2631ff",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament aparcament camions, regim intern Els Masets de Bellvei",
-   "url": "https://bellvei.eadministracio.cat/preview-document/820f76e6-5b56-4730-9e70-667917919e3e",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2010,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "f20708bfa33908b26af30328653fa6f7fb118c40a036929325ffefca3bc96238",
-   "format": "pdf",
-   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2631ff.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2011bd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament regulador gravacions de les sessions plènàries i actes en suport electrònic",
-   "url": "https://bellvei.eadministracio.cat/preview-document/51892946-1099-45af-b9f4-5d846d60db02",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1481,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "e81586b549b6d0415defe7bfc95603b141a54b2ee5d5f8a555c2fe418d8c1918",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2011bd.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b99f3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament de Protecció civil de Bellvei",
-   "url": "https://bellvei.eadministracio.cat/preview-document/cc244f3c-7de4-4cd6-84bd-ad573da2c278",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2193,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "d79c2c9265d094e8c1c81ef6c57e7c245fe973b895c6cbb89c190ae94fd98d69",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b99f3.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98fe4a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament del Servei d&#039;Ocupació Municipal de Bellvei.",
-   "url": "https://bellvei.eadministracio.cat/preview-document/3810e8c5-0178-4265-896a-9ee7b1f91524",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3830,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "c488082c7adb123477053a14d02b8ae28669542899b641a623694ea4e85d0573",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98fe4a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e26de",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament servei municipal de Clavegueram",
-   "url": "https://bellvei.eadministracio.cat/preview-document/9c9d1ee2-de46-4111-ba82-e3aa9b05c810",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 6038,
-   "pagines": 14,
-   "extraccio": "ocr",
-   "sha256": "4f871872bfc8c472704ee2946134e603b673671ea9c165d555802b80e76adbf6",
-   "format": "pdf",
-   "avisos": "14 de 14 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e26de.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--919687",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament municipal de voluntariat",
-   "url": "https://bellvei.eadministracio.cat/preview-document/198e0c58-ed6c-4666-bb33-36a0134b9c21",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2857,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "eb6f3924f0ddb64a9f7be6df6c4a6e05d8715e2498d876166b7e3482603a356a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--919687.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e31789",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43024",
-   "titol": "Reglament intern Piscina municipal",
-   "url": "https://bellvei.eadministracio.cat/preview-document/a5a0eadc-6a61-4e44-a0e7-95ae0337151d",
-   "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/ada546e5-8689-4afe-bfa1-18784b23149f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3876,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "617cbff50e8af414d7bde6b00dcbf1517095a1765b251d146bb731aca6b3b68e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e31789.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71095f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1072fc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43024",
-   "titol": "4.1 Ordenança reguladora preus publics",
-   "url": "https://bellvei.eadministracio.cat/preview-document/4c9bce9f-0e6b-4c35-9cfd-39ae6c9bc006",
+   "titol": "Taxa per expedició de documents administratius",
+   "url": "https://bellvei.eadministracio.cat/preview-document/82b49f59-8441-41e9-98b0-f3dd603b49ff",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/85f97088-14e6-4d86-8ff5-795d2cf9d262/",
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 952,
+   "paraules": 1219,
    "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "3206c407632155fec905ece10d08226f334e4fa9a7c4088397a5a6102ffb5452",
+   "sha256": "e36175fb409db716693d5abfd9d841f8f3bb15aa20484ee93bf16758786178da",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71095f.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1072fc.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2090c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa per la llicència d&#039;auto taxis i altres vehicles de lloguer",
+   "url": "https://bellvei.eadministracio.cat/preview-document/3ebaebf2-5d1e-4716-9475-ced4128cf44c",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 805,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "248b59c46be8dd0cf2843ae91fe904effdd780cda494a7fd6c1835b8ed645893",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2090c9.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "2.17"
+     ]
+    },
+    "detall": "Taxa per la llicència d'auto taxis i altres vehicles de lloguer"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc2d40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "ORDENANÇA IMPOST SOBRE L&#039;INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA",
+   "url": "https://bellvei.eadministracio.cat/preview-document/de6b3ec6-9b5b-43ed-8bb8-8ad368cec67e",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5866,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "ad502c2bba107aa096eaaa085c46af60513da62f2328fa72451d3ff07a5dc44d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc2d40.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "detall": "ORDENANÇA IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9de19d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43024",
+   "titol": "Taxa utilitzacio busties pluridomiciliaries recollida de correspondencia",
+   "url": "https://bellvei.eadministracio.cat/preview-document/bf290d71-1acf-4ae0-b10a-9d2151e5de74",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1b1fc014-7c09-4adf-8209-4e3fa77c281b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 771,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "ff185cdacd411303fac288cee25a90bf951b3b7366038f98e6321179a60d0af2",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9de19d.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
-    "numeros": {
-     "PP-GENERAL": [
-      "4.1"
-     ]
-    },
-    "detall": "4.1 Ordenança reguladora preus publics"
+    "detall": "Taxa utilitzacio busties pluridomiciliaries recollida de correspondencia"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11dd6c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5c9beb",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43024",
-   "titol": "Ordenança reguladora preus public serveis esportius,culturals i ludics",
-   "url": "https://bellvei.eadministracio.cat/preview-document/eb53154f-cac4-415a-8b9d-3ad2338641d0",
+   "titol": "Ordenança reguladora de neteja de terrenys i solars",
+   "url": "https://bellvei.eadministracio.cat/preview-document/25a75aa2-5212-466f-af90-d384624d4212",
    "data": null,
-   "dins_de": "https://bellvei.eadministracio.cat/transparency/85f97088-14e6-4d86-8ff5-795d2cf9d262/",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee83ca",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1511,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "5fcba412e2a3d258b0c51ca34aec63f079d3392d8d4ebcf2670989a75169d8bd",
+   "paraules": 2109,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "eec383ab39ca0666ec65c93ddaadb8cc1a08e8fddd26e3b644c78a04f85c8cd4",
    "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ee83ca)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4546ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança reguladora de soroll i les vibracions",
+   "url": "https://bellvei.eadministracio.cat/preview-document/fabf3b5d-369f-4ddf-aa73-38e0eae88b82",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1c7ae2",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 17427,
+   "pagines": 40,
+   "extraccio": "mixt",
+   "sha256": "73b508ca27cb22063c45155b216b71329c60fc56c50b798b1ddebe1966c812f9",
+   "format": "pdf",
+   "avisos": "38 de 40 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1c7ae2)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--41db1c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Ordenança creació fitxers de dades de caracter personal",
+   "url": "https://bellvei.eadministracio.cat/preview-document/f5a880c6-5d8e-4c3b-9a21-894dee865993",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c96605",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1819,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "627fbd915834198f2905931dde61f439bd53453e63dfb5006db077c54290db8e",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c96605)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--07c71f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43024",
+   "titol": "Construccions Especials",
+   "url": "https://bellvei.eadministracio.cat/preview-document/3c080840-030b-4e50-af56-190489342be3",
+   "data": null,
+   "dins_de": "https://bellvei.eadministracio.cat/transparency/1bf10452-184b-41f5-86d0-f3c79398d2a9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4029,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "92b0f4d8cd32f0d89209cac4094bc5dad11b5d18effa2a0045d7c17e8b6d9fa7",
+   "format": "pdf",
+   "avisos": "9 de 10 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11dd6c.md",
-   "classificacio": {
-    "codis": [
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "detall": "Ordenança reguladora preus public serveis esportius,culturals i ludics"
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--07c71f.md"
   }
  ],
- "pendents": 818,
+ "pendents": 778,
  "avisos": [
-  "bellvei: 801 dels 861 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "bellvei: 761 dels 821 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

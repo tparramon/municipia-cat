@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/torres-de-segre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 35,
-  "amb_text": 23,
+  "total": 37,
+  "amb_text": 25,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 3,
-  "pagines": 133,
+  "pagines": 149,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-500ce5",
@@ -504,6 +504,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/11898272"
   },
   {
+   "id": "CP-2020-e3406e",
+   "titol": "1 plaça de Guarda municipal",
+   "data": "2020-09-18",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_181_5875",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_181_5875",
+   "fitxer": "documents/CP-2020-e3406e.md",
+   "pagines": 10,
+   "paraules": 3936,
+   "sha256": "a98ba9ae36ec233e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10647411"
+  },
+  {
    "id": "CP-2020-a1d2d2",
    "titol": "1 plaça de Guarda municipal",
    "data": "2020-09-18",
@@ -690,6 +709,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6148567"
+  },
+  {
+   "id": "CP-2015-d26c99",
+   "titol": "Borsa de treball de places de Tècnic en educació infantil — Bases específiques. Convocatòria (BOPL 152)",
+   "data": "2015-08-10",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_152_7183",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_152_7183",
+   "fitxer": "documents/CP-2015-d26c99.md",
+   "pagines": 6,
+   "paraules": 3284,
+   "sha256": "c142a3c8279d0ee4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6148567"
   }

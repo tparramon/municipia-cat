@@ -14,19 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/santllorencsavall/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 70,
-  "amb_text": 20,
+  "total": 80,
+  "amb_text": 30,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 50,
-  "pagines": 31,
+  "pagines": 44,
   "ocr": 0,
-  "pendents": 40
+  "pendents": 115
  },
- "pendents": 40,
+ "pendents": 115,
  "documents": [
   {
    "id": "PR-2026-4e9bbf",
@@ -1188,6 +1188,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2019-b57bd8",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 4/19 (BOPB 0)",
+   "data": "2019-08-09",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014912.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014912.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2019-b57bd8.md",
+   "pagines": 1,
+   "paraules": 291,
+   "sha256": "733419758e44030a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8329500"
+  },
+  {
    "id": "PR-2019-8c79c9",
    "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 4/19 (BOPB 0)",
    "data": "2019-08-09",
@@ -1205,6 +1224,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2019-f2b16d",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 2/19 (BOPB 0)",
+   "data": "2019-07-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013472.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013472.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2019-f2b16d.md",
+   "pagines": 1,
+   "paraules": 255,
+   "sha256": "aa3db4bbfbf423fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8329500"
   },
   {
    "id": "PR-2019-2b168b",
@@ -1226,6 +1264,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2019-a29f49",
+   "titol": "Pressupost i plantilla per a l'any 2018",
+   "data": "2019-06-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019010487.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019010487.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2019-a29f49.md",
+   "pagines": 1,
+   "paraules": 148,
+   "sha256": "a3a3a421d41b08fb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7924499"
+  },
+  {
    "id": "PR-2019-cdf006",
    "titol": "Pressupost i plantilla per a l'any 2018",
    "data": "2019-06-11",
@@ -1245,6 +1302,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2019-caa14e",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva — Relació de llocs de treball (BOPB 0)",
+   "data": "2019-03-15",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019004326.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019004326.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2019-caa14e.md",
+   "pagines": 1,
+   "paraules": 269,
+   "sha256": "4da3b23df83ade71",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8329500"
+  },
+  {
    "id": "PR-2019-557502",
    "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva — Relació de llocs de treball (BOPB 0)",
    "data": "2019-03-15",
@@ -1262,6 +1338,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2019-cb9c76",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva (BOPB 0)",
+   "data": "2019-01-18",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000458.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000458.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2019-cb9c76.md",
+   "pagines": 3,
+   "paraules": 477,
+   "sha256": "1f25efa34c7e1186",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8329500"
   },
   {
    "id": "PR-2019-092acc",
@@ -1302,6 +1397,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2018-d84a4e",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació inicial (BOPB 0)",
+   "data": "2018-12-14",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018024080.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018024080.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2018-d84a4e.md",
+   "pagines": 1,
+   "paraules": 142,
+   "sha256": "755b3d630eb1a466",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8329500"
+  },
+  {
    "id": "PR-2018-868781",
    "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 9/18 (BOPB 0)",
    "data": "2018-10-08",
@@ -1319,6 +1433,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2018-a56118",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 9/18 (BOPB 0)",
+   "data": "2018-10-08",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018019927.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018019927.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2018-a56118.md",
+   "pagines": 1,
+   "paraules": 179,
+   "sha256": "33f582834af98574",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7924499"
   },
   {
    "id": "PR-2018-d47cd5",
@@ -1340,6 +1473,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2018-59f4ba",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 6/18 (BOPB 0)",
+   "data": "2018-09-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&09/022018018215.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&09/022018018215.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2018-59f4ba.md",
+   "pagines": 1,
+   "paraules": 167,
+   "sha256": "84af5747a2ca8565",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7924499"
+  },
+  {
    "id": "PR-2018-627f38",
    "titol": "Pressupost i plantilla per a l'any 2017",
    "data": "2018-09-10",
@@ -1357,6 +1509,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2018-7aa4ef",
+   "titol": "Pressupost i plantilla per a l'any 2017",
+   "data": "2018-09-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&09/022018018216.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&09/022018018216.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2018-7aa4ef.md",
+   "pagines": 1,
+   "paraules": 143,
+   "sha256": "0014e5dce78a40f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6704212"
+  },
+  {
+   "id": "PR-2018-6d5ee8",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació definitiva (BOPB 0)",
+   "data": "2018-07-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&07/022018015577.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&07/022018015577.pdf&1&743f35cec6bfd478c5a47535fe4ea7dd8eeef75e099bbe53850b31802c391b7f",
+   "fitxer": "documents/PR-2018-6d5ee8.md",
+   "pagines": 2,
+   "paraules": 463,
+   "sha256": "9955abcbac662fe2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7924499"
   }
  ]
 }

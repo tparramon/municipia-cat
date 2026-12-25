@@ -1,0 +1,29 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--14e673"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "43055"
+titol: "2.- CONVENI REGULADOR DE SUBVENCIÓ NOMINATIVA AJUNTAMENT DE FALSET - ASSOCIACIÓ MÚSICAL BANDA VILA DE FALSET."
+url: "https://falset.eadministracio.cat/preview-document/260f1a29-9dd8-4270-81a8-dfc09559d5f7"
+pdf: "https://falset.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvRaKRKO-kUBUZvIeJCClmkHaqVTEP1YuIhLfwweWPeZRYJAaifniVUwdKRb_0uObWxBcahb6P1Bdm4H3A-xDMw32k5x4-long95H87uTIyKR6o6MbXvnS2II4e2255MgoySOwSGAX2fzTd2-aCZBl0.pdf"
+pagines: 3
+paraules: 846
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<!-- Start of picture text -->
+Ajuntament  de Falset<br>secRrrRRln<br>coNVENr  REcULADoR  DE suBVENctó ruovrrruRrtva<br>AJ UANTAM  ENT DE FALSET/AssocrRcró  M usrcAL<br>BANDA VILA DE FALSET<br>A Falset,,  a 2 de  gener  de 2020<br>REUNITS<br>D'una part, el Sr. CARLOS BRULL FORNT,  ALCALDE Presi{ent de l'Ajuntament de Falset, i en  la<br>seva  representació institucional en virtut de la norma  cAntinguda  a l'apartat  b)  de l'article  21<br>.1 de la LleiT/L985,de  2 d'abril,  Reguladora  de les  gasds  de Règim Local,  concordant  amb el<br>53.1.a  del Text Refós de la Llei Municipal i de Règim Lbcal  de Catalunya, aprovada  pel  RDL<br>2/2003,  de 28 d'abril,<br>L'Ajuntament  de Falset, té el seu domicili a la Plaça de la Quartera  4I, iestà  previst  del  CIF<br>P43056004<br>Està assistit en aquest acte pel Sr, Secretari  Municipal, Julen Barriola Muguerza<br>D'altra, el senyor JosEP ANGEL MESTRE BESÓ, PRESIDENT  DE  L',ASSOCAICIÓ  Musical  Vila de<br>Falset  NIF G43243369, que  té el seu domicili estatuari Falset, al C. Davall 1, en endavant  el<br>beneficiari.  Actua en representació de l'Associació I conforme amb la certificació<br>lliurada  per la secretària  de l'entitat  Sra. Olga Vila Am ll, en virtut dels acords adoptat  per<br>l'assemblea general de l'associació<br>Ambdues parts  es reconeixen  suficient capacitat per act ua r i en la seva virtut<br>MANIFESTEN<br>Que  l'article  22dela  Llei  General  de Subvencions  38/2003,de17  de novembre, preveu com  a<br>supòsit de concessió directa de subvencions  el dd les  previstes  nominativament  als<br>pressupostos municipals,  de conformitat amb allò estäblert als convenis  i a la normativa<br>reguladora de les mateixes.<br>Que  les  Bases  d'Execució  del  Pressupost municipal  en el qeu article 34.5.1 defineixen:<br>"subvencions nominatives.  : Aquest tipus de subvencions cal  que  figurin en  el Pressupost  inicial  o, en el seu cas, en<br>els expedients  de  modificació  de crèdits, fent constar expressament el beneficiari  i l'activitat  subvencionada"<br><!-- End of picture text -->
+
+<!-- pàgina 2 -->
+
+<!-- Start of picture text -->
+Ajuntament  de Falset<br>secnernnín<br>El Pressupost  Municipal  de l'Ajuntament  de Falset  per a l'exercici 2020 conté la previsió  de<br>l'atorgament d'una  subvenció  a favor de l'Associació Musical -  Banda  vila de Falset, per<br>import  de CINC MIL DOS-CENTS TRENTAEURoS,  5.230,00 euros amb  la finalitat d'atendre  les<br>seves  necessitats per actuacions en actes festius, tradicionals  i lúdics del munciipi, per haver-se<br>estimat  les mateixes mereixedores  d'aquest  excepcional  tractament.<br>Que de conformitat amb el que estableix l'article 22 dela  Llei General  de Subvencions i normes<br>concordants,  les parts subscriuen el present conveni de col'laboració  que  regula  els<br>compromisos d'ambdues pel que fa a aquesta  subvenció, mitjançant  les següents<br>CLÀUSULES<br>PRIMERA.- L'objecte  de la subvenció el constitueix  la realització pel  beneficíari de les activitats<br>que  a continuació  es precisen:<br>Concerts  de la Banda  Vila de Falset:<br>GENER: CAVALCADA  DELS RE|S I ENCAMTSADA<br>FEBRER:  COC DE SANT BLA|.<br>JUNY:  FOC DE SANT JOAN<br>AGOST: DANSES, CERCAVILA  FESTA  MAJOR,  ESPíGOL, BALL  DE COQUES<br>Les  actuacions esmentades es desenvoluparan  e conformitat amb  les ordres i instruccions<br>específiques  dels responsables  en matèria de Cultura de l'Ajuntament  de Falset  i les seves<br>determinacions  formen part de les obligacions  que assumeix  el beneficiari  i s'integren en el<br>conveni.<br>Els fons rebuts  pel beneficiari  no podran ser aplicats a finalitat distinta de la de sufragar  les<br>despeses  generals educatives  i culturals pròpies de l'Associació Musical  i que són l,objecte<br>d'aquesta  subvenció.<br>SEGONA.-  L'import  de la subvenció ascendeix  a CtNC  MtL  DOS-CENTS TRENTA EUROS, 5.230,00<br>euros, que s'aportaran per l'Ajuntament per tr¡mestres vençuts en quatre  quantitats iguals de<br>MIL TRES-CENTS  SET EUROS  AMB CINQUANTA CÈNTIMS,  1.307,50 €. AMb CàrrCC  A IA<br>corresponent  pa rtida  pressupostària.<br>TERCERA.- La present subvenció  resulta compatible amb altres  que pogués obtenir el<br>beneficiari  per a la realització de l,objecte d,aquesta subvenció.<br>QUARTA.-EIs  justificants  de la despesa realitzada hauran  d'aportar-se  com a màxim  en un mes<br>a comptar  des  de la finalització de la fase corresponent.<br><!-- End of picture text -->
+
+<!-- pàgina 3 -->
+
+<!-- Start of picture text -->
+Ajuntament  de Falset<br>se cRerRRla<br>CINqUENA.-  Les qüestions litigioses que puguin  suscitar-se  se sotmetran als Tribunals de<br>l'ordre jurisdiccional  contenciós  administratiu.<br>I per tal que  així  consti i tingui els efectes  oportuns, es formalitza  el present  conveni per<br>duplicat,  al lloc  idata  indicats en l,encapçalament.<br>Per  l'ajuntament  de Falset ctan<br>ST. CARLOS BRULL FORNT Sr<br>Davant Meu<br>JULEN BARRIOLA<br>Secretari  de l'ajuntament de Falset<br><!-- End of picture text -->
+
