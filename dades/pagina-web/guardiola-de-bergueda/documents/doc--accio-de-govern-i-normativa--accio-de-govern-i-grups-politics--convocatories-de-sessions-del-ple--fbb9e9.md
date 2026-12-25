@@ -1,0 +1,88 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fbb9e9"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08099"
+titol: "Convocatòria Ple Extraordinari del 11-07-2023 Ajuntament de Guardiola de Berguedà"
+url: "http://www.guardioladebergueda.cat/media/repository/documents_oficials/convocatories_plens/Plens_2023/Convocatoria_Plens_Extraordinaris/Convocatoria_Ple_Extraordinari_11072023.pdf"
+data: "2023-07-11"
+pdf: "http://www.guardioladebergueda.cat/media/repository/documents_oficials/convocatories_plens/Plens_2023/Convocatoria_Plens_Extraordinaris/Convocatoria_Ple_Extraordinari_11072023.pdf"
+pagines: 3
+paraules: 779
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>DECRET D’ALCALDIA NÚM. 51/2023 DE CONVOCATÒRIA DE PLE EXTRAORDINARI</u>** 
+
+Vistes les atribucions que em confereixen a l’article 21 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, l’article 53 del Decret Legislatiu 2/2003, de 28 d’abril pel qual s’aprova el text refós de la Llei Municipal de Catalunya i els articles 41 i 80 del Reglament d’organització, funcionat i règim jurídic de les entitats locals aprovat pel Reial Decret 2568/86, de 28 de novembre. 
+
+Vist l’article 46.2.b) de la Llei 7/1985, de 2 d’abril, l’article 98.b) del Decret Legislatiu 2/2003, de 28 d’abril i l’article 78 del Reial decret 2568/86, de 28 de novembre. 
+
+# DISPOSO: 
+
+Primer.- Convocar la sessió extraordinària del Ple municipal pel dimarts dia 11 de juliol de 2023 a les 19.00 hores a la sala de sessions de l’Ajuntament i fixar el següent, 
+
+# ORDRE DEL DIA 
+
+1. PROPOSTA D’APROVACIÓ DE LA MOCIÓ DE L’ALCALDIA REFERENT A LA CREACIÓ DELS GRUPS MUNICIPALS I ADSCRIPCIÓ DELS REGIDORS DE LA CORPORACIÓ ALS MATEIXOS 
+
+2. PROPOSTA D’ACORD DE CREACIÓ DE LA JUNTA DE GOVERN 
+
+3. PROPOSTA D’APROVACIÓ DE LA MOCIÓ DE L’ALCALDIA REFERENT A LA DELEGACIÓ DE COMPETÈNCIES DEL PLE A LA JUNTA DE GOVERN 
+
+4. ACORD REFERENT A L’ESTABLIMENT DE LA PERIODICITAT DE LES SESSIONS DEL PLE I DE LA JUNTA DE GOVERN 
+
+5. PROPOSTA D’APROVACIÓ DE LA MOCIÓ DE L’ALCALDIA REFERENT A LA CREACIÓ DE LA COMISSIÓ ESPECIAL DE COMPTES 
+
+6. PROPOSTA D’APROVACIÓ DE LA MOCIÓ DE L’ALCALDIA REFERENT A L’ESTABLIMENT DEL RÈGIM D’INDEMNITZACIONS ALS REGIDORS DE LA CORPORACIÓ 
+
+7. ACORD FIXANT EL RÈGIM DE RETRIBUCIONS I DEDICACIONS DELS MEMBRES ELECTES DE LA CORPORACIÓ 
+
+8. ACORD DE DESIGNACIÓ DEL REPRESENTANT MUNICIPAL AL CONSELL ESCOLAR DE L’ESCOLA SANT LLORENÇ I DE L’ESCOLA BRESSOL EL PATUFET 
+
+
+CODI POSTAL 08694       CODI POBLACIÓ 08099       N.I.F. P-0809800-F       TEL 93.822.70.59       FAX 93.822.70.24
+
+<!-- pàgina 2 -->
+
+9. PROPOSTA D’APROVACIÓ DE LA MOCIÓ DE L’ALCALDIA REFERENT A LA DESIGNACIÓ DE REPRESENTANTS EN ELS ORGANISMES DELS QUALS FORMA PART AQUEST AJUNTAMENT 
+
+10. ACORD DE DESIGNACIÓ DE REPRESENTANTS A LA COMISSIÓ DE DELIMITACIÓ DE GUARDIOLA DE BERGUEDÀ 
+
+11. ACORD D’APROVACIÓ INICIAL DE L’EXPEDIENT DE MODIFICACIÓ DEL PRESSUPOST 03/2023 EN LA MODALITAT DE SUPLEMENT DE CRÈDIT FINANÇAT AMB ROMANENT DE TRESORERIA GENERAL 
+
+12. PROPOSTA DE DESIGNACIÓ DE LES DUES FESTES LOCALS DEL CALENDARI LABORAL 2024 
+
+13. ACORD D’APROVACIÓ DEL CONVENI MARC INTERADMINISTRATIU DE COL·LABORACIÓ ENTRE EL CONSELL COMARCAL DEL BERGUEDÀ I ELS AJUNTAMENTS DE LA COMARCA PER A L’IMPULS DE LES POLÍTIQUES DE PROMOCIÓ DE LA IGUALTAT I ELS FEMINISMES PEL PERÍODE 2023-2025 ACORD 
+
+14. ACORD D’APROVACIÓ DEL CONVENI MARC INTERADMINISTRATIU DE COL·LABORACIÓ ENTRE EL CONSELL COMARCAL DEL BERGUEDÀ I ELS AJUNTAMENTS DE LA COMARCA PER A L’ORGANITZACIÓ I FINANÇAMENT DELS SERVEIS SOCIALS I ALTRES PROGRAMES RELATIUS AL BENESTAR SOCIAL 2023-2025 
+
+15. DONAR COMPTE DEL DECRET D’ALCALDIA NÚM. 42/2023 REFERENT A LA DELEGACIÓ DE COMPETÈNCIES DE GESTIÓ ENVERS REGIDORS DE LA CORPORACIÓ 
+
+16. DONAR COMPTE DEL DECRET D’ALCALDIA NÚM. 43/2023 DESIGNANT EL REPRESENTANT DE L’ADF DE L’AJUNTAMENT DE GUARDIOLA DE BERGUEDÀ A L’ADF ALT BERGUEDÀ 
+
+17. DONAR COMPTE DEL DECRET D’ALCALDIA NÚM. 44/2023 REFERENT AL NOMENAMENT DE TINENTS D’ALCALDE 
+
+18. DONAR COMPTE DEL DECRET D’ALCALDIA NÚM. 45/2023, REFERENT A LA DELEGACIÓ DE COMPETÈNCIES A LA JUNTA DE GOVERN PER PART DE L’ALCALDIA 
+
+19. DONAR COMPTE DEL DECRET D’ALCALDIA NÚM. 50/2023 DE MODIFICACIÓ DEL DECRET D’ALCALDIA NÚM. 42/2023 REFERENT A LA DELEGACIÓ DE COMPETÈNCIES DE GESTIÓ ENVERS REGIDORS DE LA CORPORACIÓ 
+
+20. DONAR COMPTE DE L’ACORD ADOPTAT PER LA JUNTA DE GOVERN LOCAL EN DATA 26 DE MAIG DE 2023, APROVANT EL PADRÓ DEL CEMENTIRI MUNICIPAL DEL 2023 
+
+Segon.- Notificar la present resolució als membres integrants de l’òrgan col·legiat. 
+
+Tercer.- Disposar que des del moment de la present convocatòria i fins a la celebració de la sessió, els expedients corresponents als punts que integren l’ordre del dia podran ser consultats pels membres de l’òrgan col·legiat. 
+
+
+CODI POSTAL 08694       CODI POBLACIÓ 08099       N.I.F. P-0809800-F       TEL 93.822.70.59       FAX 93.822.70.24
+
+<!-- pàgina 3 -->
+
+DOCUMENT DATAT I SIGNAT DIGITALMENT AL MARGE 
+
+
+CODI POSTAL 08694       CODI POBLACIÓ 08099       N.I.F. P-0809800-F       TEL 93.822.70.59       FAX 93.822.70.24
+

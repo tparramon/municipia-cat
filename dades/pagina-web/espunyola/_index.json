@@ -1,0 +1,193 @@
+{
+ "municipi": {
+  "ine": "08078",
+  "nom": "Espunyola",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.diba.cat/ca/inici",
+  "slug_portal": "espunyola"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.diba.cat/ca/web/hua/-/actualitzaci%C3%B3-model-d-ordenan%C3%A7a-reguladora-intervenci%C3%B3-municipal-%C3%BAs-del-s%C3%B2l-i-del-subsol"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.diba.cat/ca/web/observatori-local-habitatge/normativa"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.diba.cat/web/arxiu"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.diba.cat/ca/web/arxiu/publicacionsag"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.diba.cat/web/hua/GEU"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.diba.cat/ca/web/hua"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.diba.cat/web/hua/consultes-gshua"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.diba.cat/web/hua"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 6,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 6,
+  "documents_text": 6,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 18093,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 46
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ed8640",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08078",
+   "titol": "Nota resum",
+   "url": "https://www.diba.cat/documents/12812334/311499550/COVID-19+Afectacions+Habitatge+%28v5%29.pdf/d51223eb-7742-43da-95c4-2543271be58b",
+   "data": null,
+   "pdf": "https://www.diba.cat/documents/12812334/311499550/COVID-19+Afectacions+Habitatge+%28v5%29.pdf/d51223eb-7742-43da-95c4-2543271be58b",
+   "dins_de": "https://www.diba.cat/ca/web/observatori-local-habitatge/normativa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1126,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "83fa8074717f35f33338854bf5256a2d11c67d76c2cbe6ba0450bd13abd36ded",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ed8640.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1b9dbe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08078",
+   "titol": "Nota informativa RDLL. 11/2020",
+   "url": "https://www.diba.cat/documents/12812334/311499550/NOTA+2-2020+-RDLL+112020+COVID-19+%282%29.pdf/a310c37c-b68c-479d-8ae8-def2fd3e9a59",
+   "data": "2020",
+   "pdf": "https://www.diba.cat/documents/12812334/311499550/NOTA+2-2020+-RDLL+112020+COVID-19+%282%29.pdf/a310c37c-b68c-479d-8ae8-def2fd3e9a59",
+   "dins_de": "https://www.diba.cat/ca/web/observatori-local-habitatge/normativa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2803,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "dda2554351cd30803e87efc611c8d66c3e4d44d9f312a45226039f575fe36d39",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1b9dbe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e11c4e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08078",
+   "titol": "Nota informativa modificació del Plan estatal de vivienda 2018-2021",
+   "url": "https://www.diba.cat/documents/12812334/311499550/NOTA+3-2020+-PLAN+ESTATAL+VIVIENDA-COVID-19+.pdf/cef743dd-67db-465e-8878-0c1e8a70c013",
+   "data": "2018",
+   "pdf": "https://www.diba.cat/documents/12812334/311499550/NOTA+3-2020+-PLAN+ESTATAL+VIVIENDA-COVID-19+.pdf/cef743dd-67db-465e-8878-0c1e8a70c013",
+   "dins_de": "https://www.diba.cat/ca/web/observatori-local-habitatge/normativa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3910,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "9a8503eba247754b1cffb36cec1d3c7fd06c061120482f0de519cb200a1311d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e11c4e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb9bb0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08078",
+   "titol": "Nota informativa RDLL 16/2020",
+   "url": "https://www.diba.cat/documents/12812334/311499550/NOTA+4-2020+-+RDL+162020+-+Mesures+COVID-19.pdf/86be38d5-eba3-4245-a382-46871c1787fb",
+   "data": "2020",
+   "pdf": "https://www.diba.cat/documents/12812334/311499550/NOTA+4-2020+-+RDL+162020+-+Mesures+COVID-19.pdf/86be38d5-eba3-4245-a382-46871c1787fb",
+   "dins_de": "https://www.diba.cat/ca/web/observatori-local-habitatge/normativa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 503,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a7c7a73485f37430de379d7896b36ec53ef57831140310cd35fb86f861929e72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb9bb0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d7ecc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08078",
+   "titol": "Nota informativa",
+   "url": "https://www.diba.cat/documents/12812334/18979050/_NOTA+2-2018+RD1062018+Plan+Vivienda+2018-21+%28def%29.pdf/d16ad50d-5f16-4ff2-bdae-b0e94b1b385a",
+   "data": "2018",
+   "pdf": "https://www.diba.cat/documents/12812334/18979050/_NOTA+2-2018+RD1062018+Plan+Vivienda+2018-21+%28def%29.pdf/d16ad50d-5f16-4ff2-bdae-b0e94b1b385a",
+   "dins_de": "https://www.diba.cat/ca/web/observatori-local-habitatge/normativa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7056,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "f403c51100e0fda43fa7949c0bebb63ab6f8de36fe928a5d3e98fd5cd8470696",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6d7ecc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8432c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08078",
+   "titol": "Quadres resum",
+   "url": "https://www.diba.cat/documents/12812334/18979050/_Quadre+resum+dels+Programes+del+Pla+Estatal+Habitatge+2018-2021.pdf/e5d5cc38-a0c6-4908-981c-8742afd4bb4f",
+   "data": "2018",
+   "pdf": "https://www.diba.cat/documents/12812334/18979050/_Quadre+resum+dels+Programes+del+Pla+Estatal+Habitatge+2018-2021.pdf/e5d5cc38-a0c6-4908-981c-8742afd4bb4f",
+   "dins_de": "https://www.diba.cat/ca/web/observatori-local-habitatge/normativa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2695,
+   "pagines": 3,
+   "extraccio": "mixt",
+   "sha256": "fab9159f4feb2fbc308ec9765c2b57e6edfb594ce4629d55386cea94ca3ad747",
+   "format": "pdf",
+   "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8432c4.md"
+  }
+ ],
+ "pendents": 133,
+ "en_curs": true
+}
