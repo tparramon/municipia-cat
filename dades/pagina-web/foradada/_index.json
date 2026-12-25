@@ -33,21 +33,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 17,
+  "total": 38,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 17,
-  "documents_text": 11,
-  "sense_text": 6,
+  "documents": 38,
+  "documents_text": 31,
+  "sense_text": 7,
   "errors": 0,
-  "paraules": 41511,
+  "paraules": 84423,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 74
+  "pagines_pdf": 186
  },
  "documents": [
   {
@@ -396,8 +396,675 @@
    "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "sense-text",
    "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f7c04f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25094",
+   "titol": "sol_no_urbanitzable_7",
+   "url": "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament/sol-no-urbanitzable/sol_no_urbanitzable_7.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament/sol-no-urbanitzable/sol_no_urbanitzable_7.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/informacio-urbanistica/normes-subsidiaries-de-planejament",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d3cdb7d3d075ae0d6d0c2a2042943dde815be033a43b220eeb48a816b563c799",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c07873",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 1. Contribucions especials",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-1-contribucions-especials.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-1-contribucions-especials.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3637,
+   "pagines": 10,
+   "extraccio": "ocr",
+   "sha256": "47168283400a49f9aa12f3b2393edb17c7d1c39d4f5b21f8ccf4e18c07978c4a",
+   "format": "pdf",
+   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c07873.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "1"
+     ]
+    },
+    "detall": "Ordenança fiscal número 1. Contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--679667",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 3, reguladora de la taxa sobre documents administratius",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-3-reguladora-de-la-taxa-sobre-documents-administratius.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-3-reguladora-de-la-taxa-sobre-documents-administratius.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 823,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "34b04ed429644c865339554b651d8e7538956d23a2776f5ca5959bfece01e07f",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--679667.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal número 3, reguladora de la taxa sobre documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b444f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 4, reguladora del ICIO",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-4-reguladora-del-icio.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-4-reguladora-del-icio.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1166,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "62ccfd2145cc46825c5a74729a497019c0be21992b30a0073ed50384627253e7",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b444f.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança fiscal número 4, reguladora del ICIO"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e28c1c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "ORDENANÇA FISCAL NÚM. 5 TAXA LLICÈNCIES AMBIENTALS. 2016 I SS",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-num-5-taxa-llicencies-ambientals-2016-i-ss.pdf/@@download/file",
+   "data": "2016",
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-num-5-taxa-llicencies-ambientals-2016-i-ss.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 814,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "7549c522ca0115c5e00b8c79be87c5f910b56626e1f28863214569d87fe01373",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e28c1c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2016,
+    "detall": "ORDENANÇA FISCAL NÚM. 5 TAXA LLICÈNCIES AMBIENTALS. 2016 I SS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a096f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal núm. 6 Plusvàlua",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-num-6-plusvalua.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-num-6-plusvalua.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3331,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "04e62d964dc762b140a97178911d9e955381d6e72e7bc7afcc6467c1326057d5",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a096f.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "6"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 6 Plusvàlua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6dd13a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 7, reguladora del Impost sobre vehicles de tracció mecànica",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-7-reguladora-del-impost-sobre-vehicles-de-traccio-mecanica.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-7-reguladora-del-impost-sobre-vehicles-de-traccio-mecanica.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3164,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "1941def5469beaa35f93be0a1f0c6b79d7987b875ca74beb4952f58bfd998250",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6dd13a.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "7"
+     ]
+    },
+    "detall": "Ordenança fiscal número 7, reguladora del Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5564b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 8, reguladora del Impost sobre bens immobles 2017 i ss",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-8-reguladora-del-impost-sobre-bens-immobles-2017-i-ss.pdf/@@download/file",
+   "data": "2017",
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-8-reguladora-del-impost-sobre-bens-immobles-2017-i-ss.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3527,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "8d7752071dc274145e9e7e731dad046c1064e1861c9e89812b6d834bbe5f9af8",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5564b2.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "8"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "Ordenança fiscal número 8, reguladora del Impost sobre bens immobles 2017 i ss"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--384783",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 9, reguladora del IAE",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-9-reguladora-del-iae.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-9-reguladora-del-iae.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3481,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "348786b498032c84f3a2edd44c24b7318904448c78f8446bbc08a2e8341d48cd",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--384783.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "9"
+     ]
+    },
+    "detall": "Ordenança fiscal número 9, reguladora del IAE"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a23b71",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "BOP APROV DEF APROV PPNT SERVEI SUBM AIGUA 070220241707294950780",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/o-f-10-taxa-aigua-2017-i-ss.pdf/@@download/file",
+   "data": "2017",
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/o-f-10-taxa-aigua-2017-i-ss.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1210,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9bb718677226b1dc895158fff294c5fed28dee0805a84973b0d4a82e132fc225",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a23b71.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "detall": "BOP APROV DEF APROV PPNT SERVEI SUBM AIGUA 070220241707294950780"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29bddb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "ORDENANÇA FISCAL NÚM. 11TAXA LLICÈNCIES URBANÍSTIQUES. 2016 I SS",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-num-11taxa-llicencies-urbanistiques-2016-i-ss.pdf/@@download/file",
+   "data": "2016",
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-num-11taxa-llicencies-urbanistiques-2016-i-ss.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1396,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "740dd54f429c41c762ffc662909c00d7e559365573288ecc261b917b96b9c55e",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29bddb.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "11",
+      "11t"
+     ]
+    },
+    "exercici": 2016,
+    "detall": "ORDENANÇA FISCAL NÚM. 11TAXA LLICÈNCIES URBANÍSTIQUES. 2016 I SS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--263c9d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "OOFF 12",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/12reguladorataxaescombraries2025iss.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/12reguladorataxaescombraries2025iss.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3687,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "a2dbdb01513a5e002e2e94f60dbbf15aff74387bfd2e66ccf67ff5d499b3f56b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--263c9d.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "detall": "OOFF 12"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b06db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 13, reguladora de la taxa d'ocupacio via pública",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-13-reguladora-de-la-taxa-docupacio-via-publica.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-13-reguladora-de-la-taxa-docupacio-via-publica.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2700,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "cb393008dd254ac69a08fb2b68b4bad014c57e31a6c2bb3fd71eace00a808400",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b06db.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "detall": "Ordenança fiscal número 13, reguladora de la taxa d'ocupacio via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04db4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 14, reguladora de la taxa per a la celebració de matrimonis",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-14-reguladora-de-la-taxa-per-a-la-celebracio-de-matrimonis.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-14-reguladora-de-la-taxa-per-a-la-celebracio-de-matrimonis.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 554,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "787bb1cc2d11bc81f76f66fb166d64baca26dc275d69442c03ababea7f4546da",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--04db4c.md",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "14"
+     ]
+    },
+    "detall": "Ordenança fiscal número 14, reguladora de la taxa per a la celebració de matrimonis"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--472b0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "Ordenança fiscal número 15, reguladora de la taxa per ús del pavelló, locals i material municipal 2017 iss",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-15-reguladora-de-la-taxa-per-us-del-pavello-locals-i-material-municipal-2017-iss.pdf/@@download/file",
+   "data": "2017",
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/ordenanca-fiscal-numero-15-reguladora-de-la-taxa-per-us-del-pavello-locals-i-material-municipal-2017-iss.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 817,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "de644bd71aed839bb090468c43a880cf20fb3305ff769b99fcf63c3706b36964",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--472b0b.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "Ordenança fiscal número 15, reguladora de la taxa per ús del pavelló, locals i material municipal 2017 iss"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--141452",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "OOFF 16",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/o-f-16-taxapiscina1574678531318-docx.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/o-f-16-taxapiscina1574678531318-docx.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 768,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d76c4f6c2e23b142f0e17106a8e4c021153741ae9e3af012a83a51e7dd319a61",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--141452.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "detall": "OOFF 16"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe40ea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25094",
+   "titol": "TEXT ORD FISCAL PREU PUBLICS PISTA PADEL",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/text-ord-fiscal-preu-publics-pista-padel.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals/text-ord-fiscal-preu-publics-pista-padel.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 413,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "47d1e3eda04034caf76b044cb0ceb6d03d9ea96b791b747067e069c80aa6e7e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe40ea.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "TEXT ORD FISCAL PREU PUBLICS PISTA PADEL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--92ee76",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25094",
+   "titol": "ORDENAÇA REGULADORA DE L'ÚS, CONSERVACIÓ I PROTECCIÓ DELS CAMINS",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments/ordenances/ordenaca-reguladora-de-lus-conservacio-i-proteccio-dels-camins.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments/ordenances/ordenaca-reguladora-de-lus-conservacio-i-proteccio-dels-camins.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2274,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "0ea5a056a6b5d041ed2aac3d0ffa7f99a2ebedde966614efd27eca79579c07c8",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--92ee76.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e604b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25094",
+   "titol": "ORDENANÇA REGULADORA DEL TRÀNSIT DE VEHICLES",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments/ordenances/ordenanca-reguladora-del-transit-de-vehicles.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments/ordenances/ordenanca-reguladora-del-transit-de-vehicles.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2498,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "1580dbbe61a8d9c125da913ac64a5c23e271b4f2b85c5f142baeead97c900047",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e604b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ea4c3a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25094",
+   "titol": "ORDENANÇA REGULADORA DE LA TINENÇA D'ANIMALS DE COMPANYIA",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments/ordenances/ordenanca-reguladora-de-la-tinenca-danimals-de-companyia.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments/ordenances/ordenanca-reguladora-de-la-tinenca-danimals-de-companyia.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4436,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "a467510b4d869780e1e43cb421e5cc513732f90f392ea2ba1a04702c7863b2d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ea4c3a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b8a097",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25094",
+   "titol": "REGLAMENT D'ÚS DEL PAVELLO 2017 i ss",
+   "url": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments/ordenances/reglament-dus-del-pavello-2017-i-ss.pdf/@@download/file",
+   "data": "2017",
+   "pdf": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments/ordenances/reglament-dus-del-pavello-2017-i-ss.pdf/@@download/file",
+   "dins_de": "https://www.foradada.cat/ajuntament/ordenances/ordenances-reguladores-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2216,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "bb0a63bc645c445e1ef2c89a352c6ac21f5db39e6bcf43c839769bf22974258a",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b8a097.md"
   }
  ],
- "pendents": 155,
+ "pendents": 134,
  "en_curs": true
 }

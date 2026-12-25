@@ -1,0 +1,1010 @@
+{
+ "municipi": {
+  "ine": "25041",
+  "nom": "Barbens",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.barbens.cat",
+  "slug_portal": "barbens"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 29,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 29,
+  "documents_text": 29,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 69488,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 201
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df8fbc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 2 TAXA ESCORXADOR.",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-2-taxa-escorxador.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-2-taxa-escorxador.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 331,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "617ce979944bc192d19a6f76bbe88c26cf25db77c353f52b9847a128314b44e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df8fbc.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "2"
+     ]
+    },
+    "detall": "O.F. 2 TAXA ESCORXADOR."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac0bbe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 1 TAXA SERVEI BÀSCULA PÚBLICA.",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-1-taxa-servei-bascula-publica.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-1-taxa-servei-bascula-publica.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 278,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6f7988e76c5881e19a61d215984c3415403d7ec80cf717a819e6ece23bfa68d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac0bbe.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "1"
+     ]
+    },
+    "detall": "O.F. 1 TAXA SERVEI BÀSCULA PÚBLICA."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cbdeb1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 3 TAXA SERVEIS PISCINES",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-3-taxa-serveis-piscines.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-3-taxa-serveis-piscines.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 335,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "696873bef6acb2fead67b54c5c32a37071555171bbf8d5422942961415d6086c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cbdeb1.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "3"
+     ]
+    },
+    "detall": "O.F. 3 TAXA SERVEIS PISCINES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fbc63",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 4 Taxa subministrament aigua, gas i electricitat",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-4-taxa-subministrament-aigua-gas-i-electricitat.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-4-taxa-subministrament-aigua-gas-i-electricitat.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 457,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fcf5a9c36a8c540a6d4cabdebde554b387466c9323702ed651c93209e8a30e48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fbc63.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "4"
+     ]
+    },
+    "detall": "O.F. 4 Taxa subministrament aigua, gas i electricitat"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2c2e5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 6 TAXA VEU PÚBLICA.",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-6-taxa-veu-publica.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-6-taxa-veu-publica.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 353,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ece825fd88c49f335b71fe7eebe1c10d9f56771601bffd83c55968ec918d0726",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2c2e5.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "6"
+     ]
+    },
+    "detall": "O.F. 6 TAXA VEU PÚBLICA."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d53a53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 7 APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL A FAVOR D’EMPRESES O ENTITATS QUE UTILITZEN EL DOMINI PÚBLIC DE BARBENS",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-7-aprofitament-especial-del-domini-public-local-a-favor-d2019empreses-o-entitats-que-utilitzen-el-domini-public-de-barbens.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-7-aprofitament-especial-del-domini-public-local-a-favor-d2019empreses-o-entitats-que-utilitzen-el-domini-public-de-barbens.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1404,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2c636147156680cc9e1a519e9cf9e0e8d3142013516c2523920b501fbb2f5c6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d53a53.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "detall": "O.F. 7 APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL A FAVOR D’EMPRESES O ENTITATS QUE UTILITZEN EL DOMINI PÚBLIC DE BARBENS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2682f0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "OF. 8_Cementiri_maig_2026",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-8-taxa-cementiri.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-8-taxa-cementiri.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1242,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "30de43d82d2ba8ffdc3a5816864d9f9dda2ad7608a788b2e496713717c852cda",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2682f0.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "OF. 8_Cementiri_maig_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89b7c3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 10b. TAXA PER LLICÈNCIES URBANÍSTIQUES",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-10b-taxa-per-llicencies-urbanistiques.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-10b-taxa-per-llicencies-urbanistiques.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1605,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6eedf0e0c4b3053be302ff4e9ae4cd5daf078c336673d26dc4724cb0e5c78307",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89b7c3.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "10",
+      "10b"
+     ]
+    },
+    "detall": "O.F. 10b. TAXA PER LLICÈNCIES URBANÍSTIQUES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c0dad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 11 Taxa llar d'infants",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-11-taxa-llar-dinfants-redactat.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-11-taxa-llar-dinfants-redactat.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1361,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1705fd615156228e60f114494d21aa64d610a4e1ecd731e0078bd00c9681ea16",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c0dad.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "11"
+     ]
+    },
+    "detall": "O.F. 11 Taxa llar d'infants"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62b8be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 10 IMPOST SOBRE BÉNS IMMOBLES",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-10-impost-sobre-bens-immobles.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-10-impost-sobre-bens-immobles.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5597,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "895294224f665df407ed633811291a17203fca852659682ee2cb1bbda80fcebf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62b8be.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "10"
+     ]
+    },
+    "detall": "O.F. 10 IMPOST SOBRE BÉNS IMMOBLES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cad060",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 12 TAXA PER EXPEDICIÓ I TRAMITACIÓ DE DOCUMENTS I ACTIVITATS JURÍDICO‐ADMINISTRATIVES.",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-12-taxa-per-expedicio-i-tramitacio-de-documents-i-activitats-juridico2010administratives.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-12-taxa-per-expedicio-i-tramitacio-de-documents-i-activitats-juridico2010administratives.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 367,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f5e5f311569ec2065cc0dc7d9a0dd698e6a9465a18e6280560db59ddfb6ad649",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cad060.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "12"
+     ]
+    },
+    "detall": "O.F. 12 TAXA PER EXPEDICIÓ I TRAMITACIÓ DE DOCUMENTS I ACTIVITATS JURÍDICO‐ADMINISTRATIVES."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--586bc5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 13 TAXA PER Entrada vehicles a traves voreres GUALS.",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-13-taxa-per-entrada-vehicles-a-traves-voreres-guals.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-13-taxa-per-entrada-vehicles-a-traves-voreres-guals.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 674,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f7cde8917a14b8bb4220a9717cef0d8a2b93e814d8beba1619242b7f06f7020b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--586bc5.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "13"
+     ]
+    },
+    "detall": "O.F. 13 TAXA PER Entrada vehicles a traves voreres GUALS."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ea58f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 14 TAXA PER llicència d'auto-taxi i altres vehicles de lloguer. (1)",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-14-taxa-per-llicencia-dauto-taxi-i-altres-vehicles-de-lloguer-1.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-14-taxa-per-llicencia-dauto-taxi-i-altres-vehicles-de-lloguer-1.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 789,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "05cc152ee8d7313f6464762912b83b8710db9d3544a75b20cf72f6564fa30b32",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ea58f.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "14"
+     ]
+    },
+    "detall": "O.F. 14 TAXA PER llicència d'auto-taxi i altres vehicles de lloguer. (1)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51614c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 15 TAXA PER LA UTILITZACIÓ DEL POLIESPORTIU",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-15-taxa-per-la-utilitzacio-del-poliesportiu.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-15-taxa-per-la-utilitzacio-del-poliesportiu.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 548,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2c9615b3a28c63e8bb888c9759093895c9b20881eef34e79530d5615e3dfedcf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51614c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "15"
+     ]
+    },
+    "detall": "O.F. 15 TAXA PER LA UTILITZACIÓ DEL POLIESPORTIU"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bae36",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 17 TAXA per l'ocupació de terrenys d'ús públic amb mercaderies,materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues.",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-17-taxa-per-locupacio-de-terrenys-dus-public-amb-mercaderies-materials-de-construccio-runes-tanques-puntals-estintols-bastides-i-altres-instal-lacions-analogues.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-17-taxa-per-locupacio-de-terrenys-dus-public-amb-mercaderies-materials-de-construccio-runes-tanques-puntals-estintols-bastides-i-altres-instal-lacions-analogues.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1053,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a94ff5a8ff831fcc1734b80889f71def46cf61fa020e22c1cb15711802ff9fe3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bae36.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "17"
+     ]
+    },
+    "detall": "O.F. 17 TAXA per l'ocupació de terrenys d'ús públic amb mercaderies,materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00f3d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 19 D'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-19-docupacio-de-terrenys-dus-public-amb-taules-i-cadires-amb-finalitat-lucrativa.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-19-docupacio-de-terrenys-dus-public-amb-taules-i-cadires-amb-finalitat-lucrativa.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1081,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "95ea98cbb213ecf8387cd02427a7e6e4ce4044e1c9aad4a782315ee65ec30981",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00f3d2.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "19"
+     ]
+    },
+    "detall": "O.F. 19 D'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39402e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 20 TAXA Parades,barraques, casetes de venda, espectacles.",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-20-taxa-parades-barraques-casetes-de-venda-espectacles.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-20-taxa-parades-barraques-casetes-de-venda-espectacles.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1185,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1c3f8598a4aa23ccc1efc21758491c945d1006fc7936f4b9e87cb4d3e4d217bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39402e.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "20"
+     ]
+    },
+    "detall": "O.F. 20 TAXA Parades,barraques, casetes de venda, espectacles."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ff2e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 18 IMPOST SOBRE ACTIVITATS ECONÒMIQUES",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-18-impost-sobre-activitats-economiques.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-18-impost-sobre-activitats-economiques.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4807,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "09cf36864ecad94500a141a1ed285d4990a029595dbb45f5c726851057119b89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ff2e9.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "18"
+     ]
+    },
+    "detall": "O.F. 18 IMPOST SOBRE ACTIVITATS ECONÒMIQUES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--764b02",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 26 TAXA PER LLICÈNCIA D'OBERTURA D'ESTABLIMENTS",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-26-taxa-per-llicencia-dobertura-destabliments.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-26-taxa-per-llicencia-dobertura-destabliments.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1480,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "54abd261e8b52b273307bf24a965093bfe8543e679c6342d2f1a71f1dcced3ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--764b02.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "26"
+     ]
+    },
+    "detall": "O.F. 26 TAXA PER LLICÈNCIA D'OBERTURA D'ESTABLIMENTS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef01f6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 21 TAXA VENDA NO SEDENTÀRIA MERCATS DE MARXANTS",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-21-taxa-venda-no-sedentaria-mercats-de-marxants.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-21-taxa-venda-no-sedentaria-mercats-de-marxants.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2767,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "b6ead4a75c079a244526914dd40001128ffe45274e9b26ce7659060c9a70dc79",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef01f6.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "21"
+     ]
+    },
+    "detall": "O.F. 21 TAXA VENDA NO SEDENTÀRIA MERCATS DE MARXANTS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39596e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 33 TAXA de CLAVEGUERAM.",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-33-taxa-de-clavegueram.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-33-taxa-de-clavegueram.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1123,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0eabc253cb2a64eee3077afae3ac0b8d295438dc77b14e89d7f026f20409c5e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39596e.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "33"
+     ]
+    },
+    "detall": "O.F. 33 TAXA de CLAVEGUERAM."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dc814",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 34 TAXA PER RECOLLIDA D'ESCOMBRARIES (1)",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-34-taxa-per-recollida-descombraries-1.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-34-taxa-per-recollida-descombraries-1.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1796,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "16ae38ecbc0833d3e80f5d5b2898a31759b5017f3566030fc88da91e5e6f723a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dc814.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "34"
+     ]
+    },
+    "detall": "O.F. 34 TAXA PER RECOLLIDA D'ESCOMBRARIES (1)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8c5fe0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 49 IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-49-impost-sobre-construccions-instal-lacions-i-obres.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-49-impost-sobre-construccions-instal-lacions-i-obres.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 739,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "66b16cac118ee5f6fd98cc036bab2f0a9de6a797d405e5cbaeef33db7d08018a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8c5fe0.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "49"
+     ]
+    },
+    "detall": "O.F. 49 IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c8f74",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "O.F. 38 IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-38-impost-sobre-vehicles-de-traccio-mecanica.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/o-f-38-impost-sobre-vehicles-de-traccio-mecanica.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3960,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "bced0dbf46e493eafdc8a45e1b141f29eee04d6fe2aa05308fec1b782c51fa7f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c8f74.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "38"
+     ]
+    },
+    "detall": "O.F. 38 IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23c8d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "CALENDARI DE COBRANÇA EXERCICI 2026",
+   "url": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/calendari-de-cobranca-exercici-2025.pdf/@@download/file",
+   "data": "2026",
+   "pdf": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals/calendari-de-cobranca-exercici-2025.pdf/@@download/file",
+   "dins_de": "https://www.barbens.cat/ajuntament/2-ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 326,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e5723e21abc37cd3dd15d72619fe6cc1a28a35653fba001f1342ca54ced6c684",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23c8d0.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026,
+    "detall": "CALENDARI DE COBRANÇA EXERCICI 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c09e74",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25041",
+   "titol": "Pla d'igualtat",
+   "url": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1/barbens-pla-digualtat.pdf",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1/barbens-pla-digualtat.pdf",
+   "dins_de": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14677,
+   "pagines": 43,
+   "extraccio": "mixt",
+   "sha256": "27687f59a901845f63af228590d0633dd37e0486e671a82bb5c5448f0a91b9cf",
+   "format": "pdf",
+   "avisos": "2 de 43 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c09e74.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fde949",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25041",
+   "titol": "Ordenança de civisme",
+   "url": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1/edicte-ordenanca-de-civisme.pdf",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1/edicte-ordenanca-de-civisme.pdf",
+   "dins_de": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5741,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "8fd208d95b0e5d054c45c437a326c6fe09dc304f9399a38f135e7e37a6adfe9d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fde949.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ccb643",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25041",
+   "titol": "Protocol d'assetjament",
+   "url": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1/barbens-protocol-assetjament.pdf",
+   "data": null,
+   "pdf": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1/barbens-protocol-assetjament.pdf",
+   "dins_de": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7087,
+   "pagines": 33,
+   "extraccio": "text-natiu",
+   "sha256": "349235cc58a8efa0c04c49c9d46fda299fe034b8f38f38978973cb6ca0db89cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ccb643.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d95458",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25041",
+   "titol": "Protocol d'abordatge de les violències masclistes (2024)",
+   "url": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1/protocol_violencia-masclista.pdf",
+   "data": "2024",
+   "pdf": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1/protocol_violencia-masclista.pdf",
+   "dins_de": "https://www.barbens.cat/ajuntament/normatives-i-ordenances-municipals-1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6325,
+   "pagines": 18,
+   "extraccio": "mixt",
+   "sha256": "f9de96bcd8ff90ac7ae8c03df01149474b6bc4d10ee88ae2c300de2276471e6d",
+   "format": "pdf",
+   "avisos": "1 de 18 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d95458.md"
+  }
+ ],
+ "pendents": 325,
+ "en_curs": true
+}
