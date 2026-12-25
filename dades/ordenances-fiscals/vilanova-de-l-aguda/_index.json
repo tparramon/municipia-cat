@@ -14,21 +14,301 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vilanovadelaguda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0,
-  "publicacions": 0,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "pagines": 33,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-7ff2c0",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — OF núm. 14, taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals (BOPL 110)",
+   "data": "2024-06-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/110/202411004788.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/110/202411004788.pdf",
+   "fitxer": "documents/OF-2024-7ff2c0.md",
+   "pagines": 1,
+   "paraules": 407,
+   "sha256": "09285025e999f1b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17561430",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "OF núm. 14, taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 110
+    }
+   }
+  },
+  {
+   "id": "OF-2024-561ef6",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals (BOPL 228)",
+   "data": "2024-11-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/228/202422809671.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/228/202422809671.pdf",
+   "fitxer": "documents/OF-2024-561ef6.md",
+   "pagines": 12,
+   "paraules": 3372,
+   "sha256": "e2f36058471290ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18483548",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 228
+    }
+   }
+  },
+  {
+   "id": "OF-2024-076f31",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals (BOPL 228)",
+   "data": "2024-11-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/228/202422809672.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/228/202422809672.pdf",
+   "fitxer": "documents/OF-2024-076f31.md",
+   "pagines": 3,
+   "paraules": 809,
+   "sha256": "78aa52549860e7bd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18483548",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per la utilització temporal o esporàdica d'edificis, locals i instal·lacions municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 228
+    }
+   }
+  },
+  {
+   "id": "OF-2024-60c198",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 8, taxa de recollida d'escombraries (BOPL 236)",
+   "data": "2024-12-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/236/2024236010099.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/236/2024236010099.pdf",
+   "fitxer": "documents/OF-2024-60c198.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "1bc9563af4914fb3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18483548",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 236
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b9a50c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 8, taxa de recollida d'escombraries (BOPL 17)",
+   "data": "2025-01-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/17/202517010133.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/17/202517010133.pdf",
+   "fitxer": "documents/OF-2025-b9a50c.md",
+   "pagines": 4,
+   "paraules": 1388,
+   "sha256": "6e62d83bbc41a8c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18483548",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 17
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d957f5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 8, taxa de recollida d'escombraries (BOPL 207)",
+   "data": "2025-10-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/207/202520708588.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/207/202520708588.pdf",
+   "fitxer": "documents/OF-2025-d957f5.md",
+   "pagines": 1,
+   "paraules": 267,
+   "sha256": "7259c4e1e944c09c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18483548",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 207
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3dd1f9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 8, taxa de recollida d'escombraries (BOPL 238)",
+   "data": "2025-12-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/238/202523809656.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/238/202523809656.pdf",
+   "fitxer": "documents/OF-2025-3dd1f9.md",
+   "pagines": 11,
+   "paraules": 3770,
+   "sha256": "8d070eaeecd56232",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18483548",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 238
+    }
+   }
+  }
+ ]
 }
