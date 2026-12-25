@@ -1,0 +1,36 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--134b06"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "17141"
+titol: "RELACIO SUBVENCIONS CAPITOL IV 2020"
+url: "https://puigcerda.eadministracio.cat/preview-document/c1cffb6c-e57a-4153-bab5-35b4645db7e8"
+pdf: "https://puigcerda.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvxTIesAWmD-xyP8UpufgiPMLGAyZ4NrMd2r23AbI2DF9dwv3KmLOuD7Ds_Y8WuBRmxBcahb6P1Bdm4H3A-xDMyaLg-V9Eg4BeqxZqKY5vDGjR3dQLllnMFssU7ib7pG7DyNrX-KGTqRjFIlPmKZ0WM.pdf"
+pagines: 1
+paraules: 118
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT DE PUIGCERDÀ** 
+
+RELACIÓ SUBVENCIONS CAPÍTOL VI  EXERCICI 2020 
+
+|Pro.|Ec|o.<br>Descripció|Obligacions reconegudes|
+|---|---|---|---|
+||920|4800601 ASSIGNACIONS  A GRUPS POLITICS|653,33|
+||334|4800804 UNIVERSITAT D'ESTIU RAMON LLULL|2098,76|
+||334|4800803 SUBVENCIONS CULTURA|2900|
+||334|4800802 GRUP DE RECERCA DE CERDANYA|4050|
+||430|4801001 SUBVENCIONS PROMOCIO DEL COMERÇ|12000|
+||231|4800100 ATENCIO TRANSEUNTS I FAMILIES|13044,55|
+||326|4800404 SUBVENCIONS ENSENYAMENT ‐ AJUT LLIBRES|21070|
+||333|41004 TRANSFERENCIES AL MUSEU CERDA|34308,4|
+||432|41002 SUBVENCIO AL PATRONAT DE TURISME|35000|
+||337|4620000 TRANSFERENCIES CORRENTS A AJUNTAMENTS|90459,78|
+||342|4800702 TRANSFERENCIA CORRENT CLUB POLIESPORTIU PUIGCERDA|95000|
+||341|4800701 SUBVENCIONS A ENTITATS ESPORTIVES|108332,93|
+||430|4790000 ALTRES SUBVENCIONS A EMPRESES PRIVADES.|272000|
+

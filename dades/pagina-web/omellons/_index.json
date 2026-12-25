@@ -113,21 +113,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 32,
+  "total": 40,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 32,
-  "documents_text": 32,
+  "documents": 40,
+  "documents_text": 40,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 32566,
+  "paraules": 39759,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 192
+  "pagines_pdf": 237
  },
  "documents": [
   {
@@ -3052,8 +3052,472 @@
     },
     "detall": "ORDENANÇA FISCAL Nº2 IVTM"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b8130",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25153",
+   "titol": "CONTRIBUCIONS ESPECIALS",
+   "url": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no4-contribucions-especials/contribucions-especials.pdf/view",
+   "data": null,
+   "pdf": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no4-contribucions-especials/contribucions-especials.pdf/view",
+   "dins_de": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no4-contribucions-especials",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 983,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "acc35929f4e74d4a767b7d835ca934f9c1c9467075697d01e6fefb6846c4c427",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b8130.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "13"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "1"
+     ],
+     "CE": [
+      "4",
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "7",
+      "21"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
+    "detall": "CONTRIBUCIONS ESPECIALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16eb78",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25153",
+   "titol": "QUOTA TAXA DE CLAVEGUERAM",
+   "url": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no6-reguladora-de-la-taxa-de-clavegueram/quota-taxa-de-clavegueram.pdf/view",
+   "data": null,
+   "pdf": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no6-reguladora-de-la-taxa-de-clavegueram/quota-taxa-de-clavegueram.pdf/view",
+   "dins_de": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no6-reguladora-de-la-taxa-de-clavegueram",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 993,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "316ae616ea70ceb98506b6956679106f55049c6b3a875e094891ef54690ea132",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16eb78.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "13"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "1"
+     ],
+     "CE": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7",
+      "21"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
+    "detall": "QUOTA TAXA DE CLAVEGUERAM"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--004b61",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25153",
+   "titol": "ORDENANÇA REGULADORA DEL PREU PÚBLIC PEL TRÀNSIT DE BESTIAR",
+   "url": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no9-reguladora-del-preu-public-per-regulacio-del-transit-de-bestiar/ordenanca-reguladora-del-preu-public-pel-transit-de-bestiar.pdf/view",
+   "data": null,
+   "pdf": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no9-reguladora-del-preu-public-per-regulacio-del-transit-de-bestiar/ordenanca-reguladora-del-preu-public-pel-transit-de-bestiar.pdf/view",
+   "dins_de": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no9-reguladora-del-preu-public-per-regulacio-del-transit-de-bestiar",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1017,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0535af20ff1b8c939c3bac29249874cb889c2cc84b0ccf10c42f65dbf1de6660",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--004b61.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "13"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "1"
+     ],
+     "CE": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7",
+      "21"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
+    "detall": "ORDENANÇA REGULADORA DEL PREU PÚBLIC PEL TRÀNSIT DE BESTIAR"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7f262",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25153",
+   "titol": "QUOTA TAXA RECOLLIDA D'ESCOMBRARIES",
+   "url": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no7-reguladora-de-la-taxa-de-recollida-descombraries/quota-taxa-recollida-descombraries.pdf/view",
+   "data": null,
+   "pdf": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no7-reguladora-de-la-taxa-de-recollida-descombraries/quota-taxa-recollida-descombraries.pdf/view",
+   "dins_de": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no7-reguladora-de-la-taxa-de-recollida-descombraries",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 999,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f8e9f72bb03116823d6bd03ff26dd8eb838d425f20479d12e82a008fefdb54ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7f262.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "13"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "1"
+     ],
+     "CE": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7",
+      "21"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "18"
+     ]
+    },
+    "detall": "QUOTA TAXA RECOLLIDA D'ESCOMBRARIES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d999ac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25153",
+   "titol": "ORD. 16 - TAXES DOCUMENTS ADMINISTRATIUS",
+   "url": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no16-reguladora-de-la-taxa-per-expedicio-de-documents-administratius/ord-16-taxes-documents-administratius.pdf/view",
+   "data": null,
+   "pdf": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no16-reguladora-de-la-taxa-per-expedicio-de-documents-administratius/ord-16-taxes-documents-administratius.pdf/view",
+   "dins_de": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no16-reguladora-de-la-taxa-per-expedicio-de-documents-administratius",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1013,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a9289f2a0177757ad7c1d258bc5a8004dcef1fb18a3323ac0b01c3c3e1c2b57e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d999ac.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3d417a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25153",
+   "titol": "MODIFICACIÓ ARTICLE 5È DE LA ORD. 16 - PREU INFORMES TÈCNICS",
+   "url": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no16-reguladora-de-la-taxa-per-expedicio-de-documents-administratius/modificacio-article-5e-de-la-ord-16-preu-informes-tecnics.pdf/view",
+   "data": null,
+   "pdf": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no16-reguladora-de-la-taxa-per-expedicio-de-documents-administratius/modificacio-article-5e-de-la-ord-16-preu-informes-tecnics.pdf/view",
+   "dins_de": "https://www.omellons.cat/ajuntament/reglaments-i-normatives/ordenanca-fiscal-no16-reguladora-de-la-taxa-per-expedicio-de-documents-administratius",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1028,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0380274c3aed6d8ebc1b89f6ffa5970fbb16fe9b02555180db3a7cc79c4d3a35",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3d417a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aae775",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25153",
+   "titol": "View",
+   "url": "https://www.omellons.cat/actualitat/altres-publicacions/pla-gestio-colonies.pdf/view",
+   "data": "2024-08-02",
+   "pdf": "https://www.omellons.cat/actualitat/altres-publicacions/pla-gestio-colonies.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 567,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "287ce0a6d63a5e66006f8bcc221e6d5dd6ffbce3b48d7f37eb40404ac3e84d24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aae775.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--120162",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25153",
+   "titol": "View",
+   "url": "https://www.omellons.cat/actualitat/noticies/anunci-ple-de-clausules-del-procediment-per-larrendament-del-vedat-de-caca-dels-omellons/anunci-plec.pdf/view",
+   "data": "2022-04-07",
+   "pdf": "https://www.omellons.cat/actualitat/noticies/anunci-ple-de-clausules-del-procediment-per-larrendament-del-vedat-de-caca-dels-omellons/anunci-plec.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 593,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "ca7dc48ebd689f84fa31d2172b59f5265d62c44963c2f40052f8ebaf03300739",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--120162.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "View"
+   }
   }
  ],
- "pendents": 8,
- "en_curs": true
+ "pendents": 0
 }

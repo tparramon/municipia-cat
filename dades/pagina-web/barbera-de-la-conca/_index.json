@@ -1,0 +1,83 @@
+{
+ "municipi": {
+  "ine": "43021",
+  "nom": "Barberà de la Conca",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.barberadelaconca.cat",
+  "slug_portal": "barberadelaconca"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.barberadelaconca.cat/poum-barbera-de-la-conca"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 5012,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 18
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ab7410",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43021",
+   "titol": "Document 1 - Programa",
+   "url": "https://www.barberadelaconca.cat/sites/barberaconca/files/recursos/POUM/programa.pdf",
+   "data": null,
+   "pdf": "https://www.barberadelaconca.cat/sites/barberaconca/files/recursos/POUM/programa.pdf",
+   "dins_de": "https://www.barberadelaconca.cat/poum-barbera-de-la-conca",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2198,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "549e73fd860dbdcc98b803e32bee6204e6d6ee91e26bd0320bddfb2875ae4ca6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ab7410.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2cbcf1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43021",
+   "titol": "Document 2 - Acord de l'aprovació del Programa",
+   "url": "https://www.barberadelaconca.cat/sites/barberaconca/files/recursos/POUM/acord.pdf",
+   "data": null,
+   "pdf": "https://www.barberadelaconca.cat/sites/barberaconca/files/recursos/POUM/acord.pdf",
+   "dins_de": "https://www.barberadelaconca.cat/poum-barbera-de-la-conca",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2814,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "05be24a993cd06de6d590a5d58988fdd16257df6b1c0558ee095e476fec0f083",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2cbcf1.md"
+  }
+ ],
+ "pendents": 0
+}
