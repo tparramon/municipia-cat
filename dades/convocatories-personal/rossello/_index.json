@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 51,
-  "amb_text": 48,
+  "total": 52,
+  "amb_text": 49,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 305,
+  "pagines": 314,
   "ocr": 4,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-c97855",
@@ -996,6 +996,25 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/9444658"
+  },
+  {
+   "id": "CP-2017-e7e1bd",
+   "titol": "1 plaça d'Encarregat de la brigada d'obres i serveis",
+   "data": "2017-08-11",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_156_5974",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_156_5974",
+   "fitxer": "documents/CP-2017-e7e1bd.md",
+   "pagines": 9,
+   "paraules": 3585,
+   "sha256": "660cf8d29148d7b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7217961"
   }
  ]
 }
