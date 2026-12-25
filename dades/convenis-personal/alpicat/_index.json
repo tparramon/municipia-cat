@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25023",
+  "nom": "Alpicat",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.alpicat.cat",
+  "slug_portal": "alpicat"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/alpicat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-25",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2019-bc480c",
+   "titol": "Ajuntament d'Alpicat, funcionaris públics i personal laboral",
+   "data": "2019-06-12",
+   "url": "https://cido.diba.cat/convenis_collectius/8949866",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2001-bdff03",
+   "titol": "Ajuntament d'Alpicat, personal laboral",
+   "data": "2001-02-26",
+   "url": "https://cido.diba.cat/convenis_collectius/67",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/67 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/02/20010226/DOGC_20010226_030_032.pdf&8cc8ff210114a3eb401fbcb40c711c2df43f63f4450acb6e72c2ad27f302af0e: dibaaps.diba.cat: 13 fallades seguides; no es torna a provar en a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

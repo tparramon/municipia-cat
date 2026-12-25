@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 90,
+  "total": 91,
   "amb_text": 60,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 30,
+  "pendent_ocr": 31,
   "errors": 0,
-  "pagines": 1320,
+  "pagines": 1331,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-d78858",
@@ -1732,6 +1732,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2014-231a97",
+   "titol": "Acta del Ple ordinària del 12 de març de 2014",
+   "data": "2014-03-12",
+   "url": "https://media.seu-e.cat/acteca/2513120002/2014/a24003ab-7236-47c4-98be-ba4c9f017646/1-14%20ACTA%20SESSI%d3%20PLE%20DEL%2012-03-2014.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2513120002/2014/a24003ab-7236-47c4-98be-ba4c9f017646/1-14%20ACTA%20SESSI%d3%20PLE%20DEL%2012-03-2014.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 0,
+   "sha256": "d5a325ef0223211f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,
