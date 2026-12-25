@@ -484,21 +484,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 119,
+  "total": 178,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 119,
-  "documents_text": 111,
+  "documents": 178,
+  "documents_text": 170,
   "sense_text": 1,
   "errors": 0,
-  "paraules": 924040,
+  "paraules": 2604242,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3102
+  "pagines_pdf": 6782
  },
  "documents": [
   {
@@ -521,25 +521,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--533ef1.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--aed7cd",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "43907",
-   "titol": "Per poder accedir a tota la informació de contractes de l’ajuntament de la Canonja, feu clic aquí",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/f7e4c0d2-2411-4755-ad58-ac7ae41538d9",
-   "data": null,
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2e5fe5",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 48,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "eff26e3da37344e45cd1ec707e897b6722f17388cc3210adbfd985b19aec0eaf",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2e5fe5)."
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2e5fe5",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -557,6 +538,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2e5fe5.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--aed7cd",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43907",
+   "titol": "Per poder accedir a tota la informació de contractes de l’ajuntament de la Canonja, feu clic aquí",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/f7e4c0d2-2411-4755-ad58-ac7ae41538d9",
+   "data": null,
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2e5fe5",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 48,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eff26e3da37344e45cd1ec707e897b6722f17388cc3210adbfd985b19aec0eaf",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2e5fe5)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--72b516",
@@ -617,25 +617,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cb3e5b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b09224",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "Anunci",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/66565eea-8945-45ba-8a74-1dc78cd0c9c7",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e864aacd-e965-4234-909a-1e228137914b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 185,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f28a85cf95d65a77d86dc4d19eb70ab611c7ba553a99b432220f27ce219b8592",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b09224.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--abfe84",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -653,25 +634,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--abfe84.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--00dcd4",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "Anunci",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/9c70ac4b-f876-4099-9d13-af3b6b92dc00",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e864aacd-e965-4234-909a-1e228137914b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 97,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "03ff8cb5e5167ea4c7974b8238683705f85655bfea0047be7b606040027d2ea9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--00dcd4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc6e9c",
@@ -693,6 +655,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc6e9c.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--00dcd4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "Anunci",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/9c70ac4b-f876-4099-9d13-af3b6b92dc00",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e864aacd-e965-4234-909a-1e228137914b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 97,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "03ff8cb5e5167ea4c7974b8238683705f85655bfea0047be7b606040027d2ea9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--00dcd4.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c5dfa8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -710,25 +691,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c5dfa8.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7d668",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "Delegacions en la JGL",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/f9eb9354-ef3f-4978-9c76-600f6f5e2f53",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/de3203d4-9e49-40a3-a73c-ef2f8a57ead9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1242,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "0747854fd7359c4c1a64e5dd64ffd9051428d1e921eb9ac36d56e2620412d803",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7d668.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b00db0",
@@ -750,6 +712,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b00db0.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7d668",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "Delegacions en la JGL",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/f9eb9354-ef3f-4978-9c76-600f6f5e2f53",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/de3203d4-9e49-40a3-a73c-ef2f8a57ead9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1242,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0747854fd7359c4c1a64e5dd64ffd9051428d1e921eb9ac36d56e2620412d803",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7d668.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0be1c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -767,25 +748,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0be1c.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b49ca8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "Periodicitat comissió informativa",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/30535013-e899-4a30-9317-89b43d47a758",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/de3203d4-9e49-40a3-a73c-ef2f8a57ead9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 567,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ddaca9615d5be0bb860f1d5627cd482bb97c1b421ebda4e2eb9390c79336a717",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b49ca8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--97c58e",
@@ -807,23 +769,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--97c58e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8f456f",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b49ca8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43907",
-   "titol": "Periodicitat ple",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/829a80ca-084b-432c-9e0c-1b129c35d17a",
+   "titol": "Periodicitat comissió informativa",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/30535013-e899-4a30-9317-89b43d47a758",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/de3203d4-9e49-40a3-a73c-ef2f8a57ead9/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 292,
+   "paraules": 567,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "8ca232e9c1bbdd2cfbc334bcd6b6d6c7430da77e7fb706ed4cd8e702ab373f34",
+   "sha256": "ddaca9615d5be0bb860f1d5627cd482bb97c1b421ebda4e2eb9390c79336a717",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8f456f.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b49ca8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1cbd17",
@@ -845,6 +807,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1cbd17.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8f456f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "Periodicitat ple",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/829a80ca-084b-432c-9e0c-1b129c35d17a",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/de3203d4-9e49-40a3-a73c-ef2f8a57ead9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 292,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8ca232e9c1bbdd2cfbc334bcd6b6d6c7430da77e7fb706ed4cd8e702ab373f34",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8f456f.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2f9288",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -862,25 +843,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2f9288.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b4a091",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "Delegacions en regidors III",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/2729c5c1-a367-415d-86be-ca4599aa2a60",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/de3203d4-9e49-40a3-a73c-ef2f8a57ead9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 628,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "b05c44dd683ee320293d4bdf6d52a323069de8382b0e6fee54e9efba7e352220",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b4a091.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b85581",
@@ -902,6 +864,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b85581.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b4a091",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "Delegacions en regidors III",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/2729c5c1-a367-415d-86be-ca4599aa2a60",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/de3203d4-9e49-40a3-a73c-ef2f8a57ead9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 628,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b05c44dd683ee320293d4bdf6d52a323069de8382b0e6fee54e9efba7e352220",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b4a091.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--234a15",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -919,6 +900,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--234a15.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ed0dae",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "Règim de dedicació inicial",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/cc50730f-0b4a-402c-b9b1-d14b08008f23",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/61d631da-572e-4391-82ab-374c93e6e83b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 320,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "16734e832fd9a0031bb2b040ed6396302a2eb9650013027ff22a6eb354f79438",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ed0dae.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1a6a9a",
@@ -978,25 +978,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c9c8cc.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ed0dae",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "Règim de dedicació inicial",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/cc50730f-0b4a-402c-b9b1-d14b08008f23",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/61d631da-572e-4391-82ab-374c93e6e83b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 320,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "16734e832fd9a0031bb2b040ed6396302a2eb9650013027ff22a6eb354f79438",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ed0dae.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ac7073",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1014,25 +995,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ac7073.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--008351",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "Règim de dedicació Sra. Molina",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/a169b086-3b76-4fbc-a2f5-33088c2248d3",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/61d631da-572e-4391-82ab-374c93e6e83b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 275,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d173d743c810afe1f10cc2108894a379ef2e1a6ccc315f703a3b4a9f0172dfa1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--008351.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f6aac",
@@ -1054,23 +1016,42 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f6aac.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05c1c4",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b09224",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43907",
    "titol": "Anunci",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/1556afc0-8c96-43f8-a032-612dcf3501bd",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/66565eea-8945-45ba-8a74-1dc78cd0c9c7",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e864aacd-e965-4234-909a-1e228137914b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 185,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f28a85cf95d65a77d86dc4d19eb70ab611c7ba553a99b432220f27ce219b8592",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b09224.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--008351",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "Règim de dedicació Sra. Molina",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/a169b086-3b76-4fbc-a2f5-33088c2248d3",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/61d631da-572e-4391-82ab-374c93e6e83b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 99,
+   "paraules": 275,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "a2d7378af4e0b2e676b38c42020abcef705ae8eee1a0852c21f4586b8cebcbb8",
+   "sha256": "d173d743c810afe1f10cc2108894a379ef2e1a6ccc315f703a3b4a9f0172dfa1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05c1c4.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--008351.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a8dbea",
@@ -1111,6 +1092,44 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--950a3d.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05c1c4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "Anunci",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/1556afc0-8c96-43f8-a032-612dcf3501bd",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/61d631da-572e-4391-82ab-374c93e6e83b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 99,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a2d7378af4e0b2e676b38c42020abcef705ae8eee1a0852c21f4586b8cebcbb8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05c1c4.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0be16e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "TÈCNICS DE L&#039;ENS",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/a845fb7f-2350-42e9-b00e-42a5645409de",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/9ef4ea51-3882-4830-9d42-61a0de9b1429/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 112,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "40701235329cba095c4fe0a6d7953d3a319fa774e601f16669dd49f800f2db49",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0be16e.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a9a912",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1149,42 +1168,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3684b1.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0be16e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "TÈCNICS DE L&#039;ENS",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/a845fb7f-2350-42e9-b00e-42a5645409de",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/9ef4ea51-3882-4830-9d42-61a0de9b1429/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 112,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "40701235329cba095c4fe0a6d7953d3a319fa774e601f16669dd49f800f2db49",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0be16e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d88232",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7978a4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "Bases de la borsa de treball del pla d&#039;ocupació 2024",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/160290ee-7720-4427-bd4e-ca782be51398",
+   "titol": "Bases de la borsa de treball d&#039;auxiliars administratius 2015",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/b5393efd-b159-4557-a1eb-233017610568",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 5459,
-   "pagines": 12,
+   "paraules": 4642,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "5ab1a17e2e7f0f35678927b5d6086210c3145ad40a13a2a512aeb04c9465be83",
+   "sha256": "ec154848b6dd3eac2cfee1228fb30cddfdeb1967f08ea17d666ee8ad332604c1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d88232.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7978a4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b6b7f7",
@@ -1206,23 +1206,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b6b7f7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7978a4",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d88232",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "Bases de la borsa de treball d&#039;auxiliars administratius 2015",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/b5393efd-b159-4557-a1eb-233017610568",
+   "titol": "Bases de la borsa de treball del pla d&#039;ocupació 2024",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/160290ee-7720-4427-bd4e-ca782be51398",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4642,
-   "pagines": 6,
+   "paraules": 5459,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "ec154848b6dd3eac2cfee1228fb30cddfdeb1967f08ea17d666ee8ad332604c1",
+   "sha256": "5ab1a17e2e7f0f35678927b5d6086210c3145ad40a13a2a512aeb04c9465be83",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7978a4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d88232.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ce1b67",
@@ -1242,25 +1242,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ce1b67.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--aa11b2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43907",
-   "titol": "Bases per a la plaça d&#039;enginyer tècnic industrial 2017",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/ddadd748-a850-4d39-a726-4c9df91a7d8a",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5035,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "b06377ec59399e2a54123f3745176ac5f73b7bf464a57f8164c9df98be43e4ae",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--aa11b2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--367947",
@@ -1301,23 +1282,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2eeb71.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--372f75",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--aa11b2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "Bases de la borsa de treball d&#039;auxiliars administratius 2018",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/e618a2d2-53bb-4633-a239-198ea66915c8",
+   "titol": "Bases per a la plaça d&#039;enginyer tècnic industrial 2017",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/ddadd748-a850-4d39-a726-4c9df91a7d8a",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4495,
-   "pagines": 6,
+   "paraules": 5035,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "030f51a55e57a8b70ba84308d11f761045279c646ece8e5173d5c54de795e7d1",
+   "sha256": "b06377ec59399e2a54123f3745176ac5f73b7bf464a57f8164c9df98be43e4ae",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--372f75.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--aa11b2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--139b98",
@@ -1358,6 +1339,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--520f7a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--372f75",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Bases de la borsa de treball d&#039;auxiliars administratius 2018",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/e618a2d2-53bb-4633-a239-198ea66915c8",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4495,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "030f51a55e57a8b70ba84308d11f761045279c646ece8e5173d5c54de795e7d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--372f75.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--1ffc8d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1375,25 +1375,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--1ffc8d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--627d8b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43907",
-   "titol": "Bases de la borsa de treball d&#039;oficial de primera de la brigada municipal 2018",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/9eff5846-81cb-40c4-8650-c067221d761e",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4295,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "4b2362e060d4f5ed828f0486611a231246b9af3bf7d12c9de65e9d696ef34931",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--627d8b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e2aa43",
@@ -1415,23 +1396,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e2aa43.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a50015",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--627d8b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "Anunci relació definitiva admesos i exclosos borsa auxiliars",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/0efeb6f9-5f79-4e28-98f2-e0b75b1184ec",
+   "titol": "Bases de la borsa de treball d&#039;oficial de primera de la brigada municipal 2018",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/9eff5846-81cb-40c4-8650-c067221d761e",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 726,
-   "pagines": 4,
+   "paraules": 4295,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "26af887c25e874fe66e8ee7b8e8ea3002e30c77a64e3f8b6cc38e3ebd00647b8",
+   "sha256": "4b2362e060d4f5ed828f0486611a231246b9af3bf7d12c9de65e9d696ef34931",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a50015.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--627d8b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d221a0",
@@ -1472,6 +1453,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--22cdf7.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a50015",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Anunci relació definitiva admesos i exclosos borsa auxiliars",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/0efeb6f9-5f79-4e28-98f2-e0b75b1184ec",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 726,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "26af887c25e874fe66e8ee7b8e8ea3002e30c77a64e3f8b6cc38e3ebd00647b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a50015.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2ce82a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1510,23 +1510,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--eaeb8d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--64f86a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c8705e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "09.- Anunci bases i convocatòria BOPT",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/a178ecd3-f048-4f9f-a4c1-3c9b71949776",
+   "titol": "Anunci nomenament Javi Ruiz",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/1e2b66c9-8432-446c-beff-fe7887c3504c",
    "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/60a886c1-d343-4af5-a838-504f0fd256ac/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 12249,
-   "pagines": 25,
+   "paraules": 224,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "9edc070b54600865b1a32de7478f1036ca32f12cfc8d373fd3ee5e12dabd0577",
+   "sha256": "56015fcdebff74c721e12f73c2910ee93d58810693f5f7cafce187142f0fb450",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--64f86a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c8705e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0864f7",
@@ -1548,25 +1548,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0864f7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c8705e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43907",
-   "titol": "Anunci nomenament Javi Ruiz",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/1e2b66c9-8432-446c-beff-fe7887c3504c",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/60a886c1-d343-4af5-a838-504f0fd256ac/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 224,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "56015fcdebff74c721e12f73c2910ee93d58810693f5f7cafce187142f0fb450",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c8705e.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b69f73",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1586,45 +1567,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b69f73.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e1e93d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43907",
-   "titol": "Anunci nomenament Noemí Pàmies",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/2a6bee10-1c28-4556-8fa3-ec15545f9e33",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/60a886c1-d343-4af5-a838-504f0fd256ac/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 223,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "95e40053aae82edb9081c08c289a6dc6c7b84528b317b90ce8e79731f4b63d02",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e1e93d.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--08ccce",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43907",
-   "titol": "COMUNICACIÓ",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/c636f569-1e7f-427e-99a7-57eb16faa110",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/bf2e9ed1-e947-4a2b-a3f1-1ff1226373e2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 15,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "0a674869a9345e3868289a1a8413af51fe90805a03fcaf4f90a7de36b940af8b",
-   "format": "pdf",
-   "avisos": "El document no te text llegible ni per OCR.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--417e11",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1642,6 +1584,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--417e11.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--64f86a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "09.- Anunci bases i convocatòria BOPT",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/a178ecd3-f048-4f9f-a4c1-3c9b71949776",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c790f045-4d79-498e-8970-019d2c92bf03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12249,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "9edc070b54600865b1a32de7478f1036ca32f12cfc8d373fd3ee5e12dabd0577",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--64f86a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e1e93d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Anunci nomenament Noemí Pàmies",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/2a6bee10-1c28-4556-8fa3-ec15545f9e33",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/60a886c1-d343-4af5-a838-504f0fd256ac/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 223,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "95e40053aae82edb9081c08c289a6dc6c7b84528b317b90ce8e79731f4b63d02",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e1e93d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d13306",
@@ -1682,25 +1662,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8486c9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bb032c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43907",
-   "titol": "Anunci nomenament Teresa Vallverdú",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/5eabba5e-7dfb-4c0c-8874-572af08c2d0b",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/60a886c1-d343-4af5-a838-504f0fd256ac/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 224,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "74657d7f9adacd6a25abec7204866ab6d96f6be1c5cc9c6f8a435891f7c334fe",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bb032c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--af6071",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1720,23 +1681,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--af6071.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--cf9347",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bb032c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "Anunci resultats auxiliars",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/6cc3c271-ed53-4ec9-8702-dc540b5ff74d",
+   "titol": "Anunci nomenament Teresa Vallverdú",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/5eabba5e-7dfb-4c0c-8874-572af08c2d0b",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/60a886c1-d343-4af5-a838-504f0fd256ac/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 244,
+   "paraules": 224,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "529de2d69c40aea0e02f7d246ddbe07e3a7f0f44a44e506e5517be2c7c4a2353",
+   "sha256": "74657d7f9adacd6a25abec7204866ab6d96f6be1c5cc9c6f8a435891f7c334fe",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--cf9347.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bb032c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--22fb50",
@@ -1815,6 +1776,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--df81d9.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--154307",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43907",
+   "titol": "Acord de condicions de treball dels empleats públics de l&#039;ajuntament de la Canonja",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/c261f283-c35b-4d90-9fc9-b3a9d094eb7e",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e794401f-b20d-4dc0-8d83-b2a1570adcc2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 18370,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "dcbc7744d31fdf8ad5e26619b91345865c8472a2774ef90e52a5066df10fe2bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--154307.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--52d6ea",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1853,6 +1833,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--bdfe91.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--cf9347",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Anunci resultats auxiliars",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/6cc3c271-ed53-4ec9-8702-dc540b5ff74d",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/60a886c1-d343-4af5-a838-504f0fd256ac/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 244,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "529de2d69c40aea0e02f7d246ddbe07e3a7f0f44a44e506e5517be2c7c4a2353",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--cf9347.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--ed141e",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1870,63 +1869,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ed141e.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--07c089",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43907",
-   "titol": "Pressupost municipal 2016",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/c764d49a-414d-4dac-a680-9ad94cffa61a",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/ce745841-16f6-4174-94bb-f147de706f19/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 7295,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "f7e2c2653a30c98394d4bf4eb209b9d9d54a6894c3f6a1dd57c1a5e91a7fe643",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--07c089.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--154307",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "43907",
-   "titol": "Acord de condicions de treball dels empleats públics de l&#039;ajuntament de la Canonja",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/c261f283-c35b-4d90-9fc9-b3a9d094eb7e",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e794401f-b20d-4dc0-8d83-b2a1570adcc2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 18370,
-   "pagines": 43,
-   "extraccio": "text-natiu",
-   "sha256": "dcbc7744d31fdf8ad5e26619b91345865c8472a2774ef90e52a5066df10fe2bf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--154307.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--230d4a",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43907",
-   "titol": "Pressupost municipal 2018",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/cd4d758a-e58c-431b-81ef-1543d2452323",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/ce745841-16f6-4174-94bb-f147de706f19/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 7008,
-   "pagines": 48,
-   "extraccio": "text-natiu",
-   "sha256": "70d215fe787a5fbc820d50afcc00f8e9c61e9fe1d9b484967170f9e310ea669a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--230d4a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--001718",
@@ -1947,6 +1889,25 @@
    "avisos": "1 de 45 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--001718.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--07c089",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Pressupost municipal 2016",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/c764d49a-414d-4dac-a680-9ad94cffa61a",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/ce745841-16f6-4174-94bb-f147de706f19/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7295,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "f7e2c2653a30c98394d4bf4eb209b9d9d54a6894c3f6a1dd57c1a5e91a7fe643",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--07c089.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--aaa066",
@@ -2006,25 +1967,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0921cf.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--ae2d26",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43907",
-   "titol": "Pressupost municipal 2023",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/3a00eba5-00e5-4c45-9eda-29eabdd46478",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/ce745841-16f6-4174-94bb-f147de706f19/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 9343,
-   "pagines": 54,
-   "extraccio": "text-natiu",
-   "sha256": "65d335e32010f51f2bd34e4d70adc6c42716c67b8d289fe279481743ca58b7cf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ae2d26.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--4798cd",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2043,6 +1985,25 @@
    "avisos": "51 de 55 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4798cd.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--ae2d26",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Pressupost municipal 2023",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/3a00eba5-00e5-4c45-9eda-29eabdd46478",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/ce745841-16f6-4174-94bb-f147de706f19/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9343,
+   "pagines": 54,
+   "extraccio": "text-natiu",
+   "sha256": "65d335e32010f51f2bd34e4d70adc6c42716c67b8d289fe279481743ca58b7cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ae2d26.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--0fe9ba",
@@ -2105,6 +2066,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7344e3.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--230d4a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Pressupost municipal 2018",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/cd4d758a-e58c-431b-81ef-1543d2452323",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/ce745841-16f6-4174-94bb-f147de706f19/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7008,
+   "pagines": 48,
+   "extraccio": "text-natiu",
+   "sha256": "70d215fe787a5fbc820d50afcc00f8e9c61e9fe1d9b484967170f9e310ea669a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--230d4a.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--9a4e6d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2124,6 +2104,26 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9a4e6d.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--041adf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Pressupost municipal 2027",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/016033aa-e4ff-4e9f-adf8-48dac5da400b",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/ce745841-16f6-4174-94bb-f147de706f19/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9756,
+   "pagines": 63,
+   "extraccio": "mixt",
+   "sha256": "f72c61f48804ed5f4dc2fc1485da5e7191665e497f76758687a6e98846541dbe",
+   "format": "pdf",
+   "avisos": "58 de 63 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--041adf.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--ff4aa8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2141,25 +2141,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ff4aa8.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--6d19dc",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43907",
-   "titol": "Endeutament 2014",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/7a5c8c26-ee22-4c4f-97ca-630caeb781b7",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/8e0a4e41-b665-4c49-8c1e-6fd06e565b21/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 53,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "fd925b89cfc731f09f61534a599c1f5adca627791c39546dc72da63a43abd05b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6d19dc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--213e19",
@@ -2257,26 +2238,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a9a210.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--041adf",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43907",
-   "titol": "Pressupost municipal 2027",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/016033aa-e4ff-4e9f-adf8-48dac5da400b",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/ce745841-16f6-4174-94bb-f147de706f19/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 9756,
-   "pagines": 63,
-   "extraccio": "mixt",
-   "sha256": "f72c61f48804ed5f4dc2fc1485da5e7191665e497f76758687a6e98846541dbe",
-   "format": "pdf",
-   "avisos": "58 de 63 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--041adf.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--554cbc",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2296,25 +2257,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--554cbc.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--b986bf",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43907",
-   "titol": "Inventari de béns a data 31-12-2017",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/558a68c2-5dee-4171-9f8a-70533b9f694e",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/cb806111-bfb2-4e5e-9f0d-48b1cef666d4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 79,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "bcad9e36bb7970d5b41fde7637710ddc1c60f69c36f4e1c4e4b80018dcb2b041",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b986bf.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--8ddda4",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2332,6 +2274,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8ddda4.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--b986bf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Inventari de béns a data 31-12-2017",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/558a68c2-5dee-4171-9f8a-70533b9f694e",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/cb806111-bfb2-4e5e-9f0d-48b1cef666d4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 79,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bcad9e36bb7970d5b41fde7637710ddc1c60f69c36f4e1c4e4b80018dcb2b041",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b986bf.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--097da5",
@@ -2391,6 +2352,45 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fafd1c.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--6d19dc",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Endeutament 2014",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/7a5c8c26-ee22-4c4f-97ca-630caeb781b7",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/8e0a4e41-b665-4c49-8c1e-6fd06e565b21/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 53,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fd925b89cfc731f09f61534a599c1f5adca627791c39546dc72da63a43abd05b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6d19dc.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1ff2ef",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Inventari de béns a data 31-12-2021",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/ef351e53-67fa-4f0c-a0b4-92490158c138",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/cb806111-bfb2-4e5e-9f0d-48b1cef666d4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 28155,
+   "pagines": 230,
+   "extraccio": "mixt",
+   "sha256": "03409fd9f1a8341752b8dc3cd627001b8003a170e2d00d1e058eb59acd5ed03f",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 150 pagines i 80 mes queden fora (topall de 150 pagines amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1ff2ef.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--943184",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2427,26 +2427,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dc9cf2.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--1ff2ef",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43907",
-   "titol": "Inventari de béns a data 31-12-2021",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/ef351e53-67fa-4f0c-a0b4-92490158c138",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/cb806111-bfb2-4e5e-9f0d-48b1cef666d4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 28155,
-   "pagines": 230,
-   "extraccio": "mixt",
-   "sha256": "03409fd9f1a8341752b8dc3cd627001b8003a170e2d00d1e058eb59acd5ed03f",
-   "format": "pdf",
-   "avisos": "S'ha fet OCR de 150 pagines i 80 mes queden fora (topall de 150 pagines amb OCR per document).",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1ff2ef.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--74c622",
@@ -2527,24 +2507,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b0a1a5.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--a251ae",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--07ff9a",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "Inventari de béns a data 31-12-2024",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/c237aaca-a12f-498a-ae24-772c352454de",
+   "titol": "Ordenança de convivència ciutadana",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/ef56a947-347e-4b1e-9bc9-fb99364e9884",
    "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/cb806111-bfb2-4e5e-9f0d-48b1cef666d4/",
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e0ae78b3-5077-4573-bf77-ee1b958616f0/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 40592,
-   "pagines": 165,
+   "paraules": 76760,
+   "pagines": 198,
    "extraccio": "mixt",
-   "sha256": "897b84793ef321d6f402867d231db5fd78d9c52b158b3fe9c8bd941db209967e",
+   "sha256": "8239a877daa34fb9df4c5e7f8066269b30f3ba7cedde9e2c756461e623e08fca",
    "format": "pdf",
-   "avisos": "S'ha fet OCR de 130 pagines i 35 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "avisos": "1 de 198 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a251ae.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--07ff9a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--eaaa49",
@@ -2624,26 +2604,6 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--df729e)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--07ff9a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43907",
-   "titol": "Ordenança de convivència ciutadana",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/ef56a947-347e-4b1e-9bc9-fb99364e9884",
-   "data": null,
-   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e0ae78b3-5077-4573-bf77-ee1b958616f0/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 76760,
-   "pagines": 198,
-   "extraccio": "mixt",
-   "sha256": "8239a877daa34fb9df4c5e7f8066269b30f3ba7cedde9e2c756461e623e08fca",
-   "format": "pdf",
-   "avisos": "1 de 198 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--07ff9a.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c78f79",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2661,6 +2621,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c78f79.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2c5675",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Reglament orgànic municipal",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/11231468-fac8-4d42-9afc-35346e1371f7",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/e0ae78b3-5077-4573-bf77-ee1b958616f0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 14236,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "af215299bedb6c3157cb0b20ef326c3a1eff7f7deab80ad1c356f5d9d08c9328",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2c5675.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e38e53",
@@ -2682,23 +2661,24 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4e1f59)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2c5675",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--84898f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "Reglament orgànic municipal",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/11231468-fac8-4d42-9afc-35346e1371f7",
+   "titol": "Reglament del servei municipal d&#039;aigua",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/ecb9d971-2baa-4997-a3f0-0ba3c7fc0205",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/e0ae78b3-5077-4573-bf77-ee1b958616f0/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 14236,
-   "pagines": 28,
-   "extraccio": "text-natiu",
-   "sha256": "af215299bedb6c3157cb0b20ef326c3a1eff7f7deab80ad1c356f5d9d08c9328",
+   "paraules": 8062,
+   "pagines": 32,
+   "extraccio": "mixt",
+   "sha256": "3c9fa7f460a2031809be974495454a7d28b28700a84571c48e75eb9e1a7456e6",
    "format": "pdf",
+   "avisos": "31 de 32 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2c5675.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--84898f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--46d9b6",
@@ -2760,28 +2740,1966 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dd5172.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--84898f",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--08ccce",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43907",
+   "titol": "COMUNICACIÓ",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/c636f569-1e7f-427e-99a7-57eb16faa110",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/bf2e9ed1-e947-4a2b-a3f1-1ff1226373e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 15,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0a674869a9345e3868289a1a8413af51fe90805a03fcaf4f90a7de36b940af8b",
+   "format": "pdf",
+   "avisos": "El document no te text llegible ni per OCR.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--a251ae",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Inventari de béns a data 31-12-2024",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/c237aaca-a12f-498a-ae24-772c352454de",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/cb806111-bfb2-4e5e-9f0d-48b1cef666d4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 40592,
+   "pagines": 165,
+   "extraccio": "mixt",
+   "sha256": "897b84793ef321d6f402867d231db5fd78d9c52b158b3fe9c8bd941db209967e",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 130 pagines i 35 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a251ae.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ef4c1e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43907",
-   "titol": "Reglament del servei municipal d&#039;aigua",
-   "url": "https://lacanonja.eadministracio.cat/preview-document/ecb9d971-2baa-4997-a3f0-0ba3c7fc0205",
+   "titol": "Mapa capacitat acústica REV2026",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/d3eaf8a3-684e-4e4d-8c08-0b04e1bcf09b",
    "data": null,
    "dins_de": "https://lacanonja.eadministracio.cat/transparency/e0ae78b3-5077-4573-bf77-ee1b958616f0/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 8062,
-   "pagines": 32,
-   "extraccio": "mixt",
-   "sha256": "3c9fa7f460a2031809be974495454a7d28b28700a84571c48e75eb9e1a7456e6",
+   "paraules": 11510,
+   "pagines": 75,
+   "extraccio": "text-natiu",
+   "sha256": "4b1fa9c0429235c61e57fcc0aa086a68eec55b36fac8ce6cb447a7d28051c999",
    "format": "pdf",
-   "avisos": "31 de 32 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "Document gran (75 pàgines, plànols o imatges): 14 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--84898f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ef4c1e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f404da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2015",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/bc60fa9e-34a8-422a-9133-d7e5b6cca9f6",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 66589,
+   "pagines": 172,
+   "extraccio": "mixt",
+   "sha256": "fcd8498d5cb4e209b401e9250104e9c80679f021e28daa6eaaa899d35dab835d",
+   "format": "pdf",
+   "avisos": "9 de 172 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f404da.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2015,
+    "detall": "Ordenances Fiscals 2015"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28ecdc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2016",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/65cfc9cf-4907-4dea-b3d3-aa1ef4d21262",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 66976,
+   "pagines": 178,
+   "extraccio": "mixt",
+   "sha256": "32aca9417225af8fd4f0cd279dd730c33028674ff88ec43261f5760b0d1412ea",
+   "format": "pdf",
+   "avisos": "7 de 178 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28ecdc.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2016,
+    "detall": "Ordenances Fiscals 2016"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--059f7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2017",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/f03039ee-558b-4386-a046-1008ef048d48",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 67282,
+   "pagines": 180,
+   "extraccio": "mixt",
+   "sha256": "f9bcf379e4563f70b820735c7d266a297f9d89a60b5a1d1cea7a8545019267e3",
+   "format": "pdf",
+   "avisos": "13 de 180 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--059f7e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "Ordenances Fiscals 2017"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cddcb6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2018",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/723e0a0b-895e-43fc-b870-16302be916ad",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 67808,
+   "pagines": 180,
+   "extraccio": "mixt",
+   "sha256": "aa752e1366440938af8316cf8b6c7927d0a89833fe24aac9c1fc9e88be4cd5a6",
+   "format": "pdf",
+   "avisos": "12 de 180 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cddcb6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2018,
+    "detall": "Ordenances Fiscals 2018"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44e1b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2019",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/24107cdc-30c0-4abf-af01-bcc16cb53db1",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 60657,
+   "pagines": 176,
+   "extraccio": "mixt",
+   "sha256": "13770e76ff5f18be85471f4463a6b5f04cd9eb3a7cdf7c276ab89d2b5c663e1f",
+   "format": "pdf",
+   "avisos": "11 de 176 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44e1b0.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2019,
+    "detall": "Ordenances Fiscals 2019"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8be4d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2020",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/8fec9ac7-c2f6-4166-be33-4523bb139d1e",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 60346,
+   "pagines": 176,
+   "extraccio": "mixt",
+   "sha256": "706141f31600d3fc1b2cbd720383121c2680efd7a636c27ed448409e3ce6053b",
+   "format": "pdf",
+   "avisos": "11 de 176 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8be4d7.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "Ordenances Fiscals 2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--543af4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2022",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/5f087c66-d86a-4692-b0bd-b27defb5ecff",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 61888,
+   "pagines": 176,
+   "extraccio": "mixt",
+   "sha256": "c8917ad59ca3f80a0a261bd1eb586e5e6f875761fef5fa5f5a239e6b46d63699",
+   "format": "pdf",
+   "avisos": "1 de 176 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--543af4.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "Ordenances Fiscals 2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--436b2e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2021",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/371e3229-62b9-4c16-8fe5-6ceddb96fdde",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 60436,
+   "pagines": 176,
+   "extraccio": "mixt",
+   "sha256": "dc7401cba1d464a999479a3f1a784896edc22d668b68db63c3fae03c9249c980",
+   "format": "pdf",
+   "avisos": "11 de 176 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--436b2e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "Ordenances Fiscals 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5814bb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2023",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/425f7297-2cb9-4702-8fa7-115ec570b240",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 62991,
+   "pagines": 176,
+   "extraccio": "mixt",
+   "sha256": "e173b4467752747289a6b8f0a542c871d60c749cf9be5e02ef29ad688e9379e2",
+   "format": "pdf",
+   "avisos": "10 de 176 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5814bb.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "Ordenances Fiscals 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4df84",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2024",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/85bcc7a8-3abc-42cd-91f6-33f162a7ab67",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 63062,
+   "pagines": 176,
+   "extraccio": "mixt",
+   "sha256": "19961b04c43a5a2f3c263c3310486e96112302ec2d152fb5be229860df3fe1db",
+   "format": "pdf",
+   "avisos": "10 de 176 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4df84.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "Ordenances Fiscals 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b87a8e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals Gener 2026",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/0324ee5a-918e-489e-94d1-541d384e91c3",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 63819,
+   "pagines": 178,
+   "extraccio": "mixt",
+   "sha256": "e770f8b051dc2a52365617b23241d3a0df11bb59cfac704792f26e9aeb12f009",
+   "format": "pdf",
+   "avisos": "9 de 178 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b87a8e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "Ordenances Fiscals Gener 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c68c85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2025",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/83db8cf1-c242-4b42-8139-d1e6da8941d9",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 63366,
+   "pagines": 178,
+   "extraccio": "mixt",
+   "sha256": "e0bf8e898c1a75759867eb09c299896d2fc6f3201efafdcf467ddd2f567c62d7",
+   "format": "pdf",
+   "avisos": "10 de 178 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c68c85.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "Ordenances Fiscals 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be59c1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals Agost 2026",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/5fd0929e-18d7-4832-aa35-5e65002b8518",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 64970,
+   "pagines": 186,
+   "extraccio": "mixt",
+   "sha256": "a63417bfb6d480063796a6b886bdd3c3958bc753b0b5f49fc65896767f00fb27",
+   "format": "pdf",
+   "avisos": "13 de 186 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be59c1.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2",
+      "131"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "141"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "Ordenances Fiscals Agost 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d718b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Calendari del contribuent",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/db46e453-9af6-4aee-906b-991012a1c494",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c94a91fb-0227-440c-822f-b1e348396d9d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 243,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3cc08783b633ffa1c3e7f2e4f1c67ceb4fd603a7f1b08841c5b73b9c8158c830",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d718b2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5b4ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43907",
+   "titol": "Ordenances Fiscals 2027",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/967660da-7b02-4ce8-a319-13a5dc691c41",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/324f8a9e-6e99-4058-8288-cc2f4546ba89/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 65705,
+   "pagines": 188,
+   "extraccio": "mixt",
+   "sha256": "e23a98a079dfdb72733c62390f214d067c1c3ddf79b197af87f5624cb8723e2c",
+   "format": "pdf",
+   "avisos": "13 de 188 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5b4ba.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-AUTOTAXI",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2",
+      "131"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "6"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "141"
+     ]
+    },
+    "exercici": 2027,
+    "detall": "Ordenances Fiscals 2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--25f20b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "DUPROCIM_exposició_pública",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/7d1a68ab-63bc-47fd-9c82-6d23e0f791c8",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 255580,
+   "pagines": 262,
+   "extraccio": "text-natiu",
+   "sha256": "20d55181e813b207e2b77c6ddd6f98c24171b77884797124a986a8aeaa6993c9",
+   "format": "pdf",
+   "avisos": "Document gran (262 pàgines, plànols o imatges): 31 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--25f20b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fbdb1d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Anunci exposició pública",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/f66bc744-afab-495a-992d-dfa340fab72d",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 171,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3a2173205e541cd3c9e5cc80fb43100e86cb7dabf42774eae627218de2956eca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fbdb1d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--be1c93",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Pla Comarcal de polítiques públiques LGTBI+",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/499fbd73-876d-454e-9428-74a1f76a0fb7",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 10035,
+   "pagines": 37,
+   "extraccio": "text-natiu",
+   "sha256": "245dfff5c7077fa4f2540479b5117080033179e6efe5dc21b452767a8215fc9b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--be1c93.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fbc176",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "PLA LOCAL DE JOVENTUT 2020-2025",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/4c8f1046-4649-4616-8eb1-3e3522e98453",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 32950,
+   "pagines": 104,
+   "extraccio": "mixt",
+   "sha256": "06832dd66a3c9e996b07efa0d7080ad8f01c8ebb7949072194f6818978b0c332",
+   "format": "pdf",
+   "avisos": "1 de 104 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fbc176.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--169ca9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Pla Comarcal de polítiques d’Igualtat de Gènere.",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/da617e2a-1ecb-4fff-9a57-26ea220ee0a3",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12981,
+   "pagines": 47,
+   "extraccio": "text-natiu",
+   "sha256": "8cdf6fd6c2bb4fa77c0aa327719e09dbdfc61c6939743f9e48a863203ab69009",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--169ca9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b9a457",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "DUPROCIM_LaCanonja_actualitzat_desembre2023-CÒPIA PÚBLICA-",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/109d666c-22dc-49e2-a8ac-b7cc6d38941d",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 234550,
+   "pagines": 114,
+   "extraccio": "text-natiu",
+   "sha256": "d92bb52f8731a823aa8f3686459190696b3347a10cd2c908607784fb9b309548",
+   "format": "pdf",
+   "avisos": "Document gran (114 pàgines, plànols o imatges): 25 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b9a457.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a70b6b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Programa de gestió colònies felines",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/9f78422c-cbb3-451b-82e0-efd2706365fe",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5556,
+   "pagines": 20,
+   "extraccio": "mixt",
+   "sha256": "d64acf0e4efe79258303d163c2843b74722567ab5e10fbadf8c6314c471c8691",
+   "format": "pdf",
+   "avisos": "1 de 20 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a70b6b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2254d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "I Pla Igualtat dones i homes Aj La Canonja- 2025-2029",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/8de7099f-c155-46ca-8962-13c2a259a933",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19536,
+   "pagines": 73,
+   "extraccio": "text-natiu",
+   "sha256": "7e3cfbccd46f8f5e31472dc76a258bbde6d696473ce4fb9081e54c2eef52b685",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2254d2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--538e55",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Memòria suspensió de llicències",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/71475b26-75ab-46b2-a678-49f5c9cc3ba4",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/b702d862-49f4-492f-aa10-5844c7d2877b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1417,
+   "pagines": 9,
+   "extraccio": "mixt",
+   "sha256": "2902bdcc8af51b07582d9a52ab924f4049e201cbcddfa3c7a6a0896639e3b674",
+   "format": "pdf",
+   "avisos": "2 de 9 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--538e55.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6c5e23",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Plànols suspensió de llicències.",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/39919226-eaea-4e5c-a82f-b23ec0692643",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/b702d862-49f4-492f-aa10-5844c7d2877b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6146,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "477d5a468087df9882d47cff038b859d674909796326e25f3aaefe111dd927d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6c5e23.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3613b4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "PLJ La Canonja 2026-2030",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/1a5e7a98-0ee7-4797-bba4-eaf97874024e",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/c5afceff-9436-4420-869b-ab33bfa2edbe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 29917,
+   "pagines": 66,
+   "extraccio": "text-natiu",
+   "sha256": "5e66f166b47acbc207c98b4d25ec8b1b3e644326ca9de4322a3c4eee88770739",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3613b4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5eacdd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "PR_MEMORIA_ Ascensors Escola",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/b6d69793-de79-46e4-abe1-ffba517e45d0",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/4359e416-80b2-47e8-9640-ad0f4cf647e7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 99802,
+   "pagines": 203,
+   "extraccio": "text-natiu",
+   "sha256": "5bfbb56c716e1b1fa067ea71938ad52f2d38099c4db9e457800a848e83bf2bd6",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 2 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5eacdd.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ff921a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43907",
+   "titol": "Conveni marc entre l’ajuntament de la Canonja i el Consell Comarcal del Tarragonès regulador de la delegació del servei de recollida d’animals abandonats, vius, ferits i morts",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/215b555e-7b55-41d8-ac02-dcc97e0c843b",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/368f9ee5-225b-4767-a392-f86b30a4594a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1093,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "07f923ab2d1d36677ad871abb4b1729fe681c670253e6ef0ff3cc51a957d55e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ff921a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--871c4f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "PR_PLÀNOLS_ Ascensors Escola",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/05fe0097-84dd-48a7-81b2-0d81fef9fa83",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/4359e416-80b2-47e8-9640-ad0f4cf647e7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4292,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "46a160a1ca2f4aef3f976147ff071531283c93482a3265838caeac6cfbe7782a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--871c4f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a90cbc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43907",
+   "titol": "CC_AC_IC_PPU-3_CONVENI",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/73093952-3322-4cd4-a752-485a296fe945",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/258ba8fe-28ac-4383-87d9-6125bf157bde/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1015,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "2ac0a9ed135ee146774a67b421044df40f92467af68f0dd4aba81877cf844106",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a90cbc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8f0eed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2027 Convocatòria per a la concessió de premis i accèssits amb motiu de la celebració del Carnaval de la Canonja",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/967fb568-07c7-43a3-9e12-b9a4b293c855",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2469,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "27a01f62ed1cb4e7813e55c48789c693ef78a89ff0b9bd38782c7c8c456a2c0e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8f0eed.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6788c7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43907",
+   "titol": "CC_AC_IC_PPU-3_PLANOL",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/8f34c536-2616-4314-a04e-e47aa76587c4",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/258ba8fe-28ac-4383-87d9-6125bf157bde/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 99,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "5d2d1bd3fc405db1a4844a5d815d9f2cf8ec68135c9945d0aaa090180c29872a",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6788c7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0850eb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Convocatòria de subvencions individuals per les despeses corresponents a l&#039;àmbit educatiu, curs 2026-2027",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/56d04f05-59c7-41b4-9a9c-9bbf168e6f42",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3123,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "981a01b1d59ff40739787d86fe0b99a248c552db489df23ab951db449cef0bcb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0850eb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d59c6e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Bases reguladores de la concessió de subvencions individuals per les despeses corresponents a l&#039;àmbit educatiu",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/64b54349-68e8-400b-8d9d-a892322fddb7",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4049,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "4266a2218d3c037470ca7b7ea554acd83e9313e33b761a9e5054c224fed46e60",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d59c6e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--50bccc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Convocatòria per a la concessió d’ajuts municipals al comerç local, segona convocatòria",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/8820b73a-cecd-4975-af4f-032a283bfe30",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2277,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "76980ddb373c385465eda71f521544b167686d4febeaf3c5aff9bf9d3507d88e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--50bccc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--782e62",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria per a la concessió d&#039;un premi amb motiu de la celebració del concurs de disseny de la imatge de la Festa Major d&#039;Estiu de la Canonja",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/df8d1818-8ce9-4a30-9f68-829542522c62",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2051,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3a44455aefa201b1132146f6c887e833218e3dffbd3455c3fede28b358374fa9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--782e62.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--027c13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions per fer efectives despeses bàsiques de la llar",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/04f9b2ab-a369-4458-ac7d-85c706821db3",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2489,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8683233efcaec6c6815a80b403505e98cc30318cc46eb678811addb0a500e456",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--027c13.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d45070",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Convocatòria per a la concessió d’ajuts municipals al comerç local",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/30d7403f-3286-4d7d-9e84-b08fe9f772c7",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2263,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7c0e6df08cfbf098e4235e478f57d36c6fa651f2de0c47b7e500e0037f9ea013",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d45070.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6b25d1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Bases reguladores de la concessió de premis amb motiu de la celebració del concurs de disseny de la imatge de la Festa Major d&#039;Estiu de la Canonja",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/a7526521-b323-4dcb-b9bf-c2d21eaef405",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2526,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "689ddad9e4879d5bc5d8088a412c33f97677b1c6178df68ebbea870b0d3f0a50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6b25d1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a3a9af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions a la natalitat o l’adopció",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/2154ad35-6d4e-4185-902c-e0e0cd34bc4e",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1626,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8fa906021c086580a9c3b19a27fcbb76a20f9c105633be67780eecf05480c170",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a3a9af.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--82c8e0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions per a la millora de l’accessibilitat i eliminació de barreres arquitectòniques en edificis d’ús residencial i habitatges",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/d87e3b00-ceef-4886-9be0-e50e5a3fa125",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2868,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "88ba01d9e986899cd18bb737915e37e383f4d788b51810f2431b137c0aabddb9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--82c8e0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4aab77",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions adreçades als esportistes",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/045a0f0f-d076-4f04-9276-faa4b3ed19ae",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2465,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "822019be1b649bbca3be01bba3c04b7d69ff2ce31282628dfaade0367a70eeb1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4aab77.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4b5446",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions de suport a l’activitat comercial i empresarial",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/41cbfad3-1250-47d5-a826-a8f635297a65",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1799,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ea582d08a0085b10eb643b45429f3bc2e7836b5a97aef304d32856c941f9ca1d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4b5446.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3cdc92",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions a les empreses i nous emprenedors",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/7642d794-c1ac-40f8-983e-eeac46fb3aef",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3055,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "16910cf5161bcb7f16bcf74684d15f2bcf396dd4664060e7657dc1e66e4b955e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3cdc92.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4bd677",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions adreçades a persones joves per al pagament del lloguer de l’habitatge",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/13478d38-de0c-44ff-98fe-2859312acccd",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2174,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "2023d0c3a7174fb1e14258caac3023dcbdab8ddb3091e215ffdc7d06df00b3e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4bd677.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--321c47",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "Bases reguladores de la concessió d’ajuts municipals al comerç local exercicis 2025 i 2026",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/3fd5f82c-3e91-4974-90cd-b6ce903f156d",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2723,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "cd844ae44e8d4e3fca4b79cd9e9a78b830180d97a5142075272b83447d6b91a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--321c47.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3d7888",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions per acollir-se a la normalització lingüística dels rètols",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/12e50623-9339-4715-8ef8-bf357cabc4e9",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1807,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "491360c0f8197331f6a0c0d42c3deb6723e7acd39aa157969ad3d04f4d68a516",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3d7888.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f105a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria de subvencions destinades a l&#039;arranjament i pintura de les façanes del nucli antic",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/9f434d7f-a657-4c75-9e9a-a0a155b67347",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2075,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "72c4618c7ea0ffe2b59ba37f1d044bdc32c6fd62f2e075c2cd5b4c084526a38b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f105a0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6bba68",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria d’ajuts d’urgència social",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/c43fdfb9-832b-4002-863b-4a35c3948ae4",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2374,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "1d8aea02d505ad05ef6ef55e85576febc9546093bab009bf4c9ba2b167f15f64",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6bba68.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--13a876",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2026 Convocatòria per a la concessió de premis i accèssits amb motiu de la celebració del Carnaval de la Canonja",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/048c43b6-0cab-4f9d-a99b-785556d20893",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2424,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c2eed0a9a49db327452ba504cea483ecc55e728980dc30981bd205502b56e2d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--13a876.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--cdef83",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "2025 Convocatòria de subvencions àmbit educatiu",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/dbdf8e02-91c0-4b1c-b735-a598a3547833",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/40725659-1837-48ae-bd25-c146906da90c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3081,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "22576470d2fbb26b052fd634bfb0926d8af322cffd138b5acf6f96f4908c4534",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--cdef83.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6993e2",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43907",
+   "titol": "Llistat subvencions nominatives 2015",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/2e91b65e-680f-434c-b51b-e9a18f3e9ee6",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/3805c5e5-7163-4fa9-aaeb-5463ac9bf308/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 452,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5bb69400b4473efc5156f70620d01d153fbf7bba02ea78fbaec8224690564951",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6993e2.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2e1be3",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43907",
+   "titol": "Llistat subvencions nominatives 2017",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/c732c542-5356-4f16-b21c-e4ef6e90a1d3",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/3805c5e5-7163-4fa9-aaeb-5463ac9bf308/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 448,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f2958adfebd708743f9c12213113f1d4edc0e1bdf0a43290129864715ff05818",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2e1be3.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cd053c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43907",
+   "titol": "Llistat subvencions nominatives 2016",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/d98d5da2-5cd8-4898-8685-2bd123ec6ad6",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/3805c5e5-7163-4fa9-aaeb-5463ac9bf308/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 477,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "047c19fa921b14e6241a19d2e4b4a48f165b4b1f0202ec72a8b565cd0332b80a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cd053c.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--988acf",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43907",
+   "titol": "Llistat subvencions nominatives 2018",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/c28b96f2-5870-41f4-b571-c92c370d01be",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/3805c5e5-7163-4fa9-aaeb-5463ac9bf308/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 525,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ad71e816efa7305528c8d605617fab2e0d8c34188687bc82c5097956326a6a1d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--988acf.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--2c7583",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Execució pressupostària 1er trimestre 2015",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/20df5bd8-dae8-470c-926d-02266f3ab10c",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/3fba4748-d839-43c8-b27f-28b0d2c4edf5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1897,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "b202ba7a7b3849791a4baf83c9984c56675eebcb9d15e4320c82d97e47ddd3ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2c7583.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--65ee11",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Execució pressupostària 2on trimestre 2015",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/5a690ab5-ed4b-44e2-9933-4fd58ee4a083",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/3fba4748-d839-43c8-b27f-28b0d2c4edf5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1946,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "15fb568411969317beb712af52ca12cdb44ea915fe3e562fdd9eee4f1b2211f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--65ee11.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--91db7d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43907",
+   "titol": "Execució pressupostària 3er trimestre 2015",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/0d44ea16-fee0-41d7-aa65-0c1418c89338",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/3fba4748-d839-43c8-b27f-28b0d2c4edf5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1951,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "214b2a6292e1af2621bae13c0469170d354279364984389183f11c2581fbe2d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--91db7d.md"
   }
  ],
- "pendents": 416,
+ "pendents": 357,
  "avisos": [
-  "canonja: 416 dels 476 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "canonja: 357 dels 417 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

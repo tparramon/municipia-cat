@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 437,
+  "pagines": 283,
   "publicacions": 17,
-  "publicacions_text": 17,
-  "amb_text": 17
+  "publicacions_text": 12,
+  "amb_text": 12
  },
  "exercicis": [
   2025,
@@ -44,45 +44,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-10-17",
    "url": "http://bop.diba.cat/anunci/3685830",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685830",
-   "fitxer": "documents/OF-2024-e0926f.md",
-   "pagines": 1,
-   "paraules": 275,
-   "sha256": "c92549ebc7ed88af",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18247384",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "ICIO",
-     "OGGIR",
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -258,49 +238,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-10-24",
    "url": "http://bop.diba.cat/anunci/3840867",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3840867",
-   "fitxer": "documents/OF-2025-58ba57.md",
-   "pagines": 1,
-   "paraules": 293,
-   "sha256": "41d3c08251f810f2",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20488524",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "OGGIR",
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -374,19 +330,19 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos (1, 3, 4 i 5) i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-10-16",
    "url": "http://bop.diba.cat/anunci/4002624",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4002624",
-   "fitxer": "documents/OF-2026-5d8d3e.md",
-   "pagines": 1,
-   "paraules": 403,
-   "sha256": "9a8a709071fd49e1",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22337734",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -427,31 +383,30 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos (1, 3, 4 i 5) i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-12-18",
    "url": "http://bop.diba.cat/anunci/4029906",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029906",
-   "fitxer": "documents/OF-2026-f12189.md",
-   "pagines": 72,
-   "paraules": 41764,
-   "sha256": "02d6f4bbb0070503",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (72 pàgines). S'ha transcrit el que fa referència a Olesa de Bonesvalls (pàg. 1–72); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–72",
-   "pagines_text": 72,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22337734",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IBI",
      "IVTM",
      "ICIO",
-     "IIVTNU",
-     "OGGIR"
+     "IIVTNU"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
+    "confianca": 0.8,
+    "contingut": "anunci",
     "numeros": {
      "IBI": [
       "1"
@@ -481,31 +436,30 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos (1, 3, 4 i 5) i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-12-22",
    "url": "http://bop.diba.cat/anunci/4029922",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029922",
-   "fitxer": "documents/OF-2026-667205.md",
-   "pagines": 79,
-   "paraules": 41777,
-   "sha256": "1fefd90b27d34083",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (79 pàgines). S'ha transcrit el que fa referència a Olesa de Bonesvalls (pàg. 1–79); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–79",
-   "pagines_text": 79,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22337734",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "IBI",
      "IVTM",
      "ICIO",
-     "IIVTNU",
-     "OGGIR"
+     "IIVTNU"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
+    "confianca": 0.8,
+    "contingut": "anunci",
     "numeros": {
      "IBI": [
       "1"

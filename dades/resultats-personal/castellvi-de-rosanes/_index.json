@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 50,
-  "amb_text": 28,
-  "sense_document": 14,
+  "total": 53,
+  "amb_text": 30,
+  "sense_document": 15,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 4,
-  "pagines": 170,
+  "pagines": 190,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-4bdcb2",
@@ -977,6 +977,63 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2018-a1c17f",
+   "titol": "1 plaça d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2018-10-15",
+   "url": "https://tauler.seu.cat/ETAULER-frontalCiutada/pagDetall.do?idEdicte=806670005_1281&idens=806670005",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'edicte és al tauler electrònic i no té cap document penjat: la fitxa de l'edicte és el document.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2018-fba971",
+   "titol": "1 plaça d'Enginyer tècnic — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2018-07-20",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&07/022018015087.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&07/022018015087.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/RP-2018-fba971.md",
+   "pagines": 10,
+   "paraules": 4081,
+   "sha256": "e953addb4a33fd38",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7983236"
+  },
+  {
+   "id": "RP-2018-3704f4",
+   "titol": "1 plaça d'Arquitecte tècnic — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2018-07-20",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&07/022018015094.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&07/022018015094.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/RP-2018-3704f4.md",
+   "pagines": 10,
+   "paraules": 4037,
+   "sha256": "b455bfb4de17f471",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7983251"
   }
  ]
 }
