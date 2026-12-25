@@ -1,0 +1,31 @@
+---
+id: "CP-2023-addb3e"
+tipus: "convocatories-personal"
+municipi: "08150"
+titol: "1 plaça de Professor d'anglès"
+data: "2023-12-01"
+font:
+  url: "http://bop.diba.cat/anunci/3557718"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3557718"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "11186fbed87b2132"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/13297252"
+---
+
+<!-- pàgina 1 -->
+
+# **EDICTE** 
+
+En data 16 de desembre de 2022,per Decret d’alcaldia, és va acordar aprovar l’oferta pública per a l’any 2022 del procés d’estabilització en compliment de la Llei 20/2021, de 28 de desembre, de mesures urgents per a la reducció de la temporalitat en la ocupació pública la qual es va publicar mitjançant edicte al Butlletí Oficial de la Província de Barcelona de data 20 de desembre de 2022 i Diari Oficial de la Generalitat de Catalunya núm. 8821A de data 28 de desembre de 2022. 
+
+Mitjançant decret d’alcaldia 2023/0235 de data 15 de novembre de 2023, a proposta del tribunal qualificador del procés selectiu mitjançant concurs de mèrits, convocat en el marc del procés d’estabilització de l’ocupació temporal establert a la Llei 20/2021, s’ha contractat com a personal laboral fix en la plaça de professora d’anglès (grup C1) de la plantilla de personal laboral de l’Ajuntament d’Orís a la senyora IRENE SÁNCHEZ LABRÓ, amb efectes a partir del dia 1 de desembre de 2023. 
+
+Orís, 23 de novembre de 2023 
+
+L’alcalde, Arnau Basco i Cirera 
+
+Avinguda del Castell, 1   08573 Orís     Tel. 93 859 02 47        Fax. 93 850 40 70   e-mail: oris.info@diba.cat http//www.oris.cat

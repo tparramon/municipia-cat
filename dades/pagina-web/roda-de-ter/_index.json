@@ -70,17 +70,17 @@
    }
   ]
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 223,
   "pagines": 0,
   "pagines_text": 0,
   "documents": 223,
-  "documents_text": 175,
+  "documents_text": 179,
   "sense_text": 0,
-  "errors": 43,
-  "paraules": 2597867,
+  "errors": 38,
+  "paraules": 2637389,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
@@ -90,6 +90,21 @@
   "pagines_pdf": 6190
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--40b980",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08183",
+   "titol": "Edicteexpos",
+   "url": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/edicteexpos.pdf",
+   "pagines": 1,
+   "paraules": 153,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--40b980.md",
+   "pdf": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/edicteexpos.pdf"
+  },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--72a554",
    "classe": "document",
@@ -119,36 +134,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--601355.md",
    "pdf": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/decretexpos.pdf"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--40b980",
-   "classe": "document",
-   "tipus": "pagina-web",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08183",
-   "titol": "Edicteexpos",
-   "url": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/edicteexpos.pdf",
-   "pagines": 1,
-   "paraules": 153,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--40b980.md",
-   "pdf": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/edicteexpos.pdf"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--818378",
-   "classe": "document",
-   "tipus": "pagina-web",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08183",
-   "titol": "Edicteexppubbopreparcsus2pp3esquerda",
-   "url": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/edicteexppubbopreparcsus2pp3esquerda.pdf",
-   "pagines": 1,
-   "paraules": 179,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--818378.md",
-   "pdf": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/edicteexppubbopreparcsus2pp3esquerda.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d78aa5",
@@ -254,6 +239,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4b25c5.md",
    "pdf": "https://www.rodadeter.cat/media/repository/urbanisme/planejament_urbanistic/Modificacions_POUM/AI_MP_3_POUM_Roda_de_Ter_sig.pdf"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--818378",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08183",
+   "titol": "Edicteexppubbopreparcsus2pp3esquerda",
+   "url": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/edicteexppubbopreparcsus2pp3esquerda.pdf",
+   "pagines": 1,
+   "paraules": 179,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--818378.md",
+   "pdf": "https://www.rodadeter.cat/media/repository/documents_oficials/normativa_urbanistica/gestio_urbanistica/edicteexppubbopreparcsus2pp3esquerda.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--75f6ae",
@@ -464,22 +464,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/20518970/20260120+CONVOC+PLE+EXTRA+GENER.pdf/cd8f997c-25a3-4332-8f5d-a2bc2e70428f (https://rodadeter.cat/documents/1929353/20518970/20260120+CONVOC+PLE+EXTRA+GENER.pdf/cd8f997c-25a3-4332-8f5d-a2bc2e70428f: HTTP Error 400: Bad Request)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d04e91",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08183",
-   "titol": "13 CONVOC PLE 16122025",
-   "url": "https://rodadeter.cat/documents/1929353/18488448/13+CONVOC+PLE+16122025.pdf/3b0ef9b3-cd23-4f8c-8824-cb786d650936",
-   "data": "2025-12-16",
-   "pdf": null,
-   "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/actes-del-ple-municipal/convocatories",
-   "tipus": "pagina-web",
-   "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/18488448/13+CONVOC+PLE+16122025.pdf/3b0ef9b3-cd23-4f8c-8824-cb786d650936 (https://rodadeter.cat/documents/1929353/18488448/13+CONVOC+PLE+16122025.pdf/3b0ef9b3-cd23-4f8c-8824-cb786d650936: HTTP Error 400: Bad Request)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c7e78a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -496,20 +480,20 @@
    "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/18488448/11+CONVOC+PLE+25112025.pdf/79f72afa-88aa-458f-a4d0-be054119a1d6 (https://rodadeter.cat/documents/1929353/18488448/11+CONVOC+PLE+25112025.pdf/79f72afa-88aa-458f-a4d0-be054119a1d6: HTTP Error 400: Bad Request)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c36895",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d04e91",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08183",
-   "titol": "11 CONVOC PLE 18112025",
-   "url": "https://rodadeter.cat/documents/1929353/18488448/11+CONVOC+PLE+18112025.pdf/e05bc66b-4326-43d9-b16b-0708da7e4598",
-   "data": "2025-11-18",
+   "titol": "13 CONVOC PLE 16122025",
+   "url": "https://rodadeter.cat/documents/1929353/18488448/13+CONVOC+PLE+16122025.pdf/3b0ef9b3-cd23-4f8c-8824-cb786d650936",
+   "data": "2025-12-16",
    "pdf": null,
    "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/actes-del-ple-municipal/convocatories",
    "tipus": "pagina-web",
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/18488448/11+CONVOC+PLE+18112025.pdf/e05bc66b-4326-43d9-b16b-0708da7e4598 (https://rodadeter.cat/documents/1929353/18488448/11+CONVOC+PLE+18112025.pdf/e05bc66b-4326-43d9-b16b-0708da7e4598: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/18488448/13+CONVOC+PLE+16122025.pdf/3b0ef9b3-cd23-4f8c-8824-cb786d650936 (https://rodadeter.cat/documents/1929353/18488448/13+CONVOC+PLE+16122025.pdf/3b0ef9b3-cd23-4f8c-8824-cb786d650936: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--99a53e",
@@ -526,6 +510,22 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/18488448/10+CONVOC+PLE+21102025.pdf/84f47722-dda5-41e8-b284-03f8143f49df (https://rodadeter.cat/documents/1929353/18488448/10+CONVOC+PLE+21102025.pdf/84f47722-dda5-41e8-b284-03f8143f49df: HTTP Error 400: Bad Request)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c36895",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08183",
+   "titol": "11 CONVOC PLE 18112025",
+   "url": "https://rodadeter.cat/documents/1929353/18488448/11+CONVOC+PLE+18112025.pdf/e05bc66b-4326-43d9-b16b-0708da7e4598",
+   "data": "2025-11-18",
+   "pdf": null,
+   "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/actes-del-ple-municipal/convocatories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/18488448/11+CONVOC+PLE+18112025.pdf/e05bc66b-4326-43d9-b16b-0708da7e4598 (https://rodadeter.cat/documents/1929353/18488448/11+CONVOC+PLE+18112025.pdf/e05bc66b-4326-43d9-b16b-0708da7e4598: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--24b874",
@@ -688,22 +688,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+DESEMBRE+17122024.pdf/140452c9-d79a-432b-8337-786afd971e54 (https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+DESEMBRE+17122024.pdf/140452c9-d79a-432b-8337-786afd971e54: HTTP Error 400: Bad Request)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--73ac59",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08183",
-   "titol": "CONVOC PLE SETEMBRE 17092024",
-   "url": "https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+SETEMBRE+17092024.pdf/f87e9db0-3fc9-43ec-b628-1c7ecd5ac56f",
-   "data": "2024-09-17",
-   "pdf": null,
-   "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/actes-del-ple-municipal/convocatories",
-   "tipus": "pagina-web",
-   "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+SETEMBRE+17092024.pdf/f87e9db0-3fc9-43ec-b628-1c7ecd5ac56f (https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+SETEMBRE+17092024.pdf/f87e9db0-3fc9-43ec-b628-1c7ecd5ac56f: HTTP Error 400: Bad Request)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7e6e14",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -720,20 +704,20 @@
    "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+JULIOL+16072024.pdf/f58f5713-1044-4bf0-9ff7-b09f9f1b6a6a (https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+JULIOL+16072024.pdf/f58f5713-1044-4bf0-9ff7-b09f9f1b6a6a: HTTP Error 400: Bad Request)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc3c21",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--73ac59",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08183",
-   "titol": "CONVOC PLE MAIG 21052024",
-   "url": "https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+MAIG+21052024.pdf/de424ba0-b6f3-45b0-8be0-0f8d1a3acfc5",
-   "data": "2024-05-21",
+   "titol": "CONVOC PLE SETEMBRE 17092024",
+   "url": "https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+SETEMBRE+17092024.pdf/f87e9db0-3fc9-43ec-b628-1c7ecd5ac56f",
+   "data": "2024-09-17",
    "pdf": null,
    "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/actes-del-ple-municipal/convocatories",
    "tipus": "pagina-web",
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+MAIG+21052024.pdf/de424ba0-b6f3-45b0-8be0-0f8d1a3acfc5 (https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+MAIG+21052024.pdf/de424ba0-b6f3-45b0-8be0-0f8d1a3acfc5: HTTP Error 400: Bad Request)"
+   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+SETEMBRE+17092024.pdf/f87e9db0-3fc9-43ec-b628-1c7ecd5ac56f (https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+SETEMBRE+17092024.pdf/f87e9db0-3fc9-43ec-b628-1c7ecd5ac56f: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eedd1a",
@@ -750,6 +734,22 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+MAIG+14052024.pdf/c854e56a-92a2-4225-8059-5db91f93601f (https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+MAIG+14052024.pdf/c854e56a-92a2-4225-8059-5db91f93601f: HTTP Error 400: Bad Request)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc3c21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08183",
+   "titol": "CONVOC PLE MAIG 21052024",
+   "url": "https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+MAIG+21052024.pdf/de424ba0-b6f3-45b0-8be0-0f8d1a3acfc5",
+   "data": "2024-05-21",
+   "pdf": null,
+   "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/actes-del-ple-municipal/convocatories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+MAIG+21052024.pdf/de424ba0-b6f3-45b0-8be0-0f8d1a3acfc5 (https://rodadeter.cat/documents/1929353/16857357/CONVOC+PLE+MAIG+21052024.pdf/de424ba0-b6f3-45b0-8be0-0f8d1a3acfc5: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c3ce25",
@@ -846,22 +846,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/15350241/CONVOC+PLE+13+21112023.pdf/8d9463ce-beea-4ba1-bf8a-1b9b69d2cf38 (https://rodadeter.cat/documents/1929353/15350241/CONVOC+PLE+13+21112023.pdf/8d9463ce-beea-4ba1-bf8a-1b9b69d2cf38: HTTP Error 400: Bad Request)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2c1afc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08183",
-   "titol": "CONVOCATORIA PLE 21_FEBRER_2023",
-   "url": "https://rodadeter.cat/documents/1929353/15350241/CONVOCATORIA+PLE+21_FEBRER_2023.pdf/48754bf7-dc06-4120-8fcd-cdc349e6ffdd",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/actes-del-ple-municipal/convocatories",
-   "tipus": "pagina-web",
-   "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/15350241/CONVOCATORIA+PLE+21_FEBRER_2023.pdf/48754bf7-dc06-4120-8fcd-cdc349e6ffdd (https://rodadeter.cat/documents/1929353/15350241/CONVOCATORIA+PLE+21_FEBRER_2023.pdf/48754bf7-dc06-4120-8fcd-cdc349e6ffdd: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--af1057",
@@ -2295,13 +2279,17 @@
    "titol": "Relació de decrets d'acaldia",
    "url": "https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2026+FINS+OCT.xlsx/ba304eee-61cf-438d-bd18-dc726c69c245",
    "data": "2026",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2026+FINS+OCT.xlsx/ba304eee-61cf-438d-bd18-dc726c69c245",
    "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/resolucions-de-lalcaldia",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2026+FINS+OCT.xlsx/ba304eee-61cf-438d-bd18-dc726c69c245 (https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2026+FINS+OCT.xlsx/ba304eee-61cf-438d-bd18-dc726c69c245: ZIP que no sabem llegir a https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2026+FINS+OCT.xlsx/ba304eee-61cf-438d-)"
+   "paraules": 11167,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "7a8fec89021babc30bf58889de13130165bc44aac09837cea43f0de0c7c2f147",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--227f1e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--bae1df",
@@ -2311,13 +2299,17 @@
    "titol": "Relació de decrets d'acaldia",
    "url": "https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2025.xlsx/d2eb3433-c458-40f3-88f2-508f7f49e2ec",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2025.xlsx/d2eb3433-c458-40f3-88f2-508f7f49e2ec",
    "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/resolucions-de-lalcaldia",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2025.xlsx/d2eb3433-c458-40f3-88f2-508f7f49e2ec (https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2025.xlsx/d2eb3433-c458-40f3-88f2-508f7f49e2ec: ZIP que no sabem llegir a https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2025.xlsx/d2eb3433-c458-40f3-88f2-508f)"
+   "paraules": 13747,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "b7ba51d29eae53e88505068c34cb7ccb0335880d0e4c8bf9cd71395f820c88c3",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--bae1df.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0159d3",
@@ -2327,13 +2319,17 @@
    "titol": "Relació de decrets d'acaldia",
    "url": "https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2024.xlsx/d6a25e2a-f599-4be6-862f-0842703914a9",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2024.xlsx/d6a25e2a-f599-4be6-862f-0842703914a9",
    "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/resolucions-de-lalcaldia",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2024.xlsx/d6a25e2a-f599-4be6-862f-0842703914a9 (https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2024.xlsx/d6a25e2a-f599-4be6-862f-0842703914a9: ZIP que no sabem llegir a https://seu-e.cat/documents/1929353/2527479/RELACIO+DEC+2024.xlsx/d6a25e2a-f599-4be6-862f-0842)"
+   "paraules": 14382,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "6d59995f7f75c6f9c1a5c279b5db041fd5213af9cc36b284f859f1567a755727",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0159d3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--be6728",
@@ -4573,20 +4569,20 @@
    }
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--dc133a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2c1afc",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08183",
-   "titol": "Imports totals percebuts pels regidors durant l'any 2022 (arxiu en format xls)",
-   "url": "https://rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx",
-   "data": "2022",
+   "titol": "CONVOCATORIA PLE 21_FEBRER_2023",
+   "url": "https://rodadeter.cat/documents/1929353/15350241/CONVOCATORIA+PLE+21_FEBRER_2023.pdf/48754bf7-dc06-4120-8fcd-cdc349e6ffdd",
+   "data": null,
    "pdf": null,
-   "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/ajuntament/regim-retributiu-dels-regidors-municipals",
+   "dins_de": "https://rodadeter.cat/ajuntament-seu-electronica/informacio-oficial/actes-del-ple-municipal/convocatories",
    "tipus": "pagina-web",
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx (https://rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx: ZIP que no sabem llegir a https://rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx)"
+   "motiu": "ValueError: No s'ha pogut llegir https://rodadeter.cat/documents/1929353/15350241/CONVOCATORIA+PLE+21_FEBRER_2023.pdf/48754bf7-dc06-4120-8fcd-cdc349e6ffdd (https://rodadeter.cat/documents/1929353/15350241/CONVOCATORIA+PLE+21_FEBRER_2023.pdf/48754bf7-dc06-4120-8fcd-cdc349e6ffdd: HTTP Error 400: Bad Request)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--0b703e",
@@ -4616,13 +4612,17 @@
    "titol": "Imports totals percebuts pels regidors durant l'any 2022 (arxiu en format xls)",
    "url": "https://www.rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx",
    "data": "2022",
-   "pdf": null,
+   "pdf": "https://www.rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx",
    "dins_de": "https://www.rodadeter.cat/ajuntament-seu-electronica/ajuntament/regim-retributiu-dels-regidors-municipals",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx (https://www.rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx: ZIP que no sabem llegir a https://www.rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx)"
+   "paraules": 113,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "1f8ab31f067c658e613557fe3f439e38742d36f771151f46e8ff1ac7bc267fee",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--2ebd63.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--ae3614",
@@ -5143,6 +5143,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--1cc74d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--dc133a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08183",
+   "titol": "Imports totals percebuts pels regidors durant l'any 2022 (arxiu en format xls)",
+   "url": "https://rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx",
+   "data": "2022",
+   "pdf": "https://rodadeter.cat/media/repository//ajuntament/RETRIBUCIONS_REGIDORS_2022_XLS.xlsx",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--2ebd63",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 113,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "1f8ab31f067c658e613557fe3f439e38742d36f771151f46e8ff1ac7bc267fee",
+   "format": "xlsx",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--2ebd63)."
   }
  ],
  "pendents": 0
