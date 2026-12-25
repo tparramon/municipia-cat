@@ -49,12 +49,12 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 199,
+  "total": 200,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 199,
+  "documents": 200,
   "documents_text": 190,
-  "sense_text": 1,
+  "sense_text": 2,
   "errors": 2,
   "paraules": 1765414,
   "actualitzat": null,
@@ -4097,8 +4097,28 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--839eeb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bc4fc0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17217",
+   "titol": "PROJECTE CENTRE CIVIC",
+   "url": "https://viladamat.cat/wp-content/uploads/2024/02/PROJECTE-CENTRE-CIVIC.pdf",
+   "data": "2024-02-15",
+   "pdf": "https://viladamat.cat/wp-content/uploads/2024/02/PROJECTE-CENTRE-CIVIC.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 498,
+   "extraccio": "mixt",
+   "sha256": "e1e529068534f01d33532960cdf8ca7e390e467a562f0df0282361a081f0571e",
+   "format": "pdf",
+   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
   }
  ],
- "pendents": 412,
- "en_curs": true
+ "pendents": 411
 }

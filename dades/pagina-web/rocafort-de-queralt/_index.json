@@ -1,0 +1,83 @@
+{
+ "municipi": {
+  "ine": "43130",
+  "nom": "Rocafort de Queralt",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://rocafort.altanet.org",
+  "slug_portal": "rocafortdequeralt"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://rocafort.altanet.org/oficina-virtual-de-tramits/contractacio-publica"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 9488,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 26
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--1cb070",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43130",
+   "titol": "Rols i funcions dels responsables de Política de seguretat de la informació",
+   "url": "https://seu-e.cat/documents/1434093/16403620/el+Decret+de+resoluci%C3%B3+per+designar+els+rols+i+les+funcions+dels+responsables+de+Pol%C3%ADtica+de+seguretat+de+la+informaci%C3%B3+%28ENS%29.pdf/90344326-f5bc-497d-9d21-1c41cddd27a4",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1434093/16403620/el+Decret+de+resoluci%C3%B3+per+designar+els+rols+i+les+funcions+dels+responsables+de+Pol%C3%ADtica+de+seguretat+de+la+informaci%C3%B3+%28ENS%29.pdf/90344326-f5bc-497d-9d21-1c41cddd27a4",
+   "dins_de": "https://rocafort.altanet.org/oficina-virtual-de-tramits/contractacio-publica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2430,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "45ca2b0482f810826d93f98274f9974f8e7176824bbf254bde46eb5eeaf9f418",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--1cb070.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--8d6f63",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43130",
+   "titol": "Política de seguretat i informació",
+   "url": "https://seu-e.cat/documents/1434093/16403620/l%27aprovaci%C3%B3+de+l%E2%80%99instrument+de+pol%C3%ADtica+de+seguretat+i+informaci%C3%B3.pdf/f5fdb09b-5cb8-49cf-a731-0d4f415c4d56",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1434093/16403620/l%27aprovaci%C3%B3+de+l%E2%80%99instrument+de+pol%C3%ADtica+de+seguretat+i+informaci%C3%B3.pdf/f5fdb09b-5cb8-49cf-a731-0d4f415c4d56",
+   "dins_de": "https://rocafort.altanet.org/oficina-virtual-de-tramits/contractacio-publica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7058,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "72f1a2f05e02982b23d0b595edfe457205b6aa14007db78a0649ddbf8b392b71",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--8d6f63.md"
+  }
+ ],
+ "pendents": 0
+}
