@@ -1,0 +1,328 @@
+# Graf de fonts de Castellví de Rosanes (Baix Llobregat).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08066"
+nom: "Castellví de Rosanes"
+comarca: "Baix Llobregat"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/castellviderosanes/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.castellviderosanes.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/normativa/ordenances-fiscals-i-preus-publics/ordenances-fiscals-vigents.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "27 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/normativa/plans-i-reglaments/plans-i-reglaments.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/normativa/ordenances-governatives/ordenances-governatives.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "12 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories/regidories-organitzacio-municipal/campanyes-i-programes"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-extraordinari-062026-2-de-novembre.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-extraordinari-082025-3-de-novembre.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-extraordinari-082026-23-de-desembre.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-extraordinari-102025-22-de-desembre.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-012026-26-de-gener.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-022026-23-de-marc.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-032026-27-de-maig.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-072025-22-de-setembre.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-092025-24-de-novembre.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-avancat-062025-14-de-juliol.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-042026-22-de-juliol.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-052026-30-de-setembre.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal/ple-ordinari-072026-9-de-novembre.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellviderosanes.cat/ajuntament/pressupost/pressupost-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "198 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellviderosanes.cat/ajuntament/plens-juntes-i-audiencies/ple-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "15 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories/composicio-del-ple"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "17 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/pressupost/plantilla-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/pressupost/convenis"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/pressupost/inventari"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellviderosanes.cat/ajuntament/normativa"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.castellviderosanes.cat/participacio/pressupostos-participatius"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "35 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/pressupost/pressupost-municipal/2241-mocions-dels-grups-municipals.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "50 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories/regidories-organitzacio-municipal/politiques-feministes-i-diversitat-sexual-i-de-genere.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories/regidories-organitzacio-municipal/equipaments.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories/regidories-organitzacio-municipal/benestar-social.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories/regidories-organitzacio-municipal/promocio-economica.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories/equip-de-govern"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories/organs-de-govern"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.castellviderosanes.cat/ajuntament/electes-i-regidories"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

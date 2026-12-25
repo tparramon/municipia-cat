@@ -1,0 +1,463 @@
+# Graf de fonts de Pobla de Lillet (Berguedà).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08166"
+nom: "Pobla de Lillet"
+comarca: "Berguedà"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/lapobladelillet/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.poblalillet.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.poblalillet.cat/ajuntament/informacio-oficial/tauler-danuncis-i-edictes/anuncis-anteriors-2015"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "14 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.poblalillet.cat/ajuntament/informacio-oficial/tauler-danuncis-i-edictes/anuncis-del-2015-al-2017"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-dun-lloc-de-treball-de-netejadora-en-regim-de-personal-laboral-fix"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-durgencia-per-la-contractacio-temporal-duna-netejadora"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-per-la-contractacio-temporal-duna-informadora-turistica"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/accio-de-govern/resolucions-judicials"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/govern/organigrama-de-govern"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/2536-proces-de-seleccio-duna-gerent-per-lorganisme-autonom-fundacio-residencia-davis"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/2388-proces-de-seleccio-placa-de-secretaria-interventora"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-tres-peons-per-al-recinte-de-la-piscina-muncipal-temporada-estiu-2022"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-selectiu-constitucio-borsa-de-treball-secretaria-intervencio"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-obertes/2566-proces-de-seleccio-dun-lloc-de-treball-de-peo-de-manteniment"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/2313-proces-de-seleccio-dun-lloc-de-treball-de-peo-de-manteniment"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/2501-proces-de-seleccio-placa-de-secretaria-interventora"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/2520-proces-de-seleccio-dun-lloc-de-treball-dinformadora-de-suport-turistic"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-dos-llocs-de-treball-dinformadora-de-suport-turistic"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-dos-peons-de-manteniment"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-dos-socorristes-aquatics-per-a-piscina-municipal-temporada-estiu-2026"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-tres-peons-per-al-recinte-de-la-piscina-muncipal-temporada-estiu-2024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-tres-peons-per-al-recinte-de-la-piscina-municipal-temporada-estiu-2025"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-dun-lloc-de-treball-de-peo-de-manteniment"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/2508-proces-de-seleccio-placa-de-secretaria-interventora"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-dos-informadorses-turistics-i-un-peo-de-jardineria-i-manteniment"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-duna-gerent-per-lorganisme-autonom-fundacio-residencia-davis-"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2015"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2016"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2017"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2018"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2021"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2022"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2023"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2025"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/2524-proces-de-seleccio-placa-de-secretaria-interventora"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-dos-llocs-de-treball-de-peo-per-atendre-la-piscina-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-quatre-peons-per-al-recinte-de-la-piscina-muncipal-temporada-estiu-2023"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-de-tres-peons-per-al-recinte-de-la-piscina-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-dun-netejadora-per-a-les-dependencies-municipals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2026"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-dun-lloc-de-treball-dinformadora-de-suport-turistic"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-dun-lloc-de-treball-doficial-de-primera-paleta"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-dun-lloc-de-treball-doficial-de-segona-paleta"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-duna-gerent-per-lorganisme-autonom-fundacio-residencia-davis"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/oferta-publica-docupacio/convocatories-finalitzades/proces-de-seleccio-placa-de-secretaria-interventora"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2014"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2019"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/periode-mitja-de-pagament/exercici-2020"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.poblalillet.cat/ajuntament/informacio-economica/informes-morositat"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

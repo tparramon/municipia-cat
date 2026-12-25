@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 68,
+  "total": 69,
   "amb_text": 44,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 23,
+  "errors": 24,
   "pagines": 224,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-9ed66e",
@@ -1314,6 +1314,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir http://www.ddgi.cat/municipis/SantFeliudePallerols/ANUNCI%20BORSA%20TREBALL%20EDUCADORS%20ESCOLA%20BRESSOL.pdf (http://www.ddgi.cat/municipis/SantFeliudePallerols/ANUNCI%20BORSA%20TREBALL%20EDUCADORS%20ESCOLA%20BRESSOL.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "RP-2018-9c0ea0",
+   "titol": "2 places de Socorrista/monitor per al servei de piscina municipal — Bases específiques. Convocatòria (TA 0)",
+   "data": "2018-06-20",
+   "url": "http://www.ddgi.cat/municipis/SantFeliudePallerols/EDICTE%20CONVOCATORIA%20DUES%20PLACES%20SOCORRISTES%20MONITORS%20PISCINA.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.ddgi.cat/municipis/SantFeliudePallerols/EDICTE%20CONVOCATORIA%20DUES%20PLACES%20SOCORRISTES%20MONITORS%20PISCINA.pdf (http://www.ddgi.cat/municipis/SantFeliudePallerols/EDICTE%20CONVOCATORIA%20DUES%20PLACES%20SOCORRISTES%20MONITORS%20PISCINA.pdf: <urlopen error [Errno",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
