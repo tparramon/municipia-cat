@@ -14,21 +14,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 329,
+  "total": 330,
   "pagines": 135,
   "pagines_text": 69,
-  "documents": 194,
-  "documents_text": 194,
+  "documents": 195,
+  "documents_text": 195,
   "sense_text": 66,
   "errors": 0,
-  "paraules": 795368,
+  "paraules": 807814,
   "actualitzat": "2026-12-25",
   "seccions_amb_data": 66,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-10-26",
   "seccions_propies_amb_data": 32,
   "actualitzat_extern": "2026-12-25",
-  "pagines_pdf": 1418
+  "pagines_pdf": 1472
  },
  "documents": [
   {
@@ -5710,8 +5710,24 @@
    "avisos": "9 de 51 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--03f7f3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36fa8f",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08208",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/820800000/2024/2fde659e-d37a-48b5-b33c-5907cf3546f3/ACTA%20DEL%20PLE%202024-0005%20[AP%2020240514E%20Censurado].pdf",
+   "pagines": 54,
+   "paraules": 12446,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36fa8f.md",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/820800000/2024/2fde659e-d37a-48b5-b33c-5907cf3546f3/ACTA%20DEL%20PLE%202024-0005%20[AP%2020240514E%20Censurado].pdf"
   }
  ],
- "pendents": 1932,
+ "pendents": 2125,
  "en_curs": true
 }
