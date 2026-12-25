@@ -1,0 +1,39 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--821241"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "25058"
+titol: "Reglament del Punt de voluntariat — Aprovació inicial (BOPL 237)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/237/2026237010422.pdf"
+data: "2026-12-11"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/237/2026237010422.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/22643126"
+pagines: 1
+paraules: 375
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# AJUNTAMENT DE LES BORGES BLANQUES 
+
+ANUNCI. Aprovació inicial del Reglament municipal del Punt de Voluntariat de l’Ajuntament de les Borges Blanques Expedient núm.: 1917/2026 
+
+El Ple de l’Ajuntament de les Borges Blanques, en sessió celebrada el dia 26 de novembre de 2026, va acordar aprovar inicialment el _Reglament municipal del Punt de Voluntariat de l’Ajuntament de les Borges Blanques._ 
+
+De conformitat amb el que disposen l’article 49 de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local; l’article 178 del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, i l’article 63 del Decret 179/1995, de 13 de juny, pel qual s’aprova el Reglament d’obres, activitats i serveis dels ens locals, se sotmet l’expedient al tràmit d’informació pública i audiència de les persones interessades durant un termini de trenta dies hàbils, a comptar de l’endemà de la darrera de les publicacions preceptives d’aquest anunci, a fi que es puguin formular les reclamacions, al·legacions i suggeriments que es considerin oportuns. Durant aquest termini, l’expedient i el text del Reglament aprovat inicialment es podran consultar a les dependències municipals, en horari d’atenció al públic, i a la seu electrònica de l’Ajuntament de les Borges Blanques. Les reclamacions, al·legacions i suggeriments es podran presentar mitjançant el Registre General de l’Ajuntament, el registre electrònic municipal o qualsevol dels altres mitjans previstos a l’article 16.4 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
+
+En cas que no es presenti cap reclamació, al·legació o suggeriment durant el termini establert, l’acord d’aprovació inicial esdevindrà definitiu, sense necessitat d’adoptar un nou acord plenari, i es procedirà a la publicació íntegra del text del Reglament en els termes legalment previstos. 
+
+La qual cosa es fa pública per a general coneixement. 
+
+Les Borges Blanques, a data de la signatura electrònica. 
+
+L’alcalde, Josep R. Farran Belart 
+
+
+Signat per: Diputació de Lleida 
+
+Document signat per Josep Ramon Farran Belart - DNI  (AUT) en data 04/12/2026
+

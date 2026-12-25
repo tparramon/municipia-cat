@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 60,
-  "amb_text": 56,
+  "total": 61,
+  "amb_text": 57,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 4,
-  "pagines": 272,
+  "pagines": 273,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-83ead0",
@@ -1165,6 +1165,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/117377"
+  },
+  {
+   "id": "OR-2004-44c2b6",
+   "titol": "Ordenança municipal de circulació i catàleg d'infraccions — Aprovació inicial (BOPT 183)",
+   "data": "2004-08-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/08/20040807/BOPT_20040807_013_013.pdf&39fcbc5ba85b7acf74f59eeee17b78ad1b7dcb8e538fb450a32c26492896cd2e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2004_08_20040807_BOPT_20040807_013_013.pdf",
+   "fitxer": "documents/OR-2004-44c2b6.md",
+   "pagines": 1,
+   "paraules": 983,
+   "sha256": "22b4d9df160fd30d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/117377"
   }

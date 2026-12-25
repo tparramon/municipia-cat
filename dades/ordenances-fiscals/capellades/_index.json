@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 366,
+  "pagines": 74,
   "publicacions": 16,
-  "publicacions_text": 16,
-  "amb_text": 16
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2025,
@@ -44,69 +44,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 4 sobre taxes (BOPB 0)",
    "data": "2024-11-05",
    "url": "http://bop.diba.cat/anunci/3693290",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693290",
-   "fitxer": "documents/OF-2024-b6ef25.md",
-   "pagines": 2,
-   "paraules": 627,
-   "sha256": "14f0a3323a03c9c5",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18356721",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-URBANISME",
-     "TX-GUALS",
-     "TX-SERVEIS-SOCIALS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "OGGIR": [
-      "49"
-     ],
-     "TX-RESIDUS": [
-      "28"
-     ],
-     "TX-CLAVEGUERAM": [
-      "27"
-     ],
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-GUALS": [
-      "10"
-     ],
-     "TX-SERVEIS-SOCIALS": [
-      "38"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -122,72 +78,25 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-12-20",
    "url": "http://bop.diba.cat/anunci/3713007",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713007",
-   "fitxer": "documents/OF-2024-651214.md",
-   "pagines": 139,
-   "paraules": 56564,
-   "sha256": "a2f4b408771225c8",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (139 pàgines). S'ha transcrit el que fa referència a Capellades (pàg. 1–139); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–139",
-   "pagines_text": 139,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18356721",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-URBANISME",
-     "TX-GUALS",
-     "TX-SERVEIS-SOCIALS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "OGGIR": [
-      "49"
-     ],
-     "TX-RESIDUS": [
-      "28"
-     ],
-     "TX-CLAVEGUERAM": [
-      "27"
-     ],
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-URBANISME": [
-      "20"
-     ],
-     "TX-GUALS": [
-      "10"
-     ],
-     "TX-SERVEIS-SOCIALS": [
-      "38"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -203,19 +112,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 20/12/2024 / OF núm. 10, reguladora de la Taxa per utilització privativa o aprofitament especial de la via pública (BOPB 0)",
    "data": "2025-03-14",
    "url": "http://bop.diba.cat/anunci/3744187",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3744187",
-   "fitxer": "documents/OF-2025-b504d5.md",
-   "pagines": 4,
-   "paraules": 970,
-   "sha256": "a80ebca7984d8a15",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 4,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18356721",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-GUALS"
@@ -243,19 +152,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 20/12/24 / OF núm. 27, taxa servei de clavegueram (BOPB 0)",
    "data": "2025-06-20",
    "url": "http://bop.diba.cat/anunci/3785629",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3785629",
-   "fitxer": "documents/OF-2025-1a0896.md",
-   "pagines": 2,
-   "paraules": 284,
-   "sha256": "0ac98e04269f9017",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18356721",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-CLAVEGUERAM"
@@ -283,48 +192,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-11-03",
    "url": "http://bop.diba.cat/anunci/3849923",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3849923",
-   "fitxer": "documents/OF-2025-2f7ba7.md",
-   "pagines": 2,
-   "paraules": 491,
-   "sha256": "ba8be3c5cf427982",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20557003",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IAE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IAE": [
-      "2"
-     ],
-     "OGGIR": [
-      "0"
-     ],
-     "TX-RESIDUS": [
-      "28"
-     ],
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-ACTIVITATS": [
-      "20"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -340,52 +226,25 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 3 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-22",
    "url": "http://bop.diba.cat/anunci/3877849",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877849",
-   "fitxer": "documents/OF-2025-6cfb52.md",
-   "pagines": 79,
-   "paraules": 31583,
-   "sha256": "0669bc6aa3e415eb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (79 pàgines). S'ha transcrit el que fa referència a Capellades (pàg. 1–79); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–79",
-   "pagines_text": 79,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20557003",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IAE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-AIGUA",
-     "TX-URBANISME",
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IAE": [
-      "2"
-     ],
-     "OGGIR": [
-      "49"
-     ],
-     "TX-RESIDUS": [
-      "28"
-     ],
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-URBANISME": [
-      "20"
-     ],
-     "TX-ACTIVITATS": [
-      "20"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -401,19 +260,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 22/12/2025 - OF núm. 29 (BOPB 0)",
    "data": "2026-05-04",
    "url": "http://bop.diba.cat/anunci/3935669",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3935669",
-   "fitxer": "documents/OF-2026-ac52e0.md",
-   "pagines": 3,
-   "paraules": 606,
-   "sha256": "cedbcc482c50513b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 3,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20557003",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -441,68 +300,25 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos i 6 sobre taxes (BOPB 0)",
    "data": "2026-11-04",
    "url": "http://bop.diba.cat/anunci/4011016",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011016",
-   "fitxer": "documents/OF-2026-33fdf1.md",
-   "pagines": 61,
-   "paraules": 33449,
-   "sha256": "5cc003bdaaba960c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (61 pàgines). S'ha transcrit el que fa referència a Capellades (pàg. 1–61); la resta del número són altres anuncis.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
-   "finestra": "1–61",
-   "pagines_text": 61,
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22436886",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "IIVTNU",
-     "TX-AIGUA",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-PARADES",
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "TX-AIGUA": [
-      "29"
-     ],
-     "TX-DOCUMENTS": [
-      "16"
-     ],
-     "TX-ACTIVITATS": [
-      "21"
-     ],
-     "TX-GUALS": [
-      "10"
-     ],
-     "TX-PARADES": [
-      "13"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "24"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
