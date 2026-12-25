@@ -1,0 +1,57 @@
+---
+id: "OR-2023-eb0ffa"
+tipus: "ordenances-reguladores"
+municipi: "08012"
+titol: "Reglament de règim del Consell Municipal d'Infants — Aprovació inicial de modificació (DOGC 8899)"
+data: "2023-04-20"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=958020&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=958020&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "6011a2c64b6a046c"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/10537444"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8899 - 20.4.2023 
+
+CVE-DOGC-A-23103107-2023 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT D'AVINYÓ** 
+
+### **ANUNCI pel qual se sotmet a informació pública l'aprovació inicial de la modificació del Reglament del Consell municipal d'infants.** 
+
+Aprovada inicialment la modificació del Reglament del Consell Municipal d'Infants d'Avinyó per acord del Ple de data 29 de març de 2023, de conformitat amb els articles 22.2.d) i 49 de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, 178 del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril, i 63 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals aprovat per Decret 179/1995, de 13 de juny, se sotmet l'expedient a informació pública pel termini de trenta dies, a comptar des de l'endemà de la seva publicació mitjançant anunci en el Butlletí Oficial de la Província, en el Diari Oficial de la Generalitat de Catalunya, i en el tauler d'anuncis de la Corporació, perquè els interessats puguin examinar l'expedient i formular les reclamacions i els suggeriments que estimin pertinents. 
+
+Durant dit termini podrà ser examinat per qualsevol interessat en les dependències municipals perquè es formulin les al·legacions que s'estimin pertinents. Així mateix, estarà a la disposició dels interessats a la seu electrònica d'aquest Ajuntament [adreça https://www.avinyo.cat]. 
+
+En el cas que no es presentin reclamacions o suggeriments contra la modificació inicial de dita Ordenança en el termini d'informació pública i audiència dels interessats, s'entendrà aprovat definitivament dit Acord. 
+
+El que es fa públic per a general coneixement, en compliment del preceptuat en els articles 178 del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril i 63 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals aprovat per Decret 179/1995, de 13 de juny. 
+
+Avinyó, 31 de març de 2023 
+
+Eudald Vilaseca Font 
+
+Alcalde 
+
+(23.103.107) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
