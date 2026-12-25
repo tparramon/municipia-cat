@@ -1,0 +1,241 @@
+# Graf de fonts de Arenys de Munt (Maresme).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08007"
+nom: "Arenys de Munt"
+comarca: "Maresme"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/arenysdemunt/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.arenysdemunt.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+diposits:
+  - "https://seu-e.cat/documents/"
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/economia-i-hisenda/973-ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "235 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.arenysdemunt.cat/transparencia/informacio-oficial/pressupost-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "197 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/512-promocio-economica/subvencions-de-promocio-economica"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "153 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/accio-social/subvencions-daccio-social"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "118 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/transparencia/informacio-oficial/ordenances-generals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "66 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/transparencia/informacio-oficial/dietes-dels-regidors"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "33 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/obres-publiques-i-planejament-urbanistic/subvencions-durbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "28 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/cultura/subvencions-de-cultura-"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "10 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/esports/subvencions-desports"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/obres-publiques-i-planejament-urbanistic/730-consell-durbanisme"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "22 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/igualtat--dona--lgbti/subvencions-digualtat--dona--lgbti"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/511-medi-ambient/subvencions-de-medi-ambient-"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.arenysdemunt.cat/arees/obres-publiques-i-planejament-urbanistic/planificacio-urbanistica"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/transparencia/informacio-oficial/ordenances-prestacions-patrimonials-publiques"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/transparencia/informacio-oficial/organigrama-de-lajuntament"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/cultura/arxiu-domenec-perramon"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/habitatge/reglament-dhabitatges-desocupats"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/arees/participacio/659-pressupostos-participatius"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/transparencia/area-de-transparencia/accio-de-govern-i-normativa"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/lajuntament/el-ple-municipal"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "180 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.arenysdemunt.cat/arees/obres-publiques-i-planejament-urbanistic"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "36 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.arenysdemunt.cat/lajuntament/resolucions-judicials"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "27 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.arenysdemunt.cat/lajuntament/pressupostos-participatius"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

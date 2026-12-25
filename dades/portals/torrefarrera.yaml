@@ -1,0 +1,211 @@
+# Graf de fonts de Torrefarrera (Segrià).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "25228"
+nom: "Torrefarrera"
+comarca: "Segrià"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/torrefarrera/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.torrefarrera.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 2
+    url: "https://www.torrefarrera.cat/ajuntament/informacio-economica/execucio-pressupostaria-trimestral"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/informacio-publica-ajuntament/modificacio-de-les-nnss-de-planejament-de-torrefarrera"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/subvecions-ajuntament/copy2_of_subvencions-previstes-nominativament-al-pressupost-2024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "7 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/contractes-menors/contractes-menors-2022"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/contractes-menors/contractes-menors-2023"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/contractes-menors/contractes-menors-2025"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/contractes-menors/copy_of_contractes-menors-2023"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/subvecions-ajuntament/subvencions-per-obres-de-rehabilitacio-als-habitatges-per-a-majors-de-65-anys"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/contractes-menors/contractes-menors-2021"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/subvecions-ajuntament/copy_of_subvencions-per-obres-de-rehabilitacio-als-habitatges-per-a-majors-de-65-anys"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/urbanisme-1/planejament"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/subvecions-ajuntament/subvencio-per-a-la-contractacio-i-lempreneduria"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/normativa-i-ordenances-muncipals"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "21 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.torrefarrera.cat/ajuntament/urbanisme-1"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/informacio-economica/control-financer/informe-de-resultats-de-control-financer"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "6 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/informacio-economica/control-financer/pla-anual-de-control-financer"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/informacio-economica/funcio-interventora/informe-anual-de-resultats-de-la-funcio-interventora"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/informacio-economica/informe-resum-anual-de-resultats-de-control-intern"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/informacio-economica/calendari-cobranca-dimpostos-i-taxes-municipals-2022"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.torrefarrera.cat/ajuntament/informacio-economica"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "8 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

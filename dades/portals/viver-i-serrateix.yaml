@@ -1,0 +1,112 @@
+# Graf de fonts de Viver i Serrateix (Berguedà).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08308"
+nom: "Viver i Serrateix"
+comarca: "Berguedà"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/viveriserrateix/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://viveriserrateix.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/index.php/informacio/actes/actes-de-ple/144-actes-del-2023"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/actualitat/2022-contractacio-a-traves-de-plans-locals-d-ocupacio-de-2-peons-de/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/actualitat/convovatoria-de-contractacio-a-traves-dels-plans-locals-d-ocupacio/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "5 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/actualitat/aprovacio-modificacio-oferta-publica-d-ocupacio-2022-i-plantilla-per/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/actualitat/contractacio-1-peo-de-de-manteniment-a-jornada-de-20-hores-setmanals/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/actualitat/convocatoria-ple-sessio-ordinaria-23-de-desembre-del-2026/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/actualitat/decret-2023-0035-autoritzacio-a-la-societat-de-cacadors-jloan/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/actualitat/llista-definitiva-d-admesos-i-exclosos-per-contractacio-de-2-peons/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://viveriserrateix.cat/actualitat/resolucio-d-alcaldia-aprovant-la-llista-provisional-d-admesos-al/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

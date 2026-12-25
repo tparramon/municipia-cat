@@ -209,6 +209,42 @@ arengades:
     node: "web"
     metode: "crawl-web"
     profunditat: 0
+    url: "https://www.calders.cat/ajuntament/ple-municipal/junta-de-govern-local-del-dia-10-de-febrer-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.calders.cat/ajuntament/ple-municipal/junta-de-govern-local-del-dia-10-de-marc-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.calders.cat/ajuntament/ple-municipal/junta-de-govern-local-del-dia-13-de-gener-de-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.calders.cat/ajuntament/ple-municipal/ple-extraordinari-dia-17-12-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
     url: "https://www.calders.cat/ajuntament/ple-municipal/ple-extraordinari-dia-21-10-2025.html"
     confianca: "verificat"
     comprovat: "2026-12-25"
@@ -236,6 +272,15 @@ arengades:
     node: "web"
     metode: "crawl-web"
     profunditat: 0
+    url: "https://www.calders.cat/ajuntament/ple-municipal/ple-ordinari-dia-08-04-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
     url: "https://www.calders.cat/ajuntament/ple-municipal/ple-ordinari-dia-08-07-2025.html"
     confianca: "verificat"
     comprovat: "2026-12-25"
@@ -246,6 +291,15 @@ arengades:
     metode: "crawl-web"
     profunditat: 0
     url: "https://www.calders.cat/ajuntament/ple-municipal/ple-ordinari-dia-16-12-2025.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.calders.cat/ajuntament/ple-municipal/ple-ordinari-dia-18-02-2025.html"
     confianca: "verificat"
     comprovat: "2026-12-25"
     nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
@@ -277,6 +331,15 @@ arengades:
     comprovat: "2026-12-25"
     nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.calders.cat/ajuntament/ple-municipal/ple-ordinari-dia-5-11-2024.html"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
   - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
     node: "web"
     metode: "crawl-web"
@@ -290,64 +353,46 @@ arengades:
     node: "web"
     metode: "crawl-web"
     profunditat: 1
-    url: "https://www.calders.cat/ajuntament/ple-municipal?pag=2"
+    url: "https://www.calders.cat/ajuntament/ple-municipal?lang=ca&pag=2"
     confianca: "verificat"
     comprovat: "2026-12-25"
-    nota: "18 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
   - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
     node: "web"
     metode: "crawl-web"
     profunditat: 1
-    url: "https://www.calders.cat/ajuntament/ple-municipal?pag=6"
+    url: "https://www.calders.cat/ajuntament/ple-municipal?lang=ca&pag=5"
     confianca: "verificat"
     comprovat: "2026-12-25"
-    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+    nota: "13 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
   - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
     node: "web"
     metode: "crawl-web"
     profunditat: 1
-    url: "https://www.calders.cat/ajuntament/ple-municipal?pag=7"
+    url: "https://www.calders.cat/ajuntament/ple-municipal?lang=ca&pag=6"
     confianca: "verificat"
     comprovat: "2026-12-25"
-    nota: "3 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+    nota: "13 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
   - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
     node: "web"
     metode: "crawl-web"
     profunditat: 1
-    url: "https://www.calders.cat/ajuntament/ple-municipal?pag=3"
+    url: "https://www.calders.cat/ajuntament/ple-municipal?lang=ca&pag=3"
     confianca: "verificat"
     comprovat: "2026-12-25"
-    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
   - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
     node: "web"
     metode: "crawl-web"
     profunditat: 1
-    url: "https://www.calders.cat/ajuntament/ple-municipal?pag=4"
+    url: "https://www.calders.cat/ajuntament/ple-municipal?lang=ca&pag=4"
     confianca: "verificat"
     comprovat: "2026-12-25"
-    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
-
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 1
-    url: "https://www.calders.cat/ajuntament/ple-municipal?pag=8"
-    confianca: "verificat"
-    comprovat: "2026-12-25"
-    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
-
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 1
-    url: "https://www.calders.cat/ajuntament/ple-municipal?pag=5"
-    confianca: "verificat"
-    comprovat: "2026-12-25"
-    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+    nota: "11 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
 notes: >
   Generat automàticament simulant el rastreig del web municipal amb el crawler de
