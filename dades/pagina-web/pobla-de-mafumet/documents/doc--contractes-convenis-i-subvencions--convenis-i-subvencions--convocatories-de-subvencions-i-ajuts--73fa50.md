@@ -1,0 +1,23 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--73fa50"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43109"
+titol: "ORGANIGRAMAPOLITICO-JUNY 2023"
+url: "https://www.poblamafumet.cat/wp-content/uploads/ORGANIGRAMAPOLITICO-JUNY-2023.pdf"
+data: "2023-06-22"
+pdf: "https://www.poblamafumet.cat/wp-content/uploads/ORGANIGRAMAPOLITICO-JUNY-2023.pdf"
+pagines: 1
+paraules: 201
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# <u>ORGANIGRAMA POLÍTIC</u> 
+
+
+<!-- Start of picture text -->
+ORGANIGRAMA POLÍTIC<br>ALCALDE<br>JOAN MARIA SARDÀ PADRELL<br>JOAN MARIA SARDÀ PADRELL<br>PLE<br>ESTEFANÍA SERRANO AGUDO<br>GOVERNACIÓ, PERSONAL , TRÀNSIT I SEGURETAT<br>MARTÍ MIRAVETE PUYO<br>ABEL LÓPEZ RIBERA<br>TANIA CARRETERO ERNESTO<br>SERGI MORENO AYMAMÍ<br>ESTEFANÍA SERRANO AGUDO BARBARA FRANCESCH BATISTA<br>JUNTA<br>MIREIA MORALES QUERALT<br>MARTÍ MIRAVETE PUYO<br>DE  DAVID OCAÑA CAVA<br>GOVERN ABEL LÓPEZ RIBERA DAVIDI MIRANDA GARCIA<br>JOSEP VERGE RALLO<br>ESTEFANIA SERRANO AGUDO       MARTÍ MIRAVETE PUYO           ABEL LÓPEZ RIBERA TANIA CARRETERO ERNESTO      SERGI MORENO AYMAMÍ  BARBARA FRANCESCH BATISTA MIREIA MORALES QUERALT          DAVID OCAÑA CAVA<br>REGIDORA I TINENT  REGIDOR I TINENT D’ALCALDE  REGIDOR I TINENT  REGIDORA REGIDOR REGIDORA REGIDORA REGIDOR<br>SEGON D’ALCALDE TERCER<br>D’ALCALDE PRIMER  Àrea de Cultura, Butlletí<br>Àrea de Brigada,  Àrea de Formació,  Àrea de Dinamització  Àrea d'Acció Social, Gent Gran Àrea d'Educació, Participació  Festes i tradicions<br>Esports, Joventut i Hisenda Conservació d'Espais  Biblioteca, Noves  laboral, empresa i salut Municipal i Medi Ambient      i Polítiques d'Igualtat social i Transparència<br>públics, Agricultura Tecnologies,<br>Protecció Civil<br><!-- End of picture text -->
+
