@@ -1,0 +1,401 @@
+---
+id: "AP-2019-8dfbda"
+tipus: "actes-de-ple"
+municipi: "08182"
+titol: "Acta del Ple ordinària del 28 de gener de 2019"
+data: "2019-01-28"
+font:
+  url: "https://media.seu-e.cat/acteca/818250006/2019/3f2804d7-72c9-43a8-9677-eb2b7825ace0/Acta%201-2019.pdf"
+  pdf: "https://media.seu-e.cat/acteca/818250006/2019/3f2804d7-72c9-43a8-9677-eb2b7825ace0/Acta%201-2019.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 33
+  pagines: 33
+  sha256: "0b824076eb4164a4"
+  extraccio: "text-natiu"
+  fitxa: null
+---
+
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+ACTA (TD10-010): **ACTA_SESSIO ORDINARIA 1/19 _24042019** 
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58 
+
+ESTAT 
+
+Codi per a validació: **91UQ1-EY5YJ-7PNK1 Pàgina 1 de 33** 
+
+1.- Moncunill Serra, Joaquim, Secretari-Interventor, del Ajuntament d'El Pont de Vilomara i Rocafort .Signat 30/04/2019 11:34 
+
+2.- Rodríguez martín, Cecilio, Alcalde, del Ajuntament d'El Pont de Vilomara i Rocafort.Signat 30/04/2019 12:58
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 3 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 4 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+ALTRES DADES
+
+<!-- pàgina 5 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+
+ALTRES DADES
+
+<!-- pàgina 6 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+
+ALTRES DADES
+
+<!-- pàgina 7 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+ALTRES DADES
+
+<!-- pàgina 8 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+
+ALTRES DADES
+
+<!-- pàgina 9 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+ALTRES DADES
+
+<!-- pàgina 10 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+
+ALTRES DADES
+
+<!-- pàgina 11 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 12 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 13 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 14 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 15 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+ALTRES DADES
+
+<!-- pàgina 16 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 17 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 18 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 19 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+ALTRES DADES
+
+<!-- pàgina 20 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 21 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 22 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+**APROVAT** 30/04/2019 12:58 
+
+ALTRES DADES
+
+<!-- pàgina 23 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58 
+
+
+1.- Moncunill Serra, Joaquim, Secretari-Interventor, del Ajuntament d'El Pont de Vilomara i Rocafort .Signat 30/04/2019 11:34 2.- Rodríguez martín, Cecilio, Alcalde, del Ajuntament d'El Pont de Vilomara i Rocafort.Signat 30/04/2019 12:58
+
+<!-- pàgina 24 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 25 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 26 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 27 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 28 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 29 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 30 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 31 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+
+ALTRES DADES 
+
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 32 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58
+
+<!-- pàgina 33 -->
+
+**DOCUMENT** 
+
+
+SIGNATURES 
+
+ALTRES DADES 
+
+**APROVAT** 30/04/2019 12:58

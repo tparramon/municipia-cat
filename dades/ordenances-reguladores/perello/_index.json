@@ -16,12 +16,12 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 85,
+  "total": 95,
   "amb_text": 81,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
-  "errors": 0,
+  "errors": 10,
   "pagines": 526,
   "ocr": 0,
   "pendents": 42
@@ -1454,6 +1454,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356433"
   },
   {
+   "id": "OR-2011-bcabce",
+   "titol": "Reglament municipal regulador de FIRABRIL — Anunci de referència (DOGC 6028)",
+   "data": "2011-12-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111220/11348096.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111220/11348096.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111220/11348096.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2011-81cb54",
    "titol": "Reglament municipal regulador de FIRABRIL — Anunci de referència (DOGC 6028)",
    "data": "2011-12-20",
@@ -1471,6 +1490,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/390220"
+  },
+  {
+   "id": "OR-2011-1418fd",
+   "titol": "Ordenança municipal reguladora del règim d'intervenció administrativa de les activitats i instal·lacions",
+   "data": "2011-12-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111220/T900_20111220_064_096.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111220/T900_20111220_064_096.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111220/T900_20111220_064_096.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2011-e9b56c",
@@ -1492,6 +1530,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390230"
   },
   {
+   "id": "OR-2011-6d0a8d",
+   "titol": "Reglament del Consell Escolar Municipal — Aprovació inicial de modificació (BOPT 288)",
+   "data": "2011-12-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111216/BOPT_20111216_006_006.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111216/BOPT_20111216_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111216/BOPT_20111216_006_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2011-d08238",
    "titol": "Reglament del Consell Escolar Municipal — Aprovació inicial de modificació (BOPT 288)",
    "data": "2011-12-16",
@@ -1511,6 +1568,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356433"
   },
   {
+   "id": "OR-2011-466a07",
+   "titol": "Reglament del Consell Escolar Municipal — Aprovació inicial de modificació (DOGC 6025)",
+   "data": "2011-12-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111215/11343053.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111215/11343053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111215/11343053.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2011-d3b74a",
    "titol": "Reglament del Consell Escolar Municipal — Aprovació inicial de modificació (DOGC 6025)",
    "data": "2011-12-15",
@@ -1528,6 +1604,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/356433"
+  },
+  {
+   "id": "OR-2011-1faf7f",
+   "titol": "Reglament municipal regulador de FIRABRIL — Aprovació definitiva (BOPT 285)",
+   "data": "2011-12-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111213/BOPT_20111213_022_023.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111213/BOPT_20111213_022_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111213/BOPT_20111213_022_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2011-87938f",
@@ -1568,6 +1663,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390220"
   },
   {
+   "id": "OR-2011-12a69c",
+   "titol": "Reglament municipal regulador de FIRABRIL — Aprovació inicial (BOPT 234)",
+   "data": "2011-10-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_010_010.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_010_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2011-798b2a",
    "titol": "Reglament municipal regulador de FIRABRIL — Aprovació inicial (DOGC 5980)",
    "data": "2011-10-07",
@@ -1585,6 +1699,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/390220"
+  },
+  {
+   "id": "OR-2011-922188",
+   "titol": "Reglament municipal regulador de FIRABRIL — Aprovació inicial (DOGC 5980)",
+   "data": "2011-10-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276083.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276083.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276083.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2011-adfdd4",
@@ -1606,6 +1739,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390230"
   },
   {
+   "id": "OR-2011-84869f",
+   "titol": "Ordenança municipal reguladora del règim d'intervenció administrativa de les activitats i instal·lacions — Aprovació inicial (DOGC 5980)",
+   "data": "2011-10-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276082.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276082.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276082.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2011-b0c4b8",
    "titol": "Ordenança reguladora de la prestació del servei d'escola bressol municipal — Aprovació inicial de modificació (BOPT 131)",
    "data": "2011-06-07",
@@ -1625,6 +1777,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/385072"
   },
   {
+   "id": "OR-2011-74680e",
+   "titol": "Ordenança reguladora de la prestació del servei d'escola bressol municipal — Aprovació inicial de modificació (BOPT 131)",
+   "data": "2011-06-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/06/20110607/BOPT_20110607_012_012.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/06/20110607/BOPT_20110607_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/06/20110607/BOPT_20110607_012_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "OR-2010-a812b4",
    "titol": "Ordenança de circulació en vies urbanes — Aprovació definitiva de modificació — Article 42 (BOPT 203)",
    "data": "2010-09-02",
@@ -1642,6 +1813,25 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/170140"
+  },
+  {
+   "id": "OR-2010-d408f6",
+   "titol": "Ordenança de circulació en vies urbanes — Aprovació definitiva de modificació — Article 42 (BOPT 203)",
+   "data": "2010-09-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/09/20100902/BOPT_20100902_014_016.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/09/20100902/BOPT_20100902_014_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/09/20100902/BOPT_20100902_014_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

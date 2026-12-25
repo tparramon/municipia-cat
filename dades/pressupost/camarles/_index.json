@@ -16,12 +16,12 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 90,
+  "total": 100,
   "amb_text": 90,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 10,
   "pagines": 122,
   "ocr": 0,
   "pendents": 24
@@ -1549,6 +1549,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/410726"
   },
   {
+   "id": "PR-2011-0941d5",
+   "titol": "Pressupost i plantilla per a l'any 2010",
+   "data": "2011-12-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111210/BOPT_20111210_020_020.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111210/BOPT_20111210_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111210/BOPT_20111210_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2011-c7abf4",
    "titol": "Pressupost i plantilla per a l'any 2010",
    "data": "2011-12-10",
@@ -1566,6 +1585,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/360764"
+  },
+  {
+   "id": "PR-2011-488fca",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva (BOPT 211)",
+   "data": "2011-09-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/09/20110913/BOPT_20110913_005_005.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/09/20110913/BOPT_20110913_005_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/09/20110913/BOPT_20110913_005_005.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2011-dde3c3",
@@ -1587,6 +1625,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/387793"
   },
   {
+   "id": "PR-2011-bc30b2",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial (BOPT 177)",
+   "data": "2011-08-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/08/20110802/BOPT_20110802_010_010.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/08/20110802/BOPT_20110802_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/08/20110802/BOPT_20110802_010_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2011-c3e74b",
    "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial (BOPT 177)",
    "data": "2011-08-02",
@@ -1606,6 +1663,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/387793"
   },
   {
+   "id": "PR-2011-9163bc",
+   "titol": "Pressupost  i plantilla per a l'any 2009",
+   "data": "2011-04-01",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110401/BOPT_20110401_008_009.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110401/BOPT_20110401_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110401/BOPT_20110401_008_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2011-a31630",
    "titol": "Pressupost  i plantilla per a l'any 2009",
    "data": "2011-04-01",
@@ -1623,6 +1699,25 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/334175"
+  },
+  {
+   "id": "PR-2010-9394f0",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPT 185)",
+   "data": "2010-08-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100811/BOPT_20100811_022_022.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100811/BOPT_20100811_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100811/BOPT_20100811_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2010-04b4fd",
@@ -1663,6 +1758,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/360764"
   },
   {
+   "id": "PR-2010-48bb03",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPT 162)",
+   "data": "2010-07-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100715/BOPT_20100715_022_022.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100715/BOPT_20100715_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100715/BOPT_20100715_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2010-3751a0",
    "titol": "Pressupost  i plantilla per a l'any 2008",
    "data": "2010-06-10",
@@ -1680,6 +1794,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/304311"
+  },
+  {
+   "id": "PR-2010-4761a6",
+   "titol": "Pressupost  i plantilla per a l'any 2008",
+   "data": "2010-06-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100610/BOPT_20100610_011_011.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100610/BOPT_20100610_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100610/BOPT_20100610_011_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "PR-2009-19a4d1",
@@ -1701,6 +1834,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/334175"
   },
   {
+   "id": "PR-2009-81748e",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPT 172)",
+   "data": "2009-07-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090727/BOPT_20090727_005_006.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090727/BOPT_20090727_005_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090727/BOPT_20090727_005_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2009-a5042e",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPT 133)",
    "data": "2009-06-10",
@@ -1720,6 +1872,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/334175"
   },
   {
+   "id": "PR-2009-b7df80",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPT 133)",
+   "data": "2009-06-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090610/BOPT_20090610_020_021.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090610/BOPT_20090610_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090610/BOPT_20090610_020_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "PR-2009-40177c",
    "titol": "Pressupost i plantilla per a l'any 2007",
    "data": "2009-03-25",
@@ -1737,6 +1908,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/250558"
+  },
+  {
+   "id": "PR-2009-91c44d",
+   "titol": "Pressupost i plantilla per a l'any 2007",
+   "data": "2009-03-25",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090325/BOPT_20090325_019_019.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090325/BOPT_20090325_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090325/BOPT_20090325_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

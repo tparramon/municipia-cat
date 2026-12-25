@@ -528,13 +528,13 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 388,
+  "total": 389,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 388,
+  "documents": 389,
   "documents_text": 327,
   "sense_text": 1,
-  "errors": 58,
+  "errors": 59,
   "paraules": 1788748,
   "actualitzat": null,
   "seccions_amb_data": 0,
@@ -545,6 +545,25 @@
   "pagines_pdf": 5220
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73f251",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08032",
+   "titol": "Certificat d&#039;acord de Ple del 28.07.2025 FESTES LOCALS 2026",
+   "url": "https://caldetes.eadministracio.cat/preview-document/f0563e3f-fe97-4dbd-931a-3b112da30610",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/3f2f18e2-32e0-4baa-b144-fc523a61e2df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 321,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c09fc861fd1015c88169aa1d50e70dc101b1fb1034cee3d13182c814ff9a550a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73f251.md"
+  },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--aaa25c",
    "classe": "document",
@@ -565,23 +584,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--aaa25c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73f251",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--368f7a",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "Certificat d&#039;acord de Ple del 28.07.2025 FESTES LOCALS 2026",
-   "url": "https://caldetes.eadministracio.cat/preview-document/f0563e3f-fe97-4dbd-931a-3b112da30610",
+   "titol": "Anunci BASES AJUTS ESCOLARS MUNICIPALS 2026-2027",
+   "url": "https://caldetes.eadministracio.cat/preview-document/074beff6-5688-4d81-89da-0410ca3db3dd",
    "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/3f2f18e2-32e0-4baa-b144-fc523a61e2df/",
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/01e7f1db-769d-4e26-bd77-ace0a4c148f2/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 321,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "c09fc861fd1015c88169aa1d50e70dc101b1fb1034cee3d13182c814ff9a550a",
+   "paraules": 6711,
+   "pagines": 22,
+   "extraccio": "mixt",
+   "sha256": "420a8f128aeea2379ddee7f2524641ae65afb16210e2ba464e4fe4d4d298af3c",
    "format": "pdf",
+   "avisos": "1 de 22 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73f251.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--368f7a.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--106281",
@@ -661,26 +681,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--fe873c.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--4c5a98",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "08032",
-   "titol": "e_118. Llistat definitiu JURAT POPULAR",
-   "url": "https://caldetes.eadministracio.cat/preview-document/e58ca61e-87bc-42c7-a181-b67d08456aa0",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/635c47e9-8b0b-4c4b-aea6-da0f351cd7dd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 574,
-   "pagines": 3,
-   "extraccio": "ocr",
-   "sha256": "2f86ca48e165302cf925b9523371545645c34033590772b629995dfd70d8b3f1",
-   "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--4c5a98.md"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--13ece8",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -700,23 +700,24 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--13ece8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--a7e8f0",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--4c5a98",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "08032",
-   "titol": "Bases X Concurs disfresses i comparses 2026",
-   "url": "https://caldetes.eadministracio.cat/preview-document/d3de31b2-0d86-4112-956d-064fb760ebf4",
+   "titol": "e_118. Llistat definitiu JURAT POPULAR",
+   "url": "https://caldetes.eadministracio.cat/preview-document/e58ca61e-87bc-42c7-a181-b67d08456aa0",
    "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/8d015b1b-68ea-4e22-b3aa-5e92bcc6a89f/",
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/635c47e9-8b0b-4c4b-aea6-da0f351cd7dd/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1276,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "13ff3f63d3a201d3ad5f42f3c6e7914055e1009e1aff46925fc1a94ac641c30d",
+   "paraules": 574,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "2f86ca48e165302cf925b9523371545645c34033590772b629995dfd70d8b3f1",
    "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a7e8f0.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--4c5a98.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--843ab6",
@@ -757,6 +758,25 @@
    "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f0918c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--a7e8f0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08032",
+   "titol": "Bases X Concurs disfresses i comparses 2026",
+   "url": "https://caldetes.eadministracio.cat/preview-document/d3de31b2-0d86-4112-956d-064fb760ebf4",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/8d015b1b-68ea-4e22-b3aa-5e92bcc6a89f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1276,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "13ff3f63d3a201d3ad5f42f3c6e7914055e1009e1aff46925fc1a94ac641c30d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a7e8f0.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ea1de3",
@@ -816,25 +836,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--55fa5a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--939913",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "DECRET 2025-0522 [DECRET TINENT alcalde]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/f958d091-9430-4742-8fb9-9df91bfe0caf",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/5cbb2bd3-e55d-4491-b67b-dfd8033563a0/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 579,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "d5f3653dd3b9c993c215fe163306ffadb185ff9f0ccc07b9c269a438f1c3dc27",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--939913.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0593e5",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -892,6 +893,25 @@
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--89111c)."
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--939913",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "DECRET 2025-0522 [DECRET TINENT alcalde]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/f958d091-9430-4742-8fb9-9df91bfe0caf",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/5cbb2bd3-e55d-4491-b67b-dfd8033563a0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 579,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d5f3653dd3b9c993c215fe163306ffadb185ff9f0ccc07b9c269a438f1c3dc27",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--939913.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad25b3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -930,25 +950,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c3759e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5a830d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08032",
-   "titol": "ESTATUTS CONSELL ESCOLAR MUNICIPAL",
-   "url": "https://caldetes.eadministracio.cat/preview-document/0f7f974a-87b4-4e71-9f27-9e23bd82fcca",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/5fef648e-d40d-42e1-82b8-248497040827/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2372,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "b04c7707e6626636f7f1df7ef297ef2130910682f30703eb24b7771920555b71",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5a830d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8b1850",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -967,6 +968,25 @@
    "avisos": "9 de 9 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8b1850.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5a830d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08032",
+   "titol": "ESTATUTS CONSELL ESCOLAR MUNICIPAL",
+   "url": "https://caldetes.eadministracio.cat/preview-document/0f7f974a-87b4-4e71-9f27-9e23bd82fcca",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/5fef648e-d40d-42e1-82b8-248497040827/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2372,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b04c7707e6626636f7f1df7ef297ef2130910682f30703eb24b7771920555b71",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5a830d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d24add",
@@ -1086,25 +1106,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b0251a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--57a267",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08032",
-   "titol": "ANUNCI 2026-0026 [ANUNCI festes locals 2027]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/5af7e47d-09d1-4ea3-b4e0-11e506b341bc",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/5fef648e-d40d-42e1-82b8-248497040827/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 109,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "67a470e7a73080fbaae0f92df9097fc9f1031a57c78031a38ee843cfac9b0c8c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--57a267.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a15c22",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1122,6 +1123,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a15c22.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--57a267",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08032",
+   "titol": "ANUNCI 2026-0026 [ANUNCI festes locals 2027]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/5af7e47d-09d1-4ea3-b4e0-11e506b341bc",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/5fef648e-d40d-42e1-82b8-248497040827/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 109,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "67a470e7a73080fbaae0f92df9097fc9f1031a57c78031a38ee843cfac9b0c8c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--57a267.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--36426a",
@@ -1162,25 +1182,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cad14a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--7fb859",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08032",
-   "titol": "ANUNCI 2021-0016 [ANUNCI Reconeixement Extrajudicial Crèdit 2020]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/2d7a1433-85a3-49c7-a969-f3a64218046c",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/8149a905-0bc4-4e69-b8e9-98ab16fd99bd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 171,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "1ce9965fc45663f3fc9738ed3f8bacef1517bbd7f6c8fbe6ac17d3600687ad73",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7fb859.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--3f9b88",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1199,6 +1200,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3f9b88.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--7fb859",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08032",
+   "titol": "ANUNCI 2021-0016 [ANUNCI Reconeixement Extrajudicial Crèdit 2020]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/2d7a1433-85a3-49c7-a969-f3a64218046c",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/8149a905-0bc4-4e69-b8e9-98ab16fd99bd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 171,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1ce9965fc45663f3fc9738ed3f8bacef1517bbd7f6c8fbe6ac17d3600687ad73",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7fb859.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--edcb88",
@@ -1353,24 +1373,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--497ec5.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--368f7a",
+   "id": "doc--gestio-economica--pressupost--pressupost--31dc1e",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08032",
-   "titol": "Anunci BASES AJUTS ESCOLARS MUNICIPALS 2026-2027",
-   "url": "https://caldetes.eadministracio.cat/preview-document/074beff6-5688-4d81-89da-0410ca3db3dd",
+   "titol": "2021 MEMORIA",
+   "url": "https://caldetes.eadministracio.cat/preview-document/bdf22e62-5c94-42ed-9e41-bf998763b547",
    "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/01e7f1db-769d-4e26-bd77-ace0a4c148f2/",
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/339a66cf-fcd8-4e88-bd3f-a43940ddf322/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 6711,
-   "pagines": 22,
-   "extraccio": "mixt",
-   "sha256": "420a8f128aeea2379ddee7f2524641ae65afb16210e2ba464e4fe4d4d298af3c",
+   "paraules": 36,
+   "pagines": 468,
+   "extraccio": "text-natiu",
+   "sha256": "2ad767723996c64c4aa75eb9b154d69fa397a855172f554637b411eb63cce3f7",
    "format": "pdf",
-   "avisos": "1 de 22 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "Document gran (468 pàgines, plànols o imatges): 467 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--368f7a.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--31dc1e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--886426",
@@ -1390,25 +1410,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--886426.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--77b6a8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "08032",
-   "titol": "ANUNCI 2023-0048 [Anunci de la convocatòria]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/fcbaa20b-cef7-4ee9-a573-40aa7cfdc03a",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/339a66cf-fcd8-4e88-bd3f-a43940ddf322/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 164,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c55cf10e754c937b4b7cb44f5e58f451c3c31c68722d0cf22e0964adad5ff217",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--77b6a8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--5150c9",
@@ -1447,6 +1448,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a03f3c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--77b6a8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08032",
+   "titol": "ANUNCI 2023-0048 [Anunci de la convocatòria]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/fcbaa20b-cef7-4ee9-a573-40aa7cfdc03a",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/339a66cf-fcd8-4e88-bd3f-a43940ddf322/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 164,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c55cf10e754c937b4b7cb44f5e58f451c3c31c68722d0cf22e0964adad5ff217",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--77b6a8.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--a699e5",
@@ -1629,26 +1649,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e80b94.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d80cb5",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "08032",
-   "titol": "Exp. 881/2017ACTA OBERTURA SOBRE 2 SALVAMENT PLATGES - 2017",
-   "url": "https://caldetes.eadministracio.cat/preview-document/ddeac0af-eb12-4548-ba2e-c185d6108afb",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/bd5bb65f-5b92-4103-abf3-dbac9f1b1aeb/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 460,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "7218328735a65c5ad4d26aaab1a10a8ed8270fffbb46b8cefcf55405ddf56dde",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d80cb5.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d90e74",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -1703,6 +1703,26 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--2b972e.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d80cb5",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08032",
+   "titol": "Exp. 881/2017ACTA OBERTURA SOBRE 2 SALVAMENT PLATGES - 2017",
+   "url": "https://caldetes.eadministracio.cat/preview-document/ddeac0af-eb12-4548-ba2e-c185d6108afb",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/bd5bb65f-5b92-4103-abf3-dbac9f1b1aeb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 460,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "7218328735a65c5ad4d26aaab1a10a8ed8270fffbb46b8cefcf55405ddf56dde",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d80cb5.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--8625f8",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -1715,20 +1735,6 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--8625f8.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--88a80d",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "08032",
-   "titol": "Exp. 516/2020 ACTA Mesa valoració sobre A i obertura sobre B LICITACIÓ PREMSA",
-   "url": "https://caldetes.eadministracio.cat/preview-document/412b5399-035b-4fb4-b387-b6b5fd596397",
-   "pagines": 5,
-   "paraules": 1311,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--88a80d.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--b3126a",
@@ -1745,18 +1751,18 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--b3126a.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5b4cee",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--88a80d",
    "classe": "document",
    "tipus": "pagina-sede",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
    "ine": "08032",
-   "titol": "Exp. 516/2020 ACTA Mesa valoració sobre A i requeriment ofertes anormalment baixesContracte del servei de premsa i comunicació Corporativa",
-   "url": "https://caldetes.eadministracio.cat/preview-document/bc60a3f3-85e1-4b3c-8802-e88591e0a740",
+   "titol": "Exp. 516/2020 ACTA Mesa valoració sobre A i obertura sobre B LICITACIÓ PREMSA",
+   "url": "https://caldetes.eadministracio.cat/preview-document/412b5399-035b-4fb4-b387-b6b5fd596397",
    "pagines": 5,
-   "paraules": 1380,
+   "paraules": 1311,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5b4cee.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--88a80d.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--609b85",
@@ -1815,6 +1821,20 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--0fa133.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5b4cee",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08032",
+   "titol": "Exp. 516/2020 ACTA Mesa valoració sobre A i requeriment ofertes anormalment baixesContracte del servei de premsa i comunicació Corporativa",
+   "url": "https://caldetes.eadministracio.cat/preview-document/bc60a3f3-85e1-4b3c-8802-e88591e0a740",
+   "pagines": 5,
+   "paraules": 1380,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5b4cee.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--717ea5",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -1843,20 +1863,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ce028d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a0dabd",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08032",
-   "titol": "ANUNCI_Aprovació conveni col.laboració CCM",
-   "url": "https://caldetes.eadministracio.cat/preview-document/541bab55-6ed7-4f4e-9833-9990f7bb009a",
-   "pagines": 11,
-   "paraules": 4575,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a0dabd.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--705238",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -1869,6 +1875,20 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--705238.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a0dabd",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08032",
+   "titol": "ANUNCI_Aprovació conveni col.laboració CCM",
+   "url": "https://caldetes.eadministracio.cat/preview-document/541bab55-6ed7-4f4e-9833-9990f7bb009a",
+   "pagines": 11,
+   "paraules": 4575,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a0dabd.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--662105",
@@ -2053,20 +2073,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--debbcd.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4c94eb",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08032",
-   "titol": "PROPOSTA APROVACIÓ DEL CONVENI DE COL.LABORACIÓ ENTRE L’ AJUNTAMENT DE CALDES D’ ESTRAC I HUMANA-FUNDACIÓN PARA EL PUEBLO PER LA GESTIÓ DE RECOLLIDA DE ROBA USADA, EL FOMENT DEL RECICLATGE I EL COMPORTAMENT SOSTENIBLE-febrer 2025",
-   "url": "https://caldetes.eadministracio.cat/preview-document/cf7ca28a-e33d-4903-a6b9-d8121f3be72c",
-   "pagines": 9,
-   "paraules": 2554,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4c94eb.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cb7418",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -2151,18 +2157,18 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--9c3475.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bc55ed",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4c94eb",
    "classe": "document",
    "tipus": "pagina-sede",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08032",
-   "titol": "Certificat d&#039;acord_Exp.47/2025",
-   "url": "https://caldetes.eadministracio.cat/preview-document/a59756d2-35e6-4cb8-842d-d4fad31afab0",
-   "pagines": 11,
-   "paraules": 3211,
+   "titol": "PROPOSTA APROVACIÓ DEL CONVENI DE COL.LABORACIÓ ENTRE L’ AJUNTAMENT DE CALDES D’ ESTRAC I HUMANA-FUNDACIÓN PARA EL PUEBLO PER LA GESTIÓ DE RECOLLIDA DE ROBA USADA, EL FOMENT DEL RECICLATGE I EL COMPORTAMENT SOSTENIBLE-febrer 2025",
+   "url": "https://caldetes.eadministracio.cat/preview-document/cf7ca28a-e33d-4903-a6b9-d8121f3be72c",
+   "pagines": 9,
+   "paraules": 2554,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bc55ed.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4c94eb.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--480178",
@@ -2333,6 +2339,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9f57ca.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bc55ed",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08032",
+   "titol": "Certificat d&#039;acord_Exp.47/2025",
+   "url": "https://caldetes.eadministracio.cat/preview-document/a59756d2-35e6-4cb8-842d-d4fad31afab0",
+   "pagines": 11,
+   "paraules": 3211,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bc55ed.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9eeb42",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -2345,20 +2365,6 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9eeb42.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--15c343",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08032",
-   "titol": "20250505_PU_Les_Escoles_Caldes_dEstracR6-Doc.1.Memoria2",
-   "url": "https://caldetes.eadministracio.cat/preview-document/2a25db96-afd8-4721-98fc-644ec3023159",
-   "pagines": 236,
-   "paraules": 98371,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--15c343.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--257c7c",
@@ -2403,24 +2409,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--10a627.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3daa89",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--15c343",
    "classe": "document",
+   "tipus": "pagina-sede",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "08032",
-   "titol": "20250505_PU_Les_Escoles_Caldes_dEstracR6-Doc.2.Planols2",
-   "url": "https://caldetes.eadministracio.cat/preview-document/e9d11ce7-2466-4153-93e7-b85395c54fd1",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/03681b0e-355b-4015-8eb0-499c76350b87/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4896,
-   "pagines": 47,
+   "titol": "20250505_PU_Les_Escoles_Caldes_dEstracR6-Doc.1.Memoria2",
+   "url": "https://caldetes.eadministracio.cat/preview-document/2a25db96-afd8-4721-98fc-644ec3023159",
+   "pagines": 236,
+   "paraules": 98371,
    "extraccio": "text-natiu",
-   "sha256": "7540934dc9a6ab5d6178036b6487eacb392857eaffc13094333c70eac71f912d",
-   "format": "pdf",
-   "avisos": "S'ha fet OCR de 0 pagines i 29 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3daa89.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--15c343.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c0b357",
@@ -2613,6 +2613,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--77acfe.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3daa89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08032",
+   "titol": "20250505_PU_Les_Escoles_Caldes_dEstracR6-Doc.2.Planols2",
+   "url": "https://caldetes.eadministracio.cat/preview-document/e9d11ce7-2466-4153-93e7-b85395c54fd1",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/03681b0e-355b-4015-8eb0-499c76350b87/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4896,
+   "pagines": 47,
+   "extraccio": "text-natiu",
+   "sha256": "7540934dc9a6ab5d6178036b6487eacb392857eaffc13094333c70eac71f912d",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 29 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3daa89.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--91a2e6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2651,25 +2671,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--742dbe.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a32a82",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08032",
-   "titol": "E/000748-2023 APO_Calendari Caldes d&#039;Estrac.pdf",
-   "url": "https://caldetes.eadministracio.cat/preview-document/107aa7d1-23aa-4fd4-9c2f-c3516a72200b",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/5a08b0d3-01f6-4999-a85a-1267ab582e8f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 104,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6462a6a61d76e0844f2daa0599b7616c8285829376efe64bc2d8b56d8101389f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a32a82.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2f5941",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2687,6 +2688,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2f5941.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a32a82",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08032",
+   "titol": "E/000748-2023 APO_Calendari Caldes d&#039;Estrac.pdf",
+   "url": "https://caldetes.eadministracio.cat/preview-document/107aa7d1-23aa-4fd4-9c2f-c3516a72200b",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/5a08b0d3-01f6-4999-a85a-1267ab582e8f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 104,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6462a6a61d76e0844f2daa0599b7616c8285829376efe64bc2d8b56d8101389f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a32a82.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--84b10d",
@@ -2806,25 +2826,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--29625c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d9ce22",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08032",
-   "titol": "Acord JGL - Exp. 224-2025 - Aprovació definitiva projecte",
-   "url": "https://caldetes.eadministracio.cat/preview-document/b307c300-5ef4-4a61-915b-44d6eb1af9bb",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/5a08b0d3-01f6-4999-a85a-1267ab582e8f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1695,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f40e6c1ba362ad9c2398a76502e468d43c4bd461c51cb1281c481cb0aa9c5c82",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d9ce22.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5de455",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2842,6 +2843,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5de455.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d9ce22",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08032",
+   "titol": "Acord JGL - Exp. 224-2025 - Aprovació definitiva projecte",
+   "url": "https://caldetes.eadministracio.cat/preview-document/b307c300-5ef4-4a61-915b-44d6eb1af9bb",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/5a08b0d3-01f6-4999-a85a-1267ab582e8f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1695,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f40e6c1ba362ad9c2398a76502e468d43c4bd461c51cb1281c481cb0aa9c5c82",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d9ce22.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9864c2",
@@ -2998,25 +3018,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3468f0.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--edfdfb",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "ANUNCI 2026-0047 [ANUNCI calendari JGL 2027]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/4cfbc44f-81a7-4cdd-a638-5be3b1bcac13",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/6ad81155-6450-4958-a1dc-981d1221bbd6/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 135,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5b49905a260f7fea2052b8ff1762ed9def190216b185199cb5e37668c98baf53",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--edfdfb.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b64db4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3034,6 +3035,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3468f0)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--edfdfb",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "ANUNCI 2026-0047 [ANUNCI calendari JGL 2027]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/4cfbc44f-81a7-4cdd-a638-5be3b1bcac13",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/6ad81155-6450-4958-a1dc-981d1221bbd6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 135,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5b49905a260f7fea2052b8ff1762ed9def190216b185199cb5e37668c98baf53",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--edfdfb.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--067cf1",
@@ -3074,25 +3094,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--688ab6.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d93b03",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "DECRET 2025-0673 Revocació de delegació de competències a la regidora Marta Romero Soriano",
-   "url": "https://caldetes.eadministracio.cat/preview-document/1a8528a6-2dd6-4c71-9718-858a851e4e37",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/e0dd25a8-14d1-4ef7-ba52-9535dc04d681/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 386,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3983b55d910a6c15ea3c9d85f73fcee0bc2627130679a079fb09420dd3436a05",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d93b03.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f28bf9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3110,6 +3111,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f28bf9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d93b03",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "DECRET 2025-0673 Revocació de delegació de competències a la regidora Marta Romero Soriano",
+   "url": "https://caldetes.eadministracio.cat/preview-document/1a8528a6-2dd6-4c71-9718-858a851e4e37",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/e0dd25a8-14d1-4ef7-ba52-9535dc04d681/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 386,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3983b55d910a6c15ea3c9d85f73fcee0bc2627130679a079fb09420dd3436a05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d93b03.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6fe853",
@@ -3168,25 +3188,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--456c54.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6bf8db",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Certificat d&#039;acord de PLE aprovació organigrama i fitxes descriptives del lloc de treball",
-   "url": "https://caldetes.eadministracio.cat/preview-document/3c2033f4-ab3b-4fa5-9736-806716a87cd9",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/1bec37bd-f57c-44ba-a1a2-16f6538da8a1/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 602,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "a8f17ee76716b1a6745191d32e858e78b9e67387c08e14e17df58f2ecb5140d7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6bf8db.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--739c7a",
@@ -3675,24 +3676,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--80cb12.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8755d5",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6bf8db",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "ORDENANÇA DE CREACIÓ I FUNCIONAMENT DEL REGISTRE ELECTRÒNIC MUNICIPAL",
-   "url": "https://caldetes.eadministracio.cat/preview-document/81bc69df-73cb-430a-a501-013d68a8bd58",
+   "titol": "Certificat d&#039;acord de PLE aprovació organigrama i fitxes descriptives del lloc de treball",
+   "url": "https://caldetes.eadministracio.cat/preview-document/3c2033f4-ab3b-4fa5-9736-806716a87cd9",
    "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/1bec37bd-f57c-44ba-a1a2-16f6538da8a1/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1435,
-   "pagines": 5,
-   "extraccio": "mixt",
-   "sha256": "eb3f1640ca0e0f83bc2223017e5d714a05eee7f514cb384013fee035277e6856",
+   "paraules": 602,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a8f17ee76716b1a6745191d32e858e78b9e67387c08e14e17df58f2ecb5140d7",
    "format": "pdf",
-   "avisos": "2 de 5 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8755d5.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6bf8db.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--10463d",
@@ -3714,6 +3714,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--10463d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8755d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08032",
+   "titol": "ORDENANÇA DE CREACIÓ I FUNCIONAMENT DEL REGISTRE ELECTRÒNIC MUNICIPAL",
+   "url": "https://caldetes.eadministracio.cat/preview-document/81bc69df-73cb-430a-a501-013d68a8bd58",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1435,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "eb3f1640ca0e0f83bc2223017e5d714a05eee7f514cb384013fee035277e6856",
+   "format": "pdf",
+   "avisos": "2 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8755d5.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5cb9d2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3732,26 +3752,6 @@
    "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5cb9d2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f17bc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08032",
-   "titol": "ORDENANA_A_SIGNADA___venda_ambulant___rectificada_26.04.17",
-   "url": "https://caldetes.eadministracio.cat/preview-document/1da50c8c-a3b3-4214-968b-08473be07092",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 9069,
-   "pagines": 20,
-   "extraccio": "ocr",
-   "sha256": "6f4a61d582b8c70025cd0844e2c483bc32bc4a04659d2d4f981b0e8ba86fee8c",
-   "format": "pdf",
-   "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f17bc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a36463",
@@ -3793,23 +3793,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--998f63.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1e4e3d",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f17bc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08032",
-   "titol": "Ordenanca Soroll i Vibracions - modificada 16.12.2019 - signada",
-   "url": "https://caldetes.eadministracio.cat/preview-document/cba14e8b-71c2-4ada-8012-1aaed6b81383",
+   "titol": "ORDENANA_A_SIGNADA___venda_ambulant___rectificada_26.04.17",
+   "url": "https://caldetes.eadministracio.cat/preview-document/1da50c8c-a3b3-4214-968b-08473be07092",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 6756,
+   "paraules": 9069,
    "pagines": 20,
-   "extraccio": "text-natiu",
-   "sha256": "289092b8638d7707a2bc7cb7ece3afa1f0d78695782928e07edfa95c35d618fb",
+   "extraccio": "ocr",
+   "sha256": "6f4a61d582b8c70025cd0844e2c483bc32bc4a04659d2d4f981b0e8ba86fee8c",
    "format": "pdf",
+   "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1e4e3d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f17bc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7b54ad",
@@ -3830,6 +3831,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7b54ad.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1e4e3d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08032",
+   "titol": "Ordenanca Soroll i Vibracions - modificada 16.12.2019 - signada",
+   "url": "https://caldetes.eadministracio.cat/preview-document/cba14e8b-71c2-4ada-8012-1aaed6b81383",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6756,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "289092b8638d7707a2bc7cb7ece3afa1f0d78695782928e07edfa95c35d618fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1e4e3d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b005bd",
@@ -3868,25 +3888,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2cdb2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a10826",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08032",
-   "titol": "ORDENANÇA REG. CARREGADORS ELECTRICS",
-   "url": "https://caldetes.eadministracio.cat/preview-document/e32bd2b5-9902-43cc-b4a0-9840cd180eaa",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1533,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "9662dc83333eb21482d49ef576e0c26264e9523b63487c2ab87be581b9cddb6d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a10826.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a22490",
@@ -3946,6 +3947,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--68fcab.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a10826",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08032",
+   "titol": "ORDENANÇA REG. CARREGADORS ELECTRICS",
+   "url": "https://caldetes.eadministracio.cat/preview-document/e32bd2b5-9902-43cc-b4a0-9840cd180eaa",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1533,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9662dc83333eb21482d49ef576e0c26264e9523b63487c2ab87be581b9cddb6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a10826.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c9b33",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3963,25 +3983,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c9b33.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e1582b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08032",
-   "titol": "ANUNCI 2024-0061 Ordenança reguladora de l&#039;ús de les platges",
-   "url": "https://caldetes.eadministracio.cat/preview-document/e4293575-75e3-4e64-b431-6f5e4e819998",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 7930,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "ccd0eb065af1977bbfdbe3b6d0d291e680bf7700168a23a8165b570581229d24",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e1582b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d8c378",
@@ -4004,49 +4005,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d8c378.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0298d",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e1582b",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08032",
-   "titol": "Anunci d’exposició publica dels acords provisionals de modificació de les ordenances fiscals per a l’any 2024",
-   "url": "https://caldetes.eadministracio.cat/preview-document/d44161bd-3687-4db4-afe0-e9cd76a7c18e",
+   "titol": "ANUNCI 2024-0061 Ordenança reguladora de l&#039;ús de les platges",
+   "url": "https://caldetes.eadministracio.cat/preview-document/e4293575-75e3-4e64-b431-6f5e4e819998",
    "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/300e394f-2b14-464c-9092-f485d64ccdb0/",
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/51b298c7-2375-4c90-b151-7f04d7157141/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 476,
-   "pagines": 1,
+   "paraules": 7930,
+   "pagines": 19,
    "extraccio": "text-natiu",
-   "sha256": "3978ff6d26aad4b6bc7d067682a0a1acc8c4cf658f20992fcf67817d25d83ebe",
+   "sha256": "ccd0eb065af1977bbfdbe3b6d0d291e680bf7700168a23a8165b570581229d24",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0298d.md",
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS",
-     "TX-GUALS",
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-DOCUMENTS": [
-      "18"
-     ],
-     "TX-GUALS": [
-      "10"
-     ],
-     "TX-ESTACIONAMENT": [
-      "15"
-     ]
-    },
-    "exercici": 2024,
-    "fase": "exposicio",
-    "modificacio": true,
-    "detall": "Anunci d’exposició publica dels acords provisionals de modificació de les ordenances fiscals per a l’any 2024"
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e1582b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9259fb",
@@ -4140,6 +4115,51 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5407c6.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0298d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08032",
+   "titol": "Anunci d’exposició publica dels acords provisionals de modificació de les ordenances fiscals per a l’any 2024",
+   "url": "https://caldetes.eadministracio.cat/preview-document/d44161bd-3687-4db4-afe0-e9cd76a7c18e",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/300e394f-2b14-464c-9092-f485d64ccdb0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 476,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3978ff6d26aad4b6bc7d067682a0a1acc8c4cf658f20992fcf67817d25d83ebe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0298d.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "exposicio",
+    "modificacio": true,
+    "detall": "Anunci d’exposició publica dels acords provisionals de modificació de les ordenances fiscals per a l’any 2024"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b386cf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -4158,25 +4178,6 @@
    "avisos": "4 de 46 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b386cf.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b1594c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08032",
-   "titol": "Diligència esmena publicació OOFF 26",
-   "url": "https://caldetes.eadministracio.cat/preview-document/8953ffbc-d235-4819-b89b-278d42f6f90c",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/300e394f-2b14-464c-9092-f485d64ccdb0/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2168,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "f192fc506acaeaa62eb18a50a179b8b3c3172d38fb2116772895f47476a0cfe8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b1594c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--224077",
@@ -4340,6 +4341,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b094bf.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b1594c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08032",
+   "titol": "Diligència esmena publicació OOFF 26",
+   "url": "https://caldetes.eadministracio.cat/preview-document/8953ffbc-d235-4819-b89b-278d42f6f90c",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/300e394f-2b14-464c-9092-f485d64ccdb0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2168,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f192fc506acaeaa62eb18a50a179b8b3c3172d38fb2116772895f47476a0cfe8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b1594c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08e254",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -4358,26 +4378,6 @@
    "avisos": "2 de 11 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08e254.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0fb0c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08032",
-   "titol": "2026 OOFF 06 Contribucions Especials",
-   "url": "https://caldetes.eadministracio.cat/preview-document/2e8422ef-c0fb-4282-b5c3-1274860e0b95",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/0e17d20d-59a3-4bd5-9492-ab82f4691932/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3917,
-   "pagines": 8,
-   "extraccio": "mixt",
-   "sha256": "2b2ab8d5f7c0a71b1b9d42bdabcd5f8c8e88d791891670757192b07d3f2e31e8",
-   "format": "pdf",
-   "avisos": "1 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0fb0c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6c93a",
@@ -4476,6 +4476,26 @@
    "avisos": "1 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0f0ee6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0fb0c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08032",
+   "titol": "2026 OOFF 06 Contribucions Especials",
+   "url": "https://caldetes.eadministracio.cat/preview-document/2e8422ef-c0fb-4282-b5c3-1274860e0b95",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/0e17d20d-59a3-4bd5-9492-ab82f4691932/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3917,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "2b2ab8d5f7c0a71b1b9d42bdabcd5f8c8e88d791891670757192b07d3f2e31e8",
+   "format": "pdf",
+   "avisos": "1 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0fb0c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d8066f",
@@ -4632,25 +4652,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--601ff5.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--6083e5",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08032",
-   "titol": "ANUNCI 2022-0007 [ANUNCI Aprov. INICIAL_Mod. Crèdit nº 01.2022]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/37bbe57d-a2fe-4878-ae6e-88099a788a90",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/098bea4a-a32d-4096-b2d1-fc4dbd0e0ad7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 181,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e8ca8fbf5ba8becf68dad07c3ab7c9df7128131b49545cdec1a9c56801371bab",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6083e5.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--2b8f20",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -4749,24 +4750,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--98cf8b.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--81b550",
+   "id": "doc--gestio-economica--pressupost--pressupost--6083e5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08032",
-   "titol": "ANUNCI 2022-0030 [ANUNCI Aprov. DEFINITIVA_Mod. Credit nº 004.2022]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/1d95d328-17e1-4ef0-ac23-10e7c09752f1",
+   "titol": "ANUNCI 2022-0007 [ANUNCI Aprov. INICIAL_Mod. Crèdit nº 01.2022]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/37bbe57d-a2fe-4878-ae6e-88099a788a90",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/098bea4a-a32d-4096-b2d1-fc4dbd0e0ad7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 303,
+   "paraules": 181,
    "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "dae6bcd6128004cd74f890028ce8c86055b71602d7824476ffada639907def5d",
+   "extraccio": "text-natiu",
+   "sha256": "e8ca8fbf5ba8becf68dad07c3ab7c9df7128131b49545cdec1a9c56801371bab",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--81b550.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6083e5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--8098da",
@@ -4788,23 +4788,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8098da.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--e35edf",
+   "id": "doc--gestio-economica--pressupost--pressupost--81b550",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08032",
-   "titol": "ANUNCI 2022-0049 [ANUNCI Aprov. INICIAL_Mod. Credit nº 15.2022]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/bf3e1ef0-7649-4644-ac9f-544483e94644",
+   "titol": "ANUNCI 2022-0030 [ANUNCI Aprov. DEFINITIVA_Mod. Credit nº 004.2022]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/1d95d328-17e1-4ef0-ac23-10e7c09752f1",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/098bea4a-a32d-4096-b2d1-fc4dbd0e0ad7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 182,
+   "paraules": 303,
    "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "eb9270332c544f0102b49d786b75338f8396cc58df8172b40971fe74d07b235d",
+   "extraccio": "ocr",
+   "sha256": "dae6bcd6128004cd74f890028ce8c86055b71602d7824476ffada639907def5d",
    "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e35edf.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--81b550.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--2d17ec",
@@ -4825,6 +4826,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2d17ec.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e35edf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08032",
+   "titol": "ANUNCI 2022-0049 [ANUNCI Aprov. INICIAL_Mod. Credit nº 15.2022]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/bf3e1ef0-7649-4644-ac9f-544483e94644",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/098bea4a-a32d-4096-b2d1-fc4dbd0e0ad7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 182,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eb9270332c544f0102b49d786b75338f8396cc58df8172b40971fe74d07b235d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e35edf.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--9a9304",
@@ -4866,25 +4886,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7283cc.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--6a1a59",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08032",
-   "titol": "ANUNCI Reconeixament extrajudicial de crèdit",
-   "url": "https://caldetes.eadministracio.cat/preview-document/f482ef47-f8a7-499c-855d-802d3a6feebc",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/a31dbd5b-53ed-4b77-a873-e9553678017b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 304,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "2bd06f3a8dfd565e437420abf75995cd34a0a9ad541a43cde7b22b4056ff215b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6a1a59.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--04bfce",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -4903,6 +4904,25 @@
    "avisos": "1 de 12 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--04bfce.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--6a1a59",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08032",
+   "titol": "ANUNCI Reconeixament extrajudicial de crèdit",
+   "url": "https://caldetes.eadministracio.cat/preview-document/f482ef47-f8a7-499c-855d-802d3a6feebc",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/a31dbd5b-53ed-4b77-a873-e9553678017b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 304,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2bd06f3a8dfd565e437420abf75995cd34a0a9ad541a43cde7b22b4056ff215b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6a1a59.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--1be2f4",
@@ -4981,25 +5001,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--28cfa2.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ce2559",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "08032",
-   "titol": "DECRET 2022-0616 [6. Resolució d&#039;Alcaldia de contractació menor - GAY MONTALVO]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/40294366-1a7a-4d17-973f-13429d12867d",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/730c1f56-7837-414f-8780-105a0f383470/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 596,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "27f02c9e5c72286a8010e6a64f35c271a8402a69ddaaa9fdf9927770567457a2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ce2559.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--758c63",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -5017,6 +5018,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--758c63.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ce2559",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08032",
+   "titol": "DECRET 2022-0616 [6. Resolució d&#039;Alcaldia de contractació menor - GAY MONTALVO]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/40294366-1a7a-4d17-973f-13429d12867d",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/730c1f56-7837-414f-8780-105a0f383470/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 596,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "27f02c9e5c72286a8010e6a64f35c271a8402a69ddaaa9fdf9927770567457a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ce2559.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--736962",
@@ -5095,25 +5115,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bec653.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--f3e416",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "08032",
-   "titol": "DECRET 2023-0104 [Resolució d&#039;Alcaldia]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/97b0f9b1-20b8-41a7-a518-69e13ba7f1e6",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/730c1f56-7837-414f-8780-105a0f383470/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 498,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "786d737e3284f858b51c4ddb36fc26a096139066bb1e4a1534c8ba83a2e92527",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--f3e416.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5cb2ed",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -5133,23 +5134,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5cb2ed.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cea3c9",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--f3e416",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
    "ine": "08032",
-   "titol": "DECRET 2023-0108 [Resolució d&#039;Alcaldia]",
-   "url": "https://caldetes.eadministracio.cat/preview-document/43184fc5-3d63-4211-97c9-7538d71987c7",
+   "titol": "DECRET 2023-0104 [Resolució d&#039;Alcaldia]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/97b0f9b1-20b8-41a7-a518-69e13ba7f1e6",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/730c1f56-7837-414f-8780-105a0f383470/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 395,
+   "paraules": 498,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "ba22b1c3cdaec182c9d0a7577a768d45ab8280f494b8de1b9807572b3884fe8e",
+   "sha256": "786d737e3284f858b51c4ddb36fc26a096139066bb1e4a1534c8ba83a2e92527",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cea3c9.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--f3e416.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d874b1",
@@ -5266,6 +5267,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--64dfcb.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cea3c9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08032",
+   "titol": "DECRET 2023-0108 [Resolució d&#039;Alcaldia]",
+   "url": "https://caldetes.eadministracio.cat/preview-document/43184fc5-3d63-4211-97c9-7538d71987c7",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/730c1f56-7837-414f-8780-105a0f383470/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 395,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ba22b1c3cdaec182c9d0a7577a768d45ab8280f494b8de1b9807572b3884fe8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cea3c9.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e17599",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -5304,25 +5324,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--708a29.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--4a0d39",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "08032",
-   "titol": "ANUNCI-XIFRES OFICIALS DE POBLACIÓ 01.01.2023",
-   "url": "https://caldetes.eadministracio.cat/preview-document/437d50bd-606f-42ef-9d22-6616e5aa1672",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/741ab273-7c5a-4db6-8212-137007d1f389/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 79,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5dc2fd7bfa8197d2386943e57fc422b406cdd60dcab04c65442e33eecdf5dfd6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--4a0d39.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c6fb13",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -5340,6 +5341,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c6fb13.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--4a0d39",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "08032",
+   "titol": "ANUNCI-XIFRES OFICIALS DE POBLACIÓ 01.01.2023",
+   "url": "https://caldetes.eadministracio.cat/preview-document/437d50bd-606f-42ef-9d22-6616e5aa1672",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/741ab273-7c5a-4db6-8212-137007d1f389/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 79,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5dc2fd7bfa8197d2386943e57fc422b406cdd60dcab04c65442e33eecdf5dfd6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--4a0d39.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8245d2",
@@ -5380,25 +5400,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--db8b8a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--96ef2a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Acta Consell d&#039;Administració nº 2 del 10.10.2023 Aprovada-Signada",
-   "url": "https://caldetes.eadministracio.cat/preview-document/3260f017-d9d6-48f6-8361-3d60cfdd357f",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/63c50b58-2cd2-4cdc-b04f-ab5888f09ae6/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1166,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "0fe16fc9366b9f2a8f33265d5a150f8b4d54caa49e495fbbad9015853c11d4b8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--96ef2a.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d50ab0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -5416,6 +5417,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d50ab0.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--96ef2a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Acta Consell d&#039;Administració nº 2 del 10.10.2023 Aprovada-Signada",
+   "url": "https://caldetes.eadministracio.cat/preview-document/3260f017-d9d6-48f6-8361-3d60cfdd357f",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/63c50b58-2cd2-4cdc-b04f-ab5888f09ae6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1166,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0fe16fc9366b9f2a8f33265d5a150f8b4d54caa49e495fbbad9015853c11d4b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--96ef2a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ed0340",
@@ -5475,25 +5495,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ed6a0b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1ad75f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Acta Consell Adm EPEL CALDES XXI nº 2 11-07-2025_aprovada_signada",
-   "url": "https://caldetes.eadministracio.cat/preview-document/05aabfce-fcc2-4e8d-90fd-cd7fda3a3761",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/e48987a5-f5cc-4c8f-b563-60fa43216baf/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1042,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "e055b6d34b914ce2110c18216923ba2eda56217285af9cc67c99a6c9349dea7d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1ad75f.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9c39d5",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -5532,6 +5533,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a058c1.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1ad75f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Acta Consell Adm EPEL CALDES XXI nº 2 11-07-2025_aprovada_signada",
+   "url": "https://caldetes.eadministracio.cat/preview-document/05aabfce-fcc2-4e8d-90fd-cd7fda3a3761",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/e48987a5-f5cc-4c8f-b563-60fa43216baf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1042,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e055b6d34b914ce2110c18216923ba2eda56217285af9cc67c99a6c9349dea7d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1ad75f.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--3b1042",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -5549,25 +5569,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3b1042.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--c10a54",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08032",
-   "titol": "PRESSUPOST aprovat EXERCICI 2024 CALDES XXI_V.5_signat",
-   "url": "https://caldetes.eadministracio.cat/preview-document/ad014caa-7545-4cc4-901f-8f2e7662f39e",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/fabf31e3-1579-4b18-bd57-3ce6193d61ba/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 951,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "4e32f2887789223b8b43dc6fc61ea95939cba65fa00640860822c38a9ce03553",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c10a54.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--b94797",
@@ -5589,6 +5590,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b94797.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--c10a54",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08032",
+   "titol": "PRESSUPOST aprovat EXERCICI 2024 CALDES XXI_V.5_signat",
+   "url": "https://caldetes.eadministracio.cat/preview-document/ad014caa-7545-4cc4-901f-8f2e7662f39e",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/fabf31e3-1579-4b18-bd57-3ce6193d61ba/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 951,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "4e32f2887789223b8b43dc6fc61ea95939cba65fa00640860822c38a9ce03553",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c10a54.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--f926e6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -5606,25 +5626,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f926e6.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fc4eb5",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "EPEL Comptes anuals 2022_aprovats",
-   "url": "https://caldetes.eadministracio.cat/preview-document/7c5b4808-be30-4c15-95d2-02ba8a85b7d8",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/fe1b5c27-975f-468a-bcfb-42fa8da2928a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 8166,
-   "pagines": 28,
-   "extraccio": "text-natiu",
-   "sha256": "9aa722e7e453d2b6deb27813cb21d5c2bf35a4edf84889c766696ef834e0a63d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fc4eb5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b5871b",
@@ -5646,23 +5647,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b5871b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--403ee5",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fc4eb5",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "EPEL Comptes anuals 2024_aprovats",
-   "url": "https://caldetes.eadministracio.cat/preview-document/7c1f4219-cc6c-4470-9784-e0d53dec2f06",
+   "titol": "EPEL Comptes anuals 2022_aprovats",
+   "url": "https://caldetes.eadministracio.cat/preview-document/7c5b4808-be30-4c15-95d2-02ba8a85b7d8",
    "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/35fe233d-8afb-4c03-9654-fe8d5a8fff03/",
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/fe1b5c27-975f-468a-bcfb-42fa8da2928a/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 7918,
+   "paraules": 8166,
    "pagines": 28,
    "extraccio": "text-natiu",
-   "sha256": "d305cd932a44f926b2c399e887d1aa9e0f637635fc1445ec906fefe1bb2b1f10",
+   "sha256": "9aa722e7e453d2b6deb27813cb21d5c2bf35a4edf84889c766696ef834e0a63d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--403ee5.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fc4eb5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--20dc36",
@@ -5682,6 +5683,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--20dc36.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--403ee5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "EPEL Comptes anuals 2024_aprovats",
+   "url": "https://caldetes.eadministracio.cat/preview-document/7c1f4219-cc6c-4470-9784-e0d53dec2f06",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/35fe233d-8afb-4c03-9654-fe8d5a8fff03/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7918,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "d305cd932a44f926b2c399e887d1aa9e0f637635fc1445ec906fefe1bb2b1f10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--403ee5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--397c8f",
@@ -5704,26 +5724,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--397c8f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7853bc",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Informe d&#039;Auditoria Caldes XXI 2024",
-   "url": "https://caldetes.eadministracio.cat/preview-document/64c38c8c-5f96-43e0-85c4-a3648d690e85",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/49f53ce6-e993-4721-8467-a0ae56cf7279/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1788,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "95479637f9085fae09a9cf2dd0a56585f98cc40618b2074c4aff7f66f8635151",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7853bc.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--61ba06",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -5742,6 +5742,26 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--61ba06.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7853bc",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Informe d&#039;Auditoria Caldes XXI 2024",
+   "url": "https://caldetes.eadministracio.cat/preview-document/64c38c8c-5f96-43e0-85c4-a3648d690e85",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/49f53ce6-e993-4721-8467-a0ae56cf7279/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1788,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "95479637f9085fae09a9cf2dd0a56585f98cc40618b2074c4aff7f66f8635151",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7853bc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d3e946",
@@ -5801,25 +5821,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fcf510.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d2232",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Certificat de la Reunió R/2020/63 - PLE/2020/5 de 28 de setembre de 2020",
-   "url": "https://caldetes.eadministracio.cat/preview-document/9e5f82f5-5f5e-42fe-9934-309bc49e6eee",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/96e71331-fe4c-4249-8518-336c766f4f87/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 277,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "ad4daa4eca89579d7bc3737ba5f3634e2ea26bb5c38270f9e4b4b7bba6a10b68",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d2232.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bb7c2e",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -5839,12 +5840,12 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bb7c2e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--77028d",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d2232",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "Certificat de la Reunió R/2020/77 - 2020-11-30 PLE ORDINARI - PLE/2020/7",
-   "url": "https://caldetes.eadministracio.cat/preview-document/31a427e0-a0c1-412b-8a83-4f12afb59101",
+   "titol": "Certificat de la Reunió R/2020/63 - PLE/2020/5 de 28 de setembre de 2020",
+   "url": "https://caldetes.eadministracio.cat/preview-document/9e5f82f5-5f5e-42fe-9934-309bc49e6eee",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/96e71331-fe4c-4249-8518-336c766f4f87/",
    "tipus": "pagina-sede",
@@ -5852,10 +5853,10 @@
    "paraules": 277,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "b9fb35ff5901691d78d6cc7286e3ba7b2a649e0a120fb2ead82cd5014fad90ba",
+   "sha256": "ad4daa4eca89579d7bc3737ba5f3634e2ea26bb5c38270f9e4b4b7bba6a10b68",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--77028d.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d2232.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b01c9c",
@@ -5896,6 +5897,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9dc32a.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--77028d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Certificat de la Reunió R/2020/77 - 2020-11-30 PLE ORDINARI - PLE/2020/7",
+   "url": "https://caldetes.eadministracio.cat/preview-document/31a427e0-a0c1-412b-8a83-4f12afb59101",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/96e71331-fe4c-4249-8518-336c766f4f87/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 277,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b9fb35ff5901691d78d6cc7286e3ba7b2a649e0a120fb2ead82cd5014fad90ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--77028d.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2164bf",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -5915,25 +5935,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2164bf.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--269b28",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Certificat de la Reunió R/2021/39 - Sessió plenària Extraordinària i Urgent nº 4 del 05.02.21 ELECCIÓ D&#039;ALCALDE",
-   "url": "https://caldetes.eadministracio.cat/preview-document/8648e539-e1d3-4db1-8a7a-3df0e646f2fa",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/47fe51fe-bf91-41b8-a5c8-a3f93ca2e284/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 278,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "678b83c6673cfe6973f93e3c7ae959b10fb38852c13d10325b2e14cc01a24f1b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--269b28.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3b4fdc",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -5951,6 +5952,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3b4fdc.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--269b28",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Certificat de la Reunió R/2021/39 - Sessió plenària Extraordinària i Urgent nº 4 del 05.02.21 ELECCIÓ D&#039;ALCALDE",
+   "url": "https://caldetes.eadministracio.cat/preview-document/8648e539-e1d3-4db1-8a7a-3df0e646f2fa",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/47fe51fe-bf91-41b8-a5c8-a3f93ca2e284/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 278,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "678b83c6673cfe6973f93e3c7ae959b10fb38852c13d10325b2e14cc01a24f1b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--269b28.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ed7d8c",
@@ -5991,25 +6011,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--54cde9.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--30a0aa",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Certificat de la Reunió R/2021/112 - Sessió de Ple Ordinari nº 9 del 31.05.21",
-   "url": "https://caldetes.eadministracio.cat/preview-document/74d02f52-8bc3-4f84-b8cf-38cf6e2e215c",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/47fe51fe-bf91-41b8-a5c8-a3f93ca2e284/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 485,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "537ce53c07d34098a900e39b0752247ca581c187958640efe63de7706c69d555",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--30a0aa.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--db5c76",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -6029,23 +6030,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--db5c76.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--647dc6",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--30a0aa",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "Certificat de la Reunió R/2021/273 - sessió extraordinaria nº 11 Ple 23-08-2021",
-   "url": "https://caldetes.eadministracio.cat/preview-document/308825f7-10e1-47c6-bfb5-fb3b0b2d5cf4",
+   "titol": "Certificat de la Reunió R/2021/112 - Sessió de Ple Ordinari nº 9 del 31.05.21",
+   "url": "https://caldetes.eadministracio.cat/preview-document/74d02f52-8bc3-4f84-b8cf-38cf6e2e215c",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/47fe51fe-bf91-41b8-a5c8-a3f93ca2e284/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 277,
-   "pagines": 2,
+   "paraules": 485,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "dac6d3c9e3c5f95775f24113bbd65308a90385650e01aaae0a3ac28c122cbd02",
+   "sha256": "537ce53c07d34098a900e39b0752247ca581c187958640efe63de7706c69d555",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--647dc6.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--30a0aa.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d3f075",
@@ -6086,6 +6087,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b13b9.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--647dc6",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Certificat de la Reunió R/2021/273 - sessió extraordinaria nº 11 Ple 23-08-2021",
+   "url": "https://caldetes.eadministracio.cat/preview-document/308825f7-10e1-47c6-bfb5-fb3b0b2d5cf4",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/47fe51fe-bf91-41b8-a5c8-a3f93ca2e284/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 277,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "dac6d3c9e3c5f95775f24113bbd65308a90385650e01aaae0a3ac28c122cbd02",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--647dc6.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--669344",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -6103,25 +6123,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--669344.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1d6b39",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Certificat de la Reunió R/2022/324 - Ple nº 4 del 01.07.22 extraordinari definitiu",
-   "url": "https://caldetes.eadministracio.cat/preview-document/dc01f5ce-9723-4381-917f-5d58d02c55b6",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/569a4986-46b1-49a7-b26d-82988f6eed6c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 266,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "58648c64a88a2172bf0e64889f75e20b9a49c10d3ea1d54569a0cc248e203cf6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1d6b39.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f95108",
@@ -6143,23 +6144,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f95108.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e210f3",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1d6b39",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "Certificat de la Reunió R/2022/388 - Sessió Plenària EXTRAORDINÀRIA nº 6 del 16.09.22",
-   "url": "https://caldetes.eadministracio.cat/preview-document/8cbc63e4-8cde-4e75-a94f-c489072e3352",
+   "titol": "Certificat de la Reunió R/2022/324 - Ple nº 4 del 01.07.22 extraordinari definitiu",
+   "url": "https://caldetes.eadministracio.cat/preview-document/dc01f5ce-9723-4381-917f-5d58d02c55b6",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/569a4986-46b1-49a7-b26d-82988f6eed6c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 291,
+   "paraules": 266,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "5d9efb05be2925a8c026832930caaf9e7db290819b7834dff59e4782c153d146",
+   "sha256": "58648c64a88a2172bf0e64889f75e20b9a49c10d3ea1d54569a0cc248e203cf6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e210f3.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1d6b39.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f217a3",
@@ -6219,6 +6220,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3914ef.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e210f3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Certificat de la Reunió R/2022/388 - Sessió Plenària EXTRAORDINÀRIA nº 6 del 16.09.22",
+   "url": "https://caldetes.eadministracio.cat/preview-document/8cbc63e4-8cde-4e75-a94f-c489072e3352",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/569a4986-46b1-49a7-b26d-82988f6eed6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 291,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5d9efb05be2925a8c026832930caaf9e7db290819b7834dff59e4782c153d146",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e210f3.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fb2061",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -6236,25 +6256,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fb2061.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--750766",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Certificat de la Reunió R/2023/15 - PLE nº 1 - 30 DE GENER NOVA VIDEOCONFERÈNCIA_DEFINITIU",
-   "url": "https://caldetes.eadministracio.cat/preview-document/17fef98c-4b68-42f3-93c8-72269b7f173d",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/30a0cf6d-c0e3-45cc-83be-88be0598ef42/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 241,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "13bcb7227979c16b3b56f0fba6eb3551cccb95959f9e6ec4233f485cc5ae1e40",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--750766.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2bc1c2",
@@ -6276,23 +6277,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2bc1c2.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3425f2",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--750766",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "Certificat de la Reunió R/2023/96 - PLE ORDINARI nº 3 - 30/3/23____DEFINITIU",
-   "url": "https://caldetes.eadministracio.cat/preview-document/1a9df102-af67-4a0e-ac14-b9dbc0832ba3",
+   "titol": "Certificat de la Reunió R/2023/15 - PLE nº 1 - 30 DE GENER NOVA VIDEOCONFERÈNCIA_DEFINITIU",
+   "url": "https://caldetes.eadministracio.cat/preview-document/17fef98c-4b68-42f3-93c8-72269b7f173d",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/30a0cf6d-c0e3-45cc-83be-88be0598ef42/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 278,
+   "paraules": 241,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "cc274a8e5a975bc644894ecb4a3f66418d4d393b6da71c98636a18678bff1da5",
+   "sha256": "13bcb7227979c16b3b56f0fba6eb3551cccb95959f9e6ec4233f485cc5ae1e40",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3425f2.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--750766.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b2fabc",
@@ -6314,23 +6315,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b2fabc.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c9bc54",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3425f2",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "Certificat de la Reunió R/2023/120 - Sessió plenària nº 5 extraordinària i urgent 03.05.23 (ok)",
-   "url": "https://caldetes.eadministracio.cat/preview-document/390ec7a5-023e-44c7-b284-84fdd04efbc7",
+   "titol": "Certificat de la Reunió R/2023/96 - PLE ORDINARI nº 3 - 30/3/23____DEFINITIU",
+   "url": "https://caldetes.eadministracio.cat/preview-document/1a9df102-af67-4a0e-ac14-b9dbc0832ba3",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/30a0cf6d-c0e3-45cc-83be-88be0598ef42/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 236,
+   "paraules": 278,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "62d50f52b4c4144816d82e3e5b8e365e9c8220c26658d0f284788c40b7c91d29",
+   "sha256": "cc274a8e5a975bc644894ecb4a3f66418d4d393b6da71c98636a18678bff1da5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c9bc54.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3425f2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0eef74",
@@ -6371,6 +6372,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a809aa.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c9bc54",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Certificat de la Reunió R/2023/120 - Sessió plenària nº 5 extraordinària i urgent 03.05.23 (ok)",
+   "url": "https://caldetes.eadministracio.cat/preview-document/390ec7a5-023e-44c7-b284-84fdd04efbc7",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/30a0cf6d-c0e3-45cc-83be-88be0598ef42/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 236,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "62d50f52b4c4144816d82e3e5b8e365e9c8220c26658d0f284788c40b7c91d29",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c9bc54.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2d914c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -6388,25 +6408,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2d914c.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--beaf3e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Certificat de la Reunió R/2024/28 - Sessió extraordinària de Ple nº 2 del 04.03.24 - Aprovació de PRESSUPOSTOS MUNICIPALS 2024",
-   "url": "https://caldetes.eadministracio.cat/preview-document/631c2ca1-b8ce-4287-adba-9d1c4b8449d2",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/1f5f95d1-4ee5-4211-92f2-375095234ba5/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 295,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "a29d9302ca7e1a62ea11322173040efeb46d501910e74866328fe2b4d687ee5c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--beaf3e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--14c0bd",
@@ -6428,23 +6429,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--14c0bd.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2086ce",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--beaf3e",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "Certificat de la Reunió R/2024/58 - Sessió Ple extraordinari i urgent nº 4 del 15.04.24 de sorteig de meses electorals pels comicis del dia 12 de maig de 2024 al Parlament de Catalunya",
-   "url": "https://caldetes.eadministracio.cat/preview-document/e9934d22-c2d1-4584-86df-db04615ffc38",
+   "titol": "Certificat de la Reunió R/2024/28 - Sessió extraordinària de Ple nº 2 del 04.03.24 - Aprovació de PRESSUPOSTOS MUNICIPALS 2024",
+   "url": "https://caldetes.eadministracio.cat/preview-document/631c2ca1-b8ce-4287-adba-9d1c4b8449d2",
    "data": null,
    "dins_de": "https://caldetes.eadministracio.cat/transparency/1f5f95d1-4ee5-4211-92f2-375095234ba5/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 301,
+   "paraules": 295,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "92d1a768e93943902fa0b838a3a9e234820e5809244cc4f2863812ddd7d9e33c",
+   "sha256": "a29d9302ca7e1a62ea11322173040efeb46d501910e74866328fe2b4d687ee5c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2086ce.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--beaf3e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--edfd6e",
@@ -6466,6 +6467,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--edfd6e.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2086ce",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Certificat de la Reunió R/2024/58 - Sessió Ple extraordinari i urgent nº 4 del 15.04.24 de sorteig de meses electorals pels comicis del dia 12 de maig de 2024 al Parlament de Catalunya",
+   "url": "https://caldetes.eadministracio.cat/preview-document/e9934d22-c2d1-4584-86df-db04615ffc38",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/1f5f95d1-4ee5-4211-92f2-375095234ba5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 301,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "92d1a768e93943902fa0b838a3a9e234820e5809244cc4f2863812ddd7d9e33c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2086ce.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f5a15b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -6483,25 +6503,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f5a15b.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1d5dd3",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08032",
-   "titol": "Certificat de la Reunió R/2024/139 - Sessió Plenària nº 11 del 25.11.2024 ordinària",
-   "url": "https://caldetes.eadministracio.cat/preview-document/33a6c212-60ac-4691-b7ee-4b08b65bb031",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/1f5f95d1-4ee5-4211-92f2-375095234ba5/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 227,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "9d3f9509e437f3bd6887376bdc74ea4190e745d023846553f64c9f0ca93a971c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1d5dd3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5ed8ab",
@@ -6523,23 +6524,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5ed8ab.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--934463",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1d5dd3",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08032",
-   "titol": "Certificat de la Reunió R/2025/2 - Sessió ordinària de Ple nº 1 del 27.01.2025",
-   "url": "https://caldetes.eadministracio.cat/preview-document/2719c6fc-fea3-443c-ae79-5ac0ff9b9908",
+   "titol": "Certificat de la Reunió R/2024/139 - Sessió Plenària nº 11 del 25.11.2024 ordinària",
+   "url": "https://caldetes.eadministracio.cat/preview-document/33a6c212-60ac-4691-b7ee-4b08b65bb031",
    "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/35af86f2-bbf5-45fb-951a-4cc03a35779c/",
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/1f5f95d1-4ee5-4211-92f2-375095234ba5/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 273,
+   "paraules": 227,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "abf04307d144bd88e71bfcff966ba354c1a8fbd252ec1bc53426f8a7f8ec2fce",
+   "sha256": "9d3f9509e437f3bd6887376bdc74ea4190e745d023846553f64c9f0ca93a971c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--934463.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1d5dd3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a2f574",
@@ -6559,6 +6560,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a2f574.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--934463",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Certificat de la Reunió R/2025/2 - Sessió ordinària de Ple nº 1 del 27.01.2025",
+   "url": "https://caldetes.eadministracio.cat/preview-document/2719c6fc-fea3-443c-ae79-5ac0ff9b9908",
+   "data": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/35af86f2-bbf5-45fb-951a-4cc03a35779c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 273,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "abf04307d144bd88e71bfcff966ba354c1a8fbd252ec1bc53426f8a7f8ec2fce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--934463.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c43270",
@@ -7604,26 +7624,6 @@
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--31dc1e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08032",
-   "titol": "2021 MEMORIA",
-   "url": "https://caldetes.eadministracio.cat/preview-document/bdf22e62-5c94-42ed-9e41-bf998763b547",
-   "data": null,
-   "dins_de": "https://caldetes.eadministracio.cat/transparency/339a66cf-fcd8-4e88-bd3f-a43940ddf322/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 36,
-   "pagines": 468,
-   "extraccio": "text-natiu",
-   "sha256": "2ad767723996c64c4aa75eb9b154d69fa397a855172f554637b411eb63cce3f7",
-   "format": "pdf",
-   "avisos": "Document gran (468 pàgines, plànols o imatges): 467 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--31dc1e.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0746ec",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -7641,10 +7641,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0746ec.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6c5e53",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08032",
+   "titol": "Enregistrament de vídeo R/2025/121 - Ple nº 9 - 24.11.2025 ordinari",
+   "url": "https://caldetes.eadministracio.cat/preview-document/889d8567-db70-41b5-975a-be15985cae24",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://caldetes.eadministracio.cat/transparency/35af86f2-bbf5-45fb-951a-4cc03a35779c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   }
  ],
  "pendents": 706,
  "avisos": [
-  "caldes-d-estrac: 648 dels 708 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "caldes-d-estrac: 647 dels 707 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
