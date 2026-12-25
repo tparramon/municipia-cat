@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 100,
+  "total": 101,
   "amb_text": 54,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 46,
+  "pendent_ocr": 47,
   "errors": 0,
-  "pagines": 1110,
+  "pagines": 1114,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-ef014f",
@@ -1922,6 +1922,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-e0b501",
+   "titol": "Acta del Ple extraordinària del 1 de setembre de 2010",
+   "data": "2010-09-01",
+   "url": "https://media.seu-e.cat/acteca/2519190004/2010/cab6733e-5d5f-45ae-94b2-c0c7f21a2e9f/Acta%20Ple%2001.09.2010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2519190004/2010/cab6733e-5d5f-45ae-94b2-c0c7f21a2e9f/Acta%20Ple%2001.09.2010.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "47046837c945dd00",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

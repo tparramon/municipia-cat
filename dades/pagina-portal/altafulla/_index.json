@@ -14,21 +14,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 934,
+  "total": 993,
   "pagines": 135,
   "pagines_text": 62,
-  "documents": 799,
-  "documents_text": 658,
+  "documents": 858,
+  "documents_text": 712,
   "sense_text": 73,
   "errors": 140,
-  "paraules": 3665363,
+  "paraules": 3823257,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 61,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-08-17",
   "seccions_propies_amb_data": 28,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 7177
+  "pagines_pdf": 7503
  },
  "documents": [
   {
@@ -16547,7 +16547,1958 @@
    "avisos": "38 de 38 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--367175.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a3e21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2020",
+   "url": "https://seu-e.cat/documents/2264907/11296672/02+IVTM.pdf/0718be82-32ac-48a0-aad2-f25965a0d3db",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/02+IVTM.pdf/0718be82-32ac-48a0-aad2-f25965a0d3db",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3731,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "36f5328f03f893f264ec509f8dc100bfe6ac0bfff3886b2c51128b45551c4f92",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a3e21.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e7d0e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296677/01+IBI.pdf/1b5192fa-3f29-4235-a5b6-95b74854cb1f",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/01+IBI.pdf/1b5192fa-3f29-4235-a5b6-95b74854cb1f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7965,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "39c3f1610ca9fc3df680de13daa76da38fb3580a8fe8ad3e07ae8035ec6f4e74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e7d0e.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c658f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296677/02+IVTM.pdf/ff580e68-0928-4a0c-a92c-375b39e0ce9d",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/02+IVTM.pdf/ff580e68-0928-4a0c-a92c-375b39e0ce9d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3780,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "eb78443ec43b275b78b4d9ecf3c60100edc1cf5fe3f15f0181e469b5fc76d522",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c658f3.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a2de5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2022",
+   "url": "https://seu-e.cat/documents/2264907/11296672/03+ICIO.pdf/951b63f7-6690-4059-a2ff-3cb3b6aebd1d",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/03+ICIO.pdf/951b63f7-6690-4059-a2ff-3cb3b6aebd1d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 4768,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "43def2da722380acca33b674a3ad1d11a752c1484bdf597495486a747ea3a401",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a2de5.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e2891",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296677/03+ICIO.pdf/6385fbbb-4943-49e0-8757-0a77e052234a",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/03+ICIO.pdf/6385fbbb-4943-49e0-8757-0a77e052234a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 5012,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "b0712b2ffb89c49a4fd4a5d9086051e448dfa949abb42e3f51d65aba3a1f58f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e2891.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--421df8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296672/04+IIVTNU.pdf/abe7da9d-571e-4c86-8334-67bb28dc955f",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/04+IIVTNU.pdf/abe7da9d-571e-4c86-8334-67bb28dc955f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7278,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "d4089eefc90e966064758418a133ec3f8e9b3b475c223de85b5e79a858938f35",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--421df8.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--921f3f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2025",
+   "url": "https://seu-e.cat/documents/2264907/11296677/04+IIVTNU.pdf/4b1c9c36-9e08-462c-a04c-be17f7971d34",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/04+IIVTNU.pdf/4b1c9c36-9e08-462c-a04c-be17f7971d34",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7473,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "ea53fb22b712f7bc55066140262db0812ae25c91c20af777b7b5fed6da310d70",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--921f3f.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a66c20",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "1989",
+   "url": "https://seu-e.cat/documents/2264907/11296672/05+Contribucions+especials.pdf/651cdf74-4ecb-4286-b80f-1843fc55b5fe",
+   "data": "1989",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/05+Contribucions+especials.pdf/651cdf74-4ecb-4286-b80f-1843fc55b5fe",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3596,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "f9a81250f07f20f624ce9a2fcb8b23588278e2d25b54627aa478046b17f34e46",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a66c20.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
+    "exercici": 1989,
+    "detall": "1989"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e6a73",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2021",
+   "url": "https://seu-e.cat/documents/2264907/11296677/05+Contribucions+especials.pdf/99319372-24f2-4b73-b0fb-ca911e52ac37",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/05+Contribucions+especials.pdf/99319372-24f2-4b73-b0fb-ca911e52ac37",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 4309,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "60d47c0d8098f183845522ce07460e80cf0848511b287f7a50aa58b7cea10d98",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e6a73.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4dcbd8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2020",
+   "url": "https://seu-e.cat/documents/2264907/11296672/06+IAE.pdf/428d8721-e7a8-4c1e-8722-586e40d6df67",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/06+IAE.pdf/428d8721-e7a8-4c1e-8722-586e40d6df67",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 4736,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "d6cba2a1954dd6b4d9a0ec431a45350462319038d276533ec5dc5bd545877f6c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4dcbd8.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "6"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--def81a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2022",
+   "url": "https://seu-e.cat/documents/2264907/11296677/06+IAE.pdf/9a74b24f-e4ff-4ff1-97fa-66fa2675b681",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/06+IAE.pdf/9a74b24f-e4ff-4ff1-97fa-66fa2675b681",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 5065,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "01e9e9373f68e8b9e4e33a76e199a9a4f4c3187f4b46065981b9bef15a776a41",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--def81a.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "6"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e8be4b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2020",
+   "url": "https://seu-e.cat/documents/2264907/11296672/07+Expedici%C3%B3+documents.pdf/7fc48d0c-2dd9-4706-8090-ebd2af16d318",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/07+Expedici%C3%B3+documents.pdf/7fc48d0c-2dd9-4706-8090-ebd2af16d318",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1644,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4a7ff8b79887514d1942ac83a75cdfaf1cd30494d0e382e7440bee59087f9fa0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e8be4b.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0989b6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296677/07+Expedici%C3%B3+documents.pdf/1d565d66-8e23-4b75-86cf-40c83c9ad326",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/07+Expedici%C3%B3+documents.pdf/1d565d66-8e23-4b75-86cf-40c83c9ad326",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1625,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9b8e68e050518471376b2b9eaaffde5e737ef67b1054f5474c008c7c4f676e3e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0989b6.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24347a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2012",
+   "url": "https://seu-e.cat/documents/2264907/11296672/08+Autotaxi.pdf/e95f5c12-97e8-4789-8d43-ea8824f79df3",
+   "data": "2012",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/08+Autotaxi.pdf/e95f5c12-97e8-4789-8d43-ea8824f79df3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 932,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "303158215bc17dd84c11cecfab09798244eb4be64d48961d7dcfa0818186ea81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24347a.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
+    "exercici": 2012,
+    "detall": "2012"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--871892",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2012",
+   "url": "https://seu-e.cat/documents/2264907/11296677/08+Autotaxi.pdf/c780c2e3-a6bc-42e0-8f9e-67963905389a",
+   "data": "2012",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/08+Autotaxi.pdf/c780c2e3-a6bc-42e0-8f9e-67963905389a",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24347a",
+   "paraules": 932,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "303158215bc17dd84c11cecfab09798244eb4be64d48961d7dcfa0818186ea81",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24347a).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2012,
+    "detall": "2012"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08ca7b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2017",
+   "url": "https://seu-e.cat/documents/2264907/11296672/09+Llic%C3%A8ncia+obres.pdf/87959c5e-59b3-42b8-87b5-307bc36a7553",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/09+Llic%C3%A8ncia+obres.pdf/87959c5e-59b3-42b8-87b5-307bc36a7553",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 5027,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "299e01986b94c92e8806e424e0c0e643983d8ddc207c92d5ea4284366efc38cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08ca7b.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c3900",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2017",
+   "url": "https://seu-e.cat/documents/2264907/11296677/09+Llic%C3%A8ncia+obres.pdf/6b837aa2-73bf-4ce5-925f-cd956e175fa6",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/09+Llic%C3%A8ncia+obres.pdf/6b837aa2-73bf-4ce5-925f-cd956e175fa6",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08ca7b",
+   "paraules": 5027,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "299e01986b94c92e8806e424e0c0e643983d8ddc207c92d5ea4284366efc38cc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08ca7b).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2017,
+    "detall": "2017"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faf68f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2022",
+   "url": "https://seu-e.cat/documents/2264907/11296677/10+Obertura+i+activitats.pdf/6e6331c7-2e59-49e1-aae5-3fc08e4091e2",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/10+Obertura+i+activitats.pdf/6e6331c7-2e59-49e1-aae5-3fc08e4091e2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3538,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "c1d2648e800214fc0651d4a5f601df1686d25f199927469bdbe7b87e33ec63b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faf68f.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e9ffe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2019",
+   "url": "https://seu-e.cat/documents/2264907/11296672/11+Cementiri.pdf/a87dbda3-826a-43e8-8d23-e19471a15df3",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/11+Cementiri.pdf/a87dbda3-826a-43e8-8d23-e19471a15df3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1844,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "4a92f25d191679379941a7b998b388feeb9370fafd67491f88fc335b3b6f855f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e9ffe.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "exercici": 2019,
+    "detall": "2019"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf86f9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2021",
+   "url": "https://seu-e.cat/documents/2264907/11296677/11+Cementiri.pdf/c808ecb0-e7fe-475e-8d8c-5e62da6d6fb3",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/11+Cementiri.pdf/c808ecb0-e7fe-475e-8d8c-5e62da6d6fb3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1507,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a49864ee4f73efd117b6c9f9ce5b86e1661ab403d4815ddefec87b0a90d6af80",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf86f9.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f3c185",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2010",
+   "url": "https://seu-e.cat/documents/2264907/11296672/10+Obertura+i+activitats.pdf/3ba8830a-f977-47f7-b645-701396f454e1",
+   "data": "2010",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/10+Obertura+i+activitats.pdf/3ba8830a-f977-47f7-b645-701396f454e1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 8504,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "248246f51a46108e4870c5013896bdade7f31542a6bdb49fb2a643999410794d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f3c185.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "exercici": 2010,
+    "detall": "2010"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d04f2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296672/13+Recollida+escombraries.pdf/cdba764d-3cf4-4c57-953d-144ba6cfa3be",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/13+Recollida+escombraries.pdf/cdba764d-3cf4-4c57-953d-144ba6cfa3be",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 5173,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "f68cf7472b899d3822a7a16a62f0ebe2be98c1f7210aa6fdc20f34e689e63ffb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d04f2.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09fa86",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2025",
+   "url": "https://seu-e.cat/documents/2264907/11296677/13+Recollida+escombraries.pdf/95d40562-b8ce-4cdd-9305-64e65d53d9db",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/13+Recollida+escombraries.pdf/95d40562-b8ce-4cdd-9305-64e65d53d9db",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 5227,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "ac3ba58434ae124b46db25d3447771a6fec4df900f00748b395c023ae61d1d98",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09fa86.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c0104b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2012",
+   "url": "https://seu-e.cat/documents/2264907/11296672/14+Retirada+vehicles.pdf/54446afe-42b4-4449-a0e1-e041b711d591",
+   "data": "2012",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/14+Retirada+vehicles.pdf/54446afe-42b4-4449-a0e1-e041b711d591",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 591,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e7b43e42d823df6ca2fd5fd78895576306c1e8aac47b197e2f0a765950e69a9b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c0104b.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "14"
+     ]
+    },
+    "exercici": 2012,
+    "detall": "2012"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--419702",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2020",
+   "url": "https://seu-e.cat/documents/2264907/11296677/14+Retirada+vehicles.pdf/5ba874d0-4a85-43f7-82d0-401bff27ef56",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/14+Retirada+vehicles.pdf/5ba874d0-4a85-43f7-82d0-401bff27ef56",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1536,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d3f3b79ff6c6347778353b23bdfce37239851cc9c58031eaf547c1c51d2797be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--419702.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "14"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25fe4a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296672/16+Quioscs+via+p%C3%BAblica.pdf/a540bb75-a7ef-4700-9681-dc23dd6507df",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/16+Quioscs+via+p%C3%BAblica.pdf/a540bb75-a7ef-4700-9681-dc23dd6507df",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1581,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b25b7485a46abe26442606ec26331c036467820b4eb6fdec84454c14a4b77c60",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25fe4a.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--504337",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2025",
+   "url": "https://seu-e.cat/documents/2264907/11296677/16+Quioscs+via+p%C3%BAblica.pdf/ca8086ca-4ff9-4687-aed8-c1af5f686b1d",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/16+Quioscs+via+p%C3%BAblica.pdf/ca8086ca-4ff9-4687-aed8-c1af5f686b1d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1712,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1b52ba2c666a76aa46d6a3160efeb0d5480f50c6e570628ee0f3d4fba1bd7fdc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--504337.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47226c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2020",
+   "url": "https://seu-e.cat/documents/2264907/11296672/17+OVP+amb+taules+i+cadires.pdf/e49fad93-0818-4eb2-a4b0-ce6de2636eb3",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/17+OVP+amb+taules+i+cadires.pdf/e49fad93-0818-4eb2-a4b0-ce6de2636eb3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1764,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4ecc7aecb262f52790f38a612faf033604eb78b47d42b36ac99c86298f4d2fed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--47226c.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01dafd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2022",
+   "url": "https://seu-e.cat/documents/2264907/11296677/17+OVP+amb+taules+i+cadires.pdf/63b13e8c-2c0e-448c-b88a-cadd51e94214",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/17+OVP+amb+taules+i+cadires.pdf/63b13e8c-2c0e-448c-b88a-cadd51e94214",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2237,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "13ead7eeaa1a29b84a28779f0ce153d6ec3d5b4d8a99e968386b03d1ae9a23f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01dafd.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46064f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2019",
+   "url": "https://seu-e.cat/documents/2264907/11296672/18+OVP+amb+parades+barraques+i+altres.pdf/938fc944-9715-4fa5-a4bb-226ccfe47b15",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/18+OVP+amb+parades+barraques+i+altres.pdf/938fc944-9715-4fa5-a4bb-226ccfe47b15",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1397,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "5a8b2ef04d88cfb7087fcf3d8d75f0df89b85c853575cb4fa2de107eff265a5a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46064f.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "18"
+     ]
+    },
+    "exercici": 2019,
+    "detall": "2019"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--755c66",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2019",
+   "url": "https://seu-e.cat/documents/2264907/11296677/18+OVP+amb+parades+barraques+i+altres.pdf/c0473ed1-695a-43d6-b1ad-70d40417656b",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/18+OVP+amb+parades+barraques+i+altres.pdf/c0473ed1-695a-43d6-b1ad-70d40417656b",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46064f",
+   "paraules": 1397,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "5a8b2ef04d88cfb7087fcf3d8d75f0df89b85c853575cb4fa2de107eff265a5a",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46064f).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "2019"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0b0ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2020",
+   "url": "https://seu-e.cat/documents/2264907/11296672/19+Ocupaci%C3%B3+s%C3%B2l+subs%C3%B2l+i+volada.pdf/728252a7-f745-4688-aa2e-151c881bee76",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/19+Ocupaci%C3%B3+s%C3%B2l+subs%C3%B2l+i+volada.pdf/728252a7-f745-4688-aa2e-151c881bee76",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3064,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "99e1878910e849c840a51edda657d6a73ff7ea015955235b4881a99450eeffc9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0b0ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "19"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa1a23",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2021",
+   "url": "https://seu-e.cat/documents/2264907/11296677/19+Ocupaci%C3%B3+s%C3%B2l+subs%C3%B2l+i+volada.pdf/4d3ec9e1-1a31-435b-b4b8-889a4c4521d8",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/19+Ocupaci%C3%B3+s%C3%B2l+subs%C3%B2l+i+volada.pdf/4d3ec9e1-1a31-435b-b4b8-889a4c4521d8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2593,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8efea7369b690f581a4d79cbce5b7d8e55316c4c235e7583abf9fb83b6941ae8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa1a23.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0025f8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2013",
+   "url": "https://seu-e.cat/documents/2264907/11296672/20+Guals.pdf/9a1f8713-9faa-4143-8ae9-ff3ef221741b",
+   "data": "2013",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/20+Guals.pdf/9a1f8713-9faa-4143-8ae9-ff3ef221741b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2199,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "2949e23d432835feb9ba641b12f2fad14e06a13d7c04f76c4c30d4213d7bcb8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0025f8.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "20"
+     ]
+    },
+    "exercici": 2013,
+    "detall": "2013"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654b7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2025",
+   "url": "https://seu-e.cat/documents/2264907/11296677/20+Guals.pdf/f65b736c-01ad-40a3-8cc2-c90f181b6213",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/20+Guals.pdf/f65b736c-01ad-40a3-8cc2-c90f181b6213",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2508,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "6d6e9d57a3d9a90747cc748c47d480d3cfa658b74e4376bca0977b2609e62b5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--654b7e.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbdc42",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296672/21+Prestaci%C3%B3+serveis.pdf/d8517bb1-29ab-4cb5-9572-fc8de6d436e6",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/21+Prestaci%C3%B3+serveis.pdf/d8517bb1-29ab-4cb5-9572-fc8de6d436e6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2867,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "c4b70c8e4dd6d941ac776debb5b64504440d4eaffad25f20d43f1183c90cf22f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbdc42.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "21"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--039a64",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2025",
+   "url": "https://seu-e.cat/documents/2264907/11296677/21+Prestaci%C3%B3+serveis.pdf/3d553178-f8c3-4b4a-8921-e6910a4de619",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/21+Prestaci%C3%B3+serveis.pdf/3d553178-f8c3-4b4a-8921-e6910a4de619",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2921,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "2c8d959f2e95c0423c8e71236938ba98748c473019650027a25c374346b693b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--039a64.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c49731",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2012",
+   "url": "https://seu-e.cat/documents/2264907/11296672/22+OVP+material+obra.pdf/39a8b819-6bcb-4e5b-be15-aded1f162ab9",
+   "data": "2012",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/22+OVP+material+obra.pdf/39a8b819-6bcb-4e5b-be15-aded1f162ab9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1200,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "dce9b64a4e3f74af296ebaca7ce16bb6b1433809ea7d770ebf0f34af439acf08",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c49731.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "exercici": 2012,
+    "detall": "2012"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dcec2d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2012",
+   "url": "https://seu-e.cat/documents/2264907/11296677/22+OVP+material+obra.pdf/10f2de1a-5730-4e3e-bb25-c518926f02d9",
+   "data": "2012",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/22+OVP+material+obra.pdf/10f2de1a-5730-4e3e-bb25-c518926f02d9",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c49731",
+   "paraules": 1200,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "dce9b64a4e3f74af296ebaca7ce16bb6b1433809ea7d770ebf0f34af439acf08",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c49731).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2012,
+    "detall": "2012"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82667f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2010",
+   "url": "https://seu-e.cat/documents/2264907/11296672/23+Transport+escolar.pdf/2158a535-06e1-4a63-843d-d53d17d95afb",
+   "data": "2010",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/23+Transport+escolar.pdf/2158a535-06e1-4a63-843d-d53d17d95afb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 636,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "deb4e3018d15dc5bcffefa84100d74526236a683a6dda1de478f36c9db8ada72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82667f.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2010,
+    "detall": "2010"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cde46f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2022",
+   "url": "https://seu-e.cat/documents/2264907/11296677/23+Transport+escolar.pdf/6cf82ac8-3166-452f-9eb9-be332d975926",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/23+Transport+escolar.pdf/6cf82ac8-3166-452f-9eb9-be332d975926",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 688,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d7ccf9b737c9d5e80010bb5dc00f1efaac2c37a1ffb9213c500b611afcc65aa6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cde46f.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2022,
+    "detall": "2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ad5d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2012",
+   "url": "https://seu-e.cat/documents/2264907/11296672/24+Transport+adaptat.pdf/6b79710e-ab21-4f05-9cb6-a631df36956b",
+   "data": "2012",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/24+Transport+adaptat.pdf/6b79710e-ab21-4f05-9cb6-a631df36956b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1129,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "15b6d2b1358d6613e6f798023693f3b5c2d29cc3b66106e17dc06a750977ea4b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ad5d2.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "exercici": 2012,
+    "detall": "2012"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1b8729",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2022",
+   "url": "https://seu-e.cat/documents/2264907/11296677/24+Transport+adaptat.pdf/3806bb51-a4b3-4abb-9a4d-07b264175dcb",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/24+Transport+adaptat.pdf/3806bb51-a4b3-4abb-9a4d-07b264175dcb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1233,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d9c42178e39ad9e80e836b37e7cb6b8bcc6c548c889790a1205591a4c34f3280",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1b8729.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "exercici": 2022,
+    "detall": "2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21ba75",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2021-22",
+   "url": "https://seu-e.cat/documents/2264907/11296672/25+Llar+infants.pdf/044231e8-8594-4074-9138-98e52e99c41e",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/25+Llar+infants.pdf/044231e8-8594-4074-9138-98e52e99c41e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1916,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "af7300eb8c2b01f34f092baf657efd0a63460c92ca272bc9349ff0cdd358c9a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21ba75.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "2021-22"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--497100",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2023-24",
+   "url": "https://seu-e.cat/documents/2264907/11296677/25+Llar+infants.pdf/a45d7aba-4065-435d-b6b9-bed7865d630f",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/25+Llar+infants.pdf/a45d7aba-4065-435d-b6b9-bed7865d630f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2230,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d0668b6e37d76ffdc1b2f9dca02c0d80c173e54040202b7ccff2e3f601a7d8b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--497100.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "2023-24"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a98e8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2021-22",
+   "url": "https://seu-e.cat/documents/2264907/11296672/26+Escola+de+m%C3%BAsica.pdf/6b2bea7d-6612-47c4-8967-40b10538d5e1",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/26+Escola+de+m%C3%BAsica.pdf/6b2bea7d-6612-47c4-8967-40b10538d5e1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1764,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "27576dcaa7265ae22b371de3d4281701fe3fb695fd43e57e1698a829797912fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a98e8.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "26"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "2021-22"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a061d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2018",
+   "url": "https://seu-e.cat/documents/2264907/11296672/27+Escola+adults.pdf/58ff5cdc-4ffc-475d-9419-1de7426877ac",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/27+Escola+adults.pdf/58ff5cdc-4ffc-475d-9419-1de7426877ac",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 657,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2b1b4a4bd3d92050a8a10632f28d1ff253dc0ad2d5e5e8ee569408289704e361",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a061d6.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "exercici": 2018,
+    "detall": "2018"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bc99e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024-25",
+   "url": "https://seu-e.cat/documents/2264907/11296677/26+Escola+de+m%C3%BAsica.pdf/5abd85d1-249c-44d4-8508-53e7b7336250",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/26+Escola+de+m%C3%BAsica.pdf/5abd85d1-249c-44d4-8508-53e7b7336250",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2623,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e46bb872e0c1e49d93545ba355962682a84c8498b72bb2c66f74a5697eb630d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bc99e.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "26"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024-25"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63ad92",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296677/27+Escola+adults.pdf/51ff1de0-a476-4837-ab5f-5624f7943fb6",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/27+Escola+adults.pdf/51ff1de0-a476-4837-ab5f-5624f7943fb6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 868,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8ac080480b65bf9fcedb8d149860f3d41968b132927abcfcdd00e12b865ee3a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63ad92.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--32d98a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2018",
+   "url": "https://seu-e.cat/documents/2264907/11296672/28+Emissora+municipal.pdf/87877ae0-d1c8-4a46-98ca-a000d6c9389e",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/28+Emissora+municipal.pdf/87877ae0-d1c8-4a46-98ca-a000d6c9389e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 977,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2ef4cfaa07c0b46c994c07996d8d3cd300a57b2518c7ff3497d24f8ef3c1c551",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--32d98a.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "28"
+     ]
+    },
+    "exercici": 2018,
+    "detall": "2018"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4824f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2020",
+   "url": "https://seu-e.cat/documents/2264907/11296677/28+Emissora+municipal.pdf/3cb8bd11-2ca8-461b-890a-b15d7b7605b3",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/28+Emissora+municipal.pdf/3cb8bd11-2ca8-461b-890a-b15d7b7605b3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1512,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "146e6cc1072cacb2023867d105044614aa7e3297a3ca5dceb89bf854a6e95a10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4824f7.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "28"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17a8c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2018",
+   "url": "https://seu-e.cat/documents/2264907/11296672/29+Revista+municipal.pdf/17d30f36-d6fb-40b7-b38a-c29617634419",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/29+Revista+municipal.pdf/17d30f36-d6fb-40b7-b38a-c29617634419",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1376,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c9928384f176d5ef746d9d7f51faebacbe44e23b7243116c37064e7ebc3cb9a1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17a8c4.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "29"
+     ]
+    },
+    "exercici": 2018,
+    "detall": "2018"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b688d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2020",
+   "url": "https://seu-e.cat/documents/2264907/11296677/29+Revista+municipal.pdf/b8752dd4-fe19-4b64-861c-60a87524d810",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/29+Revista+municipal.pdf/b8752dd4-fe19-4b64-861c-60a87524d810",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1425,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e60a027310eaf29050354372f349b50b14e673614901bdab178cccf4cfad3545",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b688d.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "29"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d1440",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2016",
+   "url": "https://seu-e.cat/documents/2264907/11296672/30+Venda+llibres.pdf/e653364d-df48-4195-b9d7-969d83d6ccbf",
+   "data": "2016",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/30+Venda+llibres.pdf/e653364d-df48-4195-b9d7-969d83d6ccbf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 898,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3eb462f5b7493c859861f70a1c7fef958f5874fd28937552a5b1b210658bed14",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d1440.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "30"
+     ]
+    },
+    "exercici": 2016,
+    "detall": "2016"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--543ced",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2016",
+   "url": "https://seu-e.cat/documents/2264907/11296677/30+Venda+llibres.pdf/3b7b2b59-b330-4c72-a8c6-7acb1d7ef514",
+   "data": "2016",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/30+Venda+llibres.pdf/3b7b2b59-b330-4c72-a8c6-7acb1d7ef514",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d1440",
+   "paraules": 898,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3eb462f5b7493c859861f70a1c7fef958f5874fd28937552a5b1b210658bed14",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d1440).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2016,
+    "detall": "2016"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a60485",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2015",
+   "url": "https://seu-e.cat/documents/2264907/11296672/31+Servei+a+domicili.pdf/7230ca09-cf37-4fc0-aad8-8e4ea7cb6896",
+   "data": "2015",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/31+Servei+a+domicili.pdf/7230ca09-cf37-4fc0-aad8-8e4ea7cb6896",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 815,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a1d14688fa295b814c0f4ad3c078e2f418aa0300969f9118ca0c15d109e76b36",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a60485.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "31"
+     ]
+    },
+    "exercici": 2015,
+    "detall": "2015"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--828b65",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296677/31+Servei+a+domicili.pdf/13a84c93-1d1c-465f-a885-002dcf674157",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/31+Servei+a+domicili.pdf/13a84c93-1d1c-465f-a885-002dcf674157",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1893,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "20728282f71b3ff45c22c5aa3ac9fb806fa6e08c1ca849a1a09f5c9b2797dadb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--828b65.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "31"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6a744",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2023",
+   "url": "https://seu-e.cat/documents/2264907/11296672/32+Preus+p%C3%BAblics/79639d46-89c7-4395-af56-43e5b5998f84",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/2264907/11296672/32+Preus+p%C3%BAblics/79639d46-89c7-4395-af56-43e5b5998f84",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2416,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "269aace717c1492e973c27df85fc5562ddc10483db934b5b9f6139a8742b7565",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6a744.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2023,
+    "detall": "2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b56124",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2024",
+   "url": "https://seu-e.cat/documents/2264907/11296677/32+Preus+p%C3%BAblics/a48f2ab7-3cdc-4c4b-b426-407c526a1e74",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2264907/11296677/32+Preus+p%C3%BAblics/a48f2ab7-3cdc-4c4b-b426-407c526a1e74",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2480,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "eb4080f723f9f44987a101571ab660a477ef8a516b9fa9d6d47cad8660db74f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b56124.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "32"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2024"
+   }
   }
  ],
- "pendents": 1908
+ "pendents": 1709,
+ "en_curs": true
 }

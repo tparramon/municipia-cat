@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 120,
-  "amb_text": 52,
+  "total": 130,
+  "amb_text": 62,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 68,
-  "pagines": 91,
+  "pagines": 103,
   "ocr": 0,
-  "pendents": 38
+  "pendents": 28
  },
- "pendents": 38,
+ "pendents": 28,
  "documents": [
   {
    "id": "PR-2026-fc8389",
@@ -1986,6 +1986,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2014-ca4533",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 (BOPB 0)",
+   "data": "2014-11-07",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014028309.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014028309.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2014-ca4533.md",
+   "pagines": 1,
+   "paraules": 438,
+   "sha256": "c54d980f62d1bf9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/450692"
+  },
+  {
    "id": "PR-2014-6a00a7",
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 1/14 (BOPB 0)",
    "data": "2014-11-07",
@@ -2003,6 +2022,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2014-c73f04",
+   "titol": "Pressupost i plantilla per a l'any 2013",
+   "data": "2014-07-30",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014019653.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014019653.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2014-c73f04.md",
+   "pagines": 1,
+   "paraules": 174,
+   "sha256": "2bb6a7a1dce58cff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/430104"
   },
   {
    "id": "PR-2014-3a8fae",
@@ -2024,6 +2062,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2014-3b068c",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva (BOPB 0)",
+   "data": "2014-03-17",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014005904.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014005904.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
+   "fitxer": "documents/PR-2014-3b068c.md",
+   "pagines": 2,
+   "paraules": 387,
+   "sha256": "3daab0dc901341eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/450692"
+  },
+  {
    "id": "PR-2014-e40a4e",
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva (BOPB 0)",
    "data": "2014-03-17",
@@ -2043,6 +2100,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2014-535025",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPB 0)",
+   "data": "2014-02-13",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014002869.pdf&e22a58cbdf6f434de07a7e4e684c56df5f1415547ecd9d379ca530dd806e2cab",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014002869.pdf&e22a58cbdf6f434de07a7e4e684c56df5f1415547ecd9d379ca530dd806e2cab",
+   "fitxer": "documents/PR-2014-535025.md",
+   "pagines": 1,
+   "paraules": 237,
+   "sha256": "1d0bb577b5730968",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/450692"
+  },
+  {
    "id": "PR-2014-30adf5",
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPB 0)",
    "data": "2014-02-13",
@@ -2060,6 +2136,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2013-dc8090",
+   "titol": "Pressupost i plantilla per a l'any 2012",
+   "data": "2013-07-29",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018227.pdf&09e8840b58da46b398f9843b07934bb3202dea91d60e6cc7d93405d4a0541f30",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018227.pdf&09e8840b58da46b398f9843b07934bb3202dea91d60e6cc7d93405d4a0541f30",
+   "fitxer": "documents/PR-2013-dc8090.md",
+   "pagines": 1,
+   "paraules": 111,
+   "sha256": "0717617190cbfaf3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/403374"
   },
   {
    "id": "PR-2013-9a5b75",
@@ -2100,6 +2195,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2013-543f9b",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva (BOPB 0)",
+   "data": "2013-05-14",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013010760.pdf&ac6d946b20edd120d97b075b1b2e8f3a02fb68a75070cd92a3145bdc8a150c8f",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013010760.pdf&ac6d946b20edd120d97b075b1b2e8f3a02fb68a75070cd92a3145bdc8a150c8f",
+   "fitxer": "documents/PR-2013-543f9b.md",
+   "pagines": 2,
+   "paraules": 439,
+   "sha256": "b780c87358f05bbd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/430104"
+  },
+  {
    "id": "PR-2013-ecbcc9",
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPB 0)",
    "data": "2013-04-10",
@@ -2117,6 +2231,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2013-38b3bd",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPB 0)",
+   "data": "2013-04-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&04/022013007741.pdf&f4024c5afce8897456b128d967d4ec7746504a0b83fbadc8dff660213bf92ddd",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&04/022013007741.pdf&f4024c5afce8897456b128d967d4ec7746504a0b83fbadc8dff660213bf92ddd",
+   "fitxer": "documents/PR-2013-38b3bd.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "e522e305bd52e5b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/430104"
   },
   {
    "id": "PR-2012-38b4fd",
@@ -2138,6 +2271,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2012-3eea83",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 2/12 (BOPB 0)",
+   "data": "2012-12-31",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012029584.pdf&c1bdab2ab62abeaaf7140bc491638a0fe4cb3b02bddf530f5213d9061ee27994",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012029584.pdf&c1bdab2ab62abeaaf7140bc491638a0fe4cb3b02bddf530f5213d9061ee27994",
+   "fitxer": "documents/PR-2012-3eea83.md",
+   "pagines": 1,
+   "paraules": 130,
+   "sha256": "37bca178ae26047a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/403374"
+  },
+  {
    "id": "PR-2012-6a861f",
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 11/12 (BOPB 0)",
    "data": "2012-08-13",
@@ -2157,6 +2309,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2012-7b826d",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 11/12 (BOPB 0)",
+   "data": "2012-08-13",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018883.pdf&59756329cb1e25e3ad84d4738b6fcd9781386d97ff862958c10f1e26c31a2941",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018883.pdf&59756329cb1e25e3ad84d4738b6fcd9781386d97ff862958c10f1e26c31a2941",
+   "fitxer": "documents/PR-2012-7b826d.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "27fb633c3e690a1c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/403374"
+  },
+  {
    "id": "PR-2012-9728d1",
    "titol": "Pressupost i plantilla per a l'any 2011",
    "data": "2012-07-02",
@@ -2174,6 +2345,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2012-26f393",
+   "titol": "Pressupost i plantilla per a l'any 2011",
+   "data": "2012-07-02",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012014689.pdf&e5bd4c0584f6ada227c3eeac3ec8629ed34186b0d88943d7446b552f4c063506",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012014689.pdf&e5bd4c0584f6ada227c3eeac3ec8629ed34186b0d88943d7446b552f4c063506",
+   "fitxer": "documents/PR-2012-26f393.md",
+   "pagines": 1,
+   "paraules": 114,
+   "sha256": "98a4eaa9b7d085f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/389879"
   },
   {
    "id": "PR-2012-30322f",

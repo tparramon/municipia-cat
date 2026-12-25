@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 120,
-  "amb_text": 86,
+  "total": 122,
+  "amb_text": 88,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 34,
-  "pagines": 114,
+  "pagines": 118,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-5ac26a",
@@ -2307,6 +2307,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2002-746b8c",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva (BOPT 137)",
+   "data": "2002-06-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_026_027.pdf&6c257bca89d987e9dd3fbb2acb311eacfedc9e8c16f80e1001efd164e1835eea",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_06_20020613_BOPT_20020613_026_027.pdf",
+   "fitxer": "documents/PR-2002-746b8c.md",
+   "pagines": 2,
+   "paraules": 1819,
+   "sha256": "39d33f3c12d67113",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/53474"
+  },
+  {
+   "id": "PR-2002-fa46d1",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPT 109)",
+   "data": "2002-05-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020511/BOPT_20020511_044_045.pdf&a0abb58181bb9aac1ec3c6dc65e118470000c14b91e621a12b93a4c0650b503a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_05_20020511_BOPT_20020511_044_045.pdf",
+   "fitxer": "documents/PR-2002-fa46d1.md",
+   "pagines": 2,
+   "paraules": 2208,
+   "sha256": "79bd534d10a17819",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/53474"
   }
  ]
 }
