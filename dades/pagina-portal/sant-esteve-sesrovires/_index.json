@@ -14,21 +14,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 309,
+  "total": 311,
   "pagines": 135,
   "pagines_text": 69,
-  "documents": 174,
-  "documents_text": 174,
+  "documents": 176,
+  "documents_text": 176,
   "sense_text": 66,
   "errors": 0,
-  "paraules": 465780,
+  "paraules": 483421,
   "actualitzat": "2026-12-25",
   "seccions_amb_data": 66,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-10-26",
   "seccions_propies_amb_data": 32,
   "actualitzat_extern": "2026-12-25",
-  "pagines_pdf": 622
+  "pagines_pdf": 667
  },
  "documents": [
   {
@@ -5335,8 +5335,45 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a8b05.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e6474d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08208",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/820800000/2025/612f50b0-2755-47b9-987f-abec89122032/ACTA%20DEL%20PLE%202025-0013%20[AP%2020251030E].pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/820800000/2025/612f50b0-2755-47b9-987f-abec89122032/ACTA%20DEL%20PLE%202025-0013%20[AP%2020251030E].pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 7827,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "af9e83f612bf2bc24ce3b3e7a0175f6727b887db9da0ab75f30048aeeaaa37f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e6474d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8e6b63",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08208",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/820800000/2025/8bf8fdbf-d78d-492f-a5c6-9b0a6d22761e/ACTA%20DEL%20PLE%202025-0010%20[AP%2020251021EU].pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/820800000/2025/8bf8fdbf-d78d-492f-a5c6-9b0a6d22761e/ACTA%20DEL%20PLE%202025-0010%20[AP%2020251021EU].pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 9814,
+   "pagines": 24,
+   "extraccio": "mixt",
+   "sha256": "7754dd208424bec0e034c03325b9734e6e03e23c0c94c45727863c41ead7af83",
+   "format": "pdf",
+   "avisos": "19 de 24 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8e6b63.md"
   }
  ],
- "pendents": 1952,
+ "pendents": 1950,
  "en_curs": true
 }

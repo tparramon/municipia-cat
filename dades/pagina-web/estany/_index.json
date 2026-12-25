@@ -1,0 +1,666 @@
+{
+ "municipi": {
+  "ine": "08079",
+  "nom": "Estany",
+  "comarca": "Moianès",
+  "provincia": "Barcelona",
+  "web": "https://www.estany.cat",
+  "slug_portal": "estany"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.estany.cat/ajuntament/exposicio-publica/ordenances-reglaments-i-normativa/modificacio-de-les-ordenances-fiscals-per-lany-2027"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/certificats-urbanistics"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/acceptacio-reformulacio-desistiment-subvencio"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/justificacio-de-subvencions-a-entitats"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/sollicitud-de-subvencions-per-a-entitats"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.estany.cat/serveis-i-tramits/tramits-i-gestions/cataleg-de-tramits/sollicitud-informe-urbanistic-associat-a-la-tramitacio-dactivitats"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.estany.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.estany.cat/ajuntament/168-arxiu-municipal"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/comunicacio-previa-dobres"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+    "url": "https://www.estany.cat/ajuntament/organitzacio-municipal"
+   },
+   {
+    "seccio": "participacio/directori-d-associacions-i-entitats",
+    "url": "https://www.estany.cat/arees/espai-entitats"
+   },
+   {
+    "seccio": "participacio/directori-d-associacions-i-entitats",
+    "url": "https://www.estany.cat/estany/entitats-i-associacions"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 20,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 20,
+  "documents_text": 11,
+  "sense_text": 0,
+  "errors": 9,
+  "paraules": 47318,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 110
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f3bb90",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08079",
+   "titol": "Anunci BOPB",
+   "url": "https://www.estany.cat/media/repository//GESTOR/Pagines/ajuntament/exposicio_publica/OOFF2027/Anunci_BOP_L_Estany__002__aprovacio_inicial.pdf",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository//GESTOR/Pagines/ajuntament/exposicio_publica/OOFF2027/Anunci_BOP_L_Estany__002__aprovacio_inicial.pdf",
+   "dins_de": "https://www.estany.cat/ajuntament/exposicio-publica/ordenances-reglaments-i-normativa/modificacio-de-les-ordenances-fiscals-per-lany-2027",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 655,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "eda95a8002db51315f8d9a78eb8f59ac89ed2071516650748e019f1b82a66dbb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f3bb90.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
+    "detall": "Anunci BOPB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a168dd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08079",
+   "titol": "Full autoliquidació",
+   "url": "https://www.estany.cat/documents/1814125/19329274/autoliquidacio+taxa+certificat+urban%C3%ADstic+OF+14.pdf/72259e76-d39c-4e1d-9331-1b747aa92e44",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/certificats-urbanistics",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/19329274/autoliquidacio+taxa+certificat+urban%C3%ADstic+OF+14.pdf/72259e76-d39c-4e1d-9331-1b747aa92e44 (https://www.estany.cat/documents/1814125/19329274/autoliquidacio+taxa+certificat+urban%C3%ADstic+OF+14.pdf/72259e76-d39c-4e1d-9331-1b747aa92e44: HTTP Error 400: Bad Request)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--05ad11",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08079",
+   "titol": "model d'autorització",
+   "url": "https://seu-e.cat/documents/1814125/6983487/Autoritzaci%C3%B3+representaci%C3%B3+per+tramitar.docx/cc0d1825-7bb4-43ca-b763-54e67a124637",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1814125/6983487/Autoritzaci%C3%B3+representaci%C3%B3+per+tramitar.docx/cc0d1825-7bb4-43ca-b763-54e67a124637",
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/certificats-urbanistics",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 880,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "d5ef2af33a8c5c3e8ba2afa66e9a2817b94201ba74ab98e43898095b64f31d0d",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--05ad11.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--170446",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08079",
+   "titol": "Model d'acceptació, reformulació o desistiment",
+   "url": "https://www.estany.cat/media/repository/CONTINGUTS/tramits/entitats/2._ACCEPTACIo__REFORMULACIo_O_DESISTIMENT.docx",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository/CONTINGUTS/tramits/entitats/2._ACCEPTACIo__REFORMULACIo_O_DESISTIMENT.docx",
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/acceptacio-reformulacio-desistiment-subvencio",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1269,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "3ccba8a2667566292155edd7f453c09bc04b67371c8b49bd6871814b55410484",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--170446.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ec453b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08079",
+   "titol": "Model de justificació simplificada i memòria",
+   "url": "https://www.estany.cat/media/repository/CONTINGUTS/tramits/entitats/3._JUSTIFICACIO_SIMPL.docx",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository/CONTINGUTS/tramits/entitats/3._JUSTIFICACIO_SIMPL.docx",
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/justificacio-de-subvencions-a-entitats",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 960,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "c036fe3120ad5abe3a062d72c2152198f838d26dae34bb410071e70a9a3db072",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ec453b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--631add",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08079",
+   "titol": "Model de sol·licitud",
+   "url": "https://www.estany.cat/media/repository/CONTINGUTS/tramits/entitats/1._MODEL_SOL.LICITUD.docx",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository/CONTINGUTS/tramits/entitats/1._MODEL_SOL.LICITUD.docx",
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/sollicitud-de-subvencions-per-a-entitats",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1625,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "5f6aafd2331db3ad037e2a5acbb848d4dac2ad672ea0958ba0b45de2560670c9",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--631add.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a43c6e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08079",
+   "titol": "Full d'autoliquidació",
+   "url": "https://www.estany.cat/documents/1814125/19329274/expedici%C3%B3+docs+administratius+-+autoliquidaci%C3%B3+OF+14.pdf/28557502-17c1-46bb-8e63-7df6d0e70b3d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/serveis-i-tramits/tramits-i-gestions/cataleg-de-tramits/sollicitud-informe-urbanistic-associat-a-la-tramitacio-dactivitats",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/19329274/expedici%C3%B3+docs+administratius+-+autoliquidaci%C3%B3+OF+14.pdf/28557502-17c1-46bb-8e63-7df6d0e70b3d (https://www.estany.cat/documents/1814125/19329274/expedici%C3%B3+docs+administratius+-+autoliquidaci%C3%B3+OF+14.pdf/28557502-17c1-46bb-8e63-7df6d0e70b3d: HTTP Error 400: Bad Request)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--473ac7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08079",
+   "titol": "Llibre d'ordenances fiscals 2026",
+   "url": "https://www.estany.cat/documents/1814125/8002866/Llibre+OOFF+2026+Vigents.pdf/c157954b-4cb9-42a1-a47e-528308b3103d",
+   "data": "2026",
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/8002866/Llibre+OOFF+2026+Vigents.pdf/c157954b-4cb9-42a1-a47e-528308b3103d (https://www.estany.cat/documents/1814125/8002866/Llibre+OOFF+2026+Vigents.pdf/c157954b-4cb9-42a1-a47e-528308b3103d: HTTP Error 400: Bad Request)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "detall": "Llibre d'ordenances fiscals 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbf05f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08079",
+   "titol": "Preus públics anuncis programa Festa major 2026",
+   "url": "https://www.estany.cat/documents/1814125/21603771/ANUNCI_PREUS+ANUNCIS+FM.pdf/677aae01-d190-45b9-98ba-3ba1df80aa4c",
+   "data": "2026",
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/21603771/ANUNCI_PREUS+ANUNCIS+FM.pdf/677aae01-d190-45b9-98ba-3ba1df80aa4c (https://www.estany.cat/documents/1814125/21603771/ANUNCI_PREUS+ANUNCIS+FM.pdf/677aae01-d190-45b9-98ba-3ba1df80aa4c: HTTP Error 400: Bad Request)",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "resum",
+    "exercici": 2026,
+    "detall": "Preus públics anuncis programa Festa major 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3659c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08079",
+   "titol": "Preus públics espectacles i activitats 2026",
+   "url": "https://www.estany.cat/documents/1814125/21603771/DECRET+ARPOVACIO+PREUS+PUBLICS.pdf/6b5eb00b-3490-42b7-ad6a-08d9a9256965",
+   "data": "2026",
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/21603771/DECRET+ARPOVACIO+PREUS+PUBLICS.pdf/6b5eb00b-3490-42b7-ad6a-08d9a9256965 (https://www.estany.cat/documents/1814125/21603771/DECRET+ARPOVACIO+PREUS+PUBLICS.pdf/6b5eb00b-3490-42b7-ad6a-08d9a9256965: HTTP Error 400: Bad Request)",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "detall": "Preus públics espectacles i activitats 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--535ac3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08079",
+   "titol": "Acord de ple",
+   "url": "https://www.estany.cat/media/repository//GESTOR/Pagines/ajuntament/exposicio_publica/OOFF2027/0026_ACORD_PLE_APROVACIO_MODIFICACIO_ORDENANCES_FISCALS_2027_05112026.pdf",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository//GESTOR/Pagines/ajuntament/exposicio_publica/OOFF2027/0026_ACORD_PLE_APROVACIO_MODIFICACIO_ORDENANCES_FISCALS_2027_05112026.pdf",
+   "dins_de": "https://www.estany.cat/ajuntament/exposicio-publica/ordenances-reglaments-i-normativa/modificacio-de-les-ordenances-fiscals-per-lany-2027",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1077,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "dc41bba64054eed2a25d9a2961401e3a70355c645e6d47ce7630c9fae183ffbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--535ac3.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
+    "detall": "Acord de ple"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e29977",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08079",
+   "titol": "Full d'autoliquidació",
+   "url": "https://www.estany.cat/documents/1814125/19328349/comunicaci%C3%B3+pr%C3%A8via+obres+-+autoliquidaci%C3%B3+OF+21-5+2025.pdf/59037d75-71b7-4ed8-8de1-ba48af8065de",
+   "data": "2025",
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/comunicacio-previa-dobres",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/19328349/comunicaci%C3%B3+pr%C3%A8via+obres+-+autoliquidaci%C3%B3+OF+21-5+2025.pdf/59037d75-71b7-4ed8-8de1-ba48af8065de (https://www.estany.cat/documents/1814125/19328349/comunicaci%C3%B3+pr%C3%A8via+obres+-+autoliquidaci%C3%B3+OF+21-5+2025.pdf/59037d75-71b7-4ed8-8de1-ba48af8065de: HTTP Error 400: Bad Request)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cf6484",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08079",
+   "titol": "full d'autoliquidació",
+   "url": "https://www.estany.cat/documents/1814125/19328349/comunicaci%C3%B3+obres+energies+renovables+-+autoliquidaci%C3%B3+OF+21-5+2025.pdf/8a3581ef-b460-4973-b9ae-3a8caada5eca",
+   "data": "2025",
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/comunicacio-previa-dobres",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/19328349/comunicaci%C3%B3+obres+energies+renovables+-+autoliquidaci%C3%B3+OF+21-5+2025.pdf/8a3581ef-b460-4973-b9ae-3a8caada5eca (https://www.estany.cat/documents/1814125/19328349/comunicaci%C3%B3+obres+energies+renovables+-+autoliquidaci%C3%B3+OF+21-5+2025.pdf/8a3581ef-b460-4973-b9ae-3a8caada5eca: HTTP Error 400: Bad Request)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1fa59a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08079",
+   "titol": "Declaració responsable de la gestió i transport de residus",
+   "url": "https://www.estany.cat/documents/1814125/15460421/declara+responsable+gesti%C3%B3+runes.doc/d2ae1008-a0e1-4933-b9ba-3cf5d6bb17b4",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/comunicacio-previa-dobres",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/15460421/declara+responsable+gesti%C3%B3+runes.doc/d2ae1008-a0e1-4933-b9ba-3cf5d6bb17b4 (https://www.estany.cat/documents/1814125/15460421/declara+responsable+gesti%C3%B3+runes.doc/d2ae1008-a0e1-4933-b9ba-3cf5d6bb17b4: HTTP Error 400: Bad Request)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a52f31",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08079",
+   "titol": "Declaració de la no generació de residus",
+   "url": "https://www.estany.cat/documents/1814125/15460421/declara+responsable+NO+runes.doc/6de501c1-aa25-4dce-8352-d8fd6e441c9a",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.estany.cat/ajuntament-seu-electronica/2831-tramits-i-gestions/tramits/comunicacio-previa-dobres",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.estany.cat/documents/1814125/15460421/declara+responsable+NO+runes.doc/6de501c1-aa25-4dce-8352-d8fd6e441c9a (https://www.estany.cat/documents/1814125/15460421/declara+responsable+NO+runes.doc/6de501c1-aa25-4dce-8352-d8fd6e441c9a: HTTP Error 400: Bad Request)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9a8e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08079",
+   "titol": "Projecte Resum",
+   "url": "https://www.estany.cat/media/repository//GESTOR/Pagines/ajuntament/exposicio_publica/OOFF2027/0024_PROJECT_RESUM_MODIFICACIONS_ORDENANCES_FISCALS_2027_14102026.pdf",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository//GESTOR/Pagines/ajuntament/exposicio_publica/OOFF2027/0024_PROJECT_RESUM_MODIFICACIONS_ORDENANCES_FISCALS_2027_14102026.pdf",
+   "dins_de": "https://www.estany.cat/ajuntament/exposicio-publica/ordenances-reglaments-i-normativa/modificacio-de-les-ordenances-fiscals-per-lany-2027",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2226,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3d7db81f3952c39b2ddc0cb9f664c44fc7c435d8bda7ab45dc7587cb678f5fa1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9a8e6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
+    "detall": "Projecte Resum"
+   }
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--70f982",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "08079",
+   "titol": "Activitats Associació de la Gent Gran curs 2025/2026",
+   "url": "https://www.estany.cat/media/repository//CONTINGUTS/Publicacions/2025/CARTELL_TALLERS_DEFINITIU_25_26.pdf",
+   "data": "2025",
+   "pdf": "https://www.estany.cat/media/repository//CONTINGUTS/Publicacions/2025/CARTELL_TALLERS_DEFINITIU_25_26.pdf",
+   "dins_de": "https://www.estany.cat/estany/entitats-i-associacions/associacio-de-la-gent-gran",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 322,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5e3c953aa65f367e36d908a9ee70f2734e73615b22828aff4d74bbaffd003087",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--70f982.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--f99bec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+   "ine": "08079",
+   "titol": "Quadre de classificació de l'arxiu",
+   "url": "https://www.estany.cat/media/repository//CONTINGUTS/documentacio/Arxiu_municipal/08079_quadredeclassificacio_fonsmunicipal_2024.pdf",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository//CONTINGUTS/documentacio/Arxiu_municipal/08079_quadredeclassificacio_fonsmunicipal_2024.pdf",
+   "dins_de": "https://www.estany.cat/ajuntament/168-arxiu-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1668,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "42fd7587afe935e9d68435b63ef531f3ed121bbaaaab97201737e263455925df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--f99bec.md"
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--5d2e1d",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "08079",
+   "titol": "Presentació de les subvencions a entitats",
+   "url": "https://www.estany.cat/media/repository//CONTINGUTS/documentacio/PRESENTACIO_20102022.pdf",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository//CONTINGUTS/documentacio/PRESENTACIO_20102022.pdf",
+   "dins_de": "https://www.estany.cat/arees/espai-entitats",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 935,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "8d4615783e640ae2f96c3c71664fcecc52e8d683e41a18f5a16c1b88600d42f9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--5d2e1d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adb666",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08079",
+   "titol": "Projecte complert",
+   "url": "https://www.estany.cat/media/repository//GESTOR/Pagines/ajuntament/exposicio_publica/OOFF2027/Projecte_complert.pdf",
+   "data": null,
+   "pdf": "https://www.estany.cat/media/repository//GESTOR/Pagines/ajuntament/exposicio_publica/OOFF2027/Projecte_complert.pdf",
+   "dins_de": "https://www.estany.cat/ajuntament/exposicio-publica/ordenances-reglaments-i-normativa/modificacio-de-les-ordenances-fiscals-per-lany-2027",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 35701,
+   "pagines": 79,
+   "extraccio": "text-natiu",
+   "sha256": "011880841de5cc913e40384bdc206877ab1d18096424994ddfd68714e7423cc5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adb666.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
+    "detall": "Projecte complert"
+   }
+  }
+ ],
+ "pendents": 0
+}
