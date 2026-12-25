@@ -1,0 +1,236 @@
+{
+ "municipi": {
+  "ine": "17107",
+  "nom": "Molló",
+  "comarca": "Ripollès",
+  "provincia": "Girona",
+  "web": "https://www.mollo.cat",
+  "slug_portal": "mollo"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.mollo.cat/actesdelple"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.mollo.cat/planejament"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.mollo.cat/subvencions"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.mollo.cat/reglaments"
+   },
+   {
+    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+    "url": "https://www.mollo.cat/inventaricamins"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.mollo.cat/ordenancesfiscals"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://www.mollo.cat/recursoshumans"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.mollo.cat/poum"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+    "url": "https://www.mollo.cat/eticaibongovern"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 8,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 8,
+  "documents_text": 8,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 28578,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 81
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b5226b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17107",
+   "titol": "ACTA NÚM 08/2019, de 15 de juny de 2019",
+   "url": "https://www.mollo.cat/_files/ugd/1745ef_a6546710ef2a49e68b1aff63889fc4df.pdf",
+   "data": "2019",
+   "pdf": "https://www.mollo.cat/_files/ugd/1745ef_a6546710ef2a49e68b1aff63889fc4df.pdf",
+   "dins_de": "https://www.mollo.cat/actesdelple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1984,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "9c145cd736a0137edc77856a537d82422a57e4d5e00a188020f3d7439ad85d70",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b5226b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fedc65",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17107",
+   "titol": "ACTA NÚM 09/2019, de 5 de juliol de 2019",
+   "url": "https://www.mollo.cat/_files/ugd/1745ef_e1b23108f49b40819c0b6317f08190d2.pdf",
+   "data": "2019",
+   "pdf": "https://www.mollo.cat/_files/ugd/1745ef_e1b23108f49b40819c0b6317f08190d2.pdf",
+   "dins_de": "https://www.mollo.cat/actesdelple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4833,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "24704cb9bd0505cfc446bfa80c1e4f43729113e3a64eea2ba5d8b2799227364f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fedc65.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4331c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17107",
+   "titol": "ACTA NÚM 10/2019, de 26 de juliol de 2019",
+   "url": "https://www.mollo.cat/_files/ugd/1745ef_079da86654214876a368c98001f422f9.pdf",
+   "data": "2019",
+   "pdf": "https://www.mollo.cat/_files/ugd/1745ef_079da86654214876a368c98001f422f9.pdf",
+   "dins_de": "https://www.mollo.cat/actesdelple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 539,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "7599fe08068a320660fb710a1ab2570f364c45395be153e7b54a35ba0b4e6202",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4331c8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4ccabc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17107",
+   "titol": "ACTA NÚM 12/2019, de 14 d'octubre de 2019",
+   "url": "https://www.mollo.cat/_files/ugd/1745ef_ee7f320671bd4de3946ad4cba8df0c68.pdf",
+   "data": "2019",
+   "pdf": "https://www.mollo.cat/_files/ugd/1745ef_ee7f320671bd4de3946ad4cba8df0c68.pdf",
+   "dins_de": "https://www.mollo.cat/actesdelple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1341,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ef9213b08b54e611ac45bdea4b84af50f515f702b517bc71d8e144809b8ef9ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4ccabc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a740b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17107",
+   "titol": "ACTA NÚM 13/2019, de 18 d'octubre de 2019",
+   "url": "https://www.mollo.cat/_files/ugd/1745ef_a9b690cd73af4f739294a4c380694331.pdf",
+   "data": "2019",
+   "pdf": "https://www.mollo.cat/_files/ugd/1745ef_a9b690cd73af4f739294a4c380694331.pdf",
+   "dins_de": "https://www.mollo.cat/actesdelple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 713,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "aaaee9e8e9ccab4d491fa6dc04d925ae693820fd9b2ade91c448732c1031bf99",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a740b0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--67bd16",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17107",
+   "titol": "ACTA NÚM 11/2019, de 4 d'octubre de 2019",
+   "url": "https://www.mollo.cat/_files/ugd/1745ef_1952fd4cc36547d9922034b5ac7685f4.pdf",
+   "data": "2019",
+   "pdf": "https://www.mollo.cat/_files/ugd/1745ef_1952fd4cc36547d9922034b5ac7685f4.pdf",
+   "dins_de": "https://www.mollo.cat/actesdelple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6333,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "70d03db12be5f6d46778d72eaf0d1864714db03f942c540cd09835ffef294f07",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--67bd16.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--11e7b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17107",
+   "titol": "ACTA NÚM 14/2019, de 29 de novembre de 2019",
+   "url": "https://www.mollo.cat/_files/ugd/1745ef_a942ebd21b48447eae339ad70fe54d37.pdf",
+   "data": "2019",
+   "pdf": "https://www.mollo.cat/_files/ugd/1745ef_a942ebd21b48447eae339ad70fe54d37.pdf",
+   "dins_de": "https://www.mollo.cat/actesdelple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6634,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "b6adcc4b9fbf2dbf821637fcd299e7e33c0d5242d6c91513b69de30ad8c1cf7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--11e7b3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--debce6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17107",
+   "titol": "ACTA NÚM 1/2020, de 24 de gener de 2020",
+   "url": "https://www.mollo.cat/_files/ugd/1745ef_5618983512b04c9e9d767c9d76cb8414.pdf",
+   "data": "2020",
+   "pdf": "https://www.mollo.cat/_files/ugd/1745ef_5618983512b04c9e9d767c9d76cb8414.pdf",
+   "dins_de": "https://www.mollo.cat/actesdelple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6201,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "3f8b3f70343915a96acd917ef72df6d80b5137ba9e0ccb1f1145e4beeb293a5f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--debce6.md"
+  }
+ ],
+ "pendents": 264,
+ "en_curs": true
+}
