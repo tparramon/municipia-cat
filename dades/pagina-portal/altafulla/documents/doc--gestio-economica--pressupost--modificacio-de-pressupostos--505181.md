@@ -1,0 +1,40 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--505181"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43012"
+titol: "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 11 i 13/12 (BOPT 232)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=12352&ebop_any=2012"
+data: "2012-10-06"
+pdf: "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/56787"
+fitxa: "https://cido.diba.cat/normativa_local/394486"
+pagines: 1
+paraules: 223
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Dissabte, 6 d'octubre de 2012 - Número 232 
+
+# **Administració Local** 
+
+# **2012-10526 Ajuntament d’Altafulla** 
+
+# EDICTE 
+
+Als efectes del que disposa l’article 169.1 del RD Legislatiu 2/2004, de 5 de març, mitjançant el qual s’aprova el text refós de la Llei reguladora de les hisendes locals, al qual es remet l’article 177.2 de la mateixa llei, es posa en coneixement general que a la Intervenció d’aquesta corporació es troben exposats al públic els expedient de modifi cació de crèdits 11 i 13/2012 corresponents al pressupost propi de l’Ajuntament d’Altafulla, aprovats inicialment pel Ple de la Corporació en sessió celebrada el dia 29-09-2012. 
+
+Els interessats que estiguin legitimats segons el que disposa l’article 170.1 del RD Legislatiu 2/2004, de 5 de març, podran examinar-los i presentar reclamacions en el termini de quinze dies hàbils, comptats a partir del dia següent al de la inserció d’aquest edicte en el Butlletí Ofi cial de la Província de Tarragona. En el cas de no produir-se al·legacions ni reclamacions, els expedients s’entendran defi nitivament aprovats. 
+
+Altafulla, 1 d’octubre de 2012. L’alcalde. Félix Alonso Cantorné. 
+
+BOP de Tarragona DL: T.610-1977 
+
+https://www.dipta.cat/ebop/ 
+
+1
+
