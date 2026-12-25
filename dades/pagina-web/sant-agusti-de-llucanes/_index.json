@@ -202,7 +202,7 @@
    }
   ]
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 242,
@@ -222,6 +222,21 @@
   "pagines_pdf": 7358
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e3ea15",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08195",
+   "titol": "Infografia Sorreigs una mirada al futur",
+   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/llucanes_infografia_B_m01.pdf",
+   "pagines": 1,
+   "paraules": 1255,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e3ea15.md",
+   "pdf": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/llucanes_infografia_B_m01.pdf"
+  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e072c",
    "classe": "document",
@@ -251,36 +266,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e36723.md",
    "pdf": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/Consulta_publica_previa_tramitacio_ordenanca_Sant_Agusti_v1.pdf"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e3ea15",
-   "classe": "document",
-   "tipus": "pagina-web",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08195",
-   "titol": "Infografia Sorreigs una mirada al futur",
-   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/llucanes_infografia_B_m01.pdf",
-   "pagines": 1,
-   "paraules": 1255,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e3ea15.md",
-   "pdf": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/llucanes_infografia_B_m01.pdf"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d056f4",
-   "classe": "document",
-   "tipus": "pagina-web",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08195",
-   "titol": "Certificat resultats consulta prèvia ordenança reguladora espai Riera de Sorreigs",
-   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/CERT_CONSULTA_PREVIA_ORDENANcA_SORREIGS.pdf",
-   "pagines": 1,
-   "paraules": 300,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d056f4.md",
-   "pdf": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/CERT_CONSULTA_PREVIA_ORDENANcA_SORREIGS.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--564b19",
@@ -996,20 +981,19 @@
    "pdf": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/CERT_PLE_DONAR_COMPTE_RESOLUCIONS_ALCALDIA_02-2026_02052026.PDF"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e5e348",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d056f4",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08195",
-   "titol": "Full de càlcul Excel Llistat de les resolucions alcaldia del ple ordinari 02-2026 de 30 d'abril de 2026",
-   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTATS_RELACIO_DECRETS_ALCALDIA_PLE_02-2026_02052026.XLS",
-   "data": "2026",
-   "pdf": null,
-   "dins_de": "https://www.santagustidellucanes.cat/ajuntament/resolucions-i-decrets/resolucions-i-decrets-ple-02-2026-de-30-dabril-de-2026.html",
    "tipus": "pagina-web",
-   "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTATS_RELACIO_DECRETS_ALCALDIA_PLE_02-2026_02052026.XLS"
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08195",
+   "titol": "Certificat resultats consulta prèvia ordenança reguladora espai Riera de Sorreigs",
+   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/CERT_CONSULTA_PREVIA_ORDENANcA_SORREIGS.pdf",
+   "pagines": 1,
+   "paraules": 300,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d056f4.md",
+   "pdf": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Reglaments_i_ordenances/Sorreigs/CERT_CONSULTA_PREVIA_ORDENANcA_SORREIGS.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0a9d82",
@@ -1028,20 +1012,20 @@
    "pdf": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/CERT_PLE_DONAR_COMPTE_DECRET_03-2026.pdf"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--51bda9",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e5e348",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08195",
-   "titol": "Full de càlcul Excel Llistat de les resolucions alcaldia del ple ordinari 03-2026 de 28 de juliol de 2026",
-   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTAT_RESOLUCIONS_PLE_03-2026.xls",
+   "titol": "Full de càlcul Excel Llistat de les resolucions alcaldia del ple ordinari 02-2026 de 30 d'abril de 2026",
+   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTATS_RELACIO_DECRETS_ALCALDIA_PLE_02-2026_02052026.XLS",
    "data": "2026",
    "pdf": null,
-   "dins_de": "https://www.santagustidellucanes.cat/ajuntament/resolucions-i-decrets/resolucions-i-decrets-ple-03-2026-de-28-de-juliol-de-2026-.html",
+   "dins_de": "https://www.santagustidellucanes.cat/ajuntament/resolucions-i-decrets/resolucions-i-decrets-ple-02-2026-de-30-dabril-de-2026.html",
    "tipus": "pagina-web",
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTAT_RESOLUCIONS_PLE_03-2026.xls"
+   "motiu": "ValueError: Cap document a https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTATS_RELACIO_DECRETS_ALCALDIA_PLE_02-2026_02052026.XLS"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--288ff3",
@@ -1060,20 +1044,20 @@
    "pdf": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/CERT_PLE_DONAR_COMPTE_DECRET_04-2026_.pdf"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--44eb35",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--51bda9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08195",
-   "titol": "Full de càlcul Excel Llistat de les resolucions alcaldia del ple ordinari 04-2026 de 10 d'octubre de 2026",
-   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTAT_RESOLUCIONS_PLE_04-2026.xls",
+   "titol": "Full de càlcul Excel Llistat de les resolucions alcaldia del ple ordinari 03-2026 de 28 de juliol de 2026",
+   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTAT_RESOLUCIONS_PLE_03-2026.xls",
    "data": "2026",
    "pdf": null,
-   "dins_de": "https://www.santagustidellucanes.cat/ajuntament/resolucions-i-decrets/resolucions-i-decrets-ple-04-2026-de-10-doctubre-de-2026.html",
+   "dins_de": "https://www.santagustidellucanes.cat/ajuntament/resolucions-i-decrets/resolucions-i-decrets-ple-03-2026-de-28-de-juliol-de-2026-.html",
    "tipus": "pagina-web",
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTAT_RESOLUCIONS_PLE_04-2026.xls"
+   "motiu": "ValueError: Cap document a https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTAT_RESOLUCIONS_PLE_03-2026.xls"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e2a505",
@@ -4046,6 +4030,22 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8f4bfb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--44eb35",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08195",
+   "titol": "Full de càlcul Excel Llistat de les resolucions alcaldia del ple ordinari 04-2026 de 10 d'octubre de 2026",
+   "url": "https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTAT_RESOLUCIONS_PLE_04-2026.xls",
+   "data": "2026",
+   "pdf": null,
+   "dins_de": "https://www.santagustidellucanes.cat/ajuntament/resolucions-i-decrets/resolucions-i-decrets-ple-04-2026-de-10-doctubre-de-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.santagustidellucanes.cat/media/repository/documents_oficials/Resolucions_i_decrets/2026/LLISTAT_RESOLUCIONS_PLE_04-2026.xls"
   }
  ],
  "pendents": 0

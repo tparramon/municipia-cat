@@ -82,24 +82,24 @@
    }
   ]
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 170,
   "pagines": 0,
   "pagines_text": 0,
   "documents": 170,
-  "documents_text": 169,
+  "documents_text": 170,
   "sense_text": 0,
-  "errors": 1,
-  "paraules": 875188,
+  "errors": 0,
+  "paraules": 897646,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1693
+  "pagines_pdf": 1694
  },
  "documents": [
   {
@@ -133,21 +133,6 @@
    "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI_BOPB_ADMINISTRATIU.pdf"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0c9cd1",
-   "classe": "document",
-   "tipus": "pagina-web",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08275",
-   "titol": "ANUNCI DOGC DOGC",
-   "url": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI_DOGC.pdf",
-   "pagines": 1,
-   "paraules": 240,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0c9cd1.md",
-   "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI_DOGC.pdf"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eea06f",
    "classe": "document",
    "tipus": "pagina-web",
@@ -161,6 +146,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eea06f.md",
    "pdf": "https://www.tavernoles.cat/media/repository/ajuntament/ANUNCI.pdf"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c21fdb",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08275",
+   "titol": "ANUNCI RESULTATS PROCÉS DE SELECCIÓ AUX. ADMINISTRATIU Ajuntament de Tavèrnoles",
+   "url": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI.pdf",
+   "pagines": 2,
+   "paraules": 547,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c21fdb.md",
+   "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI.pdf"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6b5cf7",
@@ -1265,6 +1265,21 @@
    "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/plens/2026/ple26012026.pdf"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0c9cd1",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08275",
+   "titol": "ANUNCI DOGC DOGC",
+   "url": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI_DOGC.pdf",
+   "pagines": 1,
+   "paraules": 240,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0c9cd1.md",
+   "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI_DOGC.pdf"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--4f8309",
    "classe": "document",
    "tipus": "pagina-web",
@@ -1311,22 +1326,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--a8f4f4.md",
    "data": "2025-05-22",
    "pdf": "https://www.tavernoles.cat/media/repository/ple21072025.pdf"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--03b25d",
-   "classe": "document",
-   "tipus": "pagina-web",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
-   "ine": "08275",
-   "titol": "Convocatòria de Ple 22/05/2025 Ajuntament de Tavèrnoles",
-   "url": "https://www.tavernoles.cat/media/repository/informacio-oficial/plens/2025/DECPLE22052025.pdf",
-   "pagines": 1,
-   "paraules": 254,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--03b25d.md",
-   "data": "2025-05-22",
-   "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/plens/2025/DECPLE22052025.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--a250ff",
@@ -1377,20 +1376,20 @@
    "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/inventari-bens-i-drets/INVENTARI_2024.pdf"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--359568",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--03b25d",
    "classe": "document",
    "tipus": "pagina-web",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
    "ine": "08275",
-   "titol": "Inventari de Béns i Drets 2023 Ajuntament de Tavèrnoles",
-   "url": "https://www.tavernoles.cat/media/repository/informacio-oficial/inventari-bens-i-drets/inventari_2023.pdf",
-   "pagines": 29,
-   "paraules": 10842,
+   "titol": "Convocatòria de Ple 22/05/2025 Ajuntament de Tavèrnoles",
+   "url": "https://www.tavernoles.cat/media/repository/informacio-oficial/plens/2025/DECPLE22052025.pdf",
+   "pagines": 1,
+   "paraules": 254,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--359568.md",
-   "data": "2023",
-   "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/inventari-bens-i-drets/inventari_2023.pdf"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--03b25d.md",
+   "data": "2025-05-22",
+   "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/plens/2025/DECPLE22052025.pdf"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--bad2e4",
@@ -2474,19 +2473,20 @@
    "pdf": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150124_i.6.8planejamentvigent-nnss.estrategiadeplanejament.pdf"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--839101",
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--359568",
    "classe": "document",
    "tipus": "pagina-web",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
    "ine": "08275",
-   "titol": "I.6.9 - Planejament vigent. NNSS. Zonificació",
-   "url": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150124_i.6.9planejamentvigent-nnss.zonificacio.pdf",
-   "pagines": 1,
-   "paraules": 41,
+   "titol": "Inventari de Béns i Drets 2023 Ajuntament de Tavèrnoles",
+   "url": "https://www.tavernoles.cat/media/repository/informacio-oficial/inventari-bens-i-drets/inventari_2023.pdf",
+   "pagines": 29,
+   "paraules": 10842,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--839101.md",
-   "pdf": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150124_i.6.9planejamentvigent-nnss.zonificacio.pdf"
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--359568.md",
+   "data": "2023",
+   "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/inventari-bens-i-drets/inventari_2023.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--63d727",
@@ -2579,21 +2579,6 @@
    "pdf": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150154_i.7.3serveisexistents.proveimentaigua.planolb.pdf"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c21fdb",
-   "classe": "document",
-   "tipus": "pagina-web",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08275",
-   "titol": "ANUNCI RESULTATS PROCÉS DE SELECCIÓ AUX. ADMINISTRATIU Ajuntament de Tavèrnoles",
-   "url": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI.pdf",
-   "pagines": 2,
-   "paraules": 547,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c21fdb.md",
-   "pdf": "https://www.tavernoles.cat/media/repository/informacio-oficial/CONVOCATORIES_PERSONAL/ANUNCI.pdf"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f95783",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2614,26 +2599,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f95783.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ae53e5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08275",
-   "titol": "I.8.1 - Anàlisi urbanístic. Cadastral rústica",
-   "url": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150154_i.8.1analisiurbanistic.cadastralrustica.pdf",
-   "data": null,
-   "pdf": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150154_i.8.1analisiurbanistic.cadastralrustica.pdf",
-   "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dinformacio-1448551739.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1260,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9379ca86f3b85d3afde088d17e9d94610ddaacb48ec80f55b59f27db066d8fb4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ae53e5.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--304f91",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2652,6 +2617,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--304f91.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ae53e5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08275",
+   "titol": "I.8.1 - Anàlisi urbanístic. Cadastral rústica",
+   "url": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150154_i.8.1analisiurbanistic.cadastralrustica.pdf",
+   "data": null,
+   "pdf": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150154_i.8.1analisiurbanistic.cadastralrustica.pdf",
+   "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dinformacio-1448551739.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1260,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9379ca86f3b85d3afde088d17e9d94610ddaacb48ec80f55b59f27db066d8fb4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ae53e5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e5a9ed",
@@ -2694,6 +2679,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a4cbde.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d53a6d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08275",
+   "titol": "O.1.1 - Clàssificació del sòl i estructura general",
+   "url": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.1.1classificaciodelsoliestructurageneral.pdf",
+   "data": null,
+   "pdf": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.1.1classificaciodelsoliestructurageneral.pdf",
+   "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dordenacio.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6206,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e774d8e44c471e15b976b827662c874e171780bb424b4443636a19b1814d9af2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d53a6d.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1240ab",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2734,42 +2739,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--52e02b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d53a6d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08275",
-   "titol": "O.1.1 - Clàssificació del sòl i estructura general",
-   "url": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.1.1classificaciodelsoliestructurageneral.pdf",
-   "data": null,
-   "pdf": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.1.1classificaciodelsoliestructurageneral.pdf",
-   "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dordenacio.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 6206,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e774d8e44c471e15b976b827662c874e171780bb424b4443636a19b1814d9af2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d53a6d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8943d3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08275",
-   "titol": "O.2.2 - Ordenació del sòl no urbanitzable. Plànol General",
-   "url": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.2.2.ordenaciodelsolnourbanitzableplanolgeneral.pdf",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dordenacio.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.2.2.ordenaciodelsolnourbanitzableplanolgeneral.pdf (https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.2.2.ordenaciodelsolnourbanitzableplanolgeneral.pdf: [Errno 54] Connection reset by peer)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--defc88",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2788,6 +2757,21 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--defc88.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--839101",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08275",
+   "titol": "I.6.9 - Planejament vigent. NNSS. Zonificació",
+   "url": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150124_i.6.9planejamentvigent-nnss.zonificacio.pdf",
+   "pagines": 1,
+   "paraules": 41,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--839101.md",
+   "pdf": "https://www.tavernoles.cat/media/repository//informacio-oficial/poum/definitiu/planols-informacio/2611150124_i.6.9planejamentvigent-nnss.zonificacio.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6653db",
@@ -2890,26 +2874,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b8ae52.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1e668f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08275",
-   "titol": "O.3.4 - Ordenació del sòl urbà i urbanitzable. Fussimanya 1",
-   "url": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150153_o.3.4ordenaciodelsolurbaiurbanitzable.fussimanya1.pdf",
-   "data": null,
-   "pdf": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150153_o.3.4ordenaciodelsolurbaiurbanitzable.fussimanya1.pdf",
-   "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dordenacio.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1290,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "b59177f01d0d6f7cfc0b54b0dd925e5bfaf70ed2e11898539c8c24773ee2665e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1e668f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5df89a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2928,6 +2892,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5df89a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1e668f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08275",
+   "titol": "O.3.4 - Ordenació del sòl urbà i urbanitzable. Fussimanya 1",
+   "url": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150153_o.3.4ordenaciodelsolurbaiurbanitzable.fussimanya1.pdf",
+   "data": null,
+   "pdf": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150153_o.3.4ordenaciodelsolurbaiurbanitzable.fussimanya1.pdf",
+   "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dordenacio.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1290,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b59177f01d0d6f7cfc0b54b0dd925e5bfaf70ed2e11898539c8c24773ee2665e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1e668f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--42fb82",
@@ -2970,6 +2954,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f0456d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8a11ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08275",
+   "titol": "O.3.7 - Ordenació casc antic",
+   "url": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150153_o.3.7.ordenacionucliantic.pdf",
+   "data": null,
+   "pdf": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150153_o.3.7.ordenacionucliantic.pdf",
+   "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dordenacio.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 620,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "75311dae4054cc7ce414a69ad2251342a075371b9855002ef986aaa99924018b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8a11ff.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--135178",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
@@ -2990,24 +2994,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--135178.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8a11ff",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8943d3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "08275",
-   "titol": "O.3.7 - Ordenació casc antic",
-   "url": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150153_o.3.7.ordenacionucliantic.pdf",
+   "titol": "O.2.2 - Ordenació del sòl no urbanitzable. Plànol General",
+   "url": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.2.2.ordenaciodelsolnourbanitzableplanolgeneral.pdf",
    "data": null,
-   "pdf": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150153_o.3.7.ordenacionucliantic.pdf",
+   "pdf": "https://www.tavernoles.cat/media/repository///informacio-oficial/poum/definitiu/planols-ordenacio/2611150114_o.2.2.ordenaciodelsolnourbanitzableplanolgeneral.pdf",
    "dins_de": "https://www.tavernoles.cat/ajuntament-seu-electronica/informacio-oficial/poum/planols-dordenacio.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 620,
+   "paraules": 22458,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "75311dae4054cc7ce414a69ad2251342a075371b9855002ef986aaa99924018b",
+   "sha256": "9828b12f4aaf1e3e1f801a93aa499fdce22e3a346778601e99f65fe9bce2372b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8a11ff.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8943d3.md"
   }
  ],
  "pendents": 0

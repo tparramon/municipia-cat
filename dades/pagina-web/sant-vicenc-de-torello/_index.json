@@ -54,7 +54,7 @@
    }
   ]
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 23,
@@ -135,24 +135,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4b0297.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--42f853",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--73d0ed",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08265",
-   "titol": "Pla Estratègic de Subvencions 2025",
-   "url": "https://www.santvicencdetorello.cat/media/repository//ajuntament/Pla_Estrategic_de_Subvencions/2025_Modificacio_Pla_Estrategic_de_Subvencions.pdf",
-   "data": "2025",
-   "pdf": "https://www.santvicencdetorello.cat/media/repository//ajuntament/Pla_Estrategic_de_Subvencions/2025_Modificacio_Pla_Estrategic_de_Subvencions.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1613f2",
+   "titol": "Pla Estratègic Subvencions 2026",
+   "url": "https://www.santvicencdetorello.cat/media/repository//agenda/Annex_modificacio_num._02_Pla_Estrategic_de_Subvencions_2026.pdf",
+   "data": "2026",
+   "pdf": "https://www.santvicencdetorello.cat/media/repository//agenda/Annex_modificacio_num._02_Pla_Estrategic_de_Subvencions_2026.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--bdc4ec",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1614,
+   "paraules": 1779,
    "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "8998c1dcac8b13bde727bcc8e621baff82600e2a45d27968e8f7922dd8efc9cc",
+   "sha256": "6bca56d1b5f2f1576a509234298e37ad4b11b8a9aea82477d13484392ec98973",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-sede (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1613f2)."
+   "motiu": "Ja transcrit a pagina-sede (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--bdc4ec)."
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--f96fad",
@@ -173,26 +173,6 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4b0297)."
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--73d0ed",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "08265",
-   "titol": "Pla Estratègic Subvencions 2026",
-   "url": "https://www.santvicencdetorello.cat/media/repository//agenda/Annex_modificacio_num._02_Pla_Estrategic_de_Subvencions_2026.pdf",
-   "data": "2026",
-   "pdf": "https://www.santvicencdetorello.cat/media/repository//agenda/Annex_modificacio_num._02_Pla_Estrategic_de_Subvencions_2026.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--bdc4ec",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1779,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "6bca56d1b5f2f1576a509234298e37ad4b11b8a9aea82477d13484392ec98973",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-sede (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--bdc4ec)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e8b0c0",
@@ -229,7 +209,6 @@
      "TX-DOCUMENTS",
      "TX-ACTIVITATS",
      "TX-GUALS",
-     "TX-OVP-MATERIALS",
      "TX-SUBMINISTRAMENTS",
      "TX-RASES",
      "TX-PUBLICITAT",
@@ -281,15 +260,11 @@
      "TX-GUALS": [
       "10"
      ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ],
      "TX-SUBMINISTRAMENTS": [
       "7"
      ],
      "TX-ESCOLA-BRESSOL": [
-      "21",
-      "22"
+      "21"
      ],
      "TX-ESPORTS": [
       "15",
@@ -300,18 +275,130 @@
      ],
      "TX-EQUIPAMENTS": [
       "10",
+      "16",
       "17",
-      "18",
-      "19"
+      "18"
      ],
      "PP-ACTIVITATS": [
       "24",
-      "25",
-      "32",
-      "33"
+      "32"
      ]
     },
     "detall": "Ordenances Fiscals vigents"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d7241",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08265",
+   "titol": "Ordenances Fiscals 2026",
+   "url": "https://santvicencdetorello.cat/media/repository//OOFF_2026_v2.pdf",
+   "data": "2026",
+   "pdf": "https://santvicencdetorello.cat/media/repository//OOFF_2026_v2.pdf",
+   "dins_de": "https://santvicencdetorello.cat/201-ajuntament/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 77402,
+   "pagines": 205,
+   "extraccio": "mixt",
+   "sha256": "99489120bdc2b0f4968f906eee0224503314a99b7c4caa13ef000ffa2af0ca24",
+   "format": "pdf",
+   "avisos": "5 de 205 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d7241.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "21"
+     ],
+     "TX-ESPORTS": [
+      "15",
+      "16"
+     ],
+     "TX-AUTOTAXI": [
+      "23"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10",
+      "16",
+      "17",
+      "18"
+     ],
+     "PP-ACTIVITATS": [
+      "24",
+      "32"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "Ordenances Fiscals 2026"
    }
   },
   {
@@ -365,127 +452,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--192d79.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d7241",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08265",
-   "titol": "Ordenances Fiscals 2026",
-   "url": "https://santvicencdetorello.cat/media/repository//OOFF_2026_v2.pdf",
-   "data": "2026",
-   "pdf": "https://santvicencdetorello.cat/media/repository//OOFF_2026_v2.pdf",
-   "dins_de": "https://santvicencdetorello.cat/201-ajuntament/informacio-oficial/ordenances-fiscals",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 77402,
-   "pagines": 205,
-   "extraccio": "mixt",
-   "sha256": "99489120bdc2b0f4968f906eee0224503314a99b7c4caa13ef000ffa2af0ca24",
-   "format": "pdf",
-   "avisos": "5 de 205 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d7241.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-OVP-MATERIALS",
-     "TX-SUBMINISTRAMENTS",
-     "TX-RASES",
-     "TX-PUBLICITAT",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-AUTOTAXI",
-     "TX-EQUIPAMENTS",
-     "PP-ACTIVITATS",
-     "PP-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "IIVTNU": [
-      "4"
-     ],
-     "CE": [
-      "6"
-     ],
-     "TX-RESIDUS": [
-      "14"
-     ],
-     "TX-CLAVEGUERAM": [
-      "8"
-     ],
-     "TX-CEMENTIRI": [
-      "13"
-     ],
-     "TX-DOCUMENTS": [
-      "11"
-     ],
-     "TX-ACTIVITATS": [
-      "12"
-     ],
-     "TX-GUALS": [
-      "10"
-     ],
-     "TX-OVP-MATERIALS": [
-      "9"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "7"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "21",
-      "22"
-     ],
-     "TX-ESPORTS": [
-      "15",
-      "16"
-     ],
-     "TX-AUTOTAXI": [
-      "23"
-     ],
-     "TX-EQUIPAMENTS": [
-      "10",
-      "17",
-      "18",
-      "19"
-     ],
-     "PP-ACTIVITATS": [
-      "24",
-      "25",
-      "32",
-      "33"
-     ]
-    },
-    "exercici": 2026,
-    "detall": "Ordenances Fiscals 2026"
-   }
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--1a3fe4",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -505,6 +471,26 @@
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1a3fe4.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--80c45c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08265",
+   "titol": "Propostes cartell 1 imprimir",
+   "url": "https://www.santvicencdetorello.cat/media/repository//beques/pressupostos_participatius/Propostes_cartell_1_imprimir.pdf",
+   "data": null,
+   "pdf": "https://www.santvicencdetorello.cat/media/repository//beques/pressupostos_participatius/Propostes_cartell_1_imprimir.pdf",
+   "dins_de": "https://santvicencdetorello.cat/161-serveis/pressupostos-participatius-la-participada-/2-propostes-ciutadania",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 597,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "39d2f29f3263e4275bd68a4d61fed8619c9c197253edd3a14c140ddb386c40f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--80c45c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--aa764d",
@@ -568,24 +554,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a5f5fa.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--80c45c",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--42f853",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08265",
-   "titol": "Propostes cartell 1 imprimir",
-   "url": "https://www.santvicencdetorello.cat/media/repository//beques/pressupostos_participatius/Propostes_cartell_1_imprimir.pdf",
-   "data": null,
-   "pdf": "https://www.santvicencdetorello.cat/media/repository//beques/pressupostos_participatius/Propostes_cartell_1_imprimir.pdf",
-   "dins_de": "https://santvicencdetorello.cat/161-serveis/pressupostos-participatius-la-participada-/2-propostes-ciutadania",
+   "titol": "Pla Estratègic de Subvencions 2025",
+   "url": "https://www.santvicencdetorello.cat/media/repository//ajuntament/Pla_Estrategic_de_Subvencions/2025_Modificacio_Pla_Estrategic_de_Subvencions.pdf",
+   "data": "2025",
+   "pdf": "https://www.santvicencdetorello.cat/media/repository//ajuntament/Pla_Estrategic_de_Subvencions/2025_Modificacio_Pla_Estrategic_de_Subvencions.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1613f2",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 597,
-   "pagines": 1,
+   "paraules": 1614,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "39d2f29f3263e4275bd68a4d61fed8619c9c197253edd3a14c140ddb386c40f4",
+   "sha256": "8998c1dcac8b13bde727bcc8e621baff82600e2a45d27968e8f7922dd8efc9cc",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--80c45c.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1613f2)."
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--d9699c",
@@ -608,20 +594,20 @@
    "motiu": "Ja transcrit a pagina-portal (doc--gestio-economica--pressupost--pressupost--a5f5fa)."
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--b83dbc",
+   "id": "doc--gestio-economica--pressupost--pressupost--9b4bec",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08265",
    "titol": "Agenda",
-   "url": "https://santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf",
+   "url": "https://www.santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf",
    "data": null,
    "pdf": null,
-   "dins_de": "https://santvicencdetorello.cat/161-serveis/pressupostos-participatius-la-participada-/actualitat",
+   "dins_de": "https://www.santvicencdetorello.cat/161-serveis/pressupostos-participatius-la-participada-/actualitat",
    "tipus": "pagina-web",
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf (https://santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf: HTTP Error 404: Not Found)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf (https://www.santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--92497b",
@@ -644,24 +630,20 @@
    "motiu": "Ja transcrit a pagina-portal (doc--gestio-economica--pressupost--pressupost--192d79)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--c767bd",
+   "id": "doc--gestio-economica--pressupost--pressupost--b83dbc",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08265",
-   "titol": "Quadre de classificació Arxiu Municipal",
-   "url": "https://santvicencdetorello.cat/media/repository//serveis/quadreclassificacioarxiumunicipal.pdf",
+   "titol": "Agenda",
+   "url": "https://santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf",
    "data": null,
-   "pdf": "https://santvicencdetorello.cat/media/repository//serveis/quadreclassificacioarxiumunicipal.pdf",
-   "dins_de": "https://santvicencdetorello.cat/161-serveis/arxiu-municipal",
+   "pdf": null,
+   "dins_de": "https://santvicencdetorello.cat/161-serveis/pressupostos-participatius-la-participada-/actualitat",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 2357,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "6a2fbbe0eeaeed18172fe427227bfc0d3112296ee091995dc559afe79340e77e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--c767bd.md"
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf (https://santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--29b21a",
@@ -726,20 +708,24 @@
    "motiu": "Ja transcrit a pagina-portal (doc--participacio--processos-participatius-en-tramit--abd662)."
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--9b4bec",
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--c767bd",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
    "ine": "08265",
-   "titol": "Agenda",
-   "url": "https://www.santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf",
+   "titol": "Quadre de classificació Arxiu Municipal",
+   "url": "https://santvicencdetorello.cat/media/repository//serveis/quadreclassificacioarxiumunicipal.pdf",
    "data": null,
-   "pdf": null,
-   "dins_de": "https://www.santvicencdetorello.cat/161-serveis/pressupostos-participatius-la-participada-/actualitat",
+   "pdf": "https://santvicencdetorello.cat/media/repository//serveis/quadreclassificacioarxiumunicipal.pdf",
+   "dins_de": "https://santvicencdetorello.cat/161-serveis/arxiu-municipal",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf (https://www.santvicencdetorello.cat/media/repository/agenda/AgendaMAIG.pdf: HTTP Error 404: Not Found)"
+   "paraules": 2357,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "6a2fbbe0eeaeed18172fe427227bfc0d3112296ee091995dc559afe79340e77e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--c767bd.md"
   }
  ],
  "pendents": 0

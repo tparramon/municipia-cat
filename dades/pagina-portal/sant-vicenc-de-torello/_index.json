@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
   "total": 687,
   "pagines": 135,
   "pagines_text": 31,
   "documents": 552,
-  "documents_text": 510,
+  "documents_text": 526,
   "sense_text": 104,
-  "errors": 41,
-  "paraules": 2246460,
+  "errors": 25,
+  "paraules": 2252378,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 29,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-11-27",
   "seccions_propies_amb_data": 15,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 6314
+  "pagines_pdf": 6342
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e3919f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 9 de novembre de 2026",
-   "url": "https://seu-e.cat/documents/29439/22162867/Acta+Junta+de+Govern+Local++9+de+novembre+de+2026/bc4058e7-9e36-4111-9d74-0058910ba70a",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/29439/22162867/Acta+Junta+de+Govern+Local++9+de+novembre+de+2026/bc4058e7-9e36-4111-9d74-0058910ba70a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 5924,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "8e3a9431a6016e670d8f0e15fd8b41918b9bd569aa050e186a690939a5fac053",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e3919f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5bd8b4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2229,22 +2211,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5bd8b4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c83a3a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e3919f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08265",
-   "titol": "Acta Junta de Govern Local 26 d'octubre de 2026",
-   "url": "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local+26+d%27octubre+de+2026/5f495a62-8f70-4f5a-9df6-2fd9ddc9ee62",
+   "titol": "Acta Junta de Govern Local 9 de novembre de 2026",
+   "url": "https://seu-e.cat/documents/29439/22162867/Acta+Junta+de+Govern+Local++9+de+novembre+de+2026/bc4058e7-9e36-4111-9d74-0058910ba70a",
    "data": "2026",
-   "pdf": "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local+26+d%27octubre+de+2026/5f495a62-8f70-4f5a-9df6-2fd9ddc9ee62",
+   "pdf": "https://seu-e.cat/documents/29439/22162867/Acta+Junta+de+Govern+Local++9+de+novembre+de+2026/bc4058e7-9e36-4111-9d74-0058910ba70a",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 610,
-   "pagines": 3,
+   "paraules": 5924,
+   "pagines": 17,
    "extraccio": "text-natiu",
-   "sha256": "d4a64e8027771b83ec21750ce10723704fc8764af21debb25107628c2ab9af2b",
+   "sha256": "8e3a9431a6016e670d8f0e15fd8b41918b9bd569aa050e186a690939a5fac053",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c83a3a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e3919f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a28135",
@@ -2266,6 +2248,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a28135.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c83a3a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 26 d'octubre de 2026",
+   "url": "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local+26+d%27octubre+de+2026/5f495a62-8f70-4f5a-9df6-2fd9ddc9ee62",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local+26+d%27octubre+de+2026/5f495a62-8f70-4f5a-9df6-2fd9ddc9ee62",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 610,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d4a64e8027771b83ec21750ce10723704fc8764af21debb25107628c2ab9af2b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c83a3a.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--36e5b0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2285,24 +2285,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--36e5b0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--81e2da",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 16 d'octubre de 2026",
-   "url": "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local++16+d%27octubre+de+2026/7ed43328-9a02-41ec-a5a0-acaaa8f617ab",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local++16+d%27octubre+de+2026/7ed43328-9a02-41ec-a5a0-acaaa8f617ab",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 5762,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "f29431b000f9a3eb702e2620ba3ee25db2d9cd8a05bb6aea9ab8a718b650587a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--81e2da.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--401e33",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2320,6 +2302,24 @@
    "avisos": "17 de 46 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--401e33.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--81e2da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 16 d'octubre de 2026",
+   "url": "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local++16+d%27octubre+de+2026/7ed43328-9a02-41ec-a5a0-acaaa8f617ab",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/29439/21947834/Acta+Junta+de+Govern+Local++16+d%27octubre+de+2026/7ed43328-9a02-41ec-a5a0-acaaa8f617ab",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 5762,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "f29431b000f9a3eb702e2620ba3ee25db2d9cd8a05bb6aea9ab8a718b650587a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--81e2da.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--260749",
@@ -2449,24 +2449,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--04d94b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b1a38d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 8 de juliol de 2026",
-   "url": "https://seu-e.cat/documents/29439/21812374/Acta+Junta+de+Govern+Local++8+de+juliol+de+2026/6fd6991d-3146-4e0c-801f-9b2404fcb282",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/29439/21812374/Acta+Junta+de+Govern+Local++8+de+juliol+de+2026/6fd6991d-3146-4e0c-801f-9b2404fcb282",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 4609,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "4c7ec8c060f175a3f9c16f14ca2af865df61976771be1c7e5969595f9848304a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b1a38d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--019393",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2485,22 +2467,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--019393.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a486a4",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b1a38d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08265",
-   "titol": "Acta Junta de Govern Local 17 de juny de 2026",
-   "url": "https://seu-e.cat/documents/29439/21464873/Acta+Junta+de+Govern+Local++17+de+juny+de+2026/e3af0a15-f9b8-4e9c-8a48-95b91f0c64be",
+   "titol": "Acta Junta de Govern Local 8 de juliol de 2026",
+   "url": "https://seu-e.cat/documents/29439/21812374/Acta+Junta+de+Govern+Local++8+de+juliol+de+2026/6fd6991d-3146-4e0c-801f-9b2404fcb282",
    "data": "2026",
-   "pdf": "https://seu-e.cat/documents/29439/21464873/Acta+Junta+de+Govern+Local++17+de+juny+de+2026/e3af0a15-f9b8-4e9c-8a48-95b91f0c64be",
+   "pdf": "https://seu-e.cat/documents/29439/21812374/Acta+Junta+de+Govern+Local++8+de+juliol+de+2026/6fd6991d-3146-4e0c-801f-9b2404fcb282",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1082,
-   "pagines": 4,
+   "paraules": 4609,
+   "pagines": 14,
    "extraccio": "text-natiu",
-   "sha256": "64d7bbc41b12460f884e40ba961fe063f6f959c3a2afeef479c8aea7f6782493",
+   "sha256": "4c7ec8c060f175a3f9c16f14ca2af865df61976771be1c7e5969595f9848304a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a486a4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b1a38d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9ba37e",
@@ -2719,6 +2701,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1e232a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9d691c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 11 de març de 2026",
+   "url": "https://seu-e.cat/documents/29439/20908873/Acta+Junta+de+Govern+Local++11+de+mar%C3%A7+de+2026/8b1956eb-c967-42b4-8456-6aae40d938df",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/29439/20908873/Acta+Junta+de+Govern+Local++11+de+mar%C3%A7+de+2026/8b1956eb-c967-42b4-8456-6aae40d938df",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 5186,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "e3761abda291489ea58f88e31c68d4370cd36bec5edd4c28126299356fc598d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9d691c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f94ba1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2737,22 +2737,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f94ba1.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9d691c",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--acb1ca",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08265",
-   "titol": "Acta Junta de Govern Local 11 de març de 2026",
-   "url": "https://seu-e.cat/documents/29439/20908873/Acta+Junta+de+Govern+Local++11+de+mar%C3%A7+de+2026/8b1956eb-c967-42b4-8456-6aae40d938df",
+   "titol": "Acta Junta de Govern Local 4 de març de 2026",
+   "url": "https://seu-e.cat/documents/29439/20908873/Acta+Junta+de+Govern+Local+4+de+mar%C3%A7+de+2026/c393c2d4-1aeb-4b19-8a3b-1cf26fe46546",
    "data": "2026",
-   "pdf": "https://seu-e.cat/documents/29439/20908873/Acta+Junta+de+Govern+Local++11+de+mar%C3%A7+de+2026/8b1956eb-c967-42b4-8456-6aae40d938df",
+   "pdf": "https://seu-e.cat/documents/29439/20908873/Acta+Junta+de+Govern+Local+4+de+mar%C3%A7+de+2026/c393c2d4-1aeb-4b19-8a3b-1cf26fe46546",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 5186,
-   "pagines": 17,
+   "paraules": 7597,
+   "pagines": 22,
    "extraccio": "text-natiu",
-   "sha256": "e3761abda291489ea58f88e31c68d4370cd36bec5edd4c28126299356fc598d1",
+   "sha256": "3c4b80fd37ec1d794b785b06bd4d6ae2dbabcaabf588bd6a50a0645690768fc5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9d691c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--acb1ca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9c7368",
@@ -2791,24 +2791,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--816a94.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--acb1ca",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 4 de març de 2026",
-   "url": "https://seu-e.cat/documents/29439/20908873/Acta+Junta+de+Govern+Local+4+de+mar%C3%A7+de+2026/c393c2d4-1aeb-4b19-8a3b-1cf26fe46546",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/29439/20908873/Acta+Junta+de+Govern+Local+4+de+mar%C3%A7+de+2026/c393c2d4-1aeb-4b19-8a3b-1cf26fe46546",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 7597,
-   "pagines": 22,
-   "extraccio": "text-natiu",
-   "sha256": "3c4b80fd37ec1d794b785b06bd4d6ae2dbabcaabf588bd6a50a0645690768fc5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--acb1ca.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3324f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2825,6 +2807,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3324f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ba89c1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 4 de febrer de 2026",
+   "url": "https://seu-e.cat/documents/29439/20908801/Acta+Junta+de+Govern+Local++4+de+febrer+de+2026/505bebd1-77aa-40ec-b840-05ec155d3b69",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/29439/20908801/Acta+Junta+de+Govern+Local++4+de+febrer+de+2026/505bebd1-77aa-40ec-b840-05ec155d3b69",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 5443,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "fdde9afcc7123628d5859ddd231a7850ef1df28dba91da28ea0f6b8edb2296ff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ba89c1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f58e19",
@@ -2899,24 +2899,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--104cb1.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ba89c1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 4 de febrer de 2026",
-   "url": "https://seu-e.cat/documents/29439/20908801/Acta+Junta+de+Govern+Local++4+de+febrer+de+2026/505bebd1-77aa-40ec-b840-05ec155d3b69",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/29439/20908801/Acta+Junta+de+Govern+Local++4+de+febrer+de+2026/505bebd1-77aa-40ec-b840-05ec155d3b69",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 5443,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "fdde9afcc7123628d5859ddd231a7850ef1df28dba91da28ea0f6b8edb2296ff",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ba89c1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ab6c19",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2971,24 +2953,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--eaeff7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d97559",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 26 de novembre de 2025",
-   "url": "https://seu-e.cat/documents/29439/20229386/Acta+Junta+de+Govern+Local++26++de+novembre+de+2025.pdf/6ce211da-27db-40ce-a96d-24583f0eac14",
-   "data": "2025",
-   "pdf": "https://seu-e.cat/documents/29439/20229386/Acta+Junta+de+Govern+Local++26++de+novembre+de+2025.pdf/6ce211da-27db-40ce-a96d-24583f0eac14",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 8507,
-   "pagines": 23,
-   "extraccio": "text-natiu",
-   "sha256": "99ba19c809300aef35a3cbde6ee4bdc758439f1c53321a3600888f5fa2bf6f13",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d97559.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8100c3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3005,6 +2969,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8100c3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d97559",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 26 de novembre de 2025",
+   "url": "https://seu-e.cat/documents/29439/20229386/Acta+Junta+de+Govern+Local++26++de+novembre+de+2025.pdf/6ce211da-27db-40ce-a96d-24583f0eac14",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/29439/20229386/Acta+Junta+de+Govern+Local++26++de+novembre+de+2025.pdf/6ce211da-27db-40ce-a96d-24583f0eac14",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 8507,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "99ba19c809300aef35a3cbde6ee4bdc758439f1c53321a3600888f5fa2bf6f13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d97559.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e4302",
@@ -3530,6 +3512,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5c3db8.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--aa8c92",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 12 de MARÇ de 2025",
+   "url": "https://seu-e.cat/documents/29439/19065141/Acta+Junta+de+Govern+Local+12+de+MAR%C3%87+de+2025/2a04a040-1465-4b42-9a81-9ca202379c6b",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/29439/19065141/Acta+Junta+de+Govern+Local+12+de+MAR%C3%87+de+2025/2a04a040-1465-4b42-9a81-9ca202379c6b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 17236,
+   "pagines": 49,
+   "extraccio": "text-natiu",
+   "sha256": "1cd157b0ad32dd613eb52decdb60250da7d150bededb3ae4c82efc7da7bfad05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--aa8c92.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2024fe",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3566,22 +3566,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b6c725.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--38911f",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a486a4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08265",
-   "titol": "Acta Junta de Govern Local 19 de febrer de 2025",
-   "url": "https://seu-e.cat/documents/29439/18916627/Acta+Junta+de+Govern+Local+19+de+febrer+de+2025/2491ac06-d33c-41ac-99ef-9c4e1e324197",
-   "data": "2025",
-   "pdf": "https://seu-e.cat/documents/29439/18916627/Acta+Junta+de+Govern+Local+19+de+febrer+de+2025/2491ac06-d33c-41ac-99ef-9c4e1e324197",
+   "titol": "Acta Junta de Govern Local 17 de juny de 2026",
+   "url": "https://seu-e.cat/documents/29439/21464873/Acta+Junta+de+Govern+Local++17+de+juny+de+2026/e3af0a15-f9b8-4e9c-8a48-95b91f0c64be",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/29439/21464873/Acta+Junta+de+Govern+Local++17+de+juny+de+2026/e3af0a15-f9b8-4e9c-8a48-95b91f0c64be",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1219,
-   "pagines": 5,
+   "paraules": 1082,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "f19169fbbeff2988f88d775dc0647c7cc194666a960936b5cd16b2ad31559d94",
+   "sha256": "64d7bbc41b12460f884e40ba961fe063f6f959c3a2afeef479c8aea7f6782493",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--38911f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a486a4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4f36e7",
@@ -3638,18 +3638,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--36915c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--752f02",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--38911f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08265",
-   "titol": "Acta Junta de Govern Local 23 de gener de 2025",
-   "url": "https://seu-e.cat/documents/29439/18518390/Acta+Junta+de+Govern+Local+23+de+gener+de+2025/766e30f4-3c39-40e4-875d-d649022067c8",
+   "titol": "Acta Junta de Govern Local 19 de febrer de 2025",
+   "url": "https://seu-e.cat/documents/29439/18916627/Acta+Junta+de+Govern+Local+19+de+febrer+de+2025/2491ac06-d33c-41ac-99ef-9c4e1e324197",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/29439/18916627/Acta+Junta+de+Govern+Local+19+de+febrer+de+2025/2491ac06-d33c-41ac-99ef-9c4e1e324197",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/18518390/Acta+Junta+de+Govern+Local+23+de+gener+de+2025/766e30f4-3c39-40e4-875d-d649022067c8"
+   "paraules": 1219,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f19169fbbeff2988f88d775dc0647c7cc194666a960936b5cd16b2ad31559d94",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--38911f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8f4180",
@@ -3850,24 +3854,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7dc1cf.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--aa8c92",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 12 de MARÇ de 2025",
-   "url": "https://seu-e.cat/documents/29439/19065141/Acta+Junta+de+Govern+Local+12+de+MAR%C3%87+de+2025/2a04a040-1465-4b42-9a81-9ca202379c6b",
-   "data": "2025",
-   "pdf": "https://seu-e.cat/documents/29439/19065141/Acta+Junta+de+Govern+Local+12+de+MAR%C3%87+de+2025/2a04a040-1465-4b42-9a81-9ca202379c6b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 17236,
-   "pagines": 49,
-   "extraccio": "text-natiu",
-   "sha256": "1cd157b0ad32dd613eb52decdb60250da7d150bededb3ae4c82efc7da7bfad05",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--aa8c92.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--af91ca",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3902,6 +3888,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--81900a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fff901",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 02 d'octubre de 2024",
+   "url": "https://seu-e.cat/documents/29439/17868227/Acta+Junta+de+Govern+Local+02+d%27octubre+de+2024/ef837061-d8c9-49c6-8f5b-10daf63de49f",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/29439/17868227/Acta+Junta+de+Govern+Local+02+d%27octubre+de+2024/ef837061-d8c9-49c6-8f5b-10daf63de49f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 10636,
+   "pagines": 36,
+   "extraccio": "text-natiu",
+   "sha256": "e77598f3734ac2e2a9b4a4937b215a0ce9801ff985764ccdc6cdc6e6c2d27bad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fff901.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d2ebb3",
@@ -3994,22 +3998,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--100821.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fff901",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3393e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08265",
-   "titol": "Acta Junta de Govern Local 02 d'octubre de 2024",
-   "url": "https://seu-e.cat/documents/29439/17868227/Acta+Junta+de+Govern+Local+02+d%27octubre+de+2024/ef837061-d8c9-49c6-8f5b-10daf63de49f",
+   "titol": "Acta Junta de Govern Local 17 de juliol de 2024",
+   "url": "https://seu-e.cat/documents/29439/17868227/Acta+Junta+de+Govern+Local+17+de+juliol+de+2024/c65d12dd-0213-4178-902e-98f3a8b17e8f",
    "data": "2024",
-   "pdf": "https://seu-e.cat/documents/29439/17868227/Acta+Junta+de+Govern+Local+02+d%27octubre+de+2024/ef837061-d8c9-49c6-8f5b-10daf63de49f",
+   "pdf": "https://seu-e.cat/documents/29439/17868227/Acta+Junta+de+Govern+Local+17+de+juliol+de+2024/c65d12dd-0213-4178-902e-98f3a8b17e8f",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 10636,
-   "pagines": 36,
+   "paraules": 7963,
+   "pagines": 23,
    "extraccio": "text-natiu",
-   "sha256": "e77598f3734ac2e2a9b4a4937b215a0ce9801ff985764ccdc6cdc6e6c2d27bad",
+   "sha256": "46192ac1bd0dc0366de4d4096704229082a464efc8a945288304580d9e65e17e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fff901.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3393e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b55a6a",
@@ -4286,22 +4290,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--144464.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3393e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8223d7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08265",
-   "titol": "Acta Junta de Govern Local 17 de juliol de 2024",
-   "url": "https://seu-e.cat/documents/29439/17868227/Acta+Junta+de+Govern+Local+17+de+juliol+de+2024/c65d12dd-0213-4178-902e-98f3a8b17e8f",
+   "titol": "Acta Junta de Govern Local 13 de març de 2024",
+   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+13+de+mar%C3%A7+de+2024/ef572a88-258c-4b85-9503-46ffce10d0da",
    "data": "2024",
-   "pdf": "https://seu-e.cat/documents/29439/17868227/Acta+Junta+de+Govern+Local+17+de+juliol+de+2024/c65d12dd-0213-4178-902e-98f3a8b17e8f",
+   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+13+de+mar%C3%A7+de+2024/ef572a88-258c-4b85-9503-46ffce10d0da",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 7963,
-   "pagines": 23,
+   "paraules": 9429,
+   "pagines": 19,
    "extraccio": "text-natiu",
-   "sha256": "46192ac1bd0dc0366de4d4096704229082a464efc8a945288304580d9e65e17e",
+   "sha256": "af02c8737969db36429c715ef9c8d2b9b4988d2d4f29278eee3734d56bccb3af",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c3393e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8223d7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--242057",
@@ -4320,24 +4324,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--242057.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8223d7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 13 de març de 2024",
-   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+13+de+mar%C3%A7+de+2024/ef572a88-258c-4b85-9503-46ffce10d0da",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+13+de+mar%C3%A7+de+2024/ef572a88-258c-4b85-9503-46ffce10d0da",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 9429,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "af02c8737969db36429c715ef9c8d2b9b4988d2d4f29278eee3734d56bccb3af",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8223d7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8e1c74",
@@ -4470,24 +4456,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--45ba81.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--813c47",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 27 de desembre de 2023",
-   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+27+de+desembre+de+2023/0473381c-2cf3-42b8-a295-b5384aa19953",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+27+de+desembre+de+2023/0473381c-2cf3-42b8-a295-b5384aa19953",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 4257,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "6db0bca1941f89e0e86e5e8e95e0aaea1251a09e8fe7d417991dc52a40e9bd77",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--813c47.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5d23c6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4504,6 +4472,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5d23c6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--813c47",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 27 de desembre de 2023",
+   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+27+de+desembre+de+2023/0473381c-2cf3-42b8-a295-b5384aa19953",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+27+de+desembre+de+2023/0473381c-2cf3-42b8-a295-b5384aa19953",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 4257,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "6db0bca1941f89e0e86e5e8e95e0aaea1251a09e8fe7d417991dc52a40e9bd77",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--813c47.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bfbc05",
@@ -4542,24 +4528,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cc2cd9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a9f03a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 22 de Novembre 2023",
-   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+22+de+Novembre+2023/605e7221-1012-4cb0-989a-aea3e53123e7",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+22+de+Novembre+2023/605e7221-1012-4cb0-989a-aea3e53123e7",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 2123,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "98ffbaf63230a69d65349cbdd92052dcdffc5b3a344d24c70ec69d88567f0caf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a9f03a.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ce5818",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4576,6 +4544,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ce5818.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a9f03a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 22 de Novembre 2023",
+   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+22+de+Novembre+2023/605e7221-1012-4cb0-989a-aea3e53123e7",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+22+de+Novembre+2023/605e7221-1012-4cb0-989a-aea3e53123e7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 2123,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "98ffbaf63230a69d65349cbdd92052dcdffc5b3a344d24c70ec69d88567f0caf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a9f03a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--603421",
@@ -4848,18 +4834,36 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f1a127.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0bbbde",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cd5631",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08265",
-   "titol": "Acta Junta de Govern Local 31 de maig de 2023",
-   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+31+de+maig+de+2023/51cb2bb0-2371-43b6-a47c-5443176224d2",
+   "titol": "Acta Junta de Govern Local 9 de juny de 2023",
+   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+9+de+juny+de+2023/9990673c-072d-4678-b093-aa3f06dcd899",
    "data": "2023",
+   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+9+de+juny+de+2023/9990673c-072d-4678-b093-aa3f06dcd899",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 8137,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "69b6a1db5e5f5f7960b837f6570e440804c8783315c88b70526a3fab5b4ed5ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cd5631.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--752f02",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 23 de gener de 2025",
+   "url": "https://seu-e.cat/documents/29439/18518390/Acta+Junta+de+Govern+Local+23+de+gener+de+2025/766e30f4-3c39-40e4-875d-d649022067c8",
+   "data": "2025",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+31+de+maig+de+2023/51cb2bb0-2371-43b6-a47c-5443176224d2"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/18518390/Acta+Junta+de+Govern+Local+23+de+gener+de+2025/766e30f4-3c39-40e4-875d-d649022067c8"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8d8eac",
@@ -4972,24 +4976,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+4+d%27abril+de+2023/1d13059a-bdec-46ea-b779-fa525283fdfd"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cd5631",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta de Govern Local 9 de juny de 2023",
-   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+9+de+juny+de+2023/9990673c-072d-4678-b093-aa3f06dcd899",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+9+de+juny+de+2023/9990673c-072d-4678-b093-aa3f06dcd899",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 8137,
-   "pagines": 23,
-   "extraccio": "text-natiu",
-   "sha256": "69b6a1db5e5f5f7960b837f6570e440804c8783315c88b70526a3fab5b4ed5ca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cd5631.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e2d1fb",
@@ -5188,6 +5174,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--770b76.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6550c3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta Govern Local 4 de gener de 2023",
+   "url": "https://seu-e.cat/documents/29439/15547788/Acta+Junta+Govern+Local+4+de+gener+de+2023/4e667677-90c7-45b0-b2fc-c5e10873385b",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/29439/15547788/Acta+Junta+Govern+Local+4+de+gener+de+2023/4e667677-90c7-45b0-b2fc-c5e10873385b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 420,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "692bd2b45b737e77b10adfdc7858771b3e0e379fa3766516b07b133f9ebacc55",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6550c3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2f9919",
@@ -5915,6 +5919,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--081496.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0bbbde",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08265",
+   "titol": "Acta Junta de Govern Local 31 de maig de 2023",
+   "url": "https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+31+de+maig+de+2023/51cb2bb0-2371-43b6-a47c-5443176224d2",
+   "data": "2023",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Acta+Junta+de+Govern+Local+31+de+maig+de+2023/51cb2bb0-2371-43b6-a47c-5443176224d2"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4852f7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -5927,24 +5945,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/19199343/Acta+Ple+Ordin%C3%A0ri+29+de+gener+de+2025/0442e0fc-4b76-4a8f-9655-ee1c4f766fd8"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dedbfa",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08265",
-   "titol": "Acta Ple Extraordinàri 18 de desembre de 2024",
-   "url": "https://seu-e.cat/documents/29439/17987965/Acta+Ple+Extraordin%C3%A0ri+18+de+desembre+de+2024/bedb3937-32af-46c3-89dd-460a3f55cb15",
-   "data": "2024-12-18",
-   "pdf": "https://seu-e.cat/documents/29439/17987965/Acta+Ple+Extraordin%C3%A0ri+18+de+desembre+de+2024/bedb3937-32af-46c3-89dd-460a3f55cb15",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 8584,
-   "pagines": 25,
-   "extraccio": "text-natiu",
-   "sha256": "6e457956fdf266f3ba54906f6f4f22a9e9b2a240dc5215934100b0d335916074",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dedbfa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--746b2c",
@@ -6146,22 +6146,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8894c0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad2cd6",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dedbfa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08265",
-   "titol": "Acta Ple Ordinàri 29 de novembre de 2023",
-   "url": "https://seu-e.cat/documents/29439/0/Acta+Ple+Ordin%C3%A0ri+29+de+novembre+de+2023/5f3f68c3-a4af-4deb-8050-5f27cfb2ee19",
-   "data": "2023-11-29",
-   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Ple+Ordin%C3%A0ri+29+de+novembre+de+2023/5f3f68c3-a4af-4deb-8050-5f27cfb2ee19",
+   "titol": "Acta Ple Extraordinàri 18 de desembre de 2024",
+   "url": "https://seu-e.cat/documents/29439/17987965/Acta+Ple+Extraordin%C3%A0ri+18+de+desembre+de+2024/bedb3937-32af-46c3-89dd-460a3f55cb15",
+   "data": "2024-12-18",
+   "pdf": "https://seu-e.cat/documents/29439/17987965/Acta+Ple+Extraordin%C3%A0ri+18+de+desembre+de+2024/bedb3937-32af-46c3-89dd-460a3f55cb15",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 11668,
-   "pagines": 28,
+   "paraules": 8584,
+   "pagines": 25,
    "extraccio": "text-natiu",
-   "sha256": "faf87841a4751155ba803bc6886cfcd3052a74853b0b44258617a2b9eff4f6d0",
+   "sha256": "6e457956fdf266f3ba54906f6f4f22a9e9b2a240dc5215934100b0d335916074",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad2cd6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dedbfa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--907537",
@@ -6218,18 +6218,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd649c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b694b6",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad2cd6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08265",
-   "titol": "Acta del Ple 24 de maig de 2023",
-   "url": "https://seu-e.cat/documents/29439/0/Acta+del+Ple+24+de+maig+de+2023/e8fa74da-5adb-4007-a230-8b61cd41535b",
-   "data": "2023-05-24",
-   "pdf": null,
+   "titol": "Acta Ple Ordinàri 29 de novembre de 2023",
+   "url": "https://seu-e.cat/documents/29439/0/Acta+Ple+Ordin%C3%A0ri+29+de+novembre+de+2023/5f3f68c3-a4af-4deb-8050-5f27cfb2ee19",
+   "data": "2023-11-29",
+   "pdf": "https://seu-e.cat/documents/29439/0/Acta+Ple+Ordin%C3%A0ri+29+de+novembre+de+2023/5f3f68c3-a4af-4deb-8050-5f27cfb2ee19",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Acta+del+Ple+24+de+maig+de+2023/e8fa74da-5adb-4007-a230-8b61cd41535b"
+   "paraules": 11668,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "faf87841a4751155ba803bc6886cfcd3052a74853b0b44258617a2b9eff4f6d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad2cd6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fe400d",
@@ -6246,18 +6250,18 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Acta+Ple+Extraordin%C3%A0ri+i+urgent+11+de+maig+de+2023/662d83d1-5b88-4c0a-bdb0-7a386d491a97"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a612ec",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b694b6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08265",
-   "titol": "Acta Ple Ordinàri 29 de març de 2023",
-   "url": "https://seu-e.cat/documents/29439/0/Acta+Ple+Ordin%C3%A0ri+29+de+mar%C3%A7+de+2023/b5ac305a-78a2-425f-a702-f4e055db8519",
-   "data": "2023-03-29",
+   "titol": "Acta del Ple 24 de maig de 2023",
+   "url": "https://seu-e.cat/documents/29439/0/Acta+del+Ple+24+de+maig+de+2023/e8fa74da-5adb-4007-a230-8b61cd41535b",
+   "data": "2023-05-24",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Acta+Ple+Ordin%C3%A0ri+29+de+mar%C3%A7+de+2023/b5ac305a-78a2-425f-a702-f4e055db8519"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Acta+del+Ple+24+de+maig+de+2023/e8fa74da-5adb-4007-a230-8b61cd41535b"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21a876",
@@ -6487,24 +6491,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a1b254.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6550c3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08265",
-   "titol": "Acta Junta Govern Local 4 de gener de 2023",
-   "url": "https://seu-e.cat/documents/29439/15547788/Acta+Junta+Govern+Local+4+de+gener+de+2023/4e667677-90c7-45b0-b2fc-c5e10873385b",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/29439/15547788/Acta+Junta+Govern+Local+4+de+gener+de+2023/4e667677-90c7-45b0-b2fc-c5e10873385b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 420,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "692bd2b45b737e77b10adfdc7858771b3e0e379fa3766516b07b133f9ebacc55",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6550c3.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3eee8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -6559,6 +6545,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f65c18.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab8bda",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08265",
+   "titol": "Acta Ple 8_2021 - 29092021 - ordinària.pdf",
+   "url": "https://seu-e.cat/documents/29439/12928978/Acta+Ple+8_2021+-+29092021+-+ordin%C3%A0ria.pdf/f648a083-cb11-4138-9728-694420be2f3d",
+   "data": "2021-09-29",
+   "pdf": "https://seu-e.cat/documents/29439/12928978/Acta+Ple+8_2021+-+29092021+-+ordin%C3%A0ria.pdf/f648a083-cb11-4138-9728-694420be2f3d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3318,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "633b8690232b7b72224fa913ebcd691158eab71c5ee523f914bbe6e315382f5b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab8bda.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b43bda",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -6595,24 +6599,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c8ba5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab8bda",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08265",
-   "titol": "Acta Ple 8_2021 - 29092021 - ordinària.pdf",
-   "url": "https://seu-e.cat/documents/29439/12928978/Acta+Ple+8_2021+-+29092021+-+ordin%C3%A0ria.pdf/f648a083-cb11-4138-9728-694420be2f3d",
-   "data": "2021-09-29",
-   "pdf": "https://seu-e.cat/documents/29439/12928978/Acta+Ple+8_2021+-+29092021+-+ordin%C3%A0ria.pdf/f648a083-cb11-4138-9728-694420be2f3d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3318,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "633b8690232b7b72224fa913ebcd691158eab71c5ee523f914bbe6e315382f5b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab8bda.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b4c2fe",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -6631,24 +6617,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b4c2fe.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--165ac8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08265",
-   "titol": "Acta Ple 4_2021 de 24032021 - ordinària.pdf",
-   "url": "https://seu-e.cat/documents/29439/12928978/Acta+Ple+4_2021+de+24032021+-+ordin%C3%A0ria.pdf/d0a20639-7c9e-4667-8a7c-45244a8dd995",
-   "data": "2021-03-24",
-   "pdf": "https://seu-e.cat/documents/29439/12928978/Acta+Ple+4_2021+de+24032021+-+ordin%C3%A0ria.pdf/d0a20639-7c9e-4667-8a7c-45244a8dd995",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 12403,
-   "pagines": 32,
-   "extraccio": "text-natiu",
-   "sha256": "bfe68463bb68c92f426ba8add3b9d6424f5029766a67cb814633b0ba2b17216e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--165ac8.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f854c4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -6665,6 +6633,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f854c4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--165ac8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08265",
+   "titol": "Acta Ple 4_2021 de 24032021 - ordinària.pdf",
+   "url": "https://seu-e.cat/documents/29439/12928978/Acta+Ple+4_2021+de+24032021+-+ordin%C3%A0ria.pdf/d0a20639-7c9e-4667-8a7c-45244a8dd995",
+   "data": "2021-03-24",
+   "pdf": "https://seu-e.cat/documents/29439/12928978/Acta+Ple+4_2021+de+24032021+-+ordin%C3%A0ria.pdf/d0a20639-7c9e-4667-8a7c-45244a8dd995",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 12403,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "bfe68463bb68c92f426ba8add3b9d6424f5029766a67cb814633b0ba2b17216e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--165ac8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a826d1",
@@ -7154,20 +7140,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b12a60.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--12bba5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "08265",
-   "titol": "Comunicació convocatòria Ple ordinàri de 20 de setembre de 2023",
-   "url": "https://seu-e.cat/documents/29439/0/Comunicaci%C3%B3+convocat%C3%B2ria+Ple+ordin%C3%A0ri+de+20+de+setembre+de+2023/131109eb-2915-4624-b345-cf18d54ed3e6",
-   "data": "2023-09-20",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Comunicaci%C3%B3+convocat%C3%B2ria+Ple+ordin%C3%A0ri+de+20+de+setembre+de+2023/131109eb-2915-4624-b345-cf18d54ed3e6"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c57689",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -7184,6 +7156,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c57689.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a612ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08265",
+   "titol": "Acta Ple Ordinàri 29 de març de 2023",
+   "url": "https://seu-e.cat/documents/29439/0/Acta+Ple+Ordin%C3%A0ri+29+de+mar%C3%A7+de+2023/b5ac305a-78a2-425f-a702-f4e055db8519",
+   "data": "2023-03-29",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Acta+Ple+Ordin%C3%A0ri+29+de+mar%C3%A7+de+2023/b5ac305a-78a2-425f-a702-f4e055db8519"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fa7973",
@@ -7331,24 +7317,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2acb2e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2fc3e7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "08265",
-   "titol": "Convocatòria Ple 5_2022 - 18052022 - ordinària.pdf",
-   "url": "https://seu-e.cat/documents/29439/13084402/Convocat%C3%B2ria+Ple+5_2022+-+18052022+-+ordin%C3%A0ria.pdf/518be036-91ef-4f36-b25f-a6646e73930a",
-   "data": "2022-05-18",
-   "pdf": "https://seu-e.cat/documents/29439/13084402/Convocat%C3%B2ria+Ple+5_2022+-+18052022+-+ordin%C3%A0ria.pdf/518be036-91ef-4f36-b25f-a6646e73930a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 382,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3eb244a9d3bcb40a6a4ea13582ca6d1d2afd509f9fcc2d331c3a73d3979a0f13",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2fc3e7.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--30427b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -7365,6 +7333,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--30427b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2fc3e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08265",
+   "titol": "Convocatòria Ple 5_2022 - 18052022 - ordinària.pdf",
+   "url": "https://seu-e.cat/documents/29439/13084402/Convocat%C3%B2ria+Ple+5_2022+-+18052022+-+ordin%C3%A0ria.pdf/518be036-91ef-4f36-b25f-a6646e73930a",
+   "data": "2022-05-18",
+   "pdf": "https://seu-e.cat/documents/29439/13084402/Convocat%C3%B2ria+Ple+5_2022+-+18052022+-+ordin%C3%A0ria.pdf/518be036-91ef-4f36-b25f-a6646e73930a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 382,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3eb244a9d3bcb40a6a4ea13582ca6d1d2afd509f9fcc2d331c3a73d3979a0f13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2fc3e7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bdba7d",
@@ -7745,6 +7731,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--430f7e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--1e912c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08265",
+   "titol": "Anunci acord modificació assignació grups polítics municipals",
+   "url": "https://seu-e.cat/documents/29439/0/Anunci+acord+modificaci%C3%B3+assignaci%C3%B3+grups+pol%C3%ADtics+municipals/825b3861-6d6d-49c3-ba75-b2e37b8bf989",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/29439/0/Anunci+acord+modificaci%C3%B3+assignaci%C3%B3+grups+pol%C3%ADtics+municipals/825b3861-6d6d-49c3-ba75-b2e37b8bf989",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis",
+   "paraules": 2059,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6f051a04ee92a49727dff8dfed716f1b4254a659bb7e813f73f22bc6468da390",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--1e912c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--cd5aec",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
@@ -7789,24 +7793,6 @@
     "contingut": "base",
     "detall": "ORDENANÇA GENERAL DE GESTIÓ, LIQUIDACIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS"
    }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--1e912c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
-   "ine": "08265",
-   "titol": "Anunci acord modificació assignació grups polítics municipals",
-   "url": "https://seu-e.cat/documents/29439/0/Anunci+acord+modificaci%C3%B3+assignaci%C3%B3+grups+pol%C3%ADtics+municipals/825b3861-6d6d-49c3-ba75-b2e37b8bf989",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/29439/0/Anunci+acord+modificaci%C3%B3+assignaci%C3%B3+grups+pol%C3%ADtics+municipals/825b3861-6d6d-49c3-ba75-b2e37b8bf989",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis",
-   "paraules": 2059,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "6f051a04ee92a49727dff8dfed716f1b4254a659bb7e813f73f22bc6468da390",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--1e912c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a4499a",
@@ -7974,32 +7960,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06b6fe",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08265",
-   "titol": "Determinació de la base imposable",
-   "url": "https://www.seu-e.cat/documents/29439/12928203/Annex+III_+Annex+ICIO.pdf/6adef0ef-ea6b-461e-9be7-5068cb11e879",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/29439/12928203/Annex+III_+Annex+ICIO.pdf/6adef0ef-ea6b-461e-9be7-5068cb11e879",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 695,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "856d5256ecf4f655f9064302fc125fb47a336e47ba58fcb3f57af1d32384dfbe",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06b6fe.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
-    "detall": "Determinació de la base imposable"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f3f158",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -8030,6 +7990,32 @@
      ]
     },
     "detall": "IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06b6fe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08265",
+   "titol": "Determinació de la base imposable",
+   "url": "https://www.seu-e.cat/documents/29439/12928203/Annex+III_+Annex+ICIO.pdf/6adef0ef-ea6b-461e-9be7-5068cb11e879",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/29439/12928203/Annex+III_+Annex+ICIO.pdf/6adef0ef-ea6b-461e-9be7-5068cb11e879",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 695,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "856d5256ecf4f655f9064302fc125fb47a336e47ba58fcb3f57af1d32384dfbe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06b6fe.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "detall": "Determinació de la base imposable"
    }
   },
   {
@@ -8165,6 +8151,43 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4fa3b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08265",
+   "titol": "TAXA PER UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIAL DE LA VIA PÚBLICA AMB ENTRADES DE VEHICLES A TRAVÉS DE LES VORERES O DE QUALSEVOL ALTRE ESPAI DE DOMINI PÚBLIC LOCAL I LES RESERVES DE VIA PÚBLICA PER A APARCAMENT, CÀRREGA I DESCÀRREGA DE MERCADERIES DE QUALSEVOL MENA",
+   "url": "https://www.seu-e.cat/documents/29439/12928203/OF-10.+Guals.pdf/1d697648-b571-44d0-81e6-1a7addcf52c6",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/29439/12928203/OF-10.+Guals.pdf/1d697648-b571-44d0-81e6-1a7addcf52c6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1762,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "0170e86b0cd999f336916fb7b1798e122d86791e89d3180b8b467fbc53584d54",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4fa3b.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "10"
+     ]
+    },
+    "detall": "TAXA PER UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIAL DE LA VIA PÚBLICA AMB ENTRADES DE VEHICLES A TRAVÉS DE LES VORERES O DE QUALSEVOL ALTRE ESPAI DE DOMINI PÚBLIC LOCAL I LES RESERVES DE VIA PÚBLICA PER A APARCAMENT, CÀRREGA I DESCÀRREGA DE MERCADERIES DE QUALSEVOL MENA"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1c4c3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -8294,43 +8317,6 @@
      ]
     },
     "detall": "TAXES PER RECOLLIDA, TRACTAMENT I ELIMINACIÓ D'ESCOMBRARIES I ALTRES RESIDUS URBANS"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4fa3b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08265",
-   "titol": "TAXA PER UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIAL DE LA VIA PÚBLICA AMB ENTRADES DE VEHICLES A TRAVÉS DE LES VORERES O DE QUALSEVOL ALTRE ESPAI DE DOMINI PÚBLIC LOCAL I LES RESERVES DE VIA PÚBLICA PER A APARCAMENT, CÀRREGA I DESCÀRREGA DE MERCADERIES DE QUALSEVOL MENA",
-   "url": "https://www.seu-e.cat/documents/29439/12928203/OF-10.+Guals.pdf/1d697648-b571-44d0-81e6-1a7addcf52c6",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/29439/12928203/OF-10.+Guals.pdf/1d697648-b571-44d0-81e6-1a7addcf52c6",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1762,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "0170e86b0cd999f336916fb7b1798e122d86791e89d3180b8b467fbc53584d54",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4fa3b.md",
-   "classificacio": {
-    "codis": [
-     "TX-GUALS",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-GUALS": [
-      "10"
-     ],
-     "TX-EQUIPAMENTS": [
-      "10"
-     ]
-    },
-    "detall": "TAXA PER UTILITZACIÓ PRIVATIVA O APROFITAMENT ESPECIAL DE LA VIA PÚBLICA AMB ENTRADES DE VEHICLES A TRAVÉS DE LES VORERES O DE QUALSEVOL ALTRE ESPAI DE DOMINI PÚBLIC LOCAL I LES RESERVES DE VIA PÚBLICA PER A APARCAMENT, CÀRREGA I DESCÀRREGA DE MERCADERIES DE QUALSEVOL MENA"
    }
   },
   {
@@ -8954,6 +8940,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf35d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08265",
+   "titol": "PREU PÚBLIC PER A LA REALITZACIÓ DE CURSOS",
+   "url": "https://www.seu-e.cat/documents/29439/12928203/OF-33.+Cursos.pdf/48b35555-44c5-462a-ae9f-5cee60d79edd",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/29439/12928203/OF-33.+Cursos.pdf/48b35555-44c5-462a-ae9f-5cee60d79edd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 386,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "452d59fa084672953020f850ffbb96e1dc22356f3aaef68fe3035cccc1cc4a0b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf35d0.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "33"
+     ]
+    },
+    "detall": "PREU PÚBLIC PER A LA REALITZACIÓ DE CURSOS"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d6ac4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -9020,39 +9039,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf35d0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08265",
-   "titol": "PREU PÚBLIC PER A LA REALITZACIÓ DE CURSOS",
-   "url": "https://www.seu-e.cat/documents/29439/12928203/OF-33.+Cursos.pdf/48b35555-44c5-462a-ae9f-5cee60d79edd",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/29439/12928203/OF-33.+Cursos.pdf/48b35555-44c5-462a-ae9f-5cee60d79edd",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 386,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "452d59fa084672953020f850ffbb96e1dc22356f3aaef68fe3035cccc1cc4a0b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf35d0.md",
-   "classificacio": {
-    "codis": [
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "PP-ACTIVITATS": [
-      "33"
-     ]
-    },
-    "detall": "PREU PÚBLIC PER A LA REALITZACIÓ DE CURSOS"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9b125",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -9086,33 +9072,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ee5cd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08265",
-   "titol": "CATEGORIES DE CARRERS",
-   "url": "https://www.seu-e.cat/documents/29439/12928203/Annex+II.+Categoria+carrers.pdf/2fa81b83-b7c0-4461-becb-45f73b839a31",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/29439/12928203/Annex+II.+Categoria+carrers.pdf/2fa81b83-b7c0-4461-becb-45f73b839a31",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 792,
-   "pagines": 8,
-   "extraccio": "mixt",
-   "sha256": "7a3c7fa761a50e0058f461753ade213745cbe04fbd5a65b5e713b38105387a9d",
-   "format": "pdf",
-   "avisos": "5 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ee5cd.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "CATEGORIES DE CARRERS"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--090c61",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -9138,6 +9097,33 @@
     "confianca": 1.0,
     "contingut": "base",
     "detall": "Ordenança reguladora del preu públic del servei de recàrrega de vehicles elèctrics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ee5cd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08265",
+   "titol": "CATEGORIES DE CARRERS",
+   "url": "https://www.seu-e.cat/documents/29439/12928203/Annex+II.+Categoria+carrers.pdf/2fa81b83-b7c0-4461-becb-45f73b839a31",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/29439/12928203/Annex+II.+Categoria+carrers.pdf/2fa81b83-b7c0-4461-becb-45f73b839a31",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 792,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "7a3c7fa761a50e0058f461753ade213745cbe04fbd5a65b5e713b38105387a9d",
+   "format": "pdf",
+   "avisos": "5 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ee5cd.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "CATEGORIES DE CARRERS"
    }
   },
   {
@@ -9953,24 +9939,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--despeses-per-programa--512e96.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--4572c5",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-   "ine": "08265",
-   "titol": "Codi Conducta alts càrrecs i Bon Govern Sant Vicenç de Torelló",
-   "url": "https://seu-e.cat/documents/29439/13263315/Codi+Conducta+alts+c%C3%A0rrecs+i+Bon+Govern+Sant+Vicen%C3%A7+de+Torell%C3%B3.pdf/23311ea5-91b0-49fe-8ffc-9c739ad15833",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/29439/13263315/Codi+Conducta+alts+c%C3%A0rrecs+i+Bon+Govern+Sant+Vicen%C3%A7+de+Torell%C3%B3.pdf/23311ea5-91b0-49fe-8ffc-9c739ad15833",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--20f0d2",
-   "paraules": 2526,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "e9183061ba9ed171721933ca7b33ca643895c007e4ff2271e7cc248f4704c0ff",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--20f0d2)."
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--despeses-per-programa--87e6ec",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost/despeses-per-programa",
@@ -9988,6 +9956,24 @@
    "avisos": "22 de 22 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--despeses-per-programa--87e6ec.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--4572c5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "ine": "08265",
+   "titol": "Codi Conducta alts càrrecs i Bon Govern Sant Vicenç de Torelló",
+   "url": "https://seu-e.cat/documents/29439/13263315/Codi+Conducta+alts+c%C3%A0rrecs+i+Bon+Govern+Sant+Vicen%C3%A7+de+Torell%C3%B3.pdf/23311ea5-91b0-49fe-8ffc-9c739ad15833",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/29439/13263315/Codi+Conducta+alts+c%C3%A0rrecs+i+Bon+Govern+Sant+Vicen%C3%A7+de+Torell%C3%B3.pdf/23311ea5-91b0-49fe-8ffc-9c739ad15833",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--20f0d2",
+   "paraules": 2526,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "e9183061ba9ed171721933ca7b33ca643895c007e4ff2271e7cc248f4704c0ff",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--20f0d2)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--6846ad",
@@ -10026,24 +10012,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--6773b3.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9a5a8e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "Decret d'admesos/es i exclosos/es",
-   "url": "https://www.seu-e.cat/documents/29439/13143233/DECRET+2021-0170+%5BResoluci%C3%B3+d%27Alcaldia%5Dllista+admesos+i+exclosos.pdf/ecfc7cc6-7aab-4254-94ed-6a607e78e3f4",
-   "data": "2021",
-   "pdf": "https://www.seu-e.cat/documents/29439/13143233/DECRET+2021-0170+%5BResoluci%C3%B3+d%27Alcaldia%5Dllista+admesos+i+exclosos.pdf/ecfc7cc6-7aab-4254-94ed-6a607e78e3f4",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "paraules": 282,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "2216e71d5466090d7f45e98cc6db105c5bc851aa2d9896a483f3e9dfa9987b06",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9a5a8e.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2dc425",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -10060,6 +10028,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2dc425.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9a5a8e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "Decret d'admesos/es i exclosos/es",
+   "url": "https://www.seu-e.cat/documents/29439/13143233/DECRET+2021-0170+%5BResoluci%C3%B3+d%27Alcaldia%5Dllista+admesos+i+exclosos.pdf/ecfc7cc6-7aab-4254-94ed-6a607e78e3f4",
+   "data": "2021",
+   "pdf": "https://www.seu-e.cat/documents/29439/13143233/DECRET+2021-0170+%5BResoluci%C3%B3+d%27Alcaldia%5Dllista+admesos+i+exclosos.pdf/ecfc7cc6-7aab-4254-94ed-6a607e78e3f4",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "paraules": 282,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2216e71d5466090d7f45e98cc6db105c5bc851aa2d9896a483f3e9dfa9987b06",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9a5a8e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--83efc6",
@@ -10305,21 +10291,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--1ca71b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9d78a2",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Enginyer municial — Resolució de la convocatòria — Nomenament (TA 0)",
-   "url": "http://tauler.seu-e.cat/detall?idEns=826520002&idEdicte=562453",
-   "data": "2025-05-01",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/16731405",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=826520002&idEdicte=562453"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--dbc7eb",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -10337,6 +10308,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--dbc7eb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--12bba5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08265",
+   "titol": "Comunicació convocatòria Ple ordinàri de 20 de setembre de 2023",
+   "url": "https://seu-e.cat/documents/29439/0/Comunicaci%C3%B3+convocat%C3%B2ria+Ple+ordin%C3%A0ri+de+20+de+setembre+de+2023/131109eb-2915-4624-b345-cf18d54ed3e6",
+   "data": "2023-09-20",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/29439/0/Comunicaci%C3%B3+convocat%C3%B2ria+Ple+ordin%C3%A0ri+de+20+de+setembre+de+2023/131109eb-2915-4624-b345-cf18d54ed3e6"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--52e66c",
@@ -10625,36 +10610,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a25865.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--89fd6b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "3 places de Peó de la brigada municipal — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=491516&idens=826520002",
-   "data": "2024-04-12",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13418327",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=491516&idens=826520002"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--60deca",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça de Conserge de l'escola — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=487901&idens=826520002",
-   "data": "2024-03-25",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13418257",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=487901&idens=826520002"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--6cbf49",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -10672,6 +10627,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--6cbf49.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--89fd6b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "3 places de Peó de la brigada municipal — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=491516&idens=826520002",
+   "data": "2024-04-12",
+   "pdf": "https://tauler.seu-e.cat/api/documents/c1080e2a-77af-4f88-a360-66c462250a36/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13418327",
+   "paraules": 77,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3758185105e0262943ebf35bb16d6ae0b1ffeedba7fd42990a00a5b97ff4aaaf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--89fd6b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9d78a2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça d'Enginyer municial — Resolució de la convocatòria — Nomenament (TA 0)",
+   "url": "http://tauler.seu-e.cat/detall?idEns=826520002&idEdicte=562453",
+   "data": "2025-05-01",
+   "pdf": "https://tauler.seu-e.cat/api/documents/c0a1f0f3-bd7e-485a-b6af-b7bba0853f8e/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/16731405",
+   "paraules": 105,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "54d33e4f576ec1b9c9a87a3f247366690fb94e65e423e51ad146bac14c1b7751",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9d78a2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--5672c5",
@@ -10769,36 +10762,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--98a92e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--245cbc",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Oficial 1a de la brigada municipal — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=467848&idens=826520002",
-   "data": "2023-12-05",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/16207258",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=467848&idens=826520002"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--915325",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Oficial 1a de la brigada municipal — Resolució de la convocatòria — Nomenament (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=481934&idens=826520002",
-   "data": "2024-02-23",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/16207258",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=481934&idens=826520002"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--f2831f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -10818,49 +10781,42 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--f2831f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--b9d065",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--60deca",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "ine": "08265",
-   "titol": "1 plaça d'Auxiliar administratiu — Suspensió — Definitiva (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=468391&idens=826520002",
-   "data": "2023-12-11",
-   "pdf": null,
+   "titol": "1 plaça de Conserge de l'escola — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=487901&idens=826520002",
+   "data": "2024-03-25",
+   "pdf": "https://tauler.seu-e.cat/api/documents/3b1da7f2-f977-473f-bd5e-f519939aab5d/info?ens=826520002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/16267981",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=468391&idens=826520002"
+   "fitxa": "https://cido.diba.cat/oposicions/13418257",
+   "paraules": 67,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "124e06b3b0de096c6d3dc200e6369b490fd45da66daaad8174265823b15e63ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--60deca.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--5fc299",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--245cbc",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "ine": "08265",
-   "titol": "1 plaça de Tècnic d'educació infantil — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=410574&idens=826520002",
-   "data": "2023-02-20",
-   "pdf": null,
+   "titol": "1 plaça d'Oficial 1a de la brigada municipal — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=467848&idens=826520002",
+   "data": "2023-12-05",
+   "pdf": "https://tauler.seu-e.cat/api/documents/96da8dac-b428-436f-a616-816ebd524036/info?ens=826520002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13418245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=410574&idens=826520002"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--fe1cf9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça de Tècnic d'educació infantil — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=441582&idens=826520002",
-   "data": "2023-07-11",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13418245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=441582&idens=826520002"
+   "fitxa": "https://cido.diba.cat/oposicions/16207258",
+   "paraules": 642,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e4d59df6cf759f29be749fdbb06f099c7d9c86d7ce9bf3cbca7fcc89fb157b3c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--245cbc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--4ef445",
@@ -10882,19 +10838,61 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--4ef445.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--853dbd",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--b9d065",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "ine": "08265",
-   "titol": "1 plaça d'Agent cívic — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=441026&idens=826520002",
-   "data": "2023-07-10",
-   "pdf": null,
+   "titol": "1 plaça d'Auxiliar administratiu — Suspensió — Definitiva (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=468391&idens=826520002",
+   "data": "2023-12-11",
+   "pdf": "https://tauler.seu-e.cat/api/documents/7e51058a-a98b-4026-9b0a-5233b1cced7e/info?ens=826520002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13418179",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=441026&idens=826520002"
+   "fitxa": "https://cido.diba.cat/oposicions/16267981",
+   "paraules": 270,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "225c7b9eab6c9250d065274bdb0f096e733a9096c70be5ba4431d7489e204e6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--b9d065.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--915325",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça d'Oficial 1a de la brigada municipal — Resolució de la convocatòria — Nomenament (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=481934&idens=826520002",
+   "data": "2024-02-23",
+   "pdf": "https://tauler.seu-e.cat/api/documents/2964cf54-241c-4c51-9dbd-7137bdf6ba3a/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/16207258",
+   "paraules": 96,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2d5ba523ca18fa06dd40ac6c8018c49ee7e3f7f19c258c54cfad20e17556cdf7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--915325.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--5fc299",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça de Tècnic d'educació infantil — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=410574&idens=826520002",
+   "data": "2023-02-20",
+   "pdf": "https://tauler.seu-e.cat/api/documents/88d76370-63c7-405f-90dd-93e352ff4653/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13418245",
+   "paraules": 539,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "77608bc574f2362ea58d8c785c1609df8d484d40416438c8bafae60504876b5f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--5fc299.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a581c2",
@@ -10914,6 +10912,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a581c2.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--fe1cf9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça de Tècnic d'educació infantil — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=441582&idens=826520002",
+   "data": "2023-07-11",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b383f373-96f7-4976-8518-c432b101b261/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13418245",
+   "paraules": 64,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e4cd434083909ab3c61e82d27d5c5af54f77de94639d38df17789650be83bc05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--fe1cf9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a39585",
@@ -10973,36 +10990,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--f7af74.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d9546b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Arquitecte municipal — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=408636&idens=826520002",
-   "data": "2023-02-10",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13418334",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=408636&idens=826520002"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--127658",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Arquitecte municipal — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=420759&idens=826520002",
-   "data": "2023-04-04",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13418334",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=420759&idens=826520002"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--cdba58",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -11020,6 +11007,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--cdba58.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--853dbd",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça d'Agent cívic — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=441026&idens=826520002",
+   "data": "2023-07-10",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e70cd1bd-d287-4e69-ba0c-30e1b3ac6daf/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13418179",
+   "paraules": 109,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "380fd3a1e0541602e05d3eea05955500e3f1f9b7d19f9c6276662f7e296773df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--853dbd.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d9546b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça d'Arquitecte municipal — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=408636&idens=826520002",
+   "data": "2023-02-10",
+   "pdf": "https://tauler.seu-e.cat/api/documents/baf4d6b2-4141-40b4-b3b6-0d06751f619d/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13418334",
+   "paraules": 528,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bee3c5c52eb714ecd3dd8e87d3d7d4b10d9eee38fe57257d2550725207499cc7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--d9546b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--be175b",
@@ -11041,21 +11066,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--be175b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--e6b0ed",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=414845&idens=826520002",
-   "data": "2023-03-08",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/14373610",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=414845&idens=826520002"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--6a162b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -11073,6 +11083,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--6a162b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--127658",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça d'Arquitecte municipal — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=420759&idens=826520002",
+   "data": "2023-04-04",
+   "pdf": "https://tauler.seu-e.cat/api/documents/51b1a71d-dab1-4a04-ae41-e2557949bfea/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13418334",
+   "paraules": 107,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ccc4897aa5f76b136f3d2a4a0fa2d1f22a9cb00016349928ab2d96cb650589f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--127658.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a3f86b",
@@ -11170,21 +11199,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--13949f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--1a94c4",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça de Director pel casal d'estiu de joves de 12 a 16 anys, any 2022 — Bases específiques. Convocatòria (BOPB 0)",
-   "url": "http://bop.diba.cat/anuncio/3219605",
-   "data": "2022-04-12",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13180633",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--10271d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -11202,6 +11216,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--10271d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--1a94c4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça de Director pel casal d'estiu de joves de 12 a 16 anys, any 2022 — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "http://bop.diba.cat/anuncio/3219605",
+   "data": "2022-04-12",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3219605",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13180633",
+   "paraules": 1844,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5e101fb62dcb718357429134b27e9d68c6e1d101036228645f3316bded226e7a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--1a94c4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--1f036c",
@@ -11375,21 +11408,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--7f7ac9.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--e4a362",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Oficial de 1a — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=319468&idens=826520002",
-   "data": "2021-09-13",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/11253749",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=319468&idens=826520002"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--997b23",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -11407,6 +11425,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--997b23.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--e6b0ed",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=414845&idens=826520002",
+   "data": "2023-03-08",
+   "pdf": "https://tauler.seu-e.cat/api/documents/28dc0aab-a036-4fc5-bbdc-5805a515b5f3/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/14373610",
+   "paraules": 123,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9defe35dcfaec9cc6078684b40c10a31495aefb495b842b6a640cb949227dc66",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--e6b0ed.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--fb87b5",
@@ -11561,21 +11598,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--8d85ff.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--61a644",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=295481&idens=826520002",
-   "data": "2021-04-14",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/11253743",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=295481&idens=826520002"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--ea9aa9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -11593,6 +11615,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--ea9aa9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--e4a362",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça d'Oficial de 1a — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=319468&idens=826520002",
+   "data": "2021-09-13",
+   "pdf": "https://tauler.seu-e.cat/api/documents/0691171c-1d2d-4d6e-837a-c4a99a6a3976/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/11253749",
+   "paraules": 532,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f7cfdac36a8aa15d7fb8e949e6f859556a23a0cd96b01e397fc4ce85ef5fc56e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--e4a362.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--dbb02d",
@@ -11694,21 +11735,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--7c706d.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--38e93a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "Borsa de treball de places d'Enginyer municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=278711&idens=826520002",
-   "data": "2020-12-21",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/10135949",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=278711&idens=826520002"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--3387ff",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -11727,6 +11753,25 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--3387ff.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--61a644",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=295481&idens=826520002",
+   "data": "2021-04-14",
+   "pdf": "https://tauler.seu-e.cat/api/documents/8ec49478-46cb-413b-ac02-648c24500375/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/11253743",
+   "paraules": 537,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ddf851e0f6a3e0670872b442dfd15b0479b8410131b698ad0ea1b1476257b294",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--61a644.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--4848e1",
@@ -11788,51 +11833,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--31cf1e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--969d92",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça d'Ajudant de serveis municipals — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=161823&idens=826520002",
-   "data": "2018-06-26",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/7916701",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=161823&idens=826520002"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--ce6d2e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça de Monitor per al casal d'estiu (PFO) — Bases específiques. Convocatòria (TA 0)",
-   "url": "http://www.santvicencdetorello.cat/media/repository//noticies/plec_requisits_contractacio_monitor_2018.pdf",
-   "data": "2018-05-02",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/7783542",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.santvicencdetorello.cat/media/repository//noticies/plec_requisits_contractacio_monitor_2018.pdf (http://www.santvicencdetorello.cat/media/repository//noticies/plec_requisits_contractacio_monitor_2018.pdf: HTTP Error 404: Not Found)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2bc4ad",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
-   "ine": "08265",
-   "titol": "1 plaça de Monitor per al casal d'estiu (PFO) — Anunci de referència (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=153243&idens=826520002",
-   "data": "2018-05-02",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/7783542",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=153243&idens=826520002"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--65a587",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
@@ -11852,19 +11852,53 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--65a587.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--83eb1a",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--969d92",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "ine": "08265",
-   "titol": "2 places de Porter per la temporada d'estiu 2018 (PFO) — Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=151953&idens=826520002",
-   "data": "2018-04-23",
+   "titol": "1 plaça d'Ajudant de serveis municipals — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=161823&idens=826520002",
+   "data": "2018-06-26",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/7760041",
+   "fitxa": "https://cido.diba.cat/oposicions/7916701",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=151953&idens=826520002"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=161823&idens=826520002"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--ce6d2e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "1 plaça de Monitor per al casal d'estiu (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "url": "http://www.santvicencdetorello.cat/media/repository//noticies/plec_requisits_contractacio_monitor_2018.pdf",
+   "data": "2018-05-02",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/7783542",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.santvicencdetorello.cat/media/repository//noticies/plec_requisits_contractacio_monitor_2018.pdf (http://www.santvicencdetorello.cat/media/repository//noticies/plec_requisits_contractacio_monitor_2018.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--38e93a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "Borsa de treball de places d'Enginyer municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=278711&idens=826520002",
+   "data": "2020-12-21",
+   "pdf": "https://tauler.seu-e.cat/api/documents/2c799f0a-e980-461c-b76b-33238e1c679e/info?ens=826520002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/10135949",
+   "paraules": 278,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bb765865f6988c19d75b1e071e21856ca0989982fcfad4713fd345a0cf7a6942",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--38e93a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9250a1",
@@ -11886,19 +11920,19 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--9250a1.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--0efe7f",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--83eb1a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "ine": "08265",
-   "titol": "Borsa de treball de places de Tècnic d'educació infantil — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=147004&idens=826520002",
-   "data": "2018-03-16",
+   "titol": "2 places de Porter per la temporada d'estiu 2018 (PFO) — Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=151953&idens=826520002",
+   "data": "2018-04-23",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/7673595",
+   "fitxa": "https://cido.diba.cat/oposicions/7760041",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=147004&idens=826520002"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=151953&idens=826520002"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a8dba7",
@@ -11920,19 +11954,19 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--a8dba7.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--6e5479",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--2bc4ad",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
    "ine": "08265",
-   "titol": "Borsa de treball de places de Tècnic d'educació infantil — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=151420&idens=826520002",
-   "data": "2018-04-19",
+   "titol": "1 plaça de Monitor per al casal d'estiu (PFO) — Anunci de referència (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=153243&idens=826520002",
+   "data": "2018-05-02",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/7673595",
+   "fitxa": "https://cido.diba.cat/oposicions/7783542",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=151420&idens=826520002"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=153243&idens=826520002"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--0df921",
@@ -11952,6 +11986,21 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--0df921.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--6e5479",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "Borsa de treball de places de Tècnic d'educació infantil — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=151420&idens=826520002",
+   "data": "2018-04-19",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/7673595",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=151420&idens=826520002"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--067c74",
@@ -12185,29 +12234,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--46d8c0.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--787887",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "08265",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Avocació de competències (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3779093",
-   "data": "2025-06-06",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3779093",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15739043",
-   "paraules": 267,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "09669b9bf9242f566a0bba971b7df9bdabde3a440980e0496b8df775f917a23e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--787887.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--13dc85",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -12229,6 +12255,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--13dc85.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--787887",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08265",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Avocació de competències (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3779093",
+   "data": "2025-06-06",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3779093",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15739043",
+   "paraules": 267,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "09669b9bf9242f566a0bba971b7df9bdabde3a440980e0496b8df775f917a23e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--787887.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c88741",
@@ -12764,66 +12813,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a31f89.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--1c83e2",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
-   "ine": "08265",
-   "titol": "Reglament orgànic municipal — Aprovació inicial (BOPB 189)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/08/20030808/B903_20030808_121_121.pdf&e490c10a3fdd5561ced270d8e83c60c9a31735b5a9744a2b56d41162002a036a",
-   "data": "2003-08-08",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
-   "fitxa": "https://cido.diba.cat/normativa_local/74678/reglament-organic-municipal-ajuntament-de-sant-vicenc-de-torello",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/08/20030808/B903_20030808_121_121.pdf&e490c10a3fdd5561ced270d8e83c60c9a31735b5a9744a2b56d41162002a036a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--6ec69b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
-   "ine": "08265",
-   "titol": "Reglament orgànic municipal — Aprovació inicial (DOGC 3944)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030811/DOGC_20030811_066_066.pdf&498102f0668e75cbdd57be716533fc1a1352688e08995959fbe96c59bca5b890",
-   "data": "2003-08-11",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
-   "fitxa": "https://cido.diba.cat/normativa_local/74678/reglament-organic-municipal-ajuntament-de-sant-vicenc-de-torello",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030811/DOGC_20030811_066_066.pdf&498102f0668e75cbdd57be716533fc1a1352688e08995959fbe96c59bca5b890 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--1f4714",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
-   "ine": "08265",
-   "titol": "Reglament orgànic municipal — Aprovació definitiva (BOPB 257)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041026/BOPB_20041026_066_078.pdf&8608a9c6f81879102404b33af62d096b4ed32ccabdbbf182f1ce951cf695f75e",
-   "data": "2004-10-26",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
-   "fitxa": "https://cido.diba.cat/normativa_local/74678/reglament-organic-municipal-ajuntament-de-sant-vicenc-de-torello",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041026/BOPB_20041026_066_078.pdf&8608a9c6f81879102404b33af62d096b4ed32ccabdbbf182f1ce951cf695f75e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--4fa0be",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
-   "ine": "08265",
-   "titol": "Reglament orgànic municipal — Anunci de referència (DOGC 4262)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/11/20041117/DOGC_20041117_088_088.pdf&8b24c291401cc8bccc32c99b6e8abb0f23dd6243a132e5f57abba61208d5deff",
-   "data": "2004-11-17",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
-   "fitxa": "https://cido.diba.cat/normativa_local/74678/reglament-organic-municipal-ajuntament-de-sant-vicenc-de-torello",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/11/20041117/DOGC_20041117_088_088.pdf&8b24c291401cc8bccc32c99b6e8abb0f23dd6243a132e5f57abba61208d5deff (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d1ed45",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -12845,6 +12834,66 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d1ed45.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--1c83e2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08265",
+   "titol": "Reglament orgànic municipal — Aprovació inicial (BOPB 189)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/08/20030808/B903_20030808_121_121.pdf&e490c10a3fdd5561ced270d8e83c60c9a31735b5a9744a2b56d41162002a036a",
+   "data": "2003-08-08",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
+   "fitxa": "https://cido.diba.cat/normativa_local/74678/reglament-organic-municipal-ajuntament-de-sant-vicenc-de-torello",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/08/20030808/B903_20030808_121_121.pdf&e490c10a3fdd5561ced270d8e83c60c9a31735b5a9744a2b56d41162002a036a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/08/20030808/B903_20030808_121_121.pdf&e490c10a3fdd5561ced270d8e83c60c9a31735b5a9744a2b56d41162002a036a: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--6ec69b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08265",
+   "titol": "Reglament orgànic municipal — Aprovació inicial (DOGC 3944)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030811/DOGC_20030811_066_066.pdf&498102f0668e75cbdd57be716533fc1a1352688e08995959fbe96c59bca5b890",
+   "data": "2003-08-11",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
+   "fitxa": "https://cido.diba.cat/normativa_local/74678/reglament-organic-municipal-ajuntament-de-sant-vicenc-de-torello",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030811/DOGC_20030811_066_066.pdf&498102f0668e75cbdd57be716533fc1a1352688e08995959fbe96c59bca5b890 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030811/DOGC_20030811_066_066.pdf&498102f0668e75cbdd57be716533fc1a1352688e08995959fbe96c59bca5b890: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--1f4714",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08265",
+   "titol": "Reglament orgànic municipal — Aprovació definitiva (BOPB 257)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041026/BOPB_20041026_066_078.pdf&8608a9c6f81879102404b33af62d096b4ed32ccabdbbf182f1ce951cf695f75e",
+   "data": "2004-10-26",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
+   "fitxa": "https://cido.diba.cat/normativa_local/74678/reglament-organic-municipal-ajuntament-de-sant-vicenc-de-torello",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041026/BOPB_20041026_066_078.pdf&8608a9c6f81879102404b33af62d096b4ed32ccabdbbf182f1ce951cf695f75e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041026/BOPB_20041026_066_078.pdf&8608a9c6f81879102404b33af62d096b4ed32ccabdbbf182f1ce951cf695f75e: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--4fa0be",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08265",
+   "titol": "Reglament orgànic municipal — Anunci de referència (DOGC 4262)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/11/20041117/DOGC_20041117_088_088.pdf&8b24c291401cc8bccc32c99b6e8abb0f23dd6243a132e5f57abba61208d5deff",
+   "data": "2004-11-17",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions",
+   "fitxa": "https://cido.diba.cat/normativa_local/74678/reglament-organic-municipal-ajuntament-de-sant-vicenc-de-torello",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/11/20041117/DOGC_20041117_088_088.pdf&8b24c291401cc8bccc32c99b6e8abb0f23dd6243a132e5f57abba61208d5deff (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/11/20041117/DOGC_20041117_088_088.pdf&8b24c291401cc8bccc32c99b6e8abb0f23dd6243a132e5f57abba61208d5deff: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--b2c8b0",
@@ -12904,7 +12953,22 @@
    "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--691adf.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--0efe7f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
+   "ine": "08265",
+   "titol": "Borsa de treball de places de Tècnic d'educació infantil — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=147004&idens=826520002",
+   "data": "2018-03-16",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/7673595",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=147004&idens=826520002"
   }
  ],
- "pendents": 41
+ "pendents": 25
 }
