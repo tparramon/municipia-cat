@@ -21,21 +21,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 16,
+  "total": 17,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 16,
-  "documents_text": 5,
+  "documents": 17,
+  "documents_text": 6,
   "sense_text": 11,
   "errors": 0,
-  "paraules": 3488,
+  "paraules": 17411,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 15
+  "pagines_pdf": 128
  },
  "documents": [
   {
@@ -373,8 +373,28 @@
    "avisos": "1 de 11 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c809ee.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--639896",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43112",
+   "titol": "POUM Poboleda",
+   "url": "http://www.poboleda.cat/sites/poboleda/files/pla_dordenacio_urbanistica_municipal_de_poboleda.pdf",
+   "data": null,
+   "pdf": "http://www.poboleda.cat/sites/poboleda/files/pla_dordenacio_urbanistica_municipal_de_poboleda.pdf",
+   "dins_de": "http://www.poboleda.cat/pla-dordenacio-urbanistica-municipal-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 13923,
+   "pagines": 113,
+   "extraccio": "mixt",
+   "sha256": "112762f767db1898c4fb4cf6bc40005bbbcec43a96254df2c047d3a8e00547de",
+   "format": "pdf",
+   "avisos": "27 de 113 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--639896.md"
   }
  ],
- "pendents": 1,
- "en_curs": true
+ "pendents": 0
 }

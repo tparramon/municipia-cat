@@ -1,0 +1,63 @@
+{
+ "municipi": {
+  "ine": "25180",
+  "nom": "Puiggròs",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.puiggros.cat",
+  "slug_portal": "puiggros"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.puiggros.cat/ajuntament/reglaments-i-normatives"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 432,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 5
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--28fb96",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25180",
+   "titol": "Pla d'organització urbanística municipal (POUM)",
+   "url": "https://www.puiggros.cat/ajuntament/reglaments-i-normatives/dogc-12-de-febrer-2015-poum.pdf/view",
+   "data": "2015",
+   "pdf": "https://www.puiggros.cat/ajuntament/reglaments-i-normatives/dogc-12-de-febrer-2015-poum.pdf/view",
+   "dins_de": "https://www.puiggros.cat/ajuntament/reglaments-i-normatives",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 432,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5743fb5b7b3ebb98e56b0b3805917a31062560fd5a7318d8e95b2eeeb9ae62de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--28fb96.md"
+  }
+ ],
+ "pendents": 0
+}
