@@ -169,21 +169,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 32,
+  "total": 86,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 32,
-  "documents_text": 27,
+  "documents": 86,
+  "documents_text": 74,
   "sense_text": 0,
   "errors": 5,
-  "paraules": 66239,
+  "paraules": 326456,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 190
+  "pagines_pdf": 596
  },
  "documents": [
   {
@@ -806,8 +806,1803 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2cc1ef.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--06d573",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 13-18. Ple extraordinari de 28 de desembre",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_13_18_ple_extraordinari_28_12.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_13_18_ple_extraordinari_28_12.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3266,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "0d253460e1f73ea799f416d907de825f03b840b752f4cfe8966e008a7d6585ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--06d573.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23486b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 09-18. Ple extraordinari i urgent de 31 de juliol",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_09_ple_extraordinari_i_urgent_31_07.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_09_ple_extraordinari_i_urgent_31_07.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 25996,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "a7205d318fe337e9890117311cd0a8417ebb3488c8102d2fc5b1e18818777b11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23486b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d98413",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 08-17. Ple sessió extraordinària de 24 d’octubre",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_08_17_ple_extraordinari_24_10.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_08_17_ple_extraordinari_24_10.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 939,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "23f36c9212c601dac1d9aae2a4584fd1f37793147727af90bacb69f474835f28",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d98413.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7e4dcf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 09-17. Ple sessió extraordinària de 23 de novembre",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_09_17_ple_extraordinari_23_11.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_09_17_ple_extraordinari_23_11.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1086,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2a8ec2a14e396d1f2dc6eb11dcab958819b1abbc2ac4b2550901874a7eed659f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7e4dcf.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--16784f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 07-17. Ple sessió de 19 de setembre",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_07_17-ple_19_09.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_07_17-ple_19_09.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6629,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "e3092c9823905e7628771c68f6658d4710eb8d265e628c4abfcf6f0a8f18802f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--16784f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aca833",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 10-17. Ple sessió de 30 de novembre",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_10_17_ple_30_11.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_10_17_ple_30_11.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4352,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "0e584c69ecd63a919c18c65ba260043c8b2ff4e1b3abfa321c1cb02272838486",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aca833.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d9386c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Llistat provisional d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/20260909_Uns-altres_DECRET-2026-0294-Decret-admesos-i-exclosos-provisional.pdf",
+   "data": "2026",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20260909_Uns-altres_DECRET-2026-0294-Decret-admesos-i-exclosos-provisional.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d9386c",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 480,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "72ef40fbaeec3927dc9aea6f40f53d78e3a52a1a8c38bfa150e6fb28ae546038",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d9386c)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--481191",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Llistat provisional d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/Decret-admesos-i-exclosos-provisional-biblioteca.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/Decret-admesos-i-exclosos-provisional-biblioteca.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--481191",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 796,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "36ae2d1d166be6f927afc013d35a13fe49feb02d2b7d18ddc623feb733ea3a5e",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--481191)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8c2d3e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Llistat definitiu d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/20241029_Uns-altres_DECRET-2024-0339-Decret-admesos-i-exclosos-definitiu-i-tribunal-tècnic-biblioteca.pdf",
+   "data": "2024",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20241029_Uns-altres_DECRET-2024-0339-Decret-admesos-i-exclosos-definitiu-i-tribunal-tècnic-biblioteca.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/convocatories-de-seleccio-de-personal/bases-i-convocatoria-per-a-la-creacio-duna-borsa-de-treball-per-a-la-provisio-de-les-vacants-que-es-puguin-produir-de-la-placa-de-tecnic-a-especialista-de-biblioteca/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1075,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "569390e4491a6a6d5526bb00ba225ff399b0a25deb99f191b6757266076093bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8c2d3e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7290cc",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Acta del tribunal qualificador",
+   "url": "https://www.flix.cat/wp-content/uploads/Acta-Tribunal-tècnic-a-biblioteca1.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/Acta-Tribunal-tècnic-a-biblioteca1.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/convocatories-de-seleccio-de-personal/bases-i-convocatoria-per-a-la-creacio-duna-borsa-de-treball-per-a-la-provisio-de-les-vacants-que-es-puguin-produir-de-la-placa-de-tecnic-a-especialista-de-biblioteca/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2030,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "a363a8ab8d1df6e68c5726888cf2d513e85f0dc3f6349a65f4fd5b3b78b0e097",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7290cc.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ef13ea",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Llista provisional d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/20200909_Resolució_DECRET-2020-0220-baix-sense-nomssignat.pdf",
+   "data": "2020",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20200909_Resolució_DECRET-2020-0220-baix-sense-nomssignat.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/convocatories-de-seleccio-de-personal/professor-a-de-contrabaix-i-baix-electric/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 613,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d4732927de9d3149a2ca09ff2842ce067cc4ca96ea6253667ba984d178932c4e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ef13ea.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a127d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 11-17. Ple sessió de 29 de desembre",
+   "url": "http://www.flix.cat/wp-content/uploads/acta_11-17_ple_29_12.pdf",
+   "data": null,
+   "pdf": "http://www.flix.cat/wp-content/uploads/acta_11-17_ple_29_12.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/actes-del-ple-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3582,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "c9d2b00546d089128129b7f6e535e4e9ba75e59e137106722dcabd50282bc0e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a127d7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--100593",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Llista definitiva d’admesos i exclosos i convocatòria",
+   "url": "https://www.flix.cat/wp-content/uploads/20200918_Resolució_DECRET-2020-0232-Admesos-definitivament-sense-noms-contrabaix.pdf",
+   "data": "2020",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20200918_Resolució_DECRET-2020-0232-Admesos-definitivament-sense-noms-contrabaix.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/convocatories-de-seleccio-de-personal/professor-a-de-contrabaix-i-baix-electric/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 661,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ad55cf7a586905583643bc18c819c624869cdfeae7c9b732b07de7406c212a4e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--100593.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4de315",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Llista provisional d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/20200909_Resolució_DECRET-2020-0222-Guitarra-sense-nomssignat.pdf",
+   "data": "2020",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20200909_Resolució_DECRET-2020-0222-Guitarra-sense-nomssignat.pdf",
+   "dins_de": "https://www.flix.cat/ajuntament/informacio/convocatories-de-seleccio-de-personal/professor-a-de-guitarra-classica-i-electrica/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 594,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9865b2277a29a5ad048a1d0fdf76716d412fb0eeb5080d602e842a6aeea9a7da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4de315.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--185c68",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Llista definitiva d’admesos i exclosos i final del procés",
+   "url": "https://www.flix.cat/wp-content/uploads/20200925_Certificat_02-model-certificat-acord-JG-general.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/20200925_Certificat_02-model-certificat-acord-JG-general.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--185c68",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 712,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "09ad7882d3def5d63ee2965ef3f82c0e1af18bbcb9b4bded04259710234ba13b",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--185c68)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c59335",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43060",
+   "titol": "Subvencions de la Generalitat de Catalunya per a obres d’arranjament en l’interior d’habitatges per a persones grans 2018",
+   "url": "http://www.flix.cat/wp-content/uploads/Ajuts-rehabilitaci%C3%B3-habitatges-2018-Ebando-Web.pdf",
+   "data": "2018",
+   "pdf": "http://www.flix.cat/wp-content/uploads/Ajuts-rehabilitaci%C3%B3-habitatges-2018-Ebando-Web.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c59335",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 739,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f1a15723d30a24fab82b7dbab816ac180898449162cb2e00330d81569d62ee2d",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c59335)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5ac5ee",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43060",
+   "titol": "Bases dels ajuts",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt-143-21-06-2006_bases_ajuts_families_amb_infants_i_adolescents.qxp_.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt-143-21-06-2006_bases_ajuts_families_amb_infants_i_adolescents.qxp_.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5ac5ee",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2847,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7106291c92bbab1ab52e1184955a45556d6ad070146d2bae74c93e6c456099fc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5ac5ee)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a77dcb",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43060",
+   "titol": "Instància de sol·licitud",
+   "url": "https://www.flix.cat/wp-content/uploads/Ajut-families_emplenable.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/Ajut-families_emplenable.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a77dcb",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 547,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "359d7a7ade77a3996b3a6ebce66a3dc9ad7711ee1ddf64dd61216defe3ea581b",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a77dcb)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d17ed5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43060",
+   "titol": "Acta del Tribunal de selecció",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_professor_contrabaix_2020.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_professor_contrabaix_2020.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d17ed5",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1908,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "09acad36858d6655913db1f4cf9e74f40b80e116262e9b056a5cbeb777b780f0",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d17ed5)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57c1c7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "19/12/2007",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2007_12_19_ordenances_fiscals_2008.pdf",
+   "data": "2007-12-19",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2007_12_19_ordenances_fiscals_2008.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5687,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "3d9d87e743518a53ed3f9d9544169db075db7884801685eb12675519a9b28fe6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57c1c7.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2007,
+    "detall": "19/12/2007"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ac599",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "09/12/2011",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2011_12_09_ordenances_fiscals_2012.pdf",
+   "data": "2011-12-09",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2011_12_09_ordenances_fiscals_2012.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 25875,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "9d60c5015d58d6c92859bfd9d3be74059853d3621157a8eab92f5485463d979c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ac599.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "6.15",
+      "6.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6.1"
+     ],
+     "TX-AIGUA": [
+      "6",
+      "6.4"
+     ],
+     "TX-CEMENTIRI": [
+      "6.2"
+     ],
+     "TX-ACTIVITATS": [
+      "6.5"
+     ],
+     "TX-PARADES": [
+      "6.7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "6.8"
+     ],
+     "TX-ESPORTS": [
+      "6.6"
+     ],
+     "TX-ENSENYAMENT": [
+      "6.9"
+     ]
+    },
+    "exercici": 2011,
+    "detall": "09/12/2011"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8dcd59",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "18/12/2006",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2006_12_18_ordenances_fiscals_2007.pdf",
+   "data": "2006-12-18",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2006_12_18_ordenances_fiscals_2007.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9639,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "9edfd44932aafb0714ae0dceca4ccd71be2f14fbe79419bc1c02569386bfcd2f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8dcd59.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "OGGIR": [
+      "7"
+     ],
+     "TX-RESIDUS": [
+      "6.15",
+      "6.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "6.1"
+     ],
+     "TX-AIGUA": [
+      "6",
+      "6.4"
+     ],
+     "TX-CEMENTIRI": [
+      "6.2"
+     ],
+     "TX-ACTIVITATS": [
+      "6.5"
+     ],
+     "TX-PARADES": [
+      "6.7"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "6.8"
+     ],
+     "TX-ESPORTS": [
+      "6.6"
+     ],
+     "TX-ENSENYAMENT": [
+      "6.9"
+     ]
+    },
+    "exercici": 2006,
+    "detall": "18/12/2006"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5ca40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "17/12/2005",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2005_12_17_ordenances_fiscals_2006.pdf",
+   "data": "2005-12-17",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2005_12_17_ordenances_fiscals_2006.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9732,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "d14306c93885638697a91e0a134bddaacd86d7a1fc43b9d882a1fa96c1645e71",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5ca40.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "4.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "4.1"
+     ],
+     "TX-AIGUA": [
+      "4.4"
+     ],
+     "TX-CEMENTIRI": [
+      "4.2"
+     ],
+     "TX-ACTIVITATS": [
+      "4.5"
+     ],
+     "TX-ESPORTS": [
+      "4.6"
+     ]
+    },
+    "exercici": 2005,
+    "detall": "17/12/2005"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--626684",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "27/12/2004",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2004_12_27_ordenances_fiscals_2005.pdf",
+   "data": "2004-12-27",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2004_12_27_ordenances_fiscals_2005.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7973,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "283d4ac233850af80e8e00d892ec504b7b3094312422ac058ceb855be4f7d4b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--626684.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "4.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "4.1"
+     ],
+     "TX-AIGUA": [
+      "4.4"
+     ],
+     "TX-ACTIVITATS": [
+      "4.5"
+     ],
+     "TX-PARADES": [
+      "4.8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ],
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
+    "exercici": 2004,
+    "detall": "27/12/2004"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f7b8e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "19/12/2003",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2003_12_19_ordenances_fiscals_2004.pdf",
+   "data": "2003-12-19",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2003_12_19_ordenances_fiscals_2004.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8801,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "353ac8eb61d5a53b458802c002dd9c9aa69841751439e060b0e944986ba16d64",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f7b8e2.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "4.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "4.1"
+     ],
+     "TX-AIGUA": [
+      "4.4"
+     ],
+     "TX-CEMENTIRI": [
+      "4.2"
+     ],
+     "TX-URBANISME": [
+      "4.6"
+     ],
+     "TX-ACTIVITATS": [
+      "4.5"
+     ],
+     "TX-PARADES": [
+      "4.8"
+     ]
+    },
+    "exercici": 2003,
+    "detall": "19/12/2003"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b28f40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "31/03/2003",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2003_03_31_ordenances_fiscals_2003_modificacio_ibi_i_altres.pdf",
+   "data": "2003-03-31",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2003_03_31_ordenances_fiscals_2003_modificacio_ibi_i_altres.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10264,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "b32d866d31b4e28eabc8f5f3f8919de663c413f0d5f19621e253501e6c36bd41",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b28f40.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "TX-CEMENTIRI",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2003,
+    "detall": "31/03/2003"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a48f60",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "27/11/2002",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2002_11_27_ordenances_fiscals_2003.pdf",
+   "data": "2002-11-27",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2002_11_27_ordenances_fiscals_2003.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8450,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "876128335a4dfebff08e0613afd29c4756994649b3961c323ec6f302deeb7913",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a48f60.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "CE",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "4.3"
+     ],
+     "TX-AIGUA": [
+      "4.4"
+     ],
+     "TX-CEMENTIRI": [
+      "4.2"
+     ],
+     "TX-URBANISME": [
+      "4.6"
+     ],
+     "TX-ACTIVITATS": [
+      "4.5"
+     ],
+     "TX-PARADES": [
+      "4.8"
+     ],
+     "TX-ESPORTS": [
+      "4.7"
+     ]
+    },
+    "exercici": 2002,
+    "detall": "27/11/2002"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e39b6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "31/12/2001",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2001_12_31_ordenances_fiscals_2002.pdf",
+   "data": "2001-12-31",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2001_12_31_ordenances_fiscals_2002.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8784,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "4cb4f17aa60fa82cee159febe8fae8a72be7603acd706ad03574cce7c7abc3d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e39b6.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "4.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "1",
+      "4.1"
+     ],
+     "TX-AIGUA": [
+      "4.4"
+     ],
+     "TX-CEMENTIRI": [
+      "4.2"
+     ],
+     "TX-DOCUMENTS": [
+      "5"
+     ],
+     "TX-URBANISME": [
+      "4.6"
+     ],
+     "TX-ACTIVITATS": [
+      "4.5",
+      "8"
+     ],
+     "TX-PARADES": [
+      "4.8",
+      "16"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "4.9"
+     ],
+     "TX-ESPORTS": [
+      "4.7"
+     ],
+     "TX-ENSENYAMENT": [
+      "4.10"
+     ]
+    },
+    "exercici": 2001,
+    "detall": "31/12/2001"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33abc5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "13/02/2009",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2009_02_13_ordenances_fiscals_i_preus_publics_2009_correccions.pdf",
+   "data": "2009-02-13",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2009_02_13_ordenances_fiscals_i_preus_publics_2009_correccions.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1949,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9717e755f4550bf4cbef438191e9edd8e5e26de29c323f89e795e7c1cabac79e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33abc5.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2009,
+    "detall": "13/02/2009"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eab8a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "29/12/2000",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2000_12_29_ordenances_fiscals_2001.pdf",
+   "data": "2000-12-29",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2000_12_29_ordenances_fiscals_2001.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7771,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "a56722d1dff49d0e4ffe713c261956092377b758a361c111d6ba44a46cfaede9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eab8a6.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "1",
+      "4"
+     ],
+     "CE": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "4.3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "4.1"
+     ],
+     "TX-AIGUA": [
+      "4.4"
+     ],
+     "TX-CEMENTIRI": [
+      "4.2"
+     ],
+     "TX-URBANISME": [
+      "4.6"
+     ],
+     "TX-ACTIVITATS": [
+      "4.5"
+     ],
+     "TX-ESPORTS": [
+      "4.7"
+     ]
+    },
+    "exercici": 2000,
+    "detall": "29/12/2000"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02feb8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "26/04/2004",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2004_04_26_ordenances_fiscals_2004_correccio_errades.pdf",
+   "data": "2004-04-26",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2004_04_26_ordenances_fiscals_2004_correccio_errades.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 828,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e22128de0429eeacd3cbdf7bbef765e7aef13c6477f2ff4e6296d666b6038031",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02feb8.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2004,
+    "detall": "26/04/2004"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b7e69",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "22/01/2003",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2003_01_22_ordenances_fiscals_2003_correcio.pdf",
+   "data": "2003-01-22",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2003_01_22_ordenances_fiscals_2003_correcio.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1184,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d7222b845c1cf3899fb2a71698cdf8e0ab088d4f22b3cc0dc3f889627eb523fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b7e69.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2003,
+    "detall": "22/01/2003"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b8f3f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "17/06/2011",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2011_06_17_ordenances_fiscals_2011_modificacio_icio_i_altres.pdf",
+   "data": "2011-06-17",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2011_06_17_ordenances_fiscals_2011_modificacio_icio_i_altres.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1654,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "26f11394edf57d25a96a7c5a6e920460b912166d29e74a8308e156a6df30885b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b8f3f.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-AIGUA",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "1",
+      "4"
+     ],
+     "TX-AIGUA": [
+      "2"
+     ],
+     "TX-ESPORTS": [
+      "3"
+     ]
+    },
+    "exercici": 2011,
+    "detall": "17/06/2011"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81f51a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "09/03/2011",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2011_03_09_ordenances_fiscals_2011_modificacio_6_16_i_6_2.pdf",
+   "data": "2011-03-09",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2011_03_09_ordenances_fiscals_2011_modificacio_6_16_i_6_2.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1883,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bd3045072c31ceb27f6b30c0bd80cf7ddf5d3fe7fe26b01328bf4041641532db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81f51a.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "2"
+     ]
+    },
+    "exercici": 2011,
+    "detall": "09/03/2011"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0fe60",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "18/12/2008",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2008_12_18_ordenances_fiscals_2009.pdf",
+   "data": "2008-12-18",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2008_12_18_ordenances_fiscals_2009.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7190,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "8dd93acde40735a21e654b7ca68b0eb1b694cf669402379bc6b89f4e9e9e9900",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0fe60.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "18"
+     ],
+     "IVTM": [
+      "1",
+      "2"
+     ],
+     "OGGIR": [
+      "7"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "3"
+     ],
+     "TX-AIGUA": [
+      "3.17",
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "3.12",
+      "7"
+     ],
+     "TX-ENSENYAMENT": [
+      "3.14"
+     ],
+     "TX-ANIMALS": [
+      "11"
+     ]
+    },
+    "exercici": 2008,
+    "detall": "18/12/2008"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba9488",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "20/12/2010",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2010_12_20_ordenances_fiscals_2011.pdf",
+   "data": "2010-12-20",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2010_12_20_ordenances_fiscals_2011.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1857,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "eb142164e65c769a5eba04651762d44c4cc1a138ccd90437d00638f4d9f42f6c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba9488.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "2",
+      "6.3"
+     ],
+     "TX-AIGUA": [
+      "1",
+      "6.4"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "6.9"
+     ],
+     "TX-ENSENYAMENT": [
+      "3"
+     ]
+    },
+    "exercici": 2010,
+    "detall": "20/12/2010"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f83ac7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "03/12/2009",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2009_12_03_ordenances_fiscals_2010.pdf",
+   "data": "2009-12-03",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2009_12_03_ordenances_fiscals_2010.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1904,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "976158878ce92e6f3e7132455c4899824ece382e2e00b66fa4b5f5accb03050a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f83ac7.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "6"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "6.8"
+     ],
+     "TX-ENSENYAMENT": [
+      "22",
+      "23"
+     ]
+    },
+    "exercici": 2009,
+    "detall": "03/12/2009"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd1319",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "19/01/2006",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2006_01_19_ordenances_fiscals_2006_rectificacio.pdf",
+   "data": "2006-01-19",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2006_01_19_ordenances_fiscals_2006_rectificacio.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 966,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ba1d5d3b5309ab161f70b69dd029f3ebf6a2f2cb034fdcc62989b9eb0999df22",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd1319.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2006,
+    "detall": "19/01/2006"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a9cfe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43060",
+   "titol": "31/12/2004",
+   "url": "https://www.flix.cat/wp-content/uploads/bopt_2004_12_31_ordenances_fiscals_2005_rectificacio.pdf",
+   "data": "2004-12-31",
+   "pdf": "https://www.flix.cat/wp-content/uploads/bopt_2004_12_31_ordenances_fiscals_2005_rectificacio.pdf",
+   "dins_de": "https://www.flix.cat/ordenances-fiscals-anteriors-al-2024/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6023,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fcaeaa64a3e24c366b6f9aba3e30d6fc98977e479f5bfec6fbcec8ef4e30028c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a9cfe.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2004,
+    "detall": "31/12/2004"
+   }
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--c83e9a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43060",
+   "titol": "Llistat provisional d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/20250610_Uns-altres_DECRET-2025-0163-Decret-admesos-i-exclosos-provisional.pdf",
+   "data": "2025",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20250610_Uns-altres_DECRET-2025-0163-Decret-admesos-i-exclosos-provisional.pdf",
+   "dins_de": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 617,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "90d2b32dce3f8ff5722a0c6daad51193b529d06c933009a264c93714145f35ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--c83e9a.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e49a75",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43060",
+   "titol": "Llistat definitiu d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/20250626_Uns-altres_DECRET-2025-0172-Decret-relaci%C3%B3-definitiva-admesos-i-exclosos-borsa-professor-viol%C3%AD-EMM.pdf",
+   "data": "2025",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20250626_Uns-altres_DECRET-2025-0172-Decret-relaci%C3%B3-definitiva-admesos-i-exclosos-borsa-professor-viol%C3%AD-EMM.pdf",
+   "dins_de": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 828,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "dbf6a8f872bd4e10da83ab8b539c551d8077bc2d95b370bed06a0d0194156a30",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e49a75.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--2b562e",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43060",
+   "titol": "Rectificació llistat definitiu d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/20250626_Uns-altres_DECRET-2025-0174-Decret-rectificació-designació-tribunal.pdf",
+   "data": "2025",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20250626_Uns-altres_DECRET-2025-0174-Decret-rectificació-designació-tribunal.pdf",
+   "dins_de": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 685,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ee90cb275a31201ced3a5f550e894434c3e2c3edfd25874bfda5c5fe573865f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--2b562e.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--879901",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43060",
+   "titol": "Modificació llistat definitiu d’admesos i exclosos",
+   "url": "https://www.flix.cat/wp-content/uploads/20250701_Uns-altres_DECRET-2025-0184-DECRET-modificació-hores-celebració-prova.pdf",
+   "data": "2025",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20250701_Uns-altres_DECRET-2025-0184-DECRET-modificació-hores-celebració-prova.pdf",
+   "dins_de": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 561,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "623d0b60a3cef9dd0e4082dda16ba53bf866f6bf726599a4e6001b64cfa26d26",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--879901.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e2d2fc",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43060",
+   "titol": "Bases i convocatòria",
+   "url": "https://www.flix.cat/wp-content/uploads/acord-7.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acord-7.pdf",
+   "dins_de": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5227,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "afd0a0bb19ef72fcd5eb7e56c16b494863fe31fe67580613a0aa2f395974d572",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e2d2fc.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--aebb5b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43060",
+   "titol": "Rectificació acta del tribunal qualificador",
+   "url": "https://www.flix.cat/wp-content/uploads/SKM_C450i25071010400.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/SKM_C450i25071010400.pdf",
+   "dins_de": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 696,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "6827c0a22e09335632a53c6d7bd079edff423f94178bd99988d08e7fae743af0",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--aebb5b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d7bac4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43060",
+   "titol": "Contractació",
+   "url": "https://www.flix.cat/wp-content/uploads/20250901_Uns-altres_DECRET-2025-0239-Decret-contractaci%C3%B3-professor-viol%C3%AD-1.pdf",
+   "data": "2025",
+   "pdf": "https://www.flix.cat/wp-content/uploads/20250901_Uns-altres_DECRET-2025-0239-Decret-contractaci%C3%B3-professor-viol%C3%AD-1.pdf",
+   "dins_de": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 881,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "994b9beed05bc087c4e079fdefc4d53dfbfda9cdc044f53610385aecffbec48c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d7bac4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--20efa0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 10-19. Ple sessió extraordinària constitució nou Ajuntament 2019-20123, de 15 de juny",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_10_19_ple_extraordinari_constitucio_ajuntament_15_06.pdf",
+   "data": "2019",
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_10_19_ple_extraordinari_constitucio_ajuntament_15_06.pdf",
+   "dins_de": "https://www.flix.cat/ple-municipal/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7088,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "befbc05dfe829cb5d0e576a1b20f908241af7c1e1de3d2e714d10f045397cb66",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--20efa0.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e30d87",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43060",
+   "titol": "Acta del tribunal qualificador",
+   "url": "https://www.flix.cat/wp-content/uploads/ACTA-DEL-TRIBUNAL-DE-SELECCIÓ-PERSONAL-PER-A-LA-CONTRACTACIÓ-TEMPORAL-PROFESSORA-VIOLÍ-I-FORMACIÓ-DE-LA-BORSA-DE-TREBALL-PER-LEMM.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/ACTA-DEL-TRIBUNAL-DE-SELECCIÓ-PERSONAL-PER-A-LA-CONTRACTACIÓ-TEMPORAL-PROFESSORA-VIOLÍ-I-FORMACIÓ-DE-LA-BORSA-DE-TREBALL-PER-LEMM.pdf",
+   "dins_de": "https://www.flix.cat/bases-i-convocatoria-per-a-la-contractacio-temporal-dun-professor-a-de-violi-i-formacio-de-borsa-de-treball-per-a-lescola-municipal-de-musica-de-flix/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2351,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "76d22a8eaaf6513782c60b740c5f2f0f1563b501928cb9d600bf3db68e38d2bb",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e30d87.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3f3478",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 11-19. Ple sessió extraordinària d’1 de juliol",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_11_19_ple_extraordinari_01_07.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_11_19_ple_extraordinari_01_07.pdf",
+   "dins_de": "https://www.flix.cat/ple-municipal/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7324,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "0107ed84e66883111bdafc9a0bafb79c56ae2fbb00664bffc60542f91e986a2c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3f3478.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e89a5a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 12-19. Ple sessió ordinària de 5 d’agost",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_12_19_ple_05_08.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_12_19_ple_05_08.pdf",
+   "dins_de": "https://www.flix.cat/ple-municipal/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9686,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "61f5340176d5daf3661398995c9da0072c2825e44fb3037b5c0523b58410dc43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e89a5a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21e51a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 14-19. Ple sessió extraordinària i urgent de 14 d’octubre",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_14_19_ple_extraordinari_i_urgent_14_10.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_14_19_ple_extraordinari_i_urgent_14_10.pdf",
+   "dins_de": "https://www.flix.cat/ple-municipal/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3242,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "c8a2f3af950b358e93c947e79ad1884796c049692879943c0b9e1c097d0dba74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21e51a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4c67e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 15-19. Ple sessió extraordinària de 23 d’octubre",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_15_19_ple_extraordinari_23_10.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_15_19_ple_extraordinari_23_10.pdf",
+   "dins_de": "https://www.flix.cat/ple-municipal/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 796,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ff24382de83d32817b91f0fa98936df50a7253eee68f686c422c2710da194526",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4c67e6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--171c9d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 13-19. Ple sessió ordinària de 7 d’octubre",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_13_19_ple_07_10-1.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_13_19_ple_07_10-1.pdf",
+   "dins_de": "https://www.flix.cat/ple-municipal/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8917,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "899e35fb3146b84346b188c5df0e860d22a0398a11fa0a008d82df442b8a840c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--171c9d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--089547",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43060",
+   "titol": "Acta 17-19. Ple sessió ordinària de 19 de desembre",
+   "url": "https://www.flix.cat/wp-content/uploads/acta_17_19_ple_19_12.pdf",
+   "data": null,
+   "pdf": "https://www.flix.cat/wp-content/uploads/acta_17_19_ple_19_12.pdf",
+   "dins_de": "https://www.flix.cat/ple-municipal/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24052,
+   "pagines": 49,
+   "extraccio": "text-natiu",
+   "sha256": "1f99a91bdd4555d3e4eb29a05d032fc14f2ea2b6259b7d48736effd03373a67b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--089547.md"
   }
  ],
- "pendents": 972,
+ "pendents": 918,
  "en_curs": true
 }

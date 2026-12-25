@@ -1,0 +1,835 @@
+{
+ "municipi": {
+  "ine": "17092",
+  "nom": "Llançà",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://www.llanca.cat",
+  "slug_portal": "llanca"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.llanca.cat/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.llanca.cat/arxiu-municipal/"
+   }
+  ]
+ },
+ "revisat": "2026-12-25",
+ "motor": "6",
+ "resum": {
+  "total": 26,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 26,
+  "documents_text": 24,
+  "sense_text": 1,
+  "errors": 0,
+  "paraules": 159093,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 347
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20425b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Ordenança sobre l’oferiment, sol·licitud i pràctica d’activitats sexuals remunerades als espais públics",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/ordenanca_activitats_sexuals.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/ordenanca_activitats_sexuals.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3791,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "01371829c1adabc2ef31ebdb116df0f4ec9f870d2244bbbcdccec8ce6bb5aca1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20425b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenança sobre l’oferiment, sol·licitud i pràctica d’activitats sexuals remunerades als espais públics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3539ee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Ordenança procediment sancionador",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/Ord-Procediment-sancionador.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/Ord-Procediment-sancionador.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6421,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "64015ed6d6640ef959167132b11c67e6b3fbdb89d285364c0c3f65816d11f9de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3539ee.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenança procediment sancionador"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8822d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "DEROGADA (gener 2026) – Ordenança per la rehabilitació d’edificis i foment d’activitats econòmiques",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/foment_rehabilitacio_edificis.pdf",
+   "data": "2026",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/foment_rehabilitacio_edificis.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2013,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "29a54f3340cb1620c529061e7e19f8bf301dd649af1fc73af15c331beb9920ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8822d.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f772c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Ordenança de protecció de l’arbrat",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/ordenanca_proteccio_arbrat.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/ordenanca_proteccio_arbrat.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7286,
+   "pagines": 15,
+   "extraccio": "mixt",
+   "sha256": "09e1efe75e7b602bbf51638425399ae213882943ecd4564fe368d8d9075b34e3",
+   "format": "pdf",
+   "avisos": "1 de 15 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f772c8.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenança de protecció de l’arbrat"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78e4c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Ordenança General de Subvencions de l’Ajuntament de Llançà",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/Ord-General-de-Subvencions-de-L-Ajuntament.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/Ord-General-de-Subvencions-de-L-Ajuntament.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8105,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "11e815b0727a8a2ee8251b1ec9c2c0b1eef4a2cd09bbeb01bd82a6e182c47112",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78e4c4.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "detall": "Ordenança General de Subvencions de l’Ajuntament de Llançà"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--317e52",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Ordenança circulació",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/ordenanca_circulacio.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/ordenanca_circulacio.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 27478,
+   "pagines": 62,
+   "extraccio": "text-natiu",
+   "sha256": "74841c1e197f22e9e39064568008a62bfb6502f085ba25d11b9dece215b42e73",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--317e52.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenança circulació"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--107e85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Reglament de participació ciutadana de l’Ajuntament de Llançà",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament_Participació_Ciutadana.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament_Participació_Ciutadana.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7103,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "6fae66d51d00c5e1d99dc8983b241517640d246168a65fbb52e31ece6313eb72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--107e85.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Reglament de participació ciutadana de l’Ajuntament de Llançà"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91380d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Reglament Orgànic Municipal (ROM)",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/20174011209.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/20174011209.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 37365,
+   "pagines": 57,
+   "extraccio": "text-natiu",
+   "sha256": "e68790f41754db9629b7bc5228bd04e65467ae5de60a430aefe5e8e95a86b1de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91380d.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Reglament Orgànic Municipal (ROM)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9ddbe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Reglament d’organització o règim intern del servei municipal de la Llar d’Infants «El Patinet»",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/Reglament-Intern-Llar-Infants-El-Patinet.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/Reglament-Intern-Llar-Infants-El-Patinet.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3539,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "986d6424ada0ec736c2e4f5ca8cf90b7217e79bc66ee8d61d06c1aecf373bfe8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9ddbe.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Reglament d’organització o règim intern del servei municipal de la Llar d’Infants «El Patinet»"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd199a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Reglament del Centre de Serveis i Acolliment Diürn",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament-del-Centre-de-Serveis-i-Acolliment-Dia.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament-del-Centre-de-Serveis-i-Acolliment-Dia.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3411,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "04006a19037ef2a56c57c0c81025d2f5ee125213123431248da9d274ccc292d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd199a.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Reglament del Centre de Serveis i Acolliment Diürn"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7bcca4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Reglament de l’Agrupació Local de Voluntaris de Serveis Municipals de l’Ajuntament Llançà",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament-agrupacio-voluntaris-serveis.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament-agrupacio-voluntaris-serveis.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2309,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "437fdfa711bd50376098d75eec34143f3cc351005f2ec5eb3885096f76d974f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7bcca4.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Reglament de l’Agrupació Local de Voluntaris de Serveis Municipals de l’Ajuntament Llançà"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b468a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Reglament del servei de proveïment d’aigua potable",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament-del-servei-de-prov-d-aigua-potable.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament-del-servei-de-prov-d-aigua-potable.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 19454,
+   "pagines": 57,
+   "extraccio": "text-natiu",
+   "sha256": "31c77177b1c5e1bdc57c6fea9108bb0f850a65f3c7ec0b9b75973396ef05ca76",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b468a.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "detall": "Reglament del servei de proveïment d’aigua potable"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41d47d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Reglament arxiu",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/reglament_arxiu.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/reglament_arxiu.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6696,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "b368e30597b0168a01f9d2cf4c5e116f666aee062d7ad1c37add229978adc79c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41d47d.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Reglament arxiu"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--822711",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Cadastre",
+   "url": "https://www.llanca.cat/wp-content/uploads/2020/02/Informacio-PIC_2020.pdf",
+   "data": "2020",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2020/02/Informacio-PIC_2020.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eba62a0204245f1502fa0a1a490723a3acf740f5769c335ff8d936dc3fb43b4e",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR.",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Cadastre"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faf07d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Informació i Participació Ciutadana",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament_Participaci%C3%B3_Ciutadana.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/Reglament_Participaci%C3%B3_Ciutadana.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--107e85",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7103,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "6fae66d51d00c5e1d99dc8983b241517640d246168a65fbb52e31ece6313eb72",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--107e85).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Informació i Participació Ciutadana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d53e7d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Mapa de capacitat acústica del municipi de Llançà",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/mapa_capacitat_acustica.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/mapa_capacitat_acustica.pdf",
+   "dins_de": "https://www.llanca.cat/reglaments-ordenances-no-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3579,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "57d9a9b8c566b3e551e77c3cd4c8d6ec15f966eac2516d074cc9a95eebb625cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d53e7d.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Mapa de capacitat acústica del municipi de Llançà"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c6387",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "Compliment de la Regla de la despesa",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/compliment-regla-despesa.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/compliment-regla-despesa.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 509,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "218513cd5cfeafc11905bf54a83a83fb7e2345d7d259b1cf73b0434c73d6ac59",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c6387.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Compliment de la Regla de la despesa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a4828",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "2.2 Ordenança impost sobre vehicles de tracció mecànica",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/02.02.-IVTM-2016.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/02.02.-IVTM-2016.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2740,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "1c038f845b71cf1e68906b96c910e8ebf0b82aae0ddb6050ef68d0db85046db2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a4828.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2.2"
+     ]
+    },
+    "detall": "2.2 Ordenança impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69a29d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "2.5 Ordenança impost d’activitats econòmiques",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/2.05-IAE-2016.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/2.05-IAE-2016.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3468,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "6dc88cfbb13f922fb6d897ff4c2098466449c71d9fe1c50555da98e0e8d893df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69a29d.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2.5"
+     ]
+    },
+    "detall": "2.5 Ordenança impost d’activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--45a377",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "4.8 Ordenança taxa de clavegueram",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/4.08.CLAVEGUERAM-2017.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/4.08.CLAVEGUERAM-2017.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1713,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d596ad70141ba99c41a048d32d41e72fb84cfe67bf6026618c8d4062e9be46e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--45a377.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "4.8"
+     ]
+    },
+    "detall": "4.8 Ordenança taxa de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29cd47",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "4.2 Ordenança taxa per la llicència d’autotaxi i altres vehicles de lloguer",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/4.2_2012.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/4.2_2012.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 877,
+   "pagines": 3,
+   "extraccio": "mixt",
+   "sha256": "54f701469efbd6804a77352d8ede44173f0d1a30d9f45fc82121c0a8378c4752",
+   "format": "pdf",
+   "avisos": "1 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29cd47.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "4.2"
+     ]
+    },
+    "detall": "4.2 Ordenança taxa per la llicència d’autotaxi i altres vehicles de lloguer"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0322db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "4.23 Ordenança taxa per la prestació de serveis mitjançant la utilització de la piscina municipal",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/4.23_2012.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/4.23_2012.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1062,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "20363902e32b87f3e27338ea1e407e0eefccf053b9a552347c7d0eac5da4be6c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0322db.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "4.23"
+     ]
+    },
+    "detall": "4.23 Ordenança taxa per la prestació de serveis mitjançant la utilització de la piscina municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16a943",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "4.24 Taxa reguladora de les despeses sumptuàries per aprofitament de vedats de caça de Llançà",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/06/4.24_2012.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/06/4.24_2012.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1019,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c7fec8153429c6d92bc3b8ab309d2148e521299096f90e3a1468c90d8a49967f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--16a943.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "4.24"
+     ]
+    },
+    "detall": "4.24 Taxa reguladora de les despeses sumptuàries per aprofitament de vedats de caça de Llançà"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9a5b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "4.15 Ordenança taxa per serveis de veu pública",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/4.15-2013-Ord-taxa-per-serveis-de-veu-publica.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/4.15-2013-Ord-taxa-per-serveis-de-veu-publica.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 655,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "1bfe5c183da5a0ffd6e6c17656a936fd9beafd986c84438c2d0f44b32e90a5c6",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9a5b3.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "4.15"
+     ]
+    },
+    "detall": "4.15 Ordenança taxa per serveis de veu pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--c9d17b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+   "ine": "17092",
+   "titol": "Protecció Civil – DUPROCIM",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/09/DUPROCIM.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/09/DUPROCIM.pdf",
+   "dins_de": "https://www.llanca.cat/arxiu-municipal/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 155,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "04aa53a6cca0693b52de1f5cddcfeaf13e59b3de81a254648f0908d03716afda",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--c9d17b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e0516",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17092",
+   "titol": "5.1 Preus públics pel Museu de l’Aquarel·la i l’Escola d’Arts i Oficis",
+   "url": "https://www.llanca.cat/wp-content/uploads/2018/10/5.1-Ord-escola-arts-2017.pdf",
+   "data": "2018",
+   "pdf": "https://www.llanca.cat/wp-content/uploads/2018/10/5.1-Ord-escola-arts-2017.pdf",
+   "dins_de": "https://www.llanca.cat/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1242,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "33806e2f5889332851599e630fec68229b40d1dd1c8fbd454894c82b62ea76a3",
+   "format": "pdf",
+   "avisos": "2 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e0516.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "5.1 Preus públics pel Museu de l’Aquarel·la i l’Escola d’Arts i Oficis"
+   }
+  }
+ ],
+ "pendents": 0
+}
