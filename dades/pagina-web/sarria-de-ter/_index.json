@@ -49,21 +49,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 49,
+  "total": 51,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 49,
-  "documents_text": 49,
+  "documents": 51,
+  "documents_text": 51,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 368107,
+  "paraules": 463310,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1003
+  "pagines_pdf": 1275
  },
  "documents": [
   {
@@ -1055,8 +1055,50 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--588bf6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3cdc77",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17186",
+   "titol": "Ordenances fiscals 2025",
+   "url": "https://www.sarriadeter.cat/wp-content/uploads/2025/01/ORDENANCES-FISCALS-ANY-2025-LR.pdf",
+   "data": "2025",
+   "pdf": "https://www.sarriadeter.cat/wp-content/uploads/2025/01/ORDENANCES-FISCALS-ANY-2025-LR.pdf",
+   "dins_de": "https://www.sarriadeter.cat/ajuntament/area-de-gestio-municipal/ajuntament-gestio-municipal-hisenda-ordenances-i-reglaments/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 46461,
+   "pagines": 125,
+   "extraccio": "mixt",
+   "sha256": "81a2a8eb8af9dbfae655c843c367c89f933f0b2515ec77056c60f858b0f416b8",
+   "format": "pdf",
+   "avisos": "3 de 125 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3cdc77.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--15924a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17186",
+   "titol": "Ordenances fiscals 2024",
+   "url": "https://www.sarriadeter.cat/wp-content/uploads/2024/06/TEXT-REFOS-ORDENANCES-FISCALS-2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.sarriadeter.cat/wp-content/uploads/2024/06/TEXT-REFOS-ORDENANCES-FISCALS-2024.pdf",
+   "dins_de": "https://www.sarriadeter.cat/ajuntament/area-de-gestio-municipal/ajuntament-gestio-municipal-hisenda-ordenances-i-reglaments/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 48742,
+   "pagines": 147,
+   "extraccio": "mixt",
+   "sha256": "84253f8ea629438654c817a47e5e8279ed381d70ee06c2a8fb5797885ef4bbf2",
+   "format": "pdf",
+   "avisos": "10 de 147 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--15924a.md"
   }
  ],
- "pendents": 501,
+ "pendents": 499,
  "en_curs": true
 }
