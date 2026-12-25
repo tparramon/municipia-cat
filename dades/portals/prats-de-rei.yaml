@@ -1,0 +1,193 @@
+# Graf de fonts de Prats de Rei (Anoia).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08170"
+nom: "Prats de Rei"
+comarca: "Anoia"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/elspratsderei/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.pratsderei.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-012024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-012025"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-022024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-022025"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-032024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-042024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-052024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-062024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-072024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-082024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-092024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-102024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-112024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-122024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-132024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-142024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/informacio-oficial/convocatories-de-ple/convocatoria-de-ple-152024"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.pratsderei.cat/ajuntament/composicio/codi-de-conducta-i-bon-govern-dels-alts-carrecs"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

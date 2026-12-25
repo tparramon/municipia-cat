@@ -1,0 +1,58 @@
+# Graf de fonts de Alt Àneu (Pallars Sobirà).
+# Generat per scripts/descobreix-graf.mjs simulant el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "25024"
+nom: "Alt Àneu"
+comarca: "Pallars Sobirà"
+revisat: "2026-12-25"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/altaneu/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.altaneu.cat"
+    nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.altaneu.cat/pressupost-2027-emd-sorpe/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.altaneu.cat/bases-convocatoria-contractacio-dun-peo-de-brigada/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+  - seccio: "participacio/directori-d-associacions-i-entitats"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.altaneu.cat/entitats-al-municipi-dalt-aneu/"
+    confianca: "verificat"
+    comprovat: "2026-12-25"
+    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
+
+notes: >
+  Generat automàticament simulant el rastreig del web municipal amb el crawler de
+  la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
+  el web canvia d'estructura; `revisat` força una nova passada web.

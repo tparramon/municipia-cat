@@ -1112,21 +1112,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 112,
+  "total": 163,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 112,
-  "documents_text": 100,
-  "sense_text": 0,
-  "errors": 9,
-  "paraules": 855113,
+  "documents": 163,
+  "documents_text": 123,
+  "sense_text": 1,
+  "errors": 33,
+  "paraules": 1327368,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2268
+  "pagines_pdf": 3928
  },
  "documents": [
   {
@@ -1206,25 +1206,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--326ab7.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--06d51f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43047",
-   "titol": "Publicació al BOPT de l&#039;aprovació definitiva de la Relació de Llocs de Treball de l&#039;Ajutament de Constantí",
-   "url": "https://constanti.eadministracio.cat/preview-document/d7755170-6c55-4934-9fa0-dc1919f061f7",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/d3c1b3c4-e24a-4dc4-a5c6-ebbcd8b03d0a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 750,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "15a3832c66af73a8bc309e78bce144aa92338794c8fb4de4160ef120fedefff8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--06d51f.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d06db",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1242,25 +1223,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0d06db.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b0efe9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43047",
-   "titol": "20251114 Diligenciat programa 2026 de verificació d´activitats",
-   "url": "https://constanti.eadministracio.cat/preview-document/ae904da5-d3b7-428d-8d6b-26a966f58d81",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/aed1e17d-066e-4985-9bfa-fef395b00b98/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1558,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "c498b63a7627dc75f5d0d5d40786d263c4595c283b3113e0d450fc53f756157c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b0efe9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fd8091",
@@ -1283,6 +1245,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fd8091.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b0efe9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "20251114 Diligenciat programa 2026 de verificació d´activitats",
+   "url": "https://constanti.eadministracio.cat/preview-document/ae904da5-d3b7-428d-8d6b-26a966f58d81",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/aed1e17d-066e-4985-9bfa-fef395b00b98/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1558,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c498b63a7627dc75f5d0d5d40786d263c4595c283b3113e0d450fc53f756157c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b0efe9.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0f0b77",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1300,25 +1281,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0f0b77.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a66a2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "DECRET 2019-1150 [Pla anual normatiu 2020]",
-   "url": "https://constanti.eadministracio.cat/preview-document/d3146ab5-d7cf-4182-bc18-32e6020cf29a",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/9313d165-fc73-48f8-bb01-e95fa6753c7d/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 314,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "3679f98b15e34f553523c88e144cddce9d92b22019424c9d9869a8db260310e0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a66a2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a80602",
@@ -1341,6 +1303,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a80602.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a66a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "DECRET 2019-1150 [Pla anual normatiu 2020]",
+   "url": "https://constanti.eadministracio.cat/preview-document/d3146ab5-d7cf-4182-bc18-32e6020cf29a",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/9313d165-fc73-48f8-bb01-e95fa6753c7d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 314,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3679f98b15e34f553523c88e144cddce9d92b22019424c9d9869a8db260310e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a66a2.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--627b61",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1358,26 +1339,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--627b61.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ea9e6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "Ordenança reguladora del servei públic de sanejament d&#039;aigües 2002",
-   "url": "https://constanti.eadministracio.cat/preview-document/3bbca2e4-578f-4588-bcb2-6de3c7b3810c",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/21b26561-e49c-44b6-89ca-9403689972a9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 10526,
-   "pagines": 10,
-   "extraccio": "ocr",
-   "sha256": "73579babe49fada99f47df811e3c097634602e7e43d5ad83ac5bb550e3dcec7a",
-   "format": "pdf",
-   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ea9e6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3025a",
@@ -1400,6 +1361,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3025a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ea9e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "Ordenança reguladora del servei públic de sanejament d&#039;aigües 2002",
+   "url": "https://constanti.eadministracio.cat/preview-document/3bbca2e4-578f-4588-bcb2-6de3c7b3810c",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/21b26561-e49c-44b6-89ca-9403689972a9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 10526,
+   "pagines": 10,
+   "extraccio": "ocr",
+   "sha256": "73579babe49fada99f47df811e3c097634602e7e43d5ad83ac5bb550e3dcec7a",
+   "format": "pdf",
+   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ea9e6.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77d55e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1418,26 +1399,6 @@
    "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77d55e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5e039",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "Ordenança municipal de circulació 2005",
-   "url": "https://constanti.eadministracio.cat/preview-document/53a47105-a6fb-4a11-99e4-f67cca82c049",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/21b26561-e49c-44b6-89ca-9403689972a9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 13183,
-   "pagines": 22,
-   "extraccio": "mixt",
-   "sha256": "1e9697ed66033c3abbd9642eea3f709a805b783431c19879b674ab898823017e",
-   "format": "pdf",
-   "avisos": "11 de 22 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5e039.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--adb98e",
@@ -1460,6 +1421,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--adb98e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5e039",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "Ordenança municipal de circulació 2005",
+   "url": "https://constanti.eadministracio.cat/preview-document/53a47105-a6fb-4a11-99e4-f67cca82c049",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/21b26561-e49c-44b6-89ca-9403689972a9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 13183,
+   "pagines": 22,
+   "extraccio": "mixt",
+   "sha256": "1e9697ed66033c3abbd9642eea3f709a805b783431c19879b674ab898823017e",
+   "format": "pdf",
+   "avisos": "11 de 22 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5e039.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d0245d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1478,26 +1459,6 @@
    "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d0245d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--963eb8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "Ordenança de convivència ciutadana 2008",
-   "url": "https://constanti.eadministracio.cat/preview-document/de24087b-c2aa-4d68-b951-ec2744f11b5f",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/21b26561-e49c-44b6-89ca-9403689972a9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 20076,
-   "pagines": 17,
-   "extraccio": "ocr",
-   "sha256": "bc672675fb9c49aa115c39c172ece56c748585a511a767e826385c5938ec9cca",
-   "format": "pdf",
-   "avisos": "17 de 17 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--963eb8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--519eb3",
@@ -1520,6 +1481,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--519eb3.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--963eb8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "Ordenança de convivència ciutadana 2008",
+   "url": "https://constanti.eadministracio.cat/preview-document/de24087b-c2aa-4d68-b951-ec2744f11b5f",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/21b26561-e49c-44b6-89ca-9403689972a9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 20076,
+   "pagines": 17,
+   "extraccio": "ocr",
+   "sha256": "bc672675fb9c49aa115c39c172ece56c748585a511a767e826385c5938ec9cca",
+   "format": "pdf",
+   "avisos": "17 de 17 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--963eb8.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8559e8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1538,6 +1519,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8559e8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e55b7c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "ORDENANÇA DE CONVIVÈNCIA CIUTADANA DE CONSTANTÍ",
+   "url": "https://constanti.eadministracio.cat/preview-document/91d12b45-b3d9-4c66-8e99-4e554d890207",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/21b26561-e49c-44b6-89ca-9403689972a9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19822,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "22d04eba88ae2418ca0e6ce90161722d39579e5d4159e8b95de45a695008f0d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e55b7c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c39017",
@@ -1560,25 +1560,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c39017.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e55b7c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "ORDENANÇA DE CONVIVÈNCIA CIUTADANA DE CONSTANTÍ",
-   "url": "https://constanti.eadministracio.cat/preview-document/91d12b45-b3d9-4c66-8e99-4e554d890207",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/21b26561-e49c-44b6-89ca-9403689972a9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 19822,
-   "pagines": 26,
-   "extraccio": "text-natiu",
-   "sha256": "22d04eba88ae2418ca0e6ce90161722d39579e5d4159e8b95de45a695008f0d0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e55b7c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8348ee",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1597,26 +1578,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8348ee.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c9c74",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "20100203_bopt 27_Apr. def. modif. 3 Reglament Biblioteca Municipal",
-   "url": "https://constanti.eadministracio.cat/preview-document/63edab37-fa61-478b-aba1-123e06727d39",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1741,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "b109aa2e194bb33349f1936f246256480b798aeb6c5d5e8b5c23f9f5b45eea27",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c9c74.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--157a51",
@@ -1639,6 +1600,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--157a51.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c9c74",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "20100203_bopt 27_Apr. def. modif. 3 Reglament Biblioteca Municipal",
+   "url": "https://constanti.eadministracio.cat/preview-document/63edab37-fa61-478b-aba1-123e06727d39",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1741,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "b109aa2e194bb33349f1936f246256480b798aeb6c5d5e8b5c23f9f5b45eea27",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c9c74.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a3b843",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1657,26 +1638,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a3b843.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--378c0a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "20040612_Apr. def. Reglament Policia Local",
-   "url": "https://constanti.eadministracio.cat/preview-document/2de5e6bf-b2bb-4a7f-8352-424c24159796",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 12295,
-   "pagines": 11,
-   "extraccio": "ocr",
-   "sha256": "5173aa7b6f851bd39cd564b62937beb8f00d9b258da0aef1762e7e8a2f0fea55",
-   "format": "pdf",
-   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--378c0a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d15e07",
@@ -1699,6 +1660,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d15e07.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--378c0a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "20040612_Apr. def. Reglament Policia Local",
+   "url": "https://constanti.eadministracio.cat/preview-document/2de5e6bf-b2bb-4a7f-8352-424c24159796",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12295,
+   "pagines": 11,
+   "extraccio": "ocr",
+   "sha256": "5173aa7b6f851bd39cd564b62937beb8f00d9b258da0aef1762e7e8a2f0fea55",
+   "format": "pdf",
+   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--378c0a.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3bab06",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1717,26 +1698,6 @@
    "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3bab06.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a3e1af",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "20070129_bopt 23_Errada Reglament serv. abastament aigua potable i sanejament",
-   "url": "https://constanti.eadministracio.cat/preview-document/6976ac8f-8c8e-4e6a-9eba-111659e4853e",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 727,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "9d999003239a6df54fd69b60cf127fe3e8606e2e278a3d60561b7444ae4e19f5",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a3e1af.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9acf17",
@@ -1759,6 +1720,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9acf17.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a3e1af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "20070129_bopt 23_Errada Reglament serv. abastament aigua potable i sanejament",
+   "url": "https://constanti.eadministracio.cat/preview-document/6976ac8f-8c8e-4e6a-9eba-111659e4853e",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 727,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "9d999003239a6df54fd69b60cf127fe3e8606e2e278a3d60561b7444ae4e19f5",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a3e1af.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--db4cc5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1777,26 +1758,6 @@
    "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--db4cc5.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d4015",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "20080610_bopt 135_Apr. def. Reglament gral. subvencions",
-   "url": "https://constanti.eadministracio.cat/preview-document/7a65adf4-04e0-4275-b5d9-807f6ab812ca",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4491,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "aa25c17fd6b551f641c1d2e6a4858cf0394e008e7de4a78860d978ede1303f30",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d4015.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12d430",
@@ -1819,6 +1780,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--12d430.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d4015",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "20080610_bopt 135_Apr. def. Reglament gral. subvencions",
+   "url": "https://constanti.eadministracio.cat/preview-document/7a65adf4-04e0-4275-b5d9-807f6ab812ca",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4491,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "aa25c17fd6b551f641c1d2e6a4858cf0394e008e7de4a78860d978ede1303f30",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d4015.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--503b9d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1837,25 +1818,6 @@
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--503b9d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--855187",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "20120919_bopt 218_Apr. def. Reglament règim intern Llar Infants",
-   "url": "https://constanti.eadministracio.cat/preview-document/985b8ccf-9b8b-4f0e-823c-eadc4f312767",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3979,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "f6828ef187d5914c363695649378efa24725f47086cc951f20ddcac27edc4c69",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--855187.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c04014",
@@ -1878,6 +1840,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c04014.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--06d51f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "Publicació al BOPT de l&#039;aprovació definitiva de la Relació de Llocs de Treball de l&#039;Ajutament de Constantí",
+   "url": "https://constanti.eadministracio.cat/preview-document/d7755170-6c55-4934-9fa0-dc1919f061f7",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/d3c1b3c4-e24a-4dc4-a5c6-ebbcd8b03d0a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 750,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "15a3832c66af73a8bc309e78bce144aa92338794c8fb4de4160ef120fedefff8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--06d51f.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--da0edd",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1895,6 +1876,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--da0edd.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--dcb1cd",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Informe anàlisi compte general 2016",
+   "url": "https://constanti.eadministracio.cat/preview-document/91c21346-ea55-467f-b1f6-1069fa585bc2",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/195e0242-867d-4d7e-b57e-46f13e90fd5b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 37,
+   "pagines": 51,
+   "extraccio": "text-natiu",
+   "sha256": "c0db75d6e8e5de3a966479b8bd6ac1b3b4022a84bc8b8fe5c7e584ef3ea30ed7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dcb1cd.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--9fe2db",
@@ -1917,25 +1917,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9fe2db.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--dcb1cd",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43047",
-   "titol": "Informe anàlisi compte general 2016",
-   "url": "https://constanti.eadministracio.cat/preview-document/91c21346-ea55-467f-b1f6-1069fa585bc2",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/195e0242-867d-4d7e-b57e-46f13e90fd5b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 37,
-   "pagines": 51,
-   "extraccio": "text-natiu",
-   "sha256": "c0db75d6e8e5de3a966479b8bd6ac1b3b4022a84bc8b8fe5c7e584ef3ea30ed7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dcb1cd.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--43039d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1954,6 +1935,25 @@
    "avisos": "5 de 41 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--43039d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e3af1c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "DECRET 2024-0444 [Decret Alcaldia de Aprovació de la Liquidació del pressupost exercici 2023]",
+   "url": "https://constanti.eadministracio.cat/preview-document/7e6bec01-1dfc-487a-b16a-1dbd6eddd50e",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/195e0242-867d-4d7e-b57e-46f13e90fd5b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 908,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "dd0d27cebb0aaa034207221dcdb2069adb0484673325167822d0117bf3a735d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e3af1c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--e9e5a1",
@@ -1976,25 +1976,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e9e5a1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--e3af1c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43047",
-   "titol": "DECRET 2024-0444 [Decret Alcaldia de Aprovació de la Liquidació del pressupost exercici 2023]",
-   "url": "https://constanti.eadministracio.cat/preview-document/7e6bec01-1dfc-487a-b16a-1dbd6eddd50e",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/195e0242-867d-4d7e-b57e-46f13e90fd5b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 908,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "dd0d27cebb0aaa034207221dcdb2069adb0484673325167822d0117bf3a735d0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e3af1c.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--8cd9ac",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -2013,25 +1994,6 @@
    "avisos": "1 de 20 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--8cd9ac.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--46c763",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "43047",
-   "titol": "annex subvencions nominatives 2026 catala",
-   "url": "https://constanti.eadministracio.cat/preview-document/86b0dddc-902c-4091-a83b-f6223b570866",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/48b391f5-5bd0-4afc-a1cb-c456b4a40ea3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 901,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "a1e1f0f15b2be038a3d463c54992f836193dfb20c2f186042ef6ca01489fb163",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--46c763.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5b7e56",
@@ -2054,6 +2016,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5b7e56.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--46c763",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43047",
+   "titol": "annex subvencions nominatives 2026 catala",
+   "url": "https://constanti.eadministracio.cat/preview-document/86b0dddc-902c-4091-a83b-f6223b570866",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/48b391f5-5bd0-4afc-a1cb-c456b4a40ea3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 901,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a1e1f0f15b2be038a3d463c54992f836193dfb20c2f186042ef6ca01489fb163",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--46c763.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9d3b84",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -2071,25 +2052,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9d3b84.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2c3d13",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "43047",
-   "titol": "9. Anunci",
-   "url": "https://constanti.eadministracio.cat/preview-document/15d5763d-b00f-4c42-af2e-5666c2b7d757",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/e629be78-cedd-4e5e-b6ee-0464bf30ef42/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 670,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "ccdc9293c058d7e1a76250c6c6e44ce82d1bf78e664aa01fbfb12842e31f2a8d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2c3d13.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--67c03f",
@@ -2111,6 +2073,25 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--67c03f.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2c3d13",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43047",
+   "titol": "9. Anunci",
+   "url": "https://constanti.eadministracio.cat/preview-document/15d5763d-b00f-4c42-af2e-5666c2b7d757",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/e629be78-cedd-4e5e-b6ee-0464bf30ef42/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 670,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ccdc9293c058d7e1a76250c6c6e44ce82d1bf78e664aa01fbfb12842e31f2a8d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2c3d13.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--10f5c0",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -2128,134 +2109,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--10f5c0.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbe7a1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "20220207_Text íntegre de les OOCC aprovades inicialment pel Ple de data 03-02-22",
-   "url": "https://constanti.eadministracio.cat/preview-document/b89911ee-3e0d-4d09-9ea0-3fa0ef006287",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/11101164-e14b-4c74-89bb-bb602521693c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4fd2b6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "Text íntegre aprovat pel Ple de data 31-03-2022 - REGLAMENT DEL REGISTRE MUNICIPAL D’ENTITATS I ASSOCIACIONS CIUTADANES DE CONSTANTÍ",
-   "url": "https://constanti.eadministracio.cat/preview-document/ca999033-f2e0-4569-a9b2-e6fa47efa4ff",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/11101164-e14b-4c74-89bb-bb602521693c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4db5f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "Text íntegre aprovat pel Ple de data 31-03-2022 - MODIFICACIÓ DE LES BASES REGULADORES DELS AJUTS D’URGÈNCIA SOCIAL CONCEDITS PER L’AJUNTAMENT DE CONSTANTÍ",
-   "url": "https://constanti.eadministracio.cat/preview-document/2aa958b0-e83d-4e79-bd5e-647881be9696",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/11101164-e14b-4c74-89bb-bb602521693c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--49efef",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "ORDENANÇA MUNICIPAL REGULADORA DE MERCATS DE VENDA NO SEDENTÀRIA bopt 20210608 REGLAMENT DEL MERCAT",
-   "url": "https://constanti.eadministracio.cat/preview-document/b0a0879d-1a98-41e0-b0c7-b36202a47bd2",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--df9c16",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43047",
-   "titol": "Circular Secretaria 1_2017 - Peu recursos ODT",
-   "url": "https://constanti.eadministracio.cat/preview-document/7d32c736-eb40-44c6-b6b3-5d325701db8d",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/bb7b8162-1ea3-448d-acaf-083e232d282e/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--c1cbcf",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43047",
-   "titol": "Presentació Compte General 2016",
-   "url": "https://constanti.eadministracio.cat/preview-document/0405ae1b-a105-4d11-a726-fc491c9e0862",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/195e0242-867d-4d7e-b57e-46f13e90fd5b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--4b9bb0",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43047",
-   "titol": "Presentació Liquidació 2016 en PWP",
-   "url": "https://constanti.eadministracio.cat/preview-document/87af8095-fded-411e-87eb-26bcc6fb1042",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/195e0242-867d-4d7e-b57e-46f13e90fd5b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b3cb93",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "43047",
-   "titol": "Contractació mandat 2015-2019 (actualitzat 16-01-2018)",
-   "url": "https://constanti.eadministracio.cat/preview-document/9b616d0a-bb58-41d4-805e-3d2a5bb8c30d",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/e629be78-cedd-4e5e-b6ee-0464bf30ef42/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--959179",
@@ -2467,6 +2320,26 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c4c4d9.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--93316f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43047",
+   "titol": "Formalització contracte",
+   "url": "https://constanti.eadministracio.cat/preview-document/e4b94b80-2521-4c4a-ad89-9ad0f768a7d2",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/e629be78-cedd-4e5e-b6ee-0464bf30ef42/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 149075,
+   "pagines": 329,
+   "extraccio": "mixt",
+   "sha256": "91403cafaf88576415d5328b879f042b62e8c80770a302461282a1c84c570b9d",
+   "format": "pdf",
+   "avisos": "16 de 329 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--93316f.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e7b088",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -2506,26 +2379,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--912b87.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--93316f",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "43047",
-   "titol": "Formalització contracte",
-   "url": "https://constanti.eadministracio.cat/preview-document/e4b94b80-2521-4c4a-ad89-9ad0f768a7d2",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/e629be78-cedd-4e5e-b6ee-0464bf30ef42/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 149075,
-   "pagines": 329,
-   "extraccio": "mixt",
-   "sha256": "91403cafaf88576415d5328b879f042b62e8c80770a302461282a1c84c570b9d",
-   "format": "pdf",
-   "avisos": "16 de 329 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--93316f.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49f91a",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -2544,6 +2397,26 @@
    "avisos": "4 de 142 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49f91a.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bf9d9f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43047",
+   "titol": "0000542332 - Projecte LABT MOHAMMED BADRI_v2_Signat",
+   "url": "https://constanti.eadministracio.cat/preview-document/bc244e4b-815a-4763-b6c2-9bd6b92e3c42",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/c21bfe92-2f93-4809-8ce9-bceb63098262/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 20694,
+   "pagines": 69,
+   "extraccio": "mixt",
+   "sha256": "61670a3680cc8b24c7a7f2324c0e755f52910fdf54b69a2e6eb1310e1342d493",
+   "format": "pdf",
+   "avisos": "11 de 69 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bf9d9f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b2741f",
@@ -2584,24 +2457,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--444b93.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bf9d9f",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--677b8c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "43047",
-   "titol": "0000542332 - Projecte LABT MOHAMMED BADRI_v2_Signat",
-   "url": "https://constanti.eadministracio.cat/preview-document/bc244e4b-815a-4763-b6c2-9bd6b92e3c42",
+   "titol": "Acord-conveni regulador de les condicions de treball dels empleats públics de l&#039;Ajuntament de Constantí, pels anys 2024 a 2029",
+   "url": "https://constanti.eadministracio.cat/preview-document/b0952e15-88ad-4f1b-8cfe-e7242db575cf",
    "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/c21bfe92-2f93-4809-8ce9-bceb63098262/",
+   "dins_de": "https://constanti.eadministracio.cat/transparency/ad01c585-64ff-4d61-b5cf-5500a2a79560/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 20694,
-   "pagines": 69,
+   "paraules": 31199,
+   "pagines": 87,
    "extraccio": "mixt",
-   "sha256": "61670a3680cc8b24c7a7f2324c0e755f52910fdf54b69a2e6eb1310e1342d493",
+   "sha256": "668e83d3d033f8b704be6c792493261f45f83e1abbc125c173e6f9fb901b63c1",
    "format": "pdf",
-   "avisos": "11 de 69 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "1 de 87 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--bf9d9f.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--677b8c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--587cf8",
@@ -2623,24 +2496,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--587cf8.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--677b8c",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--eb3ac4",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43047",
-   "titol": "Acord-conveni regulador de les condicions de treball dels empleats públics de l&#039;Ajuntament de Constantí, pels anys 2024 a 2029",
-   "url": "https://constanti.eadministracio.cat/preview-document/b0952e15-88ad-4f1b-8cfe-e7242db575cf",
+   "titol": "Diligencia_memoria_signada",
+   "url": "https://constanti.eadministracio.cat/preview-document/1d06f37d-24f2-4e5d-b34b-e08e8972ad17",
    "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/ad01c585-64ff-4d61-b5cf-5500a2a79560/",
+   "dins_de": "https://constanti.eadministracio.cat/transparency/fb875949-c204-4e0c-a178-304b593db76d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 31199,
-   "pagines": 87,
+   "paraules": 37630,
+   "pagines": 156,
    "extraccio": "mixt",
-   "sha256": "668e83d3d033f8b704be6c792493261f45f83e1abbc125c173e6f9fb901b63c1",
+   "sha256": "dc34eaefa39975be621727027e900a6b955bf110873a06a940fa8c7e05c1c2fd",
    "format": "pdf",
-   "avisos": "1 de 87 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "1 de 156 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--677b8c.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--eb3ac4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e972ae",
@@ -2681,23 +2554,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1fc89a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--871423",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--855187",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43047",
-   "titol": "Certificat de l&#039;acord adoptat per l&#039;Ajuntament en Ple, en sessió de data 28-12-23",
-   "url": "https://constanti.eadministracio.cat/preview-document/f8f1e7a6-ec2a-4731-8c47-338864508dad",
+   "titol": "20120919_bopt 218_Apr. def. Reglament règim intern Llar Infants",
+   "url": "https://constanti.eadministracio.cat/preview-document/985b8ccf-9b8b-4f0e-823c-eadc4f312767",
    "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/f3a239cd-b888-452e-924c-c12377ed8dc7/",
+   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1081,
-   "pagines": 3,
+   "paraules": 3979,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "c7a969d6e33d9c550cbeb441b4484fbffa063f474795a4d8fcf39e3959b49bf1",
+   "sha256": "f6828ef187d5914c363695649378efa24725f47086cc951f20ddcac27edc4c69",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--871423.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--855187.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--30e53c",
@@ -2795,22 +2668,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--346a7a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--04291a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43047",
-   "titol": "01 3472-23 Dictamen pel Ple de data 28-12-2023",
-   "url": "https://constanti.eadministracio.cat/preview-document/f913753f-dea0-4466-851e-6ea0f6845c1a",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/f3a239cd-b888-452e-924c-c12377ed8dc7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--9a6506",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -2887,24 +2744,24 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--008578.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--eb3ac4",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--03932c",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "43047",
-   "titol": "Diligencia_memoria_signada",
-   "url": "https://constanti.eadministracio.cat/preview-document/1d06f37d-24f2-4e5d-b34b-e08e8972ad17",
+   "titol": "Numeros i plànols de la numeració dels carrers del PIC",
+   "url": "https://constanti.eadministracio.cat/preview-document/39395d13-70c5-4026-a786-9381fa79f938",
    "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/fb875949-c204-4e0c-a178-304b593db76d/",
+   "dins_de": "https://constanti.eadministracio.cat/transparency/d2de24c8-cbc7-4f72-9b5d-7e425cc4354b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 37630,
-   "pagines": 156,
+   "paraules": 2355,
+   "pagines": 20,
    "extraccio": "mixt",
-   "sha256": "dc34eaefa39975be621727027e900a6b955bf110873a06a940fa8c7e05c1c2fd",
+   "sha256": "f33c5a669dd2763499f8aa21159951bf4aed8810c54aa5e70e881c47327a5001",
    "format": "pdf",
-   "avisos": "1 de 156 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "1 de 20 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--eb3ac4.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--03932c.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--311413",
@@ -2926,43 +2783,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--311413.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--03932c",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--871423",
    "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43047",
-   "titol": "Numeros i plànols de la numeració dels carrers del PIC",
-   "url": "https://constanti.eadministracio.cat/preview-document/39395d13-70c5-4026-a786-9381fa79f938",
+   "titol": "Certificat de l&#039;acord adoptat per l&#039;Ajuntament en Ple, en sessió de data 28-12-23",
+   "url": "https://constanti.eadministracio.cat/preview-document/f8f1e7a6-ec2a-4731-8c47-338864508dad",
    "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/d2de24c8-cbc7-4f72-9b5d-7e425cc4354b/",
+   "dins_de": "https://constanti.eadministracio.cat/transparency/f3a239cd-b888-452e-924c-c12377ed8dc7/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2355,
-   "pagines": 20,
-   "extraccio": "mixt",
-   "sha256": "f33c5a669dd2763499f8aa21159951bf4aed8810c54aa5e70e881c47327a5001",
-   "format": "pdf",
-   "avisos": "1 de 20 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--03932c.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--ea2550",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "43047",
-   "titol": "1.- CERTIFICADO 2024-0550 [08 2348-24 CI 20-06-24 extr] aprovació provisional constitució societat Funecamp",
-   "url": "https://constanti.eadministracio.cat/preview-document/357471fc-e19b-48a6-a514-5627ac36cdf0",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/d2c12665-cd76-43dd-94bb-af500ed05637/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 10932,
-   "pagines": 19,
+   "paraules": 1081,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "11c39790944ef8ab3ef40e49f8ab0e00ea1afd040205cbb4f751605cb4fa7652",
+   "sha256": "c7a969d6e33d9c550cbeb441b4484fbffa063f474795a4d8fcf39e3959b49bf1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--ea2550.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--871423.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--962d6f",
@@ -2982,6 +2819,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--962d6f.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--a6d035",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "43047",
+   "titol": "3.- Estatuts socials exp_consti_societat_merc_pbca_supram",
+   "url": "https://constanti.eadministracio.cat/preview-document/3cee4123-2eae-43f9-a82e-0c9df7e31a92",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/d2c12665-cd76-43dd-94bb-af500ed05637/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8100,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "25c4a64980aaa7beda31a1d59fd2d53cca8f949de056200c7c83d9392e415a90",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--a6d035.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--387687",
@@ -3004,23 +2860,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--387687.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--f5fdd9",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--ea2550",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "43047",
-   "titol": "5.-BOPT Núm. 6138 de 16-07-24 EDICTE sobre aprovació inicial de la constitució de la societat mercantil pública de caràcter supramunicipal Funecamp",
-   "url": "https://constanti.eadministracio.cat/preview-document/7f072572-5741-47d8-b31e-e55d1f715efa",
+   "titol": "1.- CERTIFICADO 2024-0550 [08 2348-24 CI 20-06-24 extr] aprovació provisional constitució societat Funecamp",
+   "url": "https://constanti.eadministracio.cat/preview-document/357471fc-e19b-48a6-a514-5627ac36cdf0",
    "data": null,
    "dins_de": "https://constanti.eadministracio.cat/transparency/d2c12665-cd76-43dd-94bb-af500ed05637/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 451,
-   "pagines": 1,
+   "paraules": 10932,
+   "pagines": 19,
    "extraccio": "text-natiu",
-   "sha256": "de772bf313a1688faa5c895582a3e814bd42f38888bc51e56b30ec2cbab2d135",
+   "sha256": "11c39790944ef8ab3ef40e49f8ab0e00ea1afd040205cbb4f751605cb4fa7652",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--f5fdd9.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--ea2550.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--0f2b03",
@@ -3061,23 +2917,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--8ace82.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--a6d035",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--f5fdd9",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "43047",
-   "titol": "3.- Estatuts socials exp_consti_societat_merc_pbca_supram",
-   "url": "https://constanti.eadministracio.cat/preview-document/3cee4123-2eae-43f9-a82e-0c9df7e31a92",
+   "titol": "5.-BOPT Núm. 6138 de 16-07-24 EDICTE sobre aprovació inicial de la constitució de la societat mercantil pública de caràcter supramunicipal Funecamp",
+   "url": "https://constanti.eadministracio.cat/preview-document/7f072572-5741-47d8-b31e-e55d1f715efa",
    "data": null,
    "dins_de": "https://constanti.eadministracio.cat/transparency/d2c12665-cd76-43dd-94bb-af500ed05637/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 8100,
-   "pagines": 34,
+   "paraules": 451,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "25c4a64980aaa7beda31a1d59fd2d53cca8f949de056200c7c83d9392e415a90",
+   "sha256": "de772bf313a1688faa5c895582a3e814bd42f38888bc51e56b30ec2cbab2d135",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--a6d035.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--f5fdd9.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--1a2927",
@@ -3137,25 +2993,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--6bee30.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--59c7e5",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "43047",
-   "titol": "12.- PROPOSTA dictamen ci (1)",
-   "url": "https://constanti.eadministracio.cat/preview-document/a8c4ae0a-9c8c-49cf-9cfd-bb45f284a036",
-   "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/d2c12665-cd76-43dd-94bb-af500ed05637/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3426,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "5e09c284d1774c377ca84c7fa724e6728884c6c7c220f02acc4539e4a2d37396",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--59c7e5.md"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--31e04a",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -3194,23 +3031,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--042d84.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--0768b4",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--59c7e5",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "43047",
-   "titol": "14.- PROPOSTA d&#039;acord de Ple",
-   "url": "https://constanti.eadministracio.cat/preview-document/583e8cfa-376e-4736-985c-94631f05b986",
+   "titol": "12.- PROPOSTA dictamen ci (1)",
+   "url": "https://constanti.eadministracio.cat/preview-document/a8c4ae0a-9c8c-49cf-9cfd-bb45f284a036",
    "data": null,
    "dins_de": "https://constanti.eadministracio.cat/transparency/d2c12665-cd76-43dd-94bb-af500ed05637/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3377,
-   "pagines": 7,
+   "paraules": 3426,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "dc780bfcc189b7d7a85ac0f84bb13a7a2f94e6a20a4f896f94e87ac95384c8f9",
+   "sha256": "5e09c284d1774c377ca84c7fa724e6728884c6c7c220f02acc4539e4a2d37396",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--0768b4.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--59c7e5.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--354196",
@@ -3233,6 +3070,188 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--354196.md"
   },
   {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--0059b9",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "43047",
+   "titol": "Pla_PLA LOCAL DE JOVENTUT 2022 2025",
+   "url": "https://constanti.eadministracio.cat/preview-document/f64a0101-5fb0-4af6-a78b-395fb57de910",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/5d1b530f-3ff9-4bbc-a3da-f56dda74c9ef/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11520,
+   "pagines": 38,
+   "extraccio": "text-natiu",
+   "sha256": "add980789497039e57e88c4a502777ec5f53eb8506fc72abecca5c12bc71466d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--0059b9.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--0768b4",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "43047",
+   "titol": "14.- PROPOSTA d&#039;acord de Ple",
+   "url": "https://constanti.eadministracio.cat/preview-document/583e8cfa-376e-4736-985c-94631f05b986",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/d2c12665-cd76-43dd-94bb-af500ed05637/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3377,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "dc780bfcc189b7d7a85ac0f84bb13a7a2f94e6a20a4f896f94e87ac95384c8f9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--0768b4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbe7a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "20220207_Text íntegre de les OOCC aprovades inicialment pel Ple de data 03-02-22",
+   "url": "https://constanti.eadministracio.cat/preview-document/b89911ee-3e0d-4d09-9ea0-3fa0ef006287",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/11101164-e14b-4c74-89bb-bb602521693c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4fd2b6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "Text íntegre aprovat pel Ple de data 31-03-2022 - REGLAMENT DEL REGISTRE MUNICIPAL D’ENTITATS I ASSOCIACIONS CIUTADANES DE CONSTANTÍ",
+   "url": "https://constanti.eadministracio.cat/preview-document/ca999033-f2e0-4569-a9b2-e6fa47efa4ff",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/11101164-e14b-4c74-89bb-bb602521693c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4db5f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "Text íntegre aprovat pel Ple de data 31-03-2022 - MODIFICACIÓ DE LES BASES REGULADORES DELS AJUTS D’URGÈNCIA SOCIAL CONCEDITS PER L’AJUNTAMENT DE CONSTANTÍ",
+   "url": "https://constanti.eadministracio.cat/preview-document/2aa958b0-e83d-4e79-bd5e-647881be9696",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/11101164-e14b-4c74-89bb-bb602521693c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--49efef",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "ORDENANÇA MUNICIPAL REGULADORA DE MERCATS DE VENDA NO SEDENTÀRIA bopt 20210608 REGLAMENT DEL MERCAT",
+   "url": "https://constanti.eadministracio.cat/preview-document/b0a0879d-1a98-41e0-b0c7-b36202a47bd2",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/94018051-ee4e-4c34-a175-d100f534513c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--df9c16",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "Circular Secretaria 1_2017 - Peu recursos ODT",
+   "url": "https://constanti.eadministracio.cat/preview-document/7d32c736-eb40-44c6-b6b3-5d325701db8d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/bb7b8162-1ea3-448d-acaf-083e232d282e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--c1cbcf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Presentació Compte General 2016",
+   "url": "https://constanti.eadministracio.cat/preview-document/0405ae1b-a105-4d11-a726-fc491c9e0862",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/195e0242-867d-4d7e-b57e-46f13e90fd5b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--4b9bb0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Presentació Liquidació 2016 en PWP",
+   "url": "https://constanti.eadministracio.cat/preview-document/87af8095-fded-411e-87eb-26bcc6fb1042",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/195e0242-867d-4d7e-b57e-46f13e90fd5b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b3cb93",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43047",
+   "titol": "Contractació mandat 2015-2019 (actualitzat 16-01-2018)",
+   "url": "https://constanti.eadministracio.cat/preview-document/9b616d0a-bb58-41d4-805e-3d2a5bb8c30d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/e629be78-cedd-4e5e-b6ee-0464bf30ef42/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--04291a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "01 3472-23 Dictamen pel Ple de data 28-12-2023",
+   "url": "https://constanti.eadministracio.cat/preview-document/f913753f-dea0-4466-851e-6ea0f6845c1a",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/f3a239cd-b888-452e-924c-c12377ed8dc7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0c9644",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -3252,27 +3271,1375 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0c9644.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--0059b9",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dd90cf",
    "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "43047",
-   "titol": "Pla_PLA LOCAL DE JOVENTUT 2022 2025",
-   "url": "https://constanti.eadministracio.cat/preview-document/f64a0101-5fb0-4af6-a78b-395fb57de910",
+   "titol": "Plan de despliegue_Telefónica",
+   "url": "https://constanti.eadministracio.cat/preview-document/01807bab-f397-4914-8e7d-5f88cf0026b3",
    "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/5d1b530f-3ff9-4bbc-a3da-f56dda74c9ef/",
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 11520,
-   "pagines": 38,
+   "paraules": 8095,
+   "pagines": 43,
    "extraccio": "text-natiu",
-   "sha256": "add980789497039e57e88c4a502777ec5f53eb8506fc72abecca5c12bc71466d",
+   "sha256": "bf39de384d82c9ec97172b325839617f8581e9495875e154fc7a837bb8618ce4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--0059b9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dd90cf.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ab8d24",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43047",
+   "titol": "Plan de despliegue_Masmovil",
+   "url": "https://constanti.eadministracio.cat/preview-document/5a1a7ef9-080a-46af-adf1-f02c9acf1121",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 20206,
+   "pagines": 110,
+   "extraccio": "text-natiu",
+   "sha256": "8ef094ff62b69297813f5e4bd270c944bf7bd49492b0ad671d975ef5f0617fbf",
+   "format": "pdf",
+   "avisos": "Document gran (110 pàgines, plànols o imatges): 21 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ab8d24.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d581c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43047",
+   "titol": "Parc esportiu_ús provisional",
+   "url": "https://constanti.eadministracio.cat/preview-document/9bc64e43-a02d-4010-aac9-b64db9b85e90",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 40494,
+   "pagines": 113,
+   "extraccio": "text-natiu",
+   "sha256": "015a4a3076e41b01c59920e547d69d52b15e28e7917f05aec785a4b7c1cebcbd",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 16 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d581c9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--946ca1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43047",
+   "titol": "*DocumentacioTecnica_visat - llicència urbanística pel moviment de terres i la instal·lació de cobert per nucli zoològic al polígon 17 parcel·les 8 i 9 &quot;Bassa les Cabres&quot; de Constantí.",
+   "url": "https://constanti.eadministracio.cat/preview-document/04a01fea-09a3-4cdf-9b8e-2ea0dbc5076f",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 20091,
+   "pagines": 61,
+   "extraccio": "mixt",
+   "sha256": "f82fa010fe7cd26c932fce03ba13c4503f2a606a378f8f150c078dee3060d81e",
+   "format": "pdf",
+   "avisos": "5 de 61 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--946ca1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--069b4d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43047",
+   "titol": "Projecte d&#039;actuació específicia Edistribución Eléctrica SLU 600418 CONSTANTI",
+   "url": "https://constanti.eadministracio.cat/preview-document/56370eb9-231d-4eb2-b749-58d44013f7d4",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 33988,
+   "pagines": 182,
+   "extraccio": "text-natiu",
+   "sha256": "5cbcfe738f6ff601a09b99a542676b2061d86b4fc9208d06758a82f30ca5f3d1",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 88 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--069b4d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b8a19c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43047",
+   "titol": "PAE_Edistribucion_pdf",
+   "url": "https://constanti.eadministracio.cat/preview-document/ed7b776c-6bd9-4d6d-8e6a-686f79a69f11",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 21416,
+   "pagines": 68,
+   "extraccio": "text-natiu",
+   "sha256": "8deadb19b0a015a5c3225733b22a2526bbe5c69769f5947eb679fc4d81f65533",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b8a19c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--91e675",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43047",
+   "titol": "Publicació_IRTA_PAE_biogas_seu_electronica - 1954/2023",
+   "url": "https://constanti.eadministracio.cat/preview-document/d0d37c0d-013b-4c77-b55d-783339362d98",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 15236,
+   "pagines": 59,
+   "extraccio": "mixt",
+   "sha256": "621734c112c4af92d84d2606c1051f127d2ddd513e91efbabf427dab4e0e9074",
+   "format": "pdf",
+   "avisos": "1 de 59 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--91e675.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0c2ae0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43047",
+   "titol": "Memoria_P_EX_parc_esportiu_CONSTANTI_SEU_ELECTRONICA - 1617/2023",
+   "url": "https://constanti.eadministracio.cat/preview-document/c1dd9a46-8724-42f6-a859-5f3d34f8e654",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 108447,
+   "pagines": 301,
+   "extraccio": "text-natiu",
+   "sha256": "d8808de8a86bbfec2cbe408d2e4e7f683172aad9a78eea6c3cb40b27710eaa72",
+   "format": "pdf",
+   "avisos": "Document gran (301 pàgines, plànols o imatges): 11 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0c2ae0.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4c8f2e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "ESTRUCTURA MUNICIPAL",
+   "url": "https://constanti.eadministracio.cat/preview-document/9d1228cb-08d7-490d-95f8-3dab888f7b91",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/42c798f6-e9ee-432f-8f41-fa41e7d48f38/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 77,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "448bb770041f2747aa0ed60f97b2d89956c1e21f77c643da56fef2872978ac27",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4c8f2e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b3a113",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "DECRET 2021-1223 [Exp. 3148/2021_DA designació representants Com. absentisme escolar]",
+   "url": "https://constanti.eadministracio.cat/preview-document/cdd06b22-d2b9-4c6a-9379-6de298a48969",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/9dcd777a-9597-426e-a2ff-f66394f3cc59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1068,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "08913378414fb8ed208a9866371e00bb76ef8d3f24bf5ebe0fefa9730a69e45c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b3a113.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--730ab1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "DECRET 2022-0120 [Exp. 365_2022_DA nomenament regidora Sra. Fortuny]",
+   "url": "https://constanti.eadministracio.cat/preview-document/206b460c-98fd-4435-969e-8a8c7f0651a1",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/9dcd777a-9597-426e-a2ff-f66394f3cc59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1155,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c1bda97ae58f756fa8dfd0202e32a615f173e360c8f2544ee632f2f6c9e05527",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--730ab1.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8c55f9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "DECRET 2023-0167 [Exp. 516_2023_DA nomenament regidora Sra. Fortuny]",
+   "url": "https://constanti.eadministracio.cat/preview-document/0c8e2f6c-10e4-4f83-9b3a-af5e821236c4",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/9dcd777a-9597-426e-a2ff-f66394f3cc59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1155,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "69fd610e3683ddd35a6393d18fd91367829648f9a08ec631eba95900f988bab2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8c55f9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--032668",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "DECRET 2024-0266 [Exp. 517_2024_DA nomenament representant CGA 2024-2025]",
+   "url": "https://constanti.eadministracio.cat/preview-document/2a8e2815-3bec-4a24-919e-676476d9882d",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/50a3da72-4652-442e-98e6-9312edcbc6ed/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1190,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "46d1e74ac34abaeb2a2a0834fd05df3cadfbb3508215638f3518a4527ae6445a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--032668.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e3b7f9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "DECRET 2025-0107 [Exp. 257_2025_DA nomenament representant CGA 2025-2026]]",
+   "url": "https://constanti.eadministracio.cat/preview-document/5013f75a-032c-4951-a87d-e527d51d43b1",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/50a3da72-4652-442e-98e6-9312edcbc6ed/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1423,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3810eb996836fbb394e3c983f5f700d02b4b2b566cf5729f9a452774bcd10a3d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e3b7f9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c6dbed",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "Ordenació Corporativa i Administrativa, Retribucions",
+   "url": "https://constanti.eadministracio.cat/preview-document/2b3b04b8-e413-42f6-a965-08992fca7a17",
+   "data": null,
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ece9e7",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2212,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "aff28ddc0f09e177e15fc4e1ecf2821404e9826fa115c8d5a364b4c36cc589e4",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ece9e7)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--873b71",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43047",
+   "titol": "DECRET 2025-1856 [Exp. 3529_2025_DA nomenament regidora CE Centcelles]",
+   "url": "https://constanti.eadministracio.cat/preview-document/44d9719b-d97d-4192-bc57-5452e690365c",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/50a3da72-4652-442e-98e6-9312edcbc6ed/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 995,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "57361e8806ebd40d0b765e6c7c3c8807a2a7a0abf48b29da676bf5bb7ebace50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--873b71.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--990a57",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "Ordenances Fiscals -Text refós definitiu 2018 (Actualització 06-04-2018)",
+   "url": "https://constanti.eadministracio.cat/preview-document/7175953c-df64-454b-babc-64fae6936ff9",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/52681e76-5305-4e02-8c77-813a709e3035/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2018,
+    "fase": "definitiva",
+    "detall": "Ordenances Fiscals -Text refós definitiu 2018 (Actualització 06-04-2018)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46d057",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "Ordenances Fiscals -Text refós definitiu 2018 (Actualització 06-04-2018)",
+   "url": "https://constanti.eadministracio.cat/preview-document/421392be-8b87-43b0-b9ff-154fba9ba364",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/52681e76-5305-4e02-8c77-813a709e3035/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 56483,
+   "pagines": 162,
+   "extraccio": "mixt",
+   "sha256": "f6981e7bb3e6103ef93845ffde5a52bcaf8d037261551e030d5400ab2f5a7a61",
+   "format": "pdf",
+   "avisos": "2 de 162 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46d057.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-CASAMENTS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "27"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-AIGUA": [
+      "24"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "22"
+     ],
+     "TX-TAULES": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "17"
+     ],
+     "TX-PARADES": [
+      "19",
+      "26"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ],
+     "TX-RASES": [
+      "16"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-PUBLICITAT": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "30"
+     ],
+     "TX-ESPORTS": [
+      "28",
+      "32"
+     ],
+     "TX-ENSENYAMENT": [
+      "33"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ],
+     "TX-ANIMALS": [
+      "31"
+     ],
+     "TX-CASAMENTS": [
+      "34"
+     ]
+    },
+    "exercici": 2018,
+    "fase": "definitiva",
+    "detall": "Ordenances Fiscals -Text refós definitiu 2018 (Actualització 06-04-2018)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76ba51",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "OF Text refós definitiu 2017",
+   "url": "https://constanti.eadministracio.cat/preview-document/8dd1570e-5c03-4235-943f-ba55aa8e3af7",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2017,
+    "fase": "definitiva",
+    "detall": "OF Text refós definitiu 2017"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7b272",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 1_Béns immobles",
+   "url": "https://constanti.eadministracio.cat/preview-document/724c3691-be2c-4d7b-86fa-77c66cea0d8e",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 1_Béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ac5f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 2_Vehicles tracció mecànica",
+   "url": "https://constanti.eadministracio.cat/preview-document/35d5a478-37e3-4b6d-8ff3-2663582c91ee",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 2_Vehicles tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1c1a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 3_Construccions, instal·lacions i obres",
+   "url": "https://constanti.eadministracio.cat/preview-document/0a099e97-d0a1-401b-9d2e-5e7ad24379c4",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 3_Construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cbf202",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 4_Increment valors terrenys natur. urbana",
+   "url": "https://constanti.eadministracio.cat/preview-document/0cdd3bf5-6ea7-4dbb-b2b2-e2a1319c5e03",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 4_Increment valors terrenys natur. urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c12c15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 5_Contribucions especials",
+   "url": "https://constanti.eadministracio.cat/preview-document/92d1096d-fefa-4ab0-98c7-ee12ba84434e",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 5_Contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--163edc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 6_Expedició de documents administratius",
+   "url": "https://constanti.eadministracio.cat/preview-document/ee43dd09-cb2d-41cb-8681-134232a5b7da",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 6_Expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c2098",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 7_Llicència d&#039;autotaxis i altres vehicles de lloguer",
+   "url": "https://constanti.eadministracio.cat/preview-document/cf56abb5-251c-434f-b41c-312cdbf85fb2",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "7"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 7_Llicència d'autotaxis i altres vehicles de lloguer"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--008dad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 8_Prestació de serveis urbanístics",
+   "url": "https://constanti.eadministracio.cat/preview-document/6a48d3c8-5884-42ff-9d38-1f33c67d8fe6",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 8_Prestació de serveis urbanístics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95088e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 9_Prestació serveis intervenció adm. de les activitats",
+   "url": "https://constanti.eadministracio.cat/preview-document/a04efb97-2d4b-4550-be11-1da740ce3609",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 9_Prestació serveis intervenció adm. de les activitats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df2147",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 10_Cementiri municipal",
+   "url": "https://constanti.eadministracio.cat/preview-document/e7cdcb87-ec8d-4910-9a5c-207121cf8a2d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 10_Cementiri municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c7019",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 11_Clavegueram",
+   "url": "https://constanti.eadministracio.cat/preview-document/d08bdf3e-a893-49c5-af64-018f832ca98d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "11"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 11_Clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--562eb9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 12_Recollida d&#039;escombraries",
+   "url": "https://constanti.eadministracio.cat/preview-document/d71c1fb8-4095-4b7b-a418-a390d998bcc3",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 12_Recollida d'escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f9b28",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 13_Retirada de vehicles abandonats a la via pública",
+   "url": "https://constanti.eadministracio.cat/preview-document/5f9bbeb3-3431-4f3a-8cb3-5474fde13b16",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-GRUA": [
+      "13"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 13_Retirada de vehicles abandonats a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbcf46",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 14_Utilització privativa domini públic empreses subministrament",
+   "url": "https://constanti.eadministracio.cat/preview-document/ebcf3a5d-a9e7-4f06-86f4-cf56810d3c5e",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 14_Utilització privativa domini públic empreses subministrament"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab2499",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 15_Instal·lació de quioscos a la via pública",
+   "url": "https://constanti.eadministracio.cat/preview-document/a5247301-79e6-4966-8059-d7ba767dd42e",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "15"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 15_Instal·lació de quioscos a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8a2b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 16_Obertura de sondatges o rases en terrenys d&#039;ús públic",
+   "url": "https://constanti.eadministracio.cat/preview-document/16c38958-9936-4fcd-94b6-1ed45f2adc49",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-RASES": [
+      "16"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 16_Obertura de sondatges o rases en terrenys d'ús públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d2548",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 17_Ocupació terrenys ús públic amb mercaderies, mater. construcció,...",
+   "url": "https://constanti.eadministracio.cat/preview-document/59a9b76b-6da9-41a6-9876-9bc4744fdeb1",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "17"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 17_Ocupació terrenys ús públic amb mercaderies, mater. construcció,..."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b363d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 18_Ocupació terrenys ús públic amb taules,cadires, ...",
+   "url": "https://constanti.eadministracio.cat/preview-document/20c267f3-d87b-4ae0-a73a-ae3b85c38f3d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-TAULES": [
+      "18"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 18_Ocupació terrenys ús públic amb taules,cadires, ..."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--80cc8d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "2017_OF_núm. 19_Ocupació terrenys ús públic amb parades,barraques, ...",
+   "url": "https://constanti.eadministracio.cat/preview-document/bc605140-1c7d-4ea1-b769-33ad39ae2f51",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/512bae50-2b23-4e84-ace9-13359c41df6c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat).",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-PARADES": [
+      "19"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "2017_OF_núm. 19_Ocupació terrenys ús públic amb parades,barraques, ..."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82828a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "ORDENANCES FISCALS_Edicte definitu_2024",
+   "url": "https://constanti.eadministracio.cat/preview-document/1f279bc5-40d0-4456-ae81-7b9f64f69251",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b81ceb",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 13803,
+   "pagines": 93,
+   "extraccio": "text-natiu",
+   "sha256": "c071a869aa3ee2e9cfb11a870f36cddfe3f53e331003dab0388cee31a1928101",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 93 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b81ceb).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2024,
+    "detall": "ORDENANCES FISCALS_Edicte definitu_2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ea231",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43047",
+   "titol": "ORDENANÇA FISCAL - 37 Sala de Vetlles",
+   "url": "https://constanti.eadministracio.cat/preview-document/b81cb032-fb71-4f36-ad0a-03549d4336f1",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21345f",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1090,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "542b33d9964085f64acbeb2fe7986c143f99922288e3fd5a02df60411765b928",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21345f).",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b58395",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43047",
+   "titol": "*Memoria_anexos - IRTA sol·licita llicència obres per la reforma dispositius recollida d&#039;efluents al seu centre de Mas Bové Constantí",
+   "url": "https://constanti.eadministracio.cat/preview-document/fb6540e8-9390-483e-a2fa-fe1d8be47464",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 251,
+   "extraccio": "mixt",
+   "sha256": "7edf74e3f7de18c7bed1e754fc98fbdb322f6ae141a0f31e1b69fc37a4eb7129",
+   "format": "pdf",
+   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--043b91",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "MCA del municipi de Constantí aprovació definitiva",
+   "url": "https://constanti.eadministracio.cat/preview-document/533f500b-3c84-4145-8d75-203f85d43552",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/50ea0b8e-076e-4926-aa21-b05816b6b8b3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7986,
+   "pagines": 75,
+   "extraccio": "mixt",
+   "sha256": "f8b141014391737e89887fae651b07a6707d5d7eb19c5893b99988b68db0f474",
+   "format": "pdf",
+   "avisos": "7 de 75 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--043b91.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6284a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "Pla antifrau Ajuntament de Constantí_diligenciat d&#039;aprovació",
+   "url": "https://constanti.eadministracio.cat/preview-document/56e55a1e-e83d-4935-ad78-052f0fd91e77",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/28598270-47d5-426c-82bb-dabd29d39668/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9414,
+   "pagines": 37,
+   "extraccio": "ocr",
+   "sha256": "62b5a6565f8934f6e261b72b63e48c87e472dc05c22acdf1f8369b932edb2cab",
+   "format": "pdf",
+   "avisos": "37 de 37 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6284a7.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--041473",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Informe interventor estabilitat pressupostària liquidació 2016",
+   "url": "https://constanti.eadministracio.cat/preview-document/bda7393b-de73-446e-9400-e1bd5fd62130",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/c0a0a9ad-535f-4030-9eb8-874da3914adb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1553,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c82d6e25486be733a0916b0760f2a5743ab9fa3fbdc0c45c7fd20071506bff5b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--041473.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1eff2a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Informe d&#039;Intervenció sobre el compliment del Pressupost 2017 d&#039;estabilitat pressupostària",
+   "url": "https://constanti.eadministracio.cat/preview-document/9032c2db-2f14-437c-ba7b-a41468591420",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/c0a0a9ad-535f-4030-9eb8-874da3914adb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 956,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e2a560df0661ff7049b9536d73579346fab8ed8875a1584b66dd144891ade5dc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1eff2a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1f681e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "PLA ANUAL DE CONTROL FINANCER",
+   "url": "https://constanti.eadministracio.cat/preview-document/7dcd579f-b16b-4054-85b0-3b6b425df14e",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/45a03769-d9e3-4054-b1c9-c05dfe7f5b88/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2460,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "cb2f89363a84d3c481a5767b62e5155b50a5a4c0f4a46e53126dd52a47fad838",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1f681e.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--55f691",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Periode Mitjà de Pagament - Primer trimestre 2017",
+   "url": "https://constanti.eadministracio.cat/preview-document/71fd5f74-0e9a-4181-a6dd-b134b29e071e",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/056218d2-5cff-4db6-aa26-7f481417fe08/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--21b0b1",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Periode Mitjà de Pagament - Segon trimestre 2017",
+   "url": "https://constanti.eadministracio.cat/preview-document/4fb8e18e-2c5b-4c56-aa79-30aee3856ad0",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/056218d2-5cff-4db6-aa26-7f481417fe08/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--3124d6",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Periode Mitjà de Pagament - Tercer trimestre 2017",
+   "url": "https://constanti.eadministracio.cat/preview-document/358890f6-23a3-4d00-b07f-5b52a35e620b",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/056218d2-5cff-4db6-aa26-7f481417fe08/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--4be8d5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43047",
+   "titol": "Indicadors financers patrimonials i pressupostaris exercici 2016",
+   "url": "https://constanti.eadministracio.cat/preview-document/1724f0c9-61d0-43fc-a1c4-949f62a7cd24",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/114b3649-86eb-4985-b704-9f01824e71f1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 867,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "bb207a6a21da9becad88986750bc409625cef9fdb6623069819f31f2eb887388",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4be8d5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--57d760",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43047",
+   "titol": "PAESC_complet_Constantí_05/2022",
+   "url": "https://constanti.eadministracio.cat/preview-document/bcd88a10-f916-4e35-887b-2c2b392adbef",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/b9eab73e-cd51-43f4-9fb2-a3ba9f89197b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 100395,
+   "pagines": 409,
+   "extraccio": "mixt",
+   "sha256": "b264778eb0feaa92828af3706fa96e780cba2792de10d82027df93bceadc21a7",
+   "format": "pdf",
+   "avisos": "5 de 409 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--57d760.md"
   }
  ],
- "pendents": 1620,
+ "pendents": 1593,
  "avisos": [
-  "constanti: 1611 dels 1671 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "constanti: 1560 dels 1620 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
