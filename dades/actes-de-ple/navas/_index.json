@@ -4,7 +4,7 @@
   "nom": "Navàs",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.navas.cat",
+  "web": "https://www.navas.cat",
   "slug_portal": "navas"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/navas/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-25",
  "resum": {
   "total": 163,
   "amb_text": 163,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 5048,
-  "ocr": 35
+  "ocr": 35,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-66cfdc",
