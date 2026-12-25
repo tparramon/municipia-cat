@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 83,
-  "amb_text": 82,
+  "total": 86,
+  "amb_text": 84,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 523,
+  "errors": 2,
+  "pagines": 534,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-073aba",
@@ -1604,6 +1604,63 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8880215"
+  },
+  {
+   "id": "CP-2018-5b0bfa",
+   "titol": "Borsa de treball de places d'Operari de serveis i de neteja (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "data": "2018-03-02",
+   "url": "http://www.vinebre.cat/wp-content/uploads/2018/02/0-BASES.pdf",
+   "pdf": "http://www.vinebre.cat/wp-content/uploads/2018/02/0-BASES.pdf",
+   "fitxer": "documents/CP-2018-5b0bfa.md",
+   "pagines": 10,
+   "paraules": 3250,
+   "sha256": "7df3535df82848e2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7630813"
+  },
+  {
+   "id": "CP-2018-737bdb",
+   "titol": "Borsa de treball de places d'Operari de serveis i de neteja (PFO)",
+   "data": "2018-03-02",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180302&anyp=2018&num=01827&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180302&anyp=2018&num=01827&v=i",
+   "fitxer": "documents/CP-2018-737bdb.md",
+   "pagines": 1,
+   "paraules": 165,
+   "sha256": "5091a14346676a6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7630813"
+  },
+  {
+   "id": "CP-2017-f59264",
+   "titol": "1 plaça de Dinamitzador de xarxes socials i comunicació, Programa de Garantia Juvenil",
+   "data": "2017-11-17",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=131967&idens=4317790004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=131967&idens=4317790004",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
