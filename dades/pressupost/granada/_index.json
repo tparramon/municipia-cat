@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 110,
+  "total": 120,
   "amb_text": 30,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 2,
+  "pendent_ocr": 12,
   "errors": 78,
-  "pagines": 43,
+  "pagines": 57,
   "ocr": 0,
-  "pendents": 33
+  "pendents": 23
  },
- "pendents": 33,
+ "pendents": 23,
  "documents": [
   {
    "id": "PR-2026-6c05b0",
@@ -1891,6 +1891,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/350163"
   },
   {
+   "id": "PR-2009-473262",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 2/09 (BOPB 295)",
+   "data": "2009-12-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091210/BOPB_20091210_043_043.pdf&c7bda855907420a913bb08cd4eb701955feff3c59794d81328dad783110fb674",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_12_20091210_BOPB_20091210_043_043.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1147,
+   "sha256": "42473dfa1a1363c2",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/327503"
+  },
+  {
    "id": "PR-2009-2b9357",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 2/09 (BOPB 295)",
    "data": "2009-12-10",
@@ -1908,6 +1927,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2009-fc1a37",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPB 212)",
+   "data": "2009-09-04",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/09/20090904/BOPB_20090904_015_016.pdf&50323e2acce6fbf718787456d53ad4ceacf6f6451b325ed775ab00036b78de82",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_09_20090904_BOPB_20090904_015_016.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 1813,
+   "sha256": "07810509a2c4829c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/327503"
   },
   {
    "id": "PR-2009-e134aa",
@@ -1929,6 +1967,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2009-821853",
+   "titol": "Pressupost i plantilla per a l'any 2008",
+   "data": "2009-07-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090729/BOPB_20090729_028_029.pdf&a416d0016760d1f346f5b729d7f58550406d24af6a74b344a5c1c947001f3180",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_07_20090729_BOPB_20090729_028_029.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 2100,
+   "sha256": "cbca9e141c093e3d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/297227"
+  },
+  {
    "id": "PR-2009-7c8b00",
    "titol": "Pressupost i plantilla per a l'any 2008",
    "data": "2009-07-29",
@@ -1948,6 +2005,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2009-0f25c6",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPB 58)",
+   "data": "2009-03-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090309/BOPB_20090309_041_041.pdf&0ad494f4d2fd30373c9eaaced271d999cd02a28e76f79498dbf5e08546deded7",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_03_20090309_BOPB_20090309_041_041.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1288,
+   "sha256": "6fa1fcccb63df040",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/327503"
+  },
+  {
    "id": "PR-2009-81aa1e",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPB 58)",
    "data": "2009-03-09",
@@ -1965,6 +2041,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2008-1cd8d9",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de modificació de crèdit — 1/08 (BOPB 303)",
+   "data": "2008-12-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081218/BOPB_20081218_038_038.pdf&0691f00b512462085eca47691dc56ef0403dce7baa7549eddcf240ab88113ee1",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2008_12_20081218_BOPB_20081218_038_038.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1203,
+   "sha256": "cf65fc3406791bae",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/297227"
   },
   {
    "id": "PR-2008-28cd8c",
@@ -2005,6 +2100,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2008-249f6c",
+   "titol": "Pressupost i plantilla per a l'any 2007",
+   "data": "2008-07-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080709/BOPB_20080709_057_058.pdf&58119d76dd3957f7f61892241d3041fcf715dc3f431bd3341ab906d8f483287a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2008_07_20080709_BOPB_20080709_057_058.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 2644,
+   "sha256": "d2f02662beeeb133",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/262564"
+  },
+  {
    "id": "PR-2008-96a355",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPB 114)",
    "data": "2008-05-12",
@@ -2022,6 +2136,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2008-3dd523",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPB 114)",
+   "data": "2008-05-12",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/05/20080512/BOPB_20080512_053_054.pdf&d24319416773230d5384f324c92f28631f97f1685811f06ed827742e5377f0a2",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2008_05_20080512_BOPB_20080512_053_054.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 2225,
+   "sha256": "8a8686d8248810f3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/297227"
   },
   {
    "id": "PR-2008-378b66",
@@ -2043,6 +2176,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2008-b5b085",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial (BOPB 43)",
+   "data": "2008-02-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080219/BOPB_20080219_058_058.pdf&6b7e2f7f00b719cabacef9878bee692748c060368160693903b0d9f645ab87fd",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2008_02_20080219_BOPB_20080219_058_058.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1277,
+   "sha256": "954bf71dd20c4265",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/297227"
+  },
+  {
    "id": "PR-2007-dd59ca",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 3/07 (BOPB 313)",
    "data": "2007-12-31",
@@ -2062,6 +2214,25 @@
    "fitxa": null
   },
   {
+   "id": "PR-2007-c37df8",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 3/07 (BOPB 313)",
+   "data": "2007-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071231/B906_20071231_013_013.pdf&549603e48afc8d2717e4af5e2501cae62997f8c15e7bc9bf67083156360a1fb8",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_12_20071231_B906_20071231_013_013.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 993,
+   "sha256": "a474571e83301ce0",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/262564"
+  },
+  {
    "id": "PR-2007-e7cb03",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 1/07 i 2/07 (BOPB 248)",
    "data": "2007-10-16",
@@ -2079,6 +2250,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "PR-2007-fc5c7c",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 1/07 i 2/07 (BOPB 248)",
+   "data": "2007-10-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071016/BOPB_20071016_054_054.pdf&d18c6b439261f3e81524d1154901398dfaee767cfbcaeb77a2e226640a2bdd11",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_10_20071016_BOPB_20071016_054_054.pdf",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 1039,
+   "sha256": "dd29c5b22c1448fc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/262564"
   },
   {
    "id": "PR-2007-8f7299",

@@ -196,21 +196,21 @@
  "revisat": "2026-12-25",
  "motor": "6",
  "resum": {
-  "total": 179,
+  "total": 237,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 179,
-  "documents_text": 154,
+  "documents": 237,
+  "documents_text": 196,
   "sense_text": 0,
   "errors": 1,
-  "paraules": 1825707,
+  "paraules": 2360977,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 4086
+  "pagines_pdf": 5209
  },
  "documents": [
   {
@@ -540,25 +540,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--814f8e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3a1903",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43012",
-   "titol": "2025 Decrets 3r trimestre",
-   "url": "https://altafulla.eadministracio.cat/preview-document/932fa40f-8a1f-4bfb-9c8a-5a414b2a9757",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/1651a338-bf84-4346-96d9-30689f7177a7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 16607,
-   "pagines": 27,
-   "extraccio": "text-natiu",
-   "sha256": "4f56527a8069a6fda3604e4d72ca00423f9de5fcf5adcd91ca205796c8368eac",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3a1903.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ffaae3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -576,6 +557,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ffaae3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3a1903",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "2025 Decrets 3r trimestre",
+   "url": "https://altafulla.eadministracio.cat/preview-document/932fa40f-8a1f-4bfb-9c8a-5a414b2a9757",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1651a338-bf84-4346-96d9-30689f7177a7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 16607,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "4f56527a8069a6fda3604e4d72ca00423f9de5fcf5adcd91ca205796c8368eac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3a1903.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9787ef",
@@ -920,6 +920,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0858f3.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b7da5e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43012",
+   "titol": "Bases reguladores de la Convocatòria emplaçaments casetes pirotècnia",
+   "url": "https://altafulla.eadministracio.cat/preview-document/457d399b-1498-40de-88ab-3ffe0e5e32ea",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/58cf6548-f2f3-4cd1-a704-2e0b9415414b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2299,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "4b10b276abdd83544934ffc7af5466072d11fd56fa43bd553767c312b4cebab1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b7da5e.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8e608c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -958,23 +977,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--8ea2c5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b7da5e",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0ce311",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43012",
-   "titol": "Bases reguladores de la Convocatòria emplaçaments casetes pirotècnia",
-   "url": "https://altafulla.eadministracio.cat/preview-document/457d399b-1498-40de-88ab-3ffe0e5e32ea",
+   "titol": "2c Certificat acord Ple 27-07-2026 Incoacio procediment fill predilecte JM BELLIDO",
+   "url": "https://altafulla.eadministracio.cat/preview-document/d253673f-30a5-44a8-ac9c-21adc6f27020",
    "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/58cf6548-f2f3-4cd1-a704-2e0b9415414b/",
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/38775323-5faa-42fc-b811-463f6d8f4058/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2299,
-   "pagines": 8,
+   "paraules": 931,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "4b10b276abdd83544934ffc7af5466072d11fd56fa43bd553767c312b4cebab1",
+   "sha256": "7b62c33f07cde4f24ceae77929e7ef835ecf18fcfe3664d86f14de27b72d6425",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b7da5e.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0ce311.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fe0667",
@@ -1016,23 +1035,38 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aa02aa.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0ce311",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5cbd1",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "2c Certificat acord Ple 27-07-2026 Incoacio procediment fill predilecte JM BELLIDO",
-   "url": "https://altafulla.eadministracio.cat/preview-document/d253673f-30a5-44a8-ac9c-21adc6f27020",
+   "titol": "2.INFORME JURIDIC",
+   "url": "https://altafulla.eadministracio.cat/preview-document/3afd8836-86c1-4a24-847d-731f8bf5753c",
    "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/38775323-5faa-42fc-b811-463f6d8f4058/",
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/3dab2cf7-78ab-49fd-b756-7a600bc81e3e/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 931,
-   "pagines": 3,
+   "paraules": 1100,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "7b62c33f07cde4f24ceae77929e7ef835ecf18fcfe3664d86f14de27b72d6425",
+   "sha256": "b5686b3b83f58367e3feb4d1582e6ccd42d26f801e5bc9510744233a87e1e21d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0ce311.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5cbd1.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "2.INFORME JURIDIC"
+   }
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6410e6",
@@ -1090,23 +1124,23 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5cbd1",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccda43",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "2.INFORME JURIDIC",
-   "url": "https://altafulla.eadministracio.cat/preview-document/3afd8836-86c1-4a24-847d-731f8bf5753c",
+   "titol": "1.PROPOSTA INICI EXPEDIENT",
+   "url": "https://altafulla.eadministracio.cat/preview-document/56dc1f0c-6825-4e28-89c2-4a1f4e573c11",
    "data": null,
    "dins_de": "https://altafulla.eadministracio.cat/transparency/3dab2cf7-78ab-49fd-b756-7a600bc81e3e/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1100,
-   "pagines": 2,
+   "paraules": 872,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "b5686b3b83f58367e3feb4d1582e6ccd42d26f801e5bc9510744233a87e1e21d",
+   "sha256": "3f34a1aebe507eacbe2baadc586ac2767046522bdaad8ff38e5a64a05bf7b741",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5cbd1.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccda43.md",
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -1120,7 +1154,7 @@
       "4"
      ]
     },
-    "detall": "2.INFORME JURIDIC"
+    "detall": "1.PROPOSTA INICI EXPEDIENT"
    }
   },
   {
@@ -1193,37 +1227,37 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccda43",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0518f0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "1.PROPOSTA INICI EXPEDIENT",
-   "url": "https://altafulla.eadministracio.cat/preview-document/56dc1f0c-6825-4e28-89c2-4a1f4e573c11",
+   "titol": "3.INFORME TRESORERIA-INTERVENCIÓ",
+   "url": "https://altafulla.eadministracio.cat/preview-document/5a8491d3-057b-4dea-8797-1053282e8ceb",
    "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/3dab2cf7-78ab-49fd-b756-7a600bc81e3e/",
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/098c1335-d80f-48ac-98dd-2196289960a0/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 872,
-   "pagines": 3,
+   "paraules": 328,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "3f34a1aebe507eacbe2baadc586ac2767046522bdaad8ff38e5a64a05bf7b741",
+   "sha256": "7c7cbe92510ef48b40c974ef9668e43e423a95fce43331ddaa22fef1ffe9a7d9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccda43.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0518f0.md",
    "classificacio": {
     "codis": [
-     "IIVTNU"
+     "TX-CEMENTIRI"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "IIVTNU": [
-      "4"
+     "TX-CEMENTIRI": [
+      "11"
      ]
     },
-    "detall": "1.PROPOSTA INICI EXPEDIENT"
+    "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
    }
   },
   {
@@ -1298,23 +1332,23 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0518f0",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54ca25",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "3.INFORME TRESORERIA-INTERVENCIÓ",
-   "url": "https://altafulla.eadministracio.cat/preview-document/5a8491d3-057b-4dea-8797-1053282e8ceb",
+   "titol": "1.PROPOSTA INICI EXPEDIENT",
+   "url": "https://altafulla.eadministracio.cat/preview-document/d0935b03-d679-4b5d-890d-eae220af4ff0",
    "data": null,
    "dins_de": "https://altafulla.eadministracio.cat/transparency/098c1335-d80f-48ac-98dd-2196289960a0/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 328,
-   "pagines": 1,
+   "paraules": 967,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "7c7cbe92510ef48b40c974ef9668e43e423a95fce43331ddaa22fef1ffe9a7d9",
+   "sha256": "3af1e59b51e76289caa22dd63c13c5587505977ea2ae1d570435807be42da728",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0518f0.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54ca25.md",
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -1328,7 +1362,7 @@
       "11"
      ]
     },
-    "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
+    "detall": "1.PROPOSTA INICI EXPEDIENT"
    }
   },
   {
@@ -1400,37 +1434,177 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54ca25",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d87c19",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "5.ANUNCI INFORMACIÓ PÚBLICA MODIFICACIÓ ORDENANÇA ZONA ZER",
+   "url": "https://altafulla.eadministracio.cat/preview-document/811edb72-4f5f-447f-8768-1dc527799fc5",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/dfb70575-f0ff-4677-8d77-20921d582b87/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 334,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ffe26b4c6ac8d294253ad347466c63f42aec02ad4242b3bc2ab32bb647d6392f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d87c19.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "34"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "5.ANUNCI INFORMACIÓ PÚBLICA MODIFICACIÓ ORDENANÇA ZONA ZER"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1dfff",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
    "titol": "1.PROPOSTA INICI EXPEDIENT",
-   "url": "https://altafulla.eadministracio.cat/preview-document/d0935b03-d679-4b5d-890d-eae220af4ff0",
+   "url": "https://altafulla.eadministracio.cat/preview-document/eca8bc2c-aebf-4ef9-b471-e68d7df30665",
    "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/098c1335-d80f-48ac-98dd-2196289960a0/",
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/dfb70575-f0ff-4677-8d77-20921d582b87/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 967,
-   "pagines": 3,
+   "paraules": 1380,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "3af1e59b51e76289caa22dd63c13c5587505977ea2ae1d570435807be42da728",
+   "sha256": "6396c00e293453e3c2610bff62b2af25d707903d2f6f9ba79b01c91b3fb1ec42",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54ca25.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1dfff.md",
    "classificacio": {
     "codis": [
-     "TX-CEMENTIRI"
+     "TX-ESTACIONAMENT"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "TX-CEMENTIRI": [
-      "11"
+     "TX-ESTACIONAMENT": [
+      "34"
      ]
     },
     "detall": "1.PROPOSTA INICI EXPEDIENT"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--422376",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "3.INFORME TRESORERIA-INTERVENCIÓ",
+   "url": "https://altafulla.eadministracio.cat/preview-document/53d38231-ec9e-4c7b-8a60-860afdc4e88c",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/dfb70575-f0ff-4677-8d77-20921d582b87/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 389,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "52477482316835c53af868ceef913e429ea833990e529013c2c62683718d0fbc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--422376.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "34"
+     ]
+    },
+    "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6f884",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "2.INFORME JURIDIC",
+   "url": "https://altafulla.eadministracio.cat/preview-document/9ce2f25f-cec7-4bb4-969c-141c37f91b44",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/e574640e-3a10-43a5-a14b-11f2888ad7fb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 901,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c0fdab4300e39b9918af4b81ca7aaee92f01aa3881290ac6cfcb9b7324939b81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6f884.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "26"
+     ]
+    },
+    "detall": "2.INFORME JURIDIC"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ded75",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "ANUNCI INFORMACIÓ PÚBLICA MODIFICACIÓ ORDENANÇA ESCOLA DE MÚSICA",
+   "url": "https://altafulla.eadministracio.cat/preview-document/4334935c-d9c4-4018-93e3-ceb20e297e88",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/e574640e-3a10-43a5-a14b-11f2888ad7fb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 320,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1cb83b6795d6442a21041daae7e525cbc440d353ca39021f44f7c0abcd101d7f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ded75.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "26"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "ANUNCI INFORMACIÓ PÚBLICA MODIFICACIÓ ORDENANÇA ESCOLA DE MÚSICA"
    }
   },
   {
@@ -1473,163 +1647,23 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1dfff",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79ed32",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "1.PROPOSTA INICI EXPEDIENT",
-   "url": "https://altafulla.eadministracio.cat/preview-document/eca8bc2c-aebf-4ef9-b471-e68d7df30665",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/dfb70575-f0ff-4677-8d77-20921d582b87/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1380,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "6396c00e293453e3c2610bff62b2af25d707903d2f6f9ba79b01c91b3fb1ec42",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b1dfff.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESTACIONAMENT": [
-      "34"
-     ]
-    },
-    "detall": "1.PROPOSTA INICI EXPEDIENT"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d87c19",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "5.ANUNCI INFORMACIÓ PÚBLICA MODIFICACIÓ ORDENANÇA ZONA ZER",
-   "url": "https://altafulla.eadministracio.cat/preview-document/811edb72-4f5f-447f-8768-1dc527799fc5",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/dfb70575-f0ff-4677-8d77-20921d582b87/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 334,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ffe26b4c6ac8d294253ad347466c63f42aec02ad4242b3bc2ab32bb647d6392f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d87c19.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-ESTACIONAMENT": [
-      "34"
-     ]
-    },
-    "fase": "modificacio",
-    "modificacio": true,
-    "detall": "5.ANUNCI INFORMACIÓ PÚBLICA MODIFICACIÓ ORDENANÇA ZONA ZER"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--422376",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "3.INFORME TRESORERIA-INTERVENCIÓ",
-   "url": "https://altafulla.eadministracio.cat/preview-document/53d38231-ec9e-4c7b-8a60-860afdc4e88c",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/dfb70575-f0ff-4677-8d77-20921d582b87/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 389,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "52477482316835c53af868ceef913e429ea833990e529013c2c62683718d0fbc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--422376.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESTACIONAMENT": [
-      "34"
-     ]
-    },
-    "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ded75",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "ANUNCI INFORMACIÓ PÚBLICA MODIFICACIÓ ORDENANÇA ESCOLA DE MÚSICA",
-   "url": "https://altafulla.eadministracio.cat/preview-document/4334935c-d9c4-4018-93e3-ceb20e297e88",
+   "titol": "CERTIFICAT ACORD PLE 2026-0049 [Certificat d&#039;acord]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/8abc5e51-1089-41a6-be6d-a4b0251bc4e6",
    "data": null,
    "dins_de": "https://altafulla.eadministracio.cat/transparency/e574640e-3a10-43a5-a14b-11f2888ad7fb/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 320,
-   "pagines": 1,
+   "paraules": 5787,
+   "pagines": 21,
    "extraccio": "text-natiu",
-   "sha256": "1cb83b6795d6442a21041daae7e525cbc440d353ca39021f44f7c0abcd101d7f",
+   "sha256": "2b38333c77d67000837725fb8e73d2fcb711ec7906873c52b1b6eb075dd685fc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ded75.md",
-   "classificacio": {
-    "codis": [
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-ENSENYAMENT": [
-      "26"
-     ]
-    },
-    "fase": "modificacio",
-    "modificacio": true,
-    "detall": "ANUNCI INFORMACIÓ PÚBLICA MODIFICACIÓ ORDENANÇA ESCOLA DE MÚSICA"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6f884",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "2.INFORME JURIDIC",
-   "url": "https://altafulla.eadministracio.cat/preview-document/9ce2f25f-cec7-4bb4-969c-141c37f91b44",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/e574640e-3a10-43a5-a14b-11f2888ad7fb/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 901,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "c0fdab4300e39b9918af4b81ca7aaee92f01aa3881290ac6cfcb9b7324939b81",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6f884.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79ed32.md",
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -1643,7 +1677,8 @@
       "26"
      ]
     },
-    "detall": "2.INFORME JURIDIC"
+    "exercici": 2026,
+    "detall": "CERTIFICAT ACORD PLE 2026-0049 [Certificat d'acord]"
    }
   },
   {
@@ -1681,75 +1716,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--487e8b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "3.INFORME TRESORERIA-INTERVENCIÓ",
-   "url": "https://altafulla.eadministracio.cat/preview-document/1a2bc889-52d9-4e4f-971a-c1af93083d95",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/e574640e-3a10-43a5-a14b-11f2888ad7fb/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 352,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "75ec6ea95b04b34face6b5143f3fda571f32bfc63a00277715be5e2e58c31a38",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--487e8b.md",
-   "classificacio": {
-    "codis": [
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-ENSENYAMENT": [
-      "26"
-     ]
-    },
-    "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79ed32",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "CERTIFICAT ACORD PLE 2026-0049 [Certificat d&#039;acord]",
-   "url": "https://altafulla.eadministracio.cat/preview-document/8abc5e51-1089-41a6-be6d-a4b0251bc4e6",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/e574640e-3a10-43a5-a14b-11f2888ad7fb/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5787,
-   "pagines": 21,
-   "extraccio": "text-natiu",
-   "sha256": "2b38333c77d67000837725fb8e73d2fcb711ec7906873c52b1b6eb075dd685fc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79ed32.md",
-   "classificacio": {
-    "codis": [
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-ENSENYAMENT": [
-      "26"
-     ]
-    },
-    "exercici": 2026,
-    "detall": "CERTIFICAT ACORD PLE 2026-0049 [Certificat d'acord]"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--212004",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1784,38 +1750,37 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8563d9",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--487e8b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "CERTIFICAT ACORD PLE 2026-0055 [Certificat d&#039;acord]",
-   "url": "https://altafulla.eadministracio.cat/preview-document/b1597c9e-d27c-48bb-96bf-1ebb953272e8",
+   "titol": "3.INFORME TRESORERIA-INTERVENCIÓ",
+   "url": "https://altafulla.eadministracio.cat/preview-document/1a2bc889-52d9-4e4f-971a-c1af93083d95",
    "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/95c7587f-b467-40c1-bff5-db4365ed1d95/",
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/e574640e-3a10-43a5-a14b-11f2888ad7fb/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2467,
-   "pagines": 6,
+   "paraules": 352,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "c5772e621133fe0b9766d6fab63a6bd193c8ce3c4f9d2a5008f4d26c5b655667",
+   "sha256": "75ec6ea95b04b34face6b5143f3fda571f32bfc63a00277715be5e2e58c31a38",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8563d9.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--487e8b.md",
    "classificacio": {
     "codis": [
-     "IIVTNU"
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "IIVTNU": [
-      "4"
+     "TX-ENSENYAMENT": [
+      "26"
      ]
     },
-    "exercici": 2026,
-    "detall": "CERTIFICAT ACORD PLE 2026-0055 [Certificat d'acord]"
+    "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
    }
   },
   {
@@ -1887,23 +1852,23 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60770b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8563d9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "3.INFORME TRESORERIA-INTERVENCIÓ",
-   "url": "https://altafulla.eadministracio.cat/preview-document/bd5e3f8c-9e05-4fc9-88ce-704f6693ff07",
+   "titol": "CERTIFICAT ACORD PLE 2026-0055 [Certificat d&#039;acord]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/b1597c9e-d27c-48bb-96bf-1ebb953272e8",
    "data": null,
    "dins_de": "https://altafulla.eadministracio.cat/transparency/95c7587f-b467-40c1-bff5-db4365ed1d95/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 342,
-   "pagines": 1,
+   "paraules": 2467,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "237890b9b9f8b4d530e4c6c9cff7fbde2d934ca51b2e344624661af8de099d52",
+   "sha256": "c5772e621133fe0b9766d6fab63a6bd193c8ce3c4f9d2a5008f4d26c5b655667",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60770b.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8563d9.md",
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -1917,41 +1882,8 @@
       "4"
      ]
     },
-    "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23a185",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "ANUNCI BOPT INFORMACIÓ PÚBLICA OF PLUSVALUA",
-   "url": "https://altafulla.eadministracio.cat/preview-document/367c1dff-8507-4b3c-867d-1671e4894419",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/95c7587f-b467-40c1-bff5-db4365ed1d95/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 356,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9e3e65d383a0318bf31b8f6cae35982a3b888b5c2329d3f8124cbe830fd3e929",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23a185.md",
-   "classificacio": {
-    "codis": [
-     "IIVTNU"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "IIVTNU": [
-      "4"
-     ]
-    },
-    "detall": "ANUNCI BOPT INFORMACIÓ PÚBLICA OF PLUSVALUA"
+    "exercici": 2026,
+    "detall": "CERTIFICAT ACORD PLE 2026-0055 [Certificat d'acord]"
    }
   },
   {
@@ -1991,6 +1923,74 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23a185",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "ANUNCI BOPT INFORMACIÓ PÚBLICA OF PLUSVALUA",
+   "url": "https://altafulla.eadministracio.cat/preview-document/367c1dff-8507-4b3c-867d-1671e4894419",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/95c7587f-b467-40c1-bff5-db4365ed1d95/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 356,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9e3e65d383a0318bf31b8f6cae35982a3b888b5c2329d3f8124cbe830fd3e929",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--23a185.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "ANUNCI BOPT INFORMACIÓ PÚBLICA OF PLUSVALUA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60770b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "3.INFORME TRESORERIA-INTERVENCIÓ",
+   "url": "https://altafulla.eadministracio.cat/preview-document/bd5e3f8c-9e05-4fc9-88ce-704f6693ff07",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/95c7587f-b467-40c1-bff5-db4365ed1d95/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 342,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "237890b9b9f8b4d530e4c6c9cff7fbde2d934ca51b2e344624661af8de099d52",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--60770b.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1eaf67",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2022,40 +2022,6 @@
      ]
     },
     "detall": "3.INFORME TRESORERIA-INTERVENCIÓ"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20b26c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://altafulla.eadministracio.cat/preview-document/2aae366a-1729-44b0-a4a3-be3dc5450c21",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/84dc0b2c-2eda-4527-aae8-b60522ed73dd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4383,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "f0a3957a455d13c1c10d1c7b3c09ced70e5d139f5beae353ea51a93450929c51",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20b26c.md",
-   "classificacio": {
-    "codis": [
-     "IEET"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "IEET": [
-      "36"
-     ]
-    },
-    "detall": "Certificat d'acord"
    }
   },
   {
@@ -2093,6 +2059,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20b26c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://altafulla.eadministracio.cat/preview-document/2aae366a-1729-44b0-a4a3-be3dc5450c21",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/84dc0b2c-2eda-4527-aae8-b60522ed73dd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4383,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "f0a3957a455d13c1c10d1c7b3c09ced70e5d139f5beae353ea51a93450929c51",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20b26c.md",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IEET": [
+      "36"
+     ]
+    },
+    "detall": "Certificat d'acord"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cc487",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2125,6 +2125,100 @@
     },
     "detall": "2.INFORME JURIDIC"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--108a0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "ANUNCI BOPT INFORMACIÓ PÚBLICA OF RECÀRREC TAXA TURÍSTICA",
+   "url": "https://altafulla.eadministracio.cat/preview-document/3e69914a-bee0-401f-b577-a81c8da01020",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/84dc0b2c-2eda-4527-aae8-b60522ed73dd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 357,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1872717ed32c2e72523d85a915f3b318d3109c1cf2c12caef81f684cad548f4d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--108a0b.md",
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IEET": [
+      "36"
+     ]
+    },
+    "detall": "ANUNCI BOPT INFORMACIÓ PÚBLICA OF RECÀRREC TAXA TURÍSTICA"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f854d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43012",
+   "titol": "3050 - PROJECTE PER LA CONSTRUCCIÓ DE BASSA DE LAMINACIÓ A LA VINYA GRAN_V3-R_SIGNAT",
+   "url": "https://altafulla.eadministracio.cat/preview-document/e1f28885-3102-4106-a087-c54941e904ba",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/883f1dbd-62b2-423a-ae91-c481495696e6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 123603,
+   "pagines": 470,
+   "extraccio": "text-natiu",
+   "sha256": "70b2678dd155d378219d4322fed0b1c26b327e3c37a32bdea13f590971639c11",
+   "format": "pdf",
+   "avisos": "Document gran (470 pàgines, plànols o imatges): 48 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f854d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b4539",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43012",
+   "titol": "PROJECTE Reforma Plaça Portalada - Altafulla - vMAR-2026 signat.pdf",
+   "url": "https://altafulla.eadministracio.cat/preview-document/72064e8b-fce0-44e0-9cfd-4fa60c25d486",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/55953e33-879f-4b1c-a75c-e4512389e715/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 278568,
+   "pagines": 468,
+   "extraccio": "text-natiu",
+   "sha256": "639895887f7231498ed143cc57b4c4c49b6a820f820fca107359ae6218ae63eb",
+   "format": "pdf",
+   "avisos": "Document gran (468 pàgines, plànols o imatges): 16 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b4539.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4cd22b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43012",
+   "titol": "MA21-29_PROJECTE EXECUTIU MODIFICAT_SIGNAT",
+   "url": "https://altafulla.eadministracio.cat/preview-document/6d0326cf-a59f-4810-b1d4-b434bb919686",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/f86997f1-330f-4983-ba51-5f8a41a55c01/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 68703,
+   "pagines": 213,
+   "extraccio": "text-natiu",
+   "sha256": "94a366e2a22bf14fc15e1558bdd0daa0225b1fc19198344d7a8e93f80c4dd54b",
+   "format": "pdf",
+   "avisos": "Document gran (213 pàgines, plànols o imatges): 33 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4cd22b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9fa698",
@@ -2162,80 +2256,6 @@
    }
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f854d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43012",
-   "titol": "3050 - PROJECTE PER LA CONSTRUCCIÓ DE BASSA DE LAMINACIÓ A LA VINYA GRAN_V3-R_SIGNAT",
-   "url": "https://altafulla.eadministracio.cat/preview-document/e1f28885-3102-4106-a087-c54941e904ba",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/883f1dbd-62b2-423a-ae91-c481495696e6/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 123603,
-   "pagines": 470,
-   "extraccio": "text-natiu",
-   "sha256": "70b2678dd155d378219d4322fed0b1c26b327e3c37a32bdea13f590971639c11",
-   "format": "pdf",
-   "avisos": "Document gran (470 pàgines, plànols o imatges): 48 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f854d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--108a0b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "ANUNCI BOPT INFORMACIÓ PÚBLICA OF RECÀRREC TAXA TURÍSTICA",
-   "url": "https://altafulla.eadministracio.cat/preview-document/3e69914a-bee0-401f-b577-a81c8da01020",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/84dc0b2c-2eda-4527-aae8-b60522ed73dd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 357,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "1872717ed32c2e72523d85a915f3b318d3109c1cf2c12caef81f684cad548f4d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--108a0b.md",
-   "classificacio": {
-    "codis": [
-     "IEET"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IEET": [
-      "36"
-     ]
-    },
-    "detall": "ANUNCI BOPT INFORMACIÓ PÚBLICA OF RECÀRREC TAXA TURÍSTICA"
-   }
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b4539",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43012",
-   "titol": "PROJECTE Reforma Plaça Portalada - Altafulla - vMAR-2026 signat.pdf",
-   "url": "https://altafulla.eadministracio.cat/preview-document/72064e8b-fce0-44e0-9cfd-4fa60c25d486",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/55953e33-879f-4b1c-a75c-e4512389e715/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 278568,
-   "pagines": 468,
-   "extraccio": "text-natiu",
-   "sha256": "639895887f7231498ed143cc57b4c4c49b6a820f820fca107359ae6218ae63eb",
-   "format": "pdf",
-   "avisos": "Document gran (468 pàgines, plànols o imatges): 16 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b4539.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b13be",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -2254,26 +2274,6 @@
    "avisos": "Document gran (751 pàgines, plànols o imatges): 14 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2b13be.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4cd22b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43012",
-   "titol": "MA21-29_PROJECTE EXECUTIU MODIFICAT_SIGNAT",
-   "url": "https://altafulla.eadministracio.cat/preview-document/6d0326cf-a59f-4810-b1d4-b434bb919686",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/f86997f1-330f-4983-ba51-5f8a41a55c01/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 68703,
-   "pagines": 213,
-   "extraccio": "text-natiu",
-   "sha256": "94a366e2a22bf14fc15e1558bdd0daa0225b1fc19198344d7a8e93f80c4dd54b",
-   "format": "pdf",
-   "avisos": "Document gran (213 pàgines, plànols o imatges): 33 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4cd22b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2143d7",
@@ -2618,6 +2618,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5b259.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06688d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "016 Ordenança espais lliures i piscines v14",
+   "url": "https://altafulla.eadministracio.cat/preview-document/dd3a4e51-4424-4973-8108-8d6741644f73",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/8673dbf8-1f11-436b-8637-9d546c506072/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7372,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "7eae084519988715432f6b04c7646eb84f49f66d39445c0d5c04ae0ec00800a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06688d.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2f8f9b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2656,23 +2675,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bde81e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06688d",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dfe97f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43012",
-   "titol": "016 Ordenança espais lliures i piscines v14",
-   "url": "https://altafulla.eadministracio.cat/preview-document/dd3a4e51-4424-4973-8108-8d6741644f73",
+   "titol": "CERTIFICAT ACORD PLE 2026-0046 [Certificat d&#039;acord]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/47be56bf-8b24-453e-bb26-41676f169569",
    "data": null,
    "dins_de": "https://altafulla.eadministracio.cat/transparency/8673dbf8-1f11-436b-8637-9d546c506072/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 7372,
-   "pagines": 19,
+   "paraules": 1083,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "7eae084519988715432f6b04c7646eb84f49f66d39445c0d5c04ae0ec00800a7",
+   "sha256": "0854acb9813eb1905a83680ad3b412cea6a7e8edcd62a998e2f40878fa56d8f3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06688d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dfe97f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8de148",
@@ -2713,23 +2732,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c314fc.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dfe97f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74f4b7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43012",
-   "titol": "CERTIFICAT ACORD PLE 2026-0046 [Certificat d&#039;acord]",
-   "url": "https://altafulla.eadministracio.cat/preview-document/47be56bf-8b24-453e-bb26-41676f169569",
+   "titol": "Dictamen",
+   "url": "https://altafulla.eadministracio.cat/preview-document/acd7d807-90ac-4555-9043-09b2af037065",
    "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/8673dbf8-1f11-436b-8637-9d546c506072/",
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/ef1e61f9-cfa4-4ee6-86ec-19c0c6b8f6b1/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1083,
-   "pagines": 3,
+   "paraules": 2111,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "0854acb9813eb1905a83680ad3b412cea6a7e8edcd62a998e2f40878fa56d8f3",
+   "sha256": "5550728b5144c288ad7223f4ef0435a0d0df2256987defdab9d3d06cf152ac3d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dfe97f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74f4b7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--049571",
@@ -2751,44 +2770,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--049571.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--93cc89",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43012",
-   "titol": "ANUNCI INFORMACIÓ PÚBLICA APROVACIÓ INICIAL MODIFICACIÓ QUADRE DE TARIFES ORDENANÇA CIRCULACIÓ",
-   "url": "https://altafulla.eadministracio.cat/preview-document/a38ae5a7-3087-4d5a-af10-d77fc8a4a38e",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/ef1e61f9-cfa4-4ee6-86ec-19c0c6b8f6b1/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 312,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7a0cf8a9589f23c5fbaf776840a1fc2da17609489ed641c0f9163f1dcd5ca6b9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--93cc89.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74f4b7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43012",
-   "titol": "Dictamen",
-   "url": "https://altafulla.eadministracio.cat/preview-document/acd7d807-90ac-4555-9043-09b2af037065",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/ef1e61f9-cfa4-4ee6-86ec-19c0c6b8f6b1/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2111,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "5550728b5144c288ad7223f4ef0435a0d0df2256987defdab9d3d06cf152ac3d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74f4b7.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a7bd2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2806,6 +2787,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a7bd2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--93cc89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "ANUNCI INFORMACIÓ PÚBLICA APROVACIÓ INICIAL MODIFICACIÓ QUADRE DE TARIFES ORDENANÇA CIRCULACIÓ",
+   "url": "https://altafulla.eadministracio.cat/preview-document/a38ae5a7-3087-4d5a-af10-d77fc8a4a38e",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/ef1e61f9-cfa4-4ee6-86ec-19c0c6b8f6b1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 312,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7a0cf8a9589f23c5fbaf776840a1fc2da17609489ed641c0f9163f1dcd5ca6b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--93cc89.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fa8fb9",
@@ -2828,25 +2828,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fa8fb9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74f3cf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43012",
-   "titol": "1.DECRET INCOACIÓ EXPEDIENT",
-   "url": "https://altafulla.eadministracio.cat/preview-document/73d282c0-ef3c-4d70-9665-a57b253d0f5c",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/ef1e61f9-cfa4-4ee6-86ec-19c0c6b8f6b1/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 782,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "99854f537bfa7b9fe70559d076e8da4aab9f006a2621b1bb318587777804eb9d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74f3cf.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c118a3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2864,25 +2845,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c118a3.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--48fd75",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43012",
-   "titol": "Aj_Altafulla_MPOUM_SNU_A_inicial",
-   "url": "https://altafulla.eadministracio.cat/preview-document/01f368f4-3108-4f88-a53e-92573e14de58",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/ee5d76ae-dcc0-42da-99fa-5e3327134899/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 163,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ec1b2425bc2498112f093feab65a27d0518879c0e8feadbc6c3609bd43d4f2ce",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--48fd75.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--aec563",
@@ -2904,6 +2866,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--aec563.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74f3cf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "1.DECRET INCOACIÓ EXPEDIENT",
+   "url": "https://altafulla.eadministracio.cat/preview-document/73d282c0-ef3c-4d70-9665-a57b253d0f5c",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/ef1e61f9-cfa4-4ee6-86ec-19c0c6b8f6b1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 782,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "99854f537bfa7b9fe70559d076e8da4aab9f006a2621b1bb318587777804eb9d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74f3cf.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--add9f4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2923,23 +2904,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--add9f4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cc2d07",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--48fd75",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "43012",
-   "titol": "Anunci_DOGC_22042026_MPOUM_SNU_A_inicial_",
-   "url": "https://altafulla.eadministracio.cat/preview-document/d34725f4-2626-46cf-a707-9779339d6289",
+   "titol": "Aj_Altafulla_MPOUM_SNU_A_inicial",
+   "url": "https://altafulla.eadministracio.cat/preview-document/01f368f4-3108-4f88-a53e-92573e14de58",
    "data": null,
    "dins_de": "https://altafulla.eadministracio.cat/transparency/ee5d76ae-dcc0-42da-99fa-5e3327134899/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 254,
-   "pagines": 2,
+   "paraules": 163,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "0e7203412421785fc75e8fbd00790ef2ad546f6cafcb2bd099474238c4a4904c",
+   "sha256": "ec1b2425bc2498112f093feab65a27d0518879c0e8feadbc6c3609bd43d4f2ce",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cc2d07.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--48fd75.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--be66c4",
@@ -2982,20 +2963,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0f4181.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--59bd52",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cc2d07",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "43012",
-   "titol": "ANNEX INFRACCIONS REIAL DECRET 518 2026 modificació RGC LLEUS",
-   "url": "https://altafulla.eadministracio.cat/preview-document/1576dea2-00f4-46ae-8851-71fe7281e025",
+   "titol": "Anunci_DOGC_22042026_MPOUM_SNU_A_inicial_",
+   "url": "https://altafulla.eadministracio.cat/preview-document/d34725f4-2626-46cf-a707-9779339d6289",
    "data": null,
-   "pdf": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/ef1e61f9-cfa4-4ee6-86ec-19c0c6b8f6b1/",
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/ee5d76ae-dcc0-42da-99fa-5e3327134899/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+   "paraules": 254,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0e7203412421785fc75e8fbd00790ef2ad546f6cafcb2bd099474238c4a4904c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cc2d07.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d24f7f",
@@ -3038,6 +3022,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e83f14.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1d781a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43012",
+   "titol": "03DG_02_14_plano_ES",
+   "url": "https://altafulla.eadministracio.cat/preview-document/63c2d041-4211-475f-9d4e-d7a31a82a524",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/ee5d76ae-dcc0-42da-99fa-5e3327134899/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 512,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "9dbbd653f83253f152943c0bfc59cc74669a92748d5d2e3fc3e63035c0ca3e24",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1d781a.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--27beb1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -3055,25 +3059,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--27beb1.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--db5f9f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43012",
-   "titol": "Aj_Altafulla_Anunci_taxacio_Bassa_i",
-   "url": "https://altafulla.eadministracio.cat/preview-document/9fc75332-5307-472e-aad3-933c0b34463f",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/54bc6993-4e22-4f3e-bb8e-6e9f71d4cbb2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 198,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "74c64056e25aad99b10582b4adc009d380acb31eadcdf73b7e9289ba4b0a21b6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--db5f9f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7e4c09",
@@ -3095,6 +3080,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7e4c09.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--db5f9f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43012",
+   "titol": "Aj_Altafulla_Anunci_taxacio_Bassa_i",
+   "url": "https://altafulla.eadministracio.cat/preview-document/9fc75332-5307-472e-aad3-933c0b34463f",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/54bc6993-4e22-4f3e-bb8e-6e9f71d4cbb2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 198,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "74c64056e25aad99b10582b4adc009d380acb31eadcdf73b7e9289ba4b0a21b6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--db5f9f.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb9aaf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -3112,26 +3116,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb9aaf.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1d781a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43012",
-   "titol": "03DG_02_14_plano_ES",
-   "url": "https://altafulla.eadministracio.cat/preview-document/63c2d041-4211-475f-9d4e-d7a31a82a524",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/ee5d76ae-dcc0-42da-99fa-5e3327134899/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 512,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "9dbbd653f83253f152943c0bfc59cc74669a92748d5d2e3fc3e63035c0ca3e24",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1d781a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0c1797",
@@ -3153,6 +3137,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0c1797.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--45fbe0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43012",
+   "titol": "PAE_Bassa_Laminacio_Vinya_Gran_v_info_i",
+   "url": "https://altafulla.eadministracio.cat/preview-document/52d35a16-6bbd-4c91-a965-49c59a9d81d0",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/bd9b1f5a-79db-444d-bcbc-3e0d5d1253f3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11269,
+   "pagines": 38,
+   "extraccio": "mixt",
+   "sha256": "a52f1bcc83997313ee765971120d495e40d56a938ce6bb8d84ed82328b3dc724",
+   "format": "pdf",
+   "avisos": "15 de 38 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--45fbe0.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--603a25",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -3170,25 +3174,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--603a25.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4c549b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43012",
-   "titol": "Certificat_acord_JGL_18062026_Susp_llic_PAU_1",
-   "url": "https://altafulla.eadministracio.cat/preview-document/ae15f374-4193-4007-aa25-255034bae28a",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/baa876ce-b910-4fea-98c6-968878743609/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1029,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "18d897d6c1d891ffa31c76efd5fdfa66d71c5ef23aac2ed7d009a996a2c3103a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4c549b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c0e14e",
@@ -3286,24 +3271,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7aa7e7.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--511f11",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4c549b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "43012",
-   "titol": "Projecte_Reparcel_lacio_SUR3_A_inicial_Memoria_V_info_SG",
-   "url": "https://altafulla.eadministracio.cat/preview-document/9defae4e-1866-4739-83b8-1bddaa9caadf",
+   "titol": "Certificat_acord_JGL_18062026_Susp_llic_PAU_1",
+   "url": "https://altafulla.eadministracio.cat/preview-document/ae15f374-4193-4007-aa25-255034bae28a",
    "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/5400e35b-5e86-49ad-8051-ebe94e8d2d09/",
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/baa876ce-b910-4fea-98c6-968878743609/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 8025,
-   "pagines": 47,
-   "extraccio": "mixt",
-   "sha256": "d487817ed10410b9bbdccd32f5397e26723b967eb1a822d270006cf7e19cd449",
+   "paraules": 1029,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "18d897d6c1d891ffa31c76efd5fdfa66d71c5ef23aac2ed7d009a996a2c3103a",
    "format": "pdf",
-   "avisos": "1 de 47 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--511f11.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4c549b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--946395",
@@ -3326,6 +3310,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--946395.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--511f11",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43012",
+   "titol": "Projecte_Reparcel_lacio_SUR3_A_inicial_Memoria_V_info_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/9defae4e-1866-4739-83b8-1bddaa9caadf",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/5400e35b-5e86-49ad-8051-ebe94e8d2d09/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8025,
+   "pagines": 47,
+   "extraccio": "mixt",
+   "sha256": "d487817ed10410b9bbdccd32f5397e26723b967eb1a822d270006cf7e19cd449",
+   "format": "pdf",
+   "avisos": "1 de 47 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--511f11.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--112e76",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -3343,25 +3347,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--112e76.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8e7a5c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43012",
-   "titol": "Anunci_BOPT_PR_S3_A_I_15102026",
-   "url": "https://altafulla.eadministracio.cat/preview-document/6722bc16-67c6-4bb8-b602-4f372e8e0bb0",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/5400e35b-5e86-49ad-8051-ebe94e8d2d09/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 158,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "b5cfb192dbecd913dd819100bcffbe0eb9c944d8651ecd04aba58605ce86e8bc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8e7a5c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--58d3c2",
@@ -3442,6 +3427,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6b20f7.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8e7a5c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43012",
+   "titol": "Anunci_BOPT_PR_S3_A_I_15102026",
+   "url": "https://altafulla.eadministracio.cat/preview-document/6722bc16-67c6-4bb8-b602-4f372e8e0bb0",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/5400e35b-5e86-49ad-8051-ebe94e8d2d09/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 158,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b5cfb192dbecd913dd819100bcffbe0eb9c944d8651ecd04aba58605ce86e8bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8e7a5c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9a7acd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -3460,26 +3464,6 @@
    "avisos": "Document gran (37 pàgines, plànols o imatges): 7 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9a7acd.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2cb267",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43012",
-   "titol": "PU_S3_Documento_3_4_A_inicial_V_info_SG",
-   "url": "https://altafulla.eadministracio.cat/preview-document/719e8e3c-37e7-4c0b-b868-c010bd69d184",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/d6a5e89e-5496-49ff-be2e-8d7adaa46639/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 143038,
-   "pagines": 276,
-   "extraccio": "mixt",
-   "sha256": "a8debf1d99485c70418a4633f9dc11b504e1709db8f123aacd05c38dd42ddf24",
-   "format": "pdf",
-   "avisos": "7 de 276 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2cb267.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a2aeb4",
@@ -3502,6 +3486,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a2aeb4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2cb267",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43012",
+   "titol": "PU_S3_Documento_3_4_A_inicial_V_info_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/719e8e3c-37e7-4c0b-b868-c010bd69d184",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/d6a5e89e-5496-49ff-be2e-8d7adaa46639/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 143038,
+   "pagines": 276,
+   "extraccio": "mixt",
+   "sha256": "a8debf1d99485c70418a4633f9dc11b504e1709db8f123aacd05c38dd42ddf24",
+   "format": "pdf",
+   "avisos": "7 de 276 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2cb267.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8282c9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -3519,25 +3523,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8282c9.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--03ce70",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "43012",
-   "titol": "CERTIFICAT ACORD PLE 2025-0004 [Certificat d&#039;acord]",
-   "url": "https://altafulla.eadministracio.cat/preview-document/9384ef00-19d7-4b22-ab0b-70c40651a3ce",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/f84d6650-edf7-4dcf-bae6-cc89f513512b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2311,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "22fef66d9980e838cf50a80d838ce813ead5191b6aa5cd853ef38263479d628b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--03ce70.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc3688",
@@ -3574,6 +3559,25 @@
    }
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--03ce70",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43012",
+   "titol": "CERTIFICAT ACORD PLE 2025-0004 [Certificat d&#039;acord]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/9384ef00-19d7-4b22-ab0b-70c40651a3ce",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/f84d6650-edf7-4dcf-bae6-cc89f513512b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2311,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "22fef66d9980e838cf50a80d838ce813ead5191b6aa5cd853ef38263479d628b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--03ce70.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4250a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3605,40 +3609,6 @@
      ]
     },
     "detall": "OF 2. Impost sobre vehicles de tracció mecànica (IVTM)"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f9da3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "OF 3. Impost sobre construccions, instal·lacions i obres (ICIO)",
-   "url": "https://altafulla.eadministracio.cat/preview-document/adc2574b-bb05-43e2-9508-fe81ae60d1a4",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4574,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "9253c4954b7001dbfd843a1781330d3f9310bdcee9864fe01c1bc1f5250c1372",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f9da3.md",
-   "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "ICIO": [
-      "3"
-     ]
-    },
-    "detall": "OF 3. Impost sobre construccions, instal·lacions i obres (ICIO)"
    }
   },
   {
@@ -3676,6 +3646,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f9da3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 3. Impost sobre construccions, instal·lacions i obres (ICIO)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/adc2574b-bb05-43e2-9508-fe81ae60d1a4",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4574,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "9253c4954b7001dbfd843a1781330d3f9310bdcee9864fe01c1bc1f5250c1372",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3f9da3.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "detall": "OF 3. Impost sobre construccions, instal·lacions i obres (ICIO)"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbf8ae",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3707,40 +3711,6 @@
      ]
     },
     "detall": "OF 5. Contribucions especials"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dbbcb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "OF 6. Impost sobre activitats econòmiques (IAE)",
-   "url": "https://altafulla.eadministracio.cat/preview-document/abdbe5bd-36c1-438d-8c1d-2e70bbf3dc5e",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4735,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "9b1feae17567959a52502e1aaa6c1c5cc676696c4140b060a12620ca3a549eef",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dbbcb.md",
-   "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IAE": [
-      "6"
-     ]
-    },
-    "detall": "OF 6. Impost sobre activitats econòmiques (IAE)"
    }
   },
   {
@@ -3778,6 +3748,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dbbcb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 6. Impost sobre activitats econòmiques (IAE)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/abdbe5bd-36c1-438d-8c1d-2e70bbf3dc5e",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4735,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "9b1feae17567959a52502e1aaa6c1c5cc676696c4140b060a12620ca3a549eef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dbbcb.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "6"
+     ]
+    },
+    "detall": "OF 6. Impost sobre activitats econòmiques (IAE)"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--92be0f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3809,40 +3813,6 @@
      ]
     },
     "detall": "OF 8. Taxa llicències d’auto-taxis i altres vehicles de lloguer"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bcf13",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "OF 9. Taxa llicències urbanístiques",
-   "url": "https://altafulla.eadministracio.cat/preview-document/166e4f45-90dd-44ef-b74e-9c61c1918378",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5021,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "fef047de0a8acc022a64f63d9c91e134716dbff846570d012c1acbf11abae467",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bcf13.md",
-   "classificacio": {
-    "codis": [
-     "TX-URBANISME"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-URBANISME": [
-      "9"
-     ]
-    },
-    "detall": "OF 9. Taxa llicències urbanístiques"
    }
   },
   {
@@ -3880,6 +3850,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bcf13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 9. Taxa llicències urbanístiques",
+   "url": "https://altafulla.eadministracio.cat/preview-document/166e4f45-90dd-44ef-b74e-9c61c1918378",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5021,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "fef047de0a8acc022a64f63d9c91e134716dbff846570d012c1acbf11abae467",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bcf13.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "detall": "OF 9. Taxa llicències urbanístiques"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--476475",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3911,40 +3915,6 @@
      ]
     },
     "detall": "OF 11. Taxa cementiris municipals"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--119ab5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "OF 13. Taxa recollida d’escombraries",
-   "url": "https://altafulla.eadministracio.cat/preview-document/6cafddc7-5da7-4580-b683-7cea7fe57d18",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4733,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "c2b9f913c86a8f3ee97b582f35ab729959ea292fed71201657ad20be448608ed",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--119ab5.md",
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-RESIDUS": [
-      "13"
-     ]
-    },
-    "detall": "OF 13. Taxa recollida d’escombraries"
    }
   },
   {
@@ -3982,37 +3952,37 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed7bcb",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--119ab5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "OF 16. Taxa per la instal·lació de quioscos a la via pública",
-   "url": "https://altafulla.eadministracio.cat/preview-document/e8d51ce1-caba-4b7f-866d-7f05c3d995d3",
+   "titol": "OF 13. Taxa recollida d’escombraries",
+   "url": "https://altafulla.eadministracio.cat/preview-document/6cafddc7-5da7-4580-b683-7cea7fe57d18",
    "data": null,
    "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1563,
-   "pagines": 4,
+   "paraules": 4733,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "34b79cad70e4d3397a095d06c4572bd62ce7d3332e4e87193136c5b67780724b",
+   "sha256": "c2b9f913c86a8f3ee97b582f35ab729959ea292fed71201657ad20be448608ed",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed7bcb.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--119ab5.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL"
+     "TX-RESIDUS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-OVP-GENERAL": [
-      "16"
+     "TX-RESIDUS": [
+      "13"
      ]
     },
-    "detall": "OF 16. Taxa per la instal·lació de quioscos a la via pública"
+    "detall": "OF 13. Taxa recollida d’escombraries"
    }
   },
   {
@@ -4050,6 +4020,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed7bcb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 16. Taxa per la instal·lació de quioscos a la via pública",
+   "url": "https://altafulla.eadministracio.cat/preview-document/e8d51ce1-caba-4b7f-866d-7f05c3d995d3",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1563,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "34b79cad70e4d3397a095d06c4572bd62ce7d3332e4e87193136c5b67780724b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed7bcb.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "OF 16. Taxa per la instal·lació de quioscos a la via pública"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d40a1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4081,6 +4085,40 @@
      ]
     },
     "detall": "OF 18. Taxa per l'ocupació de terrenys d'ús públic amb parades, barraques, atraccions o altres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c25af6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 20. Taxa per l&#039;entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament exclusiu, càrrega i descàrrega de mercaderies de quaslevol classe",
+   "url": "https://altafulla.eadministracio.cat/preview-document/3182bddb-6ca8-47ce-b0c1-7eebb98bf5b9",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2242,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "1d0375179586b27bbadc7f02b789fd5b9820788e36174701eb238def21df12a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c25af6.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "20"
+     ]
+    },
+    "detall": "OF 20. Taxa per l'entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament exclusiu, càrrega i descàrrega de mercaderies de quaslevol classe"
    }
   },
   {
@@ -4122,37 +4160,37 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c25af6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62e6a2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43012",
-   "titol": "OF 20. Taxa per l&#039;entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament exclusiu, càrrega i descàrrega de mercaderies de quaslevol classe",
-   "url": "https://altafulla.eadministracio.cat/preview-document/3182bddb-6ca8-47ce-b0c1-7eebb98bf5b9",
+   "titol": "OF 22. Taxa per l’ocupació de terrenys d’ús públic local amb mercaderies, material de construcció, runes, tanques puntuals, bastides i altres instal·lacions anàlogues",
+   "url": "https://altafulla.eadministracio.cat/preview-document/6ce9d6e5-d7f2-4a57-a6a5-a4227bb62ec5",
    "data": null,
    "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2242,
-   "pagines": 6,
+   "paraules": 1199,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "1d0375179586b27bbadc7f02b789fd5b9820788e36174701eb238def21df12a4",
+   "sha256": "c11dab3351caacbe81560293c0157d7dda833fd9f34eddf9b528676811a30ec5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c25af6.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62e6a2.md",
    "classificacio": {
     "codis": [
-     "TX-GUALS"
+     "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-GUALS": [
-      "20"
+     "TX-OVP-MATERIALS": [
+      "22"
      ]
     },
-    "detall": "OF 20. Taxa per l'entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament exclusiu, càrrega i descàrrega de mercaderies de quaslevol classe"
+    "detall": "OF 22. Taxa per l’ocupació de terrenys d’ús públic local amb mercaderies, material de construcció, runes, tanques puntuals, bastides i altres instal·lacions anàlogues"
    }
   },
   {
@@ -4188,74 +4226,6 @@
      ]
     },
     "detall": "OF 21. Taxa per la prestació de serveis o realització d’activitats en dependències o en centres esportius i recreatius municipals, l’ús de maquinària i material municipal o prestació de serveis municipals amb caràcter privat"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62e6a2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "OF 22. Taxa per l’ocupació de terrenys d’ús públic local amb mercaderies, material de construcció, runes, tanques puntuals, bastides i altres instal·lacions anàlogues",
-   "url": "https://altafulla.eadministracio.cat/preview-document/6ce9d6e5-d7f2-4a57-a6a5-a4227bb62ec5",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/b2425bfd-4e91-4010-b20b-2924596dc8dc/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1199,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "c11dab3351caacbe81560293c0157d7dda833fd9f34eddf9b528676811a30ec5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62e6a2.md",
-   "classificacio": {
-    "codis": [
-     "TX-OVP-MATERIALS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-OVP-MATERIALS": [
-      "22"
-     ]
-    },
-    "detall": "OF 22. Taxa per l’ocupació de terrenys d’ús públic local amb mercaderies, material de construcció, runes, tanques puntuals, bastides i altres instal·lacions anàlogues"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe1adb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43012",
-   "titol": "OF 1. Impost sobre béns immobles (IBI)",
-   "url": "https://altafulla.eadministracio.cat/preview-document/090d3ee4-b0ee-4c8b-b398-d3cbaf0227e8",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/b0af2cd1-40f2-4189-869e-f17dc1cc9dfe/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 7448,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "854c96ebefe37ecd1cae22091cc7e754ba0eebbcc985ff521997c40e41cca7dd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe1adb.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "detall": "OF 1. Impost sobre béns immobles (IBI)"
    }
   },
   {
@@ -4531,26 +4501,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--45fbe0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43012",
-   "titol": "PAE_Bassa_Laminacio_Vinya_Gran_v_info_i",
-   "url": "https://altafulla.eadministracio.cat/preview-document/52d35a16-6bbd-4c91-a965-49c59a9d81d0",
-   "data": null,
-   "dins_de": "https://altafulla.eadministracio.cat/transparency/bd9b1f5a-79db-444d-bcbc-3e0d5d1253f3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 11269,
-   "pagines": 38,
-   "extraccio": "mixt",
-   "sha256": "a52f1bcc83997313ee765971120d495e40d56a938ce6bb8d84ed82328b3dc724",
-   "format": "pdf",
-   "avisos": "15 de 38 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--45fbe0.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79eb11",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4617,10 +4567,1608 @@
     },
     "detall": "OF 11. Taxa cementiris municipals"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--59bd52",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "ANNEX INFRACCIONS REIAL DECRET 518 2026 modificació RGC LLEUS",
+   "url": "https://altafulla.eadministracio.cat/preview-document/1576dea2-00f4-46ae-8851-71fe7281e025",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/ef1e61f9-cfa4-4ee6-86ec-19c0c6b8f6b1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe1adb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 1. Impost sobre béns immobles (IBI)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/090d3ee4-b0ee-4c8b-b398-d3cbaf0227e8",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/b0af2cd1-40f2-4189-869e-f17dc1cc9dfe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7448,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "854c96ebefe37ecd1cae22091cc7e754ba0eebbcc985ff521997c40e41cca7dd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe1adb.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "OF 1. Impost sobre béns immobles (IBI)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d67690",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 14. Taxa per la retirada de vehicles de la via pública",
+   "url": "https://altafulla.eadministracio.cat/preview-document/e928e321-de97-420c-95af-8a96eb40726a",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9216c2",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1430,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "31c4f4dfaeff0cc1fee41e5f7eee9219a5aebeea4aaaee152ec42774a78ccf1b",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9216c2).",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "14"
+     ]
+    },
+    "detall": "OF 14. Taxa per la retirada de vehicles de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a50388",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 16. Taxa per la instal·lació de quioscos a la via pública",
+   "url": "https://altafulla.eadministracio.cat/preview-document/1db86e68-92b6-4927-bb0f-0a7d52cb898e",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed7bcb",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1563,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "34b79cad70e4d3397a095d06c4572bd62ce7d3332e4e87193136c5b67780724b",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed7bcb).",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "OF 16. Taxa per la instal·lació de quioscos a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--037827",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 17. Taxa per l&#039;ocupació de la via pública amb taules i cadires amb finalitat lucrativa",
+   "url": "https://altafulla.eadministracio.cat/preview-document/1dea8609-efa3-499a-8994-2f22dc0ca24f",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43033a",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1614,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "bced8e18b9c3b0885f0ab816fc2196b1698ecfbe74436a1f7060f497c7c7c047",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43033a).",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "17"
+     ]
+    },
+    "detall": "OF 17. Taxa per l'ocupació de la via pública amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc2f87",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 18. Taxa per l&#039;ocupació de terrenys d&#039;ús públic amb parades, barraques, atraccions o altres",
+   "url": "https://altafulla.eadministracio.cat/preview-document/8f49beb5-047d-4f8a-a1d5-4fcb174f5e75",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d40a1",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1412,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "6ba175ae62fa4152b5596a9331bf697c9a0fb75d9fe892d6acc5f842e70de5d5",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d40a1).",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "18"
+     ]
+    },
+    "detall": "OF 18. Taxa per l'ocupació de terrenys d'ús públic amb parades, barraques, atraccions o altres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ec986",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 19. Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
+   "url": "https://altafulla.eadministracio.cat/preview-document/5f9c0abf-9166-4cb9-a7b8-87cdf11a7ab6",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38fc54",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2391,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "149ce0aa09a4284088c488ff3808cacd8e5e8a5714ffa686c6e8e52488957df2",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38fc54).",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
+    "detall": "OF 19. Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--580c0c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 20. Taxa per l&#039;entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament exclusiu, càrrega i descàrrega de mercaderies de quaslevol classe",
+   "url": "https://altafulla.eadministracio.cat/preview-document/988b6e0d-b614-495e-8030-b3032f53e31b",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/b0af2cd1-40f2-4189-869e-f17dc1cc9dfe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2273,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "1d0f31f1a6b363f0cfd4df25828f816c9d7ebb164fbd267aa57c552146e989d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--580c0c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "20"
+     ]
+    },
+    "detall": "OF 20. Taxa per l'entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament exclusiu, càrrega i descàrrega de mercaderies de quaslevol classe"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e71eab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 21. Taxa per la prestació de serveis o realització d’activitats en dependències o en centres esportius i recreatius municipals, l’ús de maquinària i material municipal o prestació de serveis municipals amb caràcter privat",
+   "url": "https://altafulla.eadministracio.cat/preview-document/bafd4d25-4186-4246-ac2e-07655b8a2959",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad5a5f",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2625,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "1ca45638ff47b00a6977fe4e52a20f2480a042d4d0e66135c5abbf64340cd0f7",
+   "format": "pdf",
+   "avisos": "1 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad5a5f).",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "21"
+     ]
+    },
+    "detall": "OF 21. Taxa per la prestació de serveis o realització d’activitats en dependències o en centres esportius i recreatius municipals, l’ús de maquinària i material municipal o prestació de serveis municipals amb caràcter privat"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7ee6a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 22. Taxa per l’ocupació de terrenys d’ús públic local amb mercaderies, material de construcció, runes, tanques puntuals, bastides i altres instal·lacions anàlogues",
+   "url": "https://altafulla.eadministracio.cat/preview-document/f313e2f6-4552-40ab-bc99-f6305982461e",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62e6a2",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1199,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c11dab3351caacbe81560293c0157d7dda833fd9f34eddf9b528676811a30ec5",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62e6a2).",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "OF 22. Taxa per l’ocupació de terrenys d’ús públic local amb mercaderies, material de construcció, runes, tanques puntuals, bastides i altres instal·lacions anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c4b21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 13. Taxa recollida d’escombraries",
+   "url": "https://altafulla.eadministracio.cat/preview-document/6101fd38-39fc-418d-95d6-a99418438aef",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/b0af2cd1-40f2-4189-869e-f17dc1cc9dfe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4756,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "60b3f587d0cef52594e4c8665c8a272d43a4305ef3198c131d8130eca8eb3677",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2c4b21.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "detall": "OF 13. Taxa recollida d’escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0bdd48",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 2. Impost sobre vehicles de tracció mecànica (IVTM)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/0a3b98ea-5968-49aa-8c62-aa048e6e411b",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4250a",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3489,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "0c61ae5c4094977e5ba86e2c8351f8fe691ce97211498da65bd9434531348ee3",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4250a).",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "detall": "OF 2. Impost sobre vehicles de tracció mecànica (IVTM)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d2815",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 3. Impost sobre construccions, instal·lacions i obres (ICIO)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/4f8b2c3f-21be-4c51-bea2-c2d1765f0542",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4583,
+   "pagines": 11,
+   "extraccio": "mixt",
+   "sha256": "fbd171b962181b4eb059738ed0e55264d5512a2063b144941a601d29ef920eb9",
+   "format": "pdf",
+   "avisos": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d2815.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "detall": "OF 3. Impost sobre construccions, instal·lacions i obres (ICIO)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5e4c3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 1. Impost sobre béns immobles (IBI)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/9e7bd882-0599-4b5f-bf21-93933a342531",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7518,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "cd271d2ab6abad5262c8866b5a5c61d5976f8921d024ac8f152a68e140043948",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5e4c3.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "OF 1. Impost sobre béns immobles (IBI)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a53ef6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana (Plusvàlua) (vigència: des del 01/01 fins al 25/11)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/0ca143a2-1196-42cf-8806-713cea6bb56b",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7481,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "ab93a3a3cb63efd5b2187a6aa956fae0dd12c23683b0f1f1add9240f5775c46f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a53ef6.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OF 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana (Plusvàlua) (vigència: des del 01/01 fins al 25/11)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f9eed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana (Plusvàlua) (vigència: des del 26/11 fins al 30/11)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/bae2c26f-ca51-441d-b00e-119ca11a5b59",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7439,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "61a251566e57ce82da49379654b3b2f6ff723f61a97a59ac0c9fc6d1a2400863",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f9eed.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OF 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana (Plusvàlua) (vigència: des del 26/11 fins al 30/11)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4aa9f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 5. Contribucions especials",
+   "url": "https://altafulla.eadministracio.cat/preview-document/05e9704e-2345-45ff-9469-d06f56d118ed",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbf8ae",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4144,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "6a83cb1119fd6beef9ac853b334747571567ce3923e900f27fc65ea884d56dee",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dbf8ae).",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
+    "detall": "OF 5. Contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--32e790",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 6. Impost sobre activitats econòmiques (IAE)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/9af61977-c706-49e0-895a-5c17c5230328",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dbbcb",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4735,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "9b1feae17567959a52502e1aaa6c1c5cc676696c4140b060a12620ca3a549eef",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dbbcb).",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "6"
+     ]
+    },
+    "detall": "OF 6. Impost sobre activitats econòmiques (IAE)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85301a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 7. Taxa per l’expedició de documents",
+   "url": "https://altafulla.eadministracio.cat/preview-document/736e9081-a424-4893-aabf-7ef38bae4a9d",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--184e72",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1497,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ebe30f069ca4039f39a26bf018d38799898dbe1970ef3a731fbbb2a38210ce9f",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--184e72).",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "OF 7. Taxa per l’expedició de documents"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91b508",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 8. Taxa llicències d’auto-taxis i altres vehicles de lloguer",
+   "url": "https://altafulla.eadministracio.cat/preview-document/56d11a3b-24c7-4961-b822-087cd87e4823",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 963,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9890138eb02ddd1819593caf88b57313165186a615e0b3d4c9ca17c276ed1c0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91b508.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
+    "detall": "OF 8. Taxa llicències d’auto-taxis i altres vehicles de lloguer"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a5ec5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 9. Taxa llicències urbanístiques",
+   "url": "https://altafulla.eadministracio.cat/preview-document/b40ef2a9-0044-4b41-b0fb-f727e6679d51",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bcf13",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5021,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "fef047de0a8acc022a64f63d9c91e134716dbff846570d012c1acbf11abae467",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8bcf13).",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "detall": "OF 9. Taxa llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89bbea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 10. Taxa llicencies d&#039;activitats",
+   "url": "https://altafulla.eadministracio.cat/preview-document/f703b614-4275-4e98-947a-d6e07c61d150",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9d246",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3223,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "a7ad6031c49958db3eb63e0f549d9d5d6b4e05ce885ef38cfe4a2d5a695520fa",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9d246).",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "detall": "OF 10. Taxa llicencies d'activitats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01e839",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 11. Taxa cementiris municipals (vigència: des del 01/01 fins al 25/11)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/ff1d8dde-6c15-49cf-996d-bb2bbe4e8981",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--476475",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1558,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0a31b9e32755610a2373c901904ec6d2c6c7bd7bc4c1b490dbb74f9ecdbbe01a",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--476475).",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "detall": "OF 11. Taxa cementiris municipals (vigència: des del 01/01 fins al 25/11)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84c832",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 11. Taxa cementiris municipals (vigència: des del 26/01 fins al 31/12)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/ed8a92b9-ffe1-46bb-98d6-1d66492a145b",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1543,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0e84278ea7ea0b236fcf3fcb79284894242e1a2e233f65fe51b74a64c8611d6b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84c832.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "detall": "OF 11. Taxa cementiris municipals (vigència: des del 26/01 fins al 31/12)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf78cc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana (Plusvàlua) (vigència: des del 01/12 fins al 31/12)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/c9e1d82f-73bb-46b7-9fbb-a514118fc228",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7439,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "8cb1a773e7d725c4f276af2ed97f74d64a37c858ffae5898b7fd09910116e0fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf78cc.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OF 4. Impost sobre l’increment de valor dels terrenys de naturalesa urbana (Plusvàlua) (vigència: des del 01/12 fins al 31/12)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--155c17",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 14. Taxa per la retirada de vehicles de la via pública",
+   "url": "https://altafulla.eadministracio.cat/preview-document/93c0042b-b2c5-4245-9086-1b3f5b0a3275",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9216c2",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1430,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "31c4f4dfaeff0cc1fee41e5f7eee9219a5aebeea4aaaee152ec42774a78ccf1b",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9216c2).",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "14"
+     ]
+    },
+    "detall": "OF 14. Taxa per la retirada de vehicles de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d17e48",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 16. Taxa per la instal·lació de quioscos a la via pública (vigència: des del 01/01 fins al 28/05)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/7beae9ea-19e6-4150-9c89-302d469a4919",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1563,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8c9dba8e88ee1ff37dbee4c0fa1eab9149f52d58dbd74f228b181c0600d82302",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d17e48.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "OF 16. Taxa per la instal·lació de quioscos a la via pública (vigència: des del 01/01 fins al 28/05)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1f9a3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 16. Taxa per la instal·lació de quioscos a la via pública (vigència: des del 29/05 fins al 31/12)",
+   "url": "https://altafulla.eadministracio.cat/preview-document/8837edb5-b130-41dd-9bda-eb88c843af75",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1603,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3a6e53786bbf5c6be0b255e4c3d8c2fd5a0d714f4675ea3e6339c212b41092c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1f9a3.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "OF 16. Taxa per la instal·lació de quioscos a la via pública (vigència: des del 29/05 fins al 31/12)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4c78c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 13. Taxa recollida d’escombraries",
+   "url": "https://altafulla.eadministracio.cat/preview-document/c97d13b1-a014-4cab-889f-dfbb003355f3",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4756,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "e8fa9235339f728b0b251a1e921e4c0fdd41093f8534dbdbe2ac25e91e9d2f21",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4c78c.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "13"
+     ]
+    },
+    "detall": "OF 13. Taxa recollida d’escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce3164",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 17. Taxa per l&#039;ocupació de la via pública amb taules i cadires amb finalitat lucrativa",
+   "url": "https://altafulla.eadministracio.cat/preview-document/d2d5cf68-81c8-4d60-ad60-453b5791640d",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1614,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "06240512d24c57e84f8da7cc0f40805b4688b1d9a9ee1095e6acc93909178cbb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce3164.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "17"
+     ]
+    },
+    "detall": "OF 17. Taxa per l'ocupació de la via pública amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70d600",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43012",
+   "titol": "OF 18. Taxa per l&#039;ocupació de terrenys d&#039;ús públic amb parades, barraques, atraccions o altres",
+   "url": "https://altafulla.eadministracio.cat/preview-document/589db064-50a2-4aa4-8c14-90b483a2f731",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1b98ee12-0320-440a-8679-7a3aa610682c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1412,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "de2475f5c144747605171d559ebbc5c8cf111c4f921fec0b27a61e4a26eb39a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70d600.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "18"
+     ]
+    },
+    "detall": "OF 18. Taxa per l'ocupació de terrenys d'ús públic amb parades, barraques, atraccions o altres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a222a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Anunci_Aj_Altafulla_PMU_A_D",
+   "url": "https://altafulla.eadministracio.cat/preview-document/86a6fd36-849a-4d26-a282-bebde6b8a3c4",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/d31fa361-8e4e-43e4-99e2-b9f27dbe9eb2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 381,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a13a297d5a423a79d47c689bf00dd2b7f74d0e47e368640f68d4e1ee8cdb7afb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a222a2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--71c4dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "CERTIFICAT ACORD PLE 2025-0013 [Certificat d&#039;acord]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/2f76915a-4525-49ad-b354-96424a2b4f5c",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/f31621a4-fb7c-4fdd-a95f-149bd3e4cfcd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1083,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4e83159453bb3e7fe25f94ece0c593c1e6b762b9fb15598c150333f6ba5f8bba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--71c4dc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d5eb0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "PMU_CASTELLERS_A_D_diligenciat",
+   "url": "https://altafulla.eadministracio.cat/preview-document/34aea851-bf57-444c-9996-ed2717924e9d",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/d31fa361-8e4e-43e4-99e2-b9f27dbe9eb2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11291,
+   "pagines": 115,
+   "extraccio": "text-natiu",
+   "sha256": "e827888ad872130121101c1a9046c9adacf9b3cd6d768c887e5cf299333a5c4f",
+   "format": "pdf",
+   "avisos": "Document gran (115 pàgines, plànols o imatges): 65 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d5eb0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--529fe6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "0007_Certificat Ple PRP2024-135",
+   "url": "https://altafulla.eadministracio.cat/preview-document/1531a434-c99e-4502-95ba-58b712194f85",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/f31621a4-fb7c-4fdd-a95f-149bd3e4cfcd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1153,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6ccae05c571f7cce2a5f544aeaa8095f00215d72dafeea1bb44da58a2ee36f09",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--529fe6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--282642",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Aj_Altafulla_MPOUM_vial_Hort_Pau_A_inicial_2a",
+   "url": "https://altafulla.eadministracio.cat/preview-document/085feec2-57c9-4f1f-9e85-2d4c4b76c8bc",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/f31621a4-fb7c-4fdd-a95f-149bd3e4cfcd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 181,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "58881f34d08888ff9e9e27451f6123e24a9c24debf3b9460894261278fd21bd1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--282642.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24ee8a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "CERTIFICAT ACORD PLE 2025-0014 [Certificat d&#039;acord]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/1843c149-3836-49fd-bf58-02aa62838eac",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/1c2d5428-89b2-4bcf-ae5a-28fac9887407/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2739,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bb5ac88c8f2f2d8b9b6f58c1d4ee1f9ab94445519cb2d171ba7de318bd2afb41",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24ee8a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--70c53b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "CERTIFICAT ACORD PLE 2025-0015 [CERTIFICAT ACORD PLE 2025-0006 [Certificat acord Ple 28-07-2025.pdf]]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/15ac6b2f-fc38-4ee7-b2ad-5fb05eabd283",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/793fcaa2-9735-494d-bd67-aed2103226c4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1693,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "68a49f9ae33d3d8a1630561a6a0ffaaf82d0e0a1f2a797cc07b2138b185c2f5e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--70c53b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac613d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "CERTIFICAT ACORD PLE MPOUM PAU 16 inicial 2025-0043 [Certificat acord PLE 29-09-2025]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/d13df359-05cf-4369-a464-f750bd5e5a65",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/e7e4305f-8a55-4d3e-b363-d1d57e942676/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 931,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "17d8365db8d38d573c460af6ce67027a12a6a1201d6b91606b969cef95739a99",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac613d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bc7437",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "MPOUM PAU 16 Doc_A_inicial_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/8766efd9-89ce-47d8-bd2b-b25352292fd5",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/e7e4305f-8a55-4d3e-b363-d1d57e942676/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5933,
+   "pagines": 30,
+   "extraccio": "text-natiu",
+   "sha256": "30349454a1e159fe066848d1b8a1fbbf294ddf2aa7a7a847486a450ec4fef05f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bc7437.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d5ba2e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Aj_Altafulla_MPOUM_PAU_16_A_inicial",
+   "url": "https://altafulla.eadministracio.cat/preview-document/931fa35b-5395-46cc-9414-2c84ee460a61",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/e7e4305f-8a55-4d3e-b363-d1d57e942676/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 178,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b07ced53c01ce183d329d72dd4a5e2a400458a3e7af7c45b94e449f4e3a82d81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d5ba2e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--716e05",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "CERTIFICAT ACORD PLE 2026-0017 [Certificat d&#039;acord]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/ce20945a-5c6c-4701-96f5-f8b32ebd3cc6",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/e7e4305f-8a55-4d3e-b363-d1d57e942676/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 968,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f5074a8c69001708896a0308c60fdd6b589bc7fc08f4da74eb2a644986b79fde",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--716e05.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4d77f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Reparcel_lacio_TR_Castellers_AD_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/cb51e20b-f875-4f56-9705-fa52f2446c29",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/94bbab97-edc9-4770-9985-d7b13c7ad73e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 36270,
+   "pagines": 165,
+   "extraccio": "text-natiu",
+   "sha256": "47371ce536751824527d0efc4d8b6e4df519e2635787ec55f0eed5082c4011a5",
+   "format": "pdf",
+   "avisos": "Document gran (165 pàgines, plànols o imatges): 26 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4d77f3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--780260",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Certificat_acord_JG_29092025_PR_AD",
+   "url": "https://altafulla.eadministracio.cat/preview-document/f9ad4c80-3186-4898-9987-1ea8d7f4d2e0",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/94bbab97-edc9-4770-9985-d7b13c7ad73e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1452,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "59de11449dc594b4705fcab02387cd63518b5d963db7f090df28d31ac788cfdd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--780260.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--036cdc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Certificat_acord_TR_Reparcel_AD_JG_22012026",
+   "url": "https://altafulla.eadministracio.cat/preview-document/be6fc8b0-d05d-48da-a27d-a5aaf07f89ee",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/94bbab97-edc9-4770-9985-d7b13c7ad73e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1392,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "bfcf77ad999687ed427c4179996edb91bc6b75d8122e1a4367c43cab03dc1a5e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--036cdc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--47b087",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Anunci_BOPT_PR_PMU_Castellers_A_D_06022026",
+   "url": "https://altafulla.eadministracio.cat/preview-document/cc9e6932-9850-4040-8b64-504d36aa094a",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/94bbab97-edc9-4770-9985-d7b13c7ad73e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 743,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "96ed03125b25d71ade69a09631bcc0a1375b1b462a7ff142d20d9acf61caedd3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--47b087.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ece33",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "P_Urbanitzacio_PMU_Castellers_A_I_D_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/c306b781-16dc-40cb-ae71-f3478b6fb4d2",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/aa337c72-4a0b-4ae9-98b2-091f3c28bedd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 303285,
+   "pagines": 498,
+   "extraccio": "text-natiu",
+   "sha256": "c8c7b5295a55593a912ab5d583efeadec21f9d766e20bec306525abb1b0631df",
+   "format": "pdf",
+   "avisos": "Document gran (498 pàgines, plànols o imatges): 56 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ece33.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--05ed30",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "CERTIFICAT ACORD JGL PU AD 2025-0039 [Certificat acord JGL 29-09-2025]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/3b4c73d7-00a0-4a15-8122-87d3e0fa308a",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/aa337c72-4a0b-4ae9-98b2-091f3c28bedd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1265,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9196d567131dd723949c3b12cc4ff187a181a55c9b6c12b7b9154f3ddf05ab6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--05ed30.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--710b59",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Anunci_PU_PMU_A_def_BOPT_20042026",
+   "url": "https://altafulla.eadministracio.cat/preview-document/b45f839f-1385-4135-82aa-2fa8710f824b",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/aa337c72-4a0b-4ae9-98b2-091f3c28bedd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 442,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "35ffa00bebca1fa4642595c114150561a9c8df78be97ca4891c70dcf51e302a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--710b59.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--032917",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "CERTIFICAT ACORD PLE _PP_SUR_3_TR_23_02_2026",
+   "url": "https://altafulla.eadministracio.cat/preview-document/7d66384f-7b39-4ca0-9a0d-2e9ed369bc62",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/fc849750-b0ae-4e4d-b07f-63fba04fbe4f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1371,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8dc12714e7d0f3103d0c0cbb71be8941d869a49e143a08ab58e82f8213702a17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--032917.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b81167",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Certificat_Ple_PP_SUR_3_A_def_27012025",
+   "url": "https://altafulla.eadministracio.cat/preview-document/235349ce-b95a-441b-850e-34cd1487a73c",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/fc849750-b0ae-4e4d-b07f-63fba04fbe4f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1745,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "02c4f70a661a5de85443a90b81155a267c8e6cb690e51180390865d1ed5e37db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b81167.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77fe7f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Anunci_Aj_Altafulla_PP_S3_A_D",
+   "url": "https://altafulla.eadministracio.cat/preview-document/c5e44005-fd7f-4154-8003-1d5c455577cc",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/fc849750-b0ae-4e4d-b07f-63fba04fbe4f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2157,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "bc24f524cddaed6126eed39ba366435cc35f5c7043fced09c53e5c4fe7052310",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77fe7f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e23e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "DUN_01_02_AJ_A_inicial_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/5cafb70e-9c80-4ad4-b3ae-837352586c27",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/f31621a4-fb7c-4fdd-a95f-149bd3e4cfcd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3735,
+   "pagines": 14,
+   "extraccio": "mixt",
+   "sha256": "13e4e3c4f7b11b10d42836860ae235dfd8d81f17b6ce1b6d6ea716222a4ce17e",
+   "format": "pdf",
+   "avisos": "3 de 14 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e23e2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--700b35",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Pla_Parcial_SUR_3_TR_Planols2_febrer2026_V_info_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/34cf585a-67e5-40ad-b143-5b745af19cd6",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/fc849750-b0ae-4e4d-b07f-63fba04fbe4f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4021,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "de7cc6822c964e1e2fee3632b9671b53f743c3cd2a68556b0544abdc97b652a2",
+   "format": "pdf",
+   "avisos": "Document gran (13 pàgines, plànols o imatges): 4 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--700b35.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6879e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Pla_Parcial_SUR_3_TR_Planols1_febrer2026_V_info_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/c8f7474f-9207-440b-950e-856d45d68db6",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/fc849750-b0ae-4e4d-b07f-63fba04fbe4f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5976,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "822fa74434a6d00c4f783914664d108fea34769b9f873b0d5dcbdc80fecb3805",
+   "format": "pdf",
+   "avisos": "Document gran (19 pàgines, plànols o imatges): 4 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6879e2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ad357",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Anunci_BOPT_PP_S3_A_D_11052026",
+   "url": "https://altafulla.eadministracio.cat/preview-document/ab91f169-6221-4c2d-8c99-7c79773983e2",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/fc849750-b0ae-4e4d-b07f-63fba04fbe4f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2099,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "59adec805138b4567c8e6d1a1104d36035728a9a8844b5463c578c51be851380",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ad357.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--413820",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43012",
+   "titol": "DECRET 2025-0988 [Decret convocatòria Ple 30-06-2025]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/12f07336-a4ab-478a-bf2e-7cd02336592e",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/03a7ff21-8921-420b-8aa9-ee09d94f3986/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 201,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2dcb994e57468c1129a7f880b9ba93deb6f06f8697a260a20ac0ac57866cf010",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--413820.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f49780",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43012",
+   "titol": "DECRET 2025-1474 [Decret convocatòria Ple 28-07-2025]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/47af711f-9ed8-4629-a38b-cd6acebea2be",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/03a7ff21-8921-420b-8aa9-ee09d94f3986/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 294,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c8a88ec26d93ceb83108865e5700405eb528423e504237dbfa11250b64fe161a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f49780.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bbc91b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43012",
+   "titol": "ACTA DEL PLE 2025-0005 [Acta Ple 26-05-2025]",
+   "url": "https://altafulla.eadministracio.cat/preview-document/913e56a1-cd34-43ca-8e02-2ffb2b66b2c2",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9a5eec",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 32660,
+   "pagines": 67,
+   "extraccio": "mixt",
+   "sha256": "3575d268215863ec2d1d2cce84af94b94f0ec30490cbd6e85fc41f5c6c583151",
+   "format": "pdf",
+   "avisos": "6 de 67 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9a5eec)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44ae9f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43012",
+   "titol": "Pla_Parcial_SUR_3_TR_Memoria_febrer2026_V_info_SG",
+   "url": "https://altafulla.eadministracio.cat/preview-document/d4693e47-7098-4f4d-a9d2-5a5cb245e165",
+   "data": null,
+   "dins_de": "https://altafulla.eadministracio.cat/transparency/fc849750-b0ae-4e4d-b07f-63fba04fbe4f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 17357,
+   "pagines": 82,
+   "extraccio": "mixt",
+   "sha256": "10b6c9364e32615f294e2b5ec732ed6741bce659e229d677481251063bc2da85",
+   "format": "pdf",
+   "avisos": "3 de 82 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44ae9f.md"
   }
  ],
- "pendents": 59,
- "avisos": [
-  "altafulla: 58 dels 118 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
- ]
+ "pendents": 1
 }
