@@ -65,21 +65,21 @@
  "revisat": "2026-12-24",
  "motor": "6",
  "resum": {
-  "total": 200,
+  "total": 203,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 200,
-  "documents_text": 66,
+  "documents": 203,
+  "documents_text": 86,
   "sense_text": 0,
-  "errors": 134,
-  "paraules": 1604634,
+  "errors": 117,
+  "paraules": 2087766,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 4567
+  "pagines_pdf": 6038
  },
  "documents": [
   {
@@ -1394,13 +1394,17 @@
    "titol": "Acta de la Junta de Govern Local del 17 de febrer de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-7-2025_1702_censurado.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-7-2025_1702_censurado.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-7-2025_1702_censurado.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-7-2025_1702_censurado.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 51148,
+   "pagines": 121,
+   "extraccio": "text-natiu",
+   "sha256": "cd5c459cce3e0f4cf09ca7aa6af7304778f3b32551a833998deb48d918dbb186",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--04c385.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6a5ea8",
@@ -1430,13 +1434,17 @@
    "titol": "Acta de la Junta de Govern Local del 3 de març de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-9-2025_0303_censurada.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-9-2025_0303_censurada.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-9-2025_0303_censurada.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-9-2025_0303_censurada.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 23378,
+   "pagines": 58,
+   "extraccio": "text-natiu",
+   "sha256": "e7fa4a6692837742beec6fd03caca2d9c8493214422e3a87d12aa68c66b3e932",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e5c5b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--384d37",
@@ -1446,13 +1454,17 @@
    "titol": "Acta de la Junta de Govern Local del 10 de març de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-10-2025_1003_censurada.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-10-2025_1003_censurada.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-10-2025_1003_censurada.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-10-2025_1003_censurada.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 46832,
+   "pagines": 109,
+   "extraccio": "text-natiu",
+   "sha256": "3e4aec2a4cdae32bd8b8fd456e9d284b555a4ff6d9197d6c863161e8b760e678",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--384d37.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c08375",
@@ -1462,13 +1474,17 @@
    "titol": "Acta de la Junta de Govern Local del 17 de març de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-11-2025_1703_censurada.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-11-2025_1703_censurada.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-11-2025_1703_censurada.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-11-2025_1703_censurada.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 20919,
+   "pagines": 50,
+   "extraccio": "text-natiu",
+   "sha256": "3b9f43ea02962c85ab9f8d5827a66eb94c0d4b02178410ac900fc9efc615907d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c08375.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--483a42",
@@ -1478,13 +1494,17 @@
    "titol": "Acta de la Junta de Govern Local del 24 de març de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-12-2025_2403_censurado.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-12-2025_2403_censurado.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-12-2025_2403_censurado.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-12-2025_2403_censurado.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 17165,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "1a43e785dda1ec1989f1b7eef428795d3ccdf9dcfb14c3e3137f0420651cd3bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--483a42.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--08a1ed",
@@ -1494,13 +1514,18 @@
    "titol": "Acta de la Junta de Govern Local del 31 de març de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-13-2025_3103_censurado.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-13-2025_3103_censurado.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-13-2025_3103_censurado.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-13-2025_3103_censurado.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 39795,
+   "pagines": 104,
+   "extraccio": "mixt",
+   "sha256": "dac1ae1e6d9633c7a143a5ad5adaa44c5539bf31e237752ba8df662da04715d9",
+   "format": "pdf",
+   "avisos": "1 de 104 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--08a1ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e02257",
@@ -1510,13 +1535,17 @@
    "titol": "Acta de la Junta de Govern Local del 7 d'abril de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-14-2025_0704_censurada.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-14-2025_0704_censurada.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-14-2025_0704_censurada.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-14-2025_0704_censurada.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 38598,
+   "pagines": 94,
+   "extraccio": "text-natiu",
+   "sha256": "5bfa0323c0a5bd3a88ad9e5046d3facb8e395f34730d4ff0ad61410fbf6ff47f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e02257.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f9c64c",
@@ -1526,13 +1555,17 @@
    "titol": "Acta de la Junta de Govern Local del 14 d'abril de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-15-2025_1404_censurada.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-15-2025_1404_censurada.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-15-2025_1404_censurada.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-15-2025_1404_censurada.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 52381,
+   "pagines": 124,
+   "extraccio": "text-natiu",
+   "sha256": "21598ffe110c31827b05c93ba5b85484c9b33940e64fd65e56d3be661230905b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f9c64c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5ee612",
@@ -1542,13 +1575,17 @@
    "titol": "Acta de la Junta de Govern Local del 22 d'abril de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-16-2025_2204.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-16-2025_2204.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-16-2025_2204.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-16-2025_2204.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 31249,
+   "pagines": 76,
+   "extraccio": "text-natiu",
+   "sha256": "dc1be027a3d3c54eace729f08d20c69c57b365e41682997cdd02f4ac8aaf9b55",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5ee612.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fd0bf5",
@@ -1558,13 +1595,17 @@
    "titol": "Acta de la Junta de Govern Local del 28 d'abril de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-17-2025_2804.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-17-2025_2804.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-17-2025_2804.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-17-2025_2804.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 26868,
+   "pagines": 67,
+   "extraccio": "text-natiu",
+   "sha256": "2af1517febbfd14eefab2902d505e58e939928ce6040ea1ad574bafc356fb902",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fd0bf5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c7076f",
@@ -1574,13 +1615,17 @@
    "titol": "Acta de la Junta de Govern Local del 5 de maig de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-18-2025_0505.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-18-2025_0505.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-18-2025_0505.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-18-2025_0505.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 12796,
+   "pagines": 31,
+   "extraccio": "text-natiu",
+   "sha256": "81d6671ec667687393087d85523a8afd48de9ee10b1870b426cfa5e99d84cab6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c7076f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6355db",
@@ -1590,13 +1635,17 @@
    "titol": "Acta de la Junta de Govern Local del 12 de maig de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-19-2025_1205.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-19-2025_1205.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-19-2025_1205.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-19-2025_1205.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 53183,
+   "pagines": 136,
+   "extraccio": "text-natiu",
+   "sha256": "7e29841d737c03db85e6e180ca39a7042003636514df2c83230afe56b64df176",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6355db.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--369c36",
@@ -1606,13 +1655,17 @@
    "titol": "Acta de la Junta de Govern Local del 19 de maig de 2025",
    "url": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-20-2025_1905.pdf",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-20-2025_1905.pdf",
    "dins_de": "https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-20-2025_1905.pdf (https://www.vic.cat/ajuntament/accio-de-govern/actes-de-la-junta-de-govern-local/2025/acta-aprovada-ajt-jgl-20-2025_1905.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 16378,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "b4f1d2c4054e54e1d4f731295c1f174acd4f9ef5bc7d1e0ed05fd6076502be11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--369c36.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d1d06e",
@@ -1622,13 +1675,18 @@
    "titol": "Normativa POUM - Text ConsolidatNormativa consolidada*",
    "url": "https://www.vic.cat/serveis/territori/urbanisme/prova/djalfjnalsfa/tc_normativa-poum-vigent-2026-07-30-mp04.pdf",
    "data": "2026-07-30",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/serveis/territori/urbanisme/prova/djalfjnalsfa/tc_normativa-poum-vigent-2026-07-30-mp04.pdf",
    "dins_de": "https://www.vic.cat/serveis/territori/urbanisme/prova/djalfjnalsfa",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/serveis/territori/urbanisme/prova/djalfjnalsfa/tc_normativa-poum-vigent-2026-07-30-mp04.pdf (https://www.vic.cat/serveis/territori/urbanisme/prova/djalfjnalsfa/tc_normativa-poum-vigent-2026-07-30-mp04.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 5249,
+   "pagines": 280,
+   "extraccio": "mixt",
+   "sha256": "90440cca76582907a084873043e85b6ee3eff299ea07f3c3acc608933491f7d7",
+   "format": "pdf",
+   "avisos": "22 de 280 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d1d06e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bfe508",
@@ -1638,13 +1696,18 @@
    "titol": "Expropiació finca Castell d'en Planes",
    "url": "https://www.vic.cat/serveis/territori/urbanisme/fitxers-gestio-urbanistica/2021-3401_acta-ocupacio-gaex-castell-den-planes_c.pdf",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/serveis/territori/urbanisme/fitxers-gestio-urbanistica/2021-3401_acta-ocupacio-gaex-castell-den-planes_c.pdf",
    "dins_de": "https://www.vic.cat/serveis/territori/urbanisme/prova/planejament-i-gestio-urbanistica-vigent-1",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/serveis/territori/urbanisme/fitxers-gestio-urbanistica/2021-3401_acta-ocupacio-gaex-castell-den-planes_c.pdf (https://www.vic.cat/serveis/territori/urbanisme/fitxers-gestio-urbanistica/2021-3401_acta-ocupacio-gaex-castell-den-planes_c.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 2748,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "71886b3ca79eed164aa9a1aa74c920748735f40faff58fd44b7b7a404f90b250",
+   "format": "pdf",
+   "avisos": "9 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bfe508.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--de2131",
@@ -1654,13 +1717,17 @@
    "titol": "Memòria d'informació",
    "url": "https://www.vic.cat/serveis/territori/urbanisme/fitxers-planejament-vigent/memoria-informacio-ad-trefos-signat.pdf",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.vic.cat/serveis/territori/urbanisme/fitxers-planejament-vigent/memoria-informacio-ad-trefos-signat.pdf",
    "dins_de": "https://www.vic.cat/serveis/territori/urbanisme/prova/planejament-i-gestio-urbanistica-vigent-1/pla-ordenacio-urbanistica-municipal-poum",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/serveis/territori/urbanisme/fitxers-planejament-vigent/memoria-informacio-ad-trefos-signat.pdf (https://www.vic.cat/serveis/territori/urbanisme/fitxers-planejament-vigent/memoria-informacio-ad-trefos-signat.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 38171,
+   "pagines": 109,
+   "extraccio": "text-natiu",
+   "sha256": "53dcd0229d78ef5d8942b2b6034e7dbaab28d5fb543fec69e3556317990944ed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--de2131.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dedd6d",
@@ -3110,7 +3177,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/1_Censurado.pdf/f05c8d9e-7315-43ca-9df8-776cf631b847 (https://www.vic.cat/documents/12240712/18954147/1_Censurado.pdf/f05c8d9e-7315-43ca-9df8-776cf631b847: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/1_Censurado.pdf/f05c8d9e-7315-43ca-9df8-776cf631b847 (https://www.vic.cat/documents/12240712/18954147/1_Censurado.pdf/f05c8d9e-7315-43ca-9df8-776cf631b847: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--15e0f6",
@@ -3126,7 +3193,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/2_Censurado.pdf/2bd44ba5-fd38-45dd-9a45-6b839762a9b6 (https://www.vic.cat/documents/12240712/18954147/2_Censurado.pdf/2bd44ba5-fd38-45dd-9a45-6b839762a9b6: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/2_Censurado.pdf/2bd44ba5-fd38-45dd-9a45-6b839762a9b6 (https://www.vic.cat/documents/12240712/18954147/2_Censurado.pdf/2bd44ba5-fd38-45dd-9a45-6b839762a9b6: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--bc09e3",
@@ -3142,7 +3209,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/3_Censurado.pdf/39ccc225-bf80-4416-a0cb-ccf9a7d64bf8 (https://www.vic.cat/documents/12240712/18954147/3_Censurado.pdf/39ccc225-bf80-4416-a0cb-ccf9a7d64bf8: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/3_Censurado.pdf/39ccc225-bf80-4416-a0cb-ccf9a7d64bf8 (https://www.vic.cat/documents/12240712/18954147/3_Censurado.pdf/39ccc225-bf80-4416-a0cb-ccf9a7d64bf8: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--107780",
@@ -3158,7 +3225,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/4_Censurado.pdf/4fecb4d7-cc17-41d6-9c04-964e13b3147d (https://www.vic.cat/documents/12240712/18954147/4_Censurado.pdf/4fecb4d7-cc17-41d6-9c04-964e13b3147d: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/4_Censurado.pdf/4fecb4d7-cc17-41d6-9c04-964e13b3147d (https://www.vic.cat/documents/12240712/18954147/4_Censurado.pdf/4fecb4d7-cc17-41d6-9c04-964e13b3147d: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--4f040e",
@@ -3174,7 +3241,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/5_Censurado.pdf/59097e26-5c14-43aa-8104-f1441810b917 (https://www.vic.cat/documents/12240712/18954147/5_Censurado.pdf/59097e26-5c14-43aa-8104-f1441810b917: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/5_Censurado.pdf/59097e26-5c14-43aa-8104-f1441810b917 (https://www.vic.cat/documents/12240712/18954147/5_Censurado.pdf/59097e26-5c14-43aa-8104-f1441810b917: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--a74f98",
@@ -3190,7 +3257,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/6_Censurado.pdf/d251ebf0-fc44-4330-978b-b50d5803cfac (https://www.vic.cat/documents/12240712/18954147/6_Censurado.pdf/d251ebf0-fc44-4330-978b-b50d5803cfac: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/6_Censurado.pdf/d251ebf0-fc44-4330-978b-b50d5803cfac (https://www.vic.cat/documents/12240712/18954147/6_Censurado.pdf/d251ebf0-fc44-4330-978b-b50d5803cfac: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--0562bd",
@@ -3206,7 +3273,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/7_Censurado.pdf/f2eb0c0a-880e-45b8-a162-4f0261a6a3c5 (https://www.vic.cat/documents/12240712/18954147/7_Censurado.pdf/f2eb0c0a-880e-45b8-a162-4f0261a6a3c5: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/7_Censurado.pdf/f2eb0c0a-880e-45b8-a162-4f0261a6a3c5 (https://www.vic.cat/documents/12240712/18954147/7_Censurado.pdf/f2eb0c0a-880e-45b8-a162-4f0261a6a3c5: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--dc1409",
@@ -3222,7 +3289,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/8_Censurado.pdf/58f8fb5f-7cbb-4351-ac88-c6add8ea20b7 (https://www.vic.cat/documents/12240712/18954147/8_Censurado.pdf/58f8fb5f-7cbb-4351-ac88-c6add8ea20b7: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/8_Censurado.pdf/58f8fb5f-7cbb-4351-ac88-c6add8ea20b7 (https://www.vic.cat/documents/12240712/18954147/8_Censurado.pdf/58f8fb5f-7cbb-4351-ac88-c6add8ea20b7: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--17c82d",
@@ -3238,7 +3305,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/10_Censurado.pdf/aaf88f0e-206f-4092-baf9-8a74f6eab4f7 (https://www.vic.cat/documents/12240712/18954147/10_Censurado.pdf/aaf88f0e-206f-4092-baf9-8a74f6eab4f7: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/10_Censurado.pdf/aaf88f0e-206f-4092-baf9-8a74f6eab4f7 (https://www.vic.cat/documents/12240712/18954147/10_Censurado.pdf/aaf88f0e-206f-4092-baf9-8a74f6eab4f7: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--e1a1a0",
@@ -3254,7 +3321,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/11_Censurado.pdf/56ae172a-92c0-44e8-862a-cd8c4081198f (https://www.vic.cat/documents/12240712/18954147/11_Censurado.pdf/56ae172a-92c0-44e8-862a-cd8c4081198f: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/11_Censurado.pdf/56ae172a-92c0-44e8-862a-cd8c4081198f (https://www.vic.cat/documents/12240712/18954147/11_Censurado.pdf/56ae172a-92c0-44e8-862a-cd8c4081198f: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--b3bddf",
@@ -3270,7 +3337,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/9_Censurado.pdf/d0790f95-7cc3-4120-af2b-6d1ef8ee822b (https://www.vic.cat/documents/12240712/18954147/9_Censurado.pdf/d0790f95-7cc3-4120-af2b-6d1ef8ee822b: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/18954147/9_Censurado.pdf/d0790f95-7cc3-4120-af2b-6d1ef8ee822b (https://www.vic.cat/documents/12240712/18954147/9_Censurado.pdf/d0790f95-7cc3-4120-af2b-6d1ef8ee822b: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--8b74a5",
@@ -3286,7 +3353,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/20659663/3_Sentencia_120225_60.pdf/c6bf7bff-356c-431f-8614-fda959e58fd6 (https://www.vic.cat/documents/12240712/20659663/3_Sentencia_120225_60.pdf/c6bf7bff-356c-431f-8614-fda959e58fd6: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/20659663/3_Sentencia_120225_60.pdf/c6bf7bff-356c-431f-8614-fda959e58fd6 (https://www.vic.cat/documents/12240712/20659663/3_Sentencia_120225_60.pdf/c6bf7bff-356c-431f-8614-fda959e58fd6: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--9a193a",
@@ -3302,7 +3369,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/20659663/5_Sentencia_Diba_RRHH_Censurado.pdf/f6449692-351a-4d05-8b40-cef0bdbf77da (https://www.vic.cat/documents/12240712/20659663/5_Sentencia_Diba_RRHH_Censurado.pdf/f6449692-351a-4d05-8b40-cef0bdbf77da: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/20659663/5_Sentencia_Diba_RRHH_Censurado.pdf/f6449692-351a-4d05-8b40-cef0bdbf77da (https://www.vic.cat/documents/12240712/20659663/5_Sentencia_Diba_RRHH_Censurado.pdf/f6449692-351a-4d05-8b40-cef0bdbf77da: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--3207a4",
@@ -3318,7 +3385,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/20659663/17_Sentencia_estimatoria_Censurado.pdf/bc8dbde2-adbe-486c-9393-8ee99fdfa88c (https://www.vic.cat/documents/12240712/20659663/17_Sentencia_estimatoria_Censurado.pdf/bc8dbde2-adbe-486c-9393-8ee99fdfa88c: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/20659663/17_Sentencia_estimatoria_Censurado.pdf/bc8dbde2-adbe-486c-9393-8ee99fdfa88c (https://www.vic.cat/documents/12240712/20659663/17_Sentencia_estimatoria_Censurado.pdf/bc8dbde2-adbe-486c-9393-8ee99fdfa88c: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--52d77f",
@@ -3334,7 +3401,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12339309/RESUM_SENTENCIES_2025.pdf/42596c83-14d4-4b7c-9345-26bc02e8b1d0 (https://www.vic.cat/documents/12240712/12339309/RESUM_SENTENCIES_2025.pdf/42596c83-14d4-4b7c-9345-26bc02e8b1d0: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12339309/RESUM_SENTENCIES_2025.pdf/42596c83-14d4-4b7c-9345-26bc02e8b1d0 (https://www.vic.cat/documents/12240712/12339309/RESUM_SENTENCIES_2025.pdf/42596c83-14d4-4b7c-9345-26bc02e8b1d0: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--8cd746",
@@ -3350,7 +3417,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12339309/Extracte+de+les+resolucions+administratives+i+judicials+de+l%27any+2024.pdf/20860f5c-d73f-44bc-8690-868ac3894833 (https://www.vic.cat/documents/12240712/12339309/Extracte+de+les+resolucions+administratives+i+judicials+de+l%27any+2024.pdf/20860f5c-d73f-44bc-8690-868ac3894833: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12339309/Extracte+de+les+resolucions+administratives+i+judicials+de+l%27any+2024.pdf/20860f5c-d73f-44bc-8690-868ac3894833 (https://www.vic.cat/documents/12240712/12339309/Extracte+de+les+resolucions+administratives+i+judicials+de+l%27any+2024.pdf/20860f5c-d73f-44bc-8690-868ac3894833: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--6d762c",
@@ -3366,7 +3433,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12339309/ASC18I0063_Relaci%C3%B3+extractada+de+sent%C3%A8ncies+2023.pdf/2ef48c21-3c2a-4c59-833f-3c4395b2213d (https://www.vic.cat/documents/12240712/12339309/ASC18I0063_Relaci%C3%B3+extractada+de+sent%C3%A8ncies+2023.pdf/2ef48c21-3c2a-4c59-833f-3c4395b2213d: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12339309/ASC18I0063_Relaci%C3%B3+extractada+de+sent%C3%A8ncies+2023.pdf/2ef48c21-3c2a-4c59-833f-3c4395b2213d (https://www.vic.cat/documents/12240712/12339309/ASC18I0063_Relaci%C3%B3+extractada+de+sent%C3%A8ncies+2023.pdf/2ef48c21-3c2a-4c59-833f-3c4395b2213d: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--421cc1",
@@ -3398,7 +3465,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_1t_2025.pdf/bfc3f220-a038-430b-81da-963382cdf6bd (https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_1t_2025.pdf/bfc3f220-a038-430b-81da-963382cdf6bd: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_1t_2025.pdf/bfc3f220-a038-430b-81da-963382cdf6bd (https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_1t_2025.pdf/bfc3f220-a038-430b-81da-963382cdf6bd: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--b0f720",
@@ -3414,7 +3481,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/execucio_trimestral_2n_T25.pdf/17dea66c-fad3-4fe0-a11f-b8d63a4702f9 (https://www.vic.cat/documents/12240712/16744604/execucio_trimestral_2n_T25.pdf/17dea66c-fad3-4fe0-a11f-b8d63a4702f9: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/execucio_trimestral_2n_T25.pdf/17dea66c-fad3-4fe0-a11f-b8d63a4702f9 (https://www.vic.cat/documents/12240712/16744604/execucio_trimestral_2n_T25.pdf/17dea66c-fad3-4fe0-a11f-b8d63a4702f9: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--173753",
@@ -3430,7 +3497,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_3t_2025.pdf/16afc221-dd43-4f12-b440-5ca68e22fd07 (https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_3t_2025.pdf/16afc221-dd43-4f12-b440-5ca68e22fd07: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_3t_2025.pdf/16afc221-dd43-4f12-b440-5ca68e22fd07 (https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_3t_2025.pdf/16afc221-dd43-4f12-b440-5ca68e22fd07: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--38d8d0",
@@ -3446,7 +3513,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_4t_2025.pdf/eddc7032-b433-4c8a-a9c2-21b7a5c1cb26 (https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_4t_2025.pdf/eddc7032-b433-4c8a-a9c2-21b7a5c1cb26: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_4t_2025.pdf/eddc7032-b433-4c8a-a9c2-21b7a5c1cb26 (https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_4t_2025.pdf/eddc7032-b433-4c8a-a9c2-21b7a5c1cb26: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--f8a03c",
@@ -3462,7 +3529,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_4t_2024.pdf/570bf4f4-9fb8-4a66-bbf0-666b80b02b89 (https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_4t_2024.pdf/570bf4f4-9fb8-4a66-bbf0-666b80b02b89: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_4t_2024.pdf/570bf4f4-9fb8-4a66-bbf0-666b80b02b89 (https://www.vic.cat/documents/12240712/16744604/ex_pressupostaria_4t_2024.pdf/570bf4f4-9fb8-4a66-bbf0-666b80b02b89: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--ced732",
@@ -3478,7 +3545,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12365309/Llibret+Definitiu+Pressupost+2025.pdf/e5122923-cec2-42a5-8e5c-ec98d1bb5642 (https://www.vic.cat/documents/12240712/12365309/Llibret+Definitiu+Pressupost+2025.pdf/e5122923-cec2-42a5-8e5c-ec98d1bb5642: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12365309/Llibret+Definitiu+Pressupost+2025.pdf/e5122923-cec2-42a5-8e5c-ec98d1bb5642 (https://www.vic.cat/documents/12240712/12365309/Llibret+Definitiu+Pressupost+2025.pdf/e5122923-cec2-42a5-8e5c-ec98d1bb5642: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--75f63d",
@@ -3494,7 +3561,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12365309/liquidacio_press_2024.pdf/57a886a9-bfa3-47e7-b055-13d0dfa7ccf3 (https://www.vic.cat/documents/12240712/12365309/liquidacio_press_2024.pdf/57a886a9-bfa3-47e7-b055-13d0dfa7ccf3: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12365309/liquidacio_press_2024.pdf/57a886a9-bfa3-47e7-b055-13d0dfa7ccf3 (https://www.vic.cat/documents/12240712/12365309/liquidacio_press_2024.pdf/57a886a9-bfa3-47e7-b055-13d0dfa7ccf3: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--f70e97",
@@ -3510,7 +3577,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12365309/_Informe+d%27Intervenci%C3%B3+-+Regles+fiscals+2025.pdf/6ccc0622-4d72-4004-9a6e-6cbca451f405 (https://www.vic.cat/documents/12240712/12365309/_Informe+d%27Intervenci%C3%B3+-+Regles+fiscals+2025.pdf/6ccc0622-4d72-4004-9a6e-6cbca451f405: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12365309/_Informe+d%27Intervenci%C3%B3+-+Regles+fiscals+2025.pdf/6ccc0622-4d72-4004-9a6e-6cbca451f405 (https://www.vic.cat/documents/12240712/12365309/_Informe+d%27Intervenci%C3%B3+-+Regles+fiscals+2025.pdf/6ccc0622-4d72-4004-9a6e-6cbca451f405: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--27eb54",
@@ -3526,7 +3593,7 @@
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12365309/compliment_objectius_estabilitat_press_2024.pdf/43d09617-4c89-4583-84b4-a36556f9f9d1 (https://www.vic.cat/documents/12240712/12365309/compliment_objectius_estabilitat_press_2024.pdf/43d09617-4c89-4583-84b4-a36556f9f9d1: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/12365309/compliment_objectius_estabilitat_press_2024.pdf/43d09617-4c89-4583-84b4-a36556f9f9d1 (https://www.vic.cat/documents/12240712/12365309/compliment_objectius_estabilitat_press_2024.pdf/43d09617-4c89-4583-84b4-a36556f9f9d1: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--dda1af",
@@ -3536,13 +3603,17 @@
    "titol": "Registre d'eliminació de la documentació municipal",
    "url": "https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental/registre-eliminacions.pdf",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental/registre-eliminacions.pdf",
    "dins_de": "https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental/registre-eliminacions.pdf (https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental/registre-eliminacions.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 761,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "44210bf1d65416233f61a9552715ff8b3c9aba067cae6de1c4fcc2e1cb30dfa3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--dda1af.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--bf2d40",
@@ -3552,13 +3623,17 @@
    "titol": "Quadre de Classificació Municipal",
    "url": "https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental/qdc_cataleg_taad_aj.pdf",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental/qdc_cataleg_taad_aj.pdf",
    "dins_de": "https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental/qdc_cataleg_taad_aj.pdf (https://www.vic.cat/serveis/cultura/arxiu/eines-gestio-documental/qdc_cataleg_taad_aj.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 4605,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "fc8a49399081be5d47254c4fa965b2e52165af6ac10e87831e55910ca3886a44",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--bf2d40.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--a004b5",
@@ -3568,13 +3643,17 @@
    "titol": "Fe d'errata llibre \"Nomenclàtor\"Fe d'errata llibre \"Nomenclàtor\"",
    "url": "https://www.vic.cat/fitxers/ajuntament/fe_errata_nomenclator.pdf",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.vic.cat/fitxers/ajuntament/fe_errata_nomenclator.pdf",
    "dins_de": "https://www.vic.cat/serveis/cultura/arxiu/llibre-nomenclator-de-francesc-de-rocafiguera",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/fitxers/ajuntament/fe_errata_nomenclator.pdf (https://www.vic.cat/fitxers/ajuntament/fe_errata_nomenclator.pdf: HTTP Error 403: Forbidden)"
+   "paraules": 353,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "17a9e8cb6477be0187f05511cf7530e596a66e27650b01ea12fe4b885db6e360",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--a004b5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--a497ea",
@@ -3584,15 +3663,67 @@
    "titol": "Nous carrers a Vic del 2012 al 2025Nous carrers a Vic del 2012 al 2025 (posterior al llibre de Francesc de Rocafiguera)",
    "url": "https://www.vic.cat/fitxers/ajuntament/publicacions/nous_carrers_2012_2025.pdf",
    "data": "2012",
-   "pdf": null,
+   "pdf": "https://www.vic.cat/fitxers/ajuntament/publicacions/nous_carrers_2012_2025.pdf",
    "dins_de": "https://www.vic.cat/serveis/cultura/arxiu/llibre-nomenclator-de-francesc-de-rocafiguera",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 555,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "af58cf837ecb11360085e032dec56ea0b8d587303baa8471d0899a0b59d6770b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--a497ea.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--902567",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08298",
+   "titol": "1r trimestre",
+   "url": "https://www.vic.cat/documents/12240712/16744604/Estat+execucio+1r+trimestre26.pdf/617048dd-9c0c-4da9-9c74-0b6d8d960b77",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.vic.cat/ajuntament/informacio-economica/pressupost-1/execucio-pressupostaria-trimestral",
    "tipus": "pagina-web",
    "node": "web",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/fitxers/ajuntament/publicacions/nous_carrers_2012_2025.pdf (https://www.vic.cat/fitxers/ajuntament/publicacions/nous_carrers_2012_2025.pdf: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/Estat+execucio+1r+trimestre26.pdf/617048dd-9c0c-4da9-9c74-0b6d8d960b77 (https://www.vic.cat/documents/12240712/16744604/Estat+execucio+1r+trimestre26.pdf/617048dd-9c0c-4da9-9c74-0b6d8d960b77: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--148d71",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08298",
+   "titol": "2n trimestre",
+   "url": "https://www.vic.cat/documents/12240712/16744604/Estat+execucio+2n+trimestre26.pdf/344f1fab-5687-4510-8da8-88e8db722ea8",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.vic.cat/ajuntament/informacio-economica/pressupost-1/execucio-pressupostaria-trimestral",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/Estat+execucio+2n+trimestre26.pdf/344f1fab-5687-4510-8da8-88e8db722ea8 (https://www.vic.cat/documents/12240712/16744604/Estat+execucio+2n+trimestre26.pdf/344f1fab-5687-4510-8da8-88e8db722ea8: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--fb8d8f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08298",
+   "titol": "3r trimestre",
+   "url": "https://www.vic.cat/documents/12240712/16744604/Estat+execucio+3r+trimestre26.pdf/b3172d44-1b58-4028-8201-84cf73945ad4",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.vic.cat/ajuntament/informacio-economica/pressupost-1/execucio-pressupostaria-trimestral",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.vic.cat/documents/12240712/16744604/Estat+execucio+3r+trimestre26.pdf/b3172d44-1b58-4028-8201-84cf73945ad4 (https://www.vic.cat/documents/12240712/16744604/Estat+execucio+3r+trimestre26.pdf/b3172d44-1b58-4028-8201-84cf73945ad4: HTTP Error 404: Not Found)"
   }
  ],
- "pendents": 165,
+ "pendents": 116,
  "en_curs": true
 }
