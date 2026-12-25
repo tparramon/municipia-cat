@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 156,
-  "amb_text": 117,
+  "total": 157,
+  "amb_text": 118,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 39,
   "errors": 0,
   "pagines": 1497,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-d65757",
@@ -2983,6 +2983,25 @@
    "pagines": null,
    "paraules": 486,
    "sha256": "5c8a0996f34eddad",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-50f7f4",
+   "titol": "Acta del Ple ordinària del 22 de octubre de 2010",
+   "data": "2010-10-22",
+   "url": "https://media.seu-e.cat/acteca/1710960009/2010/fa9f1948-6d3c-4e45-8e95-ae1e70c98e7b/acta%20Ple%2022.10.10.doc",
+   "pdf": "https://media.seu-e.cat/acteca/1710960009/2010/fa9f1948-6d3c-4e45-8e95-ae1e70c98e7b/acta%20Ple%2022.10.10.doc",
+   "fitxer": "documents/AP-2010-50f7f4.md",
+   "pagines": null,
+   "paraules": 5875,
+   "sha256": "d07c9f7cd9ed7cb1",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",
