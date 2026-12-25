@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/olost/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 70,
+  "total": 80,
   "amb_text": 58,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 12,
+  "errors": 22,
   "pagines": 3951,
   "ocr": 11,
-  "pendents": 17
+  "pendents": 7
  },
- "pendents": 17,
+ "pendents": 7,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -1074,6 +1074,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/421118"
   },
   {
+   "id": "CF-2012-37dbc7",
+   "titol": "Calendari i padrons fiscals per a l'any 2013 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2012-12-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&53a35efda30a5af6df63d2c548a01f87ee4ee471bfb72c15de17537e09e54566",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&53a35efda30a5af6df63d2c548a01f87ee4ee471bfb72c15de17537e09e54566 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&53a35efda30a5af6df63d2c548a01f87ee4ee471bfb72c15de17537e09e54566: b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CF-2012-9190da",
    "titol": "Calendari i padrons fiscals per a l'any 2013 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2012-12-10",
@@ -1091,6 +1110,25 @@
    "pagines_text": 84,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/421118"
+  },
+  {
+   "id": "CF-2012-8e9a75",
+   "titol": "Calendari i padrons fiscals per a l'any 2012",
+   "data": "2012-04-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&04/022012008505.pdf&343cf6c79757ac580a69e41361a8f9ff7719bb45f50ddcd669b20d2b94ea4bdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&04/022012008505.pdf&343cf6c79757ac580a69e41361a8f9ff7719bb45f50ddcd669b20d2b94ea4bdf (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&04/022012008505.pdf&343cf6c79757ac580a69e41361a8f9ff7719bb45f50ddcd669b20d2b94ea4bdf: b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CF-2012-6183cb",
@@ -1112,6 +1150,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/394817"
   },
   {
+   "id": "CF-2012-1a584c",
+   "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2012-03-30",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012006703.pdf&fc431dab5d52468d25c12b5a0d6dc49bc1aed991034c9c583b60dc5d268e09c7",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012006703.pdf&fc431dab5d52468d25c12b5a0d6dc49bc1aed991034c9c583b60dc5d268e09c7 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&03/022012006703.pdf&fc431dab5d52468d25c12b5a0d6dc49bc1aed991034c9c583b60dc5d268e09c7: b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CF-2012-dd74d5",
    "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2012-03-30",
@@ -1131,6 +1188,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/394817"
   },
   {
+   "id": "CF-2011-a10514",
+   "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2011-12-09",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011029517.pdf&6875f64885918950ab56aa4856bb7fc1d3f8a02beea3cc0baf45e9c30ccde9c8",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011029517.pdf&6875f64885918950ab56aa4856bb7fc1d3f8a02beea3cc0baf45e9c30ccde9c8 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011029517.pdf&6875f64885918950ab56aa4856bb7fc1d3f8a02beea3cc0baf45e9c30ccde9c8: b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CF-2011-e45842",
    "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2011-12-09",
@@ -1148,6 +1224,25 @@
    "pagines_text": 69,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/394817"
+  },
+  {
+   "id": "CF-2010-453dc6",
+   "titol": "Calendari i padrons fiscals per a l'any 2011",
+   "data": "2010-12-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035643.pdf&26758e90834e6a9d074c8f01229ef6080bc0575c5e58b33147f6855b1f878bc6",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035643.pdf&26758e90834e6a9d074c8f01229ef6080bc0575c5e58b33147f6855b1f878bc6 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035643.pdf&26758e90834e6a9d074c8f01229ef6080bc0575c5e58b33147f6855b1f878bc6: b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CF-2010-59ec71",
@@ -1188,6 +1283,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/251434"
   },
   {
+   "id": "CF-2007-c9ad44",
+   "titol": "Calendari i padrons fiscals per a l'any 2007",
+   "data": "2007-03-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070329/BOPB_20070329_019_021.pdf&27019785ba71f4fa7f516cd4e11027490a767f5654489da1579d35cf22e16e28",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070329/BOPB_20070329_019_021.pdf&27019785ba71f4fa7f516cd4e11027490a767f5654489da1579d35cf22e16e28 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070329/BOPB_20070329_019_021.pdf&27019785b",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CF-2006-21aa61",
    "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 309)",
    "data": "2006-12-27",
@@ -1205,6 +1319,25 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/251434"
+  },
+  {
+   "id": "CF-2006-fc588e",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 309)",
+   "data": "2006-12-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf&9ea477f111d895f3a3f6f719a603381d086db7fff1368ae5865fe4fbec8b6235",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf&9ea477f111d895f3a3f6f719a603381d086db7fff1368ae5865fe4fbec8b6235 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf&9ea477f11",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CF-2006-7df892",
@@ -1226,6 +1359,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/203452"
   },
   {
+   "id": "CF-2006-153cde",
+   "titol": "Calendari i padrons fiscals per a l'any 2006",
+   "data": "2006-05-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060511/BOPB_20060511_027_027.pdf&b0ab9246ac0cf667d1a569c13d6233bbc0ec0b8635d5577f65c22a3f3ffcd2e2",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060511/BOPB_20060511_027_027.pdf&b0ab9246ac0cf667d1a569c13d6233bbc0ec0b8635d5577f65c22a3f3ffcd2e2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060511/BOPB_20060511_027_027.pdf&b0ab9246a",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CF-2006-775cd4",
    "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 71)",
    "data": "2006-03-24",
@@ -1245,6 +1397,25 @@
    "fitxa": "https://cido.diba.cat/normativa_local/203452"
   },
   {
+   "id": "CF-2006-e10509",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 71)",
+   "data": "2006-03-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf&eb3c80850e366601ef7dc3b4d3d925d64761630f81823037a31636060086c95d",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf&eb3c80850e366601ef7dc3b4d3d925d64761630f81823037a31636060086c95d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/03/20060324/BOPB_20060324_013_015.pdf&eb3c80850",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CF-2005-4c6a9c",
    "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 312)",
    "data": "2005-12-30",
@@ -1262,6 +1433,25 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/203452"
+  },
+  {
+   "id": "CF-2005-c95bc4",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 312)",
+   "data": "2005-12-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051230/B903_20051230_031_041.pdf&50255045ff8d52681552cd31de8e7c41530f2236a417ac8f8ee99c907c7f638d",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051230/B903_20051230_031_041.pdf&50255045ff8d52681552cd31de8e7c41530f2236a417ac8f8ee99c907c7f638d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051230/B903_20051230_031_041.pdf&50255045f",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CF-2005-aa18f0",

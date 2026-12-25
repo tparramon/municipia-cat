@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/anglesola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-24",
+ "revisat": "2026-12-25",
  "resum": {
-  "total": 53,
-  "amb_text": 45,
+  "total": 54,
+  "amb_text": 46,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 5,
-  "pagines": 284,
+  "pagines": 293,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-d14298",
@@ -1032,6 +1032,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6132811"
+  },
+  {
+   "id": "CP-2015-aaeb8c",
+   "titol": "1 plaça de Tècnic superior en educació infantil per a la llar d'infants — Bases específiques. Convocatòria. Temari (BOPL 140)",
+   "data": "2015-07-23",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_140_6671",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_140_6671",
+   "fitxer": "documents/CP-2015-aaeb8c.md",
+   "pagines": 9,
+   "paraules": 4349,
+   "sha256": "c4e91bfc00eadaff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6132811"
   }
