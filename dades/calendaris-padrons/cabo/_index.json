@@ -4,7 +4,7 @@
   "nom": "Cabó",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://cabo.ddl.net",
+  "web": "https://cabo.ddl.net",
   "slug_portal": "cabo"
  },
  "font": {
@@ -14,18 +14,58 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/cabo/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
-  "total": 104,
-  "amb_text": 104,
+  "total": 106,
+  "amb_text": 106,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 347,
-  "ocr": 0
+  "pagines": 349,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "CF-2026-729212",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa del cementiri (BOPL 242)",
+   "data": "2026-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/242/2026242010729.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/242/2026242010729.pdf",
+   "fitxer": "documents/CF-2026-729212.md",
+   "pagines": 1,
+   "paraules": 322,
+   "sha256": "c1328a8184cb44f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21153549"
+  },
+  {
+   "id": "CF-2026-dfca70",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa de subministrament d'aigua potable, 2a cobrança (BOPL 242)",
+   "data": "2026-12-18",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/242/2026242010728.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/242/2026242010728.pdf",
+   "fitxer": "documents/CF-2026-dfca70.md",
+   "pagines": 1,
+   "paraules": 283,
+   "sha256": "fc332643655a0ecc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21153549"
+  },
   {
    "id": "CF-2026-1235ac",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 3 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 181)",
@@ -65,12 +105,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21153549"
   },
   {
-   "id": "CF-2026-c6bf33",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa de subministrament d'aigua potable (BOPL 118)",
+   "id": "CF-2026-1d7f62",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa de subministrament d'aigua potable, 1a cobrança (BOPL 118)",
    "data": "2026-06-23",
    "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/118/202611805258.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/118/202611805258.pdf",
-   "fitxer": "documents/CF-2026-c6bf33.md",
+   "fitxer": "documents/CF-2026-1d7f62.md",
    "pagines": 1,
    "paraules": 278,
    "sha256": "eb73908f5cdb9221",

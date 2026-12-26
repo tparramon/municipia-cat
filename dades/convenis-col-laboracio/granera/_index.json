@@ -4,7 +4,7 @@
   "nom": "Granera",
   "comarca": "Moianès",
   "provincia": "Barcelona",
-  "web": "http://www.granera.cat",
+  "web": "https://www.granera.cat",
   "slug_portal": "granera"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/granera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 21,
   "amb_text": 21,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 160,
-  "ocr": 15
+  "ocr": 15,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-c1100a",

@@ -4,7 +4,7 @@
   "nom": "Riu de Cerdanya",
   "comarca": "Cerdanya",
   "provincia": "Lleida",
-  "web": "http://www.riucerdanya.cat",
+  "web": "https://www.riucerdanya.cat",
   "slug_portal": "riudecerdanya"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/riudecerdanya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 20,
   "amb_text": 10,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 10,
   "pagines": 15,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-a8499b",
@@ -217,10 +219,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6401311"
   },
   {
-   "id": "OR-2011-ab5ce8",
+   "id": "OR-2011-2fe21a",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2011-11-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_037_038.pdf&d903cb77e81113a2a4f09dae8eb11a4c86f3e2300cfadca08361402fbb30f262",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_037_038.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -228,7 +230,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_037_038.pdf&d903cb77e81113a2a4f09dae8eb11a4c86f3e2300cfadca08361402fbb30f262 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_037_038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111124/BOPL_20111124_037_038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -236,10 +238,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-d68586",
+   "id": "OR-2011-4f083d",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial (BOPL 145)",
    "data": "2011-10-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111011/BOPL_20111011_043_043.pdf&e369475564a768d90aebbd064b8e772c419947fe1155c90b6c226db08b489607",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111011/BOPL_20111011_043_043.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -247,7 +249,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111011/BOPL_20111011_043_043.pdf&e369475564a768d90aebbd064b8e772c419947fe1155c90b6c226db08b489607 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111011/BOPL_20111011_043_043.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111011/BOPL_20111011_043_043.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -255,10 +257,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2009-368369",
+   "id": "OR-2009-3a6634",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial de modificació (BOPL 179)",
    "data": "2009-12-22",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/12/20091222/BOPL_20091222_033_033.pdf&9f457886b0d1c2aa6b190a51926c5d8dc894f386be6aaa82b38fa65cfd58c4b8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/12/20091222/BOPL_20091222_033_033.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -266,7 +268,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/12/20091222/BOPL_20091222_033_033.pdf&9f457886b0d1c2aa6b190a51926c5d8dc894f386be6aaa82b38fa65cfd58c4b8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/12/20091222/BOPL_20091222_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/12/20091222/BOPL_20091222_033_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -274,10 +276,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-be8f5d",
+   "id": "OR-2008-ff95d1",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPL 54)",
    "data": "2008-04-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/04/20080415/BOPL_20080415_022_023.pdf&ea2aa43e2faf8569fc704afa4750ff6ca1435f0d87795b2c7ca88b57972b0d3a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/04/20080415/BOPL_20080415_022_023.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -285,7 +287,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/04/20080415/BOPL_20080415_022_023.pdf&ea2aa43e2faf8569fc704afa4750ff6ca1435f0d87795b2c7ca88b57972b0d3a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/04/20080415/BOPL_20080415_022_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/04/20080415/BOPL_20080415_022_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -293,10 +295,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-edbbc0",
+   "id": "OR-2008-b6f455",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial (BOPL 28)",
    "data": "2008-02-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/02/20080221/BOPL_20080221_049_049.pdf&90c8209193e9434cce0fce867081e58c17b4d9f69316ff3c5e02c536e7a08db2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/02/20080221/BOPL_20080221_049_049.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -304,7 +306,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/02/20080221/BOPL_20080221_049_049.pdf&90c8209193e9434cce0fce867081e58c17b4d9f69316ff3c5e02c536e7a08db2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/02/20080221/BOPL_20080221_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/02/20080221/BOPL_20080221_049_049.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -312,10 +314,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2007-d2744e",
+   "id": "OR-2007-d3cd5e",
    "titol": "Ordenança reguladora de la situació de les plaques per la captació d'energia solar tèrmica i aprofitament de les aigües pel reg dels jardins a les edificacions del municipi",
    "data": "2007-07-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/07/20070731/BOPL_20070731_021_021.pdf&18d1ddb29bc8f9bd2e0d55e9354d9a8a75da4298926e65b4d82f8beddd5e807a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/07/20070731/BOPL_20070731_021_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -323,7 +325,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/07/20070731/BOPL_20070731_021_021.pdf&18d1ddb29bc8f9bd2e0d55e9354d9a8a75da4298926e65b4d82f8beddd5e807a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/07/20070731/BOPL_20070731_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/07/20070731/BOPL_20070731_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -331,10 +333,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2007-2175f4",
+   "id": "OR-2007-b41dd5",
    "titol": "Ordenança reguladora de la situació de les plaques per la captació d'energia solar tèrmica i aprofitament de les aigües pel reg dels jardins a les edificacions del municipi — Aprovació inicial de modificació (BOPL 81)",
    "data": "2007-06-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070605/BOPL_20070605_018_018.pdf&7f1c8863f4d7274afd5ed856e5becbac6798be2df86279b3384e4ab56c6390f8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070605/BOPL_20070605_018_018.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -342,7 +344,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070605/BOPL_20070605_018_018.pdf&7f1c8863f4d7274afd5ed856e5becbac6798be2df86279b3384e4ab56c6390f8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070605/BOPL_20070605_018_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070605/BOPL_20070605_018_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -350,10 +352,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2007-ba02ca",
+   "id": "OR-2007-6af990",
    "titol": "Ordenança reguladora de la situació de les plaques per la captació d'energia solar tèrmica i aprofitament de les aigües pel reg dels jardins a les edificacions del municipi — Aprovació definitiva (BOPL 1)",
    "data": "2007-01-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_027_027.pdf&2c72ab71c1372c7a19888ea8c880d0016bc131fddee358c23e680c9c0539460a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_027_027.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -361,7 +363,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_027_027.pdf&2c72ab71c1372c7a19888ea8c880d0016bc131fddee358c23e680c9c0539460a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_027_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_027_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -369,10 +371,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2006-cab91b",
+   "id": "OR-2006-193e56",
    "titol": "Ordenança reguladora de la situació de les plaques per la captació d'energia solar tèrmica i aprofitament de les aigües pel reg dels jardins a les edificacions del municipi — Aprovació inicial (BOPL 149)",
    "data": "2006-11-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061102/BOPL_20061102_024_025.pdf&3d45bf17eacaced367937fe0591c9157beccda51b2b1bb292d7d7d0c389d2b40",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061102/BOPL_20061102_024_025.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -380,7 +382,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061102/BOPL_20061102_024_025.pdf&3d45bf17eacaced367937fe0591c9157beccda51b2b1bb292d7d7d0c389d2b40 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061102/BOPL_20061102_024_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061102/BOPL_20061102_024_025.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -388,10 +390,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-0bf610",
+   "id": "OR-2002-c95cfd",
    "titol": "Ordenança reguladora dels usos veinals de pastos dels Baixos Comunals de Riu",
    "data": "2002-03-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020314/BOPL_20020314_047_048.pdf&71db8e0c8ab8567fa1dfa4246ae2e4007e3f80f515505eac9fe944ff8e6f4dff",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020314/BOPL_20020314_047_048.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -399,7 +401,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020314/BOPL_20020314_047_048.pdf&71db8e0c8ab8567fa1dfa4246ae2e4007e3f80f515505eac9fe944ff8e6f4dff (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020314/BOPL_20020314_047_048.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020314/BOPL_20020314_047_048.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -4,7 +4,7 @@
   "nom": "Castell de l'Areny",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.castelldelareny.cat",
+  "web": "https://www.castelldelareny.cat",
   "slug_portal": "castelldelareny"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castelldelareny/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 37,
-  "amb_text": 32,
-  "sense_document": 3,
+  "amb_text": 34,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 142,
-  "ocr": 1
+  "pagines": 151,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-326fcc",
@@ -297,19 +299,19 @@
    "titol": "1 plaça de Peó de manteniment, Pla local d'ocupació 2024 — Llista d'admesos i exclosos. Tribunal (BOPB 0)",
    "data": "2024-07-25",
    "url": "http://bop.diba.cat/anuncio/3659436",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3659436",
+   "fitxer": "documents/CP-2024-f2e0bd.md",
+   "pagines": 2,
+   "paraules": 569,
+   "sha256": "b27dc61526415050",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17729430"
   },
   {
    "id": "CP-2024-d63fb2",
@@ -563,19 +565,19 @@
    "titol": "1 plaça de Peó de manteniment — Bases específiques. Convocatòria (BOPB 0)",
    "data": "2022-04-14",
    "url": "http://bop.diba.cat/anuncio/3219705",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3219705",
+   "fitxer": "documents/CP-2022-96749a.md",
+   "pagines": 7,
+   "paraules": 2802,
+   "sha256": "491e8d4d4b8b6083",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13192357"
   },
   {
    "id": "CP-2021-ef68d2",

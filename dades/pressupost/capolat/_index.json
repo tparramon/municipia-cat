@@ -4,7 +4,7 @@
   "nom": "Capolat",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.capolat.cat",
+  "web": "https://www.capolat.cat",
   "slug_portal": "capolat"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/capolat/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 122,
   "amb_text": 111,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 11,
   "pagines": 125,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-803a0e",
@@ -2136,10 +2138,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/353659"
   },
   {
-   "id": "PR-2010-41721b",
+   "id": "PR-2010-ee96b1",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPB 103)",
    "data": "2010-04-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100430/B902_20100430_075_076.pdf&ad74400ab058f8a10bc7c512e648d8300c4aadfb502db1759f993aaeb9172ac2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100430/B902_20100430_075_076.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2147,7 +2149,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100430/B902_20100430_075_076.pdf&ad74400ab058f8a10bc7c512e648d8300c4aadfb502db1759f993aaeb9172ac2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100430/B902_20100430_075_076.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100430/B902_20100430_075_076.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2155,10 +2157,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2010-c025a0",
+   "id": "PR-2010-468e7f",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPB 72)",
    "data": "2010-03-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100325/B901_20100325_021_021.pdf&8627f0155f95ca15ad4284ffaaf923ac4b5ca09cc61be73ca8ca549db5389684",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100325/B901_20100325_021_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2166,7 +2168,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100325/B901_20100325_021_021.pdf&8627f0155f95ca15ad4284ffaaf923ac4b5ca09cc61be73ca8ca549db5389684 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100325/B901_20100325_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100325/B901_20100325_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2174,10 +2176,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2010-bbca9a",
+   "id": "PR-2010-8d185b",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (DOGC 5593)",
    "data": "2010-03-23",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/03/20100323/10075092.pdf&fb209b629e337952060f5b4f1c9fa3d05aa27cfd259d7a31f38e15e3102bcee9",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/03/20100323/10075092.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2185,7 +2187,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/03/20100323/10075092.pdf&fb209b629e337952060f5b4f1c9fa3d05aa27cfd259d7a31f38e15e3102bcee9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/03/20100323/10075092.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/03/20100323/10075092.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2193,10 +2195,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2009-4c6e40",
+   "id": "PR-2009-45a29d",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPB 209)",
    "data": "2009-09-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/09/20090901/BOPB_20090901_037_037.pdf&c8cf9c5f1830668e4b7424dc8eb6a9b3ae9e2f1c9b0df089b8102c94d9c4526d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/09/20090901/BOPB_20090901_037_037.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2204,7 +2206,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/09/20090901/BOPB_20090901_037_037.pdf&c8cf9c5f1830668e4b7424dc8eb6a9b3ae9e2f1c9b0df089b8102c94d9c4526d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/09/20090901/BOPB_20090901_037_037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/09/20090901/BOPB_20090901_037_037.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2212,10 +2214,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2009-e0224a",
+   "id": "PR-2009-7abc77",
    "titol": "Pressupost i plantilla per a l'any 2008",
    "data": "2009-07-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090720/BOPB_20090720_059_059.pdf&17dec0e26bb030bf10a5e9fe5ff4987b6c3de182c94af177b1e452fc64c9189a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090720/BOPB_20090720_059_059.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2223,7 +2225,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090720/BOPB_20090720_059_059.pdf&17dec0e26bb030bf10a5e9fe5ff4987b6c3de182c94af177b1e452fc64c9189a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090720/BOPB_20090720_059_059.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090720/BOPB_20090720_059_059.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2231,10 +2233,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2008-ff4f0e",
+   "id": "PR-2008-e217eb",
    "titol": "Pressupost i plantilla per a l'any 2007",
    "data": "2008-04-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080428/BOPB_20080428_036_037.pdf&cbffe263ddb6fe58b2899574bed9505fcd8003e57329439a505aee750ea17dab",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080428/BOPB_20080428_036_037.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2242,7 +2244,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080428/BOPB_20080428_036_037.pdf&cbffe263ddb6fe58b2899574bed9505fcd8003e57329439a505aee750ea17dab (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080428/BOPB_20080428_036_037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080428/BOPB_20080428_036_037.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2250,10 +2252,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2007-34cef7",
+   "id": "PR-2007-3f92dd",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPB 191)",
    "data": "2007-08-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070810/BOPB_20070810_061_062.pdf&7e3b18f488eab12a7658c3f97aa4c2e5f367c29261aecedaa108380bcaf320c4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070810/BOPB_20070810_061_062.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2261,7 +2263,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070810/BOPB_20070810_061_062.pdf&7e3b18f488eab12a7658c3f97aa4c2e5f367c29261aecedaa108380bcaf320c4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070810/BOPB_20070810_061_062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070810/BOPB_20070810_061_062.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2269,10 +2271,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2007-482d42",
+   "id": "PR-2007-10b4ba",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPB 130)",
    "data": "2007-05-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070531/BOPB_20070531_026_026.pdf&cc42d1d1c7b976e62f667084c2da8186a2f2afab12e2ddea2362cd5a28ddd3e2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070531/BOPB_20070531_026_026.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2280,7 +2282,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070531/BOPB_20070531_026_026.pdf&cc42d1d1c7b976e62f667084c2da8186a2f2afab12e2ddea2362cd5a28ddd3e2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070531/BOPB_20070531_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070531/BOPB_20070531_026_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2288,10 +2290,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2006-eb8c6c",
+   "id": "PR-2006-53d8c2",
    "titol": "Pressupost i plantilla per a l'any 2005",
    "data": "2006-09-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/09/20060925/BOPB_20060925_048_048.pdf&fd08394a0e5b29186f363086449496c2279c0926b078919ace88c46b15d58555",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/09/20060925/BOPB_20060925_048_048.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2299,7 +2301,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/09/20060925/BOPB_20060925_048_048.pdf&fd08394a0e5b29186f363086449496c2279c0926b078919ace88c46b15d58555 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/09/20060925/BOPB_20060925_048_048.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/09/20060925/BOPB_20060925_048_048.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2307,10 +2309,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2005-248105",
+   "id": "PR-2005-19449c",
    "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva (BOPB 101)",
    "data": "2005-04-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050428/BOPB_20050428_042_043.pdf&e4996d362861e25887f040f57a23784c84da92cf3bc212c7b9dcee3db9e66aa4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050428/BOPB_20050428_042_043.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2318,7 +2320,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050428/BOPB_20050428_042_043.pdf&e4996d362861e25887f040f57a23784c84da92cf3bc212c7b9dcee3db9e66aa4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050428/BOPB_20050428_042_043.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050428/BOPB_20050428_042_043.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2326,10 +2328,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2005-8d7a08",
+   "id": "PR-2005-94f2be",
    "titol": "Pressupost i plantilla per a l'any 2004",
    "data": "2005-03-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050315/BOPB_20050315_024_024.pdf&c5abfb49760b68b77d914eaac1b11e467d1afff6d3cdfc8a23e28e8ccafc71eb",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050315/BOPB_20050315_024_024.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2337,7 +2339,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050315/BOPB_20050315_024_024.pdf&c5abfb49760b68b77d914eaac1b11e467d1afff6d3cdfc8a23e28e8ccafc71eb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050315/BOPB_20050315_024_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050315/BOPB_20050315_024_024.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

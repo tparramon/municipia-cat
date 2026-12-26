@@ -4,31 +4,31 @@
   "nom": "Lloar",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.lloar.altanet.org",
+  "web": "https://lloar.altanet.org",
   "slug_portal": "ellloar"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 348,
   "pagines": 135,
   "pagines_text": 33,
   "documents": 213,
-  "documents_text": 198,
+  "documents_text": 211,
   "sense_text": 102,
-  "errors": 14,
-  "paraules": 917823,
+  "errors": 1,
+  "paraules": 926814,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 29,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-10-21",
   "seccions_propies_amb_data": 1,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 1434
+  "pagines_pdf": 1470
  },
  "documents": [
   {
@@ -2192,6 +2192,25 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a6abf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43072",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4307270005/2016/095f5249-b784-4630-ad14-e5908a384260/01_Acta_2016.pdf",
+   "data": "2016",
+   "pdf": "https://media.seu-e.cat/acteca/4307270005/2016/095f5249-b784-4630-ad14-e5908a384260/01_Acta_2016.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 975,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "76f4a3f81f01b6691e9a1f036cec1ee8f34e39b33cc54a1b0aa23a0bed7848d2",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a6abf.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c00a89",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2227,25 +2246,6 @@
    "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9caa57.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a6abf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43072",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4307270005/2016/095f5249-b784-4630-ad14-e5908a384260/01_Acta_2016.pdf",
-   "data": "2016",
-   "pdf": "https://media.seu-e.cat/acteca/4307270005/2016/095f5249-b784-4630-ad14-e5908a384260/01_Acta_2016.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 975,
-   "pagines": 3,
-   "extraccio": "ocr",
-   "sha256": "76f4a3f81f01b6691e9a1f036cec1ee8f34e39b33cc54a1b0aa23a0bed7848d2",
-   "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a6abf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fe2088",
@@ -2284,25 +2284,6 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--64e326.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9643bb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43072",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4307270005/2015/7cb488a6-db83-48b4-9ad4-fe03597a0283/04_Acta%20Ple.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/4307270005/2015/7cb488a6-db83-48b4-9ad4-fe03597a0283/04_Acta%20Ple.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2391,
-   "pagines": 6,
-   "extraccio": "ocr",
-   "sha256": "c03cfceb7fdf58926c8d9804bd92ba1457b448d4e7dd225bb326558bbbf8bcbe",
-   "format": "pdf",
-   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9643bb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aca268",
@@ -2438,23 +2419,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--674a77.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--800676",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9643bb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43072",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4307270005/2011/7aa6f14e-7621-489f-a04b-19cb1a6c8f37/Acta%2011_06_2011.pdf",
-   "data": "2011",
-   "pdf": "https://media.seu-e.cat/acteca/4307270005/2011/7aa6f14e-7621-489f-a04b-19cb1a6c8f37/Acta%2011_06_2011.pdf",
+   "url": "https://media.seu-e.cat/acteca/4307270005/2015/7cb488a6-db83-48b4-9ad4-fe03597a0283/04_Acta%20Ple.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/4307270005/2015/7cb488a6-db83-48b4-9ad4-fe03597a0283/04_Acta%20Ple.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1018,
-   "pagines": 3,
+   "paraules": 2391,
+   "pagines": 6,
    "extraccio": "ocr",
-   "sha256": "8660f1413bcbaf16a1d15bd95c4337be432919e71028affa7fdb0eabc72e186a",
+   "sha256": "c03cfceb7fdf58926c8d9804bd92ba1457b448d4e7dd225bb326558bbbf8bcbe",
    "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--800676.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9643bb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c061bd",
@@ -2914,23 +2895,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--61bcfe.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--734f2b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--800676",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43072",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 62)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180328&anyp=2018&num=02834&v=i",
-   "data": "2018-03-28",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180328&anyp=2018&num=02834&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/7604475",
-   "paraules": 967,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4307270005/2011/7aa6f14e-7621-489f-a04b-19cb1a6c8f37/Acta%2011_06_2011.pdf",
+   "data": "2011",
+   "pdf": "https://media.seu-e.cat/acteca/4307270005/2011/7aa6f14e-7621-489f-a04b-19cb1a6c8f37/Acta%2011_06_2011.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1018,
    "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "6be3ef96abcd4b2f3b5e380733a4a7a2e66168f22dee782652e40a6f52e3e670",
+   "extraccio": "ocr",
+   "sha256": "8660f1413bcbaf16a1d15bd95c4337be432919e71028affa7fdb0eabc72e186a",
    "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--734f2b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--800676.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5d0391",
@@ -2952,23 +2933,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5d0391.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ad9b35",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--734f2b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "43072",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró del subministrament d'aigua i de la taxa d'escombraries / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190128&anyp=2019&num=00820&v=i",
-   "data": "2019-01-28",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190128&anyp=2019&num=00820&v=i",
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 62)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180328&anyp=2018&num=02834&v=i",
+   "data": "2018-03-28",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180328&anyp=2018&num=02834&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7604475",
-   "paraules": 2631,
-   "pagines": 9,
+   "paraules": 967,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "d9a6d10333eec9036076c837777f9367c96d52d5ff9bfe7bce76134e3075d395",
+   "sha256": "6be3ef96abcd4b2f3b5e380733a4a7a2e66168f22dee782652e40a6f52e3e670",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ad9b35.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--734f2b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--292b15",
@@ -3839,28 +3820,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--95372d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c1108f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ad9b35",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "43072",
-   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/359946",
-   "data": "2026-05-18",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359946",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/21441494",
-   "paraules": 379,
-   "pagines": 2,
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Padró del subministrament d'aigua i de la taxa d'escombraries / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190128&anyp=2019&num=00820&v=i",
+   "data": "2019-01-28",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190128&anyp=2019&num=00820&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/7604475",
+   "paraules": 2631,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "107659973cfa1b13f7316f27c5ce3c38e9e8ff6841d0570dbfa36e98379165e1",
+   "sha256": "d9a6d10333eec9036076c837777f9367c96d52d5ff9bfe7bce76134e3075d395",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c1108f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ad9b35.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c77c0c",
@@ -4655,6 +4631,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d563d.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c1108f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43072",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359946",
+   "data": "2026-05-18",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359946",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/21441494",
+   "paraules": 379,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "107659973cfa1b13f7316f27c5ce3c38e9e8ff6841d0570dbfa36e98379165e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c1108f.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--174cfd",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4701,30 +4701,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a6ef05.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--647772",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43072",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191121&anyp=2019&num=10294&v=i",
-   "data": "2019-11-21",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191121&anyp=2019&num=10294&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9433702",
-   "paraules": 213,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5e5a6e33de8793e8575479d19fbffb96d43baa03459acf0de928a5a56005726a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--647772.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b41aa5",
@@ -4799,6 +4775,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1222fd.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--647772",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43072",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191121&anyp=2019&num=10294&v=i",
+   "data": "2019-11-21",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191121&anyp=2019&num=10294&v=i",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9433702",
+   "paraules": 213,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5e5a6e33de8793e8575479d19fbffb96d43baa03459acf0de928a5a56005726a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--647772.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--85884a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4871,30 +4871,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--028d12.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa4fd3",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43072",
-   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació definitiva (BOPT 87)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180507&anyp=2018&num=03675&v=i",
-   "data": "2018-05-07",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180507&anyp=2018&num=03675&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/7445133",
-   "paraules": 294,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c62683997c55a679ffa85afb3e216f4ad2bd013a9e9108c033470ec96656426b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa4fd3.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed43f8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4943,28 +4919,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5a43db.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f83f09",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa4fd3",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43072",
-   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació definitiva (BOPT 90)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170511&anyp=2017&num=03493&v=i",
-   "data": "2017-05-11",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170511&anyp=2017&num=03493&v=i",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació definitiva (BOPT 87)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180507&anyp=2018&num=03675&v=i",
+   "data": "2018-05-07",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180507&anyp=2018&num=03675&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6704173",
+   "fitxa": "https://cido.diba.cat/normativa_local/7445133",
    "paraules": 294,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "82ea2e901e74fbd8d4116710e0aadc6c772d047779a7fda229e84746b1e5cf73",
+   "sha256": "c62683997c55a679ffa85afb3e216f4ad2bd013a9e9108c033470ec96656426b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f83f09.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aa4fd3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--92774f",
@@ -5135,28 +5111,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b7c10d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--967e98",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f83f09",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43072",
-   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPT 270)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=14248&ebop_any=2013",
-   "data": "2013-11-23",
-   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/126182",
+   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació definitiva (BOPT 90)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170511&anyp=2017&num=03493&v=i",
+   "data": "2017-05-11",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170511&anyp=2017&num=03493&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/444005",
-   "paraules": 232,
+   "fitxa": "https://cido.diba.cat/normativa_local/6704173",
+   "paraules": 294,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "bbda987e0114bb47769c6a34c2fda2b9ddb2f373d0f024287cbb75279c8a8c0e",
+   "sha256": "82ea2e901e74fbd8d4116710e0aadc6c772d047779a7fda229e84746b1e5cf73",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--967e98.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f83f09.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--09a526",
@@ -5735,6 +5711,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--122e13.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--967e98",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43072",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPT 270)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=14248&ebop_any=2013",
+   "data": "2013-11-23",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/126182",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/444005",
+   "paraules": 232,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bbda987e0114bb47769c6a34c2fda2b9ddb2f373d0f024287cbb75279c8a8c0e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--967e98.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--05371e",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5757,30 +5757,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--05371e.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb9477",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43072",
-   "titol": "Pressupost i plantilla per a l'any 2006 — Informació pública del compte general (BOPT 215)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/09/20070914/BOPT_20070914_060_060.pdf&500d2e255b2615e21b841abc5532601c6aae34747e16276b5c1017509ba35d10",
-   "data": "2007-09-14",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2007_09_20070914_BOPT_20070914_060_060.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/200353",
-   "paraules": 990,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "bcd5cd3a7cb36b787d72bc17c8ecb2bce11794c819fbb8270f64ee9f162497aa",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb9477.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a332c",
@@ -6070,23 +6046,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eeff33.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--79e1dc",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb9477",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43072",
-   "titol": "Borsa de treball de places de Vigilant municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "http://tauler.seu-e.cat/detall?idEns=4307270005&idEdicte=572005",
-   "data": "2025-06-16",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Informació pública del compte general (BOPT 215)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/09/20070914/BOPT_20070914_060_060.pdf&500d2e255b2615e21b841abc5532601c6aae34747e16276b5c1017509ba35d10",
+   "data": "2007-09-14",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2007_09_20070914_BOPT_20070914_060_060.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/19601213",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=4307270005&idEdicte=572005"
+   "fitxa": "https://cido.diba.cat/normativa_local/200353",
+   "paraules": 990,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bcd5cd3a7cb36b787d72bc17c8ecb2bce11794c819fbb8270f64ee9f162497aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb9477.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2538f7",
@@ -6096,35 +6077,43 @@
    "titol": "Borsa de treball de places de Vigilant municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova — Entrevista: 23/06/2025 (TA 0)",
    "url": "http://tauler.seu-e.cat/detall?idEns=4307270005&idEdicte=572877",
    "data": "2025-06-19",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/9943202c-7cfc-48b0-8057-389cc54567c9/info?ens=4307270005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19601213",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=4307270005&idEdicte=572877"
+   "paraules": 747,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3f9e5f098002613719e6e87fcc8b7a81b9f90669632a3237b105bc5cc4b74a51",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2538f7.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d268f4",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--79e1dc",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43072",
-   "titol": "Borsa de treball de places de Vigilant municipal — Resolució de la convocatòria (TA 0)",
-   "url": "http://tauler.seu-e.cat/detall?idEns=4307270005&idEdicte=573589",
-   "data": "2025-06-23",
-   "pdf": null,
+   "titol": "Borsa de treball de places de Vigilant municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "http://tauler.seu-e.cat/detall?idEns=4307270005&idEdicte=572005",
+   "data": "2025-06-16",
+   "pdf": "https://tauler.seu-e.cat/api/documents/7cd4f5ec-f5d8-4018-8612-ca2da9ae397c/info?ens=4307270005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19601213",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=4307270005&idEdicte=573589"
+   "paraules": 876,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "195cd398ac86656a5f74d2b6c2f426eec57b6c4d46c38b0d2d9e19e94b745445",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--79e1dc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--848a1c",
@@ -6150,6 +6139,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--848a1c.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d268f4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43072",
+   "titol": "Borsa de treball de places de Vigilant municipal — Resolució de la convocatòria (TA 0)",
+   "url": "http://tauler.seu-e.cat/detall?idEns=4307270005&idEdicte=573589",
+   "data": "2025-06-23",
+   "pdf": "https://tauler.seu-e.cat/api/documents/8c4ba007-2e4b-4c51-b4f6-7d5c30ad7c97/info?ens=4307270005",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/19601213",
+   "paraules": 500,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "daaab0f963b89d5dec41e275915527fbd008cf7a7785e42b6c1887daf8f6a9b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d268f4.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f124fa",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6157,35 +6169,20 @@
    "titol": "1 plaça de Secretari interventor de l'agrupació de les entitats locals del Lloar i la Vilella — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=469883&idens=4307270005",
    "data": "2023-12-18",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/ee3f1443-bdc5-4454-9734-71bf969ec805/info?ens=4307270005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16367146",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=469883&idens=4307270005"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6db67e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43072",
-   "titol": "1 plaça de Secretari interventor de l'agrupació de les entitats locals del Lloar i la Vilella — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=473425&idens=4317320002",
-   "data": "2024-01-09",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/16367146",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=473425&idens=4317320002"
+   "paraules": 932,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "346a15dd0fc12a8b1031accfed518f168f2abee88a73f1d8fc4f20d1099acb12",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f124fa.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5ce793",
@@ -6333,16 +6330,20 @@
    "titol": "1 plaça d'Administratiu — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=466059&idens=4307270005",
    "data": "2023-11-27",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/37670223-d6bf-4367-89c8-92feb17a91dc/info?ens=4307270005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13589104",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=466059&idens=4307270005"
+   "paraules": 527,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "867fd6e8485d253e076bee72637bd8fd69d0fe893b1921bc66c46990065bb866",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eef923.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bb3f30",
@@ -6368,23 +6369,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bb3f30.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--43a569",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6db67e",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43072",
-   "titol": "Borsa de treball de places de Vigilant municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=438146&idens=4307270005",
-   "data": "2023-06-26",
-   "pdf": null,
+   "titol": "1 plaça de Secretari interventor de l'agrupació de les entitats locals del Lloar i la Vilella — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=473425&idens=4317320002",
+   "data": "2024-01-09",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e4693d44-69b2-4abe-bad6-22a3c2951fe1/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/15606677",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=438146&idens=4307270005"
+   "fitxa": "https://cido.diba.cat/oposicions/16367146",
+   "paraules": 828,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6b1202b0dd7cd3c9197e64beee4b8e7d84efa6d0936c96ee0e37ce127a67eae9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6db67e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--70c2c0",
@@ -6440,16 +6445,43 @@
    "titol": "2 places d'Agent cívic pel control d'accés i vigilància de la piscina municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=367032&idens=4307270005",
    "data": "2022-06-17",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/54eb469e-e54f-4e7c-95e1-a6711d31fae7/info?ens=4307270005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13489843",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=367032&idens=4307270005"
+   "paraules": 440,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3589e20f6cb7d7badc7ec6d08d4242ef9d8a61dc21c9db8c34adb9236bb4869e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e9f856.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--43a569",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43072",
+   "titol": "Borsa de treball de places de Vigilant municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=438146&idens=4307270005",
+   "data": "2023-06-26",
+   "pdf": "https://tauler.seu-e.cat/api/documents/678b6b4f-9d13-4305-9273-3433d684f9d0/info?ens=4307270005",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15606677",
+   "paraules": 762,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0bf0df641cfeab72c85c3e57eef6223ec315f2dadf7a8ba045a96e625e4df904",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--43a569.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6ccd3",
@@ -6459,35 +6491,20 @@
    "titol": "2 places d'Agent cívic pel control d'accés i vigilància de la piscina municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=367332&idens=4307270005",
    "data": "2022-06-20",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/03f552fb-b4ed-4a06-8490-3a066a6135ca/info?ens=4307270005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13489843",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=367332&idens=4307270005"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4a0268",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43072",
-   "titol": "2 places d'Agent cívic per realitzar les tasques de control d'accés i aforament i neteja de les piscines municipals — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=306773&idens=4307270005",
-   "data": "2021-06-15",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/11892944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=306773&idens=4307270005"
+   "paraules": 494,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "34ca1bb5128a148fa5bd946ea9963955fb64af552b17f9afd3912020f146ef2c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6ccd3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--11e71b",
@@ -6559,6 +6576,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4e6c1c.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4a0268",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43072",
+   "titol": "2 places d'Agent cívic per realitzar les tasques de control d'accés i aforament i neteja de les piscines municipals — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=306773&idens=4307270005",
+   "data": "2021-06-15",
+   "pdf": "https://tauler.seu-e.cat/api/documents/c54ff51a-30ce-4c6a-8ed3-8a88cfb35683/info?ens=4307270005",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11892944",
+   "paraules": 1248,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1e28a146905644f0536489141d9f2ac67b3d4e26bb30315cd35fcfd77bd70c55",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4a0268.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1d17a3",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6566,35 +6606,20 @@
    "titol": "1 plaça de Secretari interventor de l'Agrupació de municipis del Lloar-Gratallops-Torroja — Modificació — Error tipogràfic (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=293483&idens=4307270005",
    "data": "2021-03-31",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/bf52265f-afd6-4ca4-bd9e-71f6fd318e1a/info?ens=4307270005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11403502",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=293483&idens=4307270005"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1b20df",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43072",
-   "titol": "1 plaça de Secretari interventor de l'Agrupació de municipis del Lloar-Gratallops-Torroja — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=295596&idens=4307270005",
-   "data": "2021-04-15",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/11403502",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=295596&idens=4307270005"
+   "paraules": 212,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "da351046ed7ea27fe2d390c008b7b4ec71a37717936826b3c3e3a88e62a2db37",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1d17a3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fed76b",
@@ -6620,23 +6645,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fed76b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a97577",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1b20df",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43072",
-   "titol": "1 plaça de Secretari interventor de l'Agrupació de municipis del Lloar-Gratallops-Torroja — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=299001&idens=4307270005",
-   "data": "2021-05-05",
-   "pdf": null,
+   "titol": "1 plaça de Secretari interventor de l'Agrupació de municipis del Lloar-Gratallops-Torroja — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=295596&idens=4307270005",
+   "data": "2021-04-15",
+   "pdf": "https://tauler.seu-e.cat/api/documents/efd483f5-406c-4858-bb26-d9fd714b2dac/info?ens=4307270005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11403502",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=299001&idens=4307270005"
+   "paraules": 823,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "75cd9d214b21c93bdfe29b232b864d520010f6ac32fde1e0d0f046dbf8e19b25",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1b20df.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f82600",
@@ -6655,7 +6684,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/10274508",
    "estat": "error",
    "paraules": 0,
-   "motiu": "HostBloquejat: lloar.altanet.org: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "motiu": "ValueError: Cap document a http://www.lloar.altanet.org/noticies/oferta-de-treball"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--9313a1",
@@ -6904,7 +6933,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--b7d8f7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a97577",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43072",
+   "titol": "1 plaça de Secretari interventor de l'Agrupació de municipis del Lloar-Gratallops-Torroja — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=299001&idens=4307270005",
+   "data": "2021-05-05",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6ef2f243-5977-4ffd-9519-aea0e63aae16/info?ens=4307270005",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11403502",
+   "paraules": 602,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7bf9be3a6bacdba46fe4b5b82b5fea211754131b23f16af8ed8ebf120e7f2c6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a97577.md"
   }
  ],
- "pendents": 14
+ "pendents": 1
 }
