@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 140,
-  "amb_text": 139,
+  "total": 142,
+  "amb_text": 141,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 3254,
+  "pagines": 3298,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-789cf9",
@@ -2685,6 +2685,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-8c0dd5",
+   "titol": "Acta del Ple ordinària del 26 de octubre de 2010",
+   "data": "2010-10-26",
+   "url": "https://media.seu-e.cat/acteca/808500000/2010/c2ae5b92-1e54-4b3d-ad3a-cf12bd908f84/ACTA%2026-10-2010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/808500000/2010/c2ae5b92-1e54-4b3d-ad3a-cf12bd908f84/ACTA%2026-10-2010.pdf",
+   "fitxer": "documents/AP-2010-8c0dd5.md",
+   "pagines": 27,
+   "paraules": 9833,
+   "sha256": "d82f2d1915f42e85",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-7a46a6",
+   "titol": "Acta del Ple extraordinària del 5 de octubre de 2010",
+   "data": "2010-10-05",
+   "url": "https://media.seu-e.cat/acteca/808500000/2010/90c06014-f3f5-4e49-bbe5-cd72ceaf77b8/ACTA%2005-10-2010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/808500000/2010/90c06014-f3f5-4e49-bbe5-cd72ceaf77b8/ACTA%2005-10-2010.pdf",
+   "fitxer": "documents/AP-2010-7a46a6.md",
+   "pagines": 17,
+   "paraules": 5864,
+   "sha256": "3d7ea868eaac94ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
    "motor": "3",
    "fitxa": null
   }

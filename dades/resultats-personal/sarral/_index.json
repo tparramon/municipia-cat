@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 90,
-  "amb_text": 82,
+  "total": 92,
+  "amb_text": 84,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 6,
-  "pagines": 400,
+  "pagines": 412,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-9f90a3",
@@ -1737,6 +1737,44 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2018-0504cf",
+   "titol": "1 plaça de Tècnic d'administració general adscrit a l'Àrea de Secretaria-Intervenció — Bases específiques. Convocatòria. Temari (BOPT 6)",
+   "data": "2018-01-09",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180109&anyp=2018&num=00008&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180109&anyp=2018&num=00008&v=i",
+   "fitxer": "documents/RP-2018-0504cf.md",
+   "pagines": 11,
+   "paraules": 8857,
+   "sha256": "7ec5d8f69b993e03",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7079417"
+  },
+  {
+   "id": "RP-2017-4099b2",
+   "titol": "1 plaça de Tècnic d'administració general adscrit a l'Àrea de Secretaria-Intervenció — Oferta pública (BOPT 108)",
+   "data": "2017-06-06",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170606&anyp=2017&num=04506&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170606&anyp=2017&num=04506&v=i",
+   "fitxer": "documents/RP-2017-4099b2.md",
+   "pagines": 1,
+   "paraules": 263,
+   "sha256": "503f656e0b525536",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7079417"
   }
  ]
 }
