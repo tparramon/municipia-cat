@@ -1,0 +1,223 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--29800f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08208"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2755/2021_11_2755_0.pdf"
+data: "2021"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2755/2021_11_2755_0.pdf"
+pagines: 6
+paraules: 1355
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de
+Sant Esteve Sesrovires
+
+CONVENI DE COL:LABORACIÓ ENTRE L'AJUNTAMENT DE SANT ESTEVE
+SESROVIRES I L'ASSOCIACIÓ FEM GYM SANT ESTEVE SESROVIRES PER A LA
+REALITZACIÓ D'ACTIVITATS ESPORTIVES DURANT LA TEMPORADA 2021-2022
+
+Sant Esteve Sesrovires, a 1 de juliol de 2021.
+
+REUNITS
+
+D'una part, l'lim. Sr. Enric Carbonell i Jorba, alcalde de Sant Esteve Sesrovires, les
+circumstàncies personals de la qual s'ometen per raó del càrrec, actuant en la seva
+representació de l'Ajuntament de Sant Esteve Sesrovires, d'ara en endavant "l'Ajuntament",
+en virtut de les facultats que li són conferides per l'article 53 del Text refós de la Llei
+municipal i de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d'abril.
+
+l d'altra part, Victor Muniesa Artigas, amb NIF número II en nom i representació
+de l'Associació Fem Gym Sant Esteve Sesrovires, amb domicili social a
+, d'ara en endavant "l'entitat".
+
+Ambdues parts es reconeixen mútuament capacitat legal suficient per obligar-se i signar
+aquest conveni.
+
+MANIFESTEN
+
+l.. Que l'Ajuntament està interessat en el foment d'activitats educatives no formals, i
+esportives no professionals, al seu municipi per tal de satisfer les necessitats i aspiracions
+de la comunitat veinal en el període no lectiu de la temporada 2021-2022, tenint
+competència en aquests àmbits, en el marc de la Llei 7/1985, de 2 d'abril, reguladora de les
+bases de règim local.
+
+ll.- Que l'entitat té com objecte social la pràctica de la gimnàstica, i està interessada en la
+romoció de l'educació en el lleure i/o de la salut per mitjà de l'esport no professional.
+
+<!-- pàgina 2 -->
+
+En consequència, les parts signen el present conveni per autoritzar l'ús temporal de diverses
+instal-lacions municipals per la realització d'activitats esportives durant la temporada 2021-
+2022, que es subjectarà a les seguents,
+
+CLÀUSULES
+
+PRIMERA. OBJECTE
+
+Aquest conveni té per objecte regular la col-laboració entre l'Ajuntament de Sant Esteve
+Sesrovires i l'entitat per realitzar les activitats esportives (entrenaments i competicions
+esportives) de la temporada 2021-2022, i autoritzar l'ús temporal d'instal:lacions, de titularitat
+municipal, per a la seva execució.
+
+SEGONA. DRETS Il OBLIGACIONS DE LES PARTS
+
+Per part de l'entitat
+
+a)
+
+b)
+
+L'entitat té dret a usar i gaudir de les instal-lacions de titularitat municipal seguents,
+conforme al seu ús i destinació:
+Pavelló Poliesportiu
+— — Pista Poliesportiva Francesc Castellet
+— Camp de Futbol
+— — Pistes de Volei Platja
+— — Pistes de Pàdel
+instal-lacions Esportives Ca n'Amat
+— — Escola La Roureda
+— — Escola Vinya del Sastret
+
+Contractar el personal necessari per al desenvolupament de les activitats, complint
+amb les titulacions i ràtios recollides a la normativa d'aplicació. En el seu cas, haurà
+d'existir personal capacitat en la pràctica de primers auxilis i d'evacuació en casos
+d'emergència, segons la normativa d'aplicació.
+
+Facilitar a l'Ajuntament, en cas que es requereixi, tota la documentació laboral i
+contractual que l'entitat hagi produit per al desenvolupament de les activitats.
+
+L'entitat haurà d'adoptar totes les mesures i condicions de seguretat, higiene,
+sanitàries i de control previstes amb caràcter general en l'ordenament jurídic, així
+com aquelles específiques recollides en els decrets i resolucions específiques
+derivades per la gestió de la situació de crisis sanitària ocasionada per la COVID-19.
+
+<!-- pàgina 3 -->
+
+e) L'entitat vetllarà pel manteniment, en tot moment, de les instal-lacions municipals, el
+seu estat de funcionament i conservació, per tal d'evitar riscos per a la seguretat del
+personal al seu servei, de les persones usuàries i la població en general. En cas, de
+qualsevol avaria o desperfecte haurà de comunicar-ho, de forma immediata, a
+l'Ajuntament.
+
+f Permetre i facilitar les inspeccions i comprovacions que s'acordin pels òrgans
+competents, havent d'executar les mesures correctores que, si escau, fossin
+imposades com a consequència de la inspecció.
+
+g) Tenir a disposició del personal encarregat de les tasques d'inspecció tota la
+documentació que s'estableixi reglamentàriament.
+
+h) Comptar amb un protocol de comunicació entre l'equip de dirigents de les activitats i
+els serveis de salut (CAP) per qualsevol incidència, especialment les relacionades
+amb la COVID-19.
+
+i) Complir els horaris de cessió de les instal-lacions municipals que seran:
+— Sala Vinya Sastret: dilluns i dimecres, de 16.30 a 19.30 hores. Del 13 de
+setembre de 2021 al 22 de juny de 2022.
+Excepte dies festius, vacances de nadal i setmana santa.
+— Competicions esportives: segons els calendaris de competició oficials i les
+sol-licituds per partits i activitats de preparació.
+
+j) Informar a l'Ajuntament dels preus per les activitats esportives de la temporada 2021-
+2022. La proposta de preus, en la mesura del possible, hauria de ser similar a anys
+anteriors, per a no crear molta diferència entre les diverses activitats organitzades.
+S'informarà, també de les bonificacions, si n'hi ha.
+
+R) Informar a les persones usuàries de forma adequada, i amb l'antelació necessària,
+de qualsevol variació significativa de de les activitats programades.
+
+Per part de l'Ajuntament
+
+). Comptar amb serveis de vigilància, neteja i desinfecció de les instal-lacions
+municipals.
+
+m) Respondre dels danys i perjudicis que puguin produir-se com a consequència de les
+característiques de les instal-lacions municipals autoritzades per a l'ús de les entitats.
+
+n) Tenir contractada una assegurança de responsabilitat civil per cobrir els possibles
+danys personals i materials ocasionats a les persones usuàries i a terceres persones
+derivats de la utilització de les instal:lacions.
+
+<!-- pàgina 4 -->
+
+o) L'Ajuntament no exigirà cap prestació econòmica per l'ús de les instal-lacions
+municipals, ni participarà de cap manera del contingut de les obligacions, inclosos els
+impagaments de les persones usuàries, del règim econòmic de les entitats. El valor
+dels horaris de cessió dels equipaments acordats en aquest conveni, segons
+l'Ordenança Fiscal Número 20 (taxa reguladora per l'ús de les instal-lacions, les
+activitats i els serveis esportius municipals), és de 7.680,00€.
+
+TERCERA. VIGÈNCIA
+
+Aquest conveni té una vigència des del dia 13 de setembre de 2021 i fins el dia 22 de juny de
+2022.
+
+QUARTA. COMPROMISOS ECONÒMICS
+
+Aquest conveni no genera cap compromís econòmic per l'Ajuntament de Sant Esteve
+Sesrovires.
+
+CINQUENA. SISTEMA DE SEGUIMENT
+
+Es constitueix una comissió mixta entre l'Ajuntament de Sant Esteve Sesrovires i l'entitat
+que estarà integrada:
+
+Per l'Ajuntament de Sant Esteve Sesrovires:
+— regidor d'esports
+- tècnic d'esports
+
+Per l'entitat:
+Victor Muniesa, president de l'entitat
+
+IS coorcinadora de l'entitat
+
+questa comissió mixta tindrà, entre d'altres, les segients funcions:
+
+X — Concretar i desenvolupar l'execució de les clàusules d'aquest conveni.
+Resoldre els dubtes que sorgeixin en la interpretació del conveni.
+Proposar les modificacions que es considerin oportunes.
+
+SISENA. CAUSES MODIFICATIVES I RESOLUCIÓ DEL CONVENI
+El conveni es podrà modificar, durant la seva vigència, per mutu acord de les parts.
+El conveni es resoldrà per les causes seguents:
+
+— — Pel transcurs del termini de vigència del conveni.
+— — Per l'incompliment de qualsevol de les obligacions previstes a les seves clàusules.
+
+<!-- pàgina 5 -->
+
+Per mutu acord de les parts, mitjançant notificació per escrit a l'altra part amb 10 dies
+d'antelació.
+
+Per decisió judicial declaratòria de la nul-litat del conveni.
+
+Per qualsevol altra causa que prevegi la normativa vigent d'aplicació
+
+SETENA. RÈGIM JURÍDIC
+
+Aquest conveni constitueix l'acord total de les parts.
+
+El conveni té naturalesa administrativa i, en defecte de les seves clàusules, s'aplicarà el Dret
+administratiu i, en últim terme, el Dret privat. En cas de discrepància que no pugui ser resolta
+de comú acord, seran competents per resoldre-la els jutjats i tribunals de l'ordre jurisdiccional
+
+contenciós-administratiu.
+
+l com a prova de conformitat i d'acceptació, ambdues parts signen el present Conveni per
+duplicat exemplar i a un sol efecte, en el lloc i en la data assenyalats en l'encapçalament.
+
+Enric Carbonell Jorba
+Alcalde de Sant Esteve Sesrovires
+
+President de PAssociació Fem Gym Sant
+Esteve Sesrovires
+
+A Sant Esteve Sesrovires, en lloc i data assenyalats a l'encapçalament
+
+63)
+
