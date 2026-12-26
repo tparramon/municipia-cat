@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17140",
-   "titol": "Calendari fiscal per exercici 2016",
-   "url": "https://seu-e.cat/documents/2091992/5814860/Calendari+fiscal+per+exercici+2016.pdf/333dd2e8-e93d-49f2-a8f5-c54b9900f5af",
-   "data": "2016",
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/Calendari+fiscal+per+exercici+2016.pdf/333dd2e8-e93d-49f2-a8f5-c54b9900f5af",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "paraules": 253,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a1d55b9442abcb80702ae39589aa4e4c477a52d09d7faeee392a6a3501a46ce4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2228,6 +2210,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17140",
+   "titol": "Calendari fiscal per exercici 2016",
+   "url": "https://seu-e.cat/documents/2091992/5814860/Calendari+fiscal+per+exercici+2016.pdf/333dd2e8-e93d-49f2-a8f5-c54b9900f5af",
+   "data": "2016",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/Calendari+fiscal+per+exercici+2016.pdf/333dd2e8-e93d-49f2-a8f5-c54b9900f5af",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "paraules": 253,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a1d55b9442abcb80702ae39589aa4e4c477a52d09d7faeee392a6a3501a46ce4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -2240,6 +2240,40 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 1 IBI urbana i rústica 2017",
+   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7050,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "OF núm 1 IBI urbana i rústica 2017"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
@@ -2290,40 +2324,6 @@
      ]
     },
     "detall": "OF núm 2 IAE"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 1 IBI urbana i rústica 2017",
-   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 7050,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "exercici": 2017,
-    "detall": "OF núm 1 IBI urbana i rústica 2017"
    }
   },
   {
@@ -2459,39 +2459,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 7 Taxa expedició documents administratius",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1907,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "f2f53f599c9f99d10ecabccd9d47d46745eddf47c99c7ad49c5f911694df71b7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b.md",
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-DOCUMENTS": [
-      "7"
-     ]
-    },
-    "detall": "OF núm 7 Taxa expedició documents administratius"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f92814",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2555,6 +2522,39 @@
      ]
     },
     "detall": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 7 Taxa expedició documents administratius",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1907,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f2f53f599c9f99d10ecabccd9d47d46745eddf47c99c7ad49c5f911694df71b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "OF núm 7 Taxa expedició documents administratius"
    }
   },
   {
@@ -3063,24 +3063,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2013 - REGLAMENT D'ÚS I GESTIÓ DEL SERVEI DE DEIXALLERIA DEL PORT DE LA SELVA",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+D%27%C3%9AS+I+GESTI%C3%93+DEL+SERVEI+DE+DEIXALLERIA+DEL+PORT+DE+LA+SELVA.pdf/f371a633-243f-4228-8126-542f2b0f2a29",
-   "data": "2013",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+D%27%C3%9AS+I+GESTI%C3%93+DEL+SERVEI+DE+DEIXALLERIA+DEL+PORT+DE+LA+SELVA.pdf/f371a633-243f-4228-8126-542f2b0f2a29",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 6266,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "e616089786e9fea94aef1a0c72b1726511a995d0d5d67f0f2725e29597327c45",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3097,6 +3079,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "2013 - REGLAMENT D'ÚS I GESTIÓ DEL SERVEI DE DEIXALLERIA DEL PORT DE LA SELVA",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+D%27%C3%9AS+I+GESTI%C3%93+DEL+SERVEI+DE+DEIXALLERIA+DEL+PORT+DE+LA+SELVA.pdf/f371a633-243f-4228-8126-542f2b0f2a29",
+   "data": "2013",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+D%27%C3%9AS+I+GESTI%C3%93+DEL+SERVEI+DE+DEIXALLERIA+DEL+PORT+DE+LA+SELVA.pdf/f371a633-243f-4228-8126-542f2b0f2a29",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 6266,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "e616089786e9fea94aef1a0c72b1726511a995d0d5d67f0f2725e29597327c45",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714",
@@ -3117,24 +3117,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2009 - Modificació Reglament general del servei municipal d'abastament domiciliari d'aigua",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba",
-   "data": "2009",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 2308,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "c9744a1389ce1c3f2df67aa81563327b5166c9c65741ce5c6382626edd8cf232",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3151,6 +3133,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "2009 - Modificació Reglament general del servei municipal d'abastament domiciliari d'aigua",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba",
+   "data": "2009",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2308,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c9744a1389ce1c3f2df67aa81563327b5166c9c65741ce5c6382626edd8cf232",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6596c3",
@@ -3393,25 +3393,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--ded654.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "Plànols Pla Especial",
-   "url": "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb0875-dc96-4564-b016-de40ef3fa708",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb0875-dc96-4564-b016-de40ef3fa708",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 2773,
-   "pagines": 18,
-   "extraccio": "mixt",
-   "sha256": "68c2559896c290c3adcdc7795eafed6e6535a248553b80ac10c4ea20fcdb1855",
-   "format": "pdf",
-   "avisos": "17 de 18 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b1dc65",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3429,6 +3410,25 @@
    "avisos": "24 de 113 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b1dc65.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "Plànols Pla Especial",
+   "url": "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb0875-dc96-4564-b016-de40ef3fa708",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb0875-dc96-4564-b016-de40ef3fa708",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 2773,
+   "pagines": 18,
+   "extraccio": "mixt",
+   "sha256": "68c2559896c290c3adcdc7795eafed6e6535a248553b80ac10c4ea20fcdb1855",
+   "format": "pdf",
+   "avisos": "17 de 18 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa56e7",
@@ -3482,6 +3482,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0e625b.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--6bf903",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "Publicació al BOP 26-10-2016",
+   "url": "https://seu-e.cat/documents/2091992/5815144/Publicaci%C3%B3+al+BOP+26-10-2016.pdf/e52e9825-ff76-4099-8b27-9b13ffd93a1e",
+   "data": "2016-10-26",
+   "pdf": "https://seu-e.cat/documents/2091992/5815144/Publicaci%C3%B3+al+BOP+26-10-2016.pdf/e52e9825-ff76-4099-8b27-9b13ffd93a1e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 388,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4bd8ce36dd069a85b0d2d73957069dd32209c49799bdf8b1983f25cc1ced9dbc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--6bf903.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--52771f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3499,24 +3517,6 @@
    "avisos": "6 de 15 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--52771f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--6bf903",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "Publicació al BOP 26-10-2016",
-   "url": "https://seu-e.cat/documents/2091992/5815144/Publicaci%C3%B3+al+BOP+26-10-2016.pdf/e52e9825-ff76-4099-8b27-9b13ffd93a1e",
-   "data": "2016-10-26",
-   "pdf": "https://seu-e.cat/documents/2091992/5815144/Publicaci%C3%B3+al+BOP+26-10-2016.pdf/e52e9825-ff76-4099-8b27-9b13ffd93a1e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 388,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "4bd8ce36dd069a85b0d2d73957069dd32209c49799bdf8b1983f25cc1ced9dbc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--6bf903.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8ba63",
