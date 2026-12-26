@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 189
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L’Ajuntament està organitzat amb 5 regidors/es que s'encarreguen de les diferents àrees municipals:
 

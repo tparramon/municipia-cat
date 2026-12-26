@@ -8,10 +8,10 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2016-03-17"
 pagines: 1
-paraules: 37
+paraules: 51
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Ajuntament de Cantallops | Nissan | NP300 Pick up | Camió caixa oberta | 2011 | 1 |  |

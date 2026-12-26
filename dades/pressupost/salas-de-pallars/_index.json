@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/salasdepallars/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 90,
   "amb_text": 89,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 106,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-77d69c",
@@ -1376,10 +1378,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258616"
   },
   {
-   "id": "PR-2007-d4621e",
+   "id": "PR-2007-e590c7",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de modificació de crèdit — 1/06 (BOPL 131)",
    "data": "2007-09-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070913/BOPL_20070913_009_009.pdf&1f7b16965fca0b844ee57d66d47ba9ea99396ea070cd3631cccd55b86ef9c4fe",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070913/BOPL_20070913_009_009.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1387,7 +1389,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070913/BOPL_20070913_009_009.pdf&1f7b16965fca0b844ee57d66d47ba9ea99396ea070cd3631cccd55b86ef9c4fe (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070913/BOPL_20070913_009_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070913/BOPL_20070913_009_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

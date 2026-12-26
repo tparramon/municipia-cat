@@ -10,7 +10,7 @@ data: "2021-11-12"
 pagines: 1
 paraules: 381
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | TITULAR COMPETÈNCIA | ÒRGAN EN QUI ES DELEGA | ATRIBUCIÓ DELEGADA | ARTICLE |
 | --- | --- | --- | --- |

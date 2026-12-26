@@ -11,7 +11,7 @@ font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 196
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | NIF del beneficiari | Beneficiari | Descripció | Data de concessió | Àmbit | Convocatòria | Base reguladora | Import concedit | Import pagat | Import retornat | Informe fiscalització | Enllaç | Documents | Més informació |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

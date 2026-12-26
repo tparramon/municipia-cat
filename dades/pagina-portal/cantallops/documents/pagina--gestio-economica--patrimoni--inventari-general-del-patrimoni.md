@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment, l'Inventari Municipal de Béns i Drets de l'Ajuntament de Cantallops es troba en procés d'actualització. A la conclusió de les tasques en aquest apartat podreu disposar de les fitxes que componen l'esmentat Inventari.

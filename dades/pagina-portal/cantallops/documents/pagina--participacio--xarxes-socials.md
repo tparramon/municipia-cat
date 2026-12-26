@@ -9,20 +9,16 @@ url: "https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia/participa
 data: "2016-02-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 31
+paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-Facebook
+|  |  |
+| --- | --- |
+| Facebook Ajuntament de Cantallops | [https://www.facebook.com/ajuntamentcantallops](https://www.facebook.com/ajuntamentcantallops) |
+| Twitter @AjCantallops | [https://twitter.com/AjCantallops](https://twitter.com/AjCantallops) |
 
-Ajuntament de Cantallops
-
-|
- | [https://www.facebook.com/ajuntamentcantallops](https://www.facebook.com/ajuntamentcantallops) |
-| Twitter
-
-@AjCantallops |
- | [https://twitter.com/AjCantallops](https://twitter.com/AjCantallops) |
-
-| Facebook Ajuntament de Cantallops | https://www.facebook.com/ajuntamentcantallops [https://www.facebook.com/ajuntamentcantallops](https://www.facebook.com/ajuntamentcantallops) |
-| Twitter @AjCantallops | https://twitter.com/AjCantallops [https://twitter.com/AjCantallops](https://twitter.com/AjCantallops) |
+|  |  |
+| --- | --- |
+| Facebook Ajuntament de Cantallops | [https://www.facebook.com/ajuntamentcantallops](https://www.facebook.com/ajuntamentcantallops) |
+| Twitter @AjCantallops | [https://twitter.com/AjCantallops](https://twitter.com/AjCantallops) |

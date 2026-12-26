@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43112"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 255
+paraules: 315
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Ordenanca_fiscal_num.1.Reguladora_de_impost_bens_immobles.pdf](https://seu-e.cat/documents/27701/4975739/Ordenanca_fiscal_num.1.Reguladora_de_impost_bens_immobles.pdf/22347ab1-b274-45be-8c01-41621dfced33)
 
@@ -60,3 +60,9 @@ motor: "5"
 - [Descarrega Ordenanca_fiscal_num.27.Reguladora_de_contribucions_especials.pdf](https://seu-e.cat/documents/27701/4975739/Ordenanca_fiscal_num.27.Reguladora_de_contribucions_especials.pdf/7a33f7a2-0277-4642-aa49-15da307499bf)
 
 - [Descarrega Ordenança fiscal núm. 28. Reguladora de la taxa d'edificis i bens municipals](https://seu-e.cat/documents/27701/4975739/Ordenan%C3%A7a+fiscal+n%C3%BAm.+28.+Reguladora+de+la+taxa+d%27edificis+i+bens+municipals/02a70f32-3494-4424-aed3-9265610a8d6f)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22315632) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-11-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20521392) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18250572) | True |

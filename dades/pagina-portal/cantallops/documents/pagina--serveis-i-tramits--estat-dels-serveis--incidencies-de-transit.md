@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 84
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquests moments no estan previstes afectacions al trànsit en els carrers, carreteres i camins de Cantallops.
 

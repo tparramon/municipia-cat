@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 53
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment, l'Ajuntament de Cantallops no disposa de l'agenda d'activitats de les associacions del poble. Aquest espai resta a la seva disposició per enllaçar-hi els seus calendaris d'activitats.
 

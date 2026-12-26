@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 38
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 ACORD D’APROVACIÓ INICIAL DE DECLARACIÓ DE ZONA D’ESPECIAL PROTECCIÓ DE LA QUALITAT ACÚSTICA ZEPQA
 

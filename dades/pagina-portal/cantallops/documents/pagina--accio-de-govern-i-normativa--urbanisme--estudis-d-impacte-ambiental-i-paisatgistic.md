@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Cantallops no disposa d'estudis d'impacte ambiental, ni d'estudis d'impacte i integració paisatgística vinculat a plans, programes o projectes executats al seu terme municipal.

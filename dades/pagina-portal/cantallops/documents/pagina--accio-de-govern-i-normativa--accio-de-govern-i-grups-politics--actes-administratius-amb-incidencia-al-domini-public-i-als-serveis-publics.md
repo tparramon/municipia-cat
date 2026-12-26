@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Cantallops informa que en aquests moments no hi ha actes administratius que afectin el domini públic ni els serveis públics del municipi.
 
