@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
-  "total": 167,
-  "amb_text": 165,
+  "total": 168,
+  "amb_text": 166,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 188,
-  "ocr": 0
+  "pagines": 189,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-8d4b8d",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 3/26 (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010798.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010798.pdf",
+   "fitxer": "documents/PR-2026-8d4b8d.md",
+   "pagines": 1,
+   "paraules": 462,
+   "sha256": "05a52617664792ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20770404"
+  },
   {
    "id": "PR-2026-0a5032",
    "titol": "Pressupost i plantilla per a l'any 2026",
@@ -2839,10 +2860,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/203373"
   },
   {
-   "id": "PR-2007-d37cae",
+   "id": "PR-2007-38899a",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial (BOPL 51)",
    "data": "2007-04-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/04/20070408/BOPL_20070408_025_025.pdf&ff7ee4b2f47bbd7b24318c4d0faa121fbd235f441ae4602a419976ae427b5950",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/04/20070408/BOPL_20070408_025_025.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2850,7 +2871,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/04/20070408/BOPL_20070408_025_025.pdf&ff7ee4b2f47bbd7b24318c4d0faa121fbd235f441ae4602a419976ae427b5950 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/04/20070408/BOPL_20070408_025_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/04/20070408/BOPL_20070408_025_025.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2934,10 +2955,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/152463"
   },
   {
-   "id": "PR-2006-fc280d",
+   "id": "PR-2006-82b315",
    "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva de modificació de crèdit — 1/05 (BOPL 95)",
    "data": "2006-07-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_011.pdf&3208a2f4dd876fdd62633b56f6219f59d3b6d12e4d199172d28379cf4657cdc1",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_011.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2945,7 +2966,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_011.pdf&3208a2f4dd876fdd62633b56f6219f59d3b6d12e4d199172d28379cf4657cdc1 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

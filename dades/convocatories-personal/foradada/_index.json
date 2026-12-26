@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/foradada/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 8,
-  "amb_text": 7,
-  "sense_document": 1,
+  "amb_text": 8,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 28,
-  "ocr": 0
+  "pagines": 30,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2023-40013a",
@@ -50,19 +52,19 @@
    "titol": "1 plaça d'Agutzil — Resultats (TA 0)",
    "data": "2023-09-14",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=450715&idens=2509460009",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/9303d8f6-1e80-4a4b-96ec-fbe91d0c04f6/info?ens=2509460009",
+   "fitxer": "documents/CP-2023-a4ff12.md",
+   "pagines": 2,
+   "paraules": 567,
+   "sha256": "16563550bc1f7c94",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13472896"
   },
   {
    "id": "CP-2023-12388b",

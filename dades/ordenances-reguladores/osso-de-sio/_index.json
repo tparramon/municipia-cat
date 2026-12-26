@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/ossodesio/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 15,
   "amb_text": 13,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 33,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-5aafbb",
@@ -274,10 +276,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1700924"
   },
   {
-   "id": "OR-2008-245f26",
+   "id": "OR-2008-a38fb3",
    "titol": "Reglament de procediment d'actuació pel que fa a les fuites d'abastament d'aigua potable del servei municipal d'aigües",
    "data": "2008-05-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080501/BOPL_20080501_032_032.pdf&6e871da6dc142beb9bdf97e0d6d44f870c08704a05cba16f48d407e8a573973e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080501/BOPL_20080501_032_032.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -285,7 +287,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080501/BOPL_20080501_032_032.pdf&6e871da6dc142beb9bdf97e0d6d44f870c08704a05cba16f48d407e8a573973e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080501/BOPL_20080501_032_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080501/BOPL_20080501_032_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -293,10 +295,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-65623d",
+   "id": "OR-2002-a4588a",
    "titol": "Reglament regulador del registre municipal d'unions civils",
    "data": "2002-09-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/09/20020914/BOPL_20020914_011_011.pdf&3c0fbb18f9fea9078393e46ff38c6aea106114c98359c70a947397169b9eec01",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/09/20020914/BOPL_20020914_011_011.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -304,7 +306,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/09/20020914/BOPL_20020914_011_011.pdf&3c0fbb18f9fea9078393e46ff38c6aea106114c98359c70a947397169b9eec01 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/09/20020914/BOPL_20020914_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/09/20020914/BOPL_20020914_011_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

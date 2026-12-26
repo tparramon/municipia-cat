@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/lavansaifornols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -103,42 +103,6 @@
    }
   },
   {
-   "id": "OF-2024-6dce48",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPL 141)",
-   "data": "2024-07-22",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106085.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106085.pdf",
-   "fitxer": "documents/OF-2024-6dce48.md",
-   "pagines": 1,
-   "paraules": 330,
-   "sha256": "2553726c423b89a3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17455772",
-   "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "exercici": 2024,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 141
-    }
-   }
-  },
-  {
    "id": "OF-2024-a3a424",
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPL 141)",
    "data": "2024-07-22",
@@ -192,6 +156,42 @@
     },
     "exercici": 2024,
     "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 141
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6dce48",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (BOPL 141)",
+   "data": "2024-07-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106085.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/141/202414106085.pdf",
+   "fitxer": "documents/OF-2024-6dce48.md",
+   "pagines": 1,
+   "paraules": 330,
+   "sha256": "2553726c423b89a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17455772",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "exercici": 2024,
+    "fase": "inicial",
     "modificacio": true,
     "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes",
     "butlleti": {

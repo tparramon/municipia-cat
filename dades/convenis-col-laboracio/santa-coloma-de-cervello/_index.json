@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 120,
+  "total": 121,
   "amb_text": 63,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 57,
+  "pendent_ocr": 58,
   "errors": 0,
-  "pagines": 776,
+  "pagines": 779,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-b9f5ee",
@@ -2302,6 +2302,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2015-1f1dc4",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Coloma de Cervelló i l'Institut Català Internacional per la Pau (ICIP).",
+   "data": "2015-12-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_5_0158/2015_5_0158_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_5_0158/2015_5_0158_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "2b263eb56ff57d96",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

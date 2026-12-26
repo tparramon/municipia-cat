@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 435,
   "pagines": 135,
   "pagines_text": 27,
   "documents": 300,
-  "documents_text": 235,
+  "documents_text": 242,
   "sense_text": 108,
-  "errors": 60,
-  "paraules": 471200,
+  "errors": 53,
+  "paraules": 476623,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 27,
   "seccions_antigues": 4,
   "actualitzat_propi": "2017-01-16",
   "seccions_propies_amb_data": 1,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 682
+  "pagines_pdf": 699
  },
  "documents": [
   {
@@ -2248,23 +2248,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e3e182.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--253235",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4682f8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25909",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2023/4b2bba86-8516-4783-93ab-9cd56e7250d5/05.23_ACTA_20230526_SE.doc",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2023/afb4fd0c-bd62-4c6c-a5db-af044342bf6a/06.23_ACTA_20230531_SE.rtf",
    "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2023/4b2bba86-8516-4783-93ab-9cd56e7250d5/05.23_ACTA_20230526_SE.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2023/afb4fd0c-bd62-4c6c-a5db-af044342bf6a/06.23_ACTA_20230531_SE.rtf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 450,
+   "paraules": 1082,
    "pagines": null,
-   "extraccio": "doc (textutil)",
-   "sha256": "7cc8ff1be8aa25d9aa5eddab3ae0c20e16f0edcb55fafd52b7acfc4012b0bc47",
-   "format": "doc",
-   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "extraccio": "rtf",
+   "sha256": "338fd932ce993612701de65dd4b5609cdaf1faa793ecb356153b0baf2b9aabb2",
+   "format": "rtf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--253235.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4682f8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a9d6cf",
@@ -2303,6 +2302,25 @@
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--63adfe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--253235",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25909",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2023/4b2bba86-8516-4783-93ab-9cd56e7250d5/05.23_ACTA_20230526_SE.doc",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2023/4b2bba86-8516-4783-93ab-9cd56e7250d5/05.23_ACTA_20230526_SE.doc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 450,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "7cc8ff1be8aa25d9aa5eddab3ae0c20e16f0edcb55fafd52b7acfc4012b0bc47",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--253235.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--92b216",
@@ -2362,25 +2380,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad73bd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8ffeb0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25909",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2022/f9f96daf-b969-49d3-8d91-689959864565/ACTA%2020221104%20extraordinari%20i%20urgent.def.doc",
-   "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/f9f96daf-b969-49d3-8d91-689959864565/ACTA%2020221104%20extraordinari%20i%20urgent.def.doc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4102,
-   "pagines": null,
-   "extraccio": "doc (textutil)",
-   "sha256": "b90f0bac7587f1256e7109c4002900b13703077acd52276f5763bc9f1909a91a",
-   "format": "doc",
-   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8ffeb0.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d481a5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2400,23 +2399,23 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8ffeb0)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--49cfd1",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8ffeb0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25909",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2022/e28d1dcd-b95d-4a3e-a5ad-13504c7c76cc/ACTA%2020220930%20ORDINARIA.def.doc",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2022/f9f96daf-b969-49d3-8d91-689959864565/ACTA%2020221104%20extraordinari%20i%20urgent.def.doc",
    "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/e28d1dcd-b95d-4a3e-a5ad-13504c7c76cc/ACTA%2020220930%20ORDINARIA.def.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/f9f96daf-b969-49d3-8d91-689959864565/ACTA%2020221104%20extraordinari%20i%20urgent.def.doc",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5107,
+   "paraules": 4102,
    "pagines": null,
    "extraccio": "doc (textutil)",
-   "sha256": "7187d8e291e863e4822d668fd188ccba0837988239385476fcf311beb9799ad4",
+   "sha256": "b90f0bac7587f1256e7109c4002900b13703077acd52276f5763bc9f1909a91a",
    "format": "doc",
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--49cfd1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8ffeb0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dd0686",
@@ -2454,6 +2453,25 @@
    "format": "docx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8edd75.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--49cfd1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25909",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2022/e28d1dcd-b95d-4a3e-a5ad-13504c7c76cc/ACTA%2020220930%20ORDINARIA.def.doc",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/e28d1dcd-b95d-4a3e-a5ad-13504c7c76cc/ACTA%2020220930%20ORDINARIA.def.doc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5107,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "7187d8e291e863e4822d668fd188ccba0837988239385476fcf311beb9799ad4",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--49cfd1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27d5f5",
@@ -2510,24 +2528,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--500c1f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d2da27",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25909",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2022/47603427-9146-4930-8582-8333f52a77dd/ao25022022.docx",
-   "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/47603427-9146-4930-8582-8333f52a77dd/ao25022022.docx",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2875,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "d6dc80f4b0d68b198c4e0ef860f302db78098e80ecb0621da487fe282263e44f",
-   "format": "docx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d2da27.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--43ee4e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2546,22 +2546,22 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d2da27)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8843a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d2da27",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25909",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2022/1a7a4405-0171-4209-a78c-d0fa6f8eb1d7/ae140122.docx",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2022/47603427-9146-4930-8582-8333f52a77dd/ao25022022.docx",
    "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/1a7a4405-0171-4209-a78c-d0fa6f8eb1d7/ae140122.docx",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/47603427-9146-4930-8582-8333f52a77dd/ao25022022.docx",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1162,
+   "paraules": 2875,
    "pagines": null,
    "extraccio": "docx",
-   "sha256": "a137d4f6fde8769900ea7e9ec4052c736e1eae2f7de899865ada6482ec9a136a",
+   "sha256": "d6dc80f4b0d68b198c4e0ef860f302db78098e80ecb0621da487fe282263e44f",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8843a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d2da27.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9b9a84",
@@ -2580,6 +2580,24 @@
    "format": "docx",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8843a)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8843a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25909",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2590970005/2022/1a7a4405-0171-4209-a78c-d0fa6f8eb1d7/ae140122.docx",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/2590970005/2022/1a7a4405-0171-4209-a78c-d0fa6f8eb1d7/ae140122.docx",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1162,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "a137d4f6fde8769900ea7e9ec4052c736e1eae2f7de899865ada6482ec9a136a",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8843a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e5ad52",
@@ -4386,25 +4404,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--542452.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f62bb3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25909",
-   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padró de l'impost sobre vehicles de tracció mecànica / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 35)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_35_1668",
-   "data": "2015-02-20",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_35_1668",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6012590",
-   "paraules": 845,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "b52e22089eeb8e07e1a4e1a7e5ff5a7ce3e4041f1c61c13939a06aa1409cd426",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f62bb3.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--febb59",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4441,6 +4440,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0258dd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f62bb3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25909",
+   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Padró de l'impost sobre vehicles de tracció mecànica / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 35)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_35_1668",
+   "data": "2015-02-20",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_35_1668",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/6012590",
+   "paraules": 845,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b52e22089eeb8e07e1a4e1a7e5ff5a7ce3e4041f1c61c13939a06aa1409cd426",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f62bb3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7b5518",
@@ -5658,25 +5676,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44ef07.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fdb126",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25909",
-   "titol": "Pla de protecció civil — Aprovació definitiva — Pla local de prevenció d'incendis forestals (BOPL 240)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/240/2026240010521.pdf",
-   "data": "2026-12-16",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/240/2026240010521.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/17274206",
-   "paraules": 231,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "410f5c418d409d7d84e2b8c47b4e6e04b7d6e03bc62a9fea12d8353d3dac6d4e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fdb126.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--395cf8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -5694,6 +5693,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--395cf8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fdb126",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25909",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Pla local de prevenció d'incendis forestals (BOPL 240)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/240/2026240010521.pdf",
+   "data": "2026-12-16",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/240/2026240010521.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/17274206",
+   "paraules": 231,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "410f5c418d409d7d84e2b8c47b4e6e04b7d6e03bc62a9fea12d8353d3dac6d4e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fdb126.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--057253",
@@ -6809,6 +6827,26 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b12e43.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dfb674",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPL 24)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130216/BOPL_20130216_067_067.pdf&ca6f6ee65143f1cc215dec851bc6cc889d0560c665c07d454c547524e3dd6f13",
+   "data": "2013-02-16",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/427122",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130216/BOPL_20130216_067_067.pdf&ca6f6ee65143f1cc215dec851bc6cc889d0560c665c07d454c547524e3dd6f13 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130216/BOPL_20130216_067_067.pdf&ca6f6ee65143f1cc215dec851bc6cc889d0560c665c07d454c547524e3dd6f13: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--66cc87",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -6831,26 +6869,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--66cc87.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dfb674",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPL 24)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130216/BOPL_20130216_067_067.pdf&ca6f6ee65143f1cc215dec851bc6cc889d0560c665c07d454c547524e3dd6f13",
-   "data": "2013-02-16",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/427122",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/02/20130216/BOPL_20130216_067_067.pdf&ca6f6ee65143f1cc215dec851bc6cc889d0560c665c07d454c547524e3dd6f13 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6dc1aa",
@@ -6877,6 +6895,946 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6dc1aa.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d1763f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial (BOPL 60)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110426/BOPL_20110426_024_024.pdf&486fa4c41aba6eca307ba58366cdb1e1d9adc8886d095ecd06d6bd256f22ba51",
+   "data": "2011-04-26",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/382075",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110426/BOPL_20110426_024_024.pdf&486fa4c41aba6eca307ba58366cdb1e1d9adc8886d095ecd06d6bd256f22ba51 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110426/BOPL_20110426_024_024.pdf&486fa4c41aba6eca307ba58366cdb1e1d9adc8886d095ecd06d6bd256f22ba51: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c21d5b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPL 135)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/09/20120929/BOPL_20120929_032_032.pdf&9765c6722f77771afdb7c4806ee4309fd20f05eb8ba14a09caaa64a2e4460e46",
+   "data": "2012-09-29",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/382075",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/09/20120929/BOPL_20120929_032_032.pdf&9765c6722f77771afdb7c4806ee4309fd20f05eb8ba14a09caaa64a2e4460e46 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/09/20120929/BOPL_20120929_032_032.pdf&9765c6722f77771afdb7c4806ee4309fd20f05eb8ba14a09caaa64a2e4460e46: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8a7f3c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPL 36)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100313/BOPL_20100313_041_041.pdf&0592e2671225f76a6040b9116de0bd0ea8170689a6a8133ba2d2c441d4d14470",
+   "data": "2010-03-13",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/353279",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100313/BOPL_20100313_041_041.pdf&0592e2671225f76a6040b9116de0bd0ea8170689a6a8133ba2d2c441d4d14470 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100313/BOPL_20100313_041_041.pdf&0592e2671225f76a6040b9116de0bd0ea8170689a6a8133ba2d2c441d4d14470: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a2993e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Informació pública del compte general (BOPL 128)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/09/20110908/BOPL_20110908_021_021.pdf&a0c61ff7e1d6b21374c79aaa95cecf9c0807b1495715d2efd3b33037310fa487",
+   "data": "2011-09-08",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/353279",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/09/20110908/BOPL_20110908_021_021.pdf&a0c61ff7e1d6b21374c79aaa95cecf9c0807b1495715d2efd3b33037310fa487 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/09/20110908/BOPL_20110908_021_021.pdf&a0c61ff7e1d6b21374c79aaa95cecf9c0807b1495715d2efd3b33037310fa487: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--72185d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPL 21)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/02/20090210/BOPL_20090210_035_035.pdf&666d74d12d1ef3f90fecbe4e456d4119e7b4e3d569e7dea33e9f22bb7da4c62d",
+   "data": "2009-02-10",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/326826",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/02/20090210/BOPL_20090210_035_035.pdf&666d74d12d1ef3f90fecbe4e456d4119e7b4e3d569e7dea33e9f22bb7da4c62d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/02/20090210/BOPL_20090210_035_035.pdf&666d74d12d1ef3f90fecbe4e456d4119e7b4e3d569e7dea33e9f22bb7da4c62d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e0556e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPL 129)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090912/BOPL_20090912_048_049.pdf&b29fcee3c9f69962c3a54706b43bfbf6b547a1df57b2bef53997c5bf4d1828a6",
+   "data": "2009-09-12",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/326826",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090912/BOPL_20090912_048_049.pdf&b29fcee3c9f69962c3a54706b43bfbf6b547a1df57b2bef53997c5bf4d1828a6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090912/BOPL_20090912_048_049.pdf&b29fcee3c9f69962c3a54706b43bfbf6b547a1df57b2bef53997c5bf4d1828a6: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--00b784",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Informació pública del compte general (BOPL 64)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110503/BOPL_20110503_044_044.pdf&f6fd2a44e4dc4ad98401a640b9963141963015bf23530fda8cc81676365d0eca",
+   "data": "2011-05-03",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/326826",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110503/BOPL_20110503_044_044.pdf&f6fd2a44e4dc4ad98401a640b9963141963015bf23530fda8cc81676365d0eca (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110503/BOPL_20110503_044_044.pdf&f6fd2a44e4dc4ad98401a640b9963141963015bf23530fda8cc81676365d0eca: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8f6144",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial (BOPL 85)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/06/20080617/BOPL_20080617_031_031.pdf&f6d979db7942316276d00ecfeb9d58c1dd827b79a6852a8fc2a8a2489cdc1933",
+   "data": "2008-06-17",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/306545",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/06/20080617/BOPL_20080617_031_031.pdf&f6d979db7942316276d00ecfeb9d58c1dd827b79a6852a8fc2a8a2489cdc1933 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/06/20080617/BOPL_20080617_031_031.pdf&f6d979db7942316276d00ecfeb9d58c1dd827b79a6852a8fc2a8a2489cdc1933: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c05919",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPL 134)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/09/20080923/BOPL_20080923_059_060.pdf&35bc8e3ae7e9f7f53054b8f58b30b87a3edbebef6a711b3b86c6368f81316f0e",
+   "data": "2008-09-23",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/306545",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/09/20080923/BOPL_20080923_059_060.pdf&35bc8e3ae7e9f7f53054b8f58b30b87a3edbebef6a711b3b86c6368f81316f0e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/09/20080923/BOPL_20080923_059_060.pdf&35bc8e3ae7e9f7f53054b8f58b30b87a3edbebef6a711b3b86c6368f81316f0e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--eede47",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Informació pública del compte general (BOPL 21)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100211/BOPL_20100211_035_035.pdf&37653652358ee6777c49746128b9c21146a10da6a9f67a07a8c3ac6051d15623",
+   "data": "2010-02-11",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/306545",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100211/BOPL_20100211_035_035.pdf&37653652358ee6777c49746128b9c21146a10da6a9f67a07a8c3ac6051d15623 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100211/BOPL_20100211_035_035.pdf&37653652358ee6777c49746128b9c21146a10da6a9f67a07a8c3ac6051d15623: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9db72a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Correcció d'errades (BOPL 35)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100311/BOPL_20100311_050_050.pdf&af527c1a4a277691cfc2fd0f5d84b254ee81ebe0043a99c873b5f0c5e747e684",
+   "data": "2010-03-11",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/306545",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100311/BOPL_20100311_050_050.pdf&af527c1a4a277691cfc2fd0f5d84b254ee81ebe0043a99c873b5f0c5e747e684 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100311/BOPL_20100311_050_050.pdf&af527c1a4a277691cfc2fd0f5d84b254ee81ebe0043a99c873b5f0c5e747e684: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5749c8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPL 13)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070125/BOPL_20070125_035_035.pdf&c2cfd6da5c497a0be595125daa2aa6b8328121999937465473c7474642f3a785",
+   "data": "2007-01-25",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/247855",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070125/BOPL_20070125_035_035.pdf&c2cfd6da5c497a0be595125daa2aa6b8328121999937465473c7474642f3a785 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070125/BOPL_20070125_035_035.pdf&c2cfd6da5c497a0be595125daa2aa6b8328121999937465473c7474642f3a785: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bb832",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPL 42)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070324/BOPL_20070324_074_075.pdf&ea02684f251b81573f7184bb9f538e223cb0155d2303f1e6ef64b7b8862b4b94",
+   "data": "2007-03-24",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/247855",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070324/BOPL_20070324_074_075.pdf&ea02684f251b81573f7184bb9f538e223cb0155d2303f1e6ef64b7b8862b4b94 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070324/BOPL_20070324_074_075.pdf&ea02684f251b81573f7184bb9f538e223cb0155d2303f1e6ef64b7b8862b4b94: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7b0360",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de suplement de crèdit (BOPL 169)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071129/BOPL_20071129_040_040.pdf&a73317dc51441a812e75e18c0e42682b31648a84a55a3e7f4416d24c560d106e",
+   "data": "2007-11-29",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/247855",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071129/BOPL_20071129_040_040.pdf&a73317dc51441a812e75e18c0e42682b31648a84a55a3e7f4416d24c560d106e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071129/BOPL_20071129_040_040.pdf&a73317dc51441a812e75e18c0e42682b31648a84a55a3e7f4416d24c560d106e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--faf1f5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Informació pública del compte general (BOPL 8)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090115/BOPL_20090115_040_040.pdf&e272356d24ee2dfb9e0eb90b29038e60d71f68110b29a436facbc55875faff52",
+   "data": "2009-01-15",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/247855",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090115/BOPL_20090115_040_040.pdf&e272356d24ee2dfb9e0eb90b29038e60d71f68110b29a436facbc55875faff52 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090115/BOPL_20090115_040_040.pdf&e272356d24ee2dfb9e0eb90b29038e60d71f68110b29a436facbc55875faff52: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--622a9a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial de suplement de crèdit (BOPL 135)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061005/BOPL_20061005_029_029.pdf&44a7b3c0ca89726520cdb4bcbdb2ececdb9a6e22a2e19c1dffcab100b2640082",
+   "data": "2006-10-05",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/218756",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061005/BOPL_20061005_029_029.pdf&44a7b3c0ca89726520cdb4bcbdb2ececdb9a6e22a2e19c1dffcab100b2640082 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061005/BOPL_20061005_029_029.pdf&44a7b3c0ca89726520cdb4bcbdb2ececdb9a6e22a2e19c1dffcab100b2640082: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9eb4b4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial (BOPL 146)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061026/BOPL_20061026_029_029.pdf&959961144b80ef38dd4d06a044b1ab31571a02cf103900f576ef87a8e7205c58",
+   "data": "2006-10-26",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/218756",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061026/BOPL_20061026_029_029.pdf&959961144b80ef38dd4d06a044b1ab31571a02cf103900f576ef87a8e7205c58 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061026/BOPL_20061026_029_029.pdf&959961144b80ef38dd4d06a044b1ab31571a02cf103900f576ef87a8e7205c58: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dc8f8c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de suplement de crèdit (BOPL 157)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061118/BOPL_20061118_088_088.pdf&a8a774c0018af3886f486042b1d13837d400b30c59f738c66ea27b24e92f3b30",
+   "data": "2006-11-18",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/218756",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061118/BOPL_20061118_088_088.pdf&a8a774c0018af3886f486042b1d13837d400b30c59f738c66ea27b24e92f3b30 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061118/BOPL_20061118_088_088.pdf&a8a774c0018af3886f486042b1d13837d400b30c59f738c66ea27b24e92f3b30: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f13f8e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva (BOPL 162)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061128/BOPL_20061128_026_026.pdf&09c6d1ae3248e854b30fe98630e440b449a5297cc96a49dd571e090badd59395",
+   "data": "2006-11-28",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/218756",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061128/BOPL_20061128_026_026.pdf&09c6d1ae3248e854b30fe98630e440b449a5297cc96a49dd571e090badd59395 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061128/BOPL_20061128_026_026.pdf&09c6d1ae3248e854b30fe98630e440b449a5297cc96a49dd571e090badd59395: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a21b81",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial — Plantilla - Iniciatives i Serveis la Vansa i Fórnols, SL (BOPL 170)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2006/12/20061214/BOPL_20061214_034_034.pdf&8fa9442c956e4b65079101a33464b9af8f1c600817bedd0019ad773a2abad62c",
+   "data": "2006-12-14",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/218756",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2006/12/20061214/BOPL_20061214_034_034.pdf&8fa9442c956e4b65079101a33464b9af8f1c600817bedd0019ad773a2abad62c (https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2006/12/20061214/BOPL_20061214_034_034.pdf&8fa9442c956e4b65079101a33464b9af8f1c600817bedd0019ad773a2abad62c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b6091b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Informació pública del compte general (BOPL 181)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/12/20071222/BOPL_20071222_053_053.pdf&4fe2a1fb56f2aaefb17c837b164d540ac35e738298121039398bc89631bfb3dc",
+   "data": "2007-12-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/218756",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/12/20071222/BOPL_20071222_053_053.pdf&4fe2a1fb56f2aaefb17c837b164d540ac35e738298121039398bc89631bfb3dc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/12/20071222/BOPL_20071222_053_053.pdf&4fe2a1fb56f2aaefb17c837b164d540ac35e738298121039398bc89631bfb3dc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ba1347",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial (BOPL 25)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050219/BOPL_20050219_039_039.pdf&637dbc415d8175415504d46731a81207bbbad424aec351fd2cec47c8a8530f1a",
+   "data": "2005-02-19",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/151184",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050219/BOPL_20050219_039_039.pdf&637dbc415d8175415504d46731a81207bbbad424aec351fd2cec47c8a8530f1a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050219/BOPL_20050219_039_039.pdf&637dbc415d8175415504d46731a81207bbbad424aec351fd2cec47c8a8530f1a: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--49b519",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de suplement de crèdit (BOPL 58)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050430/BOPL_20050430_026_026.pdf&9d2e4fffab00cacf939cb6af788dcc30d646fe3130506e9731a900bfb59a0249",
+   "data": "2005-04-30",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/151184",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050430/BOPL_20050430_026_026.pdf&9d2e4fffab00cacf939cb6af788dcc30d646fe3130506e9731a900bfb59a0249 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050430/BOPL_20050430_026_026.pdf&9d2e4fffab00cacf939cb6af788dcc30d646fe3130506e9731a900bfb59a0249: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9db6ae",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial — Plantilla - Iniciatives i Serveis la Vansa i Fórnols, SL (BOPL 119)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2005/09/20050901/BOPL_20050901_020_020.pdf&e1ce71769d515f84d720ba5d7e3b19fe5c6faaafc471c15f4102724c0b8d6c3e",
+   "data": "2005-09-01",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/151184",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2005/09/20050901/BOPL_20050901_020_020.pdf&e1ce71769d515f84d720ba5d7e3b19fe5c6faaafc471c15f4102724c0b8d6c3e (https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2005/09/20050901/BOPL_20050901_020_020.pdf&e1ce71769d515f84d720ba5d7e3b19fe5c6faaafc471c15f4102724c0b8d6c3e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1f187e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva (BOPL 123)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/09/20050908/BOPL_20050908_027_027.pdf&8bf7a4935fb7897375f75edb405a45ace8d6c8e31b7063fd0f165fa3f06abb06",
+   "data": "2005-09-08",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/151184",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/09/20050908/BOPL_20050908_027_027.pdf&8bf7a4935fb7897375f75edb405a45ace8d6c8e31b7063fd0f165fa3f06abb06 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/09/20050908/BOPL_20050908_027_027.pdf&8bf7a4935fb7897375f75edb405a45ace8d6c8e31b7063fd0f165fa3f06abb06: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--359c9c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de modificació pressupostària (BOPL 138)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051008/BOPL_20051008_019_019.pdf&f5941ebf71e5e058365dc5b787082e71bf18df8ac0bc4de85976c27c25aea244",
+   "data": "2005-10-08",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/151184",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051008/BOPL_20051008_019_019.pdf&f5941ebf71e5e058365dc5b787082e71bf18df8ac0bc4de85976c27c25aea244 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051008/BOPL_20051008_019_019.pdf&f5941ebf71e5e058365dc5b787082e71bf18df8ac0bc4de85976c27c25aea244: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--551068",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Informació pública del compte general (BOPL 155)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_072_072.pdf&f75eb85762d0d12f0f038aba7705633265014c9a74f7befb56eaba3eebe3065f",
+   "data": "2006-11-14",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/151184",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_072_072.pdf&f75eb85762d0d12f0f038aba7705633265014c9a74f7befb56eaba3eebe3065f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_072_072.pdf&f75eb85762d0d12f0f038aba7705633265014c9a74f7befb56eaba3eebe3065f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9a19de",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial (BOPL 54)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040429/BOPL_20040429_037_037.pdf&1c7ba3e832b545d991116546af5fb4f919e7f035b3915b3527fa32c7171e1590",
+   "data": "2004-04-29",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111123",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040429/BOPL_20040429_037_037.pdf&1c7ba3e832b545d991116546af5fb4f919e7f035b3915b3527fa32c7171e1590 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040429/BOPL_20040429_037_037.pdf&1c7ba3e832b545d991116546af5fb4f919e7f035b3915b3527fa32c7171e1590: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--641079",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva (BOPL 78)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/06/20040624/BOPL_20040624_034_035.pdf&fe763bcba61a9e03edadbccb00e47e13ba8de099ff74ad202a41bbcf61fd160f",
+   "data": "2004-06-24",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111123",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/06/20040624/BOPL_20040624_034_035.pdf&fe763bcba61a9e03edadbccb00e47e13ba8de099ff74ad202a41bbcf61fd160f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/06/20040624/BOPL_20040624_034_035.pdf&fe763bcba61a9e03edadbccb00e47e13ba8de099ff74ad202a41bbcf61fd160f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c90c3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Informació pública del compte general (BOPL 101)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050726/BOPL_20050726_037_037.pdf&cd23a0faaafe12373e2824b787f701f6bf408525a8efe1e79526f0fe2842472a",
+   "data": "2005-07-26",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/111123",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050726/BOPL_20050726_037_037.pdf&cd23a0faaafe12373e2824b787f701f6bf408525a8efe1e79526f0fe2842472a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050726/BOPL_20050726_037_037.pdf&cd23a0faaafe12373e2824b787f701f6bf408525a8efe1e79526f0fe2842472a: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7b956e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial (BOPL 61)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030517/BOPL_20030517_017_017.pdf&5f7b5f85a3bfcdbe37233f0a6a058816848af9339ca39381138eb61f05479bff",
+   "data": "2003-05-17",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71612",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030517/BOPL_20030517_017_017.pdf&5f7b5f85a3bfcdbe37233f0a6a058816848af9339ca39381138eb61f05479bff (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030517/BOPL_20030517_017_017.pdf&5f7b5f85a3bfcdbe37233f0a6a058816848af9339ca39381138eb61f05479bff: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--99f193",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial de suplement de crèdit (BOPL 68)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/06/20030603/BOPL_20030603_023_023.pdf&241b6a08d28dcf58b978358d12865936d077e480582d0f5b9ac1b7cdce28e643",
+   "data": "2003-06-03",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71612",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/06/20030603/BOPL_20030603_023_023.pdf&241b6a08d28dcf58b978358d12865936d077e480582d0f5b9ac1b7cdce28e643 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/06/20030603/BOPL_20030603_023_023.pdf&241b6a08d28dcf58b978358d12865936d077e480582d0f5b9ac1b7cdce28e643: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--17fd0e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPL 110)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/09/20030909/BOPL_20030909_010_011.pdf&047c79342c55d702480bab4ebcdbfdf7001295acbe2f90485dad1ce3eef4b1d3",
+   "data": "2003-09-09",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71612",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/09/20030909/BOPL_20030909_010_011.pdf&047c79342c55d702480bab4ebcdbfdf7001295acbe2f90485dad1ce3eef4b1d3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/09/20030909/BOPL_20030909_010_011.pdf&047c79342c55d702480bab4ebcdbfdf7001295acbe2f90485dad1ce3eef4b1d3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--89ded3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2003 — Informació pública del compte general (BOPL 129)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/10/20041014/BOPL_20041014_045_045.pdf&3d94f11278c9c313a7e4ab7ef8a7c8044c02a2a07c70a239fbba600a4b13e487",
+   "data": "2004-10-14",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/71612",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/10/20041014/BOPL_20041014_045_045.pdf&3d94f11278c9c313a7e4ab7ef8a7c8044c02a2a07c70a239fbba600a4b13e487 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/10/20041014/BOPL_20041014_045_045.pdf&3d94f11278c9c313a7e4ab7ef8a7c8044c02a2a07c70a239fbba600a4b13e487: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7502d4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Exposició al públic (BOPL 31)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020312/BOPL_20020312_055_056.pdf&73466e837a7fdde8d209d7049e6314d759147e8a24d3b3bf7b86815d1b601400",
+   "data": "2002-03-12",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020312/BOPL_20020312_055_056.pdf&73466e837a7fdde8d209d7049e6314d759147e8a24d3b3bf7b86815d1b601400 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020312/BOPL_20020312_055_056.pdf&73466e837a7fdde8d209d7049e6314d759147e8a24d3b3bf7b86815d1b601400: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cfa5a0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva (BOPL 49)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/04/20020423/BOPL_20020423_046_046.pdf&0ea3cb5020ec47cb161f07c09006876df73ea0e26b31c714375f6737d72ec08b",
+   "data": "2002-04-23",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/04/20020423/BOPL_20020423_046_046.pdf&0ea3cb5020ec47cb161f07c09006876df73ea0e26b31c714375f6737d72ec08b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/04/20020423/BOPL_20020423_046_046.pdf&0ea3cb5020ec47cb161f07c09006876df73ea0e26b31c714375f6737d72ec08b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--770615",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Correcció d'errades (BOPL 65)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/05/20020530/BOPL_20020530_038_038.pdf&e74c31e0a10673d386223a85b1ddc5f6597c605ae1e11a8939a04b48993be405",
+   "data": "2002-05-30",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/05/20020530/BOPL_20020530_038_038.pdf&e74c31e0a10673d386223a85b1ddc5f6597c605ae1e11a8939a04b48993be405 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/05/20020530/BOPL_20020530_038_038.pdf&e74c31e0a10673d386223a85b1ddc5f6597c605ae1e11a8939a04b48993be405: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--633434",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 4/02 i 5/02 (BOPL 66)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020601/BOPL_20020601_021_021.pdf&eda66d4ffc4775eb8b9de004c61f76170e428a50dcf6d03d4a8c749465a6a118",
+   "data": "2002-06-01",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020601/BOPL_20020601_021_021.pdf&eda66d4ffc4775eb8b9de004c61f76170e428a50dcf6d03d4a8c749465a6a118 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020601/BOPL_20020601_021_021.pdf&eda66d4ffc4775eb8b9de004c61f76170e428a50dcf6d03d4a8c749465a6a118: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a11be2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 2/02 (BOPL 67)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020604/BOPL_20020604_037_037.pdf&9b44a87d19997708dff8712613ace652e1147dd443b9a500160b0b3b41028546",
+   "data": "2002-06-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020604/BOPL_20020604_037_037.pdf&9b44a87d19997708dff8712613ace652e1147dd443b9a500160b0b3b41028546 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020604/BOPL_20020604_037_037.pdf&9b44a87d19997708dff8712613ace652e1147dd443b9a500160b0b3b41028546: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5041e1",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 1/02 (BOPL 77)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020627/BOPL_20020627_015_015.pdf&917745eca43bb3f313c9467fbb690d48e117f98bd70cd734fc9e5843b833c729",
+   "data": "2002-06-27",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020627/BOPL_20020627_015_015.pdf&917745eca43bb3f313c9467fbb690d48e117f98bd70cd734fc9e5843b833c729 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020627/BOPL_20020627_015_015.pdf&917745eca43bb3f313c9467fbb690d48e117f98bd70cd734fc9e5843b833c729: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1eb4dd",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 1/02 (BOPL 83)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020711/BOPL_20020711_037_037.pdf&676b280eb9843865645b56d5226c1262f2edc54ef2a45b6ae850062d629be04f",
+   "data": "2002-07-11",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020711/BOPL_20020711_037_037.pdf&676b280eb9843865645b56d5226c1262f2edc54ef2a45b6ae850062d629be04f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020711/BOPL_20020711_037_037.pdf&676b280eb9843865645b56d5226c1262f2edc54ef2a45b6ae850062d629be04f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec3418",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 2/02 (BOPL 86)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020718/BOPL_20020718_036_036.pdf&3f498b820caeabfb353efcf02221ec079d1e2d69b7a04379af247475a015bc03",
+   "data": "2002-07-18",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020718/BOPL_20020718_036_036.pdf&3f498b820caeabfb353efcf02221ec079d1e2d69b7a04379af247475a015bc03 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020718/BOPL_20020718_036_036.pdf&3f498b820caeabfb353efcf02221ec079d1e2d69b7a04379af247475a015bc03: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ba3b79",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 4/02 (BOPL 127)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_062.pdf&903046e6adb01c427ef8df39f5b407b3e93e3ddd9c56f49cf498734ae750ea0a",
+   "data": "2002-10-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_062.pdf&903046e6adb01c427ef8df39f5b407b3e93e3ddd9c56f49cf498734ae750ea0a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_062.pdf&903046e6adb01c427ef8df39f5b407b3e93e3ddd9c56f49cf498734ae750ea0a: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--745a32",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 5/02 (BOPL 127)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_062.pdf&177d0287419dd95c1930a8890a9b97e8757faf3908856043440c2974133fdb9b",
+   "data": "2002-10-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_062.pdf&177d0287419dd95c1930a8890a9b97e8757faf3908856043440c2974133fdb9b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_062.pdf&177d0287419dd95c1930a8890a9b97e8757faf3908856043440c2974133fdb9b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb25e3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 2/02 (BOPL 127)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_061.pdf&168375bee5cf356b49cf5ca96a79fa6c88ca68e9db9dbc519f21d7cc9b7f3a18",
+   "data": "2002-10-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_061.pdf&168375bee5cf356b49cf5ca96a79fa6c88ca68e9db9dbc519f21d7cc9b7f3a18 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_061.pdf&168375bee5cf356b49cf5ca96a79fa6c88ca68e9db9dbc519f21d7cc9b7f3a18: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cfeda3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 2/02 (BOPL 127)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_063.pdf&9b0e8e1357e0427f498eef69ae3785ffbad07de6487abc1ea4010e4a3f55f861",
+   "data": "2002-10-22",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_063.pdf&9b0e8e1357e0427f498eef69ae3785ffbad07de6487abc1ea4010e4a3f55f861 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_063.pdf&9b0e8e1357e0427f498eef69ae3785ffbad07de6487abc1ea4010e4a3f55f861: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--61c157",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25909",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Informació pública del compte general (BOPL 146)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/11/20031127/BOPL_20031127_021_021.pdf&d6ff8b1ab7c035a3b6bcdb68474d20eec04f95f9946fa3e84264405ce647596c",
+   "data": "2003-11-27",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/46188",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/11/20031127/BOPL_20031127_021_021.pdf&d6ff8b1ab7c035a3b6bcdb68474d20eec04f95f9946fa3e84264405ce647596c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/11/20031127/BOPL_20031127_021_021.pdf&d6ff8b1ab7c035a3b6bcdb68474d20eec04f95f9946fa3e84264405ce647596c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b7b40b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -6899,946 +7857,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b7b40b.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d1763f",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial (BOPL 60)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110426/BOPL_20110426_024_024.pdf&486fa4c41aba6eca307ba58366cdb1e1d9adc8886d095ecd06d6bd256f22ba51",
-   "data": "2011-04-26",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/382075",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110426/BOPL_20110426_024_024.pdf&486fa4c41aba6eca307ba58366cdb1e1d9adc8886d095ecd06d6bd256f22ba51 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c21d5b",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPL 135)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/09/20120929/BOPL_20120929_032_032.pdf&9765c6722f77771afdb7c4806ee4309fd20f05eb8ba14a09caaa64a2e4460e46",
-   "data": "2012-09-29",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/382075",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/09/20120929/BOPL_20120929_032_032.pdf&9765c6722f77771afdb7c4806ee4309fd20f05eb8ba14a09caaa64a2e4460e46 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8a7f3c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPL 36)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100313/BOPL_20100313_041_041.pdf&0592e2671225f76a6040b9116de0bd0ea8170689a6a8133ba2d2c441d4d14470",
-   "data": "2010-03-13",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/353279",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100313/BOPL_20100313_041_041.pdf&0592e2671225f76a6040b9116de0bd0ea8170689a6a8133ba2d2c441d4d14470 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a2993e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Informació pública del compte general (BOPL 128)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/09/20110908/BOPL_20110908_021_021.pdf&a0c61ff7e1d6b21374c79aaa95cecf9c0807b1495715d2efd3b33037310fa487",
-   "data": "2011-09-08",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/353279",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/09/20110908/BOPL_20110908_021_021.pdf&a0c61ff7e1d6b21374c79aaa95cecf9c0807b1495715d2efd3b33037310fa487 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--72185d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPL 21)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/02/20090210/BOPL_20090210_035_035.pdf&666d74d12d1ef3f90fecbe4e456d4119e7b4e3d569e7dea33e9f22bb7da4c62d",
-   "data": "2009-02-10",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/326826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/02/20090210/BOPL_20090210_035_035.pdf&666d74d12d1ef3f90fecbe4e456d4119e7b4e3d569e7dea33e9f22bb7da4c62d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e0556e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPL 129)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090912/BOPL_20090912_048_049.pdf&b29fcee3c9f69962c3a54706b43bfbf6b547a1df57b2bef53997c5bf4d1828a6",
-   "data": "2009-09-12",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/326826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/09/20090912/BOPL_20090912_048_049.pdf&b29fcee3c9f69962c3a54706b43bfbf6b547a1df57b2bef53997c5bf4d1828a6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--00b784",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2009 — Informació pública del compte general (BOPL 64)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110503/BOPL_20110503_044_044.pdf&f6fd2a44e4dc4ad98401a640b9963141963015bf23530fda8cc81676365d0eca",
-   "data": "2011-05-03",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/326826",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110503/BOPL_20110503_044_044.pdf&f6fd2a44e4dc4ad98401a640b9963141963015bf23530fda8cc81676365d0eca (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8f6144",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial (BOPL 85)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/06/20080617/BOPL_20080617_031_031.pdf&f6d979db7942316276d00ecfeb9d58c1dd827b79a6852a8fc2a8a2489cdc1933",
-   "data": "2008-06-17",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/306545",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/06/20080617/BOPL_20080617_031_031.pdf&f6d979db7942316276d00ecfeb9d58c1dd827b79a6852a8fc2a8a2489cdc1933 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c05919",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPL 134)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/09/20080923/BOPL_20080923_059_060.pdf&35bc8e3ae7e9f7f53054b8f58b30b87a3edbebef6a711b3b86c6368f81316f0e",
-   "data": "2008-09-23",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/306545",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/09/20080923/BOPL_20080923_059_060.pdf&35bc8e3ae7e9f7f53054b8f58b30b87a3edbebef6a711b3b86c6368f81316f0e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--eede47",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2008 — Informació pública del compte general (BOPL 21)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100211/BOPL_20100211_035_035.pdf&37653652358ee6777c49746128b9c21146a10da6a9f67a07a8c3ac6051d15623",
-   "data": "2010-02-11",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/306545",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100211/BOPL_20100211_035_035.pdf&37653652358ee6777c49746128b9c21146a10da6a9f67a07a8c3ac6051d15623 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9db72a",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2008 — Correcció d'errades (BOPL 35)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100311/BOPL_20100311_050_050.pdf&af527c1a4a277691cfc2fd0f5d84b254ee81ebe0043a99c873b5f0c5e747e684",
-   "data": "2010-03-11",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/306545",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100311/BOPL_20100311_050_050.pdf&af527c1a4a277691cfc2fd0f5d84b254ee81ebe0043a99c873b5f0c5e747e684 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5749c8",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPL 13)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070125/BOPL_20070125_035_035.pdf&c2cfd6da5c497a0be595125daa2aa6b8328121999937465473c7474642f3a785",
-   "data": "2007-01-25",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/247855",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070125/BOPL_20070125_035_035.pdf&c2cfd6da5c497a0be595125daa2aa6b8328121999937465473c7474642f3a785 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8bb832",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPL 42)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070324/BOPL_20070324_074_075.pdf&ea02684f251b81573f7184bb9f538e223cb0155d2303f1e6ef64b7b8862b4b94",
-   "data": "2007-03-24",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/247855",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070324/BOPL_20070324_074_075.pdf&ea02684f251b81573f7184bb9f538e223cb0155d2303f1e6ef64b7b8862b4b94 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7b0360",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de suplement de crèdit (BOPL 169)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071129/BOPL_20071129_040_040.pdf&a73317dc51441a812e75e18c0e42682b31648a84a55a3e7f4416d24c560d106e",
-   "data": "2007-11-29",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/247855",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071129/BOPL_20071129_040_040.pdf&a73317dc51441a812e75e18c0e42682b31648a84a55a3e7f4416d24c560d106e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--faf1f5",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Informació pública del compte general (BOPL 8)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090115/BOPL_20090115_040_040.pdf&e272356d24ee2dfb9e0eb90b29038e60d71f68110b29a436facbc55875faff52",
-   "data": "2009-01-15",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/247855",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090115/BOPL_20090115_040_040.pdf&e272356d24ee2dfb9e0eb90b29038e60d71f68110b29a436facbc55875faff52 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--622a9a",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial de suplement de crèdit (BOPL 135)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061005/BOPL_20061005_029_029.pdf&44a7b3c0ca89726520cdb4bcbdb2ececdb9a6e22a2e19c1dffcab100b2640082",
-   "data": "2006-10-05",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/218756",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061005/BOPL_20061005_029_029.pdf&44a7b3c0ca89726520cdb4bcbdb2ececdb9a6e22a2e19c1dffcab100b2640082 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9eb4b4",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial (BOPL 146)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061026/BOPL_20061026_029_029.pdf&959961144b80ef38dd4d06a044b1ab31571a02cf103900f576ef87a8e7205c58",
-   "data": "2006-10-26",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/218756",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/10/20061026/BOPL_20061026_029_029.pdf&959961144b80ef38dd4d06a044b1ab31571a02cf103900f576ef87a8e7205c58 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dc8f8c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de suplement de crèdit (BOPL 157)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061118/BOPL_20061118_088_088.pdf&a8a774c0018af3886f486042b1d13837d400b30c59f738c66ea27b24e92f3b30",
-   "data": "2006-11-18",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/218756",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061118/BOPL_20061118_088_088.pdf&a8a774c0018af3886f486042b1d13837d400b30c59f738c66ea27b24e92f3b30 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f13f8e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva (BOPL 162)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061128/BOPL_20061128_026_026.pdf&09c6d1ae3248e854b30fe98630e440b449a5297cc96a49dd571e090badd59395",
-   "data": "2006-11-28",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/218756",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061128/BOPL_20061128_026_026.pdf&09c6d1ae3248e854b30fe98630e440b449a5297cc96a49dd571e090badd59395 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a21b81",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial — Plantilla - Iniciatives i Serveis la Vansa i Fórnols, SL (BOPL 170)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2006/12/20061214/BOPL_20061214_034_034.pdf&8fa9442c956e4b65079101a33464b9af8f1c600817bedd0019ad773a2abad62c",
-   "data": "2006-12-14",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/218756",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2006/12/20061214/BOPL_20061214_034_034.pdf&8fa9442c956e4b65079101a33464b9af8f1c600817bedd0019ad773a2abad62c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b6091b",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2006 — Informació pública del compte general (BOPL 181)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/12/20071222/BOPL_20071222_053_053.pdf&4fe2a1fb56f2aaefb17c837b164d540ac35e738298121039398bc89631bfb3dc",
-   "data": "2007-12-22",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/218756",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/12/20071222/BOPL_20071222_053_053.pdf&4fe2a1fb56f2aaefb17c837b164d540ac35e738298121039398bc89631bfb3dc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ba1347",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial (BOPL 25)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050219/BOPL_20050219_039_039.pdf&637dbc415d8175415504d46731a81207bbbad424aec351fd2cec47c8a8530f1a",
-   "data": "2005-02-19",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/151184",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050219/BOPL_20050219_039_039.pdf&637dbc415d8175415504d46731a81207bbbad424aec351fd2cec47c8a8530f1a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--49b519",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de suplement de crèdit (BOPL 58)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050430/BOPL_20050430_026_026.pdf&9d2e4fffab00cacf939cb6af788dcc30d646fe3130506e9731a900bfb59a0249",
-   "data": "2005-04-30",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/151184",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050430/BOPL_20050430_026_026.pdf&9d2e4fffab00cacf939cb6af788dcc30d646fe3130506e9731a900bfb59a0249 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9db6ae",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial — Plantilla - Iniciatives i Serveis la Vansa i Fórnols, SL (BOPL 119)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2005/09/20050901/BOPL_20050901_020_020.pdf&e1ce71769d515f84d720ba5d7e3b19fe5c6faaafc471c15f4102724c0b8d6c3e",
-   "data": "2005-09-01",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/151184",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew%3fcido&bopl/2005/09/20050901/BOPL_20050901_020_020.pdf&e1ce71769d515f84d720ba5d7e3b19fe5c6faaafc471c15f4102724c0b8d6c3e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1f187e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva (BOPL 123)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/09/20050908/BOPL_20050908_027_027.pdf&8bf7a4935fb7897375f75edb405a45ace8d6c8e31b7063fd0f165fa3f06abb06",
-   "data": "2005-09-08",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/151184",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/09/20050908/BOPL_20050908_027_027.pdf&8bf7a4935fb7897375f75edb405a45ace8d6c8e31b7063fd0f165fa3f06abb06 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--359c9c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de modificació pressupostària (BOPL 138)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051008/BOPL_20051008_019_019.pdf&f5941ebf71e5e058365dc5b787082e71bf18df8ac0bc4de85976c27c25aea244",
-   "data": "2005-10-08",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/151184",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051008/BOPL_20051008_019_019.pdf&f5941ebf71e5e058365dc5b787082e71bf18df8ac0bc4de85976c27c25aea244 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--551068",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Informació pública del compte general (BOPL 155)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_072_072.pdf&f75eb85762d0d12f0f038aba7705633265014c9a74f7befb56eaba3eebe3065f",
-   "data": "2006-11-14",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/151184",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_072_072.pdf&f75eb85762d0d12f0f038aba7705633265014c9a74f7befb56eaba3eebe3065f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9a19de",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial (BOPL 54)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040429/BOPL_20040429_037_037.pdf&1c7ba3e832b545d991116546af5fb4f919e7f035b3915b3527fa32c7171e1590",
-   "data": "2004-04-29",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/111123",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040429/BOPL_20040429_037_037.pdf&1c7ba3e832b545d991116546af5fb4f919e7f035b3915b3527fa32c7171e1590 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--641079",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva (BOPL 78)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/06/20040624/BOPL_20040624_034_035.pdf&fe763bcba61a9e03edadbccb00e47e13ba8de099ff74ad202a41bbcf61fd160f",
-   "data": "2004-06-24",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/111123",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/06/20040624/BOPL_20040624_034_035.pdf&fe763bcba61a9e03edadbccb00e47e13ba8de099ff74ad202a41bbcf61fd160f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c90c3",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2004 — Informació pública del compte general (BOPL 101)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050726/BOPL_20050726_037_037.pdf&cd23a0faaafe12373e2824b787f701f6bf408525a8efe1e79526f0fe2842472a",
-   "data": "2005-07-26",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/111123",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050726/BOPL_20050726_037_037.pdf&cd23a0faaafe12373e2824b787f701f6bf408525a8efe1e79526f0fe2842472a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7b956e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial (BOPL 61)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030517/BOPL_20030517_017_017.pdf&5f7b5f85a3bfcdbe37233f0a6a058816848af9339ca39381138eb61f05479bff",
-   "data": "2003-05-17",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/71612",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/05/20030517/BOPL_20030517_017_017.pdf&5f7b5f85a3bfcdbe37233f0a6a058816848af9339ca39381138eb61f05479bff (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--99f193",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial de suplement de crèdit (BOPL 68)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/06/20030603/BOPL_20030603_023_023.pdf&241b6a08d28dcf58b978358d12865936d077e480582d0f5b9ac1b7cdce28e643",
-   "data": "2003-06-03",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/71612",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/06/20030603/BOPL_20030603_023_023.pdf&241b6a08d28dcf58b978358d12865936d077e480582d0f5b9ac1b7cdce28e643 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--17fd0e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPL 110)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/09/20030909/BOPL_20030909_010_011.pdf&047c79342c55d702480bab4ebcdbfdf7001295acbe2f90485dad1ce3eef4b1d3",
-   "data": "2003-09-09",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/71612",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/09/20030909/BOPL_20030909_010_011.pdf&047c79342c55d702480bab4ebcdbfdf7001295acbe2f90485dad1ce3eef4b1d3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--89ded3",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2003 — Informació pública del compte general (BOPL 129)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/10/20041014/BOPL_20041014_045_045.pdf&3d94f11278c9c313a7e4ab7ef8a7c8044c02a2a07c70a239fbba600a4b13e487",
-   "data": "2004-10-14",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/71612",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/10/20041014/BOPL_20041014_045_045.pdf&3d94f11278c9c313a7e4ab7ef8a7c8044c02a2a07c70a239fbba600a4b13e487 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7502d4",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Exposició al públic (BOPL 31)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020312/BOPL_20020312_055_056.pdf&73466e837a7fdde8d209d7049e6314d759147e8a24d3b3bf7b86815d1b601400",
-   "data": "2002-03-12",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/03/20020312/BOPL_20020312_055_056.pdf&73466e837a7fdde8d209d7049e6314d759147e8a24d3b3bf7b86815d1b601400 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cfa5a0",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva (BOPL 49)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/04/20020423/BOPL_20020423_046_046.pdf&0ea3cb5020ec47cb161f07c09006876df73ea0e26b31c714375f6737d72ec08b",
-   "data": "2002-04-23",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/04/20020423/BOPL_20020423_046_046.pdf&0ea3cb5020ec47cb161f07c09006876df73ea0e26b31c714375f6737d72ec08b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--770615",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Correcció d'errades (BOPL 65)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/05/20020530/BOPL_20020530_038_038.pdf&e74c31e0a10673d386223a85b1ddc5f6597c605ae1e11a8939a04b48993be405",
-   "data": "2002-05-30",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/05/20020530/BOPL_20020530_038_038.pdf&e74c31e0a10673d386223a85b1ddc5f6597c605ae1e11a8939a04b48993be405 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--633434",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 4/02 i 5/02 (BOPL 66)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020601/BOPL_20020601_021_021.pdf&eda66d4ffc4775eb8b9de004c61f76170e428a50dcf6d03d4a8c749465a6a118",
-   "data": "2002-06-01",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020601/BOPL_20020601_021_021.pdf&eda66d4ffc4775eb8b9de004c61f76170e428a50dcf6d03d4a8c749465a6a118 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a11be2",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 2/02 (BOPL 67)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020604/BOPL_20020604_037_037.pdf&9b44a87d19997708dff8712613ace652e1147dd443b9a500160b0b3b41028546",
-   "data": "2002-06-04",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020604/BOPL_20020604_037_037.pdf&9b44a87d19997708dff8712613ace652e1147dd443b9a500160b0b3b41028546 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5041e1",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 1/02 (BOPL 77)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020627/BOPL_20020627_015_015.pdf&917745eca43bb3f313c9467fbb690d48e117f98bd70cd734fc9e5843b833c729",
-   "data": "2002-06-27",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020627/BOPL_20020627_015_015.pdf&917745eca43bb3f313c9467fbb690d48e117f98bd70cd734fc9e5843b833c729 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1eb4dd",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 1/02 (BOPL 83)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020711/BOPL_20020711_037_037.pdf&676b280eb9843865645b56d5226c1262f2edc54ef2a45b6ae850062d629be04f",
-   "data": "2002-07-11",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020711/BOPL_20020711_037_037.pdf&676b280eb9843865645b56d5226c1262f2edc54ef2a45b6ae850062d629be04f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec3418",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació de crèdit — 2/02 (BOPL 86)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020718/BOPL_20020718_036_036.pdf&3f498b820caeabfb353efcf02221ec079d1e2d69b7a04379af247475a015bc03",
-   "data": "2002-07-18",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/07/20020718/BOPL_20020718_036_036.pdf&3f498b820caeabfb353efcf02221ec079d1e2d69b7a04379af247475a015bc03 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ba3b79",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 4/02 (BOPL 127)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_062.pdf&903046e6adb01c427ef8df39f5b407b3e93e3ddd9c56f49cf498734ae750ea0a",
-   "data": "2002-10-22",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_062.pdf&903046e6adb01c427ef8df39f5b407b3e93e3ddd9c56f49cf498734ae750ea0a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--745a32",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 5/02 (BOPL 127)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_062.pdf&177d0287419dd95c1930a8890a9b97e8757faf3908856043440c2974133fdb9b",
-   "data": "2002-10-22",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_062.pdf&177d0287419dd95c1930a8890a9b97e8757faf3908856043440c2974133fdb9b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb25e3",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 2/02 (BOPL 127)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_061.pdf&168375bee5cf356b49cf5ca96a79fa6c88ca68e9db9dbc519f21d7cc9b7f3a18",
-   "data": "2002-10-22",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_061_061.pdf&168375bee5cf356b49cf5ca96a79fa6c88ca68e9db9dbc519f21d7cc9b7f3a18 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cfeda3",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació de crèdit — 2/02 (BOPL 127)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_063.pdf&9b0e8e1357e0427f498eef69ae3785ffbad07de6487abc1ea4010e4a3f55f861",
-   "data": "2002-10-22",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/10/20021022/BOPL_20021022_062_063.pdf&9b0e8e1357e0427f498eef69ae3785ffbad07de6487abc1ea4010e4a3f55f861 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--61c157",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25909",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Informació pública del compte general (BOPL 146)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/11/20031127/BOPL_20031127_021_021.pdf&d6ff8b1ab7c035a3b6bcdb68474d20eec04f95f9946fa3e84264405ce647596c",
-   "data": "2003-11-27",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/46188",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/11/20031127/BOPL_20031127_021_021.pdf&d6ff8b1ab7c035a3b6bcdb68474d20eec04f95f9946fa3e84264405ce647596c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--095f2a",
@@ -7867,12 +7885,16 @@
    "titol": "1 plaça de Personal auxiliar per al Casal d'Estiu 2026 — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=632072",
    "data": "2026-06-05",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/94ed459d-7b4c-4e23-80df-531aace227d7/info?ens=2590970005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "fitxa": "https://cido.diba.cat/oposicions/21639029",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=632072"
+   "paraules": 799,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4c9e2d8367af6920e2c39f1ec56e85dc784341ada7649d0a3a8d80c127909509",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a5c20e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f94fa",
@@ -7882,12 +7904,31 @@
    "titol": "1 plaça de Personal auxiliar per al Casal d'Estiu 2026 — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=635150",
    "data": "2026-07-03",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/2a80373b-a72b-4516-8c05-aab86a678f96/info?ens=2590970005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "fitxa": "https://cido.diba.cat/oposicions/21639029",
+   "paraules": 291,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e8aaeb2947a8d5bca885b9aa0f3d0499edad6a1ba6f7d66194cd0adddc433aac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f94fa.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--94b284",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25909",
+   "titol": "1 plaça de Peó de la brigada municipal. Estiu 2026 — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=634033",
+   "data": "2026-06-15",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/21674796",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=635150"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=634033"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--871583",
@@ -7909,21 +7950,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--871583.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--94b284",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25909",
-   "titol": "1 plaça de Peó de la brigada municipal. Estiu 2026 — Llista d'admesos i exclosos (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=634033",
-   "data": "2026-06-15",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/21674796",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=634033"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a0a1c0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -7941,6 +7967,21 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a0a1c0.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--851494",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25909",
+   "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=615576",
+   "data": "2026-03-04",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/21084878",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=615576"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cc0771",
@@ -7962,21 +8003,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cc0771.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--851494",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25909",
-   "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=615576",
-   "data": "2026-03-04",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/21084878",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=615576"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9d7a42",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -7984,12 +8010,16 @@
    "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=617210",
    "data": "2026-03-13",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/1e0f5bfa-c619-4cbd-9055-f6646ca497a9/info?ens=2590970005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "fitxa": "https://cido.diba.cat/oposicions/21084878",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=617210"
+   "paraules": 750,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "34b7ae314bd7d52b8abf1aa4bb8b9ce3384f61168e99e35498cb6dd985d8067e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9d7a42.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--546ef4",
@@ -7999,12 +8029,16 @@
    "titol": "1 plaça de Tècnic de projectes per afrontar el repte demogràfic — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=619647",
    "data": "2026-03-27",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/f9e6fd29-1bb2-43dc-864d-fccd5c39832f/info?ens=2590970005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "fitxa": "https://cido.diba.cat/oposicions/21084878",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=2590970005&idEdicte=619647"
+   "paraules": 400,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1502b12a40ed03bc0accc3e13e698cbef9b1164f22e7ac8f9a6b76ab20f0a1d5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--546ef4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2c4d47",
@@ -8064,6 +8098,21 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9b3cfd.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0cb610",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25909",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=524975&idens=2590970005",
+   "data": "2024-10-14",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13628180",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=524975&idens=2590970005"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80d8f6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8083,36 +8132,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80d8f6.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0cb610",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25909",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=524975&idens=2590970005",
-   "data": "2024-10-14",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13628180",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=524975&idens=2590970005"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fb3dc4",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25909",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=526532&idens=2590970005",
-   "data": "2024-10-21",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13628180",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=526532&idens=2590970005"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b24891",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8125,7 +8144,26 @@
    "fitxa": "https://cido.diba.cat/oposicions/13628180",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=528295&idens=2590970005"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=528295&idens=2590970005"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fb3dc4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25909",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=526532&idens=2590970005",
+   "data": "2024-10-21",
+   "pdf": "https://tauler.seu-e.cat/api/documents/50e573c6-ed69-4618-a356-250e7102ee16/info?ens=2590970005",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13628180",
+   "paraules": 1022,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "48e746bbef3501a1844d29192228e9fcb9445a92ff31171e5fcaa9e0b7984e2f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fb3dc4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dac6a7",
@@ -8135,27 +8173,16 @@
    "titol": "1 plaça de Personal de brigada — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=524976&idens=2590970005",
    "data": "2024-10-14",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/91a5aa24-19fa-49eb-8382-65be25a7f90c/info?ens=2590970005",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "fitxa": "https://cido.diba.cat/oposicions/13628184",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=524976&idens=2590970005"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25db60",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "25909",
-   "titol": "1 plaça de Personal de brigada — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=526533&idens=2590970005",
-   "data": "2024-10-21",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/13628184",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=526533&idens=2590970005"
+   "paraules": 1055,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "64ba15e9faf7a0f9db75430d2641023240639d3463121d9a3d0def6181cf63d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dac6a7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b25a80",
@@ -8170,7 +8197,26 @@
    "fitxa": "https://cido.diba.cat/oposicions/13628184",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=528298&idens=2590970005"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=528298&idens=2590970005"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25db60",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25909",
+   "titol": "1 plaça de Personal de brigada — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=526533&idens=2590970005",
+   "data": "2024-10-21",
+   "pdf": "https://tauler.seu-e.cat/api/documents/0d499c55-a4fb-4bf6-a939-27e6e8d1caaf/info?ens=2590970005",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/13628184",
+   "paraules": 1106,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "272f227d2baa6880d7f20ac0199e1baf96496439778e50bac558277cb3aa6a0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25db60.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5baa8c",
@@ -8209,25 +8255,7 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--387c1e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4682f8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25909",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2590970005/2023/afb4fd0c-bd62-4c6c-a5db-af044342bf6a/06.23_ACTA_20230531_SE.rtf",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/2590970005/2023/afb4fd0c-bd62-4c6c-a5db-af044342bf6a/06.23_ACTA_20230531_SE.rtf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1082,
-   "pagines": null,
-   "extraccio": "rtf",
-   "sha256": "338fd932ce993612701de65dd4b5609cdaf1faa793ecb356153b0baf2b9aabb2",
-   "format": "rtf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4682f8.md"
   }
  ],
- "pendents": 60
+ "pendents": 53
 }

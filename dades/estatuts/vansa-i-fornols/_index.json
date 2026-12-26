@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/lavansaifornols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 4,
   "amb_text": 0,
@@ -23,14 +23,16 @@
   "pendent_ocr": 0,
   "errors": 4,
   "pagines": 0,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "ET-2005-34eca8",
+   "id": "ET-2005-bd0bec",
    "titol": "Estatuts d'Iniciatives i Serveis la Vansa i Fórnols, SL",
    "data": "2005-02-22",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050222/BOPL_20050222_021_021.pdf&5b4fa96cd3f1058c25475b7f0e4e684ef7b4fd8848fc7a9d9969f409d9428675",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050222/BOPL_20050222_021_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -38,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050222/BOPL_20050222_021_021.pdf&5b4fa96cd3f1058c25475b7f0e4e684ef7b4fd8848fc7a9d9969f409d9428675 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050222/BOPL_20050222_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050222/BOPL_20050222_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -46,10 +48,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2005-d46b10",
+   "id": "ET-2005-272a16",
    "titol": "Estatuts d'Iniciatives i Serveis la Vansa i Fórnols, SL — Aprovació definitiva (DOGC 4327)",
    "data": "2005-02-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/02/20050221/DOGC_20050221_411_411.pdf&75fb9ef35dddfa7a439d59e2e0388576aa0e693e2fa76e338c9f875c7d9f0dde",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/02/20050221/DOGC_20050221_411_411.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -57,7 +59,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/02/20050221/DOGC_20050221_411_411.pdf&75fb9ef35dddfa7a439d59e2e0388576aa0e693e2fa76e338c9f875c7d9f0dde (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/02/20050221/DOGC_20050221_411_411.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/02/20050221/DOGC_20050221_411_411.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -65,10 +67,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2004-295fa0",
+   "id": "ET-2004-d2e02b",
    "titol": "Estatuts d'Iniciatives i Serveis la Vansa i Fórnols, SL — Aprovació inicial i creació d'un ens (DOGC 4272)",
    "data": "2004-12-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041201/DOGC_20041201_086_087.pdf&99dcd1a09b827d7da546baf81a775472999036d076cb2b4e2e28503a2d734b76",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041201/DOGC_20041201_086_087.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -76,7 +78,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041201/DOGC_20041201_086_087.pdf&99dcd1a09b827d7da546baf81a775472999036d076cb2b4e2e28503a2d734b76 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041201/DOGC_20041201_086_087.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041201/DOGC_20041201_086_087.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -84,10 +86,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2004-6795f8",
+   "id": "ET-2004-251efd",
    "titol": "Estatuts d'Iniciatives i Serveis la Vansa i Fórnols, SL — Aprovació inicial i creació d'un ens (BOPL 146)",
    "data": "2004-11-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/11/20041118/BOPL_20041118_037_037.pdf&ca7b1fabcc7df2b78c0610deea5c87a30ec8c9f395c4e1f842d2ed42af90b92d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/11/20041118/BOPL_20041118_037_037.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -95,7 +97,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/11/20041118/BOPL_20041118_037_037.pdf&ca7b1fabcc7df2b78c0610deea5c87a30ec8c9f395c4e1f842d2ed42af90b92d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/11/20041118/BOPL_20041118_037_037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/11/20041118/BOPL_20041118_037_037.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
