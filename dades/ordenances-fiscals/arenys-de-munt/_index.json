@@ -4,7 +4,7 @@
   "nom": "Arenys de Munt",
   "comarca": "Maresme",
   "provincia": "Barcelona",
-  "web": "http://www.arenysdemunt.cat",
+  "web": "https://www.arenysdemunt.cat",
   "slug_portal": "arenysdemunt"
  },
  "font": {
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 162,
-  "publicacions": 23,
-  "publicacions_text": 22,
-  "amb_text": 22
+  "pagines": 180,
+  "publicacions": 25,
+  "publicacions_text": 24,
+  "amb_text": 24
  },
  "exercicis": [
   2025,
@@ -524,6 +524,91 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "5 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança de contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5b2665",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança de contribucions especials (BOPB 0)",
+   "data": "2026-12-21",
+   "url": "http://bop.diba.cat/anunci/4030657",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030657",
+   "fitxer": "documents/OF-2026-5b2665.md",
+   "pagines": 56,
+   "paraules": 7076,
+   "sha256": "06cf269459557500",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (56 pàgines). S'ha transcrit el que fa referència a Arenys de Munt (pàg. 10–11, 13–14, 19–20, 27–28, 33–34, 43–45, 50–51, 55–56); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "10–11, 13–14, 19–20, 27–28, 33–34, 43–45, 50–51, 55–56",
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22382712",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-URBANISME": [
+      "23"
+     ],
+     "TX-PUBLICITAT": [
+      "26"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança de contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-cb4116",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Tarifes dels usuaris comercials de la deixalleria (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4029683",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029683",
+   "fitxer": "documents/OF-2026-cb4116.md",
+   "pagines": 1,
+   "paraules": 63,
+   "sha256": "9aa114b6451366e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22382712",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Tarifes dels usuaris comercials de la deixalleria",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

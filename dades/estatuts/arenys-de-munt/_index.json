@@ -4,7 +4,7 @@
   "nom": "Arenys de Munt",
   "comarca": "Maresme",
   "provincia": "Barcelona",
-  "web": "http://www.arenysdemunt.cat",
+  "web": "https://www.arenysdemunt.cat",
   "slug_portal": "arenysdemunt"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/arenysdemunt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 19,
   "amb_text": 19,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 46,
-  "ocr": 12
+  "ocr": 12,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2026-9da12f",
