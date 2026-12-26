@@ -34,7 +34,7 @@
    }
   ]
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 9,
@@ -54,6 +54,27 @@
   "pagines_pdf": 56
  },
  "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c96b03",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43055",
+   "titol": "programa fm 2024 digital 1 PDF · 18.18 MB Descarrega",
+   "url": "https://www.falset.org/sites/default/files/esdeveniments/documents/programa_fm_2024_digital-1.pdf",
+   "data": "2024",
+   "pdf": "https://www.falset.org/sites/default/files/esdeveniments/documents/programa_fm_2024_digital-1.pdf",
+   "dins_de": "https://www.falset.org/subvencions/subvencio-e-cataleg-2024",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12286,
+   "pagines": 43,
+   "extraccio": "mixt",
+   "sha256": "5c6a9253119bdf8b1b25290608584629ccf7882f3c3161f9fac7ca3634960919",
+   "format": "pdf",
+   "avisos": "2 de 43 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c96b03.md"
+  },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--17596c",
    "classe": "document",
@@ -94,27 +115,6 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c59bd)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e0e250",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43055",
-   "titol": "Ordenança del paisatge urbà PDF · 1.62 MB Descarrega",
-   "url": "https://www.falset.org/sites/default/files/documents-adjunts/ordenanca_del_paisatge_urba_de_falset_0.pdf",
-   "data": null,
-   "pdf": "https://www.falset.org/sites/default/files/documents-adjunts/ordenanca_del_paisatge_urba_de_falset_0.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7ad079",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 17099,
-   "pagines": 51,
-   "extraccio": "mixt",
-   "sha256": "0f0abfe502555d312d0212f6bc370852c9b6cdba75de4961d89df371ea995486",
-   "format": "pdf",
-   "avisos": "1 de 51 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7ad079)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--090b23",
@@ -221,25 +221,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bc27da.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c96b03",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e0e250",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "43055",
-   "titol": "programa fm 2024 digital 1 PDF · 18.18 MB Descarrega",
-   "url": "https://www.falset.org/sites/default/files/esdeveniments/documents/programa_fm_2024_digital-1.pdf",
-   "data": "2024",
-   "pdf": "https://www.falset.org/sites/default/files/esdeveniments/documents/programa_fm_2024_digital-1.pdf",
-   "dins_de": "https://www.falset.org/subvencions/subvencio-e-cataleg-2024",
+   "titol": "Ordenança del paisatge urbà PDF · 1.62 MB Descarrega",
+   "url": "https://www.falset.org/sites/default/files/documents-adjunts/ordenanca_del_paisatge_urba_de_falset_0.pdf",
+   "data": null,
+   "pdf": "https://www.falset.org/sites/default/files/documents-adjunts/ordenanca_del_paisatge_urba_de_falset_0.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7ad079",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 12286,
-   "pagines": 43,
+   "paraules": 17099,
+   "pagines": 51,
    "extraccio": "mixt",
-   "sha256": "5c6a9253119bdf8b1b25290608584629ccf7882f3c3161f9fac7ca3634960919",
+   "sha256": "0f0abfe502555d312d0212f6bc370852c9b6cdba75de4961d89df371ea995486",
    "format": "pdf",
-   "avisos": "2 de 43 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c96b03.md"
+   "avisos": "1 de 51 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7ad079)."
   }
  ],
  "pendents": 0
