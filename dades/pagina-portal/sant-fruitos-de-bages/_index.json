@@ -14,21 +14,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 207,
+  "total": 209,
   "pagines": 135,
   "pagines_text": 40,
-  "documents": 72,
-  "documents_text": 70,
+  "documents": 74,
+  "documents_text": 72,
   "sense_text": 95,
   "errors": 0,
-  "paraules": 1314644,
+  "paraules": 1346304,
   "actualitzat": "2026-12-26",
   "seccions_amb_data": 35,
   "seccions_antigues": 8,
   "actualitzat_propi": "2019-10-29",
   "seccions_propies_amb_data": 10,
   "actualitzat_extern": "2026-12-26",
-  "pagines_pdf": 2758
+  "pagines_pdf": 2850
  },
  "documents": [
   {
@@ -3490,8 +3490,46 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4e1b74.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b87c24",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08213",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/821350006/2017/effaefae-b4f9-46b6-9ab9-e2aed7e18a9b/20170512%20%20ACTA%20def%20PO%2011-5-17%20x%20ADM-signat.pdf",
+   "data": "2011-05-17",
+   "pdf": "https://media.seu-e.cat/acteca/821350006/2017/effaefae-b4f9-46b6-9ab9-e2aed7e18a9b/20170512%20%20ACTA%20def%20PO%2011-5-17%20x%20ADM-signat.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 18169,
+   "pagines": 55,
+   "extraccio": "mixt",
+   "sha256": "6b2beaba7b7f73bf99959da623492b4332a07e5e445a3314d3649031b9746c2e",
+   "format": "pdf",
+   "avisos": "1 de 55 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b87c24.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--32cf93",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08213",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/821350006/2016/ea39bf82-3454-486d-8774-63d62e621893/20161111%20%20ACTA%20def%20PO%2010-11-16%20%20xADM-SIGNAT.pdf",
+   "data": "2010-11-16",
+   "pdf": "https://media.seu-e.cat/acteca/821350006/2016/ea39bf82-3454-486d-8774-63d62e621893/20161111%20%20ACTA%20def%20PO%2010-11-16%20%20xADM-SIGNAT.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 13491,
+   "pagines": 37,
+   "extraccio": "mixt",
+   "sha256": "5b021c154a7f4f5720491e8c9b0ac024db51f89f317f85d13a4301e52c0c0d1f",
+   "format": "pdf",
+   "avisos": "2 de 37 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--32cf93.md"
   }
  ],
- "pendents": 2187,
+ "pendents": 2185,
  "en_curs": true
 }
