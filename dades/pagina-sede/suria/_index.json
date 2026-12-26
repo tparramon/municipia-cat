@@ -1124,21 +1124,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 363,
+  "total": 365,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 363,
-  "documents_text": 320,
+  "documents": 365,
+  "documents_text": 322,
   "sense_text": 1,
   "errors": 33,
-  "paraules": 4024905,
+  "paraules": 4025522,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 6316
+  "pagines_pdf": 6330
  },
  "documents": [
   {
@@ -8372,9 +8372,48 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0e794e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--028d5c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08274",
+   "titol": "03-DOCUMENT ESTAT ACTUAL I PROPOSTA MP17_diligenciat",
+   "url": "https://suria.eadministracio.cat/preview-document/127a1e34-5955-44fb-b039-0ffbddf82199",
+   "data": null,
+   "dins_de": "https://suria.eadministracio.cat/transparency/fe89035e-a7a9-4179-b31c-6146ccfa6152/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 286,
+   "pagines": 13,
+   "extraccio": "mixt",
+   "sha256": "017dd26a5291a66c16a9dd8f9f3d1bb88cb4dc74185b6b8334161b22a0d08928",
+   "format": "pdf",
+   "avisos": "4 de 13 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--028d5c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4f34cd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08274",
+   "titol": "04-SANT JAUME AP INICIAL_diligenciat",
+   "url": "https://suria.eadministracio.cat/preview-document/0d118eef-20a2-4599-ac96-0a7080efa7f4",
+   "data": null,
+   "dins_de": "https://suria.eadministracio.cat/transparency/fe89035e-a7a9-4179-b31c-6146ccfa6152/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 331,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "18f4671ebc931221c0f49bda78205c9933e9998ae5362d84a92914be2a0ce347",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4f34cd.md"
   }
  ],
- "pendents": 1273,
+ "pendents": 1271,
  "avisos": [
   "suria: 1254 dels 1314 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]

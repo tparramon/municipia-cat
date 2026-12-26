@@ -33,21 +33,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 68,
+  "total": 88,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 68,
-  "documents_text": 12,
+  "documents": 88,
+  "documents_text": 31,
   "sense_text": 50,
   "errors": 6,
-  "paraules": 546753,
+  "paraules": 794089,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1769
+  "pagines_pdf": 2471
  },
  "documents": [
   {
@@ -158,6 +158,7 @@
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-AIGUA",
+     "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-URBANISME",
      "TX-ACTIVITATS",
@@ -199,6 +200,9 @@
      "TX-AIGUA": [
       "10",
       "16"
+     ],
+     "TX-CEMENTIRI": [
+      "20"
      ],
      "TX-DOCUMENTS": [
       "11"
@@ -1513,8 +1517,603 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a2f14d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4601ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43120",
+   "titol": "Memòria social",
+   "url": "https://www.querol.cat/files/POUM/7MEMORIASOCIAL/memoriaSocial.pdf",
+   "data": null,
+   "pdf": "https://www.querol.cat/files/POUM/7MEMORIASOCIAL/memoriaSocial.pdf",
+   "dins_de": "https://querol.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11738,
+   "pagines": 36,
+   "extraccio": "text-natiu",
+   "sha256": "1941ef87f2d344ee6346705eed0e2c4eb09193fa6873dc22a1dbd1023a715c48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4601ce.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6bf58e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43120",
+   "titol": "Document comprensiu",
+   "url": "https://www.querol.cat/files/POUM/8DOCUMENTCOMPRENSIU/DocumentComprensiu.pdf",
+   "data": null,
+   "pdf": "https://www.querol.cat/files/POUM/8DOCUMENTCOMPRENSIU/DocumentComprensiu.pdf",
+   "dins_de": "https://querol.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 15806,
+   "pagines": 75,
+   "extraccio": "text-natiu",
+   "sha256": "a4a142656444db9285421c795b6116ddc1c9a2306242aedf6b990d0fb1be9d27",
+   "format": "pdf",
+   "avisos": "Document gran (75 pàgines, plànols o imatges): 5 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6bf58e.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c940c6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43120",
+   "titol": "Bases reguladores",
+   "url": "https://querol.cat/wp-content/uploads/Bases-reguladores.pdf",
+   "data": null,
+   "pdf": "https://querol.cat/wp-content/uploads/Bases-reguladores.pdf",
+   "dins_de": "https://querol.cat/ajuts-transport-estudis-postobligatoris-querol-2026-2027/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1862,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d0b5f4c6f9690b0a0c87cf637f4071b9f21d59dfafc9dc1f49690541ac5cfd22",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c940c6.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--729bd6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43120",
+   "titol": "Convo ajuts transport estudis postobligatoris 2026-2027.",
+   "url": "https://querol.cat/wp-content/uploads/Convo-ajuts-transport-estudis-postobligatoris-2026-2027.pdf",
+   "data": "2026",
+   "pdf": "https://querol.cat/wp-content/uploads/Convo-ajuts-transport-estudis-postobligatoris-2026-2027.pdf",
+   "dins_de": "https://querol.cat/ajuts-transport-estudis-postobligatoris-querol-2026-2027/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 328,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f14bacca3c87785a1698fbfec98471f468514a54392182ce9def4aabed665370",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--729bd6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2efa53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43120",
+   "titol": "Avanç text",
+   "url": "https://querol.cat/wp-content/uploads/Avanc-text.pdf",
+   "data": null,
+   "pdf": "https://querol.cat/wp-content/uploads/Avanc-text.pdf",
+   "dins_de": "https://querol.cat/avanc-modificacio-puntual-poum-ranxos-bonany/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4953,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "8fd789677b8aae3cb9a0219eecdf0761aab8640c96e3d70a2bbf946c5cfe5a12",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2efa53.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3127aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43120",
+   "titol": "Avanç plànols",
+   "url": "https://querol.cat/wp-content/uploads/Avanc-Planol.pdf",
+   "data": null,
+   "pdf": "https://querol.cat/wp-content/uploads/Avanc-Planol.pdf",
+   "dins_de": "https://querol.cat/avanc-modificacio-puntual-poum-ranxos-bonany/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 157,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ef5799eb5ba271445b866fed26f58a5990ad7bb2d676d759b6ffddbfdb1abc06",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3127aa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e56996",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "beca llibres curs 26-27",
+   "url": "https://querol.cat/wp-content/uploads/beca-llibres-curs-26-27.pdf",
+   "data": "2026-10-26",
+   "pdf": "https://querol.cat/wp-content/uploads/beca-llibres-curs-26-27.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 546,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "dc8b0f958dd347a9c41f5a5f299d5db4e38c5afe92e3030048d31c4c292be6ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e56996.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "beca llibres curs 26-27"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--345956",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "Bases_convocatoria_placa_peo_brigada_municipal_Querol.pdf",
+   "url": "https://querol.cat/wp-content/uploads/Bases_convocatoria_placa_peo_brigada_municipal_Querol.pdf.pdf",
+   "data": "2026-10-21",
+   "pdf": "https://querol.cat/wp-content/uploads/Bases_convocatoria_placa_peo_brigada_municipal_Querol.pdf.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10759,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "f311c72861a0dfb55d4a790e00572fd9165aab2d931b731c916c04de385fce85",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--345956.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "detall": "Bases_convocatoria_placa_peo_brigada_municipal_Querol.pdf"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ecd7f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "Evolució pressupost FINS 2020",
+   "url": "https://querol.cat/wp-content/uploads/Evolucio-pressupost-FINS-2020.pdf",
+   "data": "2020-10-23",
+   "pdf": "https://querol.cat/wp-content/uploads/Evolucio-pressupost-FINS-2020.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 155,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3d7ed3a305a58dcd04e906c64fdaa694b2d4aa33ae49ea6668de2a93526d92be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ecd7f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2020,
+    "detall": "Evolució pressupost FINS 2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d436d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "Ordenances i Reglaments 2021",
+   "url": "https://querol.cat/wp-content/uploads/Ordenances-i-Reglaments-2021.pdf",
+   "data": "2020-10-15",
+   "pdf": "https://querol.cat/wp-content/uploads/Ordenances-i-Reglaments-2021.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17718,
+   "pagines": 47,
+   "extraccio": "text-natiu",
+   "sha256": "6e50b1aea866dd02ee6e22ead0a5e97e61e439c5a0a0d8e1f73448823c27157d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d436d.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "3"
+     ],
+     "TX-PARADES": [
+      "2"
+     ],
+     "TX-ESTACIONAMENT": [
+      "5"
+     ],
+     "TX-ANIMALS": [
+      "4"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "Ordenances i Reglaments 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06def3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "Subvencions i Premis 2021",
+   "url": "https://querol.cat/wp-content/uploads/Subvencions-i-Premis-2021.pdf",
+   "data": "2020-10-15",
+   "pdf": "https://querol.cat/wp-content/uploads/Subvencions-i-Premis-2021.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10397,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "e8d14c7e786d00d8de3d7b39e98faec62f23f21cfc9f5b36ae64eee909af28e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06def3.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2021,
+    "detall": "Subvencions i Premis 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4f596a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43120",
+   "titol": "Informe de sostenibilitat ambiental",
+   "url": "https://www.querol.cat/files/POUM/6INFORMESOSTENIBILITATAMBIENTAL/6InformeSostenibilitatAmbiental.pdf",
+   "data": null,
+   "pdf": "https://www.querol.cat/files/POUM/6INFORMESOSTENIBILITATAMBIENTAL/6InformeSostenibilitatAmbiental.pdf",
+   "dins_de": "https://querol.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 119270,
+   "pagines": 302,
+   "extraccio": "text-natiu",
+   "sha256": "ec45547c6e664c32d57522a487ae0b15dd83f38c3a72fcc61ab478bec970d1b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4f596a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0c5f6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "ple_11_11_16",
+   "url": "https://querol.cat/wp-content/uploads/ple_11_11_16.pdf",
+   "data": "2019-07-25",
+   "pdf": "https://querol.cat/wp-content/uploads/ple_11_11_16.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4380,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "f4d67c85896745826de0201f12c88383085e2760ed56de337f83bab7bcbf3336",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0c5f6.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "ple_11_11_16"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--abed1d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "serraDeSelmella",
+   "url": "https://querol.cat/wp-content/uploads/serraDeSelmella.pdf",
+   "data": "2019-07-25",
+   "pdf": "https://querol.cat/wp-content/uploads/serraDeSelmella.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3786,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "e9818cf7dd81179fda31911a651e49033bdc35b9967f9d8472f216b0a38f3f47",
+   "format": "pdf",
+   "avisos": "1 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--abed1d.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "serraDeSelmella"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c1d9f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "Montagut",
+   "url": "https://querol.cat/wp-content/uploads/Montagut.pdf",
+   "data": "2019-07-25",
+   "pdf": "https://querol.cat/wp-content/uploads/Montagut.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2337,
+   "pagines": 12,
+   "extraccio": "mixt",
+   "sha256": "418ec5728fc3af39dc4da812dbf58f0e8d0d2c36e19a7b0efd156f75147adc22",
+   "format": "pdf",
+   "avisos": "2 de 12 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c1d9f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Montagut"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f462d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "QueroliPinyana",
+   "url": "https://querol.cat/wp-content/uploads/QueroliPinyana.pdf",
+   "data": "2019-07-25",
+   "pdf": "https://querol.cat/wp-content/uploads/QueroliPinyana.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3419,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "d3871f895c328a74f20665e9fc73fd54adfe74780e946bd2ed3a3369f66664d9",
+   "format": "pdf",
+   "avisos": "2 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f462d.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "QueroliPinyana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--574074",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "Querol",
+   "url": "https://querol.cat/wp-content/uploads/Querol-1.pdf",
+   "data": "2019-07-25",
+   "pdf": "https://querol.cat/wp-content/uploads/Querol-1.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2269,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "34d4cfa6ff0e4042440c251a7ac7bd9d0a8d094b3c88e40f4131881d0c692aa9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--574074.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Querol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e81131",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "Ordenances Fiscals 2021",
+   "url": "https://querol.cat/wp-content/uploads/Ordenances-Fiscals-2021.pdf",
+   "data": "2020-10-15",
+   "pdf": "https://querol.cat/wp-content/uploads/Ordenances-Fiscals-2021.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 33273,
+   "pagines": 85,
+   "extraccio": "text-natiu",
+   "sha256": "9d9589d1e8aa29f1b030aea006579989a0f46162c7b9fe0b59f4fbc73bf52171",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e81131.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "8"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "10",
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "20"
+     ],
+     "TX-URBANISME": [
+      "6"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "9"
+     ],
+     "TX-ANIMALS": [
+      "19"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "Ordenances Fiscals 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f546b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "Querol",
+   "url": "https://querol.cat/wp-content/uploads/Querol.pdf",
+   "data": "2019-07-25",
+   "pdf": "https://querol.cat/wp-content/uploads/Querol.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--574074",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2269,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "34d4cfa6ff0e4042440c251a7ac7bd9d0a8d094b3c88e40f4131881d0c692aa9",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--574074).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Querol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--257d5f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43120",
+   "titol": "DescobertaNatura2000",
+   "url": "https://querol.cat/wp-content/uploads/DescobertaNatura2000.pdf",
+   "data": "2019-07-25",
+   "pdf": "https://querol.cat/wp-content/uploads/DescobertaNatura2000.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1914,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "486012d4a322523ecbc62fa1f7bd363cf91250b0f9306944e6ddddc83bc725bf",
+   "format": "pdf",
+   "avisos": "14 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--257d5f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "DescobertaNatura2000"
+   }
   }
  ],
- "pendents": 20,
- "en_curs": true
+ "pendents": 0
 }
