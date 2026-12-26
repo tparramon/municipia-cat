@@ -1,0 +1,37 @@
+---
+id: "PR-2022-a6abbc"
+tipus: "pressupost"
+municipi: "08244"
+titol: "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 2/22 (BOPB 0)"
+data: "2022-04-14"
+font:
+  url: "http://bop.diba.cat/anuncio/3219598"
+  pdf: "https://bop.diba.cat/anuncio/descargar-pdf/3219598"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "2ac698684b776fa5"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/12585848"
+---
+
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE SANTA COLOMA DE CERVELLÓ 
+
+# **ANUNCI** 
+
+En no haver-se formulat reclamacions contra l’aprovació inicial de la modificació de pressupost 02/2022 aprovada per sessió de Ple de l’Ajuntament de data 24 de febrer de 2022 aquesta ha esdevingut definitiva en data 31 de març de 2022. 
+
+La modificació 02/2022 suplementa crèdit per incorporació de romanents de despeses generals, i modifica l’annex d’inversions i fonts de finançament. 
+
+Contra el present acord es pot interposar directament recurs contenciós administratiu en el termini de dos mesos, a comptar des de l’endemà de la publicació del present anunci, davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya. 
+
+L’Alcalde 
+
+Signatura: Jordi Bartolomé Fernandez - Alcalde - Ajuntament de Santa Coloma de Cervelló Data: 06/04/2022 13:02:48 
+
+C.I.F.: P-0824400-F.   C/ Pau Casals, 26-34   08690 Sta. Coloma de Cervelló    Tels. 93 645 07 00    Fax 93 634 01 95  e-mail <mark>: scc.ajuntament@santacolomadecervello.cat</mark> 
+
+1
