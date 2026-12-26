@@ -17,12 +17,12 @@
  "revisat": "2026-12-26",
  "resum": {
   "total": 40,
-  "amb_text": 0,
+  "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 40,
-  "pagines": 0,
+  "errors": 39,
+  "pagines": 2,
   "ocr": 0,
   "pendents": 0
  },
@@ -774,19 +774,19 @@
    "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Portaveus i Comissió de Delegats (DOGC 6912)",
    "data": "2015-07-14",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=698237&type=01&language=ca_ES",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=698237&type=01&language=ca_ES (https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=698237&type=01&language=ca_ES: portaldogc.gencat.cat: 12 fallades seguides; no es torna a ",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=698237&type=01&language=ca_ES",
+   "fitxer": "documents/CT-2015-3f8ad3.md",
+   "pagines": 2,
+   "paraules": 638,
+   "sha256": "138507e654d784db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/6128236"
   }
  ]
 }

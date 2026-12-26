@@ -1,0 +1,422 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--71dfc6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08007"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/27801/15576473/17.-+JGL+03-05-2023_Censurado.pdf/e45fbd3c-17b8-4d99-ab48-e93b26f208ca"
+pdf: "https://www.seu-e.cat/documents/27801/15576473/17.-+JGL+03-05-2023_Censurado.pdf/e45fbd3c-17b8-4d99-ab48-e93b26f208ca"
+pagines: 10
+paraules: 1523
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# <mark>EXERCICI 2023</mark> 
+
+ACTA NÚM. 17/2023 
+
+A la vila d’Arenys de Munt, essent les vuit hores, del dia tres de maig de dos mil vint-i-tres, es reuneixen sota la presidència de l’alcalde president Sr. Josep Sànchez i Camps, els i les tinent d’alcalde Sr. Àngel Castillo i Vallcorba, Sra. Antònia Vila i Paituví, Sra. M. Àngels Gros i Argelés i Sr. Jordi Maimí i Girbal. Assistits de la secretària de l’Ajuntament Sra. M. Carmen Gómez i MuñozTorrero, a l’objecte de celebrar sessió extraordinària, en primera convocatòria, de la Junta de Govern Local d’aquest Ajuntament i amb el quòrum suficient per a celebrar amb validesa dita sessió. Assisteix com a convidada la Sra. Montserrat Batista i Alsina. 
+
+Oberta la sessió per la presidència, el Sr. Alcalde explica que per acord del Ple de data 13/02/2020, aquest va delegar en la Junta de Govern local efectuar el sorteig públic per la designació de les persones que han de formar part de les meses electorals. Per tant, la celebració d’aquesta Junta és obligatòria per tal de donar compliment a la Llei Electoral i sortejar els membres de les meses per les eleccions que es celebraran el dia 28 de maig de 2023. 
+
+Tot seguit es procedeix a donar lectura de l’esborrany de l’acta de la sessió anterior, essent aprovat per unanimitat i ordenant-se la seva transcripció en el corresponent Llibre d’Actes. 
+
+Es procedeix a celebrar el sorteig dels membres que constituiran les Meses per a les eleccions Municipals, que es celebraran el proper 28 de maig de 2023, a Arenys de Munt. 
+
+Els membres de les Meses, escollits mitjançant el sorteig, són els següents: 
+
+MUNICIPI: ARENYS DE MUNT DISTRICTE: 01  SECCIÓ: 001   MESA: A NOM DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT ADREÇA: RAMBLA FRANCESC MACIÀ 59 
+
+PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA: A0394 
+
+Nom: 
+
+- PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA: A0212 Nom: 
+
+- PRESIDENT O PRESIDENTA SUPLENT 2n  NÚM. ORDRE A LA LLISTA: A0252 Nom: 
+
+1
+
+<!-- pàgina 2 -->
+
+VOCAL 1r - NÚM. ORDRE A LA LLISTA: A0392 Nom: VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA: A0437 Nom: VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA: A0144 Nom: VOCAL 2n - NÚM. ORDRE A LA LLISTA: A0063 Nom: VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA: A0465 Nom: VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA: A0043 Nom: MUNICIPI: ARENYS DE MUNT DISTRICTE: 01  SECCIÓ: 001   MESA: B NOM DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT ADREÇA: RAMBLA FRANCESC MACIÀ 59 PRESIDENT O PRESIDENTA - NÚM. ORDRE A LA LLISTA: B0487 Nom: PRESIDENT O PRESIDENTA SUPLENT 1r - NÚM. ORDRE A LA LLISTA: B0314 Nom <mark>:</mark> PRESIDENT O PRESIDENTA SUPLENT 2n  NÚM. ORDRE A LA LLISTA: B0515 Nom: VOCAL 1r - NÚM. ORDRE A LA LLISTA: B0099 Nom: VOCAL 1r SUPLENT 1r - NÚM. ORDRE A LA LLISTA: B0624 Nom: VOCAL 1r SUPLENT 2n - NÚM. ORDRE A LA LLISTA: B0316 Nom: 
+
+2
+
+<!-- pàgina 3 -->
+
+Ajuntament
+d'Arenys de Munt
+
+La seva autenticitat es pot consultar a la seu electrònica a través del codi de verificació electrònica (CVE).
+
+Document signat electrònicament.
+
+VOCAL 2n - NÚM. ORDRE A LA LLISTA: B0362
+Nom
+
+VOCAL 2n SUPLENT 1r - NÚM. ORDRE A LA LLISTA: B0708
+Nom:
+
+VOCAL 2n SUPLENT 2n - NÚM. ORDRE A LA LLISTA: B0568
+Nom:
+
+MUNICIPI: ARENYS DE MUNT
+
+DISTRITO: 01 SECCIÓN: 002 MESA: U
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: U0508
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: U0024
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: U0572
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: U0802
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: U0738
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: U0685
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: U0679
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: U0686
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: U0591
+
+<!-- pàgina 4 -->
+
+Document signat electrònicament.
+
+Nombre:
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 01 SECCIÓN: 003 MESA: A
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: A0268
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: A0198
+Nombre: REAL
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0183
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: A0071
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0631
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0521
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: A0253
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0064
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0677
+Nombre:
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 01 SECCIÓN: 003 MESA: B
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: B0419
+
+<!-- pàgina 5 -->
+
+Document signat electrònicament.
+
+Nombre: M.
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: B0354
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0181
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: B0821
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0696
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0108
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: B0575
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0374
+
+Nombre: so j
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0083
+Nombre:
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: O2 SECCIÓN: 001 MESA: A
+
+NOMBRE DEL LOCAL ELECTORAL: SALA D'EXPOSICIONS MERCÈ PALUZIE
+DIRECCIÓN: RBLA FRANCESC MACIÀ 66
+
+PRESIDENTE - N2 ORDEN LISTA: A0285
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: A0231
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0189
+Nombre:
+
+<!-- pàgina 6 -->
+
+Document signat electrònicament.
+
+
+VOCAL PRIMERO - N2 ORDEN LISTA: A0010
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0101
+
+Nombre: EE
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0123
+Nombre
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: A0223
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0147
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0397
+Nombre:
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 001 MESA: B
+
+NOMBRE DEL LOCAL ELECTORAL: SALA D'EXPOSICIONS MERCÈ PALUZIE
+DIRECCIÓN: RBLA FRANCESC MACIÀ 66
+
+PRESIDENTE - N2 ORDEN LISTA: B0184
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: B0269
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0432
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: B0160
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0161
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0416
+Nombre:
+
+<!-- pàgina 7 -->
+
+Document signat electrònicament.
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: B0331
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0434
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0047
+Nombre:
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 001 MESA: C
+
+NOMBRE DEL LOCAL ELECTORAL: SALA D'EXPOSICIONS MERCÈ PALUZIE
+DIRECCIÓN: RBLA FRANCESC MACIÀ 66
+
+PRESIDENTE - N2 ORDEN LISTA: C0417
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: C0328
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0076
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: C0315
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: C0501
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0404
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: C0503
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: C0222
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0528
+
+<!-- pàgina 8 -->
+
+Document signat electrònicament.
+
+Nombre:
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: O2 SECCIÓN: 002 MESA: A
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: A0382
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: A0012
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0261
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: A0494
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0403
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0396
+
+Nombre: EP
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: A0112
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: A0160
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: A0084
+Nombre:
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 002 MESA: B
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: B0135
+
+<!-- pàgina 9 -->
+
+Document signat electrònicament.
+
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: B0234
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0488
+Nombre:
+
+VOCAL PRIMERO - N2 ORDEN LISTA: B0559
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0105
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0366
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: B0081
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: B0557
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: B0433
+Nombre:
+
+MUNICIPIO: ARENYS DE MUNT
+
+DISTRITO: 02 SECCIÓN: 002 MESA: C
+
+NOMBRE DEL LOCAL ELECTORAL: PLANTA BAIXA AJUNTAMENT
+DIRECCIÓN: RBLA FRANCESC MACIÀ 59
+
+PRESIDENTE - N2 ORDEN LISTA: C0488
+Nombre:
+
+PRESIDENTE SUPLENTE PRIMERO - N2 ORDEN LISTA: C0359
+Nombre:
+
+PRESIDENTE SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0254
+Nombre:
+
+<!-- pàgina 10 -->
+
+Document signat electrònicament.
+
+
+VOCAL PRIMERO - N2 ORDEN LISTA: C0073
+Nombre:
+
+VOCAL 12 SUPLENTE PRIMERO - N2 ORDEN LISTA: C0195
+Nombre:
+
+VOCAL 12 SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0501
+Nombre:
+
+VOCAL SEGUNDO - N2 ORDEN LISTA: C0555
+Nombre:
+
+VOCAL 22 SUPLENTE PRIMERO - N2 ORDEN LISTA: C0163
+Nombre:
+
+VOCAL 22 SUPLENTE SEGUNDO - N2 ORDEN LISTA: C0511
+Nombre:
+
+l no havent-hi altres assumptes que tractar, l'alcaldia presidència aixeca la sessió, donant per
+acabada la mateixa, essent les vuit hores i quinze minuts, de la qual cosa jo, el secretari, CERTIFICO.
+
+— DNI
+
+ID.2 5.4 9T-VATES-P0800700G,
+O-Ajuntament d'Are de Munt, CCES
+Data: 25/5/2023 13:27:09
+
+Data: 2
+
+ment d'Arenys de Munt, C-ES
+5/5/2023 9:15:41
+

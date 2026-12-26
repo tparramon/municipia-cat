@@ -4,7 +4,7 @@
   "nom": "Sentmenat",
   "comarca": "Vallès Occidental",
   "provincia": "Barcelona",
-  "web": "https://www.sentmenat.cat/",
+  "web": "https://www.sentmenat.cat",
   "slug_portal": "sentmenat"
  },
  "font": {
@@ -133,24 +133,24 @@
    }
   ]
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 60,
+  "total": 120,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 60,
-  "documents_text": 57,
+  "documents": 120,
+  "documents_text": 107,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 1845863,
+  "paraules": 3634252,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2948
+  "pagines_pdf": 6740
  },
  "documents": [
   {
@@ -1300,10 +1300,1471 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--633bad)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5418a8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08267",
+   "titol": "Anunci Diari el Punt 09-11-26",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/fcf718c2-ca57-4d16-9837-ce605e6fe680",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--53f14a",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2844,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a934674a3759d0a3a3188985ef1c073a9a6eb7bc447da33d567cce64c654b840",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--53f14a)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d6aca1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08267",
+   "titol": "Anunci BOPB",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/f62ee087-5065-4bcf-a58a-503b354c4d74",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7c60f8",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 570,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9f229d5f259f4094b26d42e465dae14062c727e3c22274cce2cefe5c96c86cf3",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7c60f8)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--23a81c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "DILIG_Diligència del Proces participació Ordenança",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/12204711-a05e-48f7-af93-43cd50bd41b9",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/3e20e990-853e-4c7d-94e4-807bb5d5fea0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 89,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "26bcaff22332665b307638543580807285d68ea1ebebdc29d0045bb2d1dd6b61",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--23a81c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--122958",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "ACORD_PLE_Certificat d&#039;acord aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/fdd1ee3c-41b4-42fd-9c92-8bb171602734",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/3e20e990-853e-4c7d-94e4-807bb5d5fea0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 730,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7f3b81037205af09eee4f7cc1c7d05502b10406ec77857498e0537b994aebad3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--122958.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0e1013",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/e7aa9ee6-759e-4584-9e78-39c143363b40",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/3e20e990-853e-4c7d-94e4-807bb5d5fea0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 337,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "76fdf7fe6aa571f0feaa7e83c5ce44ba85d141666bb6875fd649355340032e04",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0e1013.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--23c881",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació inicial DOGC 09-04-2025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/820afd2d-255b-4046-a259-39f9dfec54df",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--778cd7",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 355,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a93ceded66b22206b7a97df91df49ca2210db15fd522f04fef9850512e2b7902",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--778cd7)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--940956",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació inicial BOPB 10-4-2025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/37ea7687-393c-42b5-ab03-1c10807ee34b",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--119992",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 337,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2cfa95d7596605fb942b280a1fc77190300424cf6f069e1e4c1c6f15ed8cef5a",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--119992)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e5717c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ACORD_PLE_Certificat d&#039;acord aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/1bb6f279-82f1-4823-a98b-6bcd5f40a4bd",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9cd361b9-bb93-434b-8ad0-00b72bf5524a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1320,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9d4115cf37a32db660ec6168bde25556e1e8c772f0641972f0c8523a14b154b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e5717c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5eed7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "NORMES_Ordenança municipal per la tinença d’animals de compañía almunicipi de Sentmenat",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/fb2b03c3-b07b-4cd2-befd-05441494aff0",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/3e20e990-853e-4c7d-94e4-807bb5d5fea0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 14391,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "7df4e1d0f8c5ed138bdeed2d4235b34de28712891dafb8741a5323cb56c9c2cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5eed7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--96ad07",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PROJECT_Projecte tècnic part 1/4",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/f9c3a901-b024-4104-826e-e792d332e10a",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9cd361b9-bb93-434b-8ad0-00b72bf5524a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 163126,
+   "pagines": 535,
+   "extraccio": "text-natiu",
+   "sha256": "a79a04de79734f0e7084508ecddef558af3e8c58f333a461b754e5ed44490fb6",
+   "format": "pdf",
+   "avisos": "Document gran (535 pàgines, plànols o imatges): 259 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--96ad07.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--acabe3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PROJECT_Projecte tècnic part 2/4",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/d5beab3d-df3b-4424-a019-78a9473db02b",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9cd361b9-bb93-434b-8ad0-00b72bf5524a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 54283,
+   "pagines": 271,
+   "extraccio": "text-natiu",
+   "sha256": "9ce442681aa7e5088d328faffd95f2bb3c66658b2b2094a8b8b199bce0278b84",
+   "format": "pdf",
+   "avisos": "Document gran (271 pàgines, plànols o imatges): 47 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--acabe3.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b9f901",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PROJECT_Projecte tècnic part 3/4",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/aaba23be-90ee-4bf5-821c-0d2399534d10",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9cd361b9-bb93-434b-8ad0-00b72bf5524a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 997272,
+   "pagines": 969,
+   "extraccio": "text-natiu",
+   "sha256": "ae3e702ddf37c4fe8ea8db53117bfd39e3d6a02b35913c624753e97b2b61b18e",
+   "format": "pdf",
+   "avisos": "Document gran (969 pàgines, plànols o imatges): 93 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b9f901.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b9f4e5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/bde000e6-e650-45ca-a6c6-5a7d42849873",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9cd361b9-bb93-434b-8ad0-00b72bf5524a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 244,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "351f09be0512b2d5c2525512f1731694d375e206f6ed8311ffd113a3ba28ba56",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b9f4e5.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b9d337",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci aprovació inicial BOPB 29-04-2025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/c5731ade-67e8-44d6-b23d-f82d25ef8633",
+   "data": null,
+   "dins_de": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b9f4e5",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 244,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "351f09be0512b2d5c2525512f1731694d375e206f6ed8311ffd113a3ba28ba56",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b9f4e5)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--595af2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PROJECT_Projecte tècnic part 4/4",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/a2a5838b-8465-4690-bcf9-52a0071038af",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9cd361b9-bb93-434b-8ad0-00b72bf5524a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 33136,
+   "pagines": 733,
+   "extraccio": "text-natiu",
+   "sha256": "e56ffc783b3e69f623035dca7ffa302f80f61068cd4ab01ed855c84132e33752",
+   "format": "pdf",
+   "avisos": "Document gran (733 pàgines, plànols o imatges): 632 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--595af2.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f9393a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/6ee8a653-3e5c-4588-a626-25219f775015",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9b877280-0dab-400f-b8ae-721e5e845ed4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 204,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8ba1ac4b620c144272f902e9fa1b4ce5dedc3b35ca63461fda6e607811b8dd0e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f9393a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e80846",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PROJECT_Projecte tècnic",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/50d18597-6754-49b6-a571-e220b7360715",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9b877280-0dab-400f-b8ae-721e5e845ed4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 218325,
+   "pagines": 665,
+   "extraccio": "text-natiu",
+   "sha256": "a346532891796033914971375c0128368ddd60c010e804603e91c48c58373ce2",
+   "format": "pdf",
+   "avisos": "Document gran (665 pàgines, plànols o imatges): 139 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e80846.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7f98ae",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ACORD_PLE_Certificat d&#039;acord aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/ea737c32-a489-49c9-974c-b53fe1dca458",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/d7924bec-e1b6-4f03-a134-ca5a5c88f840/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 988,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "26ac6b5aaf16abe146c1dfb7cf4581eac64c1d95a0bc78719b623504ae8883c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7f98ae.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--471718",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "INF_ MPPGOU Sentmenat Can Vilar (document comprenssiu)",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/811e6cbe-d680-4f74-87a0-89d0c2b7558d",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/d7924bec-e1b6-4f03-a134-ca5a5c88f840/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6609,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "40833dbb821074789a68b56ecf403236ac63cbaf24745603651e140257089ee1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--471718.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7ee03",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PLANOL_Delimitació de llicències",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/acc8c835-610c-4e18-8ba2-a2662c7d38eb",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/d7924bec-e1b6-4f03-a134-ca5a5c88f840/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1522,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6aac1ac23e71057b2c88e7e7d225e76f3961750e07329e1bc00fc71f742c9de1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7ee03.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0f2c7d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PROJECT_MPPGOU Sentmenat SP4 i SP5 Can Vilar",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/0bdcde28-d36d-4a0c-9049-1a0571b912ae",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/d7924bec-e1b6-4f03-a134-ca5a5c88f840/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 38074,
+   "pagines": 113,
+   "extraccio": "text-natiu",
+   "sha256": "5f162100a1836367b648ca1fab67eafb8535cfa5c25d1cb61e348ee25dab421f",
+   "format": "pdf",
+   "avisos": "Document gran (113 pàgines, plànols o imatges): 2 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0f2c7d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8b7432",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació inicial modificació puntual del PGOU parcel.les SP4 i SP5 sector Can Vilar",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/89243359-f14f-41ad-914d-702d69d6d9bc",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/d7924bec-e1b6-4f03-a134-ca5a5c88f840/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 285,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "553f38dd9a891a6526cfc3db9946e69e5ac0cefacb6e00bd8a43ed55af2d8034",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8b7432.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--405da7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació inicial suspensió de llicències a les parcel.les SP4 i SP5 del sector Can Vilar",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/0bf02592-0542-46f4-8af2-ff8a2e028dd9",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/d7924bec-e1b6-4f03-a134-ca5a5c88f840/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 233,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b9b3851528bc8cbbb16412dc3f77f01800e92d807a948939d4582e4964ba459f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--405da7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ff653f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació inicial modificació puntual del PGOU parcel.les SP4 i SP5 sector Can Vilar (El Punt Avui 4-07-2025)",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/e6492674-c3ff-4563-b6e0-0ca364553a6a",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/d7924bec-e1b6-4f03-a134-ca5a5c88f840/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 981,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cdd97184094790dc21e6e01d4423c3833fa4b88a92c2cf18d5ec487c45098b74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ff653f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f1660a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació Inicial MPPGOU DOGC 09072025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/b793466b-9026-49ee-98cb-bef924f98942",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21c709",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 353,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b1bf919bbd7a3607100f2c6e7879f75a1e35acb4ba0913f70a49d16e04dd7607",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21c709)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9a57fb",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Suspensió de llicències parcel·les SP4 i SP5 sector Can Vilar BOPB 10072025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/577703a7-377f-4f14-870d-c59db50e9e13",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/d7924bec-e1b6-4f03-a134-ca5a5c88f840/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 231,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8f1c77f764cca19432445c6d94a1623b098618347649c4e9d1b65bd7b9cf6e80",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9a57fb.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8e27e0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Aprovació inicial MPPGOU BOPB 10072025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/e70a0ac1-5d3c-41d1-90ae-f32403fa5681",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2b43a7",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 293,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "431bf6b39213eda0a457296d77fb9357fd3c86c4c6a67059d9c324e562913fb4",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2b43a7)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--096b8a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08267",
+   "titol": "RES_Instrucció per tramitació contractes menors",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/6a303421-b44e-48e5-a63b-0c81e01c93b0",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/8c4ae4f5-4a4f-4d1c-b968-7be74200d8c6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1792,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "b05789247e830995777b42847e2cb2d26ce06106745a7a61ddf0554efaf174d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--096b8a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5c6f71",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "CERT Certificat d&#039;acord",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/1bbe3fc6-c200-4e37-b183-6ab838132367",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/b48b6165-b4d3-4a01-8d56-1960a5ec05b9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 889,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "937fcd666677ca168f724b577d37ac2d3b43f14919deba8e17542deb3062f447",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5c6f71.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6599a6",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "DOC Document únic de protecció civil municipal de Sentmenat",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/2cfb44cb-3087-42d1-9f1e-6aa04dfcdf1a",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/b48b6165-b4d3-4a01-8d56-1960a5ec05b9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 107066,
+   "pagines": 111,
+   "extraccio": "text-natiu",
+   "sha256": "4a09be0c55e9d35cc3b4db23110b345940750f559ec817ee280e1c8567ba95c1",
+   "format": "pdf",
+   "avisos": "Document gran (111 pàgines, plànols o imatges): 19 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6599a6.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c1f24b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI Anunci publicació DUPROCIM",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/4ca84f3d-21ec-455a-a705-a1c767cc8cdf",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/b48b6165-b4d3-4a01-8d56-1960a5ec05b9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 213,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "14a2ded84d5e8f8537e486fb1ed51cb9c20413c5bc7455b439ff914fe38d42d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c1f24b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--114df7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI Anunci BOP 16-10-2025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/f0243b6f-f22c-412b-afc3-516e5bdf2010",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4d62c7",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 220,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9724fc5a9f41f18dc8e493bd03a9577ec0f60ea6cae45a38052b5b076eb2dfb9",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4d62c7)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ace05",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "CER Certificat d&#039;aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/9053062d-5446-41c3-860a-bdf16e4de8b5",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/0946d26f-8037-4a91-a5e2-f5addda360bd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 606,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "914fc5fbf7fbe8dab8c2819ddc6eca72d175e40b8c9780b20ad0b3edf4ee729e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ace05.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--505b1b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "DOC MODIFICACIÓ REGLAMENT MUNICIPAL DEL SERVEI DE RECOLLIDA SELECTIVA DE RESIDUS MUNICIPALS A SENTMENAT",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/88c5b8f4-797a-4a3b-b17c-8ba563d7d635",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/0946d26f-8037-4a91-a5e2-f5addda360bd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12797,
+   "pagines": 33,
+   "extraccio": "text-natiu",
+   "sha256": "4a4ca696079d902369f996d638869fa5130dbff598e5fc7aef46a320bd755117",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--505b1b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--990c6e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "ANUNCI Anunci d&#039;aprovació inicial de la modificació del Reglament municipal de recollida selectiva de residus de Sentmenat",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/e0740710-6416-4351-a86a-72b5dbdf92fc",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/0946d26f-8037-4a91-a5e2-f5addda360bd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 422,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1c199f3a405988e65300a229f555b94a713ba3dbe82b8d914e03d3d2f50d6361",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--990c6e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5d4e16",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "ANUNCI DOGC 13-10-2025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/a9329089-64d0-43a1-a976-aea0f6e0acec",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eb1a81",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 468,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1879ccf6aefd7de1083f464d3a27645fff2d3a3306ab072cb620cdcf01eea5e9",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eb1a81)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dd97d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "ANUNCI BOPB 13-10-2025",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/698d7b19-4ad6-49c0-a222-4f598f49ca0f",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--be7bef",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 430,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9cac7bd64f8d5feeeece1ea4d9966c51f5bfcd5d63f458110960cd5294e24157",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--be7bef)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1021e0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "POJECTE ANNEX D ESMENES AL PROJECTE BÀSIC I EXECUTIU DEL NOU EQUIPAMENT DE PISCINA MUNICIPAL DESCOBERTA DE SENTMENAT",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/bce915c9-0783-4a47-9ccf-a5303ef508db",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/9cd361b9-bb93-434b-8ad0-00b72bf5524a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 15862,
+   "pagines": 30,
+   "extraccio": "mixt",
+   "sha256": "2249674552fae8383e0e874bbfab84d5aac0d2a01ce0b9e79a70562ad8120232",
+   "format": "pdf",
+   "avisos": "8 de 30 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1021e0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--220c89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 1 - IMPOST SOBRE BENS IMMOBLES",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/3997047f-6a88-4331-978d-f67fce15af11",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8694,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "694a4a2f711fc436bf5f1f6d20bce6182907c41ca1d4e407f5257e96abef7c55",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--220c89.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f11283",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 2 - IMPOST SOBRE ACTIVITATS ECONOMIQUES",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/ffe148cb-d5b2-4543-874b-3b5276b93eb5",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7179,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "3a032b8aaedf5511fcd2897e5c917a8b1f380b01222dc6ee88961fd7b2e944d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f11283.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89270f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 3 - IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/0d4d66a3-15be-46ee-a72a-2f554df226fc",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3522,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "f62c10d7470137184038742b1d6aab3a3a3f28fd0ae2781c4856d7c0afd49856",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89270f.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86f668",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 4 - IMPOST SOBRE L&#039;INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/b5b629aa-6cbc-425e-a0be-2fee3e3be049",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6975,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "fb0caf9b9dda2c18b38c99ee5ffb0316528f3602d002109ed9baeab36ff5a491",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86f668.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a1ed2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 33 - TAXA PER LA TINENÇA, CAPTURA I MANUTENCIÓ D ANIMALS DOMÈSTICS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/5c0989bc-e5c3-407a-9f7c-5f7d5243cf88",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 812,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d2b6297035fcbd3810340dfe56194729fd1d3a1851955b5851f3dcde55405070",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a1ed2.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "33"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a72491",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 5 - IMPOST SOBRE CONSTRUCCIONS INSTALLACIONS I OBRES",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/9837822f-fe2e-49e6-9893-05398728d8ee",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4262,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "6f99b3c1f288d72843c513d69d173cb2f31714d89229a311164a8aeba117f3ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a72491.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89534f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 6 - TAXA PER SERVEIS GENERALS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/b5c26196-bd99-43be-989d-4f25ca98ddee",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1233,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c38b53a6e010fc86dabcbef3044cdcdfe57b1012abf2107c15a32aa571a52a2e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89534f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "6"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--187b08",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 7 - TAXA PER SERVEIS URBANÍSTICS, LLICÈNCIES O COMPROVACIÓ D&#039;ACTIVITATATS EN MATÈRIA D&#039;URBANISME",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/73ec93d6-bdfc-45f4-b588-ac6823a97903",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3012,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "f27be9bb7a87d1e540420ddadf81cea01598bb022c451c7ef720a4a86fcf32ad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--187b08.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a79de3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 8 - TAXA PER LA PRESTACIÓ DELS SERVEIS DEL CEMENTIRI MUNICIPAL",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/7f9183fd-3df7-4cdc-a568-b54084943007",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1152,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "407cc1a716eee139cc1098248e144e6e3f289aa85376eb06c34dfc0f125229a6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a79de3.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a941b5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 11 - TAXA PER LA LLICÈNCIA D’AUTOTAXIS I ALTRES VEHICLES DE LLOGUER",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/03b940b9-ec02-4ec9-89a8-6fa74078914d",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 854,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "326ce829b43d58e767b990b391001d724ca93217aea227951d6bc38d292760d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a941b5.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--80fe5b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 12 - ORDENANÇA GENERAL REGULADORA DELS PREUS PÚBLICS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/7a4dfac9-5e1e-49d8-b34c-cff32db98154",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2430,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "387b9c3a643239ebad79c838007c9291bde75085efca814daec3d044b75ec8de",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--80fe5b.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a16fd6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 0 - ORDENANCA GENERAL DE GESTIO INSPECCIO I RECAPTACIO",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/ea58b326-ffac-4a46-a762-a1b39a507708",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 20605,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "0d62a6f5792d7ff2dca690e98035533e80e4da47a4f29f4aa4d3e068c1001142",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a16fd6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "0"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--918922",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 13 - TAXA PER L OCUPACIÓ I APROFITAMENT DE LA VIA PÚBLICA",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/d83af8fb-7454-4be6-bdd6-1f7859acc96f",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2536,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "9e9f7831b4c09629fb4830ef19cbb70fb31437be5e9fc8a35d6ee6f83193e216",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--918922.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ce6b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 14 - PREU PÚBLIC ESCOLA BRESSOL",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/d12363af-a5b0-407a-9487-1323efe8126a",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2098,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "978ab733847174e3eb0685fdd58d87297130f366acafc8d93d77ae3b6b18c116",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ce6b0.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "14"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef11e5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 15 - TAXES UTILITZACIO INSTAL.LACIONS MUNICIPALS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/5675f961-0585-4d49-970a-b8e1df2b5349",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1509,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "85872b67373bba92f1d95d7292f13fc3e43d66e6f67cde3dba04c33063570d47",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef11e5.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "15"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65d887",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 18 - TXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D’EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D’INTERÈS GENERAL",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/f484b144-c016-4b18-9b40-f1fd1aeb981f",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2224,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "565ddaa641d16cddc6c5d3c5ac2e6c7fc269fe4e5a036703ae0bfd62ac2af647",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65d887.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a2fd36",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 17 - CONTRIBUCIONS ESPECIALS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/1b6cbdf9-c61f-4346-a120-a7c7a27ffa12",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3645,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "a3756f887de36a994548cdd6abd607ba1ff58be7406df8eb9fa47640ae01e988",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a2fd36.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "17"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26ea3f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 19 - TAXA RETIRADA VEHICLES",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/53855916-28dd-4d9a-b634-681506a52dad",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 748,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "663e685919e163c77d57492ef2d385bb189437f050bb3c31da7c5c0138c2510a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26ea3f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--daeb41",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 23 - TAXA PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/fcc80709-5eae-42e4-959a-8b127361b484",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6196,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "089605e7a15ef07318c4674acb33367fb84d69a591a9236578701357e2f54625",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--daeb41.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "23"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01c603",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "OF 20 - PREUS PÚBLICS PER LA REALITZACIÓ DELS PROGRAMES DEL CENTRE D ENSENYAMENT MUSICAL, ACTIVITATS ESPORTIVES, I ALTRES ACTIVITATS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/54cfe3ec-65c2-4e99-af35-628bc067d5de",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/f33e735c-0410-42a7-9a3c-d31e0925b68c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1332,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3eef9b2c09eb63a1bf10c789bcf865df45def7ea046a731979ec6c8b6307b734",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01c603.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "20"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d16334",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 1 - IMPOST SOBRE BENS IMMOBLES",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/4203204b-f1c3-45df-a313-f14a6a257ef2",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8694,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "600c36a1c1c352fc95b332ddb475c9b3cf7efe4d598dd00cb6334f5e6b1a8fcd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d16334.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9659f0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "0 - ORDENANCA GENERAL DE GESTIO INSPECCIO I RECAPTACIO",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/11b761a3-ace6-4dcb-b36c-6088b1b210e5",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 20536,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "e44b1b929eea85e391772d2a16b656d678b236aed77c0d29166b0b3e778a155c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9659f0.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "0"
+     ]
+    }
+   }
   }
  ],
- "pendents": 147,
+ "pendents": 87,
  "avisos": [
-  "sentmenat: 147 dels 207 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "sentmenat: 87 dels 147 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
