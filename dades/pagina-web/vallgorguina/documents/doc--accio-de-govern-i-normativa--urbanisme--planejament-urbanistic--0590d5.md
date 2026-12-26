@@ -1,0 +1,161 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0590d5"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "08294"
+titol: "Llistat de noms i carrers 17/06/26"
+url: "https://www.vallgorguina.cat/media/repository/Urbanisme/NOMENCLaTOR/20260602_Uns_altres_Llistat_noms_i__numeracio_Collsacreu_v20260601.pdf"
+pdf: "https://www.vallgorguina.cat/media/repository/Urbanisme/NOMENCLaTOR/20260602_Uns_altres_Llistat_noms_i__numeracio_Collsacreu_v20260601.pdf"
+pagines: 3
+paraules: 1166
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+LLISTAT D'ASSIGNACIÓ DE NOMS I NÚMEROS DE VIES PÚBLIQUES. 
+
+Maig 2026 
+
+# Urbanització de Collsacreu. VALLGORGUINA 
+
+|**REF_CAD**|**NVIA_AJ**|**PORTAL NVIA_AJ SECUNDARI/RESERVA**|**PORTAL NOM ANTIC**|**NUM ANTIC**|
+|---|---|---|---|---|
+|0693401DG6009S|C. de l'Acàcia|2|-|-<br>-|
+|0693402DG6009S|C. del Pi|35|-|-<br>-|
+|0693403DG6009S|C. del Pi|33|-|-<br>-|
+|0693404DG6009S|C. del Pi|31|-|-<br>-|
+|0693405DG6009S|C. del Revolt de l'Alsina|13|-|-<br>-|
+|0693406DG6009S|C. del Revolt de l'Alsina|11|-|-<br>-|
+|0693408DG6009S|C. del Revolt de l'Alsina|7|-|-<br>-|
+|0693409DG6009S|C. del Revolt de l'Alsina|5|-|-<br>-|
+|0693410DG6009S|C. del Revolt de l'Alsina|3|-|-<br>-|
+|0693411DG6009S|C. del Revolt de l'Alsina|1|-|-<br>-|
+|0693412DG6009S|C. del Pi|25|PI,DEL(COLLSACREU)|25|
+|0693413DG6009S|C. del Pi|23-B|-|-<br>-|
+|0693414DG6009S|C. del Pi|23|-|-<br>-|
+|0693415DG6009S|C. del Pi|21|-|-<br>-|
+|0693416DG6009S|C. del Pi|19|-|-<br>-|
+|0693417DG6009S|C. del Pi|17|-|-<br>-|
+|0693418DG6009S|C. del Pi|15|-|-<br>-|
+|0693419DG6009S|C. del Pi|13|-|-<br>-|
+|0693420DG6009S|C. del Pi|11|-|-<br>-|
+|0693421DG6009S|C. del Pi|9|-|-<br>-|
+|0693422DG6009S|C. del Pi|7|PI,DEL(COLLSACREU)|7|
+|0693423DG6009S|C. del Pi|5|PI,DEL(COLLSACREU)|5|
+|0693425DG6009S|C. de l'Arboç|19|ARBOÇ (COLLSACREU)|19|
+|0693426DG6009S|C. de l'Arboç|17|ARBOÇ (COLLSACREU)|17|
+|0693427DG6009S|C. de l'Arboç|15|ARBOÇ (COLLSACREU)|15|
+|0693428DG6009S|C. del Pi|3|PI,DEL(COLLSACREU)|3|
+|0693429DG6009S|C. del Pi|1|ARBOÇ (COLLSACREU)|21|
+|0693430DG6009S|C. del Revolt de l'Alsina|9|-|-<br>-|
+|0694301DG6009S|C. del Revolt de l'Alsina|6|REVOLT DE L'ALZINA(COLLS|6|
+|0694302DG6009S|C. del Revolt de l'Alsina|4 C. del Revolt de l'Alsina|8 REVOLT DE L'ALZINA(COLLS|4|
+|0694303DG6009S|C. del Pi|27 C. del Revolt de l'Alsina|2 PI,DEL(COLLSACREU)|27|
+|0694304DG6009S|C. del Pi|29 C. del Revolt de l'Alsina|10 PI,DEL(COLLSACREU)|29|
+|0789201DG6008N|C. de l'Arboç|13 C. del Marfull|11 ARBOÇ (COLLSACREU)|13|
+|0789202DG6008N|C. del Marfull|9|MARFULL(COLLSACREU)|9|
+|0789203DG6008N|C. del Marfull|7|MARFULL(COLLSACREU)|7|
+|0789204DG6008N|C. del Marfull|5|MARFULL(COLLSACREU)|5|
+|0789205DG6008N|C. del Marfull|3|MARFULL(COLLSACREU)|3|
+|0789206DG6008N|C. del Marfull|1|MARFULL(COLLSACREU)|1|
+|0789207DG6008N|C. del Marfull|2|MARFULL(COLLSACREU)|2|
+|0789208DG6008N|C. de l'Arboç|11|ARBOÇ (COLLSACREU)|11|
+|0789209DG6008N|C. de l'Arboç|5|ARBOÇ (COLLSACREU)|5|
+
+
+Pàgina 1 de 3
+
+<!-- pàgina 2 -->
+
+LLISTAT D'ASSIGNACIÓ DE NOMS I NÚMEROS DE VIES PÚBLIQUES. Urbanització de Collsacreu. VALLGORGUINA 
+
+Maig 2026 
+
+|**REF_CAD**|**NVIA_AJ**|**PORTAL NVIA_AJ SECUNDARI/RESERVA**<br>**PORTAL NOM ANTIC**|**NUM ANTIC**|
+|---|---|---|---|
+|0789210DG6008N|C. de l'Arboç|3<br>ARBOÇ (COLLSACREU)|3|
+|0789211DG6008N|C. de l'Arboç|1<br>ARBOÇ (COLLSACREU)|1|
+|0789212DG6008N|Av. del Montnegre|1<br>-|-<br>-|
+|0789213DG6008N|C. de l'Arboç|7<br>ARBOÇ (COLLSACREU)|7|
+|0789214DG6008N|C. del Marfull|4 C. de l'Arboç<br>9 MARFULL(COLLSACREU)|4|
+|0793001DG6009S|C. del Pi|32<br>PI,DEL(COLLSACREU)|32|
+|0793002DG6009S|C. del Roure|19<br>ROURE(COLLSACREU)|19|
+|0793003DG6009S|C. del Roure|17<br>ROURE(COLLSACREU)|17|
+|0793004DG6009S|C. del Roure|15<br>ROURE(COLLSACREU)|15|
+|0793005DG6009S|C. del Roure|13<br>ROURE(COLLSACREU)|13|
+|0793006DG6009S|C. del Roure|11-B<br>-|-<br>-|
+|0793010DG6009S|C. del Roure|7<br>-|-<br>-|
+|0793011DG6009S|C. del Roure|5<br>ROURE(COLLSACREU)|5|
+|0793012DG6009S|C. del Roure|3<br>ROURE(COLLSACREU)|3|
+|0793013DG6009S|C. del Roure|1 C. del Pi<br>2 ROURE(COLLSACREU)|1|
+|0793014DG6009S|C. del Pi|4<br>PI,DEL(COLLSACREU)|4|
+|0793015DG6009S|C. del Pi|6<br>PI,DEL(COLLSACREU)|6|
+|0793017DG6009S|C. del Pi|12<br>PI,DEL(COLLSACREU)|12|
+|0793018DG6009S|C. del Pi|14-16 C. del Roure<br>9 PI,DEL(COLLSACREU)|14|
+|0793020DG6009S|C. del Pi|20<br>PI,DEL(COLLSACREU)|20|
+|0793021DG6009S|C. del Pi|22<br>PI,DEL(COLLSACREU)|22|
+|0793022DG6009S|C. del Pi|24<br>PI,DEL(COLLSACREU)|24|
+|0793023DG6009S|C. del Pi|26<br>PI,DEL(COLLSACREU)|26|
+|0793024DG6009S|C. del Pi|28<br>PI,DEL(COLLSACREU)|28|
+|0793025DG6009S|C. del Pi|30<br>PI,DEL(COLLSACREU)|30|
+|0793026DG6009S|C. del Roure|11<br>PI,DEL(COLLSACREU)|11|
+|0793027DG6009S|C. del Pi|18<br>PI,DEL(COLLSACREU)|18|
+|0793028DG6009S|C. del Pi|10<br>PI,DEL(COLLSACREU)|10|
+|0793029DG6009S|C. del Pi|8<br>PI,DEL(COLLSACREU)|8|
+|08295A01300007|Pl. del Pi|1<br>-|-<br>-|
+|0892001DG6009S|C. del Roure|18<br>ROURE(COLLSACREU)|18|
+|0892002DG6009S|C. del Roure|20<br>ROURE(COLLSACREU)|20|
+|0892003DG6009S|C. del Roure|22<br>ROURE(COLLSACREU)|22|
+|0892004DG6009S|Av. del Montnegre|39<br>CORREDOR I MONTNEGRE|<br>211 P|
+|0892005DG6009S|Av. del Montnegre|37<br>CORREDOR I MONTNEGRE|<br>210 P|
+|0892006DG6009S|Av. del Montnegre|35<br>CORREDOR I MONTNEGRE|<br>209 P|
+|0892007DG6009S|Av. del Montnegre|33<br>CORREDOR I MONTNEGRE|<br>207 P|
+|0892008DG6009S|Av. del Montnegre|31<br>CORREDOR I MONTNEGRE|<br>206 P|
+|0892009DG6009S|Av. del Montnegre|29<br>CORREDOR I MONTNEGRE|<br>205 P|
+|0892010DG6009S|Av. del Montnegre|27<br>CORREDOR I MONTNEGRE|<br>204 P|
+|0892011DG6009S|Av. del Montnegre|25<br>CORREDOR I MONTNEGRE|<br>203 P|
+
+
+Pàgina 2 de 3
+
+<!-- pàgina 3 -->
+
+LLISTAT D'ASSIGNACIÓ DE NOMS I NÚMEROS DE VIES PÚBLIQUES. Urbanització de Collsacreu. VALLGORGUINA 
+
+Maig 2026 
+
+|**REF_CAD**|**NVIA_AJ**|**PORTAL NVIA_AJ SECUNDARI/RESERVA**|**PORTAL NOM ANTIC**|**NUM ANTIC**|
+|---|---|---|---|---|
+|0892013DG6009S|C. de l'Arboç|16 Av. del Montnegre|19 ARBOÇ (COLLSACREU)|16|
+|0892016DG6009S|Av. del Montnegre|9 C. de l'Arboç|8 CORREDOR I MONTNEGRE|<br>9|
+|0892017DG6009S|Av. del Montnegre|7 C. de l'Arboç|6 CORREDOR I MONTNEGRE|<br>7|
+|0892018DG6009S|C. de l'Arboç|2 Av. del Montnegre|3 ARBOÇ (COLLSACREU)|2|
+|0892019DG6009S|C. de l'Arboç|24|ARBOÇ (COLLSACREU)|24|
+|0892020DG6009S|C. de l'Arboç|22|ARBOÇ (COLLSACREU)|22|
+|0892021DG6009S|C. del Roure|4|ROURE(COLLSACREU)|4|
+|0892022DG6009S|C. del Roure|6|ROURE(COLLSACREU)|6|
+|0892023DG6009S|C. del Roure|8|-|-<br>-|
+|0892024DG6009S|C. del Roure|8-B|ROURE(COLLSACREU)|8|
+|0892025DG6009S|C. del Roure|10|ROURE(COLLSACREU)|10|
+|0892026DG6009S|C. del Roure|12|ROURE(COLLSACREU)|12|
+|0892027DG6009S|C. del Roure|14|ROURE(COLLSACREU)|14|
+|0892028DG6009S|C. del Roure|16|ROURE(COLLSACREU)|18|
+|0892030DG6009S|Av. del Montnegre|5 C. de l'Arboç|4 CORREDOR I MONTNEGRE|<br>26 P|
+|0892031DG6009S|C. del Roure|2|ROURE(COLLSACREU)|2|
+|0892032DG6009S|Av. del Montnegre|23|CORREDOR I MONTNEGRE|<br>202 P|
+|0892033DG6009S|Av. del Montnegre|21 C. de l'Arboç|18 CORREDOR I MONTNEGRE|<br>201|
+|0892034DG6009S|C. de l'Arboç|20|ARBOÇ (COLLSACREU)|20|
+|0892035DG6009S|C. de l'Arboç|14 Av. del Montnegre|17 ARBOÇ (COLLSACREU)|14|
+|0892036DG6009S|C. de l'Arboç|12 Av. del Montnegre|15 ARBOÇ (COLLSACREU)|12|
+|0892037DG6009S|C. de l'Arboç|10 Av. del Montnegre|13 ARBOÇ (COLLSACREU)|10|
+|0892038DG6009S|C. de l'Arboç|8-B Av. del Montnegre|11 ARBOÇ (COLLSACREU)|8 B|
+|000208500DG60G|Av. del Montnegre|47|UR COLL SACREU|340|
+|000208400DG60G|Av. del Montnegre|45|UR COLL SACREU|338|
+|000208300DG60G|Av. del Montnegre|43|UR COLL SACREU|336 N2-337|
+|000709000DG60G|Av. del Montnegre|41|UR COLL SACREU|308|
+
+
+Pàgina 3 de 3
+

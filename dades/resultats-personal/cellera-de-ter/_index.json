@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 152,
-  "amb_text": 104,
+  "total": 153,
+  "amb_text": 105,
   "sense_document": 8,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 40,
-  "pagines": 357,
+  "pagines": 366,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-2ea51a",
@@ -2915,6 +2915,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "RP-2018-0dcf25",
+   "titol": "1 plaça de Tècnic d'administració general, Programa Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
+   "data": "2018-10-05",
+   "url": "http://www.ddgi.cat/municipis/LaCelleradeTer/bases%20especifiques%20i%20convocatoria%20tag.pdf",
+   "pdf": "http://www.ddgi.cat/municipis/LaCelleradeTer/bases%20especifiques%20i%20convocatoria%20tag.pdf",
+   "fitxer": "documents/RP-2018-0dcf25.md",
+   "pagines": 9,
+   "paraules": 308,
+   "sha256": "e59cc3b725e72b88",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8147089"
   }
  ]
 }
