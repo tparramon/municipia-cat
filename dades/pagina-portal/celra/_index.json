@@ -14,21 +14,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 1438,
+  "total": 1441,
   "pagines": 135,
   "pagines_text": 59,
-  "documents": 1303,
-  "documents_text": 830,
+  "documents": 1306,
+  "documents_text": 833,
   "sense_text": 76,
   "errors": 472,
-  "paraules": 5090684,
+  "paraules": 5096480,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 57,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-11-24",
   "seccions_propies_amb_data": 31,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 8940
+  "pagines_pdf": 8952
  },
  "documents": [
   {
@@ -27673,8 +27673,59 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4d286f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fcfad9",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "1 plaça de Netejador de la via pública — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPG 77)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/77/20167703314.pdf",
+   "pagines": 2,
+   "paraules": 671,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fcfad9.md",
+   "data": "2016-04-22",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/77/20167703314.pdf",
+   "fitxa": "https://cido.diba.cat/oposicions/6338391"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--617253",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "1 plaça de Netejador de la via pública — Bases específiques. Convocatòria. Temari (BOPG 58)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/58/20165802404.pdf",
+   "pagines": 7,
+   "paraules": 4191,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--617253.md",
+   "data": "2016-03-24",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/58/20165802404.pdf",
+   "fitxa": "https://cido.diba.cat/oposicions/6338391"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ddf373",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "1 plaça de Tècnic auxiliar de cultura — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPG 115)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/115/201611505225.pdf",
+   "pagines": 3,
+   "paraules": 934,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ddf373.md",
+   "data": "2016-06-16",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/115/201611505225.pdf",
+   "fitxa": "https://cido.diba.cat/oposicions/6387397"
   }
  ],
- "pendents": 56,
+ "pendents": 1357,
  "en_curs": true
 }

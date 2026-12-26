@@ -1,0 +1,53 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--27eeb9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08208"
+titol: "1 plaça d'Enginyer tècnic — Convocatòria (BOE 21)"
+url: "https://www.boe.es/boe/dias/2021/01/25/pdfs/BOE-A-2021-1047.pdf"
+data: "2021-01-25"
+pdf: "https://www.boe.es/boe/dias/2021/01/25/pdfs/BOE-A-2021-1047.pdf"
+fitxa: "https://cido.diba.cat/oposicions/8906296"
+pagines: 1
+paraules: 270
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**Núm. 21** 
+
+**Sec. II.B.   Pág. 7151** 
+
+**Lunes 25 de enero de 2021** 
+
+
+## **II. AUTORIDADES Y PERSONAL** 
+
+## **B. Oposiciones y concursos** 
+
+# ADMINISTRACIÓN LOCAL 
+
+**1047** _Resolución de 19 de enero de 2021, del Ayuntamiento de Sant Esteve Sesrovires (Barcelona), referente a la convocatoria para proveer una plaza._ 
+
+En el «Boletín Oficial de la Provincia de Barcelona» número 2021000272, de 15 de enero de 2021, y en el «Diario Oficial de la Generalitat de Catalunya» número 8315, de 14 de enero de 2021, se han publicado íntegramente las bases que han de regir la convocatoria para proveer: 
+
+Una plaza de Ingeniero Técnico, perteneciente a la escala de Administración Especial, subescala Técnica, Grupo A, Subgrupo A2, mediante el sistema de concursooposición, en turno libre. 
+
+Asimismo las bases generales que regulan el proceso selectivo se han publicado íntegramente en el tablón de anuncios de la sede electrónica del Ayuntamiento de Sant Esteve Sesrovires (https://santestevesesrovires.eadministracio.cat/board), así como en el Portal de Transparencia. 
+
+El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado». 
+
+Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en el tablón de anuncios de la sede electrónica del Ayuntamiento de Sant Esteve Sesrovires (https://santestevesesrovires.eadministracio.cat/board), así como en el Portal de Transparencia. 
+
+Sant Esteve Sesrovires, 19 de enero de 2021.–El Alcalde, Enric Carbonell Jorba. 
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**https://www.boe.es** 
+
+**D. L.: M-1/1958 - ISSN: 0212-033X**
+
