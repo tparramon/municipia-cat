@@ -1,0 +1,369 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a387dc"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "08025"
+titol: "o 5.8"
+url: "https://www.bruc.cat/media/repository/ajuntament/grup_de_treball/poum/documentacio_per_a_l_aprovacio_inicial/Planols_ordenacio/o_5.8.pdf"
+pdf: "https://www.bruc.cat/media/repository/ajuntament/grup_de_treball/poum/documentacio_per_a_l_aprovacio_inicial/Planols_ordenacio/o_5.8.pdf"
+pagines: 1
+paraules: 586
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+R2a
+B+1
+B+1
+B+1
+B+2
+B+2
+B+2
+B+2
+B+2
+B+1
+P
+15
+R2a
+SE4
+R2a
+R2a
+R2a
+R2a
+M2c
+R2a
+R2a
+P
+P
+P
+P
+P
+B+1
+B+1
+P
+SV2
+14
+14
+14
+P
+B+1
+P
+P
+B+1
+R2a
+P
+P
+R2a
+14
+10
+14
+B+1
+P
+R2a
+SXp
+14
+P
+14
+P
+R2a
+R2a
+B+1
+10
+10
+SV2
+R2a
+SV1
+15
+SV2
+A1b
+A1b
+SV2
+M2d
+A1b
+A1a
+SV2
+SV2
+B+1
+14
+P
+B+1
+14
+B+1
+14
+B
+10
+B+2
+R2a
+14
+B+1
+B+2
+P
+B+1
+B+1
+B+1
+M2b
+R2a
+14
+P
+14
+P
+P
+B+1
+14
+M2b
+14
+B+2
+P
+14
+14
+14
+SX
+M2b
+M2c
+R2a
+R2a
+R2b
+R2a
+B+2
+B+2
+SE7
+SE7
+P
+B+1
+SE4
+SH
+25
+25
+50
+18
+*
+28
+*
+2
+32
+*
+84
+*
+85
+*
+11
+*
+R2a
+50
+14
+P
+R2a
+B+2
+P
+R6f
+SXp
+SV2
+14
+SXr
+SV2
+SH/SX
+R2a/R2aHP
+SV2
+15
+15
+A1a
+10
+B+1
+10
+P
+AJUNTAMENT DEL BRUC
+EQUIP REDACTOR
+FEBRER 2021
+A1_E: 
+0
+3/$'
+25'(1$&,Ð85%$1Ì67,&$081,&,3$/
+N
+A3_E: 
+1
+3
+2
+4
+5
+6 5
+8
+9
+7
+10
+11
+SISTEMES
+=21(6(16Ñ/85%¬
+R2. 85%¬75$',&,21$/
+R4. 25'(1$&,Ï2%(57$
+R6. +$%,7$7*(6$Í//$762$'266$76
+A1. INDUSTRIAL
+$OLQHDFLyGHFDUUHURYLDO
+$OLQHDFLyG
+HGLILFDFLy
+)RQGjULDHGLILFDEOH
+1RPEUHGHSODQWHVPj[LPUHIHULGDDFDUUHUURSDUFHOOD
+Pati davanter o posterior de parcel.la, pati interior d'illa
+&21',&,216'
+(',),&$&,Ï,3$5¬0(75(6
+B+1
+P
+/tPLWGHFODVVLILFDFLy
+/tPLWGHTXDOLILFDFLy
+5Ê*,0'(/6Ñ/
+/tPLWGHVHFWRUVGHVzOXUEDQLW]DEOHGHOLPLWDW68'
+/tPLWGHVHFWRUVGHVzOXUEjQRFRQVROLGDW3$8L308
+'(6(192/83$0(17,(;(&8&,Ï
+*jOLEHGLILFDWzUL
+6zOXUEjFRQVROLGDW
+6zOXUEjQRFRQVROLGDW
+6zOXUEDQLW]DEOHGHOLPLWDW
+6zOXUEDQLW]DEOHQRGHOLPLWDW
+6zOQRXUEDQLW]DEOH
+&/$66,),&$&,Ï'(/6Ñ/
+SUC.
+SNC.
+SUD.
+SND.
+SNU.
+/(*,6/$&,Ï6(&725,$/
+8UEjWUDGLFLRQDODPEHGLILFDFLyDX[LOLDUIL[H
+8UEjWUDGLFLRQDODPEHGLILFDFLyDX[LOLDUOOLXUH
+R2a.
+R2b.
+2UGHQDFLyREHUWD1RYHVHGLILFDFLRQV
+2UGHQDFLyREHUWD(GLILFDFLRQVH[LVWHQWV
+R4a.
+R4b.
++DELWDWJHVDwOODWVRDGRVVDWV0DV*UDX
++DELWDWJHVDwOODWVRDGRVVDWV&DVFDQWLF
+R6a.
+R6b.
++DELWDWJHVDwOODWVRDGRVVDWV0RQWVHUUDW3DUF
++DELWDWJHVDwOODWVRDGRVVDWV%UXF5HVLGHQFLDO
+R6c.
+R6d.
+,QG~VWULDDwOODGD
+,QG~VWULDHQWUHPLWJHUHV
+A1a.
+A1b.
+,QG~VWULDDwOODGDH[LVWHQW
+A1c.
+M2. &216(59$&,Ï
+(GLILFDFLRQVDFRQVHUYDUTXHDGPHWHQDPSOLDFLy
+(GLILFDFLRQVDFRQVHUYDUTXHQRDGPHWHQDPSOLDFLy
+M2a.
+M2b.
+Cal Castellet
+Can Camps o Cal Porquer
+M2c.
+M2d.
+&RQMXQWVDUTXLWHFWzQLFV
+Edificis
+&$7¬/(*'(%e16
+*
+(OHPHQWVDUTXLWHFWzQLFV
+-DFLPHQWVDUTXHROzJLFV
+***
+'RPLQLS~EOLF
+CARRETERES
+/tPLWG
+HGLILFDFLy
+Zona de flux preferent
+INUNDABILITAT
+=RQDLQXQGDEOHSHUSHUtRGHGHUHWRUQDQ\V
+=RQDLQXQGDEOHSHUSHUtRGHGHUHWRUQDQ\V
+SISTEMES D'EQUIPAMENTS 
+Funerari / Cementiri
+'HQRYDFUHDFLyVHQVH~VDVVLJQDW
+Transport
+Esportiu i recreatiu
+&XOWXUDOVRFLDOLUHOLJLzV
+$GPLQLVWUDWLX3URYHwPHQW
+Sanitari i Assistencial
+Docent
+Equipaments 
+4.
+8.
+6.
+7.
+5.
+SE.
+3.
+2.
+1.
+Infraestructures de rec
+Comunicacions 
+Residus
+'HSXUDFLy
+Energia
+Aigua
+4.
+6.
+5.
+3.
+2.
+1.
+6HUYHLVWqFQLFVLDPELHQWDOV
+ST.
+6,67(0(66(59(,67Ê&1,&6
+5HVHUYHVVHQVH~VDVVLJQDW
+7.
+Allotjament dotacional
+9.
+Viari
+SX.
+6,67(0(6'(&2081,&$&,Ï
++LGUjXOLF]RQDGHIOX[SUHIHUHQW
+SH.
+SISTEMES D'ESPAIS OBERTS
+Espais lliures i zones verdes
+SV.
+6,67(0$+,'5¬8/,&
+¬UHHVG
+DSDUFDPHQW
+9LDOLWDWEjVLFDORFDO
+Xarxa territorial projectada
+;DU[DWHUULWRULDOEjVLFD
+2.
+p.
+1p.
+1.
+3DUFVGHQRYDFUHDFLyUHVHUYD
+Places, espais enjardinats i espais de joc infantil
+Parcs
+3.
+2.
+1.
+Camins rurals principals
++DELWDWJHVDwOODWVRDGRVVDWV&DUUHU3DUUzTXLDVXG
++DELWDWJHVDwOODWVRDGRVVDWV&DUUHU3DUUzTXLDQRUG
+R6e.
+R6d.
+50
+40
+30
+20
+10
+1/2.000
+1/1.000
+25'(1$&,Ð'(7$//$'$'(/6Ó/
+O_5.8
+39324857D 
+EDUARD 
+FENOY (R: 
+B61122446)
+Firmado digitalmente por 39324857D 
+EDUARD FENOY (R: B61122446) 
+Nombre de reconocimiento (DN): 
+2.5.4.13=Reg:08005 /Hoja:B-154507 /
+Tomo:29258 /Folio:142 /Fecha:16/05/2002 /
+Inscripción:5, 
+serialNumber=IDCES-39324857D, 
+givenName=EDUARD, sn=FENOY 
+PALOMAS, cn=39324857D EDUARD FENOY 
+(R: B61122446), 2.5.4.97=VATES-B61122446, 
+o=EDUARD FENOY I ASSOCIATS SLP, c=ES 
+Fecha: 2021.03.11 13:48:44 +01'00'
+

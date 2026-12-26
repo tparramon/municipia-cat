@@ -1,0 +1,345 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--59a0e1"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43019"
+titol: "28.PLE"
+url: "https://media.seu-e.cat/acteca/4301920002/2014/3c0dfdea-1b94-42e3-9303-164df9dfbeab/2014-04-28.PLE.pdf"
+data: "2014-04-28"
+pdf: "https://media.seu-e.cat/acteca/4301920002/2014/3c0dfdea-1b94-42e3-9303-164df9dfbeab/2014-04-28.PLE.pdf"
+pagines: 3
+paraules: 889
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n. 01430192 (Art, 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ
+
+IDENTIFICACIÓ DE LA SESSIÓ
+
+Núm.: 4/2014
+
+Dia: 28 d'abril de 2014
+Organ: Ple
+
+Hora: De 13:30 a 14:00 hores
+Lloc: Ajuntament d'Ascó
+Caràcter: Extraordinària
+Convocatòria: Primera
+
+ASSISTENTS.
+Alcalde-President:
+
+Sr. Rafael Vidal Ibars
+Regidors:
+
+Sr. Josep Martínez Costa
+
+Sr. Pau Daniel Serrano de Yzaguirre
+Sra. Angelines Gironés Sanz
+Sr. Pablo Mesa Hernàndez
+
+Sr. Antonio Casanova Castelló
+Sr. Vicente Biarnés Biarnés
+Sra. Maria Teresa Faura Clua
+
+Secretària:
+
+Sra. Lidia Martorell Domingo
+
+(Ribera d'Ebre)
+
+No assisteix, però justifica la seva absència el Sr. Salvador Florido Florido.
+
+ORDRE DEL DIA PREVIST.
+
+1.- Sorteig dels Presidents i Vocals de les Meses Electorals per a les Eleccions al
+Parlament Europeu a celebrar el 25 de maig de 2014.
+
+DESENVOLUPAMENT DE LA SESSIÓ.
+
+1.- SORTEIG DELS PRESIDENTS I VOCALS DE LES MESES ELECTORALS PER A
+
+LES ELECCIONS AL PARLAMENT EUROPEU A CELEBRAR EL 25 DE MAIG DE
+
+2014.
+
+A fi de donar compliment amb allò que s'indica en els articles 25 i 26.4 de la vigent Llei
+Orgànica 5/1985, del règim electoral general, una vegada complertes totes les formalitats legals
+establertes, es procedeix al sorteig públic per a la formació de la mesa electoral que es
+constituirà el dia 25 de maig de 2014, per a les Eleccions convocades mitjançant Reial Decret
+
+100/2004, resultant les persones que s'expressen i per als càrrecs que es detallen.
+
+SECCIÓ: 1
+MESA: A
+
+Pàgina 1 de 3
+
+C/ Hospital, n" 2 - 43791 ASCÓ
+
+- Tel. 977 405006 - Fax977 4061 10 -
+
+ajuntament Q asco.cat
+
+<!-- pàgina 2 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n" 014301892 (Art. 8, R.D. 882/86)
+
+AJUNTAMENT D'ASCÓ
+
+TITULARS:
+
+(Ribera d'Ebre)
+
+PRESIDENT: FAIGET JORDA, TERESA
+
+DNI 398535996
+
+1r VOCAL: BORRELL MOLES, ROSA MARIA
+
+DNI 7/884504H
+
+2n VOCAL: AGUILAR VILLARROYA, JOSE
+
+DNI 18408218F
+
+SUPLENTS:
+
+DEL PRESIDENT: FONDEVILLA VALL, MANUEL
+
+DNI 78058867H
+
+DEL PRESIDENT: GRAU BORRELL, M PILAR
+
+DNI /7834941C
+
+DEL 1r VOCAL: DIEZ TORT, MARIA ANGELA
+
+DNI 77907960Z
+
+DEL 1r VOCAL: FUERTES DIEZ, ALBERT
+
+DNI 478268122
+
+DEL 2n VOCAL: GRACIA DELGADO, CARMEN
+
+DNI 18410924E
+
+DEL 2n VOCAL: CABALLERO PARRAMON, ENRIQUE
+
+DNI 39738834D
+
+RESERVES ADDICIONALS:
+
+DEL PRESIDENT: ALBERTON RIBES, SERGI
+
+DNI 39738503T
+
+DEL PRESIDENT: ABELLO CUGAT, MARIA CONSOL
+
+DNI 39895626X
+
+DEL PRESIDENT: CASTAN VIVES, JOSE LUIS
+
+DNI 37377613Z
+
+DEL PRESIDENT: BARGALLO URROZ, FRANCESC
+
+DNI 41071903R
+
+DEL PRESIDENT: BIARNES DAURA, ANGELINA
+
+DNI 39855326Y
+
+DEL PRESIDENT: GARCIA SANCHEZ, JOSE RAMON
+
+DNI 47855276G
+
+DEL PRESIDENT: CANALDA TORA, JUAN
+
+DNI 40097043Q
+
+DEL 1r VOCAL: BAGUENA ALPUENTE, MARIA AMPARO
+
+DNi 18407568R
+
+DEL 1r VOCAL: DUARTE TOLEDANO, ROSARIO
+
+DNI 44983198M
+
+DEL 1r VOCAL: ABASCAL ORTIZ, VICTOR MANUEL
+
+DNI 20189603L
+
+DEL 1r VOCAL: BAIGES GABALDA, JOSE
+
+DNI 785773305
+
+DEL 1r VOCAL: JORNET GALVEZ, GEMMA
+
+DNi 47856186V
+
+DEL 1r VOCAL: ALBIAC ALFONSO, MARIA MERCEDES
+
+DNI 731504696
+
+DEL. 1r VOCAL: DAURA FAIGET, RAMON
+
+DNI 39812139J
+
+DEL 2n VOCAL: CASANOVA BENET, EDUARD
+
+DNI 39918049P
+
+DEL 2n VOCAL: FUERTES DIEZ, MARC
+
+DNI 47826811J
+
+DEL 2n VOCAL: BORRELL SERRA, JUAN
+
+DNi 77884491M
+
+DEL 2n VOCAL: BORRELL RADUA, M CARMEN
+
+DNI 78579642G
+
+DEL 2n VOCAL: FAIGET ANGOSTO, AMELIA
+
+DNI 39865208
+
+DEL 2n VOCAL: BARRAGAN SERRANO, ANA MARIA
+
+DNi 39906557Q
+
+DEL 2n VOCAL: FUERTES FRIGOLA, FRANCISCO JOSE
+
+DNI 18000720T
+
+SECCIÓ: 1
+MESA: B
+
+TITULARS:
+
+PRESIDENT: MAZON FERNANDEZ, ALBERTO LUIS
+
+DNI 11055454R
+
+1r VOCAL: PERELLO JORNET, M. TERESA ROSA
+
+DNti 39849558B
+
+Pàgina 2 de 3
+
+C/ Hospital, n" 2 - 43791 ASCÓ - Tel. 977 405006 - Fax 977 4061 10 -
+
+ajuntament Q asco.cat
+
+<!-- pàgina 3 -->
+
+Entitat Inscrita al Registre d'Entitats Locals, n" 01430192 (Art. 8, R.D. 382/86)
+
+AJUNTAMENT D'ASCÓ
+
+(Ribera d'Ebre)
+
+2n VOCAL: SERRANO YZAGUIRRE DE, ROSA MARIA
+
+DNI 39681052A
+
+SUPLENTS:
+
+DEL PRESIDENT: SANS GRAU, EVA
+
+DNI 39908999C
+
+DEL PRESIDENT: SERRA MONTANA, LLUIS
+
+DNI 77834886B
+
+DEL 1r VOCAL: PEREZ MALDONADO, M DOLORES
+
+DNI 39840310D
+
+DEL 1r VOCAL: VALLES VALLES, ROSER
+
+DNI 77875695H
+
+DEL 2n VOCAL: MARTINEZ MIGUEZ, JOSE LUIS
+
+DNI 398806358
+
+DEL 2n VOCAL: SERRA BATISTE, MONTSERRAT
+
+DNI 77834863B
+
+RESERVES ADDICIONALS:
+
+DEL PRESIDENT: VILLAMANA ALLANDE, AARON
+
+DNI 39913144VV
+
+DEL PRESIDENT: LLOP RAMS, FRANCISCO JAVIER
+
+DNI 52605255T
+
+DEL PRESIDENT: MARIANO SABE, ENRIC
+
+DNI 39127074A
+
+DEL PRESIDENT: ORTIZ SERRANO, M PILAR
+
+DNI 78579638T
+
+DEL PRESIDENT: LLENAS CARRANZA, NEUS
+
+DNI 47659035E
+
+DEL PRESIDENT: SALADIE BORRAS, ADRIA
+
+DNI 39470531R
+
+DEL PRESIDENT: SALADIE BORRAS, ADRIA
+
+DNI 39470531R
+
+DEL 1r VOCAL: RIBES SERRA, JOAN DNI 39857992G
+DEL 1r VOCAL: VALLE DEL RODRIGUEZ, AURELIO DNI 39895047Y
+DEL 1r VOCAL: MONTANA SUNE, LAIA DNI 77834839X
+DEL 1r VOCAL: VILANOVA ORTIZ, JOAQUIN DNI 39706441T
+DEL 1r VOCAL: RIBES LLOP, ROSA MARIA DNI 39823987Q
+DEL 1r VOCAL: SERRA GALINDO, RUBEN DNI 47856991V
+DEL 1r VOCAL: SERRA GRISO, CARMEN DNI 39866221E
+DEL 2n VOCAL: MORENO CARMONA, JOSE DNI 39914495L
+DEL 2n VOCAL: RIBES SERRA, JOSEP MARIA DNI 39881718V
+DEL 2n VOCAL: SERRA BATISTE, JOSEP DNI 77834862X
+DEL 2n VOCAL: MORENO SANTIAGO, FRANCISCO DNI 46034718B
+DEL 2n VOCAL: RAMOS MUNTE, SERGI DNI 39908273F
+DEL 2n VOCAL: RADUA SERRA, JAIME DNI 39863784T
+DEL 2n VOCAL: RADUA SERRA, JAIME DNI 39863784T
+
+Segon. Comunicar aquest Decret a la Junta Electoral de Zona, mitjançant certificat acreditatiu
+
+del mateix.
+
+El President aixeca la sessió, de la qual, com a Secretària estenc RE a
+
+Vist
+EL PR
+
+i Plau
+ESIDENT
+
+Pàgina 3 de 3
+
+í
+LA SECRETARIA
+
+C/ Hospital, n" 2 - 43791 ASCÓ - Tel. 977 405006 - Fax 977406110 -
+
+ajuntament 8 asco.cat
+

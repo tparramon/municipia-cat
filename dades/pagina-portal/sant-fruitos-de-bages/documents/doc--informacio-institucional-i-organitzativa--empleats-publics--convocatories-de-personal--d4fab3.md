@@ -1,0 +1,502 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d4fab3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08213"
+titol: "1 plaça de Tècnic mitjà de promoció econòmica — Bases específiques. Convocatòria. Temari (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3877275"
+data: "2025-12-30"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3877275"
+fitxa: "https://cido.diba.cat/oposicions/20843613"
+pagines: 15
+paraules: 5773
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+**Convocatòria i bases reguladores específiques del procés selectiu per a la cobertura definitiva d’una plaça de tècnic/a mig de gestió d’administració general adscrita al lloc de tècnic/a mig de promoció econòmica.** 
+
+Per Acord de Junta de Govern Local de data 15.12.2025 s’ha aprovat, entre d’altres, la convocatòria i les bases reguladores específiques del procés selectiu per a la cobertura definitiva d’una plaça de tècnic/a mig de gestió d’administració general adscrita al lloc de tècnic/a mig de promoció econòmica. 
+
+El text íntegre de la part dispositiva de l’acord, és el que es detalla a continuació: 
+
+
+**“Primer.-** Aprovar la convocatòria i les bases específiques que regularan el procés selectiu per a la cobertura definitiva d’una plaça de tècnic/a mig de gestió d’administració general adscrita al lloc de tècnic/a mig de promoció econòmica, a torn lliure, mitjançant concurs - oposició i segons el redactat que consta en l’Annex I. 
+
+**Segon.-** Publicar les esmentades bases específiques al Butlletí Oficial de la Província, al Diari Oficial de la Generalitat de Catalunya, al Butlletí Oficial de l’Estat, al tauler d’edictes i a la seu electrònica municipal, i atorgar un termini de presentació d’instàncies de 20 dies hàbils a comptar a partir de l’endemà de la darrera publicació. 
+
+**Tercer.-** Notificar el present acord a la Junta de Personal. 
+
+**Quart.-** Declarar que: 
+
+- L’acte és una resolució, posa fi a la via administrativa i pot ser impugnat per mitjà de recurs contenciós administratiu davant dels jutjats contenciosos administratius de Barcelona en el termini de dos mesos. 
+
+- Potestativament, es podrà interposar recurs de reposició davant de l’òrgan titular legal de la competència en el termini d’un mes. 
+
+- Tanmateix, els legitimats activament poden interposar qualsevol altre recurs ajustat a dret. 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 2 -->
+
+# **ANNEX I** 
+
+**BASES ESPECÍFIQUES DEL PROCÉS SELECTIU PER A LA COBERTURA DEFINITIVA D’UNA PLAÇA DE TÈCNIC/A MIG DE GESTIÓ D’ADMINISTRACIÓ GENERAL ADSCRITA A LLOC DE TREBALL DE TÈCNIC/A MIG DE PROMOCIÓ ECONÒMICA.** 
+
+# **Base 1. Objecte de la convocatòria** 
+
+És objecte d’aquestes bases específiques regular el procés selectiu, mitjançant el sistema de concurs-oposició, per a la cobertura definitiva d’una plaça de tècnic/a mig de gestió d’administració general, adscrita al lloc de tècnic/a mig de promoció econòmica, pertanyent a l’escala d’administració general, subescala de tècnic/a mig de gestió, subgrup de classificació A2, de la plantilla de personal funcionari de carrera de l’Ajuntament de Sant Fruitós de Bages, inclosa a l’Oferta pública d’ocupació per a l’exercici 2025. 
+
+El procés selectiu es regeix per aquestes bases específiques i per les Bases generals reguladores dels processos selectius de l’Ajuntament de Sant Fruitós de Bages, aprovades per acord de la Junta de Govern Local de 26.06.2025 i publicades al BOPB de 27.06.2025 i al DOGC de 26.06.2025, així com per la resta de normativa aplicable. 
+
+# **Base 2. Règim jurídic aplicable i bases generals** 
+
+# 2.1. El procés selectiu es regirà per: 
+
+- a) La Constitució espanyola (articles 23.2 i 103). 
+
+- b) El Text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic, aprovat pel Reial decret legislatiu 5/2015. 
+
+- c) La Llei 7/1985, reguladora de les bases de règim local, i el Text refós de les disposicions legals vigents en matèria de règim local. 
+
+- d) El Reial decret 896/1991, de 7 de juny, sobre règim de selecció de funcionaris de l’Administració local. 
+
+- e) El Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei de les entitats locals de Catalunya. 
+
+- f) La Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques, i la Llei 40/2015, de règim jurídic del sector públic. 
+
+- g) La resta de normativa de general i local aplicació en matèria de funció pública i règim local. 
+
+- h) Les Bases generals reguladores aprovades per la Junta de Govern Local en data 26.06.2025. 
+
+- i) Les presents bases específiques. 
+
+2.2. En allò que no estigui expressament previst en aquestes bases específiques, s’aplicarà el que disposen les Bases generals i la normativa indicada en l’apartat anterior. 
+
+2.3. La convocatòria i el procés selectiu s’ajustaran als principis d’igualtat, mèrit, capacitat, publicitat, transparència, imparcialitat i professionalitat dels òrgans de selecció, així com als criteris d’agilitat i racionalitat en la tramitació. 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 3 -->
+
+# **Base 3. Característiques i funcions del lloc de treball** 
+
+- Denominació del lloc: Tècnic/a mig Promoció Econòmica 
+
+- Escala: Administració general 
+
+- Subescala: tècnic/a mig de gestió 
+
+- Subgrup de classificació: A2 
+
+- Règim jurídic: Personal funcionari de carrera de l’Ajuntament de Sant Fruitós de Bages. 
+
+- Jornada: Completa, segons el que s’estableixi amb caràcter general per al personal tècnic de l’Ajuntament amb la flexibilitat que, si escau, determinin els reglaments interns. 
+
+- Nivell complement de destinació: 22 
+
+- Complement específic: Import anual segons al relació de llocs de treball vigent. 
+
+# Funcions bàsiques: 
+
+- Dinamitzar i coordinar programes i serveis de promoció econòmica, emprenedoria, turisme i desenvolupament local. 
+
+- Assessorar persones emprenedores i empreses en tràmits bàsics, recursos municipals, programes de suport i activitats de foment empresarial. 
+
+- Participar en l’elaboració, gestió i seguiment de projectes (locals, supramunicipals, subvencionats o amb finançament extern). 
+
+- Organitzar i coordinar activitats, tallers, jornades i accions formatives dirigides a empreses, comerç, autònoms i ciutadania. 
+
+- Recollir, analitzar i actualitzar informació socioeconòmica del municipi per donar suport a la presa de decisions. 
+
+- Redactar informes, memòries i documents tècnics relacionats amb projectes i actuacions de l’àrea. 
+
+- Coordinar-se amb altres departaments municipals, entitats locals, administracions i agents econòmics del territori. 
+
+- Fer seguiment administratiu i econòmic bàsic dels projectes i activitats del servei (expedients, justificacions, documentació). 
+
+- Impulsar accions de suport al comerç i al teixit empresarial i col·laborar en plans de dinamització econòmica. 
+
+- Dissenyar estratègies de captació d’empreses per la seva implementació dins del terme municipal. 
+
+- Totes aquelles accions orientades a la promoció del turisme del municipi. 
+
+- Totes aquelles que se li puguin atribuir en relació al lloc de treball. 
+
+# **Base 4. Requisits específics dels aspirants** 
+
+- Estar en possessió, en el moment de la presentació d’instàncies, de la següent titulació: estar en possessió d’un títol de grau, diplomatura universitària o titulació equivalent, al finalitzar el termini de presentació d’instàncies. 
+
+En tots els casos que es tracti d’un títol equivalent als exigits, haurà d’adjuntarse un certificat, expedit per l’òrgan competent, que n’acrediti l’equivalència. En 
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 4 -->
+
+cas de titulacions obtingudes a l’estranger hauran d’acompanyar-se de l’ordre ministerial de reconeixement de títol expedit, de conformitat amb la normativa reguladora de l’homologació i consolidació de títols i estudis estrangers. 
+
+- Nivell de coneixements de llengua catalana: suficiència (nivell C1) o altra titulació equivalent. 
+
+- Nivell de coneixements de llengua castellana: s’especifica a les bases generals. 
+
+- Presentació del currículum vitae i la vida laboral actualitzats. 
+
+- Documentació acreditativa de la fase de concurs. 
+
+# **Base 5. Presentació de sol·licituds** 
+
+Les sol·licituds per a prendre part en el procés de selecció s’han de presentar en el registre general de l’Ajuntament, preferentment de forma electrònica a través de la sol·licitud que trobareu en el següent enllaç: <u>https://santfruitosdebages.eadministracio.cat/catalog/tw/43c202f4-ca1a-466d-b9eaba02dbc492f8</u> 
+
+La sol·licitud consisteix en una declaració responsable de la persona aspirant en relació a la certesa de les dades recollides en aquesta i respecte al fet que compleix, en el moment de presentar la sol·licitud, amb les condicions exigides per a l’ingrés i les especialment assenyalades en aquestes bases específiques. Les persones aspirants, a part del currículum vitae, vida laboral actualitzats i la documentació corresponent a la fase de concurs, no hauran d’aportar cap altre document amb la sol·licitud pel que fa al compliment dels requisits per participar en la convocatòria ja que faran constar que accepten aquestes bases i que reuneixen totes i cadascuna de les condicions exigides, referides sempre a la data d’acabament del termini per a la presentació de sol·licituds, sens perjudici de la seva posterior acreditació en finalitzar el procés selectiu. 
+
+La sol·licitud també inclou una pestanya on l’aspirant realitza l’autoliquidació del pagament de la taxa de 10 euros corresponent als drets d’examen d’acord amb el que estableix la ordenança fiscal número 17 d’aquesta Corporació. Aquest import no es podrà retornar llevat que es tracti d’un motiu no imputable al subjecte passiu. S’aplicarà una bonificació del 50% (5 euros) per aquells/es aspirants que acreditin la condició d’aturats al Servei d’Ocupació de Catalunya i les dates que constin en l’acreditació siguin vigents en el període de presentació de les sol·licituds per participar en el procés selectiu. La mateixa sol·licitud permet pujar el document acreditatiu d’estar a l’atur. 
+
+Per aquells/es aspirants que optin per la opció de realitzar aquest tràmit de manera presencial a l’Ajuntament, un dels gestors de l’oficina municipal d’atenció al ciutadà, realitzarà els tràmits esmentats al paràgraf anterior a través de la oficina d’assistència en matèria de registre. 
+
+Aquells aspirants que tinguin la intenció de presentar la documentació per participar al procés selectiu a través de qualsevol administració pública que integra el sector públic, a través d’una oficina de correus (correu certificat administratiu), a les representacions diplomàtiques o oficines consulars d’Espanya a l’estranger, a les oficines d’assistència Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 5 -->
+
+en matèria de registre i en qualsevol altra que estableixin les disposicions vigents, serà necessari que contactin amb l’Ajuntament per tal de poder-los facilitar la instància/declaració responsable i les instruccions per realitzar el pagament de la taxa dels drets d’examen a través de caixer automàtic del Banc de Sabadell. Podran contactar amb l’Ajuntament a través del telèfon 93.878.97.00 (extensió de recursos humans) o a través del correu electrònic: sfb.rrhh@santfruitos.cat Una vegada presentada la sol·licitud, hauran de justificar la data d’imposició de l’enviament a través de l’Oficina de Correus que s’escaigui i anunciar a l’Ajuntament aquest fet al correu electrònic anteriorment esmentat, en el mateix dia i, en tot cas, abans no finalitzi el termini de presentació d’instàncies. 
+
+# **Base 6. Admissió provisional i definitiva de persones aspirants** 
+
+La llista provisional i definitiva de persones aspirants es realitzarà de conformitat amb el que s’estableix a la Base general tercera. 
+
+# **Base 7. Sistema selectiu: fase d’oposició:** 
+
+Aquesta fase es regirà pel que determinen aquestes bases específiques i el que determina la base general sisena que es pot consultar al següent enllaç: <u>https://www.santfruitos.cat/seu-electronica/informacio-oficial/oferta-publica-docupacio1/oferta-publica-docupacio-2025-2028</u> 
+
+# 7.1. Caràcter i puntuació. 
+
+La fase d’oposició és de caràcter eliminatori i es regirà pel que determinen aquestes bases específiques i les Bases generals. La puntuació màxima de la fase d’oposició serà de 80 punts. 
+
+# 7.2. Primer exercici: prova de llengua catalana. 
+
+El primer exercici consistent en l’acreditació dels coneixements orals i escrits en llengua catalana corresponent al nivell de suficiència C1, es realitzarà de conformitat amb la base general 6.6. i es valorarà com a apte/a o no apte/a. 
+
+Quedaran exemptes d’aquesta prova les persones aspirants que acreditin el nivell de català requerit o d’acord amb els motius d’exempció que disposa la base general1.6. El primer exercici no es realitzarà abans del dia 15.02.2026. 
+
+# 7.3. Segon exercici: prova teòrica. 
+
+El segon exercici, tindrà caràcter eliminatori i consistirà en respondre per escrit preguntes curtes i/o preguntes tipus test sobre les matèries incloses al temari general i al temari específic en el termini màxim d’1 hora i 30 minuts. L’exercici tindrà una puntuació màxima de 30 punts i serà necessari obtenir una puntuació mínima de 15 punts per superar l’exercici. 
+
+Les persones que no assoleixin la puntuació mínima exigida seran declarades no aptes i quedaran eliminades del procés selectiu. El contingut de la prova serà determinat pel Tribunal qualificador. 
+
+# 7.4. Tercer exercici: supòsit pràctic. 
+
+El tercer exercici, tindrà caràcter eliminatori i consistirà en la realització d’un o diversos casos pràctics proposats pel Tribunal, relacionat amb el temari específic que s’annexa a les presents bases, el qual determina el contingut funcional del lloc de treball. 
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 6 -->
+
+L’exercici tindrà una puntuació màxima de 50 punts i serà necessari obtenir una puntuació mínima de 25 punts per superar l’exercici. 
+
+Les persones que no assoleixin la puntuació mínima exigida seran declarades no aptes i quedaran eliminades del procés selectiu. El Tribunal determinarà el contingut, la forma de realització, els criteris de correcció i la durada de la prova. 
+
+# **Base 8. Fase de concurs:** 
+
+# 8.1. Caràcter i puntuació. 
+
+Aquesta fase no serà eliminatòria i es regirà pel que determinen aquestes bases especifiques i el que determina la base general cinquena que es pot consultar al següent enllaç: <u>https://www.santfruitos.cat/seu-electronica/informacio-oficial/oferta-publicadocupacio-1/oferta-publica-docupacio-2025-2028</u> 
+
+Només hi accediran les persones que hagin superat la fase d’oposició. Aquesta no té caràcter eliminatori i consistirà en la valoració dels mèrits. 
+
+La puntuació màxima total de la fase de concurs serà de 20 punts. 
+
+# 8.2. Normes generals de valoració de mèrits. 
+
+El resultat de la fase de concurs serà la suma de les puntuacions obtingudes en cadascuna de les parts previstes. 
+
+En cap cas la puntuació obtinguda en la fase de concurs podrà ser aplicada per superar la fase d’oposició. 
+
+Només es valoraran els mèrits citats a la sol·licitud de participació presentats durant el període de presentació de candidatures i es comptabilitzaran fins la data en què finalitzi el termini de presentació de sol·licituds. 
+
+<u>La documentació dels mèrits es realitzarà a través d’una plantilla que els aspirants hauran d’emplenar i que constarà a la sol·licitud. Els aspirants també hauran d’adjuntar tota la documentació acreditativa dels mèrits que hagin fet constar a la plantilla.</u> 
+
+Només s’han d’incorporar a la sol·licitud els mèrits que puguin ser acreditats annexant la documentació acreditativa corresponent, mitjançant còpia o imatges transformades en format pdf o en un format que permeti constatar la seva validesa i autenticitat. 
+
+No es podrà presentar nova documentació fora de termini que incorpori nous mèrits als ja relacionats. Si es permetrà esmenar els ja presentats, si hi ha errors formals o estan incomplerts, o es detecten errors que no canvien la informació entrada en termini. 
+
+Una vegada publicats els resultats de la valoració de mèrits provisionals al tauler d’edictes i seu electrònica municipal, les persones aspirants disposaran de 10 dies hàbils a comptar a partir del dia següent de la publicació per tal de formular les al·legacions que considerin oportunes i fer les esmenes que puguin ser necessàries. Durant aquest termini d’esmenes no es podrà presentar nova documentació. Només es podrà esmenar la documentació presentada en el termini corresponent. 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 7 -->
+
+Un cop revisada la documentació acreditativa i presentada i realitzats, si escau, els reajustaments de puntuació que corresponguin, es publicarà la llista final amb indicació de la puntuació definitiva de cada persona aspirant. 
+
+La simple indicació, en el CV, de la possessió d’una experiència, d’una formació o altre, no serveix. L’Administració es cenyirà, únicament, al que s’indiqui i quedi acreditat fefaentment. 
+
+Els mèrits obtinguts a l’estranger s’han d’acreditar mitjançant certificats traduïts oficialment a qualsevol de les dues llengües oficials a Catalunya. 
+
+En cas de dubte, el Tribunal podrà requerir a les persones aspirants que presentin l’original de qualsevol de les acreditacions presentades per tal que puguin ser confrontades. Les persones requerides hauran de presentar la documentació a l’àrea de Recursos Humans en el dia i hora que se’ls assenyali. 
+
+# 8.3. **EXPERIÈNCIA PROFESSIONAL** (fins a un màxim de 10 punts) 
+
+L’experiència professional al sector públic s’ha d’acreditar mitjançant certificació de l’òrgan competent. Cal que consti, en funció de cada cas, l’escala i subescala o plaça o categoria professional desenvolupada, lloc de treball, període de temps, data de finalització i tipus de jornada (completa o parcial). 
+
+En el cas de tenir mèrits d’antiguitat i serveis prestats a l’Ajuntament de Sant Fruitós de Bages, no caldrà acreditar-los documentalment. Només caldrà indicar-ho en el formulari de valoració de mèrits adjuntat en la sol·licitud de participació. 
+
+L’experiència professional a l’empresa privada, per compte propi o d’entitats del tercer sector s’ha d’acreditar mitjançant informe de vida laboral actualitzat acompanyat de fotocopia/es del/s contracte/s de treball o certificació de l’empresa que indiqui els serveis prestats, el lloc de treball, la categoria professional, el període de temps, data de finalització i el tipus de jornada. En cas d’experiència com a professional en règim d’autònoms caldrà presentar còpia de l’alta a l’Impost d’Activitats Econòmiques (IAE). 
+
+En cas que la dedicació hagi estat inferior al 100% de la jornada, la puntuació obtinguda pel temps treballat serà proporcional al percentatge de jornada realitzada. Si la reducció de la jornada es va produir per motius de conciliació familiar degudament acreditats, el còmput de dedicació es farà al 100%. El temps de permanència en situació d’excedència per cura de familiar degudament acreditat, serà computat com a temps de treball efectiu. 
+
+En tots els casos, l’experiència professional es valorarà per cada 3 mesos complets, entenent 3 mesos treballats de manera continuada. Les fraccions inferiors no es tindran en compte. 
+
+Els serveis prestats a les administracions públiques en qualitat de personal eventual no es valoraran. 
+
+Valoració: 
+
+- a) <u>Experiència professional per haver treballat en administracions públiques locals,</u> realitzant funcions pròpies de tècnic/a mig de promoció econòmica, fins a un 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 8 -->
+
+màxim de 10 punts, que es puntuen a raó de 0,25 punts per cada 3 mesos complets treballats. 
+
+- b) <u>Experiència professional per haver treballat en la resta d’administracions o ens públics, realitzant funcions pròpies de tècnic/a mig de promoció econòmica, fins</u> a un màxim de 8 punts, que es puntuen a raó de 0,20 punts per 3 mesos complets treballats. 
+
+- c) <u>Experiència professional en empreses del tercer sector (treballador/a per compte</u> propi o treballador/a assalariat/da per compte aliè), realitzant funcions pròpies de tècnic/a mig de promoció econòmica, fins a un màxim de 5 punts, que es puntuen a raó de 0,15 punts per cada 3 mesos complets treballats (sempre que es correspongui a un grup de cotització 2, d’acord amb l’informe de la vida laboral). 
+
+# 8.4. **TITULACIÓ OFICIAL SUPERIOR A LA REQUERIDA** (fins a un màxim de 1 punt) 
+
+En cap cas es computarà la requerida i/o presentada per participar en el procés selectiu. 
+
+En el supòsit que diversos títols de postgrau siguin requisit necessari per obtenir un títol de màster, i s’acreditin tant els títols de postgrau com el de màster, només es valorarà la titulació de màster. 
+
+Els diplomes acreditatius de titulacions acadèmiques poden ser substituïts pel document acreditatiu d’haver abonat la taxa acadèmica oficial establerta per a la seva expedició. 
+
+- a) Per Graus, llicenciatures, diplomatures o equivalents, relacionats amb el lloc de treball convocat: 0,50 punts. 
+
+- b) Per cada màster relacionat amb el lloc de treball convocat: 0,30 punts. 
+
+- c) Per cada postgrau relacionat amb el lloc de treball convocat: 0,20 punts. 
+
+# 8.5. **CERTIFICAT ACTIC O EQUIVALENT** (fins a un màxim de 1 punt) 
+
+En el cas d’acreditar més d’un nivell es puntuarà únicament el més alt. 
+
+- a) Nivell mitjà: 0,50 punts. 
+
+- b) Nivell avançat: 1 punt. 
+
+# 8.6. **FORMACIÓ OFICIAL NO REGLADA RELACIONADA DIRECTAMENT AMB L’ESPECIALITAT DE LA PLAÇA QUE ES CONVOCA** (fins a un màxim de 5 punts) 
+
+Només es valorarà la formació obtinguda des de l’01.01.2015 cap ençà i només es tindrà en compte la formació que hagi estat realitzada i acreditada amb un aprofitament efectiu o qualificació d’apte/a, nota de superació o equivalent i sempre que el seu contingut sigui normativa vigent. 
+
+Es prendrà en consideració únicament els cursos directament relacionats en l’àmbit del lloc de treball convocat o aquelles formacions transversals d’interès per al desenvolupament de les funcions del lloc de treball convocat. 
+
+Per acreditar la formació caldrà presentar el títol acreditatiu, certificat oficial o acreditació que contingui el contingut formatiu, la durada del curs en hores i la data d’expedició. En cas que no consti la durada no es podrà valorar. 
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 9 -->
+
+En el cas d’acreditacions on la durada estigui expressada en crèdits ECTS, s’aplicarà l’equivalència de 1 ECTS = 25 hores. 
+
+Es valorarà d’acord amb el següent barem: 
+
+- a) Formació d’un mínim de 5 hores i fins a 20 hores: 0,20 punts. 
+
+- b) Formació de més de 20 hores i fins a 50 hores: 0,30 punts. 
+
+- c) Formació de més de 50 hores i fins a 100 hores: 0,60 punts. 
+
+- d) Formació de més de 100 hores i fins a 150 hores: 0,90 punts. 
+
+- e) Formació de més de 150 hores: 1 punt. 
+
+# 8.7. **ENTREVISTA PROFESSIONAL ESTRUCTURADA** (fins a un màxim de 3 punts) 
+
+Es realitzarà, si escau, una entrevista personal estructurada, individualitzada davant del tribunal qualificador. L’objecte de l’entrevista és valorar, de manera homogènia i objectiva, entre d’altres: 
+
+- a) L’adequació de la persona aspirant al lloc de treball. 
+
+- b) Les seves competències tècniques i transversals. 
+
+- c) Les habilitats de comunicació. 
+
+- d) La capacitat d’integració en l’organització i d’adaptació al contingut del lloc de treball. 
+
+El Tribunal podrà decidir no realitzar l’entrevista quan, a la vista del resultat final del procés selectiu, consideri que no s’aportarà informació addicional rellevant i sempre que no es condicioni l’ordre de puntuació dels aspirants. 
+
+# **Base 9. Tribunal qualificador** 
+
+9.1. El Tribunal qualificador serà nomenat per resolució de l’òrgan competent, d’acord amb el que estableix la Base quarta de les Bases generals, i estarà constituït per un nombre imparell de membres, amb majoria de personal funcionari de carrera i titulació igual o superior a la requerida per a la plaça. 
+
+9.2. La composició del Tribunal garantirà el compliment dels principis de professionalitat, imparcialitat i paritat de gènere en la mesura del possible, i observarà les normes d’abstenció i recusació previstes a la Llei 40/2015 i a la Llei 39/2015. 
+
+9.3. El Tribunal tindrà les funcions que li atribueixin les Bases generals i aquestes bases específiques, entre les quals: 
+
+- Qualificar els exercicis de la fase d’oposició. 
+
+- Valorar els mèrits de la fase de concurs. 
+
+- Resoldre els dubtes que sorgeixin en la interpretació de les bases, sense perjudici de les competències de l’òrgan de contractació. 
+
+- Elevar a l’òrgan competent la proposta de nomenament. 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 10 -->
+
+# **Base 10. Relació d’aprovats, proposta de nomenament i presentació de documents** 
+
+10.1. La puntuació final de cada persona aspirant serà la suma de: 
+
+- La puntuació obtinguda en la fase d’oposició (fins a 80 punts) 
+
+- La puntuació obtinguda en la fase de concurs (fins a 20 punts) 
+
+10.2. El Tribunal elaborarà la relació de persones aspirants aprovades per ordre decreixent de puntuació i l’elevarà a l’òrgan competent, juntament amb la proposta de nomenament de la persona que hagi obtingut la puntuació més alta. 
+
+10.3. La persona aspirant proposada haurà de presentar, en el termini que s’estableixi (normalment 20 dies naturals), la documentació acreditativa dels requisits exigits, en la forma que assenyalen les Bases generals. 
+
+10.4. Un cop comprovada la documentació i superat el període de pràctiques, l’òrgan competent dictarà resolució de nomenament com a funcionari/ària de carrera i disposarà la presa de possessió. 
+
+# **Base 11. Període de pràctiques** 
+
+11.1. La persona nomenada restarà sotmesa a un període de pràctiques de 6 mesos, d’acord amb el que preveuen les Bases generals i la normativa vigent. 
+
+11.2. Durant aquest període es valorarà l’adequació al lloc de treball, el compliment de les funcions i la integració en l’organització, de conformitat amb els criteris que estableixi l’Ajuntament. 
+
+11.3. La superació del període de pràctiques és requisit per a la consolidació del nomenament com a funcionari/ària de carrera. 
+
+# **Base 12. Recursos** 
+
+La convocatòria, les seves bases, les actuacions del tribunal o tots aquells actes administratius que se’n derivin podran ser impugnats en els casos i en la forma establerta en la Llei 39/2015, d’1 d’octubre, de Procediment Administratiu Comú de les Administracions Públiques (d’ara endavant LPAC). 
+
+L’acord d’aprovació de les bases és susceptible de recurs de reposició davant de la Junta de Govern Local o directament de recurs contenciós administratiu davant els Jutjats contenciosos administratius. 
+
+Contra els actes de tràmit qualificats del tribunal qualificador, d’acord amb l’article 112.1 de la LPAC, per tractar-se d’un òrgan col·legiat dependent de l’alcalde de la Corporació, els actes del qual no exhaureixen la via administrativa, es pot interposar recurs d’alçada davant l’alcalde de l’ajuntament, en el termini i amb els efectes que estableixen els articles 121 i 122 de la LPAC. 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 11 -->
+
+La resta d’actes de tràmit del tribunal no podran ser objecte de recurs, sense perjudici que es puguin al·legar per a la seva consideració en la resolució que posi fi al procediment. 
+
+Contra els actes i resolucions de la Junta de Govern Local, es pot interposar potestativament, recurs de reposició davant la mateixa Junta de Govern Local de la Corporació, en el termini i amb els efectes que estableixen els articles 123 i 124 de la LPAC, o directament recurs contenciós administratiu davant la jurisdicció contenciosa administrativa, d’acord amb els articles 45 i 46 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa, sens perjudici de la presentació de qualsevol recurs que l’interessat consideri escaient. 
+
+# **Disposició addicional** 
+
+En allò que no estigui previst en les bases, es procedirà segons el que determina el Decret 214/1990,  de  30  de  juliol,  pel  qual  s'aprova  el  reglament  del  personal  al servei de  les entitats locals, i el Decret legislatiu 1/1997, de 31 d’octubre, pel qual s’aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública, i altres disposicions aplicables. 
+
+# **Temari específic:** 
+
+1. La Constitució Espanyola de 1978. Estructura, contingut i principis generals. El Tribunal Constitucional: composició i competències. 
+
+2. Els drets fonamentals, les llibertats públiques i els drets socials i econòmics en la Constitució Espanyola. La protecció i suspensió dels drets fonamentals. El/la defensor/a del poble. 
+
+3. L’organització territorial de l’Estat en la Constitució: l’Administració Local. Ens que la integren. La regulació del règim local a Catalunya. 
+
+4. L’Estatut d’Autonomia de Catalunya: contingut i valor normatiu. 
+
+5. El dret administratiu. Concepte. Fonts del dret administratiu. Principis d’actuació de l’administració pública. Submissió de l’Administració a la Llei i al Dret. 
+
+6. L’acte administratiu: concepte i classes. Elements de l’acte administratiu. La motivació i la forma. El silenci administratiu: el silenci positiu i els actes presumptes. Actes nuls i actes anul·lables. 
+
+7. El procediment administratiu: concepte, principis i importància. Fases del procediment administratiu general. Còmput de terminis. 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 12 -->
+
+8. La contractació del sector públic: concepte i fonts. Principis bàsics. Requisits per contractar amb l’Administració. Garanties. Tipus de contractes administratius. Procediments i formes d’adjudicació de contractes. 
+
+9. La responsabilitat de les administracions públiques. Requisits. L’acció de responsabilitat. La responsabilitat de les autoritats i del personal al servei de les administracions públiques. 
+
+10. El Municipi en el règim constitucional espanyol. Elements. Organització municipal, competències i funcionament. 
+
+11. Les hisendes locals i els seus pressupostos. 12. Ordenances i reglaments locals. Els bans. Procediment d’elaboració i aprovació. 13. La gestió de projectes. Conceptes i fases. Pressupost i finançament. 
+
+14. L’avaluació de programes: concepte i enfocaments teòrics. Fases del procés d’avaluació. 
+
+15. Les característiques socioeconòmiques del municipi de Sant Fruitós de Bages, en relació al desenvolupament local. 
+
+16. La gestió de la qualitat en els serveis de Promoció Econòmica. 
+
+17. Les característiques econòmiques i socials de la comarca del Bages en relació al desenvolupament local. 
+
+18. El desenvolupament local. Concepte i definició. El paper dels ajuntaments en el desenvolupament local: marc competencial i formes d’actuació. 
+
+19. Els recursos supralocals per a la promoció econòmica. 
+
+20. El paper de la concertació, la cooperació i el partenariat en el desenvolupament econòmic local. 
+
+21. La planificació estratègica i la seva incidència en el desenvolupament econòmic local. 
+
+22. Les transformacions dels sectors tradicionals en l’economia. 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 13 -->
+
+|23.La terciarització i l’economia del coneixement.|
+|---|
+|24. Economia social i solidària.|
+|25.La responsabilitat social a l’administració pública (RSA) i a l’empresa (RSE).|
+|26.Els agents d’ocupació i desenvolupament local (AODL). Funcions i paper en els<br>serveis de promoció econòmica.|
+|27. Les polítiques de suport al teixit productiu i les competències municipals.|
+|28. Models de gestió de les polítiques de suport al teixit productiu.|
+|29.Polítiques públiques de suport a la creació d’empreses.|
+|30. Programes adreçats a persones emprenedores i empresàries.|
+|31. La sensibilització per a nous emprenedors.|
+|32. Serveis de foment de noves empreses: centres i viversd’empresa.|
+|33.Servei d’informació i assessorament a les noves empreses.|
+|34.La prospecció d’empreses. Especial incidència en el món local.|
+|35.Les tasques del prospector d’empresa.|
+|36. La finestreta única empresarial: concepte, característiques i funcionament.|
+|37. El comerç com a element estructurador del municipi.|
+|38.Les polítiques de foment del comerç en l’àmbit local.|
+|39. Els plans de dinamització comercial.|
+|40. Evolució del concepte de pla de dinamització comercial a plans d'excel·lència.|
+|41. Organització i gestió del pla de dinamització.|
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 14 -->
+
+42. Causes i conseqüències dels nous hàbits dels consumidors. 43. Els nous reptes comercials dels municipis. 44. Comerç de nova generació i canvis en el consum. 45. Polítiques locals de suport al comerç de proximitat. Reptes i oportunitats. 46. Oferta turística del municipi i recursos. Sant Fruitós de Bages com a destinació turística: concepte, funcions i agents. 
+
+47. Principals subvencions turístiques i/o de comerç d’ajut per als ens locals i tramitació. 
+
+48. Importància de la gestió de la reputació d’un municipi a les xarxes socials per a una destinació turística. 
+
+49. El pla d’empresa. 50. Subvencions: objecte i concepte. Àmbit d’aplicació. 51. Urbanisme comercial: necessitats bàsiques i reptes de futur. 52. La Llei 18/2017 de comerç, serveis i fires i les diferents implicacions pels ajuntaments. 
+
+53. Estructura comercial de la distribució. 54. Seguiment i avaluació de les polítiques de suport al comerç. 55. Formes de constitució d’empreses. Avantatges i inconvenients. 56. Perfil del tècnic de comerç dins de l’Administració Local: perfil professional i habilitats, tenint en compte les necessitats del sector del comerç. 
+
+57. Concentració comercial o reducció de la mobilitat pel consum. 58. Tècniques de comunicació en el marc de la dinamització comercial. 59. L’aparcament com a clau comercial. 
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+
+<!-- pàgina 15 -->
+
+60. Evolució conceptual del paper del mercat municipal en el marc de la distribució comercial d’alimentació. DAFO davant els formats supermercat i hipermercat. 
+
+61. Les actuacions de la Generalitat per fomentar la competitivitat de les Pimes comercials.” 
+
+Sant Fruitós de Bages, a data de la signatura electrònica, 
+
+L’alcalde. 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+

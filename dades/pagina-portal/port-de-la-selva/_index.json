@@ -2192,6 +2192,20 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "17140",
+   "titol": "BOP de Girona, núm. 195 del dia 11 d'octubre de 2016",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf",
+   "data": "2016",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2226,20 +2240,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "17140",
-   "titol": "BOP de Girona, núm. 195 del dia 11 d'octubre de 2016",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf",
-   "data": "2016",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
@@ -2492,39 +2492,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 2083,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "0817f9c433ce978e364617fe33b86a5259e649d0e184f2a920525e6795dcdbd2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1.md",
-   "classificacio": {
-    "codis": [
-     "TX-URBANISME"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-URBANISME": [
-      "9"
-     ]
-    },
-    "detall": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f92814",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2555,6 +2522,39 @@
      ]
     },
     "detall": "OF núm 8 Taxa prestació serveis o realització activitats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+9+Taxa+atorgament+llic%C3%A8ncies+o+compovaci%C3%B3+activitats+en+mat%C3%A8ria+d%27urbanisme.pdf/95cc08bb-1da3-4798-9ee0-a4e521340da4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2083,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "0817f9c433ce978e364617fe33b86a5259e649d0e184f2a920525e6795dcdbd2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "detall": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme"
    }
   },
   {
@@ -2689,39 +2689,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba4047",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 15 Taxa ocupació terrenys taules i cadires",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+15+Taxa+ocupaci%C3%B3+terrenys+taules+i+cadires.pdf/95d556b0-69f4-459c-b6d1-577459c2c800",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+15+Taxa+ocupaci%C3%B3+terrenys+taules+i+cadires.pdf/95d556b0-69f4-459c-b6d1-577459c2c800",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1168,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "6ce4db51dce03ec5da3d88d998ca6ae9f36066e061d4872d01794260445e1138",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba4047.md",
-   "classificacio": {
-    "codis": [
-     "TX-TAULES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-TAULES": [
-      "15"
-     ]
-    },
-    "detall": "OF núm 15 Taxa ocupació terrenys taules i cadires"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10d4a1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2752,6 +2719,39 @@
      ]
     },
     "detall": "OF núm 14 Taxa parades, barraques i rodatge cinematogràfic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba4047",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 15 Taxa ocupació terrenys taules i cadires",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+15+Taxa+ocupaci%C3%B3+terrenys+taules+i+cadires.pdf/95d556b0-69f4-459c-b6d1-577459c2c800",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+15+Taxa+ocupaci%C3%B3+terrenys+taules+i+cadires.pdf/95d556b0-69f4-459c-b6d1-577459c2c800",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1168,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6ce4db51dce03ec5da3d88d998ca6ae9f36066e061d4872d01794260445e1138",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba4047.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "15"
+     ]
+    },
+    "detall": "OF núm 15 Taxa ocupació terrenys taules i cadires"
    }
   },
   {
@@ -3027,24 +3027,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2014 - ORDENANÇA REGULADORA DE LA iNSTAL·LACIÓ D’APARELLS DE CLIMATITZACIÓ I ALTRES ELEMENTS ASSIMILABLES A L'EXTERIOR DELS IMMOBLES",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
-   "data": "2014",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 1331,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "d16147e7ed79491cd41242ffadc46e80268495341e1203cdb1bcbe41ea154e63",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3061,6 +3043,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "2014 - ORDENANÇA REGULADORA DE LA iNSTAL·LACIÓ D’APARELLS DE CLIMATITZACIÓ I ALTRES ELEMENTS ASSIMILABLES A L'EXTERIOR DELS IMMOBLES",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
+   "data": "2014",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1331,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d16147e7ed79491cd41242ffadc46e80268495341e1203cdb1bcbe41ea154e63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e",
@@ -3081,24 +3081,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2011 - ORDENANÇA MUNICIPAL SOBRE LA TINENÇA D'ANIMALS",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+MUNICIPAL+SOBRE+LA+TINEN%C3%87A+D%27ANIMALS.pdf/4855f239-0b6d-4a8a-a2d6-723191859995",
-   "data": "2011",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+MUNICIPAL+SOBRE+LA+TINEN%C3%87A+D%27ANIMALS.pdf/4855f239-0b6d-4a8a-a2d6-723191859995",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 4338,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "3bafaa3cd748f03d521515f11713b63ae7265de246e6005ec170e582bb192666",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3115,6 +3097,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "2011 - ORDENANÇA MUNICIPAL SOBRE LA TINENÇA D'ANIMALS",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+MUNICIPAL+SOBRE+LA+TINEN%C3%87A+D%27ANIMALS.pdf/4855f239-0b6d-4a8a-a2d6-723191859995",
+   "data": "2011",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2011+-+ORDENAN%C3%87A+MUNICIPAL+SOBRE+LA+TINEN%C3%87A+D%27ANIMALS.pdf/4855f239-0b6d-4a8a-a2d6-723191859995",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 4338,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "3bafaa3cd748f03d521515f11713b63ae7265de246e6005ec170e582bb192666",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b",
@@ -3464,6 +3464,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6180d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0e625b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "Anunci al DOGC",
+   "url": "https://seu-e.cat/documents/2091992/5815144/Anunci+al+DOGC/9ee80f38-0512-47fc-9306-91ef3f9d5473",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5815144/Anunci+al+DOGC/9ee80f38-0512-47fc-9306-91ef3f9d5473",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 432,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3424f0fc2a883d8bafa65e6b00e8536da3c983c2d0acfbb641638812451eeb81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0e625b.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--52771f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3499,24 +3517,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--6bf903.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0e625b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "Anunci al DOGC",
-   "url": "https://seu-e.cat/documents/2091992/5815144/Anunci+al+DOGC/9ee80f38-0512-47fc-9306-91ef3f9d5473",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5815144/Anunci+al+DOGC/9ee80f38-0512-47fc-9306-91ef3f9d5473",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 432,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3424f0fc2a883d8bafa65e6b00e8536da3c983c2d0acfbb641638812451eeb81",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0e625b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8ba63",
@@ -3556,24 +3556,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8cb812.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ecc5c9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17140",
-   "titol": "Resultat final concurs oposició",
-   "url": "https://seu-e.cat/documents/2091992/6075078/Resultat+final+concurs+oposici%C3%B3/bba7d0f2-5b4d-419c-bf30-0ed0da850838",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/6075078/Resultat+final+concurs+oposici%C3%B3/bba7d0f2-5b4d-419c-bf30-0ed0da850838",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 267,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "398fe54666c8e457fb3ac4cd495520064fc172557bb80f83f33cb43ad205e454",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ecc5c9.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--efeb0e",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -3592,22 +3574,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--efeb0e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--037b47",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ecc5c9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17140",
-   "titol": "anunci BOP contractació personal temporal",
-   "url": "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+personal+temporal.pdf/0d3420b6-a462-4a5d-ae60-73f74d58945e",
+   "titol": "Resultat final concurs oposició",
+   "url": "https://seu-e.cat/documents/2091992/6075078/Resultat+final+concurs+oposici%C3%B3/bba7d0f2-5b4d-419c-bf30-0ed0da850838",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+personal+temporal.pdf/0d3420b6-a462-4a5d-ae60-73f74d58945e",
+   "pdf": "https://seu-e.cat/documents/2091992/6075078/Resultat+final+concurs+oposici%C3%B3/bba7d0f2-5b4d-419c-bf30-0ed0da850838",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 134,
+   "paraules": 267,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "60b3ffb3672d227d84ba0b1a93dfaf166aa944f18fe27d7c9908d3dc5d3493c3",
+   "sha256": "398fe54666c8e457fb3ac4cd495520064fc172557bb80f83f33cb43ad205e454",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--037b47.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ecc5c9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fcbca9",
@@ -3629,22 +3611,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fcbca9.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--037b47",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17140",
-   "titol": "Delegacions d'àrees en favor de regidors",
-   "url": "https://seu-e.cat/documents/2091992/0/Delegacions+d%27%C3%A0rees+en+favor+de+regidors.pdf/26616796-c97a-4f14-9a98-a8d236fb8326",
+   "titol": "anunci BOP contractació personal temporal",
+   "url": "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+personal+temporal.pdf/0d3420b6-a462-4a5d-ae60-73f74d58945e",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/0/Delegacions+d%27%C3%A0rees+en+favor+de+regidors.pdf/26616796-c97a-4f14-9a98-a8d236fb8326",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "paraules": 130,
+   "pdf": "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+personal+temporal.pdf/0d3420b6-a462-4a5d-ae60-73f74d58945e",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 134,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "4ce05a7f57caf2320869ace2695ef666e394d2a4f0aea5aaf68bcce27b9c5e78",
+   "sha256": "60b3ffb3672d227d84ba0b1a93dfaf166aa944f18fe27d7c9908d3dc5d3493c3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--037b47.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--ba29a3",
@@ -3663,6 +3645,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--ba29a3.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "17140",
+   "titol": "Delegacions d'àrees en favor de regidors",
+   "url": "https://seu-e.cat/documents/2091992/0/Delegacions+d%27%C3%A0rees+en+favor+de+regidors.pdf/26616796-c97a-4f14-9a98-a8d236fb8326",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/0/Delegacions+d%27%C3%A0rees+en+favor+de+regidors.pdf/26616796-c97a-4f14-9a98-a8d236fb8326",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "paraules": 130,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4ce05a7f57caf2320869ace2695ef666e394d2a4f0aea5aaf68bcce27b9c5e78",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0.md"
   }
  ],
  "pendents": 2

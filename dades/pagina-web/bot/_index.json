@@ -1,0 +1,1046 @@
+{
+ "municipi": {
+  "ine": "43032",
+  "nom": "Bot",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://bot.altanet.org",
+  "slug_portal": "bot"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://bot.altanet.org/ordenances-fiscals-0"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 29,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 29,
+  "documents_text": 29,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 36456,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 105
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--933b76",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "2 Impost sobre vehicles de tracció mecànica",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/02impost_sobre_vehicles_de_traccio_mecanica.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/02impost_sobre_vehicles_de_traccio_mecanica.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2470,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "90f52ff25abd3f233fda567bdfe85bb54f9d10be6bae4e34768324f736f878e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--933b76.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "detall": "2 Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42ae19",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "1 Impost sobre béns immobles",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/01impost_sobre_bens_immobles.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/01impost_sobre_bens_immobles.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3313,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "6ead55a1385cdfea14c4a5fa15a1fb2fe2e36112a8f55aed033c12bd8b205a66",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42ae19.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "1 Impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d2bc4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "3 Impost sobre activitats econòmiques",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/03impost_sobre_activitats_economiques.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/03impost_sobre_activitats_economiques.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3563,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "30a796967f31cbb1f3129ee22c85f5286f2096c01f2e54ac9567fce078e165cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d2bc4.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "detall": "3 Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--77fd98",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "4 Impost sobre construccions, instal·lacions i obres",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/04impost_sobre_construccions_instal.lacions_i_obres.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/04impost_sobre_construccions_instal.lacions_i_obres.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2064,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5c15f73f768dca6c046033707720529a5d8603c2d358050a6100b170f216a076",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--77fd98.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "4 Impost sobre construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6a65d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "6 Taxa expedició documents administratius",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/06expedicio_de_documents_administratius.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/06expedicio_de_documents_administratius.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1369,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "18f3cda663e2d305e5e56909e91ac7de80a60fb5c0a6bc9d6d3ae093f4a2c458",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6a65d7.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "detall": "6 Taxa expedició documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fc34d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "5 Contribucions especials",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/05ordenanca_reguladora_de_les_contribucions_especials.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/05ordenanca_reguladora_de_les_contribucions_especials.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3604,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "7138eee5271b48b9272fa8c1ae1e986bf179af58aa3777c0d0e1dc2f29ddf3ed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fc34d.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
+    "detall": "5 Contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eda108",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "7 Taxa llicències urbanístiques",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/07taxa_per_llicencies_urbanistiques.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/07taxa_per_llicencies_urbanistiques.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1304,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "141cd3ba65db94e092e8db864af9f4c838439849e4d70270a07fe71d7499ff5e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eda108.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "detall": "7 Taxa llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--45206d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "8 Taxa cementiri municipal",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/08taxa_cementiri_municipal.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/08taxa_cementiri_municipal.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 598,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "46a569344f1b1704ff571989ed0457b41cb8866f2bfb8df193481dc9ebf4432b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--45206d.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "8 Taxa cementiri municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ab475",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "9 Taxa clavegueram",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/09taxa_clavegueram.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/09taxa_clavegueram.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 856,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3d65364a4d65cf23e0d65051f84ab10b583ca4a8667e462372c8927e808b9206",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ab475.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
+    "detall": "9 Taxa clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86ca91",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "11 Taxa conservació camins",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/11taxa_servei_conservacio_camins.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/11taxa_servei_conservacio_camins.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 245,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "626283b457a4aa5ae35074f6c100ecd80f8c99e8b66d48734e8c8ab50394e4f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86ca91.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
+    "detall": "11 Taxa conservació camins"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be4410",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "10 Taxa recollida escombraries",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/anunci_definitiu.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/anunci_definitiu.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1047,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fed31466fdcc78d47ffbb9ecb8ee97cf6d1dbf7948538ba36984007ce8081e1f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be4410.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "detall": "10 Taxa recollida escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6c9ee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "13 Taxa ocupació terrenys d'ús públic amb mercaderies, material de construcció, runes, tanques puntuals, bastides i altres instal·lacions",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/13taxa_ocupacio_terrenys_us_public.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/13taxa_ocupacio_terrenys_us_public.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1136,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2ed9134aca8f270afc0546198a40a207800a63aedfdc865141bb4d0eb3dbbce2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6c9ee.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "13"
+     ]
+    },
+    "detall": "13 Taxa ocupació terrenys d'ús públic amb mercaderies, material de construcció, runes, tanques puntuals, bastides i altres instal·lacions"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba9895",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "12 Taxa per ús privatiu o aprofitament especial de sòl, subsòl i vol de vies públiques de titularitat municipal per empreses subministradores de serveis públics",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/12us_privatiu_o_aprofitament_especial_de_sol_vies_publiques.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/12us_privatiu_o_aprofitament_especial_de_sol_vies_publiques.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1455,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2ca42e33264e0498dd1e72a37c84a8373124987f985506bcf0f9c0519f90279d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba9895.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "12"
+     ]
+    },
+    "detall": "12 Taxa per ús privatiu o aprofitament especial de sòl, subsòl i vol de vies públiques de titularitat municipal per empreses subministradores de serveis públics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76378e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "14 Taxa ocupació terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/14taxa_ocupacio_via_publica_amb_taules_cadires_i_altres.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/14taxa_ocupacio_via_publica_amb_taules_cadires_i_altres.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1523,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "22b5c678367ffb00253ea44520485c40b1f4c224cb9aca3c0bc3d51cc377cf37",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76378e.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "14"
+     ]
+    },
+    "detall": "14 Taxa ocupació terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9461e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "15 Taxa per ocupació de terrenys d'ús públic amb parades, barraques, casetes de venda, espectacles, atraccions o esbarjo situats en terrenys d'ús públic local així com indústries de carrer i ambulants i rodatge cinematogràfic",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/15taxa_ocupacio_terrenys_us_amb_parades_et.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/15taxa_ocupacio_terrenys_us_amb_parades_et.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1597,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e395b7974b0dcf6086c696534d8a0e56998f4f655288ea4f1b2b60292563a0dd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9461e2.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "15"
+     ]
+    },
+    "detall": "15 Taxa per ocupació de terrenys d'ús públic amb parades, barraques, casetes de venda, espectacles, atraccions o esbarjo situats en terrenys d'ús públic local així com indústries de carrer i ambulants i rodatge cinematogràfic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58b373",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "16 Taxa servei veu pública",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/16taxa_servei_veu_publica.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/16taxa_servei_veu_publica.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 645,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "21ac6a08f7e4156c80e7ac8b86e910f5776be876ac908b566b41a21beff2cd01",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58b373.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "16 Taxa servei veu pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09c5c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "18 Taxa distribució d'aigua",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/18taxa_subministrament_aigua.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/18taxa_subministrament_aigua.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 954,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "508993fea462b10b6466cd2e1e8a613a2c5b9157a991155ae25869d013b24342",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09c5c6.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "18"
+     ]
+    },
+    "detall": "18 Taxa distribució d'aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d66071",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "19 Taxa servei de bàscula pública",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/19taxa_bascula_publica.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/19taxa_bascula_publica.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 454,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b4fa967aaa71a48ee105fec1fcfbb403cdfe0abab4759b20b1536dfc2c399b9d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d66071.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
+    "detall": "19 Taxa servei de bàscula pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3aad9c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "20 Taxa per tramitació i atorgament de la llicència de les activitats sotmeses al règim d'intervenció integral de l'adm. ambiental",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/20taxa_llicencies_ambientals.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/20taxa_llicencies_ambientals.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 936,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c6342214912b129aa5a3942e1051d141ccbc3896963a05c337922efa0273dd1f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3aad9c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "detall": "20 Taxa per tramitació i atorgament de la llicència de les activitats sotmeses al règim d'intervenció integral de l'adm. ambiental"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3f0db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "21 Taxa per a la gestió dels residus de la construcció",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/21taxa_gestio_residus_construccio.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/21taxa_gestio_residus_construccio.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2577,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "8d5f90fa04e8c38ce8bb1dfafeeffff33bd876ec7f0b3f1080619e74765bf222",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3f0db.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "21"
+     ]
+    },
+    "detall": "21 Taxa per a la gestió dels residus de la construcció"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--264092",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "17 Taxa piscines, instal·lacions esportives i altres serveis anàlegs",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/ordenanca_17.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/ordenanca_17.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 658,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "1ea269bc4b1165e7c97fa8a239ca0f68f1532e0c25c0419c21ec9dd15a6e6078",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--264092.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "detall": "17 Taxa piscines, instal·lacions esportives i altres serveis anàlegs"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b2c30f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "23 Taxa pels serveis escolars de primer cicle d’educació infantil i guarda extraescolar",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/23taxa_servei_educacio_infantil_i_guarda_extraescolars.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/23taxa_servei_educacio_infantil_i_guarda_extraescolars.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 561,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "034c4f6d94b10e46ca980a9b66a3f2e2f385f17d0e17d948449a624b9bc20ab1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b2c30f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "23"
+     ]
+    },
+    "detall": "23 Taxa pels serveis escolars de primer cicle d’educació infantil i guarda extraescolar"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--331adc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "24 Preu públic de la publicitat en el llibre de festes",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/24preu_public_publicitat_en_el_llibre_de_festes_2021.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/24preu_public_publicitat_en_el_llibre_de_festes_2021.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 337,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "45c6268349d8f0e1adf5dc62594158196b93faab7c9017cc53ab81d5b53812a9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--331adc.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "24 Preu públic de la publicitat en el llibre de festes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--36e429",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "25 Preu públic per la venda de llibres de les Jornades d’Estudi",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/25preu_public_per_la_venda_de_llibres_jornades_estudi.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/25preu_public_per_la_venda_de_llibres_jornades_estudi.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 250,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6cc00ba4e62bc29a64345e4186e933d7edf4e9ecd42adf0439a01f627b2bd061",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--36e429.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "25"
+     ]
+    },
+    "detall": "25 Preu públic per la venda de llibres de les Jornades d’Estudi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1d0c6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "26 Preu públic per la prestació d'activitats extraescolars",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/26preu_public_activitats_extraescolars.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/26preu_public_activitats_extraescolars.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 587,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "838a88b73046645ffbdeaa1f7b67146f49ac0a862d930caeabcb0cfa490bfe91",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1d0c6.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "26 Preu públic per la prestació d'activitats extraescolars"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--359a8c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "27 Preu públic per la realització d'espectacles",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/ordenances.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/ordenances.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 356,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2a27a0373c558afb1b32e2a80cfdd3f017adea5bceb39c6a7321b099ba1d5d7a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--359a8c.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "29"
+     ]
+    },
+    "detall": "27 Preu públic per la realització d'espectacles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8c406",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "29 Taxa per la utilització dels equipaments culturals",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/29taxa_utilitzacio_equipaments_culturals.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/29taxa_utilitzacio_equipaments_culturals.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 878,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "162c622d8edf6a3931661931dd9b35c51d7901854debd1751efaebc994101d97",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8c406.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "29"
+     ]
+    },
+    "detall": "29 Taxa per la utilització dels equipaments culturals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--403b55",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "22 Taxa del servei municipal del centre de dia",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/ordenanca_num._22.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/ordenanca_num._22.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 537,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "a20ca27712ecacdcb172256b69203e407083d53cb7bf27dcf38a7cf2c89c1709",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--403b55.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "22"
+     ]
+    },
+    "detall": "22 Taxa del servei municipal del centre de dia"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--329bbf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43032",
+   "titol": "30 TAXA PER LA UTILITZACIÓ DE LA INSTAL·LACIÓ DEL MAGATZEM DE BOT",
+   "url": "https://bot.altanet.org/sites/bot/files/recursos/ordenanca_magatzem.pdf",
+   "data": null,
+   "pdf": "https://bot.altanet.org/sites/bot/files/recursos/ordenanca_magatzem.pdf",
+   "dins_de": "https://bot.altanet.org/ordenances-fiscals-0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 582,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7762fab3a14fd85d6eeb499487c0da87fe5b5d124093b50979aac43f1686f590",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--329bbf.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "30"
+     ]
+    },
+    "detall": "30 TAXA PER LA UTILITZACIÓ DE LA INSTAL·LACIÓ DEL MAGATZEM DE BOT"
+   }
+  }
+ ],
+ "pendents": 0
+}

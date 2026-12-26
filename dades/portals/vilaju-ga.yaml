@@ -5,7 +5,7 @@ esquema: 1
 ine: "17223"
 nom: "Vilajuïga"
 comarca: "Alt Empordà"
-revisat: "2026-12-15"
+revisat: "2026-12-26"
 
 # El catàleg es manté: les 135 seccions del portal segueixen valent. El que
 # passava és que el portal de l'AOC només té text a 10 de les 135 pàgines (la
@@ -40,6 +40,15 @@ arengades:
     confianca: "verificat"
     comprovat: "2026-12-15"
     nota: "La pàgina agrupa les ordenances i els reglaments municipals."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/ajuntament/organitzacio-politica/ple-municipal/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-26"
+    nota: "Actes del ple i decrets de convocatòria, tots a docs.hoobaweb.com/2063/."
 
   - seccio: "gestio-economica/pressupost/pressupost"
     node: "web"
@@ -158,6 +167,10 @@ arengades:
     comprovat: "2026-12-15"
 
 notes: >
+  El 2026-12-26 s'hi afegeix l'arengada del ple municipal
+  (ajuntament/organitzacio-politica/ple-municipal/): la ingesta no la tenia i
+  els plens només entraven per l'AOC. Ara els actes i els decrets de
+  convocatòria pengen de docs.hoobaweb.com/2063/.
   El portal de l'AOC existeix però és buit de contingut: 10 de 135 pàgines tenen
   text i la resta només navegació o un enllaç a la seu electrònica. Per això el
   municipi sortia com a «sense dades». El web municipal té una secció

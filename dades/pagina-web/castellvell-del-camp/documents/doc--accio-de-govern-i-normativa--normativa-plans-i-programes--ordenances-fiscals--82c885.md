@@ -1,0 +1,91 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--82c885"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "43042"
+titol: "Face painting set"
+url: "https://castellvelldelcamp.cat/wp-content/uploads/2023/07/Face-painting-set.pdf"
+data: "2023-07-12"
+pdf: "https://castellvelldelcamp.cat/wp-content/uploads/2023/07/Face-painting-set.pdf"
+pagines: 2
+paraules: 542
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Sub-direcció General d’Ordenació i Qualitat Sanitàries i Farmacèutiques 
+
+# **Alerta de productes cosmètics, productes de cura personal i/o biocides** 
+
+|Referència|Data|Alerta RAPEX|
+|---|---|---|
+|PS/CJB-CM 530 2023|10/07/2023|INFO/00095/23|
+|Marca i nom comercial||Registre a AEMPS|
+|**FACE PAINTING SET**– 13 pieces||-----|
+|**CONJUNTO DE PINTURA DE LACARA**– 13 pieces|||
+|Responsable de la posada en el mercat|||
+
+
+CANENCO B.V. Silodam 1F, 1013 AL, Amsterdam (Països Baixos) 
+
+<u><mark>Lot/s afectats</mark></u> Tots 
+
+## <u><mark>Descripció del risc detectat</mark></u> 
+
+El producte conté el colorant CI 21090 (pigment groc) inclòs en l'Annex II (llista de substàncies prohibides en productes cosmètics) del Reglament (CE) 1223/2009, la qual cosa fa que estigui prohibit el seu ús en productes cosmètics. 
+
+També conté el colorant CI 74160 (pigment blau) que no està inclòs en l'Annex IV (llista de colorants permesos en productes cosmètics) del Reglament (CE) 1223/2009, i un colorant desconegut, la qual cosa fa que estigui prohibit el seu ús en productes cosmètics. 
+
+Aquest producte cosmètic no compleix el Reglament (CE) 1223/2009. 
+
+## <u><mark>Mesures adoptades</mark></u> 
+
+L’Agència Española de Medicaments i Productes Sanitaris ha ordenat, com a mesures cautelars: 
+
+- el cessament de la comercialització. 
+
+- la retirada del mercat de totes les unitats distribuïdes. 
+
+## <u><mark>Recomanacions als consumidors</mark></u> 
+
+- No adquiriu cap unitat d’aquest producte. 
+
+- Si disposeu d’alguna unitat d’aquest producte, deixeu-la d’utilitzar de manera immediata. 
+
+## <u><mark>Recomanacions als distribuïdors i establiments de venda</mark></u> 
+
+- Si disposeu d’unitats d’aquest producte, immobilitzeu-les i cesseu-ne la comercialització, de manera immediata. 
+
+- Contacteu amb el proveïdor d’aquest producte i gestioneu la devolució de les unitats de què disposeu. 
+
+Per resoldre qualsevol qüestió relacionada amb aquesta alerta sanitària, podeu enviar un correu electrònic a <u>controlfarmaceutic.salut@gencat.cat, indicant, en l’assumpte del correu, la referència i la marca i nom comercial</u> del producte afectat. 
+
+Travessera de les Corts, 131-159 Pavelló Ave Maria 08028 Barcelona Tel. 93 227 29 00      Fax 93 227 29 90 http://www.gencat.cat/salut
+
+<!-- pàgina 2 -->
+
+Sub-direcció General d’Ordenació i Qualitat Sanitàries i Farmacèutiques 
+
+# **Alerta de productes cosmètics, productes de cura personal i/o biocides** 
+
+|Referència|Data|Alerta RAPEX|
+|---|---|---|
+|PS/CJB-CM 530 2023|10/07/2023|INFO/00095/23|
+|Marca i nom comercial||Registre a AEMPS|
+|**FACE PAINTING SET**– 13 pieces||-----|
+|**CONJUNTO DE PINTURA DE LACARA**– 13 pieces|||
+
+
+Podeu accedir al contingut d'aquesta alerta, i al d'altres que s'han difós sobre productes cosmètics, de cura personal i biocides, al següent lloc web del Departament de Salut: <u>https://medicaments.gencat.cat/ca/ciutadania/seguretat/alertes-i-notes-informatives/productes-cosmetics/ https://medicaments.gencat.cat/ca/professionals/seguretat/alertes/alertes-de-productes-cosmetics/</u> 
+
+Si heu experimentat o teniu coneixement de que algú ha patit algun efecte no desitjat atribuïble a l’ús d’un producte cosmètic, podeu comunicar-ho a través del portal NotificaCS 
+
+Servei de Control Farmacèutic i Productes Sanitaris 
+
+## <u><mark>Imatges dels productes</mark></u> 
+
+
+Travessera de les Corts, 131-159 Pavelló Ave Maria 08028 Barcelona Tel. 93 227 29 00      Fax 93 227 29 90 http://www.gencat.cat/salut
+

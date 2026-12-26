@@ -1,0 +1,995 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4f95a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08213"
+titol: "Pla de mesures antifrau — Aprovació definitiva (TA 0)"
+url: "https://www.santfruitos.cat/seu-electronica/informacio-oficial/reglaments/pla-de-mesures-antifrau-decret-2022-0152.pdf"
+data: "2022-03-18"
+pdf: "https://www.santfruitos.cat/seu-electronica/informacio-oficial/reglaments/pla-de-mesures-antifrau-decret-2022-0152.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/13067327"
+pagines: 23
+paraules: 8056
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Departament: Àrea d’ Hisenda Procediment: 
+
+|-<br>Número: 124/2022|
+|---|
+
+
+|-<br>Nom: Pla de mesures antifrau|
+|---|
+
+
+# **DECRET D'ALCALDIA** 
+
+El Consell Europeu va aprovar el 21 de juny de 2020 la creació del programa NextGenerationEU, en resposta a la crisi causada pel coronavirus. 
+
+El Mecanisme per a la Recuperació i la Resiliència (MRR), establert a través del Reglament (UE) 2021/241 del Parlament Europeu i del Consell, de 12 de febrer de 2021, constitueix el nucli del Fons de Recuperació, la seva finalitat és recolzar la inversió i les reformes en els Estats Membres per aconseguir una recuperació sostenible i resilent, al mateix temps que es promouen les prioritats ecològiques i digitals de la UE. 
+
+<mark>Per fer efectives les iniciatives plantejades és necessària la configuració i el desenvolupament d'un sistema de gestió que faciliti la tramitació eficaç de les sol·licituds de desemborsament als Serveis de la Comissió Europea. Per això s'ha aprovat l'Ordre HFP/1030/2021, de 29 de setembre, per la qual es configura el sistema de gestió del Pla de Recuperació, Transformació i Resiliència.</mark> 
+
+
+Entre les seves previsions destaca l'obligació que imposa i desenvolupa l'article 6 de que amb la finalitat d'acomplir les obligacions que l'article 22 del Reglament (UE) 2021/241, de 12 de febrer, del Parlament Europeu i del Consell, pel qual s'estableix el Mecanisme de Recuperació i Resiliència imposa a Espanya en relació amb la protecció dels interessos financers de la Unió com a beneficiari dels fons del MRR, tota entitat, decisora o executora, que participi en l'execució de les mesures  haurà de disposar d'un «Pla de mesures antifrau» que li permeti garantir i declarar que, en el seu respectiu àmbit d'actuació, els fons corresponents s'han utilitzat de conformitat amb les normes aplicables, en particular, pel que fa a la prevenció, detecció i correcció del frau, la corrupció i els conflictes d'interessos. 
+
+A la vista de què aquesta entitat local pot tenir la condició d'entitat executora del PRTR, a l'efecte d'acomplir les disposicions legals, i d'acord amb les competències atribuïdes a l'Alcaldia i recollides en els articles 21.1 a), d), i s) de la Llei 7/1985, de 2 d'abril, reguladora de les Bases del Règim Local, 
+
+
+**RESOLC**
+
+<!-- pàgina 2 -->
+
+**PRIMER.-** Aprovar el pla de mesures antifrau annex a la present resolució. 
+
+**SEGON.-** Que es facin els tràmits necessaris per tal que al ple de febrer s’aprovi la declaració institucional sobre lluita contra el frau. 
+
+**TERCER.-** Comunicar als empleats públics de l’Ajuntament de Sant Fruitós de Bages l’aprovació del codi de conducta dels empleats públics. 
+
+**QUART.** Publicar la present Resolució a la seu electrònica d'aquest Ajuntament 
+
+**CINQUÈ.-** Declarar que: 
+
+- L’acte és una resolució, posa fi a la via administrativa i pot ser impugnat per mitjà de recurs contenciós administratiu davant dels jutjats contenciosos administratius de Barcelona en el termini de dos mesos. 
+
+- - Potestativament, es podrà interposar recurs de reposició davant de l’òrgan titular legal de la competència en el termini d’un mes. 
+
+   - Tanmateix, els legitimats activament poden interposar qualsevol altre recurs ajustat a dret. 
+
+# L’alcaldessa disposa 
+
+El secretari dona fe transcrivint-lo al llibre de resolucions de l’alcaldessa 
+
+# - Document annex a la resolució adoptada:
+
+<!-- pàgina 3 -->
+
+# **_PLA DE MESURES ANTIFRAU_** 
+
+# **1. PREÀMBUL** 
+
+El Consell Europeu va aprovar el 21 de juny de 2020 la creació del programa NextGenerationEU, en resposta a la crisi causada pel coronavirus. 
+
+El Mecanisme per a la Recuperació i la Resiliència (MRR), establert a través del Reglament (UE) 2021/241 del Parlament Europeu i del Consell, de 12 de febrer de 2021, constitueix el nucli del Fons de Recuperació, la seva finalitat és recolzar la inversió i les reformes en els Estats Membres per aconseguir una recuperació sostenible i resilent, al mateix temps que es promouen les prioritats ecològiques i digitals de la UE. 
+
+El MRR té quatre objectius principals: promoure la cohesió econòmica, social i territorial de la UE; enfortir la resiliència i la capacitat d'ajust dels Estats Membres; mitigar les repercussions socials i econòmiques de la crisi de la COVID-19; i recolzar les transicions ecològica i digital. Tots ells van dirigits a restaurar el potencial de creixement de les economies de la UE, fomentar la creació d'ocupació després de la crisi i promoure el creixement sostenible. 
+
+<mark>Per fer efectives les iniciatives plantejades en el PRTR, les Administracions Públiques han d'adaptar</mark> **<mark>els procediments de gestió i el model de control</mark>** <mark>. Algunes mesures d'agilització es van establir mitjançant el Reial decret llei 36/2020, de 30 de desembre, pel qual s'aproven mesures urgents per a la modernització de l'Administració Pública i per a l'execució del Pla de Recuperació, Transformació i Resiliència.</mark> 
+
+<mark>A més, és necessària la configuració i el desenvolupament d'un sistema de gestió que faciliti la tramitació eficaç de les sol·licituds de desemborsament als Serveis de la Comissió Europea. Per això s'ha aprovat l'Ordre HFP/1030/2021, de 29 de setembre, per la qual es configura el sistema de gestió del Pla de Recuperació, Transformació i Resiliència.</mark> 
+
+Entre les seves previsions destaca l'obligació que imposa i desenvolupa l'article 6 de que amb la finalitat d'acomplir les obligacions que l'article 22 del Reglament (UE) 2021/241, de 12 de febrer, del Parlament Europeu i del Consell, pel qual s'estableix el Mecanisme de Recuperació i Resiliència imposa a Espanya en relació amb la protecció dels interessos financers de la Unió com a beneficiari dels fons del MRR, tota entitat, decisora o executora, que participi en l'execució de les mesures del PRTR haurà de disposar d'un «Pla de mesures antifrau» que li permeti garantir i declarar que, en el seu respectiu àmbit d'actuació, els fons corresponents s'han utilitzat de conformitat amb les normes aplicables, en particular, pel que fa a la prevenció, detecció i correcció del frau, la corrupció i els conflictes d'interessos.
+
+<!-- pàgina 4 -->
+
+Aquesta Entitat Local aprova el Pla de Mesures Antifrau el contingut del qual figura a continuació. 
+
+# **2. OBJECTU I ÀMBIT D’APLICACIÓ** 
+
+El present Pla Antifrau té com a objectiu establir els principis i les normes que seran d'aplicació i observança en matèria antifrau, anticorrupció i a fi d'evitar els conflictes d'interessos. 
+
+Per això es promourà una cultura que exerceixi un efecte dissuasiu per a qualsevol tipus d'activitat fraudulenta, fent possible la seva prevenció i la detecció, i desenvolupant uns procediments que facilitin la recerca del frau i dels delictes relacionats amb aquest, que permetin garantir que tals casos s'aborden de forma adequada i al moment precís. 
+
+Aquest pla s'estructura entorn dels quatre elements clau del denominat cicle antifrau: prevenció, detecció, correcció i persecució; i serà d'aplicació a tots els òrgans i a tot el personal. 
+
+# **3. DEFINICIONS** 
+
+Són d'aplicació al present Pla Antifrau les següents definicions contingudes en la Directiva (UE) 2017/1371, sobre la lluita contra el frau que afecta els interessos financers de la Unió (Directiva PIF), i en el Reglament (UE, Euratom) 2018/1046 del Parlament Europeu i del Consell, de 18 de juliol de 2018, sobre les normes financeres aplicables al pressupost general de la Unió (Reglament Financer de la UE): 
+
+|**FRAU:**|
+|---|
+
+
+|a) en matèria de despeses no|relacionades amb els contractes públics,|
+|---|---|
+|qualsevol acció o l'omissió relativa a:||
+
+
+|— l'ús o la presentació de declaracions o documents falsos, inexactes o|
+|---|
+|incomplets, que tingui per efecte la malversació o la retenció infundada de fons o<br>actius del pressupost de la Unió o de pressupostos administrats per la Unió, o en el|
+|seu nom,<br>— l'incompliment d'una obligació expressa de comunicar una informació, que|
+|tingui aquest efecte, o|
+
+
+— l'ús indegut d'aquests fons o actius per a finalitats diferents dels quals van motivar la seva concessió inicial; 
+
+b) en matèria de despeses relacionades amb els contractes públics, almenys quan es cometin amb ànim de lucre il·legítim per a l'autor/a o una altra persona, qualsevol acció o l'omissió relativa a: 
+
+— l'ús o la presentació de declaracions o documents falsos, inexactes o incomplets, que tingui per efecte la malversació o la retenció infundada de fons o actius del pressupost de la Unió o de pressupostos administrats per la Unió, o en el seu nom,
+
+<!-- pàgina 5 -->
+
+— l'incompliment d'una obligació expressa de comunicar una informació, que tingui aquest efecte, o 
+
+— l'ús indegut d'aquests fons o actius per a finalitats diferents dels quals van motivar la seva concessió inicial i que perjudiqui els interessos financers de la Unió; 
+
+c) en matèria d'ingressos diferents dels procedents dels recursos propis de 
+
+l'IVA, qualsevol acció o l'omissió relativa a: 
+
+— l'ús o la presentació de declaracions o documents falsos, inexactes o incomplets, que tingui per efecte la disminució il·legal dels recursos del pressupost de la Unió o dels pressupostos administrats per la Unió, o en el seu nom, 
+
+— l'incompliment d'una obligació expressa de comunicar una informació, que tingui aquest efecte, o 
+
+|— l'ús indegut d'un benefici obtingut legalment, amb aquest efecte;|
+|---|
+
+
+d) en matèria d'ingressos procedents dels recursos propis de l'IVA, qualsevol acció o l'omissió comesa en una trama fraudulenta transfronterera en relació amb: 
+
+|— l'ús o la presentació de declara|cions o documents relatius a l'IVA falsos,|
+|---|---|
+|inexactes o incomplets, que tingui per|efecte la disminució dels recursos del|
+|pressupost de la Unió,<br>— l'incompliment d'una obligació|expressa de comunicar una informació|
+|relativa a l'IVA, que tingui aquest efecte; o||
+
+
+|— la presentació|de declaracions de l'IVA correctes amb la finalitat de|
+|---|---|
+|dissimular de forma fraudu|lenta l'incompliment de pagament o la creació il·lícita d'un|
+|dret a la devolució de l'IVA.||
+
+
+**CORRUPCIÓ ACTIVA:** l'acció de tota persona que prometi, ofereixi o concedeixi, directament o a través d'un intermediari, un avantatge de qualsevol tipus a un funcionari, per a ell o per a un tercer, a fi que actuï, o s'abstingui d'actuar, d'acord amb el seu deure o en l'exercici de les seves funcions, <mark>de manera que perjudiqui o pugui perjudicar els interessos financers del sector públic.</mark> 
+
+**CORRUPCIÓ PASSIVA:** l'acció d'un funcionari/a que, directament o a través d'un intermediari, demani o rebi avantatges de qualsevol tipus, per a ell/ella o per a tercers, o accepti la promesa d'un avantatge, a fi que actuï, o s'abstingui d'actuar, d'acord amb el seu deure o en l'exercici de les seves funcions, <mark>de manera que perjudiqui o pugui perjudicar els interessos financers del sector públic.</mark> 
+
+**CONFLICTE D'INTERESSOS:** existirà conflicte d'interessos quan l'exercici imparcial i objectiu de les funcions es vegi compromès per raons familiars, afectives, d'afinitat política o nacional, d'interès econòmic o per qualsevol altre motiu directe o indirecte d'interès personal. 
+
+Atenent la situació que motivaria el conflicte d'interessos, pot distingir-se entre: 
+
+**Conflicte d'interessos aparent** : es produeix quan els interessos privats d'un/a empleat/da públic/a o beneficiari/a són susceptibles de comprometre l'exercici objectiu de les seves funcions o obligacions, però finalment no es troba un vincle identificable i
+
+<!-- pàgina 6 -->
+
+individual amb aspectes concrets de la conducta, el comportament o les relacions de la persona (o una repercussió en aquests aspectes). 
+
+**Conflicte d'interessos potencial** : sorgeix quan un/a empleat/da públic/a o el/la beneficiari/a té interessos privats de tal naturalesa, que podrien ser susceptibles d'ocasionar un conflicte d'interessos en el cas de què haguessin d'assumir en un futur determinades responsabilitats oficials. 
+
+**Conflicte d'interessos real** : implica un conflicte entre el deure públic i els interessos privats d'un/a empleat/da públic/a o en el qual l'empleat/da públic/a té interessos personals que poden influir de manera indeguda en l'acompliment dels seus deures i responsabilitats oficials. En el cas d'un beneficiari implicaria un conflicte entre les obligacions contretes en sol·licitar l'ajuda dels fons i els seus interessos privats que poden influir de manera indeguda en l'acompliment de les citades obligacions. 
+
+# **Possibles actors implicats en el Conflicte d'interessos:** 
+
+|— Els empleats/des|públics/ques que|realitzen tasques de gestió, control i|
+|---|---|---|
+|pagament i altres agents<br>funció/funcions.|en els quals|s'han delegatalguna/es d’aquesta/es|
+
+
+— Aquells beneficiaris privats, socis, contractistes i subcontractistes, les actuacions dels quals siguin finançades amb fons, que puguin actuar en favor dels seus propis interessos, però en contra dels interessos financers de la UE, en el marc d'un conflicte d'interessos. 
+
+|4.**EQUIP INSTRUCTOR RESPONSABLE DEL SEGUIMENT DEL PLA DE**|
+|---|
+|**MESURES ANTIFRAU**|
+
+
+L’equip instructor responsable del seguiment i compliment del pla de mesures antifrau es el d’Intervenció. Per tal d’assegurar una correcta aplicació de les mesures antifrau en aquest Ajuntament, l’equip instructor d’Intervenció podrà comptar amb l’assessorament de personal propi amb especial capacitació pertanyent als serveis de Secretaria, Contractació, o qui cregui necessari. 
+
+Per tal de garantir un correcte seguiment del pla de mesures antifrau es realitzaran les següents funcions: 
+
+|1. Avaluació periòdica del risc de frau,|assegurant-se que existeixi un control|
+|---|---|
+|intern eficaç que permeti prevenir i detectar els|possibles fraus.|
+
+
+|2. Disseny de mesures necessàries que permetin prevenir, detectar, corregir i|
+|---|
+|perseguir els intents de frau.|
+
+
+|3. Conscienciar i formar a la resta de personal municipal.|
+|---|
+
+
+|4. Proposar que s’obri expedient informatiu davant de qualsevol sospita de frau,|
+|---|
+|sol·licitant quanta informació s'entengui pertinent a les unitats involucrades en aquesta,<br>per a la seva oportuna anàlisi.|
+
+
+5. Informar a l'Alcaldia-Presidència, Ple i Secretaria General de la Corporació de les conclusions aconseguides en els expedients incoats i, en el seu cas, de les mesures correctores aplicades.
+
+<!-- pàgina 7 -->
+
+6. Subministrar la informació necessària a les entitats o organismes 
+
+encarregats de vetllar per la recuperació dels imports indegudament rebuts per part dels beneficiaris 
+
+7. Portar un registre dels mostrejos realitzats, de les incidències detectades i 
+
+dels expedients informatius incoats i resolts. 
+
+8. Elaborar una Memòria Anual comprensiva de les activitats realitzades pel 
+
+equip instructor en l'àmbit de la seva competència. 
+
+# **5. AVALUACIÓ DE RISCOS** 
+
+Per poder dissenyar mesures antifrau proporcionades i eficaces, cal que l'Ajuntament abordi la prèvia autoavaluació referent al seu risc de sofrir actuacions fraudulentes. 
+
+La Intervenció municipal és l’encarregada de realitzar l'exercici d'avaluació inicial del risc de frau, així com de repetir-lo amb una freqüència que en principi s'estableix amb caràcter anual; si bé podrà exigir-se amb periodicitat inferior davant circumstàncies que així ho aconsellin com poden ser els canvis normatius o organitzatius, l'aparició de circumstàncies noves o la detecció de punts febles davant el frau. 
+
+# 6. **MESURES PER LA LLUITA CONTRA EL FRAU** 
+
+L'Ajuntament de Sant Fruitós de Bages, una vegada realitzada l'autoavaluació del risc de frau, articula una sèrie de mesures i procediments estructurats entorn dels quatre elements clau del cicle de lluita contra el frau: prevenció, detecció, correcció i persecució. 
+
+# **1. MESURES DE PREVENCIÓ** 
+
+# **A. Declaració política.** 
+
+Es considera necessari manifestar i difondre al màxim la postura antifrau de l'entitat, per a això, l'Ajuntament de Sant Fruitós de Bages subscriurà una declaració institucional antifrau basada els valors d'integritat, objectivitat, rendició de comptes i honradesa. 
+
+El contingut de la declaració institucional s'inclou en l'Annex III. 
+
+Aquesta declaració institucional es publicarà a la pàgina web de l'Ajuntament per al seu general coneixement. 
+
+# **B. Codi de conducta.** 
+
+1. L'Ajuntament de Sant Fruitós de Bages subscriurà un codi de conducta i 
+
+principis ètics que hauran de complir tots/es els/les empleats/des públics/ques. Aquest
+
+<!-- pàgina 8 -->
+
+codi estableix el comportament esperat davant possibles circumstàncies que poguessin donar lloc a frau i els seus principis es basen en els següents compromisos de conducta: 
+
+|•<br>Compliment|rigorós de la legislació aplicable.|
+|---|---|
+
+
+|•|Ús adequat dels recursos públics.|
+|---|---|
+|•|Integritat, professionalitat i honradesa en la gestió.|
+
+
+|•<br>Transparència i|bon ús de la informació.|
+|---|---|
+
+
+|•<br>Tracte imparcial i|no discriminatori a beneficiaris|
+|---|---|
+|•<br>Salvaguarda de|la reputació de l'Ajuntament en la gestió de|
+
+
+|Fons.|
+|---|
+
+
+|El codi de conducta dels empleats/des públics/ques s'inclou en l'Annex IV.|
+|---|
+
+
+Aquest codi ètic es publicarà a la pàgina web de l'Ajuntament per al seu general coneixement. 
+
+|**C.Declaració d'absència de conflicte d'interessos.**|
+|---|
+
+
+S'estableix l'obligació d'emplenar una declaració d'absència de conflicte d'interessos (DACI) per a tots els intervinents en els procediments de contractació i de concessió de subvencions. 
+
+En cas d'òrgans col·legiats, aquesta declaració pot realitzar-se a l'inici de la corresponent reunió per tots els intervinents en aquesta i reflectint-se en l'Acta. 
+
+Igualment, s'estableix l'obligatorietat d'emplenament de la DACI com a requisit a aportar per el/els beneficiaris i beneficiàries que, dins dels requisits de concessió de l'ajuda, hagin de dur a terme activitats que presentin un conflicte d'interessos potencial. 
+
+En emplenar la DACI s'haurà d'observar l'estricta aplicació de l'article 53 del Reial decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat públic relatiu als principis ètics, l'article 23 de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic, relatiu a l'abstenció i la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern. 
+
+El model de DACI s'inclou en l'Annex II. 
+
+# **D. Pla de formació per a tota l'organització.** 
+
+L'Ajuntament es compromet a organitzar cursos i xerrades formatives sobre diferents temàtiques en relació amb el frau i la corrupció amb la finalitat de capacitar al personal municipal amb uns aprenentatges que ajudin a detectar i prevenir el comportament poc ètic de l'ús dels fons públics i, per tant, el potencial frau.
+
+<!-- pàgina 9 -->
+
+# **2. MESURES DE DETECCIÓ** 
+
+# **A. Verificació de la DACI amb informació provinent d'altres fonts.** 
+
+La declaració d'absència de conflicte d'interessos podrà ser verificada. Els mecanismes de verificació hauran de centrar-se en la informació continguda en el DACI, que haurà d'examinar-se a la llum d'un altre tipus d'informació: 
+
+— informació externa (per exemple, informació sobre un potencial conflicte d'interessos proporcionada per persones alienes a l'organització que no tenen relació amb la situació que ha generat el conflicte d'interessos), 
+
+— comprovacions realitzades sobre determinades situacions amb un alt risc de conflicte d'interessos, basades en l'anàlisi de riscos intern o banderes vermelles (vegeu apartat B), 
+
+— controls aleatoris. 
+
+La comprovació de la informació podrà realitzar-se a través de les bases de dades de registres mercantils, la Base Nacional de Dades de Subvencions, expedients dels empleats/des (tenint en compte les normes de protecció de dades) o a través d'eines de prospecció de dades o de puntuació de riscos (ARACHNE<sup>**1**</sup> ). 
+
+# **B. Banderes vermelles.** 
+
+És necessari assegurar que els procediments de control focalitzin l'atenció sobre els punts principals de risc de frau i en les seves possibles fites o marcadors. La simple existència d'aquest control serveix com a element dissuasiu a la perpetració de fraus. 
+
+En aquesta línia de cerca d'indicis de frau, la Comissió Europea ha elaborat un catàleg de signes o marcadors de risc, denominats “banderes vermelles”. Aquest catàleg serà utilitzat a l'Ajuntament, recollint-se en l'Annex V les més utilitzades. Es tracta d'indicadors d'avís què pogués estar succeint una activitat fraudulenta. 
+
+# **C. Bústia de denúncies.** 
+
+S'habilita un procediment per a la denúncia d'irregularitats a través de la pàgina web de l'Ajuntament. S'ha inclòs l'enllaç al Servei Nacional de Coordinació Antifrau (SNCA), òrgan encarregat de coordinar les accions encaminades a protegir els interessos financers de la Unió Europea contra el frau en col·laboració amb l'Oficina Europea de Lluita contra el Frau (OLAF). 
+
+A través d'aquest canal de denúncia obert, qualsevol persona podrà notificar les sospites de frau i les presumptes irregularitats que, a aquest respecte, pugui haver detectat, i se li informarà que: 
+
+> **1** _Arachne és una eina informàtica integrada que ha desenvolupat la Comissió Europea i que està destinada a l'extracció i a l'enriquiment de dades. La seva funció consisteix a ajudar a les autoritats de gestió en els controls administratius i de gestió que duen a terme en l'àmbit dels Fons Estructurals._
+
+<!-- pàgina 10 -->
+
+1. La denúncia serà tinguda en compte i seran comunicats els resultats de les gestions realitzades. 
+
+2. Es respectarà la confidencialitat i la protecció de dades personals. 
+
+3. No sofriran represàlia alguna, ni seran sancionats en el cas que es tracti de funcionaris/es públics/ques. 
+
+# **3. MESURES DE CORRECCIÓ I PERSECUCIÓ** 
+
+# **A. Procediment per abordar conflictes d'interessos.** 
+
+En cas de sospites fundades de l'existència d'un conflicte d'interessos, es comunicaran al superior jeràrquic de l'implicat que procedirà a dur a terme els controls i les recerques necessaris. 
+
+Si els controls no corroboren la informació, es procedirà a tancar el cas. Si els resultats dels controls confirmen la informació inicial, i el conflicte d'interessos és de tipus administratiu, el superior jeràrquic podrà: 
+
+— Proposar que s’adoptin les sancions disciplinàries i les mesures administratives que procedeixin contra el funcionari implicat; en particular s'apliqués de manera estricta l'article 24 de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic, relatiu a la recusació; 
+
+— Proposar que es cancel·li el contracte/acte afectat pel conflicte d'interessos i repetir la part del procediment en qüestió; 
+
+— Proposar que es faci públic el succeït per garantir la transparència de les decisions i, com a element dissuasiu, per impedir que tornin a produir-se situacions similars, d'acord amb la Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern. 
+
+# **B. Correcció.** 
+
+Davant qualsevol sospita de frau correspondrà actuar a fi de recaptar tota la informació necessària que permeti determinar si efectivament aquesta s'ha produït. L'aparició de varis dels indicadors denominats “banderes vermelles” serà un dels principals criteris per determinar l'existència de frau. 
+
+La detecció de possible frau, o la seva sospita fundada, comportarà la immediata suspensió del procediment, la notificació de tal circumstància en el més breu termini possible a les autoritats interessades i als organismes implicats en la realització de les actuacions i la revisió de tots aquells projectes que hagin pogut estar exposats al mateix. 
+
+En el cas que es detectin irregularitats sistemàtiques, s'adoptaran les següents mesures:
+
+<!-- pàgina 11 -->
+
+— Revisar la totalitat dels expedients inclosos en aquesta operació i/o de naturalesa econòmica anàloga. 
+
+— Retirar el finançament comunitari de tots aquells expedients en els quals s'identifiqui la incidència detectada. 
+
+— Comunicar als equips instructors executors les mesures necessàries a adoptar per esmenar la feblesa detectada, de manera que les incidències oposades no tornin a repetir-se. 
+
+— Revisar els sistemes de control intern per establir els mecanismes oportuns que detectin les referides incidències en les fases inicials de verificació. 
+
+# **C. Persecució.** 
+
+Com més aviat millor, la Intervenció municipal procedirà a: 
+
+— Comunicar els fets produïts i les mesures adoptades a l'entitat decisora (o a l'entitat executora que li hagi encomanat l'execució de les actuacions, en aquest cas serà aquesta la que els hi comunicarà a l'entitat decisora), qui comunicarà l'assumpte a l'Autoritat Responsable, la qual podrà sol·licitar la informació addicional que consideri oportuna de cara el seu seguiment i la comunicació a l'Autoritat de Control. 
+
+— Denunciar, si fos el cas, els fets punibles a les Autoritats Públiques competents (Servei Nacional de Coordinació Antifrau -SNCA-) i per a la seva valoració i eventual comunicació a l'Oficina Europea de Lluita contra el Frau. 
+
+— Denunciar els fets davant la fiscalia i els tribunals competents, en els casos oportuns. 
+
+# **ANNEX I: RESULTAT DE L'AVALUACIÓ DE RISC** 
+
+_[En aquest Annex s'inclourà el resultat de l'autoavaluació del risc de frau que s'hagi dut a terme._ 
+
+_Aquesta autoavaluació es configura en l'article 6 de l'Ordre HFP/1030/2021, de 29 de setembre, per la qual es configura el sistema de gestió del Pla de Recuperació, Transformació i Resiliència com una_ **_<u>actuació obligatòria</u>_** _per a l'òrgan gestor._ 
+
+|_L'Annex II.B.5 de l'Ordre HFP/1030/2021 inclou unqüestionari d'autoavaluació_|
+|---|
+|_relatiu a l'estàndard mínim:_|
+
+
+|**_Pregunta_**|**_Grau de_**<br>**_compliment_**|
+|---|---|
+||**_4 3 2_**<br>**_1_**|
+|_1. Es disposa d'un «Pla de mesures antifrau» que li permeti a_|_l'entitat_|
+|_executora o a l'entitat decisoragarantir i declararque, en_|_el seu_|
+
+<!-- pàgina 12 -->
+
+||**_Grau de_**|
+|---|---|
+|**_Pregunta_**<br>|**_compliment_**|
+||**_4 3 2_**<br>**_1_**|
+|_respectiu àmbit d'actuació, els fons corresponents s'han utilitzat de_<br>_conformitat amb les normes aplicables, en particular, pel que fa a la_<br>_prevenció, detecció i correcció del frau, la corrupció i els conflictes_<br>_d'interessos?_|<br> <br>|
+|_2. Es constata l'existència del corresponent «Pla de mesures antifrau»_<br>_en tots els nivells d'execució?_||
+|_Prevenció_||
+|_3. Disposa d'una declaració, al més alt nivell, on es comprometi a lluitar_<br>_contra el frau?_||
+|_4. Es realitza una autoavaluació que identifiqui els riscos específics, el_<br>_seu impacte i laprobabilitatque succeeixin i es revisaperiòdicament?_||
+|_5. Es difon un codi ètic i s'informa sobre la política d'obsequis?_<br>_6. S'imparteix formació que promogui l'Ètica Pública i que faciliti la_<br>_detecció del frau?_||
+|_7. S'ha elaborat unprocedimentper tractar els conflictes d'interessos?_||
+|_8. S'emplena una declaració d'absència de conflicte d'interessos per tots_<br>_els intervinents?_||
+|_Detecció_||
+|_9. S'han definit indicadors de frau o senyals d'alerta (banderes_<br>_vermelles) i s'han comunicat alpersonal enposició de detectar-los?_||
+|_10. S'utilitzen eines deprospecció de dades o depuntuació de riscos?_<br>_11. Existeix alguna via perquè qualsevol interessat/da pugui presentar_<br>_denúncies?_||
+|_12. Es disposa d'alguna Unitat encarregada d'examinar les denúncies i_<br>_proposar mesures?_||
+|_Correcció_||
+|_13. S'avalua la incidència del frau i es qualifica com sistemàtic o_<br>_puntual?_||
+|_14. Es retiren els projectes o la part d'aquests afectats pel frau i_<br>_finançats o a finançarpel MRR?_||
+|_Persecució_||
+|_15. Es comuniquen els fets produïts i les mesures adoptades a l'entitat_<br>_executora, a l'entitat decisora o a l'Autoritat Responsable, segons sigui_<br>_procedent?_|<br>|
+|_16. Es denuncien, en els casos oportuns, els fets punibles a les_<br>_Autoritats Públiques nacionals o de la Unió Europea o davant la fiscalia i_<br>_els tribunals competents?_|<br>|
+|_Subtotalpunts._||
+|_Punts totals._||
+|_Punts màxims._<br>|_64_|
+
+<!-- pàgina 13 -->
+
+|**_Pregunta_**|**_Grau de_**<br>**_compliment_**|
+|---|---|
+||**_4 3 2_**<br>**_1_**|
+|_Punts relatius(punts totals/punts màxims). _||
+
+
+|_Nota: 4 equival al màxim compliment, 1 al mínim._|
+|---|
+
+
+# **ANNEX II: DECLARACIÓ D'ABSÈNCIA DE CONFLICTE D'INTERESSOS** 
+
+|Expedient: _________________|
+|---|
+
+
+|_[Contracte/Subvenció]_: ___________________________________|
+|---|
+
+
+A fi de garantir la imparcialitat en el procediment de _[contractació/subvenció]_ a dalt referenciat, el/la els/les sotasignat/s, com a participant/s en el procés de preparació i tramitació de l'expedient, declara/declaren: 
+
+|**Primer.**Estar informat/s/des del següent:|
+|---|
+
+
+1. Que l'article 61.3 «Conflicte d'interessos», del Reglament (UE, Euratom) 2018/1046 del Parlament Europeu i del Consell, de 18 de juliol (Reglament financer de la UE) estableix que «existirà conflicte d'interessos quan l'exercici imparcial i objectiu de les funcions es vegi compromès per raons familiars, afectives, d'afinitat política o nacional, d'interès econòmic o per qualsevol motiu directe o indirecte d'interès personal.» 
+
+2. Que l'article 64 «Lluita contra la corrupció i prevenció dels conflictes d'interessos» de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, té la fi d'evitar qualsevol distorsió de la competència i garantir la transparència en el procediment i assegurar la igualtat de tracte a tots els candidats/es i licitadors/es. 
+
+3. Que l'article 23 «Abstenció», de la Llei 40/2015, d'1 octubre, de Règim Jurídic del Sector Públic, estableix que hauran d'abstenir-se d'intervenir en el procediment «les autoritats i el personal al servei de les Administracions en els qui es donin algunes de les circumstàncies assenyalades a l'apartat següent», essent aquestes: 
+
+a) Tenir interès personal en l'assumpte què es tracti o en un altre en la resolució del qual pogués influir la d'aquell; ser administrador/a de societat o entitat interessada, o tenir qüestió litigiosa pendent amb algun interessat/da. 
+
+b) Tenir un vincle matrimonial o situació de fet assimilable i el parentiu de consanguinitat dins del quart grau o d'afinitat dins del segon, amb qualsevol dels
+
+<!-- pàgina 14 -->
+
+interessats/des, amb els administradors d'entitats o societats interessades i també amb els assessors, representants legals o mandataris que intervinguin en el procediment, així com compartir despatx professional o estar associat amb aquests per a l'assessorament, la representació o el mandat. 
+
+c) Tenir amistat íntima o enemistat manifesta amb alguna de les persones esmentades a l'apartat anterior. 
+
+d) Haver intervingut com a perit o com a testimoni en el procediment que es 
+
+tracti. 
+
+e) Tenir relació de servei amb persona natural o jurídica interessada directament en l'assumpte, o haver-li prestat en els dos últims anys serveis professionals de qualsevol tipus i en qualsevol circumstància o lloc». 
+
+**Segon.** Que no es troba/n incurs/s en cap situació que pugui qualificar-se de conflicte d'interessos de les indicades en l'article 61.3 del Reglament Financer de la UE i que no concorre en la seva/s persona/s cap causa d'abstenció de l'article 23.2 de la Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic que pugui afectar el procediment de licitació/concessió. 
+
+**Tercer.** Que es compromet/en a posar en coneixement a l’Ajuntament, sense dilació, qualsevol situació de conflicte d'interessos o causa d'abstenció que doni o pogués donar lloc a aquest escenari. 
+
+**Quart.** Conec que, una declaració d'absència de conflicte d'interessos que es demostri que sigui falsa, implicarà les conseqüències disciplinàries, administratives i/o judicials que estableixi la normativa d'aplicació. 
+
+I per deixar-ne constància, signo la present declaració. 
+
+# **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+# **ANNEX III: DECLARACIÓ INSTITUCIONAL SOBRE LLUITA CONTRA EL FRAU** 
+
+Un dels principals objectius de l'Ajuntament de Sant Fruitós de Bages és reforçar, dins de l'àmbit de les seves competències, la política antifrau en el desenvolupament de les seves funcions. Per això, l'Ajuntament, a través d'aquesta declaració institucional, vol manifestar el seu compromís amb els estàndards més alts en el compliment de les normes jurídiques, ètiques i morals i la seva adhesió als més
+
+<!-- pàgina 15 -->
+
+estrictes principis d'integritat, objectivitat i honestedat, de manera que la seva activitat sigui percebuda per tots els agents que es relacionen amb ella com a oposada al frau i la corrupció en qualsevol de les seves formes. 
+
+Tal i com estableix l’article 52 de la Llei 7/2027, de 12 d’abril, de l’Estatut Bàsic de l’Empleat públic, els/les empleats/es públics/ques tenen, entre altres deures, els de _“vetllar pels interessos generals, amb subjecció i observança de la Constitució i de la resta de l'ordenament jurídic, i actuar conformement als següents principis: objectivitat, integritat, neutralitat, responsabilitat, imparcialitat, confidencialitat, dedicació al servei públic, transparència, exemplaritat, austeritat, accessibilitat, eficàcia, honradesa, promoció de l'entorn cultural i mediambiental, i respecte a la igualtat entre dones i homes”_ 
+
+L'Ajuntament persegueix amb aquesta política consolidar dins de l'organització una cultura de rebuig a l’activitat fraudulenta i que faciliti la seva prevenció i la detecció, promovent el desenvolupament de procediments efectius per a la gestió d'aquests supòsits. 
+
+L'Ajuntament engegarà mesures eficaces i proporcionades de lluita contra el frau, basades en l'experiència anterior i en l'avaluació del risc de frau. 
+
+Així mateix, procedirà a denunciar aquelles irregularitats o les sospites de frau que poguessin detectar-se, a través dels canals interns de notificació i sempre en col·laboració amb el Servei Nacional de Coordinació Antifrau. Tots els informes es tractaran en la més estricta confidencialitat i d'acord amb les normes que regulen aquesta matèria. 
+
+En definitiva, l'Ajuntament de Sant Fruitós de Bages ha adoptat una política de tolerància zero amb el frau, establint un sistema de control intern dissenyat per prevenir i detectar, en la mesura del possible, qualsevol actuació fraudulenta i, en el seu cas, esmenar les seves conseqüències, adoptant per a això els principis d'integritat, imparcialitat i honestedat en l'exercici de les seves funcions. 
+
+# **ANNEX IV: CODI DE CONDUCTA DELS EMPLEATS I EMPLEADES PÚBLICS/QUES** 
+
+L'Ajuntament de Sant Fruitós de Bages manifesta públicament en una Declaració Institucional la política de tolerància zero enfront del frau i la corrupció. 
+
+L'Ajuntament compta amb procediments per a l'engegada de mesures eficaces i proporcionades contra el frau, tenint en compte els riscos detectats.
+
+<!-- pàgina 16 -->
+
+Aquests procediments inclouen, dins de les mesures destinades a prevenir el frau, la divulgació d'un Codi Ètic de Conducta del personal de l'Ajuntament. El present Codi constitueix una eina fonamental per transmetre els valors i les pautes de conducta en matèria de frau, recollint els principis que han de servir de guia i regir l'activitat del personal empleat públic. 
+
+# **PRINCIPIS ÈTICS FONAMENTALS** 
+
+L'activitat diària del personal municipal ha de reflectir el compliment dels principis ètics recollits en els articles 52 a 54 del Reial decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat públic, que estableixen el següent: 
+
+|CAPÍTOL VI|
+|---|
+
+
+# **Deures dels empleats/des públics/ques. Codi de Conducta** 
+
+|Article 52. Deures dels empleats/des públics/ques. Codi de Conducta.|
+|---|
+
+
+Els empleats/des públics/ques hauran d'exercir amb diligència les tasques que tinguin assignades i vetllar pels interessos generals amb subjecció i observança de la Constitució i de la resta de l'ordenament jurídic, i hauran d'actuar conformement als següents principis: objectivitat, integritat, neutralitat, responsabilitat, imparcialitat, confidencialitat, dedicació al servei públic, transparència, exemplaritat, austeritat, accessibilitat, eficàcia, honradesa, promoció de l'entorn cultural i mediambiental, i respecte a la igualtat entre dones i homes, que inspiren el Codi de Conducta dels empleats/des públics/ques configurat pels principis ètics i de conducta regulats en els articles següents. 
+
+Els principis i les regles establerts en aquest capítol informaran la interpretació i l'aplicació del règim disciplinari dels empleats/des públics/ques. 
+
+|Article 53. Principis ètics.|
+|---|
+
+
+|1. Els empleats/des públics respectaran la Constitució i la resta de normes que|
+|---|
+|integren l'ordenament jurídic.|
+
+
+2. La seva actuació perseguirà la satisfacció dels interessos generals dels ciutadans i ciutadanes, i es fonamentarà en consideracions objectives orientades cap a la imparcialitat i l'interès comú, al marge de qualsevol altre factor que expressi posicions personals, familiars, corporatives, clientelars o unes altres que puguin col·lisionar amb aquest principi. 
+
+3. Ajustaran la seva actuació als principis de lleialtat i bona fe amb l'Administració en la qual prestin els seus serveis, i amb els seus superiors, companys/es, subordinats/es i amb els ciutadans/es. 
+
+4. La seva conducta es basarà en el respecte dels drets fonamentals i llibertats públiques, evitant tota actuació que pugui produir discriminació alguna per raó de naixement, origen racial o ètnic, gènere, sexe, orientació sexual, religió o conviccions, opinió, discapacitat, edat o qualsevols altra condició o circumstància personal o social. 
+
+5. S'abstindran en aquells assumptes en els quals tinguin un interès personal, així com de tota activitat privada o interès que pugui suposar un risc de plantejar conflictes d'interessos amb el seu lloc de treball públic.
+
+<!-- pàgina 17 -->
+
+6. No contrauran obligacions econòmiques ni intervindran en operacions 
+
+financeres, obligacions patrimonials o negocis jurídics amb persones o entitats quan pugui suposar un conflicte d'interessos amb les obligacions del seu lloc de treball públic. 
+
+7. No acceptaran cap tracte de favor o situació que impliqui privilegi o 
+
+avantatge injustificat, per part de persones físiques o entitats privades. 
+
+8. Actuaran d'acord amb els principis d'eficàcia, economia i eficiència, i 
+
+vigilaran la consecució de l'interès general i el compliment dels objectius de l'organització. 
+
+9. No influiran en l’agilització o resolució de tràmit o procediment administratiu 
+
+sense justa causa i, en cap cas, quan això comporti un privilegi en benefici dels titulars dels càrrecs públics o el seu entorn familiar i social immediat o quan suposi un menyscapte dels interessos de tercers. 
+
+10. Compliran amb diligència les tasques que els corresponguin o se'ls encomanin i, en el seu cas, resoldran dins de termini els procediments o els expedients de la seva competència. 
+
+11. Exerciran les seves atribucions segons el principi de dedicació al servei públic abstenint-se no solament de conductes contràries al mateix, sinó també de qualssevol que comprometin la neutralitat en l'exercici dels serveis públics. 
+
+12. Guardaran secret de les matèries classificades o unes altres la difusió de les quals estigui prohibida legalment, i mantindran la deguda discreció sobre aquells assumptes que coneguin per raó del seu càrrec, sense que puguin fer ús de la informació obtinguda per a benefici propi o de tercers, o en perjudici de l'interès públic. 
+
+|Article 54. Principis de conducta.|
+|---|
+
+
+|1. Tractaran amb atenció i|respecte als ciutadans/es, als seus superiors i als|
+|---|---|
+|restants empleats/es públics/ques.||
+
+
+|2. L'acompliment de les tasques corresponents al seu lloc de treball es|
+|---|
+
+
+realitzarà de forma diligent i complint la jornada i l'horari establerts. 
+
+3. Obeiran les instruccions i les ordres professionals dels superiors, tret que constitueixin una infracció manifesta de l'ordenament jurídic, en aquest cas les posaran immediatament en coneixement dels òrgans d'inspecció procedents. 
+
+4. Informaran als ciutadans sobre aquelles matèries o assumptes que tinguin dret a conèixer, i facilitaran l'exercici dels seus drets i el compliment de les seves obligacions. 
+
+5. Administraran els recursos i els béns públics amb austeritat, i no utilitzaran 
+
+aquests en profit propi o de persones reunides. Tindran, així mateix, el deure de vetllar per la seva conservació. 
+
+|6. Es rebutjarà qualsevol regal, favor o servei en condicions avantatjoses que|
+|---|
+|vagi més enllà dels usos habituals, socials i de cortesia, sense perjudici d'allò que s'ha|
+|fixat en el Codi Penal.|
+
+
+|7. Garantiran la constància i la permanència dels documents per a la seva|
+|---|
+
+
+transmissió i lliurament als seus posteriors responsables. 
+
+|8. Mantindran actualitzada la seva formació i la qualificació.|
+|---|
+
+
+|9. Observaran les normes sobre seguretat i salut laboral.|
+|---|
+
+
+|10. Posaran en coneixement dels seus superiors o dels òrgans competents les|
+|---|
+
+<!-- pàgina 18 -->
+
+propostes que considerin adequades per millorar el desenvolupament de les funcions de la unitat en la qual estiguin destinats. A aquests efectes es podrà preveure la creació de la instància adequada competent per centralitzar la recepció de les propostes dels empleats/des públics/ques o administrats/des que serveixin per millorar l'eficàcia en el servei. 
+
+11. Garantiran l'atenció al ciutadà/na en la llengua que ho sol·liciti sempre que sigui oficial al territori. 
+
+També hi hauran els següents principis: 
+
+1. Es durà a terme el compliment rigorós de la legislació de la Unió, nacional i/o regional aplicable en la matèria de què es tracti, especialment en les matèries següents: 
+
+   - Elegibilitat de les despeses. 
+
+   - Contractació pública. 
+
+   - Règims d'ajuda. 
+
+   - Informació i publicitat. 
+
+   - Medi ambient. 
+
+   - Igualtat d'oportunitats i no discriminació. 
+
+2. Les persones empleades públiques relacionades amb la gestió, seguiment i 
+
+control dels fons del MRR exerciran les seves funcions basant-se en la transparència, un principi que implica claredat i veracitat en el tractament i difusió de qualsevol informació o dades que es donin a conèixer, tant interna com externament. 
+
+Aquest principi obliga a respondre amb diligència a les demandes d'informació, tot això sense comprometre, de cap manera, la integritat d'aquella informació que pogués ser considerada sensible per raons d'interès públic. 
+
+|3. Es tindrà especial cura a complir el principi de transparència:|
+|---|
+
+
+   - Quan es donin a conèixer i comuniquin els resultats de processos de concessió d'ajudes finançades pels fons del MRR. 
+
+   - Durant el desenvolupament dels procediments de contractació. 
+
+4. El compliment del principi de transparència no anirà en detriment del 
+
+correcte ús que el personal deu fer d'aquella informació considerada de caràcter confidencial, com poden ser dades personals o informació provinent d'empreses i altres organismes, havent d'abstenir-se d'utilitzar-la en benefici propi o de tercers, en pro de l'obtenció de qualsevol tracte de favor o en perjudici de l'interès públic. 
+
+5. Existirà conflicte d'interessos quan l'exercici imparcial i objectiu per part del 
+
+personal empleat públic de les funcions relacionades amb els fons del MRR, es vegi compromès per raons familiars, afectives, d'afinitat política, d'interès econòmic o per qualsevol altre motiu, amb els beneficiaris de les actuacions cofinançades.
+
+<!-- pàgina 19 -->
+
+Un conflicte d'interessos sorgeix quan una o un empleat públic pot tenir l'oportunitat d'anteposar els seus interessos privats als seus deures professionals. 
+
+   - A) Contractació pública. 
+
+   - En el cas que s'identifiqui un risc de conflicte d'interessos es procedirà a: 
+
+      - Analitzar els fets amb la persona implicada per aclarir la situació. 
+
+      - Excloure a la persona en qüestió del procediment de contractació. 
+
+      - En el seu cas, cancel·lar el procediment. 
+
+- En el cas que efectivament s'hagi produït un conflicte d'interessos, 
+
+- s'aplicarà la normativa legal en matèria de sancions. 
+
+   - B) Ajudes públiques. 
+
+- Els empleats/des públics/ques que participin en els processos de selecció, 
+
+- concessió i control d'ajudes, s'abstindran de participar en aquells assumptes en els quals tinguin un interès personal. 
+
+- En el cas de què efectivament es produeixi un conflicte d'interessos, 
+
+- s'aplicarà la normativa legal en matèria de sancions. 
+
+# **RESPONSABILITATS RESPECTE DEL CODI** 
+
+Entendre i complir els principis del present Codi Ètic i de Conducta, és responsabilitat de tot/a empleat/da públic/ca. 
+
+No obstant això, convé puntualitzar i concretar algunes responsabilitats específiques, segons els diferents perfils professionals. 
+
+|Tot el personal.|
+|---|
+
+
+|Té l'obligació de:|
+|---|
+
+
+|—  Llegir i complir el que es disposa en el Codi.|
+|---|
+
+
+— Col·laborar en la seva difusió a l'entorn de treball, a col·laboradors/es, proveïdors, empreses d'assistència tècnica, beneficiaris/es d'ajudes o qualsevols altra persona que interactuï amb l'Ajuntament. 
+
+<u>Les persones responsables de servei.</u> 
+
+A més de les anteriors, tenen l'obligació de: 
+
+- Contribuir a solucionar possibles dubtes que es plantegin respecte al Codi. 
+
+- Servir d'exemple en el seu compliment. 
+
+|Els òrgans directius.|
+|---|
+
+<!-- pàgina 20 -->
+
+- Promoure el coneixement del Codi per part de tot el personal, així com 
+
+- l'obligació de fomentar l'observança del Codi i de complir els seus preceptes.
+
+<!-- pàgina 21 -->
+
+# **ANNEX V: BANDERES VERMELLES EN LA LLUITA CONTRA EL FRAU** 
+
+Les banderes vermelles són senyals d'alarma, pistes o indicis de possible frau. L'existència d'una bandera vermella no implica necessàriament l'existència de frau, però sí indica que una determinada àrea d'activitat necessita atenció extra per descartar o confirmar un frau potencial. 
+
+Com a exemple d'aquestes banderes vermelles, es relacionen seguidament les més emprades, classificades per tipologia de pràctiques potencialment fraudulentes. 
+
+# **Corrupció: suborns i comissions il·legals:** 
+
+L'indicador més comú de suborns i comissions il·legals és el tracte favorable mancat d'explicació que un/a contractista rep d'un/una empleat/da contractant durant cert temps. 
+
+# **Altres indicadors d'alerta:** 
+
+|•Existeix una relació social estreta|entre un/una empleat/da contractant i|
+|---|---|
+|un/una prestador/a de serveis o proveïdor;||
+
+
+|•el patrimoni de l'empleat/da|contractant augmenta inexplicada o|
+|---|---|
+|sobtadament;||
+
+
+|•l'empleat/da contractant té un negoci extern encobert;|
+|---|
+
+
+|•el/la contractista té fama en el sector de pagar comissions il·legals;|
+|---|
+
+
+|•es produeixen canvis indocumentats o freqüents en els contractes que|
+|---|
+|augmenten el valor d'aquests;|
+
+
+|•l'empleat/da contractant refusa la promoció a un lloc de treball no relacionat|
+|---|
+|amb la contractació pública;|
+
+
+|•l'empleat/da contractant no presenta o emplena una declaració de conflicte|
+|---|
+|d'interessos.|
+
+
+|**Plecs rectors del procediment amanyat a favor d'un licitador**:|
+|---|
+
+
+|•Presentació d'una única oferta o nombre anormalment baix de proposicions|
+|---|
+|optant a la licitació.|
+
+
+|•extraordinària similitud entre els plecs rectors del procediment i els productes|
+|---|
+|o els serveis del contractista guanyador;|
+
+
+|•queixes d'altres oferents|
+|---|
+
+
+|•plecs amb prescripcions més restrictives o més generals que les aprovades|
+|---|
+|en procediments previs similars;|
+
+
+|•plecs amb clàusules inusuals o poc raonables;|
+|---|
+
+
+|•el poder adjudicador defineix un producte d'una marca concreta en lloc d'un|
+|---|
+|producte genèric.|
+
+<!-- pàgina 22 -->
+
+# **Licitacions col·lusòria:** 
+
+- L'oferta guanyadora és massa alta en comparació dels costos previstos, amb 
+
+- les llistes de preus públiques, amb obres o serveis similars o mitjanes de la indústria, o amb preus de referència del mercat; 
+
+   - tots els/les licitadors/es ofereixen preus alts de forma continuada; 
+
+   - els preus de les ofertes baixen bruscament quan nous licitadors/es participen 
+
+|en el procediment;|
+|---|
+
+
+- els/les adjudicataris/es es reparteixen/alternen per regió, tipus de treball, 
+
+|tipus d'obra;|
+|---|
+
+
+   - el/la adjudicatari/a subcontracta als licitadors/es perdedors/es; 
+
+- patrons d'ofertes inusuals (per exemple, les ofertes tenen percentatges 
+
+- exactes de rebaixa, l'oferta guanyadora està just sota el llindar de preus acceptables, s'ofereix exactament al pressupost del contracte, els preus de les ofertes són massa alts, massa pròxims, molt diferents, nombres rodons, incomplets, etc.); 
+
+# **Conflicte d'interessos:** 
+
+|•Favoritisme inexplicable o inusual d'un/una contractista o venedor/a en|
+|---|
+
+
+|particular;|
+|---|
+
+
+|•acceptació contínua d'alts preus i treball de baixa qualitat, etc.;|
+|---|
+
+
+|•empleat/da encarregat/da de contractació no presenta declaració de conflicte|
+|---|
+
+
+|d'interès o ho fa de forma incompleta;|
+|---|
+
+
+|•empleat/da encarregat/da de contractació declina ascens a una posició en la|
+|---|
+
+
+|qual deixa de tenir a veure amb adquisicions;|
+|---|
+
+
+|•empleat/da encarregat/da de contractació sembla fer negocis propis pel seu|
+|---|
+
+
+|costat;|
+|---|
+
+
+|•socialització entre un/a empleat/da encarregat/da de contractació i un|
+|---|
+
+
+|proveïdor de serveis o productes;|
+|---|
+
+
+|•augment inexplicable o sobtat de la riquesa o nivell de vida de l'empleat/da|
+|---|
+
+
+|encarregat/da de contractació;|
+|---|
+
+
+|**Falsificació de documents:**|
+|---|
+
+
+|a) En el format dels documents:|
+|---|
+
+
+|•Factures sense logotip de la societat;|
+|---|
+
+
+|•xifres esborrades o ratllades;|
+|---|
+
+
+- imports manuscrits; 
+
+|•signatures idèntiques en diferents documents.|
+|---|
+
+
+|b) En el contingut dels documents:|
+|---|
+
+
+|•Dates, imports, notes, etc. inusuals;|
+|---|
+
+
+|•càlculs incorrectes;|
+|---|
+
+
+- manca d'elements obligatoris en una factura;
+
+<!-- pàgina 23 -->
+
+- absència de nombres de sèrie en les factures; 
+
+- descripció de béns i serveis d'una forma vaga. 
+
+|c) Circumstàncies inusuals:|
+|---|
+
+
+|•Nombre inusual de pagaments a un/a beneficiari/a;|
+|---|
+
+
+   - retards inusuals en el lliurament d'informació; 
+
+- les dades contingudes en un document, difereixen visualment d'un document 
+
+- similar expedit per aquest organisme. 
+
+|d) Incoherència entre la documentació/informació disponible:|
+|---|
+
+
+|•Entre dates de factures i el seu nombre;|
+|---|
+
+
+- factures no registrades en comptabilitat; 
+
+- l'activitat d'una entitat no concorda amb els béns o serveis facturats. 
+
+# **Manipulació de les ofertes presentades:** 
+
+- Queixes de els/les oferents; 
+
+|•falta de control i inadequats procediments de licitació;|
+|---|
+
+
+|•indicis de canvis en les ofertes després de la recepció;|
+|---|
+
+
+|•ofertes excloses per errors;|
+|---|
+
+
+   - licitador capacitat descartat per raons dubtoses; 
+
+   - el procediment no es declara desert i torna a convocar-se malgrat que es van 
+
+- rebre menys ofertes que el nombre mínim requerit. 
+
+# **Fraccionament de la despesa:** 
+
+- S'aprecien dues o més adquisicions amb similar objecte efectuades a idèntic 
+
+- adjudicatari/a per sota dels límits admesos per a la utilització de procediments d'adjudicació directa o dels llindars de publicitat o que exigirien procediments amb majors garanties de concurrència; 
+
+- separació injustificada de les compres, per exemple, contractes separats per 
+
+- a mà d'obra i materials, estant tots dos per sota dels llindars de licitació oberta; 
+
+- compres seqüencials just per sota de llindars d'obligació de publicitat de les 
+
+- licitacions.
+

@@ -1,0 +1,88 @@
+{
+ "municipi": {
+  "ine": "43025",
+  "nom": "Benifallet",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.benifallet.altanet.org",
+  "slug_portal": "benifallet"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "http://www.benifallet.altanet.org/modificacio-de-les-ordenances-municipals-2017-aigua-i-brossa"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "http://www.benifallet.altanet.org/normativa-municipal"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 11996,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 45
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bce98e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43025",
+   "titol": "MODIFICACIÓ ORDENANCES 2017",
+   "url": "http://www.benifallet.altanet.org/sites/benifallet/files/recursos/proposta_modificacio_1.pdf",
+   "data": "2017",
+   "pdf": "http://www.benifallet.altanet.org/sites/benifallet/files/recursos/proposta_modificacio_1.pdf",
+   "dins_de": "http://www.benifallet.altanet.org/modificacio-de-les-ordenances-municipals-2017-aigua-i-brossa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 673,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e1591ae7e061c42660cffa161516b941b3203db7708f9b16fc8fb2f4a5e5c0e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bce98e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f99d95",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43025",
+   "titol": "clicant aquí",
+   "url": "http://www.benifallet.altanet.org/sites/benifallet/files/recursos/_plj_benifallet_2025-2028_compressed.pdf",
+   "data": null,
+   "pdf": "http://www.benifallet.altanet.org/sites/benifallet/files/recursos/_plj_benifallet_2025-2028_compressed.pdf",
+   "dins_de": "http://www.benifallet.altanet.org/normativa-municipal/pla-local-de-joventut",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11323,
+   "pagines": 41,
+   "extraccio": "mixt",
+   "sha256": "bc7565f4e5d9a3719187827b8a287385e36ca4d479c38d94aa54469daebaab11",
+   "format": "pdf",
+   "avisos": "1 de 41 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f99d95.md"
+  }
+ ],
+ "pendents": 0
+}

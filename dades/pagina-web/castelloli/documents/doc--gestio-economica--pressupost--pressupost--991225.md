@@ -1,0 +1,49 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--991225"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08063"
+titol: "Anunci 2023"
+url: "https://www.castelloli.cat/media/repository/processos_participatius/Pressupost_2023/ANUNCI.pdf"
+data: "2023"
+pdf: "https://www.castelloli.cat/media/repository/processos_participatius/Pressupost_2023/ANUNCI.pdf"
+pagines: 1
+paraules: 255
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_AJUNTAMENT DE CASTELLOLÍ_ 
+
+# **ANUNCI de l’ajuntament de Castellolí sobre l’aprovació inicial de les Bases dels pressupostos participatius de Castellolí 2023** 
+
+El Ple de la corporació en sessió celebrada el dia 18 de maig de 2023 va 
+
+prendre el següent acord: 
+
+Atès que s’han redactat les Bases reguladores dels Pressupostos Participatius de Castellolí 2023 
+
+Atès que aquestes bases tenen per objecte regular el procés de Pressupostos Participatius de Castellolí 2023, com una eina amb la qual la ciutadania pot decidir a què es destina una part dels recursos públics. 
+
+El Ple per unanimitat acorda: 
+
+**Primer.-** Aprovar inicialment les Bases reguladores dels Pressupostos Participatius de Castellolí 2023 
+
+**Segon.-** Sotmetre les bases esmentades a informació pública i audiència als interessats, mitjançant anunci publicat en el Butlletí Oficial de la Província, en el tauler d’edictes de la Corporació (eTauler) i Diari Oficial de la Generalitat, per un termini mínim de 20 dies hàbils, a comptar des de l’endemà de la data de la darrera publicació, perquè els interessats puguin examinar l’expedient i formular les reclamacions i suggeriments que estimin pertinents. 
+
+De no presentar-se reclamacions o suggeriments en l’esmentat termini, es considerarà aprovat definitivament sense necessitat d’acord exprés pel Ple. 
+
+El que es posa en general coneixement a fi de que qualsevol interessat pugui presentar-hi al·legacions. 
+
+Joan Serra Muset 
+
+Alcalde – President 
+
+Castellolí, 19 de maig de 2023 
+
+Av. de la Unió, 60 – Tel. 938084000 – fax 938083111 – 08719 CASTELLOLÍ 
+
+NIF: P-0806200-B e-mail: castelloli@diba.cat
+
