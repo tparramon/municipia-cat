@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/preixens/govern-obert-i-transparencia/informacio-
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 545
+paraules: 576
 extraccio: "html"
 motor: "6"
 ---
@@ -92,3 +92,7 @@ C ) Mesures de la democràcia participativa
 -
 
 Es garantirà la participació de la ciutadania en la presa de decisionsrellevants.
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta dels alts càrrecs | 2019-04-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8531429) |  |

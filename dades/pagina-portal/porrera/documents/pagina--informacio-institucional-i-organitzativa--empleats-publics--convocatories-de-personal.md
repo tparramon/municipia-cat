@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43114"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/porrera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 918
+paraules: 1144
 extraccio: "html"
 motor: "6"
 ---
@@ -43,3 +43,18 @@ motor: "6"
 | Convocatòria socorristes temporada piscina 2018. Llistat definitiu | 2 | 13-06-2018 | 22-06-2018 | 1/2018 | [Llistat definitiu](https://seu-e.cat/documents/1475051/0/Llistat+definitiu/7c124d9f-a2a6-4bc5-9352-563245d6d3a8) |  |  |  |  |  |  |  |  |  |  |
 | Convocatòria socorristes temporada piscina 2018. Llistat provisional | 2 | 30-05-2018 | 06-06-2018 | 1/2018 | [04_Anunci_Ll_provisional.pdf](https://seu-e.cat/documents/1475051/0/04_Anunci_Ll_provisional.pdf/e868aeb0-7910-4444-9eae-a7d7666ff0a6) |  |  |  |  |  |  |  |  |  |  |
 | Convocatòria socorristes temporada piscina 2018 | 2 | 15-05-2018 | 22-05-2018 | 1/2018 | [Anunci_convocatòria_socorristes_2018](https://seu-e.cat/documents/1475051/3257095/Anunci_convocat%C3%B2ria_socorristes_2018/02a932bf-e672-409b-94ef-4f3a8b24c3bb) |  |  |  |  |  |  |  |  |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| 1 plaça de Tècnic superior en dret | 2025-04-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18735581) | 2025-04-10T00:00:00 | 2025-02-26T00:00:00 |
+| 1 plaça d'Auxiliar de serveis | 2023-10-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14921693) | 2023-10-11T00:00:00 | 2023-08-31T00:00:00 |
+| 1 plaça d'Administratiu | 2023-09-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13383930) | 2023-09-01T00:00:00 | 2023-01-24T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2023-09-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13383990) | 2023-09-01T00:00:00 | 2023-01-24T00:00:00 |
+| 1 plaça de Peó | 2023-03-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13384010) | 2023-03-14T00:00:00 | 2023-01-18T00:00:00 |
+| 1 plaça de Netejador | 2023-03-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13384030) | 2023-03-14T00:00:00 | 2023-01-18T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2021-03-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11223650) | 2021-03-17T00:00:00 | 2021-02-12T00:00:00 |
+| 1 plaça de Secretari d'Intervenció de l'Agrupació Marçà-Porrera | 2021-01-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10874672) | 2021-01-25T00:00:00 | 2020-12-11T00:00:00 |
+| Borsa de treball de places de Peó especialista | 2020-03-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9726107) | 2020-03-05T00:00:00 | 2020-02-18T00:00:00 |
+| 1 plaça de Tècnic de manteniment - peó, Programa de Garantia Juvenil | 2019-10-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9323476) | 2019-10-18T00:00:00 | 2019-10-25T00:00:00 |
+| 2 places de Socorrista per a la piscina municipal (temporada 2019) | 2019-04-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8717831) | 2019-04-05T00:00:00 | 2019-04-12T00:00:00 |
+| 2 places de Socorrista per a la piscina municipal (temporada 2018) | 2018-06-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7813177) | 2018-06-25T00:00:00 | 2018-05-21T00:00:00 |

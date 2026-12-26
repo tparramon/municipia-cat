@@ -4,14 +4,14 @@
   "nom": "Vilada",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.vilada.cat",
+  "web": "https://www.vilada.cat",
   "slug_portal": "vilada"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--participacio--processos-participatius-en-tramit--9ef998",
+   "classe": "document",
+   "seccio": "participacio/processos-participatius-en-tramit",
+   "ine": "08299",
+   "titol": "Qüestionari previ",
+   "url": "https://seu-e.cat/documents/3803254/6885481/Q%C3%BCestionari+previ/485f677b-6dca-47e3-b791-3f8c631de06e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3803254/6885481/Q%C3%BCestionari+previ/485f677b-6dca-47e3-b791-3f8c631de06e",
+   "dins_de": "pagina--participacio--processos-participatius-en-tramit",
+   "paraules": 614,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f4896350513451c8dd6a470ba59df8a2579eba37038a18e35484b1ab7a35bf64",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--9ef998.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--1f76f5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
@@ -2222,24 +2240,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--b210e3.md"
-  },
-  {
-   "id": "doc--participacio--processos-participatius-en-tramit--9ef998",
-   "classe": "document",
-   "seccio": "participacio/processos-participatius-en-tramit",
-   "ine": "08299",
-   "titol": "Qüestionari previ",
-   "url": "https://seu-e.cat/documents/3803254/6885481/Q%C3%BCestionari+previ/485f677b-6dca-47e3-b791-3f8c631de06e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3803254/6885481/Q%C3%BCestionari+previ/485f677b-6dca-47e3-b791-3f8c631de06e",
-   "dins_de": "pagina--participacio--processos-participatius-en-tramit",
-   "paraules": 614,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "f4896350513451c8dd6a470ba59df8a2579eba37038a18e35484b1ab7a35bf64",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--9ef998.md"
   }
  ],
  "pendents": 1

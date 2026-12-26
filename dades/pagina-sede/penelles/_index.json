@@ -4,7 +4,7 @@
   "nom": "Penelles",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.penelles.cat",
+  "web": "https://www.penelles.cat",
   "slug_portal": "penelles"
  },
  "font": {
@@ -37,7 +37,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 7,
@@ -94,25 +94,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7cb197.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--39230c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25164",
-   "titol": "Anunci",
-   "url": "https://penelles.eadministracio.cat/preview-document/8ac41689-db11-4942-8785-68dc10a69d58",
-   "data": null,
-   "dins_de": "https://penelles.eadministracio.cat/transparency/c0af457a-0365-4206-9cd7-539b6118c7bb/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 11946,
-   "pagines": 36,
-   "extraccio": "text-natiu",
-   "sha256": "bb370889ec3378aaa1c3dfd01e719b25875bacc5e76fee4660a5edbdcc47c87b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--39230c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--461161",
@@ -189,6 +170,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0e2a11.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--39230c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25164",
+   "titol": "Anunci",
+   "url": "https://penelles.eadministracio.cat/preview-document/8ac41689-db11-4942-8785-68dc10a69d58",
+   "data": null,
+   "dins_de": "https://penelles.eadministracio.cat/transparency/c0af457a-0365-4206-9cd7-539b6118c7bb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11946,
+   "pagines": 36,
+   "extraccio": "text-natiu",
+   "sha256": "bb370889ec3378aaa1c3dfd01e719b25875bacc5e76fee4660a5edbdcc47c87b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--39230c.md"
   }
  ],
  "pendents": 0

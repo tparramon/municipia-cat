@@ -4,7 +4,7 @@
   "nom": "Algerri",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://algerri.ddl.net",
+  "web": "https://algerri.ddl.net",
   "slug_portal": "algerri"
  },
  "font": {
@@ -29,7 +29,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 12,
@@ -50,23 +50,23 @@
  },
  "documents": [
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--db8108",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--185b74",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25015",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://algerri.eadministracio.cat/preview-document/99b9ee51-fb13-47dd-a330-ea38ea3198cb",
+   "titol": "ANNEX_TGEN0001_TGEN0001_17891613_Reglament comarcal de gestió integral de residus municals de la Noguera_v3.pdf",
+   "url": "https://algerri.eadministracio.cat/preview-document/341c388e-6aff-4f99-a56d-769d894d6782",
    "data": null,
-   "dins_de": "https://algerri.eadministracio.cat/transparency/",
+   "dins_de": "https://algerri.eadministracio.cat/transparency/2e8765c7-5442-4d99-8007-837ff6cc7768/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 304,
-   "pagines": 2,
+   "paraules": 15254,
+   "pagines": 37,
    "extraccio": "text-natiu",
-   "sha256": "a9b1e341d657b5ccd83bc28f5b150a141c553ffaa51347684e0601013353fba2",
+   "sha256": "003bc3c3b3e31f2ff92283d68eb59df979a758cbb36776161c73398a175ddcaa",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--db8108.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--185b74.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d30b1a",
@@ -88,42 +88,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d30b1a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--185b74",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--db8108",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "25015",
-   "titol": "ANNEX_TGEN0001_TGEN0001_17891613_Reglament comarcal de gestió integral de residus municals de la Noguera_v3.pdf",
-   "url": "https://algerri.eadministracio.cat/preview-document/341c388e-6aff-4f99-a56d-769d894d6782",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://algerri.eadministracio.cat/preview-document/99b9ee51-fb13-47dd-a330-ea38ea3198cb",
    "data": null,
-   "dins_de": "https://algerri.eadministracio.cat/transparency/2e8765c7-5442-4d99-8007-837ff6cc7768/",
+   "dins_de": "https://algerri.eadministracio.cat/transparency/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 15254,
-   "pagines": 37,
+   "paraules": 304,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "003bc3c3b3e31f2ff92283d68eb59df979a758cbb36776161c73398a175ddcaa",
+   "sha256": "a9b1e341d657b5ccd83bc28f5b150a141c553ffaa51347684e0601013353fba2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--185b74.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a18bd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25015",
-   "titol": "Edicte",
-   "url": "https://algerri.eadministracio.cat/preview-document/3541c34b-879d-4527-9499-dd9fc95e587c",
-   "data": null,
-   "dins_de": "https://algerri.eadministracio.cat/transparency/2e8765c7-5442-4d99-8007-837ff6cc7768/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 253,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5df108145dda04ebcb9a848272f76f8ae7e1d903c3c58d3f7cc13595f39fb39c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a18bd.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--db8108.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4d2729",
@@ -276,6 +257,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d5207e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a18bd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25015",
+   "titol": "Edicte",
+   "url": "https://algerri.eadministracio.cat/preview-document/3541c34b-879d-4527-9499-dd9fc95e587c",
+   "data": null,
+   "dins_de": "https://algerri.eadministracio.cat/transparency/2e8765c7-5442-4d99-8007-837ff6cc7768/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 253,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5df108145dda04ebcb9a848272f76f8ae7e1d903c3c58d3f7cc13595f39fb39c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a18bd.md"
   }
  ],
  "pendents": 0
