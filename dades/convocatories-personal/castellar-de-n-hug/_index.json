@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castellardenhug/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 51,
   "amb_text": 47,
-  "sense_document": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
+  "errors": 4,
   "pagines": 247,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-883c33",
@@ -835,8 +837,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://www.ajcastellardenhug.cat/recursos-compartits/arxius/Bases_proces_seleccio_peo_manteniment/at_download/file (https://www.ajcastellardenhug.cat/recursos-compartits/arxius/Bases_proces_seleccio_peo_manteniment/at_download/file: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -958,27 +960,8 @@
    "fitxa": "https://cido.diba.cat/oposicions/7599859"
   },
   {
-   "id": "CP-2017-bb74de",
-   "titol": "1 plaça de Peó de manteniment (PFO) — Convocatòria (BOPB 0)",
-   "data": "2017-04-03",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017005582.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017005582.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "fitxer": "documents/CP-2017-bb74de.md",
-   "pagines": 1,
-   "paraules": 249,
-   "sha256": "a0e85c954dd1bafe",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/6941315"
-  },
-  {
-   "id": "CP-2017-f8ec9e",
-   "titol": "1 plaça de Peó de manteniment (PFO)",
+   "id": "CP-2017-a83ab0",
+   "titol": "1 plaça de Peó de manteniment (PFO) — Bases específiques. Convocatòria (TA 0)",
    "data": "2017-04-03",
    "url": "https://www.ajcastellardenhug.cat/recursos-compartits/arxius/BASES_PROCeS_SELECCIo.pdf/at_download/file",
    "pdf": null,
@@ -994,6 +977,25 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null
+  },
+  {
+   "id": "CP-2017-aa39bb",
+   "titol": "1 plaça de Peó de manteniment (PFO)",
+   "data": "2017-04-03",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017005582.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017005582.pdf&1",
+   "fitxer": "documents/CP-2017-aa39bb.md",
+   "pagines": 1,
+   "paraules": 249,
+   "sha256": "a0e85c954dd1bafe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6941315"
   }
  ]
 }

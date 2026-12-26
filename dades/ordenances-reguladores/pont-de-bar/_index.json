@@ -4,7 +4,7 @@
   "nom": "Pont de Bar",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "https://www.pontbar.cat/",
+  "web": "https://www.pontbar.cat",
   "slug_portal": "elpontdebar"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/elpontdebar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 37,
   "amb_text": 34,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 73,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-c518b9",
@@ -692,10 +694,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1475021"
   },
   {
-   "id": "OR-2012-1c72d3",
+   "id": "OR-2012-59af7c",
    "titol": "Reglament regulador del servei municipal de subministrament d'aigua",
    "data": "2012-03-22",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/03/20120322/BOPL_20120322_028_028.pdf&55314d03f9ce3e7d0327989d464538e74d64d12e50befdcc70ea3db482687e52",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/03/20120322/BOPL_20120322_028_028.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -703,7 +705,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/03/20120322/BOPL_20120322_028_028.pdf&55314d03f9ce3e7d0327989d464538e74d64d12e50befdcc70ea3db482687e52 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/03/20120322/BOPL_20120322_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/03/20120322/BOPL_20120322_028_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -711,10 +713,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-2dc14d",
+   "id": "OR-2011-2aa5de",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2011-06-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/06/20110602/BOPL_20110602_022_022.pdf&fa49fafe17ad0f0c6263a871a9cccc2606d3123b91fe14758e1661a26cd48e7b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/06/20110602/BOPL_20110602_022_022.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -722,7 +724,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/06/20110602/BOPL_20110602_022_022.pdf&fa49fafe17ad0f0c6263a871a9cccc2606d3123b91fe14758e1661a26cd48e7b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/06/20110602/BOPL_20110602_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/06/20110602/BOPL_20110602_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

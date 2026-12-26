@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 52,
   "amb_text": 51,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3349,
-  "ocr": 11
+  "ocr": 11,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-dfe8ae",
@@ -920,10 +922,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/39756"
   },
   {
-   "id": "CF-2004-948a27",
+   "id": "CF-2004-4433dc",
    "titol": "Calendari i padrons fiscals per a l'any 2004",
    "data": "2004-08-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040805/BOPB_20040805_008_009.pdf&593298170df6882d7cb0c49996886dc3227bbcbbc9c4f8e844140fea628aee2f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040805/BOPB_20040805_008_009.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -931,7 +933,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040805/BOPB_20040805_008_009.pdf&593298170df6882d7cb0c49996886dc3227bbcbbc9c4f8e844140fea628aee2f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040805/BOPB_20040805_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040805/BOPB_20040805_008_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

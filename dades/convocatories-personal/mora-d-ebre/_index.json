@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 172,
-  "amb_text": 151,
-  "sense_document": 10,
+  "total": 175,
+  "amb_text": 153,
+  "sense_document": 11,
   "sense_text": 0,
   "pendent_ocr": 8,
   "errors": 3,
-  "pagines": 868,
+  "pagines": 872,
   "ocr": 0,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-f80c68",
@@ -3278,6 +3278,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/10902683"
   },
   {
+   "id": "CP-2018-272c63",
+   "titol": "1 plaça d'Agent d'ocupació i desenvolupament local (àmbit empresarial) (Projecte Treball als Barris 2018) — Bases específiques (TA 0)",
+   "data": "2018-09-06",
+   "url": "https://moraebre-jobs.nemon2ib.com/offers/moraebre/81/agent-d-ocupacio-i-desenvolupament-local-ambit-empresarial--ajuntament-de-mora-d-ebre",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2018-19516a",
    "titol": "1 plaça d'Agent d'ocupació i desenvolupament local (àmbit empresarial) (Projecte Treball als Barris 2018)",
    "data": "2018-09-06",
@@ -3295,6 +3314,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8083666"
+  },
+  {
+   "id": "CP-2017-6c1455",
+   "titol": "Bases que han de regir els processos selectius per a la creació d'una borsa de treball",
+   "data": "2017-01-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170112&anyp=2017&num=00028&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170112&anyp=2017&num=00028&v=i",
+   "fitxer": "documents/CP-2017-6c1455.md",
+   "pagines": 3,
+   "paraules": 1827,
+   "sha256": "fa784d97a8486f24",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6777813"
+  },
+  {
+   "id": "CP-2016-674532",
+   "titol": "Bases que han de regir els processos selectius per a la creació d'una borsa de treball — Bases generals — Aprovació inicial (BOPT 217)",
+   "data": "2016-11-15",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161115&anyp=2016&num=08828&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161115&anyp=2016&num=08828&v=i",
+   "fitxer": "documents/CP-2016-674532.md",
+   "pagines": 1,
+   "paraules": 160,
+   "sha256": "f59a79247b3c3efd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6777813"
   }
  ]
 }

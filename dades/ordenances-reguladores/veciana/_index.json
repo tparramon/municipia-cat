@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/veciana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 75,
   "amb_text": 72,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 221,
-  "ocr": 17
+  "ocr": 17,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-4ed4ec",
@@ -863,10 +865,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/441552"
   },
   {
-   "id": "OR-2011-4a8407",
+   "id": "OR-2011-e7b5b3",
    "titol": "Reglament municipal de prestacions econòmiques de caràcter social — Anunci de referència (DOGC 5792)",
    "data": "2011-01-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110110/11003075.pdf&b9e925e6188861c31f90a7b05ed64b12a40f78f8d66fdd239ee988402bb34d7c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110110/11003075.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -874,7 +876,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110110/11003075.pdf&b9e925e6188861c31f90a7b05ed64b12a40f78f8d66fdd239ee988402bb34d7c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110110/11003075.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110110/11003075.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -920,10 +922,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/361515"
   },
   {
-   "id": "OR-2010-474826",
+   "id": "OR-2010-0844bc",
    "titol": "Reglament municipal de prestacions econòmiques de caràcter social — Aprovació inicial (DOGC 5678)",
    "data": "2010-07-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100726/10201025.pdf&17cbc45455e83db1453fd8d0f5b91b13b0892c0b41bd75f54840870a33ee0dbe",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100726/10201025.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -931,7 +933,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100726/10201025.pdf&17cbc45455e83db1453fd8d0f5b91b13b0892c0b41bd75f54840870a33ee0dbe (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100726/10201025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100726/10201025.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

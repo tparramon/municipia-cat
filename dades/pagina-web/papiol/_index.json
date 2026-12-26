@@ -173,21 +173,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 400,
+  "total": 423,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 400,
-  "documents_text": 398,
+  "documents": 423,
+  "documents_text": 421,
   "sense_text": 0,
   "errors": 2,
-  "paraules": 1125047,
+  "paraules": 1231291,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2542
+  "pagines_pdf": 2766
  },
  "documents": [
   {
@@ -8184,7 +8184,792 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--13e8fa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e53200",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_01_Impost sobre béns immobles. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_001_2026_IMPOST_BENS_IMMOBLES_IBI_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_001_2026_IMPOST_BENS_IMMOBLES_IBI_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4211-ooff-01-impost-sobre-bens-immobles-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10259,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "5606ae033b51ac804930534a47c5be0884d86d600a324e720a087f5f91ffdb56",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e53200.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "OOFF_01_Impost sobre béns immobles. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--14bf40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08158",
+   "titol": "Ple 01 - 2010",
+   "url": "https://www.elpapiol.cat/media/repository/documents_descarga/actes_ple/2010/acta01ple20100204.pdf",
+   "data": "2010",
+   "pdf": "https://www.elpapiol.cat/media/repository/documents_descarga/actes_ple/2010/acta01ple20100204.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/actes-i-resolucions-del-ple/ple-municipal-2014-i-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9192,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "d10244094490e82fd874c37fdc275f45c60156ce70677d7867ea16c4bfba95af",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--14bf40.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c17f9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "Impost sobre activitats econòmiques.",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_002_2026_IMPOST_ACTIV_ECON_IAE_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_002_2026_IMPOST_ACTIV_ECON_IAE_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4212-ooff-02-impost-sobre-activitats-economiques-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4615,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "3cba007c36a1ea1b7b7bb1640fb9ee6d3acef6b6e4da37e38ae69c9b466d13ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c17f9.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "Impost sobre activitats econòmiques."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--abc729",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_03",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_003_2026_IMPOST_VEHICLES_TRACCIO_MEC_IVTM_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_003_2026_IMPOST_VEHICLES_TRACCIO_MEC_IVTM_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4213-ooff-03-impost-sobre-els-vehicles-de-traccio-mecanica-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4781,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "39dc976973351b6a0920dcc36cae0fe90400d6af2d4c1d6ed1bd2ff212e2f5aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--abc729.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "OOFF_03"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f54c67",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_04_Impost sobre l'increment de valor dels terrenys de naturalesa urbana Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_004_2026_IMPOST_INC_VALOR_TERRENYS_IVTNU_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_004_2026_IMPOST_INC_VALOR_TERRENYS_IVTNU_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4214-ooff-04-impost-sobre-lincrement-de-valor-dels-terrenys-de-naturalesa-urbana-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7721,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "a79b010813f436740afa0a6fd2bd1947c6e066dffc907b94c888f1c1754d53d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f54c67.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OOFF_04_Impost sobre l'increment de valor dels terrenys de naturalesa urbana Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f62fbc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "Impost sobre construccions, instal•lacions i obres.",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_005_2026_IMPOST_CONST_INSTAL_OBRES_ICIO_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_005_2026_IMPOST_CONST_INSTAL_OBRES_ICIO_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4215-ooff-05-impost-sobre-construccions-installacions-i-obres-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6807,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "8afddfa479f61c3ac0b5655f6fbffb7d33f518254b484b2f486116e030dc0616",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f62fbc.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Impost sobre construccions, instal•lacions i obres."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72fa6c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_06_Taxa per recollida tractament i eliminació d'escombraries i altres residus sòlids. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_006_2026_TAXA_ESCOMBRARIES_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_006_2026_TAXA_ESCOMBRARIES_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/ooff-06-taxa-per-la-recollida-i-transport-descombraries-i-altres-residus-solids-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7610,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "c2c4eddb7216a950dbde8182538a85f026bfd452ab5ead654f246741041bd19f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72fa6c.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "detall": "OOFF_06_Taxa per recollida tractament i eliminació d'escombraries i altres residus sòlids. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--832a9c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_08_Taxa per la tinença i prestació de serveis relacionats amb els animals de companyia Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_008_2026_TAXA_ANIMALS_COMPANYIA_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_008_2026_TAXA_ANIMALS_COMPANYIA_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4219-ooff-08-taxa-per-la-tinenca-i-prestacio-de-serveis-relacionats-amb-els-animals-de-companyia-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1531,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3ece99a7326ae81184e919340c916b620a86326cef0135d362b7f25704a25886",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--832a9c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "8"
+     ]
+    },
+    "detall": "OOFF_08_Taxa per la tinença i prestació de serveis relacionats amb els animals de companyia Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c4da9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_09_Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_009_2026_TAXA_LLICENCIES_URBANISME_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_009_2026_TAXA_LLICENCIES_URBANISME_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4220-ooff-09-taxa-per-llicencies-o-la-comprovacio-dactivitats-comunicades-en-materia-durbanisme-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2971,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d756d4668b3f2adb5a9941e529f9d96a395755aea5f711d5e07d959aad3a7fe3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c4da9.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "9"
+     ]
+    },
+    "detall": "OOFF_09_Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9be917",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "Taxa sobre concessió de plaques, tablilles, patents i altres distintius anàlogues.",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_010_2026_TAXA_PLAQUES_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_010_2026_TAXA_PLAQUES_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4221-ooff-10-taxa-sobre-concessio-de-plaques-tablilles-patents-i-altres-distintius-analogues-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 691,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "68e4d5cb5aaea8fc86f495af8bff07937a2aeb5f197d42ee6e167a99f9cf4bce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9be917.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "10"
+     ]
+    },
+    "detall": "Taxa sobre concessió de plaques, tablilles, patents i altres distintius anàlogues."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91794d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_011_2026_TAXA_VORERES_GUALS_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_011_2026_TAXA_VORERES_GUALS_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4222-ooff-11-taxa-per-les-entrades-de-vehicles-a-traves-de-les-voreres-i-les-reserves-de-via-publica-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2127,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2317d354633e336c205076d5d2be0e4a7fa3cd9a51d1605ef2be87341c0aaeca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91794d.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "11"
+     ]
+    },
+    "detall": "Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--116430",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_12_Taxa d'aprofitament especial o privatiu de sol Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_012_2026_TAXA_APROFITAMENT_SOL_TERRENYS_MUN_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_012_2026_TAXA_APROFITAMENT_SOL_TERRENYS_MUN_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4223-ooff-12-taxa-daprofitament-especial-o-privatiu-de-sol-en-terrenys-dus-public-municipal-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3648,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "f1a4012935060aae9594e518617b8a3764e44cbd7bb5a48d0ac9ec99e158524a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--116430.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "12"
+     ]
+    },
+    "detall": "OOFF_12_Taxa d'aprofitament especial o privatiu de sol Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--207e78",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_07_Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_007_2026_GENERAL_DE_GESTIO_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_007_2026_GENERAL_DE_GESTIO_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4218-ooff-07-ordenanca-general-de-gestio-inspeccio-i-recaptacio-dels-ingressos-de-dret-public-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 20764,
+   "pagines": 41,
+   "extraccio": "text-natiu",
+   "sha256": "0f56fb0622ef202ffc065f83b5e3aac923db1c16a1e0cadd767f2c53cf8fcd22",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--207e78.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OOFF_07_Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a735af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_13_Taxa per l'obertura de sondatges o rases en terrenys d'ús públic. Ajuntamen del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_013_2026_TAXA_SONDATGES_RASES_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_013_2026_TAXA_SONDATGES_RASES_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4224-ooff-13-taxa-per-lobertura-de-sondatges-o-rases-en-terrenys-dus-public-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1334,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0ed547942d572f8e8a84ffa203263ae555380cfe08f23549b2c1212bf041aaeb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a735af.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "13"
+     ]
+    },
+    "detall": "OOFF_13_Taxa per l'obertura de sondatges o rases en terrenys d'ús públic. Ajuntamen del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f2a69e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_14_Taxa per la prestació de serveis Ajutnament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_014_2026_TAXA_PRESTACIO_SERVEIS_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_014_2026_TAXA_PRESTACIO_SERVEIS_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4225-ooff-14-taxa-per-la-prestacio-de-serveis-municipals-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1968,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "690ba2e714958871d49b9c3b9e397846f304cbdab0dbbd01d9e512c911ce2c5b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f2a69e.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "14"
+     ]
+    },
+    "detall": "OOFF_14_Taxa per la prestació de serveis Ajutnament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--065c7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_15_Taxa per expedició de documents administratius. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_015_2026_TAXA_DOC_ADMINISTRATIUS_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_015_2026_TAXA_DOC_ADMINISTRATIUS_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4226-ooff-15-taxa-per-expedicio-de-documents-administratius-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3253,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ee03270ef1d6d3174b7ea2ec7b4a9b02b836ea93b67cfaa635e812a2b22590b3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--065c7e.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OOFF_15_Taxa per expedició de documents administratius. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfacf0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_16_Taxa per aprofitament especial del domini públic local a favor d'empreses explotadores. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_016_2026_TAXA_CIES_EXPLOTADORES_SERVEIS_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_016_2026_TAXA_CIES_EXPLOTADORES_SERVEIS_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4227-ooff-16-taxa-per-aprofitament-especial-del-domini-public-local-a-favor-dempreses-explotadores-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2544,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "86dac9c2d681ab2c4498526100d6c35132da83166ca704f940dd833267b78c4b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfacf0.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ]
+    },
+    "detall": "OOFF_16_Taxa per aprofitament especial del domini públic local a favor d'empreses explotadores. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e675e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_17_Taxa per ocupacions Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_017_2026_TAXA_OCUPACIO_SOL_VOLADA_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_017_2026_TAXA_OCUPACIO_SOL_VOLADA_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4228-ooff-17-taxa-per-ocupacions-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2450,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a1a700b1695e66b8e4105a7e220954784661ef75a450826e7213cfe90b7fad8c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e675e3.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "17"
+     ]
+    },
+    "detall": "OOFF_17_Taxa per ocupacions Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c83b11",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_20_Taxa per servei de transport col·lectiu urbà de viatgers. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_020_2026_TAXA_TRANSPORT_URBA_VIATGERS_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_020_2026_TAXA_TRANSPORT_URBA_VIATGERS_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4230-ooff-20-taxa-per-servei-de-transport-collectiu-urba-de-viatgers-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 913,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "685cee200cddacfb1a3f268ed45b4484445f14d221455442308e89510f7808d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c83b11.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "20"
+     ]
+    },
+    "detall": "OOFF_20_Taxa per servei de transport col·lectiu urbà de viatgers. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--273fac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_18_Contribucions especials. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_018_2026_CONTRIBUCIONS_ESPECIALS_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_018_2026_CONTRIBUCIONS_ESPECIALS_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4229-ooff-18-contribucions-especials-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4041,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "5706de1916e97fd18c008b4b14caca7d915b87cab37906939ce385c90cc32a43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--273fac.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "18"
+     ]
+    },
+    "detall": "OOFF_18_Contribucions especials. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--93508c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_21_Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_021_2026_TAXA_RETIRADA_VEHICLES_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_021_2026_TAXA_RETIRADA_VEHICLES_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4231-ooff-21-taxa-per-retirada-de-vehicles-abandonats-o-estacionats-defectuosament-o-abusivament-a-la-via-publica-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 771,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a7e8e9575c633142445d1218559b0e9e12f357f7381d48f4119f80ec9f3d16f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--93508c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OOFF_21_Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--561dc6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_23_ Ordenança general reguladora de preus públics. Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_023_2026_PREUS_PUBLICS_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_023_2026_PREUS_PUBLICS_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4233-ooff-23-ordenanca-general-reguladora-de-preus-publics-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1615,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fe9570f0c1febd9d9125bae767891b962c02e101327a558223fb3a088570d3b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--561dc6.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "OOFF_23_ Ordenança general reguladora de preus públics. Ajuntament del Papiol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--73b3de",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08158",
+   "titol": "OOFF_22_Taxa per la prestació dels serveis d'intervenció administrativa en activitats (llicència, comunicació prèvia o declaració responsable). Ajuntament del Papiol",
+   "url": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_022_2026_TAXA_ACTIVITATS_5R26_sig.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/ordenancesfiscals/2026/REVISIO_05/OF_NUM_022_2026_TAXA_ACTIVITATS_5R26_sig.pdf",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/ordenances-fiscals/ordenances-fiscals-2026/4232-ooff-22-taxa-per-la-prestacio-dels-serveis-dintervencio-administrativa-en-activitats-llicencia-comunicacio-previa-o-declaracio-responsable-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4638,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "ffb8a045677855e118dee782bc3f562b693cd1bcfd0e5c5d1b68b488b437e842",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--73b3de.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "22"
+     ]
+    },
+    "detall": "OOFF_22_Taxa per la prestació dels serveis d'intervenció administrativa en activitats (llicència, comunicació prèvia o declaració responsable). Ajuntament del Papiol"
+   }
   }
  ],
- "pendents": 382
+ "pendents": 359,
+ "en_curs": true
 }

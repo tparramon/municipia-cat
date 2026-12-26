@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/estaras/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 27,
   "amb_text": 21,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 6,
   "pagines": 55,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-ed0109",
@@ -426,10 +428,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/441409"
   },
   {
-   "id": "OR-2008-4c2aba",
+   "id": "OR-2008-3e0dd8",
    "titol": "Ordenança reguladora de les activitats extractives en sòl no urbanitzable",
    "data": "2008-07-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080702/08177134.pdf&6f1368f70c340d39dc776e6d8f9253f308fa7caa8da1607fb26270d9446643b2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080702/08177134.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -437,7 +439,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080702/08177134.pdf&6f1368f70c340d39dc776e6d8f9253f308fa7caa8da1607fb26270d9446643b2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080702/08177134.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080702/08177134.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -445,10 +447,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-05de99",
+   "id": "OR-2008-a9b059",
    "titol": "Ordenança reguladora de les activitats extractives en sòl no urbanitzable — Anunci de referència (DOGC 5163)",
    "data": "2008-07-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080701/08177067.pdf&4bdc3738e7b0cef110468dea1fbab972dcaeefeba80f91a6b522daa46900a3e3",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080701/08177067.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -456,7 +458,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080701/08177067.pdf&4bdc3738e7b0cef110468dea1fbab972dcaeefeba80f91a6b522daa46900a3e3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080701/08177067.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080701/08177067.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -464,10 +466,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-37f973",
+   "id": "OR-2008-6584a8",
    "titol": "Ordenança reguladora de les activitats extractives en sòl no urbanitzable — Aprovació definitiva (BOPL 70)",
    "data": "2008-05-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080517/BOPL_20080517_021_022.pdf&94150c055ce6c646d17e0f1d5e8b154c7b5c13065254230fb4c5c6586409fab8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080517/BOPL_20080517_021_022.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -475,7 +477,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080517/BOPL_20080517_021_022.pdf&94150c055ce6c646d17e0f1d5e8b154c7b5c13065254230fb4c5c6586409fab8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080517/BOPL_20080517_021_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/05/20080517/BOPL_20080517_021_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -483,10 +485,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-8713a9",
+   "id": "OR-2008-3270a3",
    "titol": "Ordenança reguladora de les activitats extractives en sòl no urbanitzable — Aprovació inicial (BOPL 46)",
    "data": "2008-03-29",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080329/BOPL_20080329_025_026.pdf&826087ca0fb9e237beb7320ffc09c8bd5e2809c8e2456074e392143c598d5b4b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080329/BOPL_20080329_025_026.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -494,7 +496,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080329/BOPL_20080329_025_026.pdf&826087ca0fb9e237beb7320ffc09c8bd5e2809c8e2456074e392143c598d5b4b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080329/BOPL_20080329_025_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080329/BOPL_20080329_025_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -502,10 +504,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-aa45d7",
+   "id": "OR-2008-236e81",
    "titol": "Ordenança reguladora de les activitats extractives en sòl no urbanitzable — Aprovació inicial (DOGC 5098)",
    "data": "2008-03-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080327/08078093.pdf&7cea60ad08fe708844c1373784218c9f017554e93e83a2861c3660ba05a50bdc",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080327/08078093.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -513,7 +515,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080327/08078093.pdf&7cea60ad08fe708844c1373784218c9f017554e93e83a2861c3660ba05a50bdc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080327/08078093.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080327/08078093.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -521,10 +523,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2007-cbe6da",
+   "id": "OR-2007-8745e4",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2007-01-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_024_024.pdf&90466a15893c43f342da3397cc7b56c1022e5b16da77a8ed41d3c13ebf09d66a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_024_024.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -532,7 +534,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_024_024.pdf&90466a15893c43f342da3397cc7b56c1022e5b16da77a8ed41d3c13ebf09d66a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_024_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070102/BOPL_20070102_024_024.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
