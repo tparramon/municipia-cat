@@ -14,21 +14,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 1413,
+  "total": 1420,
   "pagines": 135,
   "pagines_text": 59,
-  "documents": 1278,
-  "documents_text": 815,
+  "documents": 1285,
+  "documents_text": 819,
   "sense_text": 76,
-  "errors": 462,
-  "paraules": 5047210,
+  "errors": 465,
+  "paraules": 5058370,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 57,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-11-24",
   "seccions_propies_amb_data": 31,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 8862
+  "pagines_pdf": 8881
  },
  "documents": [
   {
@@ -27138,8 +27138,157 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504862.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/105/201810504862.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--539c74",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "Borsa de treball de places de Peó — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=160478&idens=1704990004",
+   "data": "2018-06-18",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/7732737",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=160478&idens=1704990004"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8a8757",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "1 plaça de Tècnic auxiliar de biblioteca — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPG 239)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/239/2017239010602.pdf",
+   "data": "2017-12-18",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/239/2017239010602.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/7323815",
+   "paraules": 1225,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "103629bf0d2f1210be59bd204f6fa2495f039485254d6c6882aac35ebb7d3a18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8a8757.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a15cfb",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "1 plaça de Tècnic auxiliar de biblioteca — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=138090&idens=1704990004",
+   "data": "2018-01-11",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/7323815",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=138090&idens=1704990004"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c63620",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "1 plaça de Tècnic auxiliar de biblioteca — Bases específiques. Convocatòria. Temari (BOPG 200)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/200/201720008706.pdf",
+   "data": "2017-10-19",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/200/201720008706.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/7323815",
+   "paraules": 4403,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "040f5af883354adbebef6cdcf438c160cf295093124a30a33997781b12255f1a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c63620.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5bd986",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "Borsa de treball de places d'Educador de les escoles bressol municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPG 210)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/210/201721009264.pdf",
+   "data": "2017-11-03",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/210/201721009264.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/7279534",
+   "paraules": 1006,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5dfd5976acd034b800bc2584ef833b02e2895f793a17d0a6f62edde5f23e5636",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5bd986.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--44dcc4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "Borsa de treball de places d'Educador de les escoles bressol municipals — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=132598&idens=1704990004",
+   "data": "2017-11-22",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/7279534",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=132598&idens=1704990004"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6d1d9b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17049",
+   "titol": "Borsa de treball de places d'Educador de les escoles bressol municipals — Bases específiques. Convocatòria. Temari (BOPG 184)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/184/201718408010.pdf",
+   "data": "2017-09-26",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2017/184/201718408010.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/7279534",
+   "paraules": 4526,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "c225b718c059085a69ae5fdcfdf46e58d2aaf879954a3f8acfbbe817373e260a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6d1d9b.md"
   }
  ],
- "pendents": 1357,
+ "pendents": 79,
  "en_curs": true
 }

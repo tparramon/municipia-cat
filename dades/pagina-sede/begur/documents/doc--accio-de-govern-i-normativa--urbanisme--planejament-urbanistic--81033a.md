@@ -1,0 +1,985 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--81033a"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "17013"
+titol: "A 6.2 patrimoniSNU"
+url: "https://begur.eadministracio.cat/preview-document/5d391e1d-0c56-4a6a-aab5-8ec4215a329e"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvy88t5ErxBjgpRQFFRQekIf6bn2tZSFH-_XMLDfmCvLlRFk75MGvqFSMIlQet-tVmxBcahb6P1Bdm4H3A-xDMy9DV8ciKxSkuz5IH_3H5RKkEtXX_Lers8E3aXV_uMk5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 1
+paraules: 1600
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+25
+25
+50
+75
+50
+50
+DM
+25
+50
+50
+25
+25
+75
+75
+75
+75
+75
+75
+75
+75
+75
+75
+125
+125
+125
+125
+125
+125
+125
+125
+175
+50
+50
+50
+50
+50
+50
+100
+100
+100
+100
+100
+100
+100
+100
+100
+150
+150
+25
+25
+25
+25
+75
+75
+75
+75
+75
+75
+125
+125
+125
+125
+125
+125
+125
+50
+50
+50
+50
+100
+100
+100
+100
+100
+100
+100
+100
+150
+25
+25
+75
+75
+75
+75
+75
+75
+125
+125
+125
+125
+50
+50
+50
+50
+50
+50
+100
+100
+100
+150
+150
+75
+TP
+25
+50
+25
+25
+25
+25
+25
+75
+75
+75
+75
+75
+75
+75
+75
+75
+75
+75
+75
+75
+75
+125
+125
+125
+125
+125
+125
+125
+125
+125
+125
+125
+125
+125
+175
+175
+175
+175
+175
+175
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+200
+100
+125
+100
+25
+75
+75
+75
+75
+125
+125
+125
+125
+125
+125
+125
+125
+125
+125
+175
+175
+175
+175
+175
+175
+175
+175
+175
+175
+175
+175
+225
+225
+225
+225
+225
+275
+50
+50
+100
+100
+100
+100
+100
+100
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+150
+200
+200
+200
+200
+200
+200
+200
+250
+250
+250
+250
+150
+175
+225
+150
+175
+25
+25
+25
+25
+25
+25
+25
+75
+75
+75
+75
+75
+75
+75
+75
+75
+125
+125
+125
+125
+125
+175
+175
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+100
+100
+100
+100
+100
+100
+100
+100
+150
+150
+125
+25
+25
+25
+25
+25
+75
+50
+100
+PS
+PS
+M-83
+M-82
+M-81
+M-80
+M-84
+M-85
+M-86
+M-87
+M-88
+M-89
+M-90
+M-91
+M-93
+M-94
+M-95
+M-96
+M-97
+M-98
+M-99
+M-100
+M-101
+M-102
+M-103
+M-104
+M-105
+M-106
+M-107
+M-108
+M-109
+M-110
+M-111
+M-112
+M-113
+M-114
+M-117
+M-118
+M-119
+M-120
+M-115
+M-116
+M-92
+M-121
+M-122
+M-123
+M-124
+M-125
+M-126
+M-127
+M-128
+M-129
+M-133
+M-134
+M-136
+M-141
+M-143
+M-50
+M-46
+M-43
+M-42
+M-30
+M-29
+M-26
+M-25
+M-14
+M-13
+M-15
+M-16
+M-17
+M-18
+M-19
+M-20
+M-21
+M-22
+M-23
+M-24
+M-27
+M-28
+M-31
+M-44
+M-45
+M-47
+M-48
+M-49
+M-51
+M-52
+M-148
+M-144
+M-145
+M-146
+M-147
+M-142
+M-137
+M-138
+M-139
+M-140
+M-135
+M-130
+M-131
+M-132
+M-12
+M-11
+M-10
+M-9
+M-8
+M-7
+M-6
+M-5
+M-4
+M-3
+M-2
+M-41
+M-40
+M-39
+M-38
+M-37
+M-36
+M-35
+M-34
+M-33
+M-32
+M-31
+M-30
+M-29
+M-28
+M-27
+M-24
+M-24
+M-1
+M-2
+M-3
+M-4
+M-5
+M-9
+M-8
+M-7
+M-5
+M-6
+M-4
+M-3
+M-2
+M-1
+M-1
+M-2
+M-3
+M-4
+M-5
+M-6
+M-23
+M-22
+M-20
+M-19
+M-18
+M-17
+M-16
+M-15
+M-1
+M-6
+M-5
+M-4
+M-3
+M-2
+M-1
+M-4
+M-3
+M-12
+M-11
+M-10
+M-9
+M-8
+M-7
+M-6
+M-5
+M-4
+M-3
+M-2
+M-1
+M-21
+M-26
+M-1=20
+M-19
+M-18
+M-17
+M-16
+M-15
+M-14
+M-13
+M-12
+M-11
+M-10
+M-9
+M-8
+M-7
+M-6
+M-5
+M-4
+M-3
+M-2
+M-1
+M-1
+M-2
+M-3
+M-4
+M-9
+M-8
+M-7
+M-6
+M-5
+M-25
+M-24
+M-23
+M-22
+M-21
+M-20
+M-37
+M-36
+M-35
+M-34
+M-33
+M-32
+M-31
+M-30
+M-29
+M-28
+M-27
+M-26
+M-38
+M-39
+M-54
+M-53
+M-52
+M-51
+M-50
+M-49
+M-48
+M-47
+M-46
+M-45
+M-44
+M-43
+M-42
+M-41
+M-40
+M-65
+M-12
+M-11
+M-10
+M-9
+M-8
+M-7
+M-6
+M-5
+M-4
+M-1
+M-64
+M-63
+M-62
+M-61
+M-1
+M-D
+M-C
+M-B
+M-A
+M-60
+M-59
+M-58
+M-57
+M-56
+M-55
+M-2
+M-3
+M-74
+M-73
+M-72
+M-71
+M-70
+M-69
+M-68
+M-67
+M-H
+M-G
+M-F
+M-E
+M-88
+M-87
+M-12
+M-11
+M-10
+M-9
+M-8
+M-7
+M-6
+M-5
+M-4
+M-3
+M-3
+M-1
+M-86
+M-85
+M-83
+M-82
+M-81
+M-80
+M-78
+M-77
+M-76
+M-84
+M-79
+M-101
+M-98
+M-97
+M-96
+M-95
+M-94
+M-92
+M-91
+M-90
+M-102
+M-99
+M-100
+M-89
+M-93
+M-154
+M-151
+M-150
+M-149
+M-148
+M-147
+M-146
+M-3
+M-4
+M-5
+M-6
+M-7
+M-8
+M-9
+M-10
+M-11
+M-12
+M-13
+M-14
+M-15
+M-16
+M-17
+M-18
+M-19
+M-20
+M-21
+M-22
+M-23
+M-25
+M-26
+M-27
+M-29
+M-31
+M-32
+M-33
+M-34
+M-1
+M-2
+M-3
+M-4
+M-5
+M-6
+M-28
+M-30
+M-35
+M-23'
+M-24
+M-104
+M-105
+M-106
+M-107
+M-108
+M-109
+M-110
+M-111
+M-114
+M-115
+M-116
+M-117
+M-118
+M-119
+M-120
+M-121
+M-122
+M-123
+M-124
+M-125
+M-126
+M-127
+M-128
+M-129
+M-130
+M-131
+M-132
+M-133
+M-134
+M-135
+M-1
+M-2
+M-3
+M-4
+M-5
+M-7
+M-8
+M-9
+M-23
+M-22
+M-21
+M-20
+M-19
+M-18
+M-17
+M-16
+M-15
+M-14
+M-13
+M-12
+M-11
+M-10
+M-9
+M-8
+M-7
+M-6
+M-5
+M-4
+M-3
+M-2
+M-137
+M-138
+M-139
+M-140
+M-1
+M-2
+M-141
+M-141
+M-143
+M-144
+M-145
+M-146
+M-147
+M-148
+M-149
+M-150
+M-151
+M-152
+M-153
+M-154
+M-155
+M-156
+M-157
+M-159
+M-1
+M-2
+M-4
+M-5
+M-6
+M-160
+M-161
+M-162
+M-163
+M-7
+M-6
+Ajuntament de Begur
+N
+REDACCIÓ:
+PLA D'ORDENACIÓ URBANÍSTICA MUNICIPAL
+ciutat i territori S.L. 
+®
+NU-CPEIN / PMT 
+NU-CPEIN / PF-I
+NU-CPEIN / PF-II 
+NU-CPEIN / PH 
+NU-CPEIN / PA 
+AVANÇ DE PLA
+DIN A3    1:25.000
+DIN A1    1:12.500  
+Escala 
+0
+100
+200
+500m
+Febrer 2023
+A 6.2
+SÒL NO URBANITZABLE
+ELEMENTS CATALOGATS EN 
+a
+b
+El Castell
+2 El Castell
+2
+Mas d'es Quinze
+22
+22
+Cabanya del Mas d'es Sot
+19
+19
+Mas d'es Sot
+21
+21
+Carrer Boadella
+1 Carrer Boadella
+1
+Carretera del Semàfor
+23
+23
+Semàfor
+e
+Ses Falugues
+4 Ses Falugues
+4
+18 Mas d'en Llor
+18
+Mas d'en Bou
+17
+17
+17
+17
+Mas Batllia
+16
+16
+16
+16
+Mas Magre
+23b
+Cal Barraquer
+10
+10
+Can Vidalet
+1
+Esclanyà
+3 Esclanyà
+3
+Can Domingo
+11
+11
+11
+11
+Ca l'Hortala
+14
+14
+14
+14
+Can Just
+13
+13
+13
+13
+Mas Regincos
+12
+12
+12
+12
+Ca la Mesado
+20
+20
+20
+20
+b Mas de Can Codina
+a Mas del Rellotge
+Mas Sais
+5
+Can Fanals
+7
+Ca l'Anglada
+6
+Ca l'Estanis 8
+c
+Masia de Can Pipes
+Can Mayola
+9
+Masia de Can Frigolet
+d
+Mas Nou
+2
+Can Jordi
+15
+15
+15
+15
+Can Lino
+Ca l'Aiguadé
+3
+4A
+4B
+4C
+Can Xifró
+Can Benet
+ELEMENTS CATALOGATS
+Semàfor
+e
+Masia de Can Frigolet
+d
+Masia de Can Pipes
+c
+Mas de Can Codina
+b
+Mas del Rellotge
+a
+JACIMENTS
+Esclanyà
+3
+El Castell
+2
+Carrer Boadella
+1
+MASIES
+Mas Magre
+23b
+Carretera del Semàfor
+23
+Mas d'en Quinze
+22
+Mas d'es Sot
+21
+Mas d'en Llor 
+20
+Cabanya del Mas d'es Sot
+19
+Mas d'en Llor
+18
+Mas d'en Bou
+17
+Mas Batllia
+16
+Can Jordi
+15
+Ca l'Hortalà
+14
+Can Just
+13
+Mas Regincós
+12
+Can Domingo
+11
+Cal Barraquer
+10
+Can Mayola
+9
+Ca l'Estanis
+8
+Can Fanals
+7
+Ca l'Anglada
+6
+Mas Sais
+5
+Can Benet
+4C
+Can Xifré
+4B
+Can Lino
+4A
+Ca l'Aiguadé
+3
+Mas Nou
+2
+Can Vidalet
+1
+
