@@ -1960,21 +1960,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 197,
+  "total": 199,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 197,
-  "documents_text": 193,
+  "documents": 199,
+  "documents_text": 195,
   "sense_text": 2,
   "errors": 1,
-  "paraules": 3628317,
+  "paraules": 4257400,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 11232
+  "pagines_pdf": 12218
  },
  "documents": [
   {
@@ -5779,9 +5779,47 @@
    "avisos": "Document gran (3055 pàgines, plànols o imatges): 272 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--18842a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--6f3f6d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08208",
+   "titol": "240531_PE_IV_Pressupost_signat",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/da4749a0-8a61-48f1-88fd-5da351cf0349",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/c0aabd79-6321-4b8a-8540-f0c2133b489e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 619696,
+   "pagines": 961,
+   "extraccio": "text-natiu",
+   "sha256": "4df2c0b430cf980aaa386e9459aa7853315468f3a9caec266f9eac10a04fa05d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6f3f6d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--821c44",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "CB182-2024 Aprovacio inicial Projecte execució Fòrum fase 1 - Exp 4755-2024",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/e65c30fa-7f6a-4691-9208-fb8ae089e3bb",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/c0aabd79-6321-4b8a-8540-f0c2133b489e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9387,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "75200fd17f2f11f363c1edc5343d3f418e02bf843104890c8879cc5c4d05498b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--821c44.md"
   }
  ],
- "pendents": 3060,
+ "pendents": 3058,
  "avisos": [
   "sant-esteve-sesrovires: 3024 dels 3084 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]

@@ -1,0 +1,276 @@
+{
+ "municipi": {
+  "ine": "43007",
+  "nom": "Aleixar",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://aleixar.altanet.org",
+  "slug_portal": "aleixar"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://aleixar.altanet.org/ajuntament/ajuntament/ordenances-fiscals"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://aleixar.altanet.org/les-entitats/subvencions/models-de-sollicitud"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 8,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 8,
+  "documents_text": 6,
+  "sense_text": 0,
+  "errors": 1,
+  "paraules": 16927,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 31
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--564112",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43007",
+   "titol": "Ordenança fiscal núm. 19",
+   "url": "https://aleixar.altanet.org/sites/aleixar/files/ajuntament/19.ord_veu_publica.pdf",
+   "data": null,
+   "pdf": "https://aleixar.altanet.org/sites/aleixar/files/ajuntament/19.ord_veu_publica.pdf",
+   "dins_de": "https://aleixar.altanet.org/ajuntament/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 480,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f846a7922dc638cd427f0b9f13c96c57e4a22213487645458d20bd7568c3435f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--564112.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 19"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8751fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43007",
+   "titol": "Ordenança fiscal núm. 18",
+   "url": "https://aleixar.altanet.org/sites/aleixar/files/ajuntament/18.ord_runes_tanques_puntals.aleixar.pdf",
+   "data": null,
+   "pdf": "https://aleixar.altanet.org/sites/aleixar/files/ajuntament/18.ord_runes_tanques_puntals.aleixar.pdf",
+   "dins_de": "https://aleixar.altanet.org/ajuntament/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1444,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d7ee9fca4074088ea91e48b63e96dd0eaeed9fc4dee2a799d1d116194838cbcf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8751fb.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "18"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 18"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--36ea15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43007",
+   "titol": "Ordenança fiscal núm. 21",
+   "url": "https://aleixar.altanet.org/sites/aleixar/files/ajuntament/21._ord__taxa_de_llicencies_de_taxi.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://aleixar.altanet.org/ajuntament/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://aleixar.altanet.org/sites/aleixar/files/ajuntament/21._ord__taxa_de_llicencies_de_taxi.pdf (https://aleixar.altanet.org/sites/aleixar/files/ajuntament/21._ord__taxa_de_llicencies_de_taxi.pdf: HTTP Error 404: Not Found)",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "detall": "Ordenança fiscal núm. 21"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d42795",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43007",
+   "titol": "Ordenança fiscal núm. 20",
+   "url": "https://aleixar.altanet.org/sites/aleixar/files/ajuntament/20.ord_ocupacio_via_publica.pdf",
+   "data": null,
+   "pdf": "https://aleixar.altanet.org/sites/aleixar/files/ajuntament/20.ord_ocupacio_via_publica.pdf",
+   "dins_de": "https://aleixar.altanet.org/ajuntament/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1504,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0e87699d8fd2c7f87dd977dfb40c833ac0dc9028fbe3f4d0c88381eea5e4e68a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d42795.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "20"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 20"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72a318",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43007",
+   "titol": "Ordenanca no22 preus publics 0",
+   "url": "https://aleixar.altanet.org/sites/aleixar/files/recursos/ordenanca_no22_preus_publics_0.pdf",
+   "data": null,
+   "pdf": "https://aleixar.altanet.org/sites/aleixar/files/recursos/ordenanca_no22_preus_publics_0.pdf",
+   "dins_de": "https://aleixar.altanet.org/ajuntament/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6597,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "73acfcf34f5490ad754d911a6cc046e20d016e071ffe1aefe5e6a83af44302b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72a318.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Ordenanca no22 preus publics 0"
+   }
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ed4b94",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43007",
+   "titol": "Annex I",
+   "url": "https://aleixar.altanet.org/sites/aleixar/files/annex_i._sollicitud.doc",
+   "data": null,
+   "pdf": "https://aleixar.altanet.org/sites/aleixar/files/annex_i._sollicitud.doc",
+   "dins_de": "https://aleixar.altanet.org/les-entitats/subvencions/models-de-sollicitud",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 217,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "16e1ef843eeb0beb4ab1cf82afc9d7278384316856d84e16091153989adbc02b",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ed4b94.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6aff1f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "43007",
+   "titol": "Annex II",
+   "url": "https://aleixar.altanet.org/sites/aleixar/files/annex_20.doc",
+   "data": null,
+   "pdf": "https://aleixar.altanet.org/sites/aleixar/files/annex_20.doc",
+   "dins_de": "https://aleixar.altanet.org/les-entitats/subvencions/models-de-sollicitud",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 88,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "0e51f6c065a534b355f5c7cf0b02c507b6d941f56d4ef0c1abba6566bc404ac7",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6aff1f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ab8c1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43007",
+   "titol": "Ordenança fiscal núm. 22",
+   "url": "https://aleixar.altanet.org/sites/aleixar/files/recursos/ordenanca_no22_preus_publics.pdf",
+   "data": null,
+   "pdf": "https://aleixar.altanet.org/sites/aleixar/files/recursos/ordenanca_no22_preus_publics.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72a318",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6597,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "73acfcf34f5490ad754d911a6cc046e20d016e071ffe1aefe5e6a83af44302b0",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72a318).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "detall": "Ordenança fiscal núm. 22"
+   }
+  }
+ ],
+ "pendents": 0
+}

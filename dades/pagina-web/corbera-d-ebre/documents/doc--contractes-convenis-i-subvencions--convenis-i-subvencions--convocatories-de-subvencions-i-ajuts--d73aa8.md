@@ -1,0 +1,134 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d73aa8"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43048"
+titol: "05_02_2025_DIPOSIT_CAPÇALERA"
+url: "https://www.corberaebre.cat/wp-content/uploads/2025/06/05_02_2025_DIPOSIT_CAPCALERA.pdf"
+data: "2025-06-05"
+pdf: "https://www.corberaebre.cat/wp-content/uploads/2025/06/05_02_2025_DIPOSIT_CAPCALERA.pdf"
+pagines: 4
+paraules: 1330
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Página 1 de 2 
+
+
+# **<u>INFORME DE ENSAYO</u>** <u><mark>Nº de Registro</mark></u> **<u><mark>2025/006018</mark></u>** 
+
+## **<mark>Datos del destinatario A60401585</mark>** 
+
+COMPANYIA GRAL.D'AIGÜES DE CATALUNYA, S.A. CARRE ARIBAU 08036 BARCELONA (España) DNI/PASAPORTE A60401585 
+
+## **<mark>Datos de la muestra</mark>** **<u>INFORMACIÓN DADA POR CLIENTE</u>** 
+
+**Tipo de muestra:** Agua consumo humano **Fecha toma de muestra:** 05.02.2025 **Tipo de toma de muestra:** --- # **Realizada por:** Cliente **Ref./punto de toma de muestra:** CORBERA D´EBRE. Dipòsit Capçalera Corbera. **Volumen de muestra:** 1.000  ML **Fecha recepción de muestra:** 06.02.2025 **Fecha inicio análisis:** 06.02.2025 **Fecha final análisis:** 16.02.2025 
+
+|**Parámetros**|**Resultados**|**Unidades**|I**ncert.**|**V.P.**|**Método Ensayo**|
+|---|---|---|---|---|---|
+|**#** Cloro residual combinado (Dato Cliente)|0,10|mg/l Cl2||2,00|Aportado por el cliente|
+|**#** Cloro residual libre (Dato del Cliente)|0,92|mg/l Cl2||0,50 a 1,00|Aportado por el cliente|
+|**#** Cloro residual total (Dato del Cliente)|1,02|mg/l Cl2|||Aportado por el cliente|
+|**#** Temperatura (Dato del Cliente)|11,0|°C|||Aportado por el cliente|
+|Clostridium perfringens|0|ufc/100 mL||0|ISO 14189:2013|
+|pH|8,2|u. pH|± 0,20|6,5 a 9,5|PEE-GA/329|
+|Turbidez|<0,3|UNT|23 %|1,0|PEE-GA/346|
+|Legionella spp|No detectada|ufc/L|||UNE-EN ISO 11731:2017|
+
+
+### **Observaciones:** 
+
+_El límite de detección teórico del ensayo de Legionella spp., expresado en ufc/L es de 4_ 
+
+_El laboratorio no es responsable de la información proporcionada por el Cliente y no está amparada por la acreditación de ENAC. Los resultados aplican a la muestra tal y como se recibió._ 
+
+_El método de ensayo utilizado para el parámetro de Legionella spp (ISO 11731:2017) es Matriz A, Procedimientos 5y7 ,Medio/s AyC-GVPC y se ha utilizado un volumen total de 270 mL._ 
+
+_Valors Paramètrics (VP) de l'Aigua en Sortida ETAP/Dep. de Capçalera segons R.D.3/2023_ 
+
+_El valor mínim del V.P. del clor aquesta establert segons el Pla de Vigilància i Control Sanitaris de les Aigües de Consum Humà de Catalunya. Según la norma ISO 8199, los recuentos microbiológicos comprendidos entre 1 y 2 ufc/vol (volumen investigado) suponen una detección de la presencia del organismo, y los comprendidos entre 3 y 9 ufc/vol (volumen investigado) son un número estimativo_ 
+
+**<mark>Este informe afecta exclusivamente a la muestra sometida a ensayo.</mark>** 
+
+**<mark>Dicho informe no deberá reproducirse parcialmente sin la aprobación por escrito de Gamaser S.L.</mark>** 
+
+**<mark>Las incertidumbres corresponden a su máximo valor en el intervalo de medida. Las no indicadas en el Informe de Ensayo están a disposición del cliente.</mark>** 
+
+**Ensayos realizados en Paterna y validados por: Bibiana Perez Cabo (Responsable Producción Físico-Química) - - Raquel Sancho Sánchez (Responsable Producción Microbiología) Firmado en Paterna a 19/02/2025** 
+
+
+**#** Los ensayos marcados no están amparados por la acreditación de ENAC
+
+<!-- pàgina 2 -->
+
+<!-- Start of picture text -->
+Página 2 de 2 INFORME DE ENSAYO<br>Nº de Registroº de Registro de Registro 2025/006018<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Página 2 de 2 INFORME DE ENSAYO<br>Nº de Registroº de Registro de Registro 2025/006018<br>Datos del destinatario A60401585<br>COMPANYIA GRAL.D'AIGÜES<br>   DE CATALUNYA, S.A.<br>CARRE ARIBAU<br>08036 BARCELONA (España)<br>DNI/PASAPORTE A60401585<br>Datos de la muestra<br>INFORMACIÓN DADA POR CLIENTE<br>Tipo de muestra: Agua consumo humano Fecha toma de muestra: 05.02.2025<br>Tipo de toma de muestra: --- #<br>Realizada por: Cliente<br>Ref./punto de toma de muestra: CORBERA D´EBRE. Dipòsit Capçalera Corbera.<br>Volumen de muestra: 1.000  ML<br>Fecha recepción de muestra: 06.02.2025 Fecha inicio análisis: 06.02.2025 Fecha final análisis: 16.02.2025<br><!-- End of picture text -->
+
+
+**#** Los ensayos marcados no están amparados por la acreditación de ENAC
+
+<!-- pàgina 3 -->
+
+Pàgina 1 de 2 
+
+# **<u>INFORME D'ASSAIG</u>** 
+
+# <u><mark>Nº de Registre</mark></u> 
+
+# **<u><mark>2025/006018</mark></u>** 
+
+
+**<mark>Dades del solicitant A60401585</mark>** COMPANYIA GRAL.D'AIGÜES DE CATALUNYA, S.A. CARRE ARIBAU 08036 BARCELONA (España) DNI/CIF A60401585 **<mark>Dades de la mostra</mark>** **<u>INFORMACIÓ APORTADA PEL CLIENT</u> Tipus de mostra:** Aigua Consum Humà **Data presa de mostra:** 05.02.2025 **Tipus de presa de mostra:** --- # **Realitzada per:** CLIENT **Ref./punt de presa de mostra:** CORBERA D´EBRE. Dipòsit Capçalera Corbera. **Volum de mostra:** 1.000  ML **Data recepció de la mostra** 06.02.2025 **Data inici anàlisi:** 06.02.2025 **Data final anàlisi:** 16.02.2025 
+
+|**Paràmetres**|**Resultats**|**Unitats**|**Incert.**|**V.P.**|**Mètode**|
+|---|---|---|---|---|---|
+|**#** Clor residual combinat (Dada Client)|0,10|mg/l Cl2||2,00|Aportado por el cliente|
+|**#** Clor residual lliure (Data del Client)|0,92|mg/l Cl2||0,50 a 1,00|Aportado por el cliente|
+|**#** Clor residual total (Dada del Client)|1,02|mg/l Cl2|||Aportado por el cliente|
+|**#** Temperatura (Dada del Client)|11,0|°C|||Aportado por el cliente|
+|Clostridium perfringens|0|ufc/100 mL||0|ISO 14189:2013|
+|pH|8,2|u. pH|± 0,20|6,5 a 9,5|PEE-GA/329|
+|Terbolesa|<0,3|UNT|23 %|1,0|PEE-GA/346|
+|Legionella spp|No detectada|ufc/L|||UNE-EN ISO 11731:2017|
+
+
+### **Observacions:** 
+
+_El límite de detección teórico del ensayo de Legionella spp., expresado en ufc/L es de 4_ 
+
+_El laboratorio no es responsable de la información proporcionada por el Cliente y no está amparada por la acreditación de ENAC. Los resultados aplican a la muestra tal y como se recibió._ 
+
+_El método de ensayo utilizado para el parámetro de Legionella spp (ISO 11731:2017) es Matriz A, Procedimientos 5y7 ,Medio/s AyC-GVPC y se ha utilizado un volumen total de 270 mL._ 
+
+_Valors Paramètrics (VP) de l'Aigua en Sortida ETAP/Dep. de Capçalera segons R.D.3/2023_ 
+
+_El valor mínim del V.P. del clor aquesta establert segons el Pla de Vigilància i Control Sanitaris de les Aigües de Consum Humà de Catalunya. Según la norma ISO 8199, los recuentos microbiológicos comprendidos entre 1 y 2 ufc/vol (volumen investigado) suponen una detección de la presencia del organismo, y los comprendidos entre 3 y 9 ufc/vol (volumen investigado) son un número estimativo_ 
+
+**<mark>Aquest informe afecta exclusivament a la mostra sotmesa a assaig. Aquest informe no deurà reproduir-se parcialment sense l'aprovació  per escrit de Gamaser S.L. Les incerteses corresponen al seu màxim valor en l'interval de mesura. Les no indicades en l'Informe d'Assaig estan a disposició del  client.</mark>** 
+
+**Assaigs realitzats a Paterna i validats per: Bibiana Perez Cabo (Responsable Producció Físic-Química) - - Raquel Sancho Sánchez (Responsable Producció Microbiologia) Signat a Paterna a 19/02/2025** 
+
+
+**#** Els assajos marcats no estan emparats per l'acreditació de l'ENAC
+
+<!-- pàgina 4 -->
+
+<!-- Start of picture text -->
+Pàgina 2 de 2 INFORME D'ASSAIG'ASSAIGASSAIG<br>Nº de Registreº de Registre de Registre 2025/006018<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+Pàgina 2 de 2 INFORME D'ASSAIG'ASSAIGASSAIG<br>Nº de Registreº de Registre de Registre 2025/006018<br>Dades del solicitant A60401585<br>COMPANYIA GRAL.D'AIGÜES<br>   DE CATALUNYA, S.A.<br>CARRE ARIBAU<br>08036 BARCELONA (España)<br>DNI/CIF A60401585<br>Dades de la mostra<br>INFORMACIÓ APORTADA PEL CLIENT<br>Tipus de mostra: Aigua Consum Humà Data presa de mostra: 05.02.2025<br>Tipus de presa de mostra: --- #<br>Realitzada per: CLIENT<br>Ref./punt de presa de mostra: CORBERA D´EBRE. Dipòsit Capçalera Corbera.<br>Volum de mostra: 1.000  ML<br>Data recepció de la mostra 06.02.2025 Data inici anàlisi: 06.02.2025 Data final anàlisi: 16.02.2025<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+# Els assajos marcats no estan emparats per l'acreditació de l'ENAC<br><!-- End of picture text -->
+
