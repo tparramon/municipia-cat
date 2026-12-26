@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 38,
-  "amb_text": 22,
+  "total": 39,
+  "amb_text": 23,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 16,
   "errors": 0,
-  "pagines": 335,
-  "ocr": 9,
-  "pendents": 1
+  "pagines": 342,
+  "ocr": 10,
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-c74eeb",
@@ -234,6 +234,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 25,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2023-f2cf0a",
+   "titol": "Conveni entre el Consell Comarcal del Bages i l'Ajuntament d'Aguilar de Segarra per a la prestació de serveis de disponibilitat, formació, suport, manteniment i desenvolupament sobre el Sistema de Gestió de Cementiris Municipals desenvolupat en el marc del Projecte CBGESCEM.",
+   "data": "2023-03-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0609/2023_11_0609_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0609/2023_11_0609_0.pdf",
+   "fitxer": "documents/CVL-2023-f2cf0a.md",
+   "pagines": 7,
+   "paraules": 2865,
+   "sha256": "468165b20038b635",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": null
   },

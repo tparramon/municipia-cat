@@ -4,7 +4,7 @@
   "nom": "Llavorsí",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://www.llavorsi.cat",
+  "web": "https://www.llavorsi.cat",
   "slug_portal": "llavorsi"
  },
  "font": {
@@ -29,7 +29,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 8,
@@ -107,25 +107,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--752467.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2791f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25126",
-   "titol": "ANUNCI INICIAL MODIFICACIO ESTATUTS SMDELL",
-   "url": "https://llavorsi.eadministracio.cat/preview-document/d552d839-db96-47d1-ba6e-0402e324e876",
-   "data": null,
-   "dins_de": "https://llavorsi.eadministracio.cat/transparency/cb4d216b-9a81-469e-b3a8-eef8d08b3b49/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 815,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "03018939cb7a853042e29646d343c65ddfbd0a8374b80902b9948aa0cd502317",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2791f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4b9e30",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -181,6 +162,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848fa8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2791f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25126",
+   "titol": "ANUNCI INICIAL MODIFICACIO ESTATUTS SMDELL",
+   "url": "https://llavorsi.eadministracio.cat/preview-document/d552d839-db96-47d1-ba6e-0402e324e876",
+   "data": null,
+   "dins_de": "https://llavorsi.eadministracio.cat/transparency/cb4d216b-9a81-469e-b3a8-eef8d08b3b49/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 815,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "03018939cb7a853042e29646d343c65ddfbd0a8374b80902b9948aa0cd502317",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2791f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3d2e1d",

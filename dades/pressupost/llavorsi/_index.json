@@ -4,7 +4,7 @@
   "nom": "Llavorsí",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://www.llavorsi.cat",
+  "web": "https://www.llavorsi.cat",
   "slug_portal": "llavorsi"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/llavorsi/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 77,
   "amb_text": 77,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 110,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-62503b",

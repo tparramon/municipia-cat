@@ -14,36 +14,38 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/esplugacalba/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 8,
-  "amb_text": 7,
-  "sense_document": 1,
+  "amb_text": 8,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 23,
-  "ocr": 0
+  "pagines": 24,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2023-f4729e",
    "titol": "1 plaça d'Auxiliar administratiu",
    "data": "2023-04-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=423720&idens=2508120002",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/61d008a5-479e-4f09-add4-8c15dbc45895/info?ens=2508120002",
+   "fitxer": "documents/CP-2023-f4729e.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "3bb259114fd8588b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13547895"
   },
   {
    "id": "CP-2023-22095f",

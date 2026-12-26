@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 86,
   "amb_text": 82,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 223,
-  "ocr": 34
+  "ocr": 34,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-665fe5",
@@ -1623,10 +1625,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74178"
   },
   {
-   "id": "OR-1997-64995c",
+   "id": "OR-1997-00cef6",
    "titol": "Ordenança municipal per a la gestió de runes i terres",
    "data": "1997-12-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_049_049.pdf&a3e0dc5305df705825dc320d2199903cb0c23cad1103aca87b1a3151ef8ff62c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_049_049.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1634,7 +1636,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_049_049.pdf&a3e0dc5305df705825dc320d2199903cb0c23cad1103aca87b1a3151ef8ff62c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_049_049.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1642,10 +1644,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1997-976100",
+   "id": "OR-1997-e0393d",
    "titol": "Ordenança general de Serveis Funeraris",
    "data": "1997-07-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970721/BOPB_19970721_029_029.pdf&33bea8749d380844070796fb5de32e1f4fe63420a6035fb7b25bdb0a70779594",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970721/BOPB_19970721_029_029.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1653,7 +1655,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970721/BOPB_19970721_029_029.pdf&33bea8749d380844070796fb5de32e1f4fe63420a6035fb7b25bdb0a70779594 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970721/BOPB_19970721_029_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970721/BOPB_19970721_029_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

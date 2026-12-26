@@ -4,7 +4,7 @@
   "nom": "Llavorsí",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://www.llavorsi.cat",
+  "web": "https://www.llavorsi.cat",
   "slug_portal": "llavorsi"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/llavorsi/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 95,
   "amb_text": 94,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 672,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-2a9976",
@@ -1148,25 +1150,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2015-bdfdef",
-   "titol": "Acta del Ple ordinària del 27 de novembre de 2015",
-   "data": "2015-11-27",
-   "url": "https://media.seu-e.cat/acteca/2512660009/2015/0deb32b1-979e-46cd-9b8d-8eff65d0ec41/BAN.odt",
-   "pdf": "https://media.seu-e.cat/acteca/2512660009/2015/0deb32b1-979e-46cd-9b8d-8eff65d0ec41/BAN.odt",
-   "fitxer": "documents/AP-2015-bdfdef.md",
-   "pagines": null,
-   "paraules": 155,
-   "sha256": "1fc28136ef68d7c9",
-   "extraccio": "odt",
-   "estat": "extret",
-   "error": null,
-   "format": "odt",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2015-063c8a",
    "titol": "Acta del Ple ordinària del 27 de novembre de 2015",
    "data": "2015-11-27",
@@ -1180,6 +1163,25 @@
    "estat": "sense-text",
    "error": "El document no te text llegible.",
    "format": "docx",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2015-bdfdef",
+   "titol": "Acta del Ple ordinària del 27 de novembre de 2015",
+   "data": "2015-11-27",
+   "url": "https://media.seu-e.cat/acteca/2512660009/2015/0deb32b1-979e-46cd-9b8d-8eff65d0ec41/BAN.odt",
+   "pdf": "https://media.seu-e.cat/acteca/2512660009/2015/0deb32b1-979e-46cd-9b8d-8eff65d0ec41/BAN.odt",
+   "fitxer": "documents/AP-2015-bdfdef.md",
+   "pagines": null,
+   "paraules": 155,
+   "sha256": "1fc28136ef68d7c9",
+   "extraccio": "odt",
+   "estat": "extret",
+   "error": null,
+   "format": "odt",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
