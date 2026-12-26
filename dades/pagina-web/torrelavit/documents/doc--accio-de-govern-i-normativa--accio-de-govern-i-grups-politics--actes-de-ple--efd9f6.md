@@ -1,0 +1,49 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--efd9f6"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08287"
+titol: "Convocatòria ple del dia 24/10/2022"
+url: "https://www.torrelavit.cat/media/repository/plens_municipals/2022/01-_Ordre_del_dia_ple_24.10.2022.pdf"
+data: "2022-10-24"
+pdf: "https://www.torrelavit.cat/media/repository/plens_municipals/2022/01-_Ordre_del_dia_ple_24.10.2022.pdf"
+pagines: 1
+paraules: 255
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>PLE DE L'AJUNTAMENT</u>** 
+
+L’Ajuntament ha de reunir-se, d’acord amb l’establert a l’art. 46.3 de la Llei de Bases de Règim Local (7/1985, de 2 d’abril), el proper dia **24 d’OCTUBRE de 2022** , a les **20:00 hores** , per celebrar la sessió ordinària de primera convocatòria, i a tractar els assumptes que es relacionaran a continuació. 
+
+Em plau de convocar-vos amb la necessària anticipació, i us recordo que només podeu excusar la vostra assistència per causa justificada i, que en tot cas, us prego m'ho comuniqueu abans de la data de la sessió. 
+
+# **ORDRE DEL DIA** 
+
+- 1.- Aprovar, si escau, de l’acta de la sessió anterior (08-03.10.22). 
+
+2.- Comunicacions oficials. 
+
+- 3.- Aprovació provisional, si escau, de l’expedient de modificació de crèdit número 4/2022. 
+
+4.- Aprovar, si escau, la modificació de les ordenances fiscals per a l’exercici econòmic de 2023. 
+
+5.- Aprovar, si escau, la moció que presenta el grup municipal d’Esquerra Republicana de Catalunya en defensa de la crema de restes vegetals als camps de conreu. 
+
+6.- Precs i preguntes. 
+
+Torrelavit, 18 d’octubre de 2022 
+
+L'Alcalde, 
+
+MANUEL Firmado digitalmente RAVENTÓS por MANUEL RAVENTÓS CUYÀS - CUYÀS - DNI DNI 36524911Z (SIG) 36524911Z Fecha: 2022.10.18 (SIG) 09:15:11 +02'00' 
+
+Manuel Raventós i Cuyàs 
+
+# **<u>REGIDORS/ES</u>** 
+
+C/del Molí, 29       08775 Torrelavit       Barcelona        Tel. 93 899 50 02        Fax 93 899 61 55        e-mail: torrelavit@torrelavit.cat
+
