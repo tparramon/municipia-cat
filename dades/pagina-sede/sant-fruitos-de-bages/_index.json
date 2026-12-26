@@ -1168,21 +1168,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 68,
+  "total": 84,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 68,
-  "documents_text": 63,
+  "documents": 84,
+  "documents_text": 79,
   "sense_text": 0,
   "errors": 1,
-  "paraules": 425601,
+  "paraules": 696702,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 960
+  "pagines_pdf": 1557
  },
  "documents": [
   {
@@ -2717,9 +2717,810 @@
     "modificacio": true,
     "detall": "Anunci publicació aprovació provisional modificació Ordenances fiscals 2020 BOP 08-11-2019"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87b750",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "02-DILIGÈNCIA PE 30-10-18 - aprovació OF 2019",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/5862ffe7-2fd2-4955-86a4-79ee844ade2d",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 64300,
+   "pagines": 147,
+   "extraccio": "text-natiu",
+   "sha256": "87d24425da428269198ada2d0e5a42a204a67c40d12f0e401bf9a476f9c82c05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87b750.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-GUALS": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-EQUIPAMENTS": [
+      "26"
+     ]
+    },
+    "exercici": 2019
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a44a35",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci esmena error material OOFF 14 i publicació del text íntegre",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/5de7d419-acd5-4361-8d9a-7f288ccba6f0",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2505,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "c3d66b284a2db47fafa493d3cf1c3505904d3e4c7fa512ed4ed9b4bc5086f00b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a44a35.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "14"
+     ]
+    },
+    "detall": "Anunci esmena error material OOFF 14 i publicació del text íntegre"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--56ec3c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci BOPB 25-02-20 Esmena ordenança fiscal núm.14",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/8a55609f-9ba1-4b71-bc1a-cdacddbd3cf1",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2507,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e7538d425a9e51678766d0ea2d386420545064be0ba589a7de97b4fd4faf1486",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--56ec3c.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-PARADES": [
+      "14"
+     ]
+    },
+    "detall": "Anunci BOPB 25-02-20 Esmena ordenança fiscal núm.14"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84f5b4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci exposició pública",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/f18082d5-a5c2-43ae-a1e9-3115c4c3dbea",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 691,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0b8812af7742cb2b7e32e960e4d0b5c83ebd3b3e4847e5978c3afd439b2d11b6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84f5b4.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-GUALS": [
+      "11"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "14"
+     ]
+    },
+    "fase": "exposicio",
+    "detall": "Anunci exposició pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6e139",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci aprovació provisional OF 2021",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/2e8bc462-e04e-4b41-a1ae-e563b88e0b33",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 919,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ea5890f7d3c302428d11723ae45e2c176c8acfba410cf46adcae7354338b4a02",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6e139.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ANIMALS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-PUBLICITAT": [
+      "15"
+     ],
+     "TX-ANIMALS": [
+      "37"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "25"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "inicial",
+    "detall": "Anunci aprovació provisional OF 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--181a9f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci publicació BOP (9-11-2020)",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/29c6c828-b0f1-4b8a-98e7-88276bb7e8b0",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1066,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "1a72a38557e392c691c9a5c0828e21095859da6d0069201279cf9b24c791efa9",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--181a9f.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ANIMALS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-PUBLICITAT": [
+      "15"
+     ],
+     "TX-ANIMALS": [
+      "37"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "25"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "Anunci publicació BOP (9-11-2020)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c398e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "20201105_Diligència_Diligència_20201105 diligència PLE 5-11-20 (extraordinari OF)",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/7b66eb79-2203-4530-be02-393a74e13930",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 76575,
+   "pagines": 168,
+   "extraccio": "mixt",
+   "sha256": "8325c48e84ce5fa24958d22ba77180ffbe2c0d44ab068286c1f17e4d2dded238",
+   "format": "pdf",
+   "avisos": "1 de 168 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c398e6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ANIMALS",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-PUBLICITAT": [
+      "15"
+     ],
+     "TX-ANIMALS": [
+      "37"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "25"
+     ]
+    },
+    "detall": "20201105_Diligència_Diligència_20201105 diligència PLE 5-11-20 (extraordinari OF)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f168f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "ANUNCI APROVACIÓ DEFINITIVA OOFF 2021 BOP",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/dae379eb-5655-43e2-ac9c-dfe74b95c654",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 69646,
+   "pagines": 149,
+   "extraccio": "text-natiu",
+   "sha256": "4d1e2ac544f40aeaa31d121c97ddc710fd4afd183a0a416e2694299ebc182034",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f168f7.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-PUBLICITAT",
+     "TX-ANIMALS",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-TAULES": [
+      "12"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "TX-PUBLICITAT": [
+      "15"
+     ],
+     "TX-ANIMALS": [
+      "37"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "25"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "definitiva",
+    "detall": "ANUNCI APROVACIÓ DEFINITIVA OOFF 2021 BOP"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--016f4e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "ANUNCI",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/1653d663-e673-4fe8-ad7e-df82e0a8012d",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 579,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4c8181af668e8c54cae4e6c61c5864ca759b992c7d0da9776e3adb655a6e4587",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--016f4e.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "ANUNCI"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ceda85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci Publicat BOP",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/4a2fd473-2d31-4952-9d6d-091b0658a51b",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 579,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "62a4fa558af58911b49abe6c1bc2a860ce0e28361ef5fc4b6a6481687dacbe18",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ceda85.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Anunci Publicat BOP"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79cabe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci aprovació definitiva OOFF 5",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/6423f6bc-186d-44ac-8a5b-bc7651a32f23",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6089,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "4cd23acfb1c64ffe5842c1b929aa9ffd4b035960f41c6c4e43bccb97ad8094a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79cabe.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "Anunci aprovació definitiva OOFF 5"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5937d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci exposició pública",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/b2e3d7c9-9767-4841-a366-619cb68f2d6e",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 553,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b5cdf0760cd691383247466c125def056cc1b0a596a37e4255774b2d17e2c1c1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5937d.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "42"
+     ]
+    },
+    "fase": "exposicio",
+    "detall": "Anunci exposició pública"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4edac8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08213",
+   "titol": "ANUNCI. Publicitat de l&#039;aprovació del Pla i del Programa de verificacio i control de les activitats comunicades 2019-2021.",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/65a1a3c2-47c0-4553-b71e-9076294ba382",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/63a9f35b-47cf-467e-87b4-9a2aae0a1bcb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 474,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e7f810b42cdf8c824c6b42ae4978edeef76895cb43547cac282ecb71f8800a1e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4edac8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1bb96",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08213",
+   "titol": "Anunci aprovació definitiva ordenances fiscals 2020 publicació BOP",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/10d28c2b-765f-438e-b22e-87771a9737d4",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/f981f674-7464-4c2b-b990-ae9ff0af72e2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 43882,
+   "pagines": 90,
+   "extraccio": "ocr",
+   "sha256": "bf05a249681104b605d60ed6373ce8d89ff4ba3994f24f438f9fff8e414ffcde",
+   "format": "pdf",
+   "avisos": "90 de 90 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1bb96.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SERVEIS-SOCIALS",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-DOCUMENTS": [
+      "17"
+     ],
+     "TX-URBANISME": [
+      "21"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-GUALS": [
+      "11"
+     ],
+     "TX-OVP-MATERIALS": [
+      "10"
+     ],
+     "TX-PARADES": [
+      "14"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "38"
+     ]
+    },
+    "exercici": 2020,
+    "fase": "definitiva",
+    "detall": "Anunci aprovació definitiva ordenances fiscals 2020 publicació BOP"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8b4ce4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08213",
+   "titol": "ANUNCI BOP/ DOGC / Regió 7/ tauler d&#039;anuncis de l&#039;aprovació inicial de la modificació de l&#039;Ordenança.",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/6d534843-e53e-4c3d-b80e-7acd3eea6978",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/d5f6d65c-5d4e-40bf-950e-62959c8a0243/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 393,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "76683eae4dad74243b793e795dff29a63db1c0ccd05f3687f0b830ddcc648874",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8b4ce4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9bbe8c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08213",
+   "titol": "edicte anunci.docx",
+   "url": "https://santfruitosdebages.eadministracio.cat/preview-document/78ed8bef-076f-42a1-aaf5-96b0293d41f8",
+   "data": null,
+   "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/d5f6d65c-5d4e-40bf-950e-62959c8a0243/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 343,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b5c26796217b28b22146763e75587cc911bfcf0c54e518c33b7865676079c8fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9bbe8c.md"
   }
  ],
- "pendents": 1379,
+ "pendents": 1363,
  "avisos": [
   "sant-fruitos-de-bages: 1328 dels 1388 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
