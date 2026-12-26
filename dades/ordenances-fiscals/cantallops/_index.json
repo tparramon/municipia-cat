@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/cantallops/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,12 +22,303 @@
    2026,
    2027
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 7,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
   2026,
   2027
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-683ca8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa de recollida, tractament i eliminació d'escombraries i altres residus urbans (BOPG 212)",
+   "data": "2024-11-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/212/202421209560.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/212/202421209560.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/212/202421209560.pdf: ssl4.ddgi.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa de recollida, tractament i eliminació d'escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 212
+    }
+   }
+  },
+  {
+   "id": "OF-2024-0a31f5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa de recollida, tractament i eliminació d¿escombraries i altres residus urbans (BOPG 246)",
+   "data": "2024-12-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011349.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011349.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/246/2024246011349.pdf: ssl4.ddgi.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa de recollida, tractament i eliminació d¿escombraries i altres residus urbans",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2025-f9360c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 2, impost sobre béns immobles (IBI) i OF núm. 5, impost sobre construccions, instal·lacions i obres (ICIO) (BOPG 215)",
+   "data": "2025-11-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/215/2025215010155.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/215/2025215010155.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/215/2025215010155.pdf: ssl4.ddgi.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre béns immobles (IBI) i OF núm. 5, impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 215
+    }
+   }
+  },
+  {
+   "id": "OF-2025-12047d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 2, impost sobre béns immobles (IBI) i OF núm. 5, impost sobre construccions, instal·lacions i obres (ICIO) (BOPG 248)",
+   "data": "2025-12-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012072.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012072.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/248/2025248012072.pdf: ssl4.ddgi.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 2, impost sobre béns immobles (IBI) i OF núm. 5, impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d1ac15",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per la utilització privativa o l'aprofitament especial del domini públic consistent en la reserva de la via pública per l'entrada de vehicles a través de les voreres (guals) (BOPG 93)",
+   "data": "2026-05-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/93/20269303933.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/93/20269303933.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/93/20269303933.pdf: ssl4.ddgi.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per la utilització privativa o l'aprofitament especial del domini públic consistent en la reserva de la via pública per l'entrada de vehicles a través de les voreres (guals)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 93
+    }
+   }
+  },
+  {
+   "id": "OF-2026-21d6ec",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la utilització privativa o l'aprofitament especial del domini públic consistent en la reserva de la via pública per l'entrada de vehicles a través de les voreres (guals) (BOPG 143)",
+   "data": "2026-07-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306482.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306482.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306482.pdf: ssl4.ddgi.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la utilització privativa o l'aprofitament especial del domini públic consistent en la reserva de la via pública per l'entrada de vehicles a través de les voreres (guals)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 143
+    }
+   }
+  },
+  {
+   "id": "OF-2026-932983",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm 2, impost sobre béns immobles i OF núm. 4, impost sobre vehicles de tracció mecànica (IVTM) (BOPG 234)",
+   "data": "2026-12-04",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010537.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010537.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/234/2026234010537.pdf: ssl4.ddgi.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm 2, impost sobre béns immobles i OF núm. 4, impost sobre vehicles de tracció mecànica (IVTM)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 234
+    }
+   }
+  }
+ ]
 }
