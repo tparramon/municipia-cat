@@ -19,10 +19,9 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
       <h2>Qui és el responsable</h2>
       <p>
         El responsable de MunicipIA és el projecte MunicipIA, obert i
-        col·laboratiu, que no té ànim de lucre. Per a qualsevol qüestió de
-        privacitat o per exercir els teus drets, escriu a
-        <Correu compte="incidencies" />. No publiquem dades personals del seu
-        manteniment.
+        col·laboratiu, que no té ànim de lucre. No publiquem dades personals
+        del seu manteniment. Per a qualsevol qüestió de privacitat o per
+        exercir els teus drets, <Correu compte="incidencies" text="escriu-nos" />.
       </p>
       <p>
         Per a les dades personals que apareixen dins dels documents dels
@@ -74,12 +73,14 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         Si una dada que t’afecta apareix en un document, pots exercir els drets
         d’accés, rectificació, supressió, oposició, limitació del tractament i
         portabilitat adreçant-te a l’organisme que la va publicar. També pots
-        demanar-nos que la retirem de MunicipIA: escriu a
-        <Correu compte="incidencies" />, digues el document i el fragment, i
-        indica si la teva petició es refereix a una dada que ja no és pública, a
-        una resolució d’esborrat o a dades sensibles. Ho valorarem i, si escau,
-        eliminarem la nostra còpia i desindexarem el document, i n’informarem
-        l’administració que el va publicar.
+        demanar-nos que la retirem de MunicipIA: <Correu
+          compte="incidencies"
+          text="escriu-nos"
+        />, digues el document i el fragment, i indica si la teva petició es
+        refereix a una dada que ja no és pública, a una resolució d’esborrat o a
+        dades sensibles. Ho valorarem i, si escau, eliminarem la nostra còpia i
+        desindexarem el document, i n’informarem l’administració que el va
+        publicar.
       </p>
       <p>
         Si no estem d’acord amb la teva petició o creus que no hem tractat bé la
@@ -91,8 +92,8 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
       <h2>Amb qui es comparteixen</h2>
       <p>
         MunicipIA funciona amb serveis tècnics de tercers: Cloudflare, per
-        allotjar el lloc i protegir el trànsit, i GitHub, per guardar el
-        repositori públic del codi i del corpus obert. Aquests proveïdors poden
+        allotjar el lloc i protegir el trànsit, i el proveïdor de correu del
+        domini, per als missatges que ens envies. Aquests proveïdors poden
         tractar dades de connexió d’acord amb les seves condicions i amb les
         clàusules contractuals tipus de la Comissió Europea o garanties
         equivalents quan les dades surten de l’Espai Econòmic Europeu. Fora

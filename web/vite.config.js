@@ -1,5 +1,7 @@
+import { readFile } from 'node:fs/promises'
 import { Readable } from 'node:stream'
 import { fileURLToPath, URL } from 'node:url'
+import { resolve } from 'node:path'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { esTauler, permes, resolTauler } from '../lib/pdf-hosts.mjs'
@@ -48,8 +50,47 @@ function proxyPdf() {
   }
 }
 
+// El text d'un document (`/text/<ine>/<id>.md`) el serveix la Pages Function
+// `functions/text/[[path]].js` llegint el `.md` del corpus. En desenvolupament
+// Vite respondria la `index.html` (200) per a qualsevol ruta desconeguda i el
+// visor quedaria buit: aquest middleware fa la mateixa feina des del corpus
+// local, amb el camí que declara el catàleg del municipi.
+function textLocal() {
+  const arrel = fileURLToPath(new URL('..', import.meta.url))
+  return {
+    name: 'municipia-text-local',
+    configureServer(server) {
+      server.middlewares.use(async (req, res, next) => {
+        const trobat = /^\/text\/([^/]+)\/([^/?]+)\.md(\?.*)?$/.exec(req.url ?? '')
+        if (!trobat) return next()
+        const [, ine, fitxer] = trobat
+        try {
+          const cataleg = JSON.parse(
+            await readFile(resolve(arrel, 'web/public/text', ine, 'index.json'), 'utf8')
+          )
+          const id = decodeURIComponent(fitxer)
+          const doc =
+            (cataleg.documents ?? []).find((d) => d.id === id) ??
+            (cataleg.documents ?? []).find((d) => d.fitxer === `/text/${ine}/${id}.md`)
+          if (!doc?.ruta) {
+            res.statusCode = 404
+            res.end('Aquest document no té text transcrit')
+            return
+          }
+          const text = await readFile(resolve(arrel, doc.ruta), 'utf8')
+          res.setHeader('content-type', 'text/markdown; charset=utf-8')
+          res.end(text)
+        } catch {
+          res.statusCode = 404
+          res.end('Document no trobat')
+        }
+      })
+    },
+  }
+}
+
 export default defineConfig({
-  plugins: [vue(), proxyPdf()],
+  plugins: [vue(), proxyPdf(), textLocal()],
   build: {
     // Les dades del directori es demanen amb `fetch` a dalt de tot del mòdul
     // (top-level await): és el que fa que canviar dades no obligui a recompilar

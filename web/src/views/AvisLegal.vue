@@ -27,11 +27,8 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
       <p>
         No és una administració pública ni actua en nom de cap ajuntament. El
         titular del lloc és el mateix projecte, que no hi fa constar cap dada
-        personal: les consultes s’atenen per les adreces de
-        <RouterLink to="/contacte">contacte</RouterLink> i el codi és públic a
-        <EnllacExtern href="https://github.com/tparramon/municipia-cat"
-          >GitHub</EnllacExtern
-        >.
+        personal: les consultes s’atenen des de la pàgina de
+        <RouterLink to="/contacte">contacte</RouterLink>.
       </p>
 
       <h2>De qui és la responsabilitat de les dades</h2>

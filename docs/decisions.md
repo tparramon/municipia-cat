@@ -1968,3 +1968,36 @@ decidir fora.
 Es verifica amb `npm run build`, `npm test`, i una passada de captures en
 escriptori i mòbil (portada, fitxa, secció, document, cerca, contacte, avís
 legal, privacitat) amb `agent-browser` sobre `vite preview`.
+
+
+## 78. La web no enllaça el repositori i els correus no es poden copiar
+
+La 77 va publicar el contacte amb el correu muntat al navegador, però el text
+de l'adreça encara es podia seleccionar i copiar, i la web enllaçava el
+repositori de GitHub des del peu, des de la pàgina de contacte, des de l'avís
+legal i des del `sameAs` del JSON-LD. El 2026-12-26 es treu tot rastre del
+repositori de la part pública i es tanca del tot la porta als correus.
+
+- **Fora GitHub de tot el que serveix la web**: peu, pàgines de contacte, avís
+  legal i privacitat, `sameAs` del JSON-LD de `index.html`, el manifest
+  `.well-known/municipia.json` (es queda només `contacte: /contacte`) i
+  `llms.txt` (on el 403 del `pages.dev` ja no remet a cap altra adreça). Els
+  `User-Agent` que la web envia als portals oficials diuen
+  `MunicipIA/0.1 (+https://municipia.cat)`. El repositori continua sent públic
+  i la Pages Function de `/text/` continua llegint el corpus d'allà: és codi de
+  servidor, no surt a cap pàgina.
+- **Fora el pla B de desenvolupament cap a `raw.githubusercontent.com`**:
+  `web/src/lib/text-fetch.js` ja no coneix cap adreça externa. El text en
+  desenvolupament el serveix un middleware de `vite.config.js` que fa la mateixa
+  feina que la Function de producció llegint el corpus local.
+- **`Correu.vue` ja no pinta l'adreça**: és un botó que construeix el `mailto:`
+  en el moment del clic, amb els comptes guardats com a codis de caràcter i
+  partits. No hi ha text amb l'adreça ni cap `href` al DOM, i el bundle no
+  conté l'adreça en clar. A la pàgina de contacte els botons són l'acció
+  («Escriu-nos sobre una incidència» i «Escriu-nos un correu»); a la privacitat
+  i al peu són enllaços-botó. Els textos legals ja no nomenen les adreces: hi
+  apunten la pàgina de contacte.
+- **Cost**: qui faci servir un webmail sense programa de correu configurat no
+  tindrà el botó resolt; el text de la pàgina de contacte ho diu clarament («els
+  botons obren el teu programa de correu amb l'adreça ja posada»). És el preu de
+  no deixar l'adreça a la vista, i s'accepta.
