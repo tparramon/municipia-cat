@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 120,
-  "amb_text": 115,
+  "total": 121,
+  "amb_text": 116,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 3123,
+  "pagines": 3170,
   "ocr": 0,
-  "pendents": 126
+  "pendents": 125
  },
- "pendents": 126,
+ "pendents": 125,
  "documents": [
   {
    "id": "AP-2026-dea002",
@@ -2305,6 +2305,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-2a3989",
+   "titol": "Acta del Ple ordinària del 12 de març de 2019",
+   "data": "2019-03-12",
+   "url": "https://media.seu-e.cat/acteca/819230008/2019/bd12d2cf-cb00-4511-b4b4-05a6447235e9/ACTA%20PLE%2012032019.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/819230008/2019/bd12d2cf-cb00-4511-b4b4-05a6447235e9/ACTA%20PLE%2012032019.pdf",
+   "fitxer": "documents/AP-2019-2a3989.md",
+   "pagines": 47,
+   "paraules": 21863,
+   "sha256": "076e245ee5c98fc1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 47,
    "motor": "3",
    "fitxa": null
   }

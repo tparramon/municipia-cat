@@ -173,21 +173,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 584,
+  "total": 585,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 584,
-  "documents_text": 577,
+  "documents": 585,
+  "documents_text": 578,
   "sense_text": 3,
   "errors": 4,
-  "paraules": 2559493,
+  "paraules": 2795378,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 5741
+  "pagines_pdf": 5921
  },
  "documents": [
   {
@@ -12230,8 +12230,28 @@
    "avisos": "Document gran (717 pàgines, plànols o imatges): 22 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fa429c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5145ac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08158",
+   "titol": "Pressupost projecte",
+   "url": "https://www.elpapiol.cat/media/repository/Planejament_Urbanisme/ProjectesExpo/2026_SalaPolivalent/029_PRESSUPOST_PROJECTE_OBRES.PDF",
+   "data": null,
+   "pdf": "https://www.elpapiol.cat/media/repository/Planejament_Urbanisme/ProjectesExpo/2026_SalaPolivalent/029_PRESSUPOST_PROJECTE_OBRES.PDF",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/planejament-urbanistic-gestio-urbanistica-i-activitats/projectes-en-exposicio-publica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 235885,
+   "pagines": 180,
+   "extraccio": "text-natiu",
+   "sha256": "888e6d1aa601caa973e8d94dce17a21662add24c3aece271c8944e0ece6bdc28",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5145ac.md"
   }
  ],
- "pendents": 198,
+ "pendents": 197,
  "en_curs": true
 }
