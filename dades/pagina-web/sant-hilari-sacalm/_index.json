@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "17164",
+  "nom": "Sant Hilari Sacalm",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "https://www.santhilari.cat",
+  "slug_portal": "santhilarisacalm"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.santhilari.cat/areastematiques/subvencio-per-a-la-implantacio-de-noves-activitats-economiques-al-nucli-antic/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.santhilari.cat/areastematiques/avanc-de-planejament/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.santhilari.cat/categories_areastematiques/urbanisme/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.santhilari.cat/areastematiques/servei-darxiu-municipal/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.santhilari.cat/viusanthilari/arxiu/"
+   },
+   {
+    "seccio": "participacio/directori-d-associacions-i-entitats",
+    "url": "https://www.santhilari.cat/categories_viusanthilari/entitats/"
+   },
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://www.santhilari.cat/ajuntament/pla-director-de-participacio-ciutadana/"
+   },
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://www.santhilari.cat/categoria-ajuntament/participacio-ciutadana/"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 724,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 2
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--164c1b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "17164",
+   "titol": "Pròrroga Subvenció noves activitats econòmiques al nucli antic",
+   "url": "https://www.santhilari.cat/wp-content/uploads/2020/07/PRÒRROGA-BASES-SUBVENCIONS-NOVES-ACTIVITATS-ECONOMIQUES-AL-NUCLI-ANTIC.pdf",
+   "data": "2020",
+   "pdf": "https://www.santhilari.cat/wp-content/uploads/2020/07/PRÒRROGA-BASES-SUBVENCIONS-NOVES-ACTIVITATS-ECONOMIQUES-AL-NUCLI-ANTIC.pdf",
+   "dins_de": "https://www.santhilari.cat/areastematiques/subvencio-per-a-la-implantacio-de-noves-activitats-economiques-al-nucli-antic/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 724,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "461d5c2774eff533aa2bfeb18b48e187be68d8bfb313d2dffef710342014d8c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--164c1b.md"
+  }
+ ],
+ "pendents": 87,
+ "en_curs": true
+}
