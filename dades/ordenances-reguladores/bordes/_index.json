@@ -4,7 +4,7 @@
   "nom": "Bòrdes",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://www.esbordes.org",
+  "web": "https://www.esbordes.org",
   "slug_portal": "esbordes"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/esbordes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 33,
   "amb_text": 32,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 152,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-53f606",
@@ -502,10 +504,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/290696"
   },
   {
-   "id": "OR-2007-51588c",
+   "id": "OR-2007-805f45",
    "titol": "Registre municipal d'unions estables",
    "data": "2007-08-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_031_032.pdf&6987073e2356c0dcd30ff2c52c25ea1ba0f138c844608af55c6667ef13c8f99f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_031_032.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -513,7 +515,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_031_032.pdf&6987073e2356c0dcd30ff2c52c25ea1ba0f138c844608af55c6667ef13c8f99f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_031_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_031_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

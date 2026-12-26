@@ -4,7 +4,7 @@
   "nom": "Puiggròs",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "http://puiggros.ddl.net",
+  "web": "https://www.puiggros.cat",
   "slug_portal": "puiggros"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 30,
-  "amb_text": 29,
-  "sense_document": 1,
+  "amb_text": 30,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 75,
-  "ocr": 0
+  "pagines": 77,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2024-80f1d6",
@@ -88,19 +90,19 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19",
    "data": "2020-03-19",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=243959&idens=2518040003",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4233063c-5ccb-461c-90bf-719bfe79e492/info?ens=2518040003",
+   "fitxer": "documents/OR-2020-aa6bbc.md",
+   "pagines": 2,
+   "paraules": 536,
+   "sha256": "81b3ef1c5a16c261",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9974340"
   },
   {
    "id": "OR-2018-2c1888",

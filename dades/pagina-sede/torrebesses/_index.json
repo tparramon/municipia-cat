@@ -4,7 +4,7 @@
   "nom": "Torrebesses",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.torrebesses.cat",
+  "web": "https://www.torrebesses.cat",
   "slug_portal": "torrebesses"
  },
  "font": {
@@ -21,7 +21,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 7,
@@ -42,25 +42,6 @@
  },
  "documents": [
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a33070",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25226",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://torrebesses.eadministracio.cat/preview-document/3571a094-d585-4784-a08b-9efe088e5f89",
-   "data": null,
-   "dins_de": "https://torrebesses.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 83,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "085fa78385be2a57b68f2b6611ba71d87059d883d2f8a292966d3204ea8d25a6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a33070.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7d5769",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -80,6 +61,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7d5769.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a33070",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25226",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://torrebesses.eadministracio.cat/preview-document/3571a094-d585-4784-a08b-9efe088e5f89",
+   "data": null,
+   "dins_de": "https://torrebesses.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 83,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "085fa78385be2a57b68f2b6611ba71d87059d883d2f8a292966d3204ea8d25a6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a33070.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6cd784",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -97,25 +97,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6cd784.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aba789",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25226",
-   "titol": "DECRET 2021-0002 [Resolució d&#039;Alcaldia]",
-   "url": "https://torrebesses.eadministracio.cat/preview-document/77854f91-2495-4455-847f-ddf4a9a58f71",
-   "data": null,
-   "dins_de": "https://torrebesses.eadministracio.cat/transparency/b9f61dce-5b1e-4283-bed9-8f824fceaff7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 289,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "232393a23494292836ab7a976c1b3a3943f6f7a13cd65c1d86c99bf0fcbbb93b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aba789.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ef761a",
@@ -173,6 +154,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0aeca8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aba789",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25226",
+   "titol": "DECRET 2021-0002 [Resolució d&#039;Alcaldia]",
+   "url": "https://torrebesses.eadministracio.cat/preview-document/77854f91-2495-4455-847f-ddf4a9a58f71",
+   "data": null,
+   "dins_de": "https://torrebesses.eadministracio.cat/transparency/b9f61dce-5b1e-4283-bed9-8f824fceaff7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 289,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "232393a23494292836ab7a976c1b3a3943f6f7a13cd65c1d86c99bf0fcbbb93b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aba789.md"
   }
  ],
  "pendents": 0

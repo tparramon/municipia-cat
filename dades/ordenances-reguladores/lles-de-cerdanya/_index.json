@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/llesdecerdanya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 45,
   "amb_text": 39,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 6,
   "pagines": 135,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-da1267",
@@ -768,10 +770,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1562949"
   },
   {
-   "id": "OR-2011-8b305f",
+   "id": "OR-2011-57c04b",
    "titol": "Ordenança reguladora per l'aprofitament de les pastures de la muntanya — Aprovació definitiva (BOPL 169)",
    "data": "2011-11-29",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111129/BOPL_20111129_014_015.pdf&39da84468002ee6fe27d2271a8ba7c9815bc53e84bd9a665fc547dd64933c9da",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111129/BOPL_20111129_014_015.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -779,7 +781,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111129/BOPL_20111129_014_015.pdf&39da84468002ee6fe27d2271a8ba7c9815bc53e84bd9a665fc547dd64933c9da (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111129/BOPL_20111129_014_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111129/BOPL_20111129_014_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -787,10 +789,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-d46f53",
+   "id": "OR-2011-adf8e0",
    "titol": "Ordenança reguladora per l'aprofitament de les pastures de la muntanya — Aprovació inicial (BOPL 149)",
    "data": "2011-10-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111020/BOPL_20111020_027_027.pdf&2f627191d38100c74e66370a9ccbfbaec32ff3415d7decdf3341a1615813ec28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111020/BOPL_20111020_027_027.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -798,7 +800,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111020/BOPL_20111020_027_027.pdf&2f627191d38100c74e66370a9ccbfbaec32ff3415d7decdf3341a1615813ec28 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111020/BOPL_20111020_027_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/10/20111020/BOPL_20111020_027_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -806,10 +808,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-79caf4",
+   "id": "OR-2011-0d3ffd",
    "titol": "Ordenança reguladora de l'Espai Nòrdic",
    "data": "2011-04-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/04/20110401/11087107.pdf&fdb757bd3b7f922e881b69d8764f4e0d76b0b81465fb858c9a2b4daf8f320db4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/04/20110401/11087107.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -817,7 +819,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/04/20110401/11087107.pdf&fdb757bd3b7f922e881b69d8764f4e0d76b0b81465fb858c9a2b4daf8f320db4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/04/20110401/11087107.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/04/20110401/11087107.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -825,10 +827,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-f4f16d",
+   "id": "OR-2011-8a3c02",
    "titol": "Ordenança reguladora de l'Espai Nòrdic — Aprovació definitiva (BOPL 31)",
    "data": "2011-03-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110303/BOPL_20110303_071_074.pdf&d43ac68055d44371bcc177c8d4233ab35b5f01fc8527ac9849808de0e5131e6d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110303/BOPL_20110303_071_074.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -836,7 +838,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110303/BOPL_20110303_071_074.pdf&d43ac68055d44371bcc177c8d4233ab35b5f01fc8527ac9849808de0e5131e6d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110303/BOPL_20110303_071_074.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110303/BOPL_20110303_071_074.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -844,10 +846,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-29b4df",
+   "id": "OR-2011-c80ce4",
    "titol": "Ordenança reguladora de l'Espai Nòrdic — Aprovació inicial (BOPL 4)",
    "data": "2011-01-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/01/20110106/BOPL_20110106_025_025.pdf&b5d6be024554fd5614914952e5b76163080b12a74fb414fff7ce4d63f53febfd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/01/20110106/BOPL_20110106_025_025.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -855,7 +857,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/01/20110106/BOPL_20110106_025_025.pdf&b5d6be024554fd5614914952e5b76163080b12a74fb414fff7ce4d63f53febfd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/01/20110106/BOPL_20110106_025_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/01/20110106/BOPL_20110106_025_025.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -863,10 +865,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2010-0fb60f",
+   "id": "OR-2010-1b89f5",
    "titol": "Reglament regulador del registre municipal de parelles de fet",
    "data": "2010-03-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100318/BOPL_20100318_030_030.pdf&ea05e7752ca70a37b77d2f93fa8b21ca5e2349327e0b5c43977e6d39883178dd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100318/BOPL_20100318_030_030.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -874,7 +876,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100318/BOPL_20100318_030_030.pdf&ea05e7752ca70a37b77d2f93fa8b21ca5e2349327e0b5c43977e6d39883178dd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100318/BOPL_20100318_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100318/BOPL_20100318_030_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

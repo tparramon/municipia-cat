@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/bellaguarda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 23,
   "amb_text": 19,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 4,
   "pagines": 83,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2024-d6e8d1",
@@ -388,10 +390,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/428796"
   },
   {
-   "id": "OR-2011-b0bad9",
+   "id": "OR-2011-578356",
    "titol": "Pla de protecció civil — Aprovació inicial — Incendis i nevades (BOPL 157)",
    "data": "2011-11-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111105/BOPL_20111105_023_023.pdf&fc793f8fd89b4a8ca261c194716402434eaff165ecc411ca02dcff6b8c1a6c91",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111105/BOPL_20111105_023_023.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -399,7 +401,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111105/BOPL_20111105_023_023.pdf&fc793f8fd89b4a8ca261c194716402434eaff165ecc411ca02dcff6b8c1a6c91 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111105/BOPL_20111105_023_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111105/BOPL_20111105_023_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -407,10 +409,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2009-2c7862",
+   "id": "OR-2009-58da4e",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció",
    "data": "2009-08-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/08/20090801/BOPL_20090801_024_026.pdf&93a49ad06e1d79bc40069e63692932b60326aa9d655b72aa2345302136633c6e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/08/20090801/BOPL_20090801_024_026.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -418,7 +420,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/08/20090801/BOPL_20090801_024_026.pdf&93a49ad06e1d79bc40069e63692932b60326aa9d655b72aa2345302136633c6e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/08/20090801/BOPL_20090801_024_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/08/20090801/BOPL_20090801_024_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -426,10 +428,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2009-3ed893",
+   "id": "OR-2009-6b20d5",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció — Aprovació inicial (BOPL 85)",
    "data": "2009-06-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/06/20090616/BOPL_20090616_041_041.pdf&c5e1449f860bb782022bb52a6257f98191819e4dba5263ba71452d79ef3e1dfd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/06/20090616/BOPL_20090616_041_041.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -437,7 +439,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/06/20090616/BOPL_20090616_041_041.pdf&c5e1449f860bb782022bb52a6257f98191819e4dba5263ba71452d79ef3e1dfd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/06/20090616/BOPL_20090616_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/06/20090616/BOPL_20090616_041_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -445,10 +447,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2006-4ccf0c",
+   "id": "OR-2006-2dc241",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2006-07-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060715/BOPL_20060715_063_065.pdf&fd004b550063addba90c17241ab0eab65eb002c9c57e02e986529f1e70aedbb4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060715/BOPL_20060715_063_065.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -456,7 +458,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060715/BOPL_20060715_063_065.pdf&fd004b550063addba90c17241ab0eab65eb002c9c57e02e986529f1e70aedbb4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060715/BOPL_20060715_063_065.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060715/BOPL_20060715_063_065.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

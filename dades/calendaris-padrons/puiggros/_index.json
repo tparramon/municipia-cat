@@ -4,7 +4,7 @@
   "nom": "Puiggròs",
   "comarca": "Garrigues",
   "provincia": "Lleida",
-  "web": "http://puiggros.ddl.net",
+  "web": "https://www.puiggros.cat",
   "slug_portal": "puiggros"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/puiggros/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 263,
   "amb_text": 262,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 656,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-4d6d0b",
@@ -3922,25 +3924,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/327125"
   },
   {
-   "id": "CF-2009-cb2d2a",
-   "titol": "Calendari i padrons fiscals per a l'any 2009 — Exposició al públic (BOPL 154)",
-   "data": "2009-11-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/11/20091103/BOPL_20091103_045_045.pdf&03cb6c50b8952843b28dd3cf660ec4451a9986e61a0072f081dbc017237bad79",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_11_20091103_BOPL_20091103_045_045.pdf",
-   "fitxer": "documents/CF-2009-cb2d2a.md",
-   "pagines": 1,
-   "paraules": 1102,
-   "sha256": "553807d6445f3daf",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/327125"
-  },
-  {
    "id": "CF-2009-8eb61a",
    "titol": "Calendari i padrons fiscals per a l'any 2009 — Exposició al públic (BOPL 154)",
    "data": "2009-11-03",
@@ -3956,6 +3939,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/327125"
+  },
+  {
+   "id": "CF-2009-cb2d2a",
+   "titol": "Calendari i padrons fiscals per a l'any 2009 — Exposició al públic (BOPL 154)",
+   "data": "2009-11-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/11/20091103/BOPL_20091103_045_045.pdf&03cb6c50b8952843b28dd3cf660ec4451a9986e61a0072f081dbc017237bad79",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_11_20091103_BOPL_20091103_045_045.pdf",
+   "fitxer": "documents/CF-2009-cb2d2a.md",
+   "pagines": 1,
+   "paraules": 1102,
+   "sha256": "553807d6445f3daf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/327125"
   },
@@ -4074,25 +4076,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/296534"
   },
   {
-   "id": "CF-2008-f7431e",
-   "titol": "Calendari i padrons fiscals per a l'any 2008 — Exposició al públic (BOPL 159)",
-   "data": "2008-11-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/11/20081113/BOPL_20081113_045_045.pdf&c7cb63b9a9a9c53c1513d4fa59509418f1cc573592680f5085069ae6afdee34a",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_11_20081113_BOPL_20081113_045_045.pdf",
-   "fitxer": "documents/CF-2008-f7431e.md",
-   "pagines": 1,
-   "paraules": 1218,
-   "sha256": "37df2aeae5842665",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/296534"
-  },
-  {
    "id": "CF-2008-45f05c",
    "titol": "Calendari i padrons fiscals per a l'any 2008 — Exposició al públic (BOPL 159)",
    "data": "2008-11-13",
@@ -4108,6 +4091,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/296534"
+  },
+  {
+   "id": "CF-2008-f7431e",
+   "titol": "Calendari i padrons fiscals per a l'any 2008 — Exposició al públic (BOPL 159)",
+   "data": "2008-11-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/11/20081113/BOPL_20081113_045_045.pdf&c7cb63b9a9a9c53c1513d4fa59509418f1cc573592680f5085069ae6afdee34a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_11_20081113_BOPL_20081113_045_045.pdf",
+   "fitxer": "documents/CF-2008-f7431e.md",
+   "pagines": 1,
+   "paraules": 1218,
+   "sha256": "37df2aeae5842665",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/296534"
   },
@@ -4207,10 +4209,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/250960"
   },
   {
-   "id": "CF-2007-13792f",
+   "id": "CF-2007-89a1fb",
    "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic (BOPL 147)",
    "data": "2007-10-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071016/BOPL_20071016_037_038.pdf&7061bf9d32445af77618331c99cd9bd465ef2166b12d81d8f54178b8af65130c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071016/BOPL_20071016_037_038.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4218,7 +4220,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071016/BOPL_20071016_037_038.pdf&7061bf9d32445af77618331c99cd9bd465ef2166b12d81d8f54178b8af65130c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071016/BOPL_20071016_037_038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071016/BOPL_20071016_037_038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

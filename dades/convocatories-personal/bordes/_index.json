@@ -4,7 +4,7 @@
   "nom": "Bòrdes",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://www.esbordes.org",
+  "web": "https://www.esbordes.org",
   "slug_portal": "esbordes"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/esbordes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 16,
-  "amb_text": 15,
-  "sense_document": 1,
+  "amb_text": 16,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 62,
-  "ocr": 0
+  "pagines": 64,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-5aeadf",
@@ -126,19 +128,19 @@
    "titol": "1 plaça de Secretari intervenció",
    "data": "2023-07-03",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=439698&idens=8103980001",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b81dfe49-b87c-4d84-bac9-1d273303a04e/info?ens=8103980001",
+   "fitxer": "documents/CP-2023-fe23de.md",
+   "pagines": 2,
+   "paraules": 598,
+   "sha256": "0f269990e38b9c3f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14727530"
   },
   {
    "id": "CP-2023-089539",
