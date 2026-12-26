@@ -38,24 +38,24 @@
    }
   ]
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 19,
+  "total": 25,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 19,
-  "documents_text": 9,
+  "documents": 25,
+  "documents_text": 15,
   "sense_text": 2,
   "errors": 0,
-  "paraules": 43494,
+  "paraules": 47363,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 107
+  "pagines_pdf": 119
  },
  "documents": [
   {
@@ -532,8 +532,144 @@
    "avisos": "Document gran (57 pàgines, plànols o imatges): 8 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bd2652.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals--bb7f7e",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+   "ine": "25089",
+   "titol": "Calendari 2022",
+   "url": "https://ajuntamentfarrera.cat/wp-content/uploads/2022-FARRERA.pdf",
+   "pagines": 1,
+   "paraules": 745,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals--bb7f7e.md",
+   "data": "2022",
+   "pdf": "https://ajuntamentfarrera.cat/wp-content/uploads/2022-FARRERA.pdf"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28fb37",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25089",
+   "titol": "PSMCLAD5992CT12026110LAB",
+   "url": "https://ajuntamentfarrera.cat/wp-content/uploads/PSMCLAD5992CT12026110LAB.pdf",
+   "pagines": 3,
+   "paraules": 919,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28fb37.md",
+   "data": "2026-11-19",
+   "pdf": "https://ajuntamentfarrera.cat/wp-content/uploads/PSMCLAD5992CT12026110LAB.pdf",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "PSMCLAD5992CT12026110LAB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--646ecb",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25089",
+   "titol": "PSFARRE6746O3A2026110LAB",
+   "url": "https://ajuntamentfarrera.cat/wp-content/uploads/PSFARRE6746O3A2026110LAB.pdf",
+   "pagines": 2,
+   "paraules": 447,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--646ecb.md",
+   "data": "2026-11-19",
+   "pdf": "https://ajuntamentfarrera.cat/wp-content/uploads/PSFARRE6746O3A2026110LAB.pdf",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "PSFARRE6746O3A2026110LAB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f53e13",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25089",
+   "titol": "PSMCLAD5992CA12026110LAB",
+   "url": "https://ajuntamentfarrera.cat/wp-content/uploads/PSMCLAD5992CA12026110LAB.pdf",
+   "pagines": 3,
+   "paraules": 651,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f53e13.md",
+   "data": "2026-11-19",
+   "pdf": "https://ajuntamentfarrera.cat/wp-content/uploads/PSMCLAD5992CA12026110LAB.pdf",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "PSMCLAD5992CA12026110LAB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--754306",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25089",
+   "titol": "PSOBURG6745O3A2026120LAB",
+   "url": "https://ajuntamentfarrera.cat/wp-content/uploads/PSOBURG6745O3A2026120LAB.pdf",
+   "pagines": 1,
+   "paraules": 398,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--754306.md",
+   "data": "2026-12-14",
+   "pdf": "https://ajuntamentfarrera.cat/wp-content/uploads/PSOBURG6745O3A2026120LAB.pdf",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "PSOBURG6745O3A2026120LAB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec6518",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25089",
+   "titol": "PSOBURG6745O3A2026100LAB",
+   "url": "https://ajuntamentfarrera.cat/wp-content/uploads/PSOBURG6745O3A2026100LAB.pdf",
+   "pagines": 2,
+   "paraules": 709,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec6518.md",
+   "data": "2026-10-19",
+   "pdf": "https://ajuntamentfarrera.cat/wp-content/uploads/PSOBURG6745O3A2026100LAB.pdf",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "PSOBURG6745O3A2026100LAB"
+   }
   }
  ],
- "pendents": 97,
+ "pendents": 115,
  "en_curs": true
 }
