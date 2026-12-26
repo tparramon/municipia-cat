@@ -1,0 +1,252 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--49b34c"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43019"
+titol: "202411RecollidaDanaValencaiAsco"
+url: "https://www.asco.cat/wp-content/uploads/202411RecollidaDanaValencaiAsco.xlsx"
+data: "2024-11-11"
+pdf: "https://www.asco.cat/wp-content/uploads/202411RecollidaDanaValencaiAsco.xlsx"
+pagines: 1
+paraules: 309
+extraccio: "xlsx"
+motor: "6"
+---
+MATERIALS | TOTAL
+
+AIGUA
+
+AIGUA GARRAFA GRAN | 254L
+
+AIGUA AIGÜES | 81L
+
+AIGUA PETITES | 0
+
+LLET
+
+BRICK LLET | 83 L
+
+LLET PETIT | 0
+
+MENJAR
+
+LLEGUM | 18
+
+LLEGUM SEC | 0
+
+PASTA | 24,5 KG
+
+ARRÒS | 9
+
+SALSA TOMACA | 1
+
+CALDO/PURES | 6
+
+SOPA SOBRE | 0
+
+MEL | 0
+
+OLI | 3
+
+FRUITS SECS | 1
+
+XOCOLATA | 0
+
+MAIONESA | 0
+
+CONSERVA SALADA | 5
+
+CONSERVA DOLÇA | 3
+
+MELMELADES | 1
+
+CACAU EN POLS/BRICK | 2
+
+CREMA CACAU | 0
+
+SUCS FRUITA | 12
+
+PALITOS | 0
+
+CEREALS/GALETES | 0
+
+LLET CONDENSADA | 0
+
+CAFÈ | 1
+
+CERVESA | 0
+
+FARINA | 1
+
+SUCRE | 6
+
+CARABASSES | 0
+
+NO GLUTEN | 1 caixa
+
+NO LACTOSA | 1 caixa
+
+ALTRES | 4
+
+NADONS
+
+LLET POLS | 0
+
+CREMA | 4
+
+HIGIENE | 91
+
+IOGURT BEGUT (CAIXA) | 1
+
+CREMA DE ARROS | 2
+
+CEREAL | 20
+
+POTITOS | 96
+
+XAMPU | 4
+
+PASTA DE DENTS | 2
+
+LLET DE CREIEXEMENT | 2
+
+BIBERÓ | 1
+
+BODY | 2
+
+MANTES | 2
+
+BOLQUERS NADONS | 32
+
+HIGIENE
+
+BOLQUERS ADULTS | 13
+
+EMPAPADORS | 0
+
+TOVALLOLETES | 0
+
+CAIXES MOCADORS PAPER | 8
+
+TOVALLONS | 0
+
+PAPER WC | 149
+
+HIGIENE MASCULINA | 0
+
+HIGIENE FEMENINA (SABÓ) | 0
+
+ESPONJA AMB SABÓ (PACS) | 0
+
+DENTIFRIC | 53
+
+RESPALLS DENTS | 32
+
+XAMPÚ | 11
+
+SABÓ | 41
+
+CREMA HIDRATANT | 4
+
+COLÒNIA | 0
+
+ESPONGES | 1
+
+TAMPAXA | 16
+
+COMPRESES | 26
+
+POTS ESPESSANTS | 4
+
+DESODORANT | 2
+
+PRODUCTE NETEJA
+
+PRODUCTE | 35
+
+AMONIAC | 17 L
+
+LLEIXIU | 120 L
+
+ESTRIS NETEJA | 128
+
+CUBELLS | 7
+
+BOSSES BROSSA | 14
+
+MONOS TREBALL | 22
+
+BOTES AIGUA | 5
+
+PAPER CUINA | 2
+
+ANIMALS
+
+GOS | 40 KG
+
+GOS HUMIT | 5
+
+GATS | 18 kg
+
+GAT HUMIT | 2
+
+EPIS
+
+MASCARETES QUIRURGUIQUES | 430
+
+MASCARETES FP2 | 144
+
+GUANYS PLÀSTIC DUR | 80
+
+GUANTS | 1313
+
+GEL | 0
+
+HIGROALCOHOLIC LITRES | 15L
+
+HIDROGEL | 52
+
+TOALLITAS DESINFECTANTES | 2
+
+GRANOTES TEBALL | 0
+
+BOTES | 0
+
+ROBA TREBALL | 0
+
+FUNDES PEUS | 0
+
+MONOS FIBRA | 0
+
+ALCOHOL SPRAY | 16
+
+ALCOHOL | 6
+
+BATA FIBRA | 0
+
+ROBA
+
+FUNDES NORDIQUES | 2
+
+SAC DORMIR | 1
+
+MANTES | 24
+
+ALTRES
+
+MATALÀS 90CM | 2
+
+MATALÀS BEBÈ | 1
+
+BANYERA BEBE | 2
+
+CANVIADOR BEBÈ | 1
+
+ROBA
+
+FUNDES NORDIQUES | 2
+
+SAC DORMIR | 1
+
+MANTES | 24
