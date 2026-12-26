@@ -636,21 +636,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 59,
+  "total": 60,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 59,
-  "documents_text": 55,
+  "documents": 60,
+  "documents_text": 56,
   "sense_text": 0,
   "errors": 3,
-  "paraules": 219769,
+  "paraules": 305512,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 793
+  "pagines_pdf": 1100
  },
  "documents": [
   {
@@ -1540,6 +1540,7 @@
    "titol": "Anunci al Portal de Transparència",
    "url": "https://caldesdemalavella.eadministracio.cat/preview-document/4f14bd93-d460-4518-bf1d-d491533e4333",
    "data": null,
+   "pdf": null,
    "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/32e4d24f-06ab-4394-8493-83e1f6ff5ae8/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -1555,6 +1556,7 @@
    "titol": "ANUNCI Pròrroga III Pla de Polítiques de Gènere",
    "url": "https://caldesdemalavella.eadministracio.cat/preview-document/061b4d7b-1b67-4742-8283-45775288991b",
    "data": null,
+   "pdf": null,
    "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/32e4d24f-06ab-4394-8493-83e1f6ff5ae8/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -1570,6 +1572,7 @@
    "titol": "INSTRUCCIÓ per a la implantació d´un sistema d´informació intern ha estat aprovada per resolució de l´alcaldia del dia 30/11/2023",
    "url": "https://caldesdemalavella.eadministracio.cat/preview-document/5eeff66f-b891-4520-83f3-112a816727d8",
    "data": null,
+   "pdf": null,
    "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/65ec0afb-a1b4-4432-afa4-e3a9f40bdf84/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -1766,9 +1769,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ff784b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--58c124",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17033",
+   "titol": "III Pla Igualtat Caldes de Malavella 2019- 2022 diligenciat defintiu",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/d04fa96e-005a-4de8-896d-e3729734c20e",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/32e4d24f-06ab-4394-8493-83e1f6ff5ae8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 85743,
+   "pagines": 307,
+   "extraccio": "mixt",
+   "sha256": "ad230339117f03684338c7881a7e6009acd86aa63a23e51d26b0f828a9b51916",
+   "format": "pdf",
+   "avisos": "1 de 307 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--58c124.md"
   }
  ],
- "pendents": 738,
+ "pendents": 740,
  "avisos": [
   "caldes-de-malavella: 737 dels 797 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
