@@ -1,0 +1,196 @@
+{
+ "municipi": {
+  "ine": "43010",
+  "nom": "Alió",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "https://www.alio.cat",
+  "slug_portal": "alio"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.alio.cat/normativa/reglaments/registre-electronic-de-lajuntament/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.alio.cat/normativa/reglaments/reglament-seu-electronica/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+    "url": "https://www.alio.cat/normativa/urbanisme/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.alio.cat/normativa/reglaments/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.alio.cat/ajuntament/subvencions-otorgades/?page=2"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+    "url": "https://www.alio.cat/normativa/estatuts/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.alio.cat/normativa/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.alio.cat/ajuntament/exposicio-publica/modificacio-puntual-num-4-del-poum-dalio/"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 6,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 6,
+  "documents_text": 4,
+  "sense_text": 2,
+  "errors": 0,
+  "paraules": 16572,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 50
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b0d65a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43010",
+   "titol": "Descarrega l'arxiu adjunt del Reglament del registre electrònic.",
+   "url": "https://www.alio.cat/media/400_normativa/402_normatives_municipals/registre-electronic-de-lajuntament.pdf",
+   "data": null,
+   "pdf": "https://www.alio.cat/media/400_normativa/402_normatives_municipals/registre-electronic-de-lajuntament.pdf",
+   "dins_de": "https://www.alio.cat/normativa/reglaments/registre-electronic-de-lajuntament/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2727,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "24efb603f290d07b67ec27b95f4c2ee4b40c303470fa2218544353a5d1bbfc31",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b0d65a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9008ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43010",
+   "titol": "Descarrega l'arxiu adjunt del reglament de la Seu electrònica de l'Ajuntament d'Alió",
+   "url": "https://www.alio.cat/media/400_normativa/402_normatives_municipals/reglament-seu-electronica.pdf",
+   "data": null,
+   "pdf": "https://www.alio.cat/media/400_normativa/402_normatives_municipals/reglament-seu-electronica.pdf",
+   "dins_de": "https://www.alio.cat/normativa/reglaments/reglament-seu-electronica/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1490,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "49a9d2ae9181b0034a2636738a3b9a75fae169c439fb6af3383b25fec1452146",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9008ff.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--3910ad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "43010",
+   "titol": "Memòria",
+   "url": "https://www.alio.cat/media/000_continguts/400_normativa/urbanisme/poum_memoria.pdf",
+   "data": null,
+   "pdf": "https://www.alio.cat/media/000_continguts/400_normativa/urbanisme/poum_memoria.pdf",
+   "dins_de": "https://www.alio.cat/normativa/urbanisme/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 197,
+   "extraccio": "text-natiu",
+   "sha256": "1b6fbc269900519ef639cca883dcfc62cac18e7fcf8941d779e0228cfebdee3e",
+   "format": "pdf",
+   "avisos": "Document gran (197 pàgines, plànols o imatges): 197 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--007160",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "43010",
+   "titol": "Normativa urbanística",
+   "url": "https://www.alio.cat/media/000_continguts/400_normativa/urbanisme/normativa_urbanistica.pdf",
+   "data": null,
+   "pdf": "https://www.alio.cat/media/000_continguts/400_normativa/urbanisme/normativa_urbanistica.pdf",
+   "dins_de": "https://www.alio.cat/normativa/urbanisme/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 194,
+   "extraccio": "text-natiu",
+   "sha256": "78b3f4ec81a0ccb318c6bc9cecba8471b382854d97954c268445bf373da0f352",
+   "format": "pdf",
+   "avisos": "Document gran (194 pàgines, plànols o imatges): 194 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--910d14",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "43010",
+   "titol": "Memòria social",
+   "url": "https://www.alio.cat/media/000_continguts/400_normativa/urbanisme/poum_memoria_social.pdf",
+   "data": null,
+   "pdf": "https://www.alio.cat/media/000_continguts/400_normativa/urbanisme/poum_memoria_social.pdf",
+   "dins_de": "https://www.alio.cat/normativa/urbanisme/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9486,
+   "pagines": 33,
+   "extraccio": "ocr",
+   "sha256": "017cda32367d4b6322d32cf2f34b9f8f0c552347196f23c214dae996bcd219f9",
+   "format": "pdf",
+   "avisos": "33 de 33 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--910d14.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0d57d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "43010",
+   "titol": "Patrimoni arqueològic",
+   "url": "https://www.alio.cat/media/000_continguts/400_normativa/urbanisme/poum_patrimoni_arqueologic.pdf",
+   "data": null,
+   "pdf": "https://www.alio.cat/media/000_continguts/400_normativa/urbanisme/poum_patrimoni_arqueologic.pdf",
+   "dins_de": "https://www.alio.cat/normativa/urbanisme/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2869,
+   "pagines": 10,
+   "extraccio": "ocr",
+   "sha256": "1216043c5a2f98b3d6988859ed529ab3487e01b546dabb6ccd1f56d56a04b012",
+   "format": "pdf",
+   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0d57d6.md"
+  }
+ ],
+ "pendents": 16,
+ "en_curs": true
+}

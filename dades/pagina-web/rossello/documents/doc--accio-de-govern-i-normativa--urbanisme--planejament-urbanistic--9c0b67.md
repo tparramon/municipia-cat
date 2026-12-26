@@ -1,0 +1,562 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c0b67"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25189"
+titol: "09.VialitatPerfilslongitudinalsII"
+url: "https://www.rossello.cat/fitxers/urbanisme/projecte-durbanitzacio-pmu-1b/09.VialitatPerfilslongitudinalsII.pdf"
+pdf: "https://www.rossello.cat/fitxers/urbanisme/projecte-durbanitzacio-pmu-1b/09.VialitatPerfilslongitudinalsII.pdf"
+pagines: 1
+paraules: 1171
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ESCALA LONGITUDINAL   1/ 1000         
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+P1       0.00
+ 0.00
+ 250.61
+P2       1.01
+ 1.01
+ 251.04
+P3       4.80
+ 3.79
+ 251.05
+P4       8.40
+ 3.59
+ 248.61
+P5       15.95
+ 3.95
+ 248.37
+P6       25.99
+ 10.03
+ 248.13
+P1       0.00
+ 0.00
+ 250.93
+P2       3.60
+ 3.60
+ 250.76
+P3       6.42
+ 2.81
+ 248.94
+P4       16.86
+ 4.86
+ 248.59
+P5       26.80
+ 9.93
+ 248.28
+P6       34.47
+ 7.67
+ 248.04
+P1       0.00
+ 0.00
+ 250.90
+P2       3.80
+ 3.80
+ 250.98
+P3       6.40
+ 2.60
+ 249.54
+P4       9.89
+ 3.49
+ 248.91
+P5       18.70
+ 6.70
+ 248.83
+P6       23.39
+ 4.69
+ 247.38
+P7       26.81
+ 3.42
+ 247.27
+PERFIL  E
+PERFIL  F
+PERFIL  G
+ 230
+ 245
+ 235
+ 240
+ 250
+ 230
+ 245
+ 235
+ 240
+ 230
+ 245
+ 235
+ 240
+ 250.85
+ 250.91
+ 248.13
+ 250.93
+ 250.99
+ 248.28
+ 250.95
+ 251.01
+ 248.05
+ 12.00
+ 12.00
+ 12.00
+ 5,58
+ 3.60
+ 2.11
+PA      
+PA      
+PA      
+250
+ 250
+ESCALA COTES   1/ 200
+P1       0.00
+ 0.00
+ 251.02
+P2       4.29
+ 4.29
+ 250.96
+P3       8.48
+ 4.18
+ 249.52
+P4       21.12
+ 249.44
+P5       30.07
+ 8.94
+ 249.46
+P6       34.74
+ 4.67
+ 246.70
+P7       36.39
+ 1.65
+ 247.02
+P8       42.92
+ 6.53
+ 246.01
+P9       49.66
+ 6.74
+ 245.01
+ 55.01
+ 5.34
+ 245.17
+P11     60.19
+ 5.18
+ 246.47
+P10   
+P1       0.00
+ 0.00
+ 242.88
+P2       9.61
+ 9.61
+ 242.98
+P3       22.78
+ 13.16
+ 243.23
+P4       28.49
+ 5.70
+ 243.46
+P5       31.22
+ 2.73
+ 241.62
+P6       33.44
+ 2.22
+ 241.47
+PERFIL  H
+PERFIL  K
+ 251.02
+ 251.08
+ 247.19
+ 230
+ 245
+ 235
+ 240
+ 230
+ 235
+ 240
+i 0,5
+i -8,0722
+ 242.57
+ 242.24
+i -1,00
+ 12.00
+ 3.52
+ 9.12
+ 251.04
+ 251.06
+ 250.34
+ 249.62
+ 249.24
+ 249.11
+ 248.58
+ 248.04
+ 247.61
+ 250
+P1       0.00
+ 0.00
+ 247.39
+P2       13.75
+ 13.75
+ 246.98
+P3       23.73
+ 9.98
+ 246.94
+P4       36.34
+ 12.60
+ 247.18
+P5       47.75
+ 11.40
+ 247.06
+P6       62.00
+ 14.25
+ 246.97
+P7       73.92
+ 11.91
+ 246.94
+P8       84.26
+ 10.34
+ 246.96
+PERFIL  I
+248.39
+247.65
+ 230
+ 245
+ 235
+ 240
+i - 0,8782
+248.27
+248.18
+248.07
+247.97
+247.85
+247.74
+P1      
+ 0.00
+ 0.00
+ 246.87
+P2      
+ 8.05
+ 8.05
+ 246.18
+P3       12.19
+ 4.14
+ 244.36
+P4       16.21
+ 4.01
+ 244.26
+P5       22.55
+ 6.33
+ 246.09
+P6       28.92
+ 6.37
+ 245.81
+P7       40.50
+ 11.58
+ 245.77
+P8       41.55
+ 1.05
+ 245.02
+P9       47.68
+ 6.12
+ 244.93
+ 48.36
+ 0.67
+ 245.42
+P11      59.36
+ 11.00
+ 245.21
+P12      71.37
+ 12.01
+ 245.08
+P13      82.82
+ 11.44
+ 245.11
+P14      87.01
+ 4.19
+ 245.16
+P15      89.66
+ 2.64
+ 243.63
+P16      98.73
+ 9.07
+ 243.64
+P17     109.40
+ 10.66
+ 243.53
+P18     118.06
+ 8.65
+ 243.50
+P19     124.76
+ 6.69
+ 243.48
+P20     129.04
+ 4.28
+ 243.50
+P21     134.38
+ 5.33
+ 243.40
+P22     141.07
+ 6.69
+ 243.51
+P23     146.38
+ 5.31
+ 243.50
+P24     151.20
+ 4.81
+ 243.13
+P25     156.83
+ 5.62
+ 242.91
+P26     163.68
+ 6.85
+ 243.09
+P27     166.20
+ 2.51
+ 242.16
+P28     173.75
+ 7.55
+ 242.03
+P29     180.24
+ 6.49
+ 241.84
+P30     191.09
+ 10.85
+ 241.98
+P31     200.41
+ 9.31
+ 242.25
+P32     203.04
+ 2.63
+ 243.15
+P33     207.94
+ 4.89
+ 242.79
+P34     221.12
+ 13.17
+ 242.74
+P35     234.98
+ 13.86
+ 243.00
+P36     239.33
+ 4.34
+ 239.93
+P37     250.13
+ 10.80
+ 239.89
+P38     265.90
+ 15.76
+ 239.96
+P39     283.78
+ 17.88
+ 239.91
+P40     298.64
+ 14.85
+ 239.93
+P41     315.16
+ 16.52
+ 240.04
+P42     319.85
+ 4.68
+ 237.43
+P43     320.75
+ 0.90
+ 237.42
+P10
+PERFIL  J
+246.96
+246.66
+240.20
+238.69
+ 230
+ 245
+ 235
+ 240
+i -0,3622
+i - 3,5285
+i - 2,7530
+D
+A
+C
+246.93
+246.92
+246.90
+246.88
+246.86
+246.81
+246.79
+246.74
+246.70
+246.51
+246.42
+246.10
+245.72
+245.42
+245.18
+245.03
+244.84
+244.60
+244.42
+244.25
+244.05
+243.81
+243.72
+243.45
+243.22
+242.84
+242.51
+242.42
+242.25
+241.78
+241.29
+241.14
+240.76
+239.71
+239.30
+238.84
+C
+C
+A
+ESCALA LONGITUDINAL   1/ 1000         
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+ESCALA COTES   1/ 200
+ESCALA LONGITUDINAL   1/ 1000         
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+ESCALA COTES   1/ 200
+ESCALA LONGITUDINAL   1/ 1000         
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+ESCALA COTES   1/ 200
+ESCALA LONGITUDINAL   1/ 1000         
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+ESCALA COTES   1/ 200
+ESCALA LONGITUDINAL   1/ 1000         
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+ESCALA COTES   1/ 200
+ESCALA LONGITUDINAL   1/ 1000         
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+ESCALA COTES   1/ 200
+P1      0.00
+0.00
+251.17
+ 230
+ 245
+ 235
+ 240
+ESCALA LONGITUDINAL   1/ 1000         
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+ESCALA COTES   1/ 200
+250
+251.17
+ 35.86
+ 35.86
+251.80
+251.59
+  0.00
+ 0.00
+ 230
+ 245
+ 235
+ 240
+ 250
+PERFIL M
+ESCALA LONGITUDINAL   1/ 1000         
+ESCALA COTES   1/ 200
+PERFIL
+   A ORIGEN
+   PARCIALS
+   TERRENY
+   RASANT
+   DISTANCIES
+COTES
+250.53
+250.98
+P1      
+P2      
+A
+PERFIL  M
+CARLES R. GUERRERO  SALA
+arquitecte
+5$021%$7$//$526(//Ï
+arquitecte
+-2$16('Ï62/e
+arquitecte
+9
+U061041
+a  r  q  u  i  t  e  c  t  e  s
+-2$16('Ï62/e
+C/ Prat de la Riba, 74
+25430 JUNEDA
+Tel.  973 151 371
+E-mail: joansedo@coac.net
+CARLES R. GUERRERO SALA
+&3UHVLGHQW0DFLjELV
+25244  FONDARELLA
+Tel.    973 245 342
+E-mail: c-guerrero@coac.net
+5266(//Ï
+(/6(*5,¬//(,'$
+MAIG ... 2016
+-817$'(&203(16$&,Ï
+308E'(5266(//Ï
+5$021%$7$//$526(//Ï
+&9LOD$QWzQLDU%
+25007 LLEIDA
+Tel.  973 245 342
+E-mail: rbatalla@coac.net
+;$9,(5%8,;$'(5$0,5Ï
+Av. Rambla Ferran, 20 3r 3a
+25007 LLEIDA
+Tel.  609 305 994
+E-mail: oficina@tallertecnic.cat
+;$9,(5%8,;$'(5$0,5Ï
+HQJLQ\HUWqFQLFLQGXVWULDOHOqFWULF
+DIN A3   1/2000
+DIN A1   1/1000
+Vialitat . Perfils longitudinals  II
+

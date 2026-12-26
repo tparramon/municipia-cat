@@ -2192,20 +2192,6 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "17140",
-   "titol": "BOP de Girona, núm. 195 del dia 11 d'octubre de 2016",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf",
-   "data": "2016",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2242,6 +2228,38 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "17140",
+   "titol": "BOP de Girona, núm. 195 del dia 11 d'octubre de 2016",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf",
+   "data": "2016",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "17140",
+   "titol": "Ordenança reguladora del servei de taxi",
+   "url": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 9676,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "845e7e2771e5fe94a46faf565a7d6c4116b0aaece1fa550ab6217cc582b53f7d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2276,24 +2294,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "17140",
-   "titol": "Ordenança reguladora del servei de taxi",
-   "url": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/0/Ordenan%C3%A7a+reguladora+del+servei+de+taxi.pdf/82633a09-59b5-44a1-ba8f-4d2004f4fd1d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 9676,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "845e7e2771e5fe94a46faf565a7d6c4116b0aaece1fa550ab6217cc582b53f7d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--827624.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1658d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2324,39 +2324,6 @@
      ]
     },
     "detall": "OF núm 2 IAE"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 3 Vehicles tracció mecànica",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 3246,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "dea7fdfc0aaf3495b26bf5c6a298ed4cfd76293538221f5a05f1b82a179235f8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c.md",
-   "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ]
-    },
-    "detall": "OF núm 3 Vehicles tracció mecànica"
    }
   },
   {
@@ -2393,36 +2360,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF num 5 Construccions, instal·lacions i obres",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb",
+   "titol": "OF núm 3 Vehicles tracció mecànica",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+3+Vehicles+tracci%C3%B3+mec%C3%A0nica.pdf/510c349d-7e18-4b6f-b9a7-ab175286c9d8",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 3937,
+   "paraules": 3246,
    "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "bcc0f28bde060fbddf20f6ac2c25fe7d94b9ab766769793d1669dffb2b18da83",
+   "sha256": "dea7fdfc0aaf3495b26bf5c6a298ed4cfd76293538221f5a05f1b82a179235f8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c.md",
    "classificacio": {
     "codis": [
-     "ICIO"
+     "IVTM"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 1.0,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
-     "ICIO": [
-      "5"
+     "IVTM": [
+      "3"
      ]
     },
-    "detall": "OF num 5 Construccions, instal·lacions i obres"
+    "detall": "OF núm 3 Vehicles tracció mecànica"
    }
   },
   {
@@ -2459,36 +2426,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF núm 7 Taxa expedició documents administratius",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "titol": "OF num 5 Construccions, instal·lacions i obres",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+num+5+Construccions%2C+instal%C2%B7lacions+i+obres.pdf/2e84acb5-2783-47a3-bf58-62939b2084fb",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1907,
-   "pagines": 5,
+   "paraules": 3937,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "f2f53f599c9f99d10ecabccd9d47d46745eddf47c99c7ad49c5f911694df71b7",
+   "sha256": "bcc0f28bde060fbddf20f6ac2c25fe7d94b9ab766769793d1669dffb2b18da83",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95a497.md",
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS"
+     "ICIO"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-DOCUMENTS": [
-      "7"
+     "ICIO": [
+      "5"
      ]
     },
-    "detall": "OF núm 7 Taxa expedició documents administratius"
+    "detall": "OF num 5 Construccions, instal·lacions i obres"
    }
   },
   {
@@ -2555,6 +2522,39 @@
      ]
     },
     "detall": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 7 Taxa expedició documents administratius",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1907,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f2f53f599c9f99d10ecabccd9d47d46745eddf47c99c7ad49c5f911694df71b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "OF núm 7 Taxa expedició documents administratius"
    }
   },
   {
@@ -2788,39 +2788,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7a826",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 17 Taxa casal infantil i casal estiu",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+17+Taxa+casal+infantil+i+casal+estiu.pdf/c55ed404-2b07-449b-a3ae-3957ebe4ae31",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+17+Taxa+casal+infantil+i+casal+estiu.pdf/c55ed404-2b07-449b-a3ae-3957ebe4ae31",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1095,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "6d0a91fb1c5722d496948ff017a0c34ca4a6d0af7b1591d937d6669ece06f08c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7a826.md",
-   "classificacio": {
-    "codis": [
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "TX-ENSENYAMENT": [
-      "17"
-     ]
-    },
-    "detall": "OF núm 17 Taxa casal infantil i casal estiu"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed5080",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2887,32 +2854,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17e93b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7a826",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF núm. 20 Preu públic prestació servei obertura i manteniment franja de prevenció d'incendis forestals",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm.+20+Preu+p%C3%BAblic+prestaci%C3%B3+servei+obertura+i+manteniment+franja+de+prevenci%C3%B3+d%27incendis+forestals.pdf/06161b63-f64b-4526-8545-5effae4bacd0",
+   "titol": "OF núm 17 Taxa casal infantil i casal estiu",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+17+Taxa+casal+infantil+i+casal+estiu.pdf/c55ed404-2b07-449b-a3ae-3957ebe4ae31",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm.+20+Preu+p%C3%BAblic+prestaci%C3%B3+servei+obertura+i+manteniment+franja+de+prevenci%C3%B3+d%27incendis+forestals.pdf/06161b63-f64b-4526-8545-5effae4bacd0",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+17+Taxa+casal+infantil+i+casal+estiu.pdf/c55ed404-2b07-449b-a3ae-3957ebe4ae31",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 695,
+   "paraules": 1095,
    "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "c15c3631aa5c850521bc1a4017210ba49aba47f9ae0242bd72dd50d86f353ee1",
+   "sha256": "6d0a91fb1c5722d496948ff017a0c34ca4a6d0af7b1591d937d6669ece06f08c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17e93b.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7a826.md",
    "classificacio": {
     "codis": [
-     "TX-ACTIVITATS",
-     "TX-ESPECTACLES"
+     "TX-ENSENYAMENT"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "detall": "OF núm. 20 Preu públic prestació servei obertura i manteniment franja de prevenció d'incendis forestals"
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "17"
+     ]
+    },
+    "detall": "OF núm 17 Taxa casal infantil i casal estiu"
    }
   },
   {
@@ -2946,6 +2917,35 @@
      ]
     },
     "detall": "OF núm 21 Taxa subministrament informació ambiental"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17e93b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm. 20 Preu públic prestació servei obertura i manteniment franja de prevenció d'incendis forestals",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm.+20+Preu+p%C3%BAblic+prestaci%C3%B3+servei+obertura+i+manteniment+franja+de+prevenci%C3%B3+d%27incendis+forestals.pdf/06161b63-f64b-4526-8545-5effae4bacd0",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm.+20+Preu+p%C3%BAblic+prestaci%C3%B3+servei+obertura+i+manteniment+franja+de+prevenci%C3%B3+d%27incendis+forestals.pdf/06161b63-f64b-4526-8545-5effae4bacd0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 695,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c15c3631aa5c850521bc1a4017210ba49aba47f9ae0242bd72dd50d86f353ee1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17e93b.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "detall": "OF núm. 20 Preu públic prestació servei obertura i manteniment franja de prevenció d'incendis forestals"
    }
   },
   {
@@ -3027,24 +3027,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2014 - ORDENANÇA GENERAL DE CIRCULACIÓ",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+GENERAL+DE+CIRCULACI%C3%93.pdf/56df6965-9e12-4383-8539-bc0da259c191",
-   "data": "2014",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+GENERAL+DE+CIRCULACI%C3%93.pdf/56df6965-9e12-4383-8539-bc0da259c191",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 25140,
-   "pagines": 51,
-   "extraccio": "text-natiu",
-   "sha256": "79a0a8ac87708b7aab46c6ffae4745532b20ba2158fd11322eddc438d00e95d9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3063,22 +3045,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17140",
-   "titol": "2013 - REGLAMENT REGULADOR DELS MERCATS SETMANALS DEL TERME MUNICIPAL DEL PORT DE LA SELVA",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+REGULADOR+DELS+MERCATS+SETMANALS+DEL+TERME+MUNICIPAL+DEL+PORT+DE+LA+SELVA.pdf/665c50ab-6dcf-4e8a-94b1-2970ca52d61e",
-   "data": "2013",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+REGULADOR+DELS+MERCATS+SETMANALS+DEL+TERME+MUNICIPAL+DEL+PORT+DE+LA+SELVA.pdf/665c50ab-6dcf-4e8a-94b1-2970ca52d61e",
+   "titol": "2014 - ORDENANÇA GENERAL DE CIRCULACIÓ",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+GENERAL+DE+CIRCULACI%C3%93.pdf/56df6965-9e12-4383-8539-bc0da259c191",
+   "data": "2014",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+GENERAL+DE+CIRCULACI%C3%93.pdf/56df6965-9e12-4383-8539-bc0da259c191",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 5378,
-   "pagines": 15,
+   "paraules": 25140,
+   "pagines": 51,
    "extraccio": "text-natiu",
-   "sha256": "4ba1b22c7c4d9e1780bd99e9038ad4606e8a60d1dcb2f131f3dd92968148bbb1",
+   "sha256": "79a0a8ac87708b7aab46c6ffae4745532b20ba2158fd11322eddc438d00e95d9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7",
@@ -3097,6 +3079,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a063a7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17140",
+   "titol": "2013 - REGLAMENT REGULADOR DELS MERCATS SETMANALS DEL TERME MUNICIPAL DEL PORT DE LA SELVA",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+REGULADOR+DELS+MERCATS+SETMANALS+DEL+TERME+MUNICIPAL+DEL+PORT+DE+LA+SELVA.pdf/665c50ab-6dcf-4e8a-94b1-2970ca52d61e",
+   "data": "2013",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2013+-+REGLAMENT+REGULADOR+DELS+MERCATS+SETMANALS+DEL+TERME+MUNICIPAL+DEL+PORT+DE+LA+SELVA.pdf/665c50ab-6dcf-4e8a-94b1-2970ca52d61e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 5378,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "4ba1b22c7c4d9e1780bd99e9038ad4606e8a60d1dcb2f131f3dd92968148bbb1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c1714",
@@ -3190,25 +3190,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c78c77.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--69ed78",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "DAE_PEUcampingPortVall-signat",
-   "url": "https://seu-e.cat/documents/2091992/7625489/DAE_PEUcampingPortVall-signat.pdf/ad2e58b9-5a4c-47b1-ab9b-d2dd1d2aa3e5",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/7625489/DAE_PEUcampingPortVall-signat.pdf/ad2e58b9-5a4c-47b1-ab9b-d2dd1d2aa3e5",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 22437,
-   "pagines": 90,
-   "extraccio": "mixt",
-   "sha256": "213af7f9a10a3b43be4965cbbc4b4f81bc1175434cc60e5ace3d4c57017c6a51",
-   "format": "pdf",
-   "avisos": "5 de 90 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--69ed78.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--d37427",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3226,6 +3207,25 @@
    "avisos": "6 de 151 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--d37427.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--69ed78",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "DAE_PEUcampingPortVall-signat",
+   "url": "https://seu-e.cat/documents/2091992/7625489/DAE_PEUcampingPortVall-signat.pdf/ad2e58b9-5a4c-47b1-ab9b-d2dd1d2aa3e5",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/7625489/DAE_PEUcampingPortVall-signat.pdf/ad2e58b9-5a4c-47b1-ab9b-d2dd1d2aa3e5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 22437,
+   "pagines": 90,
+   "extraccio": "mixt",
+   "sha256": "213af7f9a10a3b43be4965cbbc4b4f81bc1175434cc60e5ace3d4c57017c6a51",
+   "format": "pdf",
+   "avisos": "5 de 90 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--69ed78.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e4a0f0",
@@ -3412,39 +3412,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b1dc65.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "Plànols Pla Especial",
-   "url": "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb0875-dc96-4564-b016-de40ef3fa708",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb0875-dc96-4564-b016-de40ef3fa708",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 2773,
-   "pagines": 18,
-   "extraccio": "mixt",
-   "sha256": "68c2559896c290c3adcdc7795eafed6e6535a248553b80ac10c4ea20fcdb1855",
-   "format": "pdf",
-   "avisos": "17 de 18 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa56e7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17140",
-   "titol": "Pla Especial Aprovacio Inicial",
-   "url": "https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd (https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd: ZIP que no sabem llegir a https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6180d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3462,6 +3429,39 @@
    "avisos": "40 de 97 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6180d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--aa56e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "Pla Especial Aprovacio Inicial",
+   "url": "https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd (https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-af90-178b7c9919dd: ZIP que no sabem llegir a https://seu-e.cat/documents/2091992/6338814/Pla+Especial+Aprovacio+Inicial/d5543a07-899c-41c4-)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "17140",
+   "titol": "Plànols Pla Especial",
+   "url": "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb0875-dc96-4564-b016-de40ef3fa708",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/6338970/Pl%C3%A0nols+Pla+Especial/c4bb0875-dc96-4564-b016-de40ef3fa708",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 2773,
+   "pagines": 18,
+   "extraccio": "mixt",
+   "sha256": "68c2559896c290c3adcdc7795eafed6e6535a248553b80ac10c4ea20fcdb1855",
+   "format": "pdf",
+   "avisos": "17 de 18 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--43cf3b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--0e625b",
@@ -3592,6 +3592,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ecc5c9.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--037b47",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17140",
+   "titol": "anunci BOP contractació personal temporal",
+   "url": "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+personal+temporal.pdf/0d3420b6-a462-4a5d-ae60-73f74d58945e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+personal+temporal.pdf/0d3420b6-a462-4a5d-ae60-73f74d58945e",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 134,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "60b3ffb3672d227d84ba0b1a93dfaf166aa944f18fe27d7c9908d3dc5d3493c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--037b47.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fcbca9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -3609,24 +3627,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fcbca9.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--037b47",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17140",
-   "titol": "anunci BOP contractació personal temporal",
-   "url": "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+personal+temporal.pdf/0d3420b6-a462-4a5d-ae60-73f74d58945e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/6075078/anunci+BOP+contractaci%C3%B3+personal+temporal.pdf/0d3420b6-a462-4a5d-ae60-73f74d58945e",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 134,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "60b3ffb3672d227d84ba0b1a93dfaf166aa944f18fe27d7c9908d3dc5d3493c3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--037b47.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--ba29a3",
