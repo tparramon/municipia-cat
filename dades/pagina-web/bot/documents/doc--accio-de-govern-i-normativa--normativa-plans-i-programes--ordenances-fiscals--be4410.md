@@ -1,0 +1,117 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be4410"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "43032"
+titol: "10 Taxa recollida escombraries"
+url: "https://bot.altanet.org/sites/bot/files/recursos/anunci_definitiu.pdf"
+pdf: "https://bot.altanet.org/sites/bot/files/recursos/anunci_definitiu.pdf"
+pagines: 4
+paraules: 1047
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **AJUNTAMENT DE BOT** 
+
+# **ANUNCI** 
+
+En no haver-se presentat reclamacions durant el termini d'exposició al públic, queda automàticament elevat a definitiu l'Acord plenari inicial aprovatori de l'Ordenança fiscal núm. 10 reguladora de la taxa per recollida d’escombraries, el text íntegre de la qual es fa públic, per al seu general coneixement i en compliment del que es disposa en l'article 70.2 de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, en relació amb l'article 66.1 del Reglament d'obres, activitats i serveis dels ens locals aprovat per Decret 179/1995, de 13 de juny. 
+
+# **<u>« ORDENANÇA FISCAL NÚM. 10 REGULADORA DE LA TAXA PER RECOLLIDA D’ESCOMBRARIES</u>** 
+
+# **<u>Article 1. Fonament i naturalesa</u>** 
+
+A l’empara del que estableixen els articles 57 i 20.4 t), del text refós de la Llei reguladora de les Hisendes Locals aprovat per Reial Decret Legislatiu 2/2004, de 5 de març (TRHL), i de conformitat amb el que disposen els articles 15 a 19 de l’esmentat text legal, aquest Ajuntament estableix la taxa per recollida d’escombraries, que es regirà per aquesta ordenança fiscal. 
+
+# **<u>Article 2. Fet imposable</u>** 
+
+1. Constitueix el fet imposable de la taxa la prestació dels servei de recepció obligatòria de recollida domiciliària d’escombraries i residus sòlids urbans d’habitatges, allotjaments i locals o establiments on s’hi efectuïn activitats industrials, comercials, professionals, artístiques i de serveis. 
+
+2. A aquest efecte, es consideren escombraries domiciliàries i residus sòlids urbans les restes i les deixalles alimentàries o els detritus que procedeixen de la neteja normal dels locals o d’habitatges i s’exclouen d’aquest concepte els residus de tipus industrial, les runes d’obres, els detritus humans, les matèries i els materials contaminats, corrosius, perillosos o els que la seva recollida o abocament requereixin l’adopció de mesures especials higièniques, profilàctiques o de seguretat. 
+
+3. No està subjecte a la taxa la prestació, de caràcter voluntari i a instància de part, dels serveis següents: 
+
+- a) Recollida d’escombraries i residus no qualificats de domiciliaris i els urbans d’indústries, hospitals i laboratoris. 
+
+Plaça de l’Església, 1 Tel. 977 428 077 Fax 977 428 067 **43785 BOT**
+
+<!-- pàgina 2 -->
+
+# **AJUNTAMENT DE BOT** 
+
+- b) Recollida d’escòries i cendres de calefaccions centrals. 
+
+- c) Recollida de runes d’obres. 
+
+# **<u>Article 3. Subjectes passius</u>** 
+
+1. Son subjectes passius contribuents les persones físiques o jurídiques i les entitats a què es refereix l’article 33 de la Llei General Tributària, que ocupin o utilitzin els habitatges i els locals situats en els llocs, places, carrers o vies públiques en què el servei es realitzi, bé sigui a títol de propietari o d’usufructuari, d’habitant, d’arrendatari o, fins i tot, de precari. 
+
+2. Tindrà la consideració de subjecte passiu substitut del contribuent el propietari dels habitatges o locals, el qual podrà repercutir, si s’escau, les quotes satisfetes sobre els usuaris, que són els beneficiaris del servei. 
+
+# **<u>Article 4. Responsables</u>** 
+
+1. Respondran solidàriament de les obligacions tributàries del subjecte passiu les persones físiques i jurídiques a què es refereixen els articles 38.1 i 39 de la Llei General Tributària. 
+
+2. Seran responsables subsidiaris els administradors de les societats i els síndics, els interventors o liquidadors de fallides, concursos, societats i entitats en general, en els supòsits i amb l’abast que assenyala l’article 40 de la Llei General Tributària. 
+
+# **<u>Article 5. Exempcions</u>** 
+
+No es reconeixen altres exempcions o beneficis fiscals que els establerts legalment. 
+
+# **<u>Article 6.  Quota tributària</u>** 
+
+1. La quota tributària consistirà en una quantitat per unitat de local, que es determinarà en funció de la naturalesa i el destí dels immobles. 
+
+2. A aquest efecte, s’aplicarà la tarifa següent: 
+
+|Habitatge ocupat habitualment (per cada habitant empadronat)|**35,65€**|
+|---|---|
+|Habitatge ocupat temporalment (per cada habitatge)|**86,25€**|
+|Allotjaments turístics i comerços|**155,25€**|
+|Establiments industrials|**212,75€**|
+|Bars i restaurants|**218,50€**|
+
+<!-- pàgina 3 -->
+
+# **AJUNTAMENT DE BOT** 
+
+Càmping **4.025,00€** 
+
+3. Les quotes fixades en la tarifa tenen caràcter irreduïble i corresponen a un any. 
+
+# **<u>Article 7. Meritació</u>** 
+
+1. La Taxa s’acredita i neix l’obligació de contribuir des del moment en què s’iniciï la realització del servei, que hom entendrà iniciat, atesa la seva naturalesa de recepció obligatòria, quan el servei municipal de recollida d’escombraries domiciliàries en els carrers o llocs on figurin els habitatges o locals utilitzats pels contribuents subjectes a la taxa estigui establert i en funcionament. 
+
+2.   Una vegada s’hagi establert i funcioni el servei esmentat, les quotes s’acreditaran els dies 1 de gener i 1 de juliol de cada any. 
+
+# **<u>Article 8. Declaració i ingrés</u>** 
+
+1.  Dintre dels trenta dies hàbils següents a la data en què s’acrediti per primera vegada la taxa, els subjectes passius formalitzaran la seva inscripció en matrícula i presentaran, a aquest efecte, la declaració d’alta corresponent i ingressaran, simultàniament, la quota del semestre corresponent. 
+
+2.  Quan es conegui, d’ofici o per comunicació dels interessats, qualsevol variació de les dades que figuren a la matrícula, s’hi efectuaran les modificacions corresponents, que tindran efecte a partir del període de cobrament següent al de la data en què s’hagi realitzat la declaració. 
+
+3.  El cobrament de les quotes s’efectuarà semestralment, mitjançant un rebut derivat de la matrícula. 
+
+# **<u>Article 9.Infraccions i sancions</u>** 
+
+En tot allò relatiu a la qualificació d’infraccions tributàries i de les sancions que els corresponguin en cada cas, hom s’ajustarà al que disposen els articles 77 i següents de la Llei General Tributària. 
+
+# **DISPOSICIÓ FINAL** 
+
+Aquesta ordenança fiscal, aprovada pel Ple en sessió celebrada a Bot a 30 d’octubre de 2024 comença a regir el dia 1 de gener de 2025, i continua vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats, resten vigents.
+
+<!-- pàgina 4 -->
+
+# **AJUNTAMENT DE BOT** 
+
+Bot, a data de la signatura electrònica 
+
+Alcaldessa, Núria Mulet Mulet 
+
+NÚRIA MULET Digitally signed by NÚRIA MULET MULET - DNI MULET - DNI 47856284T 47856284T (SIG) Date: 2024.12.24 (SIG) 09:15:35 +01'00'
+
