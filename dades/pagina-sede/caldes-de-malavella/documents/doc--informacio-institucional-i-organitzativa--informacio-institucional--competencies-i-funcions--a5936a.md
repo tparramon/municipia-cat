@@ -1,0 +1,374 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a5936a"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "17033"
+titol: "RESUM DE LES DECLARACIONS DE BÉNS PATRIMONIALS 2023"
+url: "https://caldesdemalavella.eadministracio.cat/preview-document/baa4b09c-dfd8-4e2c-a9a1-71343caeb823"
+pdf: "https://caldesdemalavella.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoROP2Ry0irnATDVQvFxsOl56ZbvqUO3GiJ79f7f4ea8KljVWF1QgyoReOPUo72M8GxBcahb6P1Bdm4H3A-xDMzx0681UlK_VzxiOHeGuinyxgiBaaM5Z6d_U3SKfIZBO202mi32WSqO-c8WPmX8en0.pdf"
+pagines: 2
+paraules: 723
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+RESUM DE LES DECLARACIONS DE BÉNS PATRIMONIALS -CALDES DE MALAVELLA  (1)
+Actualitzat a 
+05/07/2023
+PATRIMONI INMOBILIARI
+AUTOMOBILS
+DIPÒSITS BANCARIS
+PARTICIPACIONS, VALORS, ACCIONS, FONS D'INVERSIONS
+REGIDORS
+DATA 
+DECLARACIÓ
+TIPUS,  MUNICIPI
+TITULARITAT
+%
+ANY 
+ADQUISICIÓ/ 
+FONS D'INGRÉS
+HIPOTECA 
+VINCULADA/ 
+CRÈDITS
+MARCA, 
+MODEL
+ANY 
+MATRICUL
+ACIÓ
+CODI ENTITAT
+TIPUS
+TITULARITAT%
+SOCIETAT%
+TIPUS
+ENTITAT
+SALVADOR BALLIU 
+TORROELLA
+16/06/2023
+APARTAMENT, Platja 
+d'Aro
+50%
+ROLLS-ROYCE
+LA CAIXA
+50%
+TAXIS I MICROBUSOS 
+BALLIU SL, 50%
+CASA, Caldes de Malavella
+100%
+SEAT 600 E
+SABADELL
+100%
+RENOVAT PRIVAT SL, 100% 
+CASA, Caldes de Malavella
+50%
+SEAT 600 D
+SANTANDER
+50%
+GIRONA-COSTA BRAVA 
+BETTER SL
+CASA, Caldes de Malavella
+100%
+SEAT PANDA
+PLANS ESTALVI
+PIS, Caldes de Malavella
+50%
+CB CREIXEM
+NAU, Caldes de Malavella
+50%
+FINCA RÚSTICA, Caldes de 
+Malavella
+50%
+PARCEL·LA, Aigües Bones, 
+Caldes de Malavella
+50%
+PARCEL·LA, Sant Esteba, 
+Caldes de Malavella
+50%
+NAU, Caldes de Malavella
+50%
+PIS, Caldes de Malavella
+100%
+PIS, Caldes de Malavella
+100%
+PARCEL·LA, Llac del 
+Cigne, Caldes de Malavella
+50%
+PARCEL·LA, Aigües Bones, 
+Caldes de Malavella
+50%
+SERGI MIR MIQUEL
+15/06/2023
+PIS, Caldes de Malavella
+50%
+ANY 2000
+SÍ
+CAIXABANK
+50%
+CAIXABANK
+33%
+CAIXABANK
+100%
+AÏDA ROVIRA BALLIU
+16/06/2023
+HABITATGE, Caldes de 
+Malavella
+100%
+HERÈNCIA ANY 
+2023
+VOLKSWAGEN 
+GOLF
+ANY 2014
+BBVA
+50%
+BBVA, 50%
+VALORS
+HABITATGE, Caldes de 
+Malavella
+50%
+HERÈNCIA ANY 
+2023
+BBVA
+100%
+CAIXABANK, 100%
+FONS D'INVERSIÓ
+SOLAR, Riudarenes
+50%
+HERÈNCIA ANY 
+2023
+CAIXABANK
+50%
+CAIXABANK, 100%
+PLANS DE PENSIONS
+HABITATGE, Riudarenes
+25%
+HERÈNCIA ANY 
+2018
+CAIXABANK
+50%
+CAIXABANK, 50%
+VALORS
+CAIXABANK
+100%
+ENCARNA QUESADA 
+MOLINERO
+16/06/2023
+BÉ URBÀ, Salt
+100%
+ANY 2006
+SÍ
+VOLVO
+ANY 2021
+BBVA
+100%
+FONS D'INVERSIÓ, 100%
+BÉ URBÀ, Caldes de 
+Malavella
+50%
+ANY 2010
+SÍ
+ALEX TOLDRÀ PARIENTE
+16/06/2023
+CASA, Caldes de Malavella
+50%
+29/06/2010
+SÍ
+RENAULT, 
+SCENIC
+ANY 2012
+BBVA
+50%
+FONS BBVA QUALITY
+CASA, Caldes de Malavella
+50%
+04/06/2021
+SÍ
+VESPA, PK 75
+ANY 2023
+BBVA
+100%
+BBVA
+50%
+Codi Validació: 6LLM9YCP6EE36XQL9KKG67DP3 
+Verificació: https://caldesdemalavella.eadministracio.cat/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 1 de 2 
+MARIA CASADEVALL VIÑAS (1 de 1)
+Secretària
+Data Signatura: 30/08/2023
+HASH: 6fa7eeb871d668c8327aeeb3e7551b48
+
+<!-- pàgina 2 -->
+
+MARC MARTÍNEZ COMAS
+16/06/2023
+PIS, Girona
+100%
+22/12/2008
+SÍ
+SUZUKI SX4
+ANY 2007
+CAIXABANK
+COMPTE 
+CORRENT
+100%
+ACCIONS CAIXABANK
+PLAÇA PARKING, Girona
+50%
+20/12/2016
+CAIXABANK, 100%
+PLA DE PENSIONS
+CASA, Caldes de Malavella
+100%
+HERÈNCIA 
+11/02/2021
+SOLAR, Caldes de Malavella
+100%
+HERÈNCIA 
+11/02/2021
+ANNA SALADO PRATSEVALLS
+16/06/2023
+CASA, Caldes de Malavella
+50%
+23/03/2019
+SÍ
+MEDIOLANUM
+COMPTE 
+CORRENT
+100%
+MEDIOLANUM, 100%
+PLA PENSIONS
+LA CAIXA
+COMPTE 
+CORRENT
+50%
+ALBERT SALADO 
+PRATSEBALLS
+16/06/2023
+SEAT ATECA
+MEDIOLANUM
+100%
+JOANA CÁCERES GAMERO
+16/06/2023
+IMMOBLE, Caldes de 
+Malavella
+50%
+ANY 2022
+SÍ
+YAMAHA YBR 
+125
+ANY 2013
+ING
+100%
+PLA PENSIONS
+CAIXABANK
+50%
+JOSEP MARIA FUGAROLAS 
+TIMONEDA
+16/06/2023
+CASA, Caldes de Malavella
+50%
+ANY 2017
+RENAULT 
+KOLEOS
+ANY 2011
+LA CAIXA
+50%
+LA CAIXA 
+CASA, Caldes de Malavella
+50%
+ANY 2001
+LA CAIXA
+50%
+LA CAIXA 
+PIS, Cardedeu
+50%
+ANY 1998
+LA CAIXA
+100%
+NATIONALE 
+NEDERLANDEN
+NATIONALE 
+NEDERLANDEN
+100%
+ALIANZ
+PLA DE PENSIONS
+NATIONALE 
+NEDERLANDEN
+100%
+MARIA MERCÈ FERRER 
+MASCORT
+16/06/2023
+CASA, Caldes de Malavella
+50%
+ANY 1994
+SEAT IBIZA
+ANY 2017
+CAIXABANK
+50%
+CAIXABANK
+VALORS ACC
+CASA, Cassà de la Selva
+50%
+ANY 2013
+CAIXABANK
+PLA DE PENSIONS 
+LABORAL
+SOLAR, Cassà de la Selva
+25%
+ANY 2013
+CAIXABANK
+PLA DE PENSIONS 
+PERSONAL
+MAGATZEM, Cassà de la 
+Selva
+25%
+ANY 2013
+FONS D'INVERSIÓ
+VIDACAIXA SA DE 
+SEGUROS Y REASEGUROS
+ANA BÉLEN LÓPEZ SOTO
+16/06/2023
+HABITATGE, Caldes de 
+Malavella
+50%
+28/02/2001
+SÍ
+FIAT 500L
+ANY 2019
+LA CAIXA
+100%
+RILOCEA SERVEIS SL, 45%
+PROPIETÀRIA 
+PARTICIPACIONS
+HABITATGE, Cabra del 
+Santo Cristo
+50%
+16/12/2003
+SÍ
+LA CAIXA
+100%
+PLAÇA GARATGE, Cabra 
+del Santo Cristo
+50%
+16/12/2003
+BANC 
+SABADELL
+100%
+BANC 
+SABADELL
+100%
+CARMELO VICO MENDOZA
+16/06/2023
+CASA, Caldes de Malavella
+50%
+ANY 1999
+PIS, Barcelona
+50%
+ANY 1980
+SÍ
+(1) Elaborat a partir de les declaracions presentades pels membres de la Corporació
+Codi Validació: 6LLM9YCP6EE36XQL9KKG67DP3 
+Verificació: https://caldesdemalavella.eadministracio.cat/ 
+Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 2 de 2
+
