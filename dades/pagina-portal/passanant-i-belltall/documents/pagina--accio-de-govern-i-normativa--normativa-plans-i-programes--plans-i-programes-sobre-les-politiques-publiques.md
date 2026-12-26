@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/passanantibelltall/govern-obert-i-transparencia/a
 data: "2026-08-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 48
+paraules: 45
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Pla d'actuació municipal de l'habitatge](https://seu-e.cat/documents/1270295/18961432/Pla+d%27actuaci%C3%B3+municipal+de+l%27habitatge/848b185c-5900-4d4d-aca7-c66171c5c97a)
 
@@ -26,5 +26,3 @@ motor: "3"
 - [Descarrega Bases subvencions municipals 2026](https://seu-e.cat/documents/1270295/18961432/Bases+subvencions+municipals+2026/dc552966-be30-4e57-98cb-7f21f1d8ecdd)
 
 - [Descarrega Bases subvenciones municipales 2026](https://seu-e.cat/documents/1270295/18961432/Bases+subvenciones+municipales+2026/46effa73-8066-4d29-81dc-135d4c70bfdd)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/passanantibelltall/indicadors-de-transparencia)

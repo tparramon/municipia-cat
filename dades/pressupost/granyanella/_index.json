@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/granyanella/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
-  "total": 65,
-  "amb_text": 65,
-  "sense_document": 0,
+  "total": 63,
+  "amb_text": 62,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 72,
-  "ocr": 0
+  "pagines": 68,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-05a397",
@@ -711,23 +713,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6944126"
   },
   {
-   "id": "PR-2017-b862d1",
+   "id": "PR-2017-50b35d",
    "titol": "Pressupost i plantilla per a l'any 2016",
    "data": "2017-08-25",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_165_6160",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_165_6160",
-   "fitxer": "documents/PR-2017-b862d1.md",
-   "pagines": 1,
-   "paraules": 141,
-   "sha256": "b55cfb6193ec5c5f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://cido.diba.cat/normativa_local/6379621",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fitxa del CIDO no té cap publicació al butlletí.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6379621"
+   "fitxa": null
   },
   {
    "id": "PR-2017-3e0eb0",
@@ -749,25 +751,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6944126"
   },
   {
-   "id": "PR-2016-3b078d",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva (BOPL 233)",
-   "data": "2016-12-05",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_233_8092",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_233_8092",
-   "fitxer": "documents/PR-2016-3b078d.md",
-   "pagines": 2,
-   "paraules": 340,
-   "sha256": "90caa5a17e962d38",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6379621"
-  },
-  {
    "id": "PR-2016-b008fa",
    "titol": "Pressupost i plantilla per a l'any 2015",
    "data": "2016-06-28",
@@ -785,25 +768,6 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/6031289"
-  },
-  {
-   "id": "PR-2016-c4d818",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPL 83)",
-   "data": "2016-05-02",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_83_2961",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_83_2961",
-   "fitxer": "documents/PR-2016-c4d818.md",
-   "pagines": 1,
-   "paraules": 190,
-   "sha256": "3c67fa1d3e254625",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6379621"
   },
   {
    "id": "PR-2015-2f3ca9",

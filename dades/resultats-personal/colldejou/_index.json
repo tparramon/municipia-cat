@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/colldejou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 16,
   "amb_text": 15,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 78,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2024-dec29b",
@@ -285,7 +287,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://www.colldejou.altanet.org/media/upload/imatges/Resoluci%20vigilants%20piscina%202019.pdf (http://www.colldejou.altanet.org/media/upload/imatges/Resoluci%20vigilants%20piscina%202019.pdf: colldejou.altanet.org: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir http://www.colldejou.altanet.org/media/upload/imatges/Resoluci%20vigilants%20piscina%202019.pdf (http://www.colldejou.altanet.org/media/upload/imatges/Resoluci%20vigilants%20piscina%202019.pdf: colldejou.altanet.org: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 190,
-  "amb_text": 169,
+  "total": 191,
+  "amb_text": 170,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 19,
   "errors": 1,
   "pagines": 5812,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-1c0a13",
@@ -3629,6 +3629,25 @@
    "pagines": null,
    "paraules": 143,
    "sha256": "d62fb4905eea52cb",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-3dbb55",
+   "titol": "Acta del Ple ordinària del 23 de setembre de 2010",
+   "data": "2010-09-23",
+   "url": "https://media.seu-e.cat/acteca/827320002/2010/53fbe589-0bb1-488d-b06d-3032702c6747/EACAT%202010%20Governacio.doc",
+   "pdf": "https://media.seu-e.cat/acteca/827320002/2010/53fbe589-0bb1-488d-b06d-3032702c6747/EACAT%202010%20Governacio.doc",
+   "fitxer": "documents/AP-2010-3dbb55.md",
+   "pagines": null,
+   "paraules": 167,
+   "sha256": "84d505833968e90d",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",

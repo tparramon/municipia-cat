@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santmartidalbars/govern-obert-i-transparencia/con
 data: "2025-02-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 39
+paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Relació proveïdors i creditors_2024](https://seu-e.cat/documents/6230990/15448310/Relaci%C3%B3+prove%C3%AFdors+i+creditors_2024/1ed07852-0662-4949-9c70-7e9c64c50eaa)
 
@@ -24,5 +24,3 @@ motor: "3"
 - [Descarrega Relació proveïdors i creditors_2020](https://seu-e.cat/documents/6230990/15448310/Relaci%C3%B3+prove%C3%AFdors+i+creditors_2020/3963847b-40cd-4052-9f99-b726ceb05567)
 
 - [Descarrega Relació proveïdors i creditors_2019](https://seu-e.cat/documents/6230990/15448310/Relaci%C3%B3+prove%C3%AFdors+i+creditors_2019/fe86d7b1-ef83-4915-937e-7748dff85a36)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmartidalbars/indicadors-de-transparencia)

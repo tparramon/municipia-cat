@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santmartidalbars/govern-obert-i-transparencia/ges
 data: "2026-02-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 51
+paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [4T TRIMESTRE 2025](https://bpm.santmartidalbars.cat/OAC/download/1cf4c09c-85b6-4f5e-8274-2b15078855ba)
 
@@ -44,5 +44,3 @@ motor: "3"
 [2N TRIMESTRE 2022](https://bpm.santmartidalbars.cat/OAC/downloadW/2a7d8264-0e1b-444e-95f5-f9a33a0195e0)
 
 [1R TRIMESTRE 2022](https://bpm.santmartidalbars.cat/OAC/downloadW/2e1d03da-d527-430c-99e5-8614d3c38e6d)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmartidalbars/indicadors-de-transparencia)

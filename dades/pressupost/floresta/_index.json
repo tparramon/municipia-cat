@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 170,
   "amb_text": 169,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 219,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-a94e3f",
@@ -2725,10 +2727,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/197504"
   },
   {
-   "id": "PR-2006-8d1bda",
+   "id": "PR-2006-e435c3",
    "titol": "Pressupost i plantilla per a l'any 2005",
    "data": "2006-06-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060627/BOPL_20060627_035_035.pdf&c010c185904286fcba649af418f4d17d9538969216404738a001ebe01a0ed3aa",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060627/BOPL_20060627_035_035.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2736,7 +2738,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060627/BOPL_20060627_035_035.pdf&c010c185904286fcba649af418f4d17d9538969216404738a001ebe01a0ed3aa (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060627/BOPL_20060627_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060627/BOPL_20060627_035_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

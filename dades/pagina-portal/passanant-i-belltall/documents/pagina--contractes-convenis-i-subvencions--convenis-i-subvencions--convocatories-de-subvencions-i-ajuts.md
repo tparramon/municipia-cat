@@ -6,12 +6,12 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43101"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/passanantibelltall/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-12"
+data: "2026-12-26"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 30
+paraules: 109
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Bases subvencions municipals 2025](https://seu-e.cat/documents/1270295/20164481/Bases+subvencions+municipals+2025/5539239c-c759-4386-bf38-95aa5cff9da8)
 
@@ -23,4 +23,8 @@ motor: "3"
 
 - [Descarrega Bases subvencions municipals 2026](https://seu-e.cat/documents/1270295/20164481/Bases+subvencions+municipals+2026/0986085a-35d3-44ca-8064-91bbdd698f6d)
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/passanantibelltall/indicadors-de-transparencia)
+| RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
+| --- | --- | --- | --- | --- |
+| Subvencions en matèria de Cultura, Patrimoni, Igualtat i Diversitat, exercici 2026 | 2026-08-31T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21735340) | Subvenció | Termini tancat |
+| Subvencions en matèria de cultura, patrimoni, igualtat i diversitat, any 2025 | 2025-12-10T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/20099760) | Subvenció | Termini tancat |
+| Pla estratègic de subvencions | 2025-09-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/20086621) | Subvenció | Pendent de convocatòria |

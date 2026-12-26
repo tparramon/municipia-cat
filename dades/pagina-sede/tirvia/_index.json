@@ -4,7 +4,7 @@
   "nom": "Tírvia",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://tirvia.ddl.net",
+  "web": "https://tirvia.ddl.net",
   "slug_portal": "tirvia"
  },
  "font": {
@@ -65,7 +65,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 27,
@@ -125,26 +125,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--52d020.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ede7a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25221",
-   "titol": "Pla d&#039;Igualtat Municipal 2023_2027",
-   "url": "https://tirvia.eadministracio.cat/preview-document/ce543b81-bf8f-4fe8-a94f-b8b6126b87a4",
-   "data": null,
-   "dins_de": "https://tirvia.eadministracio.cat/transparency/9db937ac-04f7-4bd1-8fc9-efad0dc34e22/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4880,
-   "pagines": 32,
-   "extraccio": "mixt",
-   "sha256": "90201cb7920128e72e16b99e889e443c319ab2cde7edbe06c0ac24556828989d",
-   "format": "pdf",
-   "avisos": "1 de 32 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ede7a.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--3b2750",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -202,23 +182,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6c8541.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6398ab",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ede7a",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25221",
-   "titol": "CERTIFICAT 2024-0013 [Certificat d&#039;assistents]",
-   "url": "https://tirvia.eadministracio.cat/preview-document/6a0112df-2db5-43d0-8b4a-8d25173f5d43",
+   "titol": "Pla d&#039;Igualtat Municipal 2023_2027",
+   "url": "https://tirvia.eadministracio.cat/preview-document/ce543b81-bf8f-4fe8-a94f-b8b6126b87a4",
    "data": null,
-   "dins_de": "https://tirvia.eadministracio.cat/transparency/11962fe6-d5cc-4698-9bd7-c2fc9978ad1d/",
+   "dins_de": "https://tirvia.eadministracio.cat/transparency/9db937ac-04f7-4bd1-8fc9-efad0dc34e22/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 130,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e49bcba0c688a451750bf9f81b8814614bcfe376814a1ff666335f32f0eb879f",
+   "paraules": 4880,
+   "pagines": 32,
+   "extraccio": "mixt",
+   "sha256": "90201cb7920128e72e16b99e889e443c319ab2cde7edbe06c0ac24556828989d",
    "format": "pdf",
+   "avisos": "1 de 32 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6398ab.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ede7a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a74a50",
@@ -238,6 +219,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a74a50.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6398ab",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25221",
+   "titol": "CERTIFICAT 2024-0013 [Certificat d&#039;assistents]",
+   "url": "https://tirvia.eadministracio.cat/preview-document/6a0112df-2db5-43d0-8b4a-8d25173f5d43",
+   "data": null,
+   "dins_de": "https://tirvia.eadministracio.cat/transparency/11962fe6-d5cc-4698-9bd7-c2fc9978ad1d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 130,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e49bcba0c688a451750bf9f81b8814614bcfe376814a1ff666335f32f0eb879f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6398ab.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--35a21d",
@@ -449,25 +449,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d66cd6.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--420146",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25221",
-   "titol": "ACTA DEL PLE 2024-0001 [ACTA 01_2024 09022024]",
-   "url": "https://tirvia.eadministracio.cat/preview-document/96e3eb36-9386-4ae1-9121-21be8343bcb6",
-   "data": null,
-   "dins_de": "https://tirvia.eadministracio.cat/transparency/63e064e9-0b74-4ba4-9fd3-4d3f23755211/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 9622,
-   "pagines": 29,
-   "extraccio": "text-natiu",
-   "sha256": "478143772a7187c57bf3f702931e541c7b1c9794a6885ed6fa2ff14e2dc4ecb1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--420146.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7f9b1",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -485,6 +466,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f7f9b1.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--420146",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25221",
+   "titol": "ACTA DEL PLE 2024-0001 [ACTA 01_2024 09022024]",
+   "url": "https://tirvia.eadministracio.cat/preview-document/96e3eb36-9386-4ae1-9121-21be8343bcb6",
+   "data": null,
+   "dins_de": "https://tirvia.eadministracio.cat/transparency/63e064e9-0b74-4ba4-9fd3-4d3f23755211/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9622,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "478143772a7187c57bf3f702931e541c7b1c9794a6885ed6fa2ff14e2dc4ecb1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--420146.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5b149a",
@@ -506,25 +506,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5b149a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5a3e8a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25221",
-   "titol": "ACTA 07_2023 14122023",
-   "url": "https://tirvia.eadministracio.cat/preview-document/4576280e-d411-49d7-9601-c0f18e312b78",
-   "data": null,
-   "dins_de": "https://tirvia.eadministracio.cat/transparency/63e064e9-0b74-4ba4-9fd3-4d3f23755211/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 6773,
-   "pagines": 24,
-   "extraccio": "text-natiu",
-   "sha256": "fdd9577f785be70ee6e44dab0e6b406342f3464c9f621f6c55ef2cb4fbe89d1d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5a3e8a.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--850d4b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -542,6 +523,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--850d4b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5a3e8a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25221",
+   "titol": "ACTA 07_2023 14122023",
+   "url": "https://tirvia.eadministracio.cat/preview-document/4576280e-d411-49d7-9601-c0f18e312b78",
+   "data": null,
+   "dins_de": "https://tirvia.eadministracio.cat/transparency/63e064e9-0b74-4ba4-9fd3-4d3f23755211/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6773,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "fdd9577f785be70ee6e44dab0e6b406342f3464c9f621f6c55ef2cb4fbe89d1d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5a3e8a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c20d4f",
@@ -563,25 +563,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c20d4f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b1a49e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25221",
-   "titol": "ACTA DEL PLE 2024-0005 [ACTA 05_2024 01082024]",
-   "url": "https://tirvia.eadministracio.cat/preview-document/52646bf6-d84e-418c-8f3d-e84af6ecd13e",
-   "data": null,
-   "dins_de": "https://tirvia.eadministracio.cat/transparency/63e064e9-0b74-4ba4-9fd3-4d3f23755211/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2093,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "0fb4f52d789e99ad4767fb7c821d45f9ad6697016ea9c5fca59a78167592877a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b1a49e.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4ff9ff",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -599,6 +580,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4ff9ff.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b1a49e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25221",
+   "titol": "ACTA DEL PLE 2024-0005 [ACTA 05_2024 01082024]",
+   "url": "https://tirvia.eadministracio.cat/preview-document/52646bf6-d84e-418c-8f3d-e84af6ecd13e",
+   "data": null,
+   "dins_de": "https://tirvia.eadministracio.cat/transparency/63e064e9-0b74-4ba4-9fd3-4d3f23755211/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2093,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "0fb4f52d789e99ad4767fb7c821d45f9ad6697016ea9c5fca59a78167592877a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b1a49e.md"
   }
  ],
  "pendents": 0
