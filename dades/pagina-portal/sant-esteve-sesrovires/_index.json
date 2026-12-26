@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 447,
+  "total": 449,
   "pagines": 135,
   "pagines_text": 69,
-  "documents": 312,
-  "documents_text": 312,
+  "documents": 314,
+  "documents_text": 314,
   "sense_text": 66,
   "errors": 0,
-  "paraules": 2408987,
+  "paraules": 2430503,
   "actualitzat": "2026-12-25",
   "seccions_amb_data": 66,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-10-26",
   "seccions_propies_amb_data": 32,
   "actualitzat_extern": "2026-12-25",
-  "pagines_pdf": 6028
+  "pagines_pdf": 6097
  },
  "documents": [
   {
@@ -7907,8 +7907,42 @@
    "avisos": "7 de 16 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fda2ef.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7cc346",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08208",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/820800000/2018/e2c577a3-a635-4c19-a7e7-9abc8b35a678/ACTA%20PLE%20EN%20JUNTA%20GENERAL%202018-0001%20[AP%20_JG_%2020180322E]-1.pdf",
+   "pagines": 6,
+   "paraules": 1563,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7cc346.md",
+   "data": "2018",
+   "pdf": "https://media.seu-e.cat/acteca/820800000/2018/e2c577a3-a635-4c19-a7e7-9abc8b35a678/ACTA%20PLE%20EN%20JUNTA%20GENERAL%202018-0001%20[AP%20_JG_%2020180322E]-1.pdf"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--508667",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08208",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/820800000/2018/594f4599-060f-4bea-9f26-61b3b8b29193/ACTA%20DEL%20PLE%202018-0002%20[AP%2020180301E].pdf",
+   "data": "2018",
+   "pdf": "https://media.seu-e.cat/acteca/820800000/2018/594f4599-060f-4bea-9f26-61b3b8b29193/ACTA%20DEL%20PLE%202018-0002%20[AP%2020180301E].pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 19953,
+   "pagines": 63,
+   "extraccio": "text-natiu",
+   "sha256": "2075dd7b1b04b0dbbd65c197e740bc1636219d9f91a68a8e6889c33ead182b41",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--508667.md"
   }
  ],
- "pendents": 1814,
+ "pendents": 1812,
  "en_curs": true
 }
