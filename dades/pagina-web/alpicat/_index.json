@@ -42,24 +42,24 @@
    }
   ]
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 35,
   "pagines": 0,
   "pagines_text": 0,
   "documents": 35,
-  "documents_text": 20,
+  "documents_text": 24,
   "sense_text": 0,
-  "errors": 14,
-  "paraules": 101011,
+  "errors": 10,
+  "paraules": 119000,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 329
+  "pagines_pdf": 350
  },
  "documents": [
   {
@@ -67,32 +67,40 @@
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25023",
-   "titol": "Ordenança reguladora administració electrònica d'Alpicat",
+   "titol": "Ordenança reguladora de l'administració electrònica d'Alpicat",
    "url": "https://www.alpicat.cat/fitxers/bops/bop-administracio-electronica.pdf",
    "data": null,
-   "pdf": null,
-   "dins_de": "https://www.alpicat.cat/ajuntament/ordenances-reguladores/totes",
+   "pdf": "https://www.alpicat.cat/fitxers/bops/bop-administracio-electronica.pdf",
+   "dins_de": "https://www.alpicat.cat/ajuntament/ordenances-reguladores/regim-juridic-de-lajuntament",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.alpicat.cat/fitxers/bops/bop-administracio-electronica.pdf (https://www.alpicat.cat/fitxers/bops/bop-administracio-electronica.pdf: HTTP Error 503: Service Unavailable)"
+   "paraules": 11007,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "67c0f5e7d985692d1c85f1ccee13f067d1241155fdff9f32d9d469d27ef08d27",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f1ddbd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3bad33",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25023",
-   "titol": "Reglament ús de la llengua catalana a l'Ajuntament d'Alpicat",
+   "titol": "Reglament per a l'ús de la llengua catalana a l'Ajuntament d'Alpicat",
    "url": "https://www.alpicat.cat/fitxers/bops/bop-us-llengua-catalana.pdf",
    "data": null,
-   "pdf": null,
-   "dins_de": "https://www.alpicat.cat/ajuntament/ordenances-reguladores/totes",
+   "pdf": "https://www.alpicat.cat/fitxers/bops/bop-us-llengua-catalana.pdf",
+   "dins_de": "https://www.alpicat.cat/ajuntament/ordenances-reguladores/regim-juridic-de-lajuntament",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.alpicat.cat/fitxers/bops/bop-us-llengua-catalana.pdf (https://www.alpicat.cat/fitxers/bops/bop-us-llengua-catalana.pdf: alpicat.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 81,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6e272c0ad797d2595793c656fa451d3e73364b273c499ffa67f606379023e2a9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3bad33.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e3cb2e",
@@ -122,13 +130,17 @@
    "titol": "Reglament especial d'honors i distincions",
    "url": "https://www.alpicat.cat/fitxers/bops/bop-reglament-especial-dhonors-i-distincions.pdf",
    "data": null,
-   "pdf": null,
-   "dins_de": "https://www.alpicat.cat/ajuntament/ordenances-reguladores/totes",
+   "pdf": "https://www.alpicat.cat/fitxers/bops/bop-reglament-especial-dhonors-i-distincions.pdf",
+   "dins_de": "https://www.alpicat.cat/ajuntament/ordenances-reguladores/regim-juridic-de-lajuntament",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.alpicat.cat/fitxers/bops/bop-reglament-especial-dhonors-i-distincions.pdf (https://www.alpicat.cat/fitxers/bops/bop-reglament-especial-dhonors-i-distincions.pdf: HTTP Error 503: Service Unavailable)"
+   "paraules": 54,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bbc14d4a8d86cd53f0feb037d315123cb43985a7161cc664f0511fa50ea61b74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b60bdd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2cb699",
@@ -295,13 +307,17 @@
    "titol": "Ordenança municipal tinença i conducció de gossos a la via pública",
    "url": "https://www.alpicat.cat/fitxers/bops/bop-tinenca-i-conduccio-de-gossos.pdf",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.alpicat.cat/fitxers/bops/bop-tinenca-i-conduccio-de-gossos.pdf",
    "dins_de": "https://www.alpicat.cat/ajuntament/ordenances-reguladores/totes",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.alpicat.cat/fitxers/bops/bop-tinenca-i-conduccio-de-gossos.pdf (https://www.alpicat.cat/fitxers/bops/bop-tinenca-i-conduccio-de-gossos.pdf: HTTP Error 503: Service Unavailable)"
+   "paraules": 6847,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d02774bb9f59b2fea908396392279d88bdda8372838f063f9df8a3b161faf34a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--707b57.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--84cbcd",
@@ -709,5 +725,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--f5ae9e.md"
   }
  ],
- "pendents": 0
+ "pendents": 22,
+ "en_curs": true
 }

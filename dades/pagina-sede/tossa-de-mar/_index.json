@@ -1173,24 +1173,24 @@
    }
   ]
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 284,
+  "total": 285,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 284,
-  "documents_text": 273,
+  "documents": 285,
+  "documents_text": 274,
   "sense_text": 3,
   "errors": 4,
-  "paraules": 1946440,
+  "paraules": 1955457,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 4991
+  "pagines_pdf": 5019
  },
  "documents": [
   {
@@ -5486,7 +5486,6 @@
    "titol": "Expedients contenciosos 2020-2023",
    "url": "https://tossademar.eadministracio.cat/preview-document/367c871e-8557-4ba0-b5b4-553c7ea0af4b",
    "data": null,
-   "pdf": null,
    "dins_de": "https://tossademar.eadministracio.cat/transparency/a1d7328a-a574-4797-a729-b1efb45d0742/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -5502,7 +5501,6 @@
    "titol": "Relació de convenis",
    "url": "https://tossademar.eadministracio.cat/preview-document/1c0cafa8-0b95-4648-b163-cc5a3e78ee16",
    "data": null,
-   "pdf": null,
    "dins_de": "https://tossademar.eadministracio.cat/transparency/928eaff9-0eed-4a16-9cd9-04536bb668f5/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -5518,7 +5516,6 @@
    "titol": "BIBLIOTECA - Resum activitat 2024",
    "url": "https://tossademar.eadministracio.cat/preview-document/93fd1660-35c7-43df-93e7-1f7289500741",
    "data": null,
-   "pdf": null,
    "dins_de": "https://tossademar.eadministracio.cat/transparency/5e3bcb1d-7dbd-488b-8144-e6b1eb30bcb8/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -5554,7 +5551,6 @@
    "titol": "PROTOCOL D&#039;ACTUACIÓ PER A LA PREVENCIÓ I ABORDATGE DE L&#039;ASSETJAMENT",
    "url": "https://tossademar.eadministracio.cat/preview-document/1161896d-e819-4d9a-9313-f781a6aa8eb8",
    "data": null,
-   "pdf": null,
    "dins_de": "https://tossademar.eadministracio.cat/transparency/56ff6bc7-e0f5-4b72-a33d-cc5b307d6f94/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -6770,10 +6766,30 @@
    "avisos": "33 de 33 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b6648e.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--170599",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17202",
+   "titol": "Liquidació del Pressupost de l&#039;exercici 2014",
+   "url": "https://tossademar.eadministracio.cat/preview-document/69616940-7fd9-474d-acce-fc9e1decff87",
+   "data": null,
+   "dins_de": "https://tossademar.eadministracio.cat/transparency/33bcbe93-e931-4bc0-b49e-a6a1beabbe57/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9017,
+   "pagines": 28,
+   "extraccio": "mixt",
+   "sha256": "765dabade5faa03d40bae88601e08800b478a06664ed3c848ac6fba95768fc4d",
+   "format": "pdf",
+   "avisos": "21 de 28 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--170599.md"
   }
  ],
- "pendents": 1709,
+ "pendents": 1704,
  "avisos": [
-  "tossa-de-mar: 1705 dels 1765 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "tossa-de-mar: 1652 dels 1712 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
