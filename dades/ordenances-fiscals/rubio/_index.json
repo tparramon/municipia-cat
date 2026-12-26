@@ -4,7 +4,8 @@
   "nom": "Rubió",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "https://www.rubio.cat"
+  "web": "https://www.rubio.cat",
+  "slug_portal": "rubio"
  },
  "font": {
   "datasets": [
@@ -19,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -27,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 18,
-  "publicacions": 3,
-  "publicacions_text": 3,
-  "amb_text": 3
+  "pagines": 158,
+  "publicacions": 10,
+  "publicacions_text": 10,
+  "amb_text": 10
  },
  "exercicis": [
   2025,
@@ -38,6 +39,363 @@
   2027
  ],
  "documents": [
+  {
+   "id": "OF-2024-906c0a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-07",
+   "url": "http://bop.diba.cat/anunci/3694454",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3694454",
+   "fitxer": "documents/OF-2024-906c0a.md",
+   "pagines": 1,
+   "paraules": 394,
+   "sha256": "f2da13642540a47b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18372212",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-41bca5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-24",
+   "url": "http://bop.diba.cat/anunci/3714636",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714636",
+   "fitxer": "documents/OF-2024-41bca5.md",
+   "pagines": 37,
+   "paraules": 22653,
+   "sha256": "1aed3a90963666f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (37 pàgines). S'ha transcrit el que fa referència a Rubió (pàg. 1–37); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–37",
+   "pagines_text": 37,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18372212",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1ed5cf",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-06",
+   "url": "http://bop.diba.cat/anunci/3853376",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3853376",
+   "fitxer": "documents/OF-2025-1ed5cf.md",
+   "pagines": 1,
+   "paraules": 406,
+   "sha256": "c5a1fea9773aec8e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584149",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU",
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2adc57",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-23",
+   "url": "http://bop.diba.cat/anunci/3878729",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3878729",
+   "fitxer": "documents/OF-2025-2adc57.md",
+   "pagines": 46,
+   "paraules": 29441,
+   "sha256": "41bbc6ef0a63ce5f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Rubió (pàg. 1–46); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–46",
+   "pagines_text": 46,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584149",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-c5f031",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 23/12/2025 (BOPB 0)",
+   "data": "2025-12-24",
+   "url": "http://bop.diba.cat/anunci/3880054",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880054",
+   "fitxer": "documents/OF-2025-c5f031.md",
+   "pagines": 1,
+   "paraules": 182,
+   "sha256": "773f59ad8eb9c801",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20584149",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU",
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 23/12/2025",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-54285e",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-11-05",
+   "url": "http://bop.diba.cat/anunci/4011623",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011623",
+   "fitxer": "documents/OF-2026-54285e.md",
+   "pagines": 1,
+   "paraules": 387,
+   "sha256": "8dcb08837ed54d91",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444620",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f3d6f2",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4033198",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4033198",
+   "fitxer": "documents/OF-2026-f3d6f2.md",
+   "pagines": 53,
+   "paraules": 34770,
+   "sha256": "b55a244f2ba3c1ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (53 pàgines). S'ha transcrit el que fa referència a Rubió (pàg. 1–53); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–53",
+   "pagines_text": 53,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444620",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
   {
    "id": "OF-ORGT-2026-267f2b",
    "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
