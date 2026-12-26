@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/arnes/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "resum": {
-  "total": 157,
-  "amb_text": 143,
+  "total": 159,
+  "amb_text": 145,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 14,
   "errors": 0,
-  "pagines": 4662,
+  "pagines": 4673,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-a39f52",
@@ -3008,6 +3008,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-3da5ad",
+   "titol": "Acta del Ple ordinària del 2 de novembre de 2010",
+   "data": "2010-11-02",
+   "url": "https://media.seu-e.cat/acteca/4301890004/2010/754e7722-ba5b-4be9-a067-78bf24154b5d/2-11-2010[1].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4301890004/2010/754e7722-ba5b-4be9-a067-78bf24154b5d/2-11-2010[1].pdf",
+   "fitxer": "documents/AP-2010-3da5ad.md",
+   "pagines": 6,
+   "paraules": 2346,
+   "sha256": "3e610b2a391e1864",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-093584",
+   "titol": "Acta del Ple ordinària del 16 de setembre de 2010",
+   "data": "2010-09-16",
+   "url": "https://media.seu-e.cat/acteca/4301890004/2010/6eb2a907-50bd-4fe6-9675-47f0fa1775ad/16-9-2010[1].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4301890004/2010/6eb2a907-50bd-4fe6-9675-47f0fa1775ad/16-9-2010[1].pdf",
+   "fitxer": "documents/AP-2010-093584.md",
+   "pagines": 5,
+   "paraules": 2206,
+   "sha256": "26e7118feed08de4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   }
