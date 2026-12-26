@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 150,
+  "total": 151,
   "amb_text": 86,
   "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 59,
+  "errors": 60,
   "pagines": 184,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-f71565",
@@ -2877,6 +2877,25 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6344081"
+  },
+  {
+   "id": "CP-2016-79aef5",
+   "titol": "2 places d'Agent de la Policia Local — Oferta pública (BOPG 61)",
+   "data": "2016-03-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/61/20166102395.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/61/20166102395.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/61/20166102395.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
