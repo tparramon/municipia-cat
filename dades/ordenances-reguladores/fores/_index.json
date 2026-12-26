@@ -4,7 +4,7 @@
   "nom": "Forès",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.fores.cat",
+  "web": "https://fores.cat",
   "slug_portal": "fores"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 29,
   "amb_text": 22,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 6,
   "pagines": 125,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-ddbb83",
@@ -464,10 +466,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/406071"
   },
   {
-   "id": "OR-2012-ad441e",
+   "id": "OR-2012-e68ace",
    "titol": "Reglament de creació i funcionament de la seu electrònica — Aprovació inicial (BOPT 99)",
    "data": "2012-04-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_012_012.pdf&da10b9a726bb5051bda30c78dc28ae1974de19a7a7582893b80067d41e28c4ba",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_012_012.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -475,7 +477,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_012_012.pdf&da10b9a726bb5051bda30c78dc28ae1974de19a7a7582893b80067d41e28c4ba (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_012_012.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -483,10 +485,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2012-146a9f",
+   "id": "OR-2012-dd9334",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció — Aprovació inicial (BOPT 99)",
    "data": "2012-04-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_011_011.pdf&3350feb95ff5ff653c03af15521d7239849126a2c3f6263e0bbe3a59d797cfe3",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_011_011.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -494,7 +496,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_011_011.pdf&3350feb95ff5ff653c03af15521d7239849126a2c3f6263e0bbe3a59d797cfe3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120428/BOPT_20120428_011_011.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -502,10 +504,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-f434ef",
+   "id": "OR-2011-75404d",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2011-04-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110412/BOPT_20110412_035_037.pdf&2e1311f299f0dfedc04a09a65df63abf595627f0f1bc7201028d1538855b2b58",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110412/BOPT_20110412_035_037.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -513,7 +515,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110412/BOPT_20110412_035_037.pdf&2e1311f299f0dfedc04a09a65df63abf595627f0f1bc7201028d1538855b2b58 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110412/BOPT_20110412_035_037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110412/BOPT_20110412_035_037.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -521,10 +523,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2010-93e41b",
+   "id": "OR-2010-db083a",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPT 299)",
    "data": "2010-12-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101231/BOPT_20101231_038_039.pdf&ea09740479631da0c14cd336d8a5d410c35bf998fc1dcd83476965b96657e818",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101231/BOPT_20101231_038_039.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -532,7 +534,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101231/BOPT_20101231_038_039.pdf&ea09740479631da0c14cd336d8a5d410c35bf998fc1dcd83476965b96657e818 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101231/BOPT_20101231_038_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101231/BOPT_20101231_038_039.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -540,10 +542,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2003-22c102",
+   "id": "OR-2003-1d3895",
    "titol": "Reglament per a l'ús lingüístic del català",
    "data": "2003-02-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030206/BOPT_20030206_006_006.pdf&7dfd5094c81597bc595568c78360d4fd67bd47c8c31b9fa6543f57c495fb18d7",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030206/BOPT_20030206_006_006.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -551,7 +553,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030206/BOPT_20030206_006_006.pdf&7dfd5094c81597bc595568c78360d4fd67bd47c8c31b9fa6543f57c495fb18d7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030206/BOPT_20030206_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030206/BOPT_20030206_006_006.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -559,10 +561,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-0f687c",
+   "id": "OR-2002-b25ee4",
    "titol": "Reglament per a l'ús lingüístic del català — Aprovació inicial d'adhesió (BOPT 221)",
    "data": "2002-09-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_013.pdf&93ab6e1d6199e61a3aed5ebb3a0c5ca1d0d5d3c1a808aeac993a62c1f2be8702",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_013.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -570,7 +572,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_013.pdf&93ab6e1d6199e61a3aed5ebb3a0c5ca1d0d5d3c1a808aeac993a62c1f2be8702 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_013.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

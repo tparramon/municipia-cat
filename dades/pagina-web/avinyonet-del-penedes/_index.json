@@ -37,21 +37,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 4,
+  "total": 47,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 4,
-  "documents_text": 4,
-  "sense_text": 0,
-  "errors": 0,
-  "paraules": 33882,
+  "documents": 47,
+  "documents_text": 36,
+  "sense_text": 9,
+  "errors": 2,
+  "paraules": 519111,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 59
+  "pagines_pdf": 1180
  },
  "documents": [
   {
@@ -197,8 +197,1279 @@
     },
     "detall": "00. Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcabff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "04. Impost sobre l'increment de Valor dels terrenys de naturalesa urbana",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/04._IIVTNU.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/04._IIVTNU.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6724,
+   "pagines": 11,
+   "extraccio": "ocr",
+   "sha256": "fab15075476879c2038b030d07f5acef9ea0158e33a4af706c316dea2dcc458f",
+   "format": "pdf",
+   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcabff.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "04. Impost sobre l'increment de Valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c902b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "05. Impost sobre construccions, instal·lacions i obres",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/05._Impost_sobre_construccions_installacions_i_obres.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/05._Impost_sobre_construccions_installacions_i_obres.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3895,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "10debbfba4ba2c8c7750ba14b21ca3d9ecd929cb8b8e78840345d213330ade7b",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c902b.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "05. Impost sobre construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ced16a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "07. Taxa per expedició de documents administratius",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/07._Taxa_expedicio_de_documents_administratius.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/07._Taxa_expedicio_de_documents_administratius.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1086,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "0a7f202eadcbdd701a7064dcbc28865e5ceb57a702095efb419620c0488c3463",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ced16a.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "07. Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--486df4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "06. Ordenança fiscal general reguladora de contribucions especials",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/06._Ordenanca_general_reguladora_de_contribucions_especials.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/06._Ordenanca_general_reguladora_de_contribucions_especials.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3840,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "93952645005917767fdf04815aed74af724d8244d0c7b8aa6790aa56e7d9578e",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--486df4.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "detall": "06. Ordenança fiscal general reguladora de contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd7c5e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "08. Taxa per llicències o la comprovació d'activitats comunicades en matèria urbanisme",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/08_Taxa_per_llicencies_o_la_comprovacio_activitats_comunicades_en_materia_d_urbanisme.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/08_Taxa_per_llicencies_o_la_comprovacio_activitats_comunicades_en_materia_d_urbanisme.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2329,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "d68d863e4f654f940a6885b161a20b63b9c7f37df33d2e0dc8bf1cd4d90dea8d",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd7c5e.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
+    "detall": "08. Taxa per llicències o la comprovació d'activitats comunicades en matèria urbanisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--22a67b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "09. Taxa escola esportiva municipal",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/09._Taxa_escola_esportiva_municipal.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/09._Taxa_escola_esportiva_municipal.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1036,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "a08e285b166016bb70b1b2e2e48b4f401be4fbb4c6f360a80377c1257eb28057",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--22a67b.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "9"
+     ]
+    },
+    "detall": "09. Taxa escola esportiva municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b9615",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "10. Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis serveis fúnebres de caràcter local",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/10._Taxa_per_prestacio_de_serveis_de_cementiri.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/10._Taxa_per_prestacio_de_serveis_de_cementiri.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1110,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "c87322440f5af91eff7bf9f721d33756cf0f956542e89e9ba330750a4ac77571",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b9615.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
+    "detall": "10. Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis serveis fúnebres de caràcter local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59b4fe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "11. Taxa per la prestació del servei de gestió de residus municipals",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/11._Taxa_per_la_prestacio_del_servei_de_gestio_de_residus_municipals.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/11._Taxa_per_la_prestacio_del_servei_de_gestio_de_residus_municipals.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3184,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "5ad682bf94f710652d8df99c3c9afc0200deb341dd2867493888de7218953e21",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59b4fe.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "detall": "11. Taxa per la prestació del servei de gestió de residus municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8d736",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "13. Taxa per la prestació del servei de llar d'infants municipal",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/13._Taxa_per_la_prestacio_del_servei_escola_bressol.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/13._Taxa_per_la_prestacio_del_servei_escola_bressol.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1137,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "60b9b50fb8552e9359a154f7e187e3866dbe9b90912b0269324a0cc07cee5e60",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8d736.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "13"
+     ]
+    },
+    "detall": "13. Taxa per la prestació del servei de llar d'infants municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39c076",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "12. Taxa pel subministrament d'aigua",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/12._Taxa_pel_subministrament_aigua.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/12._Taxa_pel_subministrament_aigua.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2661,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "23644a6a8ced12043a7f37e0f7b8241daa812114733829a5ff78c89a0f91a670",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39c076.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "12"
+     ]
+    },
+    "detall": "12. Taxa pel subministrament d'aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebe532",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "14. Taxa per la connexió a la xarxa de clavegueram",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/14._Taxa_pel_servei_de_clavegueram.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/14._Taxa_pel_servei_de_clavegueram.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1537,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "dd9827dce2991446f9d6606e4ff71b69faa05103fc983afc52a0c75cb191008a",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebe532.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "14"
+     ]
+    },
+    "detall": "14. Taxa per la connexió a la xarxa de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca5be6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "15. Taxa per la prestació dels serveis d'intervenció integral de l'administració en l'activitat dels ciutadans i de les empreses a través del sotmetiment a prèvia llicència,comunicació prèvia o declaració responsable i pels controls posteriors a l'inici de les activitats",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/15._Taxa_per_la_prestacio_dels_serveis_intervencio_administrativa_en_aN.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/15._Taxa_per_la_prestacio_dels_serveis_intervencio_administrativa_en_aN.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2373,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "1f60ed53d3639ba31e4b03c4bd81d510a8508148eadce8eb699951d0e6569f95",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca5be6.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "15"
+     ]
+    },
+    "detall": "15. Taxa per la prestació dels serveis d'intervenció integral de l'administració en l'activitat dels ciutadans i de les empreses a través del sotmetiment a prèvia llicència,comunicació prèvia o declaració responsable i pels controls posteriors a l'inici de les activitats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df0908",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "16. Taxa per l'obertura de sondatges o rases en terrenys d'us públic i qualsevol remoguda en la via publica del paviment o de les voreres",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/16._Taxa_per_l_obertura_de_sondatges_o_rases_en_terrenys_d_us_public_i_qualsevol_remoguda_en_la_via_publica.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/16._Taxa_per_l_obertura_de_sondatges_o_rases_en_terrenys_d_us_public_i_qualsevol_remoguda_en_la_via_publica.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1345,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "e845135703d6f08a5f6ae4de72f233315cbc25838df5fb411bb758a525eb61b6",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df0908.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "16"
+     ]
+    },
+    "detall": "16. Taxa per l'obertura de sondatges o rases en terrenys d'us públic i qualsevol remoguda en la via publica del paviment o de les voreres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d5013b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "17. Taxa per la instal·lació de portades, aparadors i vitrines i per la instal·lació d'anuncis que ocupen el domini públic local",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/17._Taxa_per_la_installacio_de_portades_aparadors_i_vitrines_i_per_la_installacio_anuncis_que_ocupen_el_domini_public_local.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/17._Taxa_per_la_installacio_de_portades_aparadors_i_vitrines_i_per_la_installacio_anuncis_que_ocupen_el_domini_public_local.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1539,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "59a19967aa22cb1439e60683829471f167d751ae965cfed199b6da295acc601e",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d5013b.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PUBLICITAT": [
+      "17"
+     ]
+    },
+    "detall": "17. Taxa per la instal·lació de portades, aparadors i vitrines i per la instal·lació d'anuncis que ocupen el domini públic local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1e788",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "18. Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/18._Taxa_per_parades_barraques_casetes_de_venda_espectacles_o_atraccions.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/18._Taxa_per_parades_barraques_casetes_de_venda_espectacles_o_atraccions.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1415,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "86c7cf532cbd76c7bdf1d1595355d857fc1e43cf58749934f564c81330e847e1",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1e788.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "18"
+     ]
+    },
+    "detall": "18. Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatge cinematogràfic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--64aeeb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "20. Taxa per l'ocupació de terrenys d'us públic amb mercaderies, materials de construcció, runes, tanques, puntals, estíntols, bastides i altres instal•lacions anàlogues",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/20._Taxa_per_l_ocupacio_de_terrenys_d_us_public_amb_mercaderies_materials_de_construccio.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/20._Taxa_per_l_ocupacio_de_terrenys_d_us_public_amb_mercaderies_materials_de_construccio.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1285,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "ab1e9637a401c71b9280754a92a7f9358052b6af1286d8d4274382abe6afd9a3",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--64aeeb.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "20"
+     ]
+    },
+    "detall": "20. Taxa per l'ocupació de terrenys d'us públic amb mercaderies, materials de construcció, runes, tanques, puntals, estíntols, bastides i altres instal•lacions anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--060ece",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "21. Recàrrec sobre la taxa pel subministrament d'aigua",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/21._Recarrec_sobre_la_taxa_pel_subministrament_d_aigua.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/21._Recarrec_sobre_la_taxa_pel_subministrament_d_aigua.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 372,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "08e391ef8e52798af400bbc4b07aff297656f82e59eadb6b73ee299e559e1858",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--060ece.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "21"
+     ]
+    },
+    "detall": "21. Recàrrec sobre la taxa pel subministrament d'aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c7932",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "19. Taxa per aprofitament especial del domini públic local, a favor d'empreses explotadores de serveis de subministraments d'interès general",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/19._Taxa_per_aprofitaments_especials_del_domini_public_a_favor_empreses_explotadores_de_serveis_de_subministraments_interes_general.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/19._Taxa_per_aprofitaments_especials_del_domini_public_a_favor_empreses_explotadores_de_serveis_de_subministraments_interes_general.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2230,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "be780527e07dcb5b6f7c154f0908ccf59853fea75f4d7b37d633aa4ddc50248a",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6c7932.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ]
+    },
+    "detall": "19. Taxa per aprofitament especial del domini públic local, a favor d'empreses explotadores de serveis de subministraments d'interès general"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cfee9f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "23. Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/23._Taxa_per_la_retirada_de_vehicles_abandonats_o_estacionats_defectuosament_o_abusivament_a_la_via_publica.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/23._Taxa_per_la_retirada_de_vehicles_abandonats_o_estacionats_defectuosament_o_abusivament_a_la_via_publica.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 544,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "497033608fc387fca8cae8b2fc45fad1bc7c66f9e5411ed0d363488859922a9b",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cfee9f.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "23"
+     ]
+    },
+    "detall": "23. Taxa per retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccb215",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "24. Taxa per la llicència d'autotaxi",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/24._Taxa_per_llicencia_autotaxi.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/24._Taxa_per_llicencia_autotaxi.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 792,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "0ae6a8bf874bb7ddc3b95e41056b020ed41423e344f7840c14c49d7c6805322e",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccb215.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "24"
+     ]
+    },
+    "detall": "24. Taxa per la llicència d'autotaxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4aad11",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "22. Taxa per entrades de vehicles a través de les voreres i les reserves de via pública per aparcament, carrega i descarrega de mercaderies de qualsevol mena",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/22._Taxa_per_les_entrades_de_vehicles_a_traves_de_les_voreres_i_les_reserves_de_la_via_publica_per_a_aparcament.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/22._Taxa_per_les_entrades_de_vehicles_a_traves_de_les_voreres_i_les_reserves_de_la_via_publica_per_a_aparcament.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1716,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "4aa661518db2b2633dc27f90f3281f6e8a04d24abb0b8e31e9dae83e8504d330",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4aad11.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "22"
+     ]
+    },
+    "detall": "22. Taxa per entrades de vehicles a través de les voreres i les reserves de via pública per aparcament, carrega i descarrega de mercaderies de qualsevol mena"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--640bae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "26. Taxa prestació de servei de casal d'estiu",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/26_Taxa_prestacio_de_serveis_de_casal_d_estiu.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/26_Taxa_prestacio_de_serveis_de_casal_d_estiu.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 985,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "64b934d0f56fd849b7d8a1287e073757c7cdd0b8498c190f497049564c21488c",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--640bae.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "26"
+     ]
+    },
+    "detall": "26. Taxa prestació de servei de casal d'estiu"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a62fab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "25. Taxa per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/25._Taxa_per_ocupacio_de_terrenys_us_public_amb_taules_i_cadires_amb_finalitat_lucrativa.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/25._Taxa_per_ocupacio_de_terrenys_us_public_amb_taules_i_cadires_amb_finalitat_lucrativa.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1283,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "64c0c65c10d8014dcd09709ad0c127acfc7a0233cbaab9c77fa469997f11d0bf",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a62fab.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "25"
+     ]
+    },
+    "detall": "25. Taxa per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8245a5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "27. Taxa per l'aprofitament especial de l'ús de la sala de plens de l'ajuntament amb motiu de la celebració civil de casaments",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/27._Taxa_per_l_aprofitament_especial_de_la_Sala_de_Plens_de_l_Ajuntament_amb_motiu_de_la_celebracio_civil_de_casaments.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/27._Taxa_per_l_aprofitament_especial_de_la_Sala_de_Plens_de_l_Ajuntament_amb_motiu_de_la_celebracio_civil_de_casaments.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 781,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "393cedd416d7cc8e99b19c754bd0d17a395a7cba9aafb2e686df26c68387d33f",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8245a5.md",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "27"
+     ]
+    },
+    "detall": "27. Taxa per l'aprofitament especial de l'ús de la sala de plens de l'ajuntament amb motiu de la celebració civil de casaments"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--35c860",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "28. Taxa utilització d'instal·lacions, materials i estris municipals",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/28._Taxa_utilitzacio_d_instal.lacions__materials_i_estris_municipals.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/28._Taxa_utilitzacio_d_instal.lacions__materials_i_estris_municipals.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 964,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "e01686ccd5b2940f522a8b52af680befa4ec23b8c5611b41cb4c7979ecc60a4a",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--35c860.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "28. Taxa utilització d'instal·lacions, materials i estris municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd25d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08013",
+   "titol": "29. Preus públics",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/29._Preus_publics.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/Ordenances/29._Preus_publics.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1471,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "347d44d197a82132e19375cbc20debee4ecafa128798bf45aa695222503be386",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd25d6.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "29"
+     ]
+    },
+    "detall": "29. Preus públics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7695ea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "PLANELL FRANJA PREVENCIÓ INCENDIS (PROVISIONAL)",
+   "url": "https://www.avinyonet.org/media/repository//documents_oficials/Projectes_i_obres_municipals/ADJUNT_ANNEX_II_PLANOL_DELIMITACIO_FRANJES_13062025.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository//documents_oficials/Projectes_i_obres_municipals/ADJUNT_ANNEX_II_PLANOL_DELIMITACIO_FRANJES_13062025.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/planells-franja-prevencio-incendis-provisional",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 24,
+   "extraccio": "text-natiu",
+   "sha256": "a301aacf189909fd2299bdaf80a95d256bfe9d56fdb10f1087af84374c3e2e47",
+   "format": "pdf",
+   "avisos": "Document gran (24 pàgines, plànols o imatges): 24 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--498c05",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Annexes normativa",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/02.Annexes_normativa__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/02.Annexes_normativa__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18699,
+   "pagines": 61,
+   "extraccio": "text-natiu",
+   "sha256": "3ea07b85ed2dc9384abbd2c551dab145085753572d80437a8122b38bc985a316",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--498c05.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c1b23",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Annex catàleg de béns a protegir",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/03.Annex_cataleg_bens_protegir__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/03.Annex_cataleg_bens_protegir__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2635,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "402fbaeb812334f70e42894bab5a7d7169e3d794eda7f91deaf2ff820805444b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c1b23.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e0ff99",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "L'Arboçar",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.1_Arbocar__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.1_Arbocar__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1664d55d087f9b4a3c0a9221ff661bf0389848c53171deaa4fe796863625bcab",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0bf492",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Can Mitjans",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/CAN_MITJANS__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/CAN_MITJANS__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bf9b5fb1abb4b4f03b7a80bf2adca88deea249041c4f87b330fa4dc474819a2d",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--96b5c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Cantallops",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.3_Cantallops__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.3_Cantallops__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a5825857a9517329fe35c5e296e8157d9fc6c64899288b2c2c41acfcc14eff28",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--50760c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Avinyó Nou 1",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.4_Avinyo_Nou__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.4_Avinyo_Nou__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8385001812fa001b94cb176a20b6487df05edc17d72ea19a99dc44141103e61c",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5cfdca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Avinyó Nou 2",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.5_Avinyo_Nou__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.5_Avinyo_Nou__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a47cffa7172bd62260122b5902805f7199f2cb8621009248a0b411c0bb04b60b",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9faf0f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Les Gunyoles",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.6_LES_GUNYOLES__MOD__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.6_LES_GUNYOLES__MOD__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "07a743b3dafd0898b23b7ece8c41b6c75eda4bc961c74062fbca482bd6b536d2",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e20ac5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Petits nuclis",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.7_Petits_nuclis__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.7_Petits_nuclis__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "85835f2a26f0b9ffaeb6a2c54a02122617fcd21dd9a29a4082cc62d1cc3afe9f",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--01ea2d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Sant Sebastià dels Gorgs",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.8_Sant_Sebastia_dels_Gorgs__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/poum/3.8_Sant_Sebastia_dels_Gorgs__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eaa7e8b88dfc74d43b960c53002ab06c33019d4d53a9757545e55fc3164687ab",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e41ee2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Modificació puntual del POUM pel que fa a la regulació de l'ús dels cellers i de les tanques. Aprovat en la sessió de 10 de juny de 2015 per la Comissió Territorial d'Urbanisme de Barcelona.",
+   "url": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/MODIFICACIO_PUNTUAL_USOS_CELLERS_I_TANQUES__1_.pdf",
+   "data": "2015",
+   "pdf": "https://www.avinyonet.org/media/repository/documents_oficials/normativa_urbanistica/MODIFICACIO_PUNTUAL_USOS_CELLERS_I_TANQUES__1_.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8544,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "e64365ff6bfbbee9246a82d1e3d17a23a338b9fc44d960a50b978fe1c03504eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e41ee2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--409a10",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Modificació puntual del Pla d'ordenació urbanística municipal pel que fa a la regulació de l'ús dels cellers i de les tanques",
+   "url": "http://www.avinyonet.org/sites/default/files/ajuntament/poum/MODIFICACIO%20PUNTUAL%20USOS%20CELLERS%20I%20TANQUES.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/modificacions-del-poum",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.avinyonet.org/sites/default/files/ajuntament/poum/MODIFICACIO%20PUNTUAL%20USOS%20CELLERS%20I%20TANQUES.pdf (http://www.avinyonet.org/sites/default/files/ajuntament/poum/MODIFICACIO%20PUNTUAL%20USOS%20CELLERS%20I%20TANQUES.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--505107",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Pla Director d'Abastament d'Aigua Potable",
+   "url": "https://www.avinyonet.org/media/repository//documents_oficials/Projectes_i_obres_municipals/Pla_Director_d_abastament_d_aigua_potable_d_Avinyonet_del_Penedes.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository//documents_oficials/Projectes_i_obres_municipals/Pla_Director_d_abastament_d_aigua_potable_d_Avinyonet_del_Penedes.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/plans-directors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 46722,
+   "pagines": 256,
+   "extraccio": "text-natiu",
+   "sha256": "b468fb33d3f830dc8b055f02ce56593114ca5dd80742ec2444b48150e2586d8d",
+   "format": "pdf",
+   "avisos": "Document gran (256 pàgines, plànols o imatges): 37 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--505107.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--02bbe6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Catàleg de camins",
+   "url": "https://www.avinyonet.org/media/repository//documents_oficials/cataleg_de_camins/Cataleg_camins_Avinyonet_del_Penedes.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/cataleg-de-camins",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.avinyonet.org/media/repository//documents_oficials/cataleg_de_camins/Cataleg_camins_Avinyonet_del_Penedes.pdf (https://www.avinyonet.org/media/repository//documents_oficials/cataleg_de_camins/Cataleg_camins_Avinyonet_del_Penedes.pdf: El document supera 120 MB: https://www.avinyonet.org/media/repository//documents_oficials/cataleg_de_camins/Cataleg_cami)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--187c53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "PROJECTE BÀSIC EXECUTIU PER LA CONSTRUCCIO DE LES ESTANCES GESPA DE PLATJA I PAVIMENT ENTRADA DE LA PISPISCINA MUNICIPAL DEL COMPLEX ESPORTIU D AVINYONET DEL PENEDÈS",
+   "url": "https://www.avinyonet.org/media/repository//documents_oficials/Projectes_i_obres_municipals/PROJECTE_BaSIC_EXECUTIU_PER_LA_CONSTRUCCIO_DE_LES_ESTANCES_GESPA_DE_PLATJA_I_PAVIMENT_ENTRADA_DE_LA_PISPISCINA_MUNICIPAL_DEL_COMPLEX_ESPORTIU_D_AVINYONET_DEL_PENEDeS.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository//documents_oficials/Projectes_i_obres_municipals/PROJECTE_BaSIC_EXECUTIU_PER_LA_CONSTRUCCIO_DE_LES_ESTANCES_GESPA_DE_PLATJA_I_PAVIMENT_ENTRADA_DE_LA_PISPISCINA_MUNICIPAL_DEL_COMPLEX_ESPORTIU_D_AVINYONET_DEL_PENEDeS.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/projectes-i-obres-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 332432,
+   "pagines": 531,
+   "extraccio": "text-natiu",
+   "sha256": "08c6d291745ab06a9b8851c185e93d5d68d0a7b47b0ab421ea0c38a29e557cbf",
+   "format": "pdf",
+   "avisos": "Document gran (531 pàgines, plànols o imatges): 28 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--187c53.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--51f5bb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08013",
+   "titol": "Memòria valorada renovació de la xarxa d'aigua potable del carrer Llevant",
+   "url": "https://www.avinyonet.org/media/repository//documents_oficials/Projectes_i_obres_municipals/Memoria_valorada_renovacio_de_la_xarxa_d_aigua_potable_del_carrer_Llevant.pdf",
+   "data": null,
+   "pdf": "https://www.avinyonet.org/media/repository//documents_oficials/Projectes_i_obres_municipals/Memoria_valorada_renovacio_de_la_xarxa_d_aigua_potable_del_carrer_Llevant.pdf",
+   "dins_de": "https://www.avinyonet.org/seu-electronica/informacio-oficial/urbanisme-obra-publica-i-cartografia/projectes-i-obres-municipals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 28563,
+   "pagines": 114,
+   "extraccio": "text-natiu",
+   "sha256": "884047d489f188f5506d9fc18a47c93383bca4a1244c30b318cafdf7d626b273",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--51f5bb.md"
   }
  ],
- "pendents": 55,
+ "pendents": 12,
  "en_curs": true
 }

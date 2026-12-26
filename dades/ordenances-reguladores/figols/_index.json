@@ -4,7 +4,7 @@
   "nom": "Fígols",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://figols.cat",
+  "web": "https://www.figols.cat",
   "slug_portal": "figols"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 46,
   "amb_text": 31,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 15,
   "pagines": 186,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-9cd154",
@@ -426,10 +428,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/382583"
   },
   {
-   "id": "OR-2011-13dcf0",
+   "id": "OR-2011-b23bdb",
    "titol": "Reglament del Servei d'Arxiu Municipal",
    "data": "2011-07-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186063.pdf&39556d890a1b75d8eb2fdc4ad1fde9f13cbc6d57973e3f4a97576a5b4ae99604",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186063.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -437,7 +439,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186063.pdf&39556d890a1b75d8eb2fdc4ad1fde9f13cbc6d57973e3f4a97576a5b4ae99604 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186063.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186063.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -445,10 +447,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-21f1c1",
+   "id": "OR-2011-f2cc1e",
    "titol": "Reglament de creació i funcionament de la seu electrònica",
    "data": "2011-07-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186062.pdf&794fbf54ef57580e64a6c5d3a3057dc4007500b5b19d917555994a3ea1c66b48",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186062.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -456,7 +458,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186062.pdf&794fbf54ef57580e64a6c5d3a3057dc4007500b5b19d917555994a3ea1c66b48 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110711/11186062.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:10",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -578,10 +580,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/380236"
   },
   {
-   "id": "OR-2011-427238",
+   "id": "OR-2011-bad648",
    "titol": "Reglament del Servei d'Arxiu Municipal — Aprovació inicial (DOGC 5849)",
    "data": "2011-03-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084100.pdf&ef8ca93f110a654a074986a6a6331cfc3860fdfbe66ad8944713554052e7d335",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084100.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -589,7 +591,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084100.pdf&ef8ca93f110a654a074986a6a6331cfc3860fdfbe66ad8944713554052e7d335 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084100.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084100.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -597,10 +599,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-545766",
+   "id": "OR-2011-2f6162",
    "titol": "Reglament de creació i funcionament de la seu electrònica — Aprovació inicial (DOGC 5849)",
    "data": "2011-03-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084097.pdf&fc43c4295eb384caf135b1a802998c18af296cb6e02c3aa70f7feb1b816d26e4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084097.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -608,7 +610,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084097.pdf&fc43c4295eb384caf135b1a802998c18af296cb6e02c3aa70f7feb1b816d26e4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084097.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110331/11084097.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -616,10 +618,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2011-5be42f",
+   "id": "OR-2011-a3c23d",
    "titol": "Plecs de Clàusules Administratives Generals de contractació adequats a la Llei estatal 30/2007, de 30d'octubre, de contractes del sector públic, aplicables als tipus de contractes de serveis i de subministraments, a altres contractes administratius i als privats, i contractes d'obres i instal·lacions i als de concessió d'obra pública",
    "data": "2011-02-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/02/20110214/11038086.pdf&d3c84e6a77917515e7cb661b8c0fcb0543ec2dece8767fc277a65c02f851eacc",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/02/20110214/11038086.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -627,7 +629,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/02/20110214/11038086.pdf&d3c84e6a77917515e7cb661b8c0fcb0543ec2dece8767fc277a65c02f851eacc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/02/20110214/11038086.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/02/20110214/11038086.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -654,10 +656,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/369996"
   },
   {
-   "id": "OR-2011-3980dc",
+   "id": "OR-2011-101c9c",
    "titol": "Ordenança de lliure accés",
    "data": "2011-01-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110128/11021082.pdf&815599ac027d1cde5429ba2ce2b8901dc7c4fe44fb24e46eae0b812b1e2c530c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110128/11021082.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -665,7 +667,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110128/11021082.pdf&815599ac027d1cde5429ba2ce2b8901dc7c4fe44fb24e46eae0b812b1e2c530c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110128/11021082.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/01/20110128/11021082.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -730,10 +732,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/369996"
   },
   {
-   "id": "OR-2010-464caf",
+   "id": "OR-2010-52e4d7",
    "titol": "Plecs de Clàusules Administratives Generals de contractació adequats a la Llei estatal 30/2007, de 30d'octubre, de contractes del sector públic, aplicables als tipus de contractes de serveis i de subministraments, a altres contractes administratius i als privats, i contractes d'obres i instal·lacions i als de concessió d'obra pública — Aprovació inicial d'adhesió (DOGC 5763)",
    "data": "2010-11-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101125/10323086.pdf&19c7bcaf26defe547186b35ec06d6aae527d43fe7f1ac3bf3cab5d96afca7a17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101125/10323086.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -741,7 +743,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101125/10323086.pdf&19c7bcaf26defe547186b35ec06d6aae527d43fe7f1ac3bf3cab5d96afca7a17 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101125/10323086.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101125/10323086.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -768,10 +770,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/368185"
   },
   {
-   "id": "OR-2010-b6e602",
+   "id": "OR-2010-366514",
    "titol": "Ordenança de lliure accés — Aprovació inicial (DOGC 5753)",
    "data": "2010-11-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101111/10309086.pdf&02c98ef73c47e5cf506810f3d60167fbc8cd5bfe56bee3bc5840f6d232314fb2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101111/10309086.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -779,7 +781,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101111/10309086.pdf&02c98ef73c47e5cf506810f3d60167fbc8cd5bfe56bee3bc5840f6d232314fb2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101111/10309086.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/11/20101111/10309086.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -787,10 +789,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-a099ed",
+   "id": "OR-2008-ee53ac",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Correcció d'errades (BOPB 255)",
    "data": "2008-10-23",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081023/BOPB_20081023_024_024.pdf&7c1a874bef6bec6d09e62945293accded69417c74c2c04f67da965df18bb7f61",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081023/BOPB_20081023_024_024.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -798,7 +800,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081023/BOPB_20081023_024_024.pdf&7c1a874bef6bec6d09e62945293accded69417c74c2c04f67da965df18bb7f61 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081023/BOPB_20081023_024_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081023/BOPB_20081023_024_024.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violat",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -806,10 +808,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-fc0d89",
-   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPB 240)",
+   "id": "OR-2008-4a407c",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Creació (BOPB 240)",
    "data": "2008-10-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081006/BOPB_20081006_045_046.pdf&5ec269dd494ad7e5624d5d9d11769d5722b93a26948c3520d8fe73c8ae55737f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081006/BOPB_20081006_045_046.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -817,7 +819,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081006/BOPB_20081006_045_046.pdf&5ec269dd494ad7e5624d5d9d11769d5722b93a26948c3520d8fe73c8ae55737f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081006/BOPB_20081006_045_046.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081006/BOPB_20081006_045_046.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violat",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -825,10 +827,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-e0b156",
+   "id": "OR-2008-cbe2ec",
    "titol": "Ordenança per a la regulació de l'ús de mitjans electrònics",
    "data": "2008-09-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080915/08249076.pdf&93f1a04191e83fdd72e2c5b8f6c58dfa369c14acb49c63883819fc74c4b5eb4d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080915/08249076.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -836,7 +838,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080915/08249076.pdf&93f1a04191e83fdd72e2c5b8f6c58dfa369c14acb49c63883819fc74c4b5eb4d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080915/08249076.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080915/08249076.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -844,10 +846,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-6a4e18",
+   "id": "OR-2008-610509",
    "titol": "Ordenança per a la regulació de l'ús de mitjans electrònics — Aprovació inicial (BOPB 213)",
    "data": "2008-09-04",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080904/BOPB_20080904_032_032.pdf&661767adeb6e5dc5e3866af1e33e42af364a25a5181d9e2824e1abb379779aaa",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080904/BOPB_20080904_032_032.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -855,7 +857,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080904/BOPB_20080904_032_032.pdf&661767adeb6e5dc5e3866af1e33e42af364a25a5181d9e2824e1abb379779aaa (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080904/BOPB_20080904_032_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080904/BOPB_20080904_032_032.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -863,10 +865,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1998-d05e82",
+   "id": "OR-1998-785197",
    "titol": "Plecs de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions",
    "data": "1998-09-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980910/BOPB_19980910_012_012.pdf&db6e33af4080b2200b5d0641613f8879985d54a18b640641400320ea6c3d07b7",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980910/BOPB_19980910_012_012.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -874,7 +876,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980910/BOPB_19980910_012_012.pdf&db6e33af4080b2200b5d0641613f8879985d54a18b640641400320ea6c3d07b7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980910/BOPB_19980910_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980910/BOPB_19980910_012_012.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -882,10 +884,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1998-2731ab",
+   "id": "OR-1998-a687c1",
    "titol": "Plecs de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions — Aprovació inicial de modificació (BOPB 162)",
    "data": "1998-07-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/07/19980708/BOPB_19980708_020_020.pdf&2e512556fdea5582283aa7852c9e96dd4f957341c96add6b82c306fa3f40c80d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/07/19980708/BOPB_19980708_020_020.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -893,7 +895,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/07/19980708/BOPB_19980708_020_020.pdf&2e512556fdea5582283aa7852c9e96dd4f957341c96add6b82c306fa3f40c80d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/07/19980708/BOPB_19980708_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/07/19980708/BOPB_19980708_020_020.pdf: dibaaps.diba.cat: 11 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

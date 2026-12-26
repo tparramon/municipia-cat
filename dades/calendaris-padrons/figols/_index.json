@@ -4,7 +4,7 @@
   "nom": "Fígols",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://figols.cat",
+  "web": "https://www.figols.cat",
   "slug_portal": "figols"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/figols/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 33,
   "amb_text": 32,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3268,
-  "ocr": 7
+  "ocr": 7,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-398746",
@@ -483,10 +485,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/420930"
   },
   {
-   "id": "CF-2012-ebed9f",
+   "id": "CF-2012-79da30",
    "titol": "Calendari i padrons fiscals per a l'any 2011",
    "data": "2012-07-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/07/20120710/BOPL_20120710_024_024.pdf&d13263dc63763c0544c1fad02e17e18ad34d38ce2e9494224d9a604441ccbdca",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/07/20120710/BOPL_20120710_024_024.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -494,7 +496,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/07/20120710/BOPL_20120710_024_024.pdf&d13263dc63763c0544c1fad02e17e18ad34d38ce2e9494224d9a604441ccbdca (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/07/20120710/BOPL_20120710_024_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/07/20120710/BOPL_20120710_024_024.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
