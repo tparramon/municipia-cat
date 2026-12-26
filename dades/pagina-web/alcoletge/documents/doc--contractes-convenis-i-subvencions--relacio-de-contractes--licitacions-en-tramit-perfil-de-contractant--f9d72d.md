@@ -1,0 +1,371 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--f9d72d"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+municipi: "25012"
+titol: "View"
+url: "https://www.alcoletge.cat/ajuntament/oferta-docupacio/oferta-publica-ocupacio-2023/1-placa-dauxiliar-administratiu/20250123_publicacio_anunci_anunci-bop-relacio-provisional-admesos-i-exclosos-plac-aux-adm-of-2023.pdf/view"
+data: "2025-01-24"
+pdf: "https://www.alcoletge.cat/ajuntament/oferta-docupacio/oferta-publica-ocupacio-2023/1-placa-dauxiliar-administratiu/20250123_publicacio_anunci_anunci-bop-relacio-provisional-admesos-i-exclosos-plac-aux-adm-of-2023.pdf/view"
+pagines: 8
+paraules: 1250
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>al</u> <u><mark>contingut</mark> a la</u> <u><mark>navegació Informació de contacte</mark></u> 
+
+### Menú 
+
+- <u>Ajuntament</u> 
+
+   - <u>Salutació de l'Alcalde</u> 
+
+   - ○ <u>Organització Municipal</u> ○ <u>Informació econòmica</u> ○ <u>Reglaments i normatives</u> ○ <u>Informació Urbanística</u> 
+
+   - <u>Oferta d'Ocupació</u> 
+
+   - ○ <u>Participació Ciutadana</u> ○ <u>Atenció ciutadana</u> ○ <u>Protecció de dades</u> ○ <u>Pla d'Igualtat</u> ○ <u>Convenis</u> ○ <u>Consultes prèvies</u> ○ <u>Eleccions agràries 2026</u> ○ <u>Projectes d'obres ordinàries municipals</u> 
+
+<u>El Municipi</u> ○ ○ <u>Història</u> ○ <u>Turisme</u> ○ ○ ○ ○ <u>PAESC</u> ○ ○ ○ <u>Tràmits</u> 
+
+
+<!-- Start of picture text -->
+○ Informació<br><!-- End of picture text -->
+
+   - <u>Història</u> 
+
+   - ○ <u>Turisme</u> ○ <u>Serveis Generals</u> ○ <u>Pla Local de Seguretat Viària d'Alcoletge</u> ○ <u>MAPA de capacitat acústica</u> 
+
+   - <u>PAESC</u> 
+
+   - ○ <u>Festes Locals d'Alcoletge</u> 
+
+   - <u>Contractació Municipal</u> 
+
+   - ○ <u>Cens Electoral</u> 
+
+- 
+
+- <u>Seu Electrònica</u> 
+
+- <u>Tauler Electrònic</u> 
+
+- ○ <u>Perfil Contractant</u> ○ <u>Notificació Electrònica</u>
+
+<!-- pàgina 2 -->
+
+<!-- Start of picture text -->
+○ Factura Electrònica<br>○ Punt d'Informació Cadastral<br><!-- End of picture text -->
+
+- <u>Guia</u> ○ <u>Mapa interactiu</u> ○ <u>Directori</u> ○ <u>Telèfons d'interès</u> ○ <u>Entitats i Associacions d'Alcoletge</u> ○ <u>Activitats econòmiques</u> ○ <u>Directori d'empreses</u> 
+
+- <u>Actualitat</u> ○ <u>MERCADET D'ALCOLETGE</u> ○ <u>ELECCIONS A LES CORTS GENERALS NOVEMBRE 2026</u> 
+
+- ○ <u>ALCOLETGE AMB LA MARATÓ</u> ○ <u>Agenda</u> ○ <u>Notícies</u> ○ <u>Avisos / Pregons</u> ○ <u>Butlletí Informatiu</u> ○ <u>Destacats</u> ○ <u>Civisme</u> 
+
+- <u>Instal·lacions Municipals·lacions Municipalslacions Municipals</u> ○ <u>Llar d'infants LO TOSSALET</u> 
+
+
+<!-- Start of picture text -->
+•<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+•<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+○ Butlletí Informatiu<br>○ Destacats<br>○ Civisme<br>•  Instal·lacions Municipals·lacions Municipalslacions Municipals<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+○ Consultori Mèdic<br>○ Piscines Municipals<br>○ Escola Municipal de Música d'Alcoletge "Julià<br>Carbonell"<br>○ Centre d'Interpretació del Patrimoni de la Guerra Civil -<br>TANCAT<br>○ Alberg del Pelegrí<br>○ Biblioteca Municipal<br>Cerca Cerca<br>[image] Ajuntament d'Alcoletge<br><!-- End of picture text -->
+
+•
+
+<!-- pàgina 3 -->
+
+- Choose language Sense opcions 
+
+• 
+
+- <u>Salutació de l'Alcalde</u> 
+
+- <u>Organització Municipal</u> 
+
+- <u>Informació econòmica</u> 
+
+- <u>Reglaments i normatives</u> 
+
+- <u>Informació Urbanística</u> 
+
+- <u>Oferta d'Ocupació</u> 
+
+- <u>Participació Ciutadana</u> 
+
+- <u>Atenció ciutadana</u> 
+
+- <u>Protecció de dades</u> 
+
+- <u>Pla d'Igualtat</u> 
+
+- <u>Convenis</u> 
+
+- <u>Consultes prèvies</u> 
+
+- <u>Eleccions agràries 2026</u> 
+
+- <u>Projectes d'obres ordinàries municipals</u> 
+
+• 
+
+- <u>Informació</u> 
+
+- <u>Història</u> 
+
+- <u>Turisme</u> 
+
+- <u>Serveis Generals</u> 
+
+- <u>Pla Local de Seguretat Viària d'Alcoletge</u> 
+
+- <u>MAPA de capacitat acústica</u> 
+
+- <u>PAESC</u> 
+
+- <u>Festes Locals d'Alcoletge</u> 
+
+- <u>Contractació Municipal</u> 
+
+- <u>Cens Electoral</u> 
+
+• 
+
+- <u>Seu Electrònica</u> 
+
+- <u>Tauler Electrònic</u> il Contractant 
+
+- <u>Perfil Contractant</u> icació Electrònica 
+
+- <u>Notificació Electrònica</u> 
+
+- <u>Factura Electrònica</u> 
+
+- <u>Punt d'Informació Cadastral</u>
+
+<!-- pàgina 4 -->
+
+• 
+
+- <u>Mapa interactiu</u> 
+
+- <u>Directori</u> 
+
+- <u>Telèfons d'interès</u> 
+
+- <u>Entitats i Associacions d'Alcoletge</u> 
+
+- <u>Activitats econòmiques</u> 
+
+- <u>Directori d'empreses</u> 
+
+• 
+
+- <u>MERCADET D'ALCOLETGE</u> 
+
+- ○ <u>ELECCIONS A LES CORTS GENERALS NOVEMBRE 2026</u> 
+
+- <u>ALCOLETGE AMB LA MARATÓ</u> 
+
+- <u>Agenda</u> 
+
+- <u>Notícies</u> 
+
+- <u>Avisos / Pregons</u> 
+
+- <u>Butlletí Informatiu</u> 
+
+- <u>Destacats</u> 
+
+- <u>Civisme</u> 
+
+• 
+
+- <u>Llar d'infants LO TOSSALET</u> 
+
+- <u>Consultori Mèdic</u> 
+
+- <u>Piscines Municipals</u> 
+
+- ○ <u>Escola Municipal de Música d'Alcoletge "Julià Carbonell"</u> 
+
+- <u>Centre d'Interpretació del Patrimoni de la Guerra Civil - TANCAT</u> 
+
+- <u>Alberg del Pelegrí</u> 
+
+- <u>Biblioteca Municipal</u> 
+
+## **Cercador** 
+
+Cerca [image]
+
+<!-- pàgina 5 -->
+
+## **Sou a:** 
+
+1. <u>Inici</u> 
+
+2. <u>Ajuntament</u> 
+
+3. <u>Oferta d'Ocupació</u> 
+
+4. <u>OFERTA PÚBLICA OCUPACIÓ 2023 i 2024</u> 
+
+5. <u>1 PLAÇA D'AUXILIAR ADMINISTRATIU</u> 
+
+6. Relació provisional d'admesos i exclosos i determinació del Tribunal de Selecció PLAÇA D'AUXILIAR ADMINISTRATIU 
+
+# **Relació provisional d'admesos i exclosos i determinació del Tribunal de Selecció PLAÇA D'AUXILIAR ADMINISTRATIU** 
+
+<u>[image] 20250123_Publicació_Anunci_ANUNCI BOP RELACIÓ PROVISIONAL ADMESOS I EXCLOSOS PLAÇ AUX ADM OF 2023.pdf</u> — 197 KB 
+
+### <u>Navegació</u> 
+
+- <u>Salutació de l'Alcalde</u> 
+
+- <u>Organització Municipal</u> 
+
+- <u>Informació econòmica</u> 
+
+- <u>Reglaments i normatives</u> 
+
+- <u>Informació Urbanística</u> 
+
+- <u>Oferta d'Ocupació</u> 
+
+   - <u>OFERTA PÚBLICA 2025</u> 
+
+   - <u>CONTRACTACIÓ</u> 
+
+   - <u>OFERTA PÚBLICA OCUPACIÓ 2023 i 2024</u> 
+
+■ <u>[image] Comunicació resultats proves català proves selectius Alcoletge OPE2023/OPE2024</u>
+
+<!-- pàgina 6 -->
+
+■ <u>[image] Aprovació de l'Oferta d'Ocupació Pública corresponent als anys 2023 i 2024</u> 
+
+- <u>[image] Ordenança Fiscal drets d'examen</u> 
+
+- <u>[image] Taxa per drets d'examen per participar en processos d'oferta pública de l'Ajuntament d'Alcoletge</u> 
+
+- <u>[image] Anunci al DOGC sobre la convocatòria de les places</u> 
+
+- <u>1 PLAÇA DE PEÓ/OPERARI</u> 
+
+- <u>1 PLAÇA D'AUXILIAR ADMINISTRATIU</u> 
+
+   - <u>[image] EDICTE Nomenament funcionaria de carrera 1 plaça d'auxiliar administratiu</u> 
+
+   - ■ <u>[image] EDICTE Nomenament funcionari</u> ■ <u>[image] Resolució definitiva i nomenament de la plaça d'Auxiliar Administratiu</u> icador 
+
+   - <u>[image] Resolució Tribunal qualificador al·legacions procés selectiu Auxiliar Administratiu</u> 
+
+   - <u>[image] ACTA Nº 4 MÈRITS I RESULTATS FINALS 1 PLAÇA AUXILIAR ADMINISTRATIU/VA</u> 
+
+   - <u>[image] Proves teòrica i pràctica - Procés selectiu - 1 plaça d'Auxiliar Administratiu/va</u> 
+
+   - ■ <u>[image] ACTA Nº 2 - RESULTATS EXÀMENS - Procés selectiu - 1 plaça d'Auxiliar Administratiu/va</u> 
+
+   - <u>[image] ACTA Nº 1 - Procés selectiu - 1 plaça d'Auxiliar Administratiu/va</u> 
+
+   - <u>[image] INFORMACIÓ DATES PROVES</u> 
+
+   - <u>[image] Comunicació resultats proves català proves selectius Alcoletge OPE2023/ OPE2024</u> 
+
+   - <u>Publicació al Butlletí Oficial de la Província de Lleida</u> 
+
+   - <u>[image] Relació definitiva d'admesos i exclosos i realització de proves PLAÇA AUXILIAR ADMINISTRATIU</u> 
+
+   - <u>Publicació al Butlletí Oficial de la Província de Lleida</u>
+
+<!-- pàgina 7 -->
+
+<!-- Start of picture text -->
+■ [image] Relació provisional d'admesos i<br>exclosos i determinació del Tribunal de<br>Selecció PLAÇA D'AUXILIAR<br>ADMINISTRATIU<br>■ Publicació al Butlletí Oficial de la Província<br>de Lleida<br>■ [image] Bases específiques reguladores del<br>procés selectiu<br>■ [image] Instància processos selectius<br>■ [image] Annex II - Relació de mèrits<br><!-- End of picture text -->
+
+
+<!-- Start of picture text -->
+■ 1 PLAÇA DE TÈCNIC/A MITJÀ<br>D'ADMINISTRACIÓ GENERAL<br>■ 1 PLAÇA D'ARQUITECTE/A<br><!-- End of picture text -->
+
+   - <u>[image] PROGRAMA TREBALL I FORMACIÓ - Línia ACOL anticipada 2025</u> 
+
+- <u>Participació Ciutadana</u> 
+
+- <u>Atenció ciutadana</u> 
+
+- <u>[image] Protecció de dades</u> 
+
+- <u>Pla d'Igualtat</u> 
+
+- <u>Convenis</u> 
+
+- <u>Consultes prèvies</u> 
+
+- <u>Eleccions agràries 2026</u> 
+
+- <u>Projectes d'obres ordinàries municipals</u> 
+
+## **Document Actions** 
+
+- <u>Imprimeix-ho</u> 
+
+- <u>Enviar per email</u> 
+
+### Compartir 
+
+   - <u>facebook</u> 
+
+   - <u>twitter</u> 
+
+   - <u>linkedin</u> 
+
+   - <u>Whatsapp</u> 
+
+- <u>[image]</u>
+
+<!-- pàgina 8 -->
+
+<u>Ajuntament d'Alcoletge</u> 
+
+Ajuntament d'Alcoletge 
+
+Carrer del Sitjar, 2, Alcoletge. | 25660 | Tel: <u>973196011</u> | Fax: 973196065 
+
+<u>ajuntament@alcoletge.cat</u> | P2501200F 
+
+- <u>Inici</u> 
+
+- <u>Avís Legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>RAT</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Mapa del lloc</u> 
+
+- <u>Contacte</u> 
+
+- <u>Crèdits</u> 
+
+Projecte desenvolupat per <u>Diputació de Lleida</u> 
+
+Tancar Cerca
+

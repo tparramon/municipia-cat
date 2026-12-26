@@ -261,21 +261,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 182,
+  "total": 200,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 182,
-  "documents_text": 182,
+  "documents": 200,
+  "documents_text": 200,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 841385,
+  "paraules": 902611,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2057
+  "pagines_pdf": 2205
  },
  "documents": [
   {
@@ -3989,8 +3989,632 @@
     },
     "detall": "Taxa per expedició de documents administratius"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5f40c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa Comunitats energètiques",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._06_26_Taxa_Comunitats_energetiques.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._06_26_Taxa_Comunitats_energetiques.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/06-taxa-comunitats-energetiques.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1499,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "31a3b9640235de66c2a12341882c252ad4e1c31171b94d5727b4e8681c28e2fa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5f40c.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "6"
+     ]
+    },
+    "detall": "Taxa Comunitats energètiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--059fe1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._04_26_Plus_valua.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._04_26_Plus_valua.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/04-impost-sobre-lincrement-del-valor-dels-terrenys-de-naturalesa-urbana.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7506,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "1e9bf05d991bb05ac44f54040b2de596d4b275dec4fe2b42ac63c476643b2fcd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--059fe1.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11d2f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa pel servei de clavegueram",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._07_26_Taxa_clavegueram.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._07_26_Taxa_clavegueram.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/07-taxa-pel-servei-de-clavegueram.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1943,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "11f2aafa2b9ccf5ad0935c024eddf0ec9479edebff26e189c0b9271e17ab320f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11d2f7.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
+    "detall": "Taxa pel servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc4108",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._08_26_Taxa_Llicencies_i_comprovacio_activitats_comunicades.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._08_26_Taxa_Llicencies_i_comprovacio_activitats_comunicades.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/08-taxa-per-llicencies-o-la-comprovacio-dactivitats-comunicades-en-materia-durbanisme.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2728,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "04fbf7cafdb03a3b7d7373742c4a8935ce6e7b5b60c3330dc92a102d4440d236",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc4108.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "8"
+     ]
+    },
+    "detall": "Taxa per llicències o la comprovació d'activitats comunicades en matèria d'urbanisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9af970",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per recollida, tractament i eliminació d'escombraires i altres residus urbans",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._09_26_Taxa_escombraries.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._09_26_Taxa_escombraries.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/09-taxa-per-recollida-tractament-i-eliminacio-descombraires-i-altres-residus-urbans.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3813,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "6b0f434b552fbab7acbd7729ecbea4dad43a04ce3b4004a9b0f98d1543b05541",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9af970.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "detall": "Taxa per recollida, tractament i eliminació d'escombraires i altres residus urbans"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca8321",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per usos especials dels camins i vies rurals municipals",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._12_26_Taxa_camins.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._12_26_Taxa_camins.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/12-taxa-per-usos-especials-dels-camins-i-vies-rurals-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1634,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e92df4ca1174c0db8c092001e6d763cfba852284de0c9dc0b8fc3a60637af0dc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca8321.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "12"
+     ]
+    },
+    "detall": "Taxa per usos especials dels camins i vies rurals municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b37e58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Contribucions especials",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._11_26_Contribucions_Especials.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._11_26_Contribucions_Especials.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/11-contribucions-especials.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3909,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "6e629742ffa7eb2220aa69167dc0d618da680905d5b29eae9e746e2388c17cce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b37e58.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "11"
+     ]
+    },
+    "detall": "Contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24a226",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per l'obertura de sondatges o rases en terrenys d'us públic i qualsevol remoguda en la via pública del paviment de les voreres",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._14_26_Taxa_Obertura_de_sondatges_o_rases.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._14_26_Taxa_Obertura_de_sondatges_o_rases.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/14-taxa-per-lobertura-de-sondatges-o-rases-en-terrenys-dus-public-i-qualsevol-remoguda-en-la-via-publica-del-paviment-de-les-voreres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1407,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "dc1a68dfc0f4e8852f7244aad37daf7feb14278fb2551204a249b55e77f9cca6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24a226.md",
+   "classificacio": {
+    "codis": [
+     "TX-RASES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RASES": [
+      "14"
+     ]
+    },
+    "detall": "Taxa per l'obertura de sondatges o rases en terrenys d'us públic i qualsevol remoguda en la via pública del paviment de les voreres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69530e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._15_26_Taxa_ocupaci__terreny_d_us_p_blic_amb_mercaderia.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._15_26_Taxa_ocupaci__terreny_d_us_p_blic_amb_mercaderia.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/15-taxa-per-locupacio-de-terrenys-dus-public-amb-mercaderies-materials-de-construccio-runes-tanques-puntals-estintols-bastides-i-altres-installacions-analogues.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1763,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "0186bcc9e46eb1e8fbb3ddfb90c81f458dd124823a4a9566c8f3d8f15a41c8ed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69530e.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "15"
+     ]
+    },
+    "detall": "Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5f81e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia llicència o comun",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._16_26_Taxa_Llicencies_i_activitats.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._16_26_Taxa_Llicencies_i_activitats.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/16-taxa-per-la-prestacio-dels-serveis-dintervencio-administrativa-en-lactivitat-dels-ciutadans-i-les-empreses-a-traves-del-sotmetiment-a-previa-llicencia-comunicacio-previa-llicencia-o-comunicacio-previa-o-declaracio-responsable-aixi-com-pels-controls-pos.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2566,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "86de2bfc605ded2765e53c424994588197e33002cafcc565e8e8cc932d4e0b04",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5f81e.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "16"
+     ]
+    },
+    "detall": "Taxa per la prestació dels serveis d'intervenció administrativa en l'activitat dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia llicència o comun"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2a633",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa pel subministrament d'aigua",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/ORDENANcA_SUBMINISTRAMENT_AIGUA.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/ORDENANcA_SUBMINISTRAMENT_AIGUA.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/17-taxa-pel-subministrament-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2354,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "11474378f1046df0827da9caa5466bfd114bcbbfcb908e563b2b8e34fee3544f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2a633.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa pel subministrament d'aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0bdccb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per la prestació del servei d'inscripció i manteniment del registre de gossos",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._18_26_Taxa_gossos.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._18_26_Taxa_gossos.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/18-taxa-per-la-prestacio-del-servei-dinscripcio-i-manteniment-del-registre-de-gossos.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1239,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9f72c05447ecbf02255c7be5f870e89e36e8e3d53bb39a5b1d22e811d0f62fb2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0bdccb.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "18"
+     ]
+    },
+    "detall": "Taxa per la prestació del servei d'inscripció i manteniment del registre de gossos"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--842800",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per la utilització del magatzem municipal com a dipòsit de bens de titularitat privada",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._20_26_Taxa_magatzem.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._20_26_Taxa_magatzem.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/20-taxa-per-la-utilitzacio-del-magatzem-municipal-com-a-diposit-de-bens-de-titularitat-privada.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 723,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2aef767930b7cf5ca06ac572275aa8a078c98cfe6e2c61551ef94c32549ed170",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--842800.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "20"
+     ]
+    },
+    "detall": "Taxa per la utilització del magatzem municipal com a dipòsit de bens de titularitat privada"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8005e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Impost sobre activitats econòmiques",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._19_26_IAE.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._19_26_IAE.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/19-impost-sobre-activitats-economiques.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4005,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "1e717ed13029eee473de378e088663a31dae40f64e861160d1124a02c12a89b6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8005e6.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "19"
+     ]
+    },
+    "detall": "Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--458f15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._22_26_Taxa_entrada_vehicles.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._22_26_Taxa_entrada_vehicles.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/22-taxa-per-les-entrades-de-vehicles-a-traves-de-les-voreres-i-les-reserves-de-via-publica-per-a-aparcament-carrega-i-descarrega-de-mercaderies-de-qualsevol-mena.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1754,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3efe9ed178224bee9bcbd3a8158bfdfe91eba3c4f836844f5a46f5969e7722e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--458f15.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "22"
+     ]
+    },
+    "detall": "Taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09541d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per la utilització de la pista poliesportiva",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._23_26_Taxa_pista_poliesportiva.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._23_26_Taxa_pista_poliesportiva.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/23-taxa-per-la-utilitzacio-de-la-pista-poliesportiva.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 409,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6ffbacd5e136f51e8ebda10fa25f14e1af4521667a28127d29887a2782f2c830",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09541d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "23"
+     ]
+    },
+    "detall": "Taxa per la utilització de la pista poliesportiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f022e8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._25-26_Taxa_aprofitament_especial_de_domini_public.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._25-26_Taxa_aprofitament_especial_de_domini_public.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/25-taxa-per-aprofitament-especial-del-domini-public-local-a-favor-dempreses-explotadores-de-serveis-de-subministraments-dinteres-general.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2487,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "2d24d191ecdbd9c83783781ad1943605a6bd2af959ad00a8af7a76dc68b5472e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f022e8.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "25"
+     ]
+    },
+    "detall": "Taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4d6db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08027",
+   "titol": "Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals",
+   "url": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._24_26_ORDENANcA_GENERAL_DE_GESTIo_1.pdf",
+   "data": "2026",
+   "pdf": "https://www.lescabanyes.cat/media/repository/documents_oficials/normativa_fiscal/2026/Num._24_26_ORDENANcA_GENERAL_DE_GESTIo_1.pdf",
+   "dins_de": "https://www.lescabanyes.cat/ajuntament/normativa/ordenances-fiscals/24-ordenanca-general-de-gestio-inspeccio-i-recaptacio-dels-ingressos-de-dret-public-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 19487,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "9515b746074a8c2dd3fe164e0f4e31ffca6a323bf55a90bdf64ada4dd31568cb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4d6db.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "24"
+     ]
+    },
+    "detall": "Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals"
+   }
   }
  ],
- "pendents": 24,
- "en_curs": true
+ "pendents": 6
 }
