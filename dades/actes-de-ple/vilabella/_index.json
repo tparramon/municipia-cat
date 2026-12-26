@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 180,
-  "amb_text": 43,
+  "total": 181,
+  "amb_text": 44,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 137,
   "errors": 0,
   "pagines": 2627,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2024-9cdd14",
@@ -3439,6 +3439,25 @@
    "pagines": null,
    "paraules": 2665,
    "sha256": "51cfdc76fbed6485",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-134b33",
+   "titol": "Acta del Ple extraordinària del 2 de novembre de 2010",
+   "data": "2010-11-02",
+   "url": "https://media.seu-e.cat/acteca/4316520002/2010/23ae3ed6-a321-429f-bbfd-3045ae19166c/Acta%20de%20la%20sessi%f3%20ple%20de%202010-11-02%20extr.doc",
+   "pdf": "https://media.seu-e.cat/acteca/4316520002/2010/23ae3ed6-a321-429f-bbfd-3045ae19166c/Acta%20de%20la%20sessi%f3%20ple%20de%202010-11-02%20extr.doc",
+   "fitxer": "documents/AP-2010-134b33.md",
+   "pagines": null,
+   "paraules": 989,
+   "sha256": "7b12088e483ae04a",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",

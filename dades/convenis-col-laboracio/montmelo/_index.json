@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 40,
+  "total": 42,
   "amb_text": 28,
-  "sense_document": 0,
+  "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 12,
+  "pendent_ocr": 13,
   "errors": 0,
-  "pagines": 250,
+  "pagines": 259,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-9415fe",
@@ -785,6 +785,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2010-099d27",
+   "titol": "Addenda al Protocol de cooperació, signat el 12 de desembre de 2005, entre el Ministeri de Foment, la Generalitat de Catalunya, l'Ajuntament de Montmeló i l'Administrador d'Infraestructures Ferroviàries per a la integració urbana del ferrocarril en el nucli urbà de Montmeló.",
+   "data": "2010-11-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2010/2010_2_116/2010_2_116_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2010/2010_2_116/2010_2_116_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "8294b456f529785f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2005-04d4c7",
+   "titol": "Protocol de cooperació entre el Ministeri de Foment, la Generalitat de Catalunya, l'Ajuntament de Montmeló i l'Administrador d'Infraestructures Ferroviàries per a la integració urbana del ferrocarril en el nucli urbà de Montmeló.",
+   "data": "2005-12-12",
+   "url": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fila no porta cap enllas.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
    "fitxa": null
   }
