@@ -1,0 +1,135 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--65d71a"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25189"
+titol: "041SeccitipuscarrerSANTJORDI"
+url: "https://www.rossello.cat/fitxers/urbanisme/placa-aviador/041SeccitipuscarrerSANTJORDI.pdf"
+pdf: "https://www.rossello.cat/fitxers/urbanisme/placa-aviador/041SeccitipuscarrerSANTJORDI.pdf"
+pagines: 1
+paraules: 336
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+PLAÇA Il CARRER SANT JORDI
+
+a
+LI
+
+A
+I
+
+RT:
+
+LI
+TN
+
+NI
+
+DT
+
+DI
+aa
+I
+a
+
+LI
+NI
+
+ESTAT ACTUAL
+
+Li
+I
+Ll
+Lj
+Li
+I
+Ll
+Lj
+Li
+I
+Ll
+Lj
+el
+—4)
+lu
+—
+ol
+XI
+pel
+Oj
+s)
+cl
+Eu)
+z
+I
+CI
+Lj
+Li
+I
+Ll
+Lj
+
+FORMIGÓ
+
+CARRER DE LA SECLA DEL CAP
+
+AGLOMERAT FORMIGÓ
+
+h VARIABLE / 138cm. , VARIABLE Lo 1120m. — l72cm. segontram
+1 PLAÇA, APARCAMENT 1 1 CALÇADA ACTUAL 1. VORERA 1
+
+LLEGENDA CARACTERÍSTIQUES
+
+(1) PAVIMENT CALÇADA: AGLOMERAT ASFÀLTIC
+CALÇADA EXISTENT D'AGLOMERAT ASFÀLTIC
+
+2) PAVIMENT PLAÇA: LLOSES 60x40x8cm i 20x20x8cm
+
+8 CM. LLOSES PREFABRICADES DE 60x40x8cm i 20x20x8cm, DE COLOR ÒXID
+COL:LOCADES A TRUC DE MACETA, SEGELLAT DE JUNTS AMB SORRA FINA
+
+3 CM. CAPA DE MORTER DE CIMENT 1:4,
+EN FORMACIÓ DE PENDENTS 1 ANIVELLAMENT
+
+REMODELACIÓ
+
+15CM. BASE DE FORMIGÓ HM-20/P/20/I, DE CONSISTÈNCIA PLÀSTICA,
+GRANDÀRIA MÀXIMA DEL GRANULAT 20 MM, ACABAT REGLEJAT
+
+BASE, PAVIMENT EXISTENT DE FORMIGÓ I CALÇADA EXISTENT AGLOMERAT
+
+3) PAVIMENT VORERES: LLOSES 20x20x4cm
+
+4 CM. LLOSA PREFABRICADA DE 20x20x4cm, DE COLOR GRIS
+COL:LOCADA A TRUC DE MACETA, SEGELLAT DE JUNTS AMB SORRA FINA
+
+0)
+
+3 CM. CAPA DE MORTER DE CIMENT 1:4,
+I EN FORMACIÓ DE PENDENTS 1 ANIVELLAMENT
+IO ÒLÒLY——ees —I
+I sem nit
+I :
+
+10CM. BASE DE FORMIGÓ HM-20/P/20/I, DE CONSISTÈNCIA PLÀSTICA,
+a GRANDÀRIA MÀXIMA DEL GRANULAT 20 MM, ACABAT REGLEJAT
+
+h 200cm. l 300em. h VORADES
+
+1 APARCAMENT 1 CARRIL CIRCULACIÓ 1 VORADA TIPUS II, T-2 DE 15x25x100cm sobre base formigó
+VORADA TIPUS III, JARDÍ 8x20x100cm 'FIOL' sobre base formigó
+VARIABLE . VARIABLE S00cm. , 150cm. RIGOLA DE PECES DE MORTER DE CIMENT, COLOR BLANC 20x20x8cm
+
+1 PLAÇA 1 JARDINS 1 CALÇADA 1 AMPLIACIÓ VORERA 1 ESCOSELL TIPUS FIOL DE 120x120cm
+
+AJUNTAMENT DE Projecte d'Urbanització VALERI MAS 1 BOLDÚ $ ARQUITECTE SECCIÓ TIPUS, CARRER SANT JORDI 4.1
+
+t
+8) 0,5 1 2m
+
+ROSSELLÓ Remodelació Plaça Aviador RossELLó L mala ame (SENASPANCA 1/80: qe 7
+
