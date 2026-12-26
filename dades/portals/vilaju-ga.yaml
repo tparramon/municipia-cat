@@ -41,6 +41,24 @@ arengades:
     comprovat: "2026-12-15"
     nota: "La pàgina agrupa les ordenances i els reglaments municipals."
 
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/ajuntament/organitzacio-politica/ple-municipal/"
+    profunditat: 1
+    confianca: "verificat"
+    comprovat: "2026-12-26"
+    nota: "Actes del ple i decrets de convocatòria, tots a docs.hoobaweb.com/2063/."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+    node: "web"
+    metode: "crawl-web"
+    url: "https://www.vilajuiga.cat/ca/ajuntament/organitzacio-politica/ple-municipal/"
+    profunditat: 1
+    confianca: "deduit"
+    comprovat: "2026-12-26"
+    nota: "Decrets de convocatòria del ple, a la mateixa pàgina."
+
   - seccio: "gestio-economica/pressupost/pressupost"
     node: "web"
     metode: "crawl-web"
