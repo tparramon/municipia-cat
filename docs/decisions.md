@@ -1913,3 +1913,58 @@ i citar-lo, però no és matèria primera il·limitada.
   `entrenament: "no"` amb la llista.
 - **S'hi podrà afegir** quan arribi la monetització: API amb clau i quotes,
   comptes d'usuari i plans per àmbit territorial (issue #85).
+
+
+## 77. Frontend: menys xifres per pantalla, cerca a la portada i pàgines legals
+
+El 2026-12-26 es fa una passada de disseny i de producte a tota la web. No és
+un canvi de paleta ni de tipografia (la identitat no es toca) sinó de
+jerarquia: cada pàgina ha de dir una sola cosa i les dades que no ajuden a
+decidir fora.
+
+- **Portada**: el cercador és l'acció principal i és a dalt de tot (formulari
+  → `/cerca?q=`); l'entradeta i el cercador comparteixen fila. Les 3
+  «portes» en targeta es queden en una línia de cerques freqüents i el bloc
+  «Què mesura cada fitxa» marxa a `/dades`, que ja és el seu lloc. El
+  directori passa de 8 columnes (codi, nom, comarca, població, documents,
+  cobertura, frescor, lectura) a 4 (municipi, comarca, població, documents):
+  les dimensions es miren a la fitxa i als rànquings, no en una taula de 947
+  files. `?ordre=` antic (`codi`, `cob`, `fres`, `lect`) es llegeix com a ordre
+  desconegut i no error.
+- **Capçalera**: el símbol amb el nom i el lema («El que publiquen els
+  ajuntaments»), la navegació amb Contacte com a botó, i a la pantalla petita
+  la capçalera deixa d'enganxar-se (dues files sticky menjaven massa finestra).
+- **Fitxa del municipi**: el codi INE baixa al peu; la comarca i la província
+  són el sobretítol i la població no es repeteix (surt un sol cop, amb l'any).
+- **Document**: les adreces del peu de procedència ja no es mostren senceres
+  amb `overflow-wrap: anywhere` (feien manyoc): es veu l'amfitrió i el camí
+  escapçat, amb l'adreça completa a l'enllaç i al `title`. La barra del
+  verificador deixa lloc al peu (`body:has(.verificador)`).
+- **Títols, dates i etiquetes**: fora el mono en majúscules
+  (`text-transform: uppercase` + `letter-spacing`) que hi havia a les
+  capçaleres de taula, als sobretítols i a les etiquetes: eren el tic que més
+  feia llegir la web com una plantilla. El sobretítol (`eyebrow`) és una frase
+  amb la barra groga al davant, i les dates de les llistes tenen amplada fixa
+  perquè no es parteixin en dues línies.
+- **Pàgines noves**: `/contacte`, `/avis-legal` i `/privacitat` (vistes
+  mandroses, amb metadades a `seo.js`). L'avís legal diu que MunicipIA és un
+  agregador, que la responsabilitat del tractament de les dades és de cada
+  ajuntament, que les transcripcions són automàtiques i que cada document
+  enllaça la font oficial; també com demanar la supressió d'una dada. La
+  privacitat diu què es tracta (registres tècnics de Cloudflare, correus
+  rebuts, `localStorage` dels visitats) i els drets. Els textos els ha de
+  revisar el propietari abans de donar-los per tancats (issue #86).
+- **Correus ofuscats**: `Correu.vue` munta l'adreça al navegador
+  (`onMounted`) i els comptes són dins del component, partits; l'HTML del
+  servidor només porta la paraula «contacte». Els comptes són
+  `nexus@municipia.cat` (incidències i supressió de dades) i
+  `info@municipia.cat` (general i col·laboració), i falten per crear a
+  Cloudflare Email Routing.
+- **Peu**: tres columnes (projecte i llicència CC BY 4.0, explora, contacte i
+  legal) amb la procedència del directori (`meta.json`) a sota.
+- **Textos de la interfície**: es retallen les explicacions que repetien el
+  que ja diu el títol; les notes de secció es queden en una frase.
+
+Es verifica amb `npm run build`, `npm test`, i una passada de captures en
+escriptori i mòbil (portada, fitxa, secció, document, cerca, contacte, avís
+legal, privacitat) amb `agent-browser` sobre `vite preview`.

@@ -554,7 +554,7 @@ function enllacPortal() {
 
     <template v-else-if="!municipi">
       <header class="fitxa-cap">
-        <p class="eyebrow">Municipi · codi INE {{ ine }}</p>
+        <p class="eyebrow">Codi INE {{ ine }}</p>
         <h1 class="titular">No hi ha cap municipi amb el codi {{ ine }}</h1>
       </header>
       <p class="entradeta">
@@ -565,25 +565,28 @@ function enllacPortal() {
 
     <template v-else>
       <header class="fitxa-cap">
-        <p class="eyebrow">Municipi · codi INE {{ municipi.ine }}</p>
-        <h1 class="titular">{{ municipi.nom }}</h1>
-        <p class="ubicacio">
-          <span v-if="municipi.comarca">{{ municipi.comarca }}</span>
-          <span v-if="municipi.provincia" class="mono">· {{ municipi.provincia }}</span>
-          <span v-if="municipi.poblacio" class="mono">· {{ formataNombre(municipi.poblacio) }} habitants</span>
+        <p class="eyebrow">
+          {{ municipi.comarca ?? 'Catalunya' }}<template v-if="municipi.provincia">
+            ({{ municipi.provincia }})</template
+          >
         </p>
+        <h1 class="titular">{{ municipi.nom }}</h1>
 
         <dl class="dades-oficials">
-          <div>
+          <div v-if="municipi.poblacio">
             <dt>Població</dt>
-            <dd class="mono">
-              {{ formataNombre(municipi.poblacio)
-              }}<span v-if="municipi.any_poblacio" class="any"> ({{ municipi.any_poblacio }})</span>
+            <dd>
+              {{ formataNombre(municipi.poblacio) }} habitants<span
+                v-if="municipi.any_poblacio"
+                class="any"
+              >
+                ({{ municipi.any_poblacio }})</span
+              >
             </dd>
           </div>
           <div v-if="municipi.codi_postal">
-            <dt>Codi postal</dt>
-            <dd class="mono">{{ municipi.codi_postal }}</dd>
+            <dt>CP</dt>
+            <dd>{{ municipi.codi_postal }}</dd>
           </div>
           <div v-if="municipi.gentilici">
             <dt>Gentilici</dt>
@@ -643,7 +646,7 @@ function enllacPortal() {
 
         <ul class="rajoles">
           <li v-for="r in rajoles" :key="r.clau" class="rajola" :class="`rajola-${r.clau}`">
-            <span class="rajola-titol mono">{{ r.titol }}</span>
+            <span class="rajola-titol">{{ r.titol }}</span>
             <span class="rajola-valor mono">{{ r.valor }}</span>
             <span class="rajola-frase">{{ r.frase }}</span>
             <details class="rajola-calcul">
@@ -662,7 +665,7 @@ function enllacPortal() {
             <RouterLink class="porta" :to="porta.to">
               <span class="porta-titol">{{ porta.titol }}</span>
               <span class="porta-text">{{ porta.text }}</span>
-              <span v-if="porta.nota" class="porta-nota mono">{{ porta.nota }}</span>
+              <span v-if="porta.nota" class="porta-nota">{{ porta.nota }}</span>
             </RouterLink>
           </li>
         </ul>
@@ -963,7 +966,8 @@ function enllacPortal() {
       </section>
 
       <footer class="fitxa-peu mono">
-        <span v-if="revisat">Portal revisat el {{ formataData(revisat) }}</span>
+        <span>Municipi INE {{ municipi.ine }}</span>
+        <span v-if="revisat">· portal revisat el {{ formataData(revisat) }}</span>
         <span v-if="estat?.generat">· dades generades el {{ formataData(estat.generat) }}</span>
         <span v-if="resum?.documents">· {{ formataNombre(resum.documents) }} documents transcrits</span>
       </footer>
@@ -982,20 +986,11 @@ function enllacPortal() {
   border-bottom: 2px solid var(--ink);
 }
 
-.ubicacio {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  margin: var(--e-2) 0 0;
-  color: var(--ink-soft);
-  font-size: var(--t-m);
-}
-
 .dades-oficials {
   display: flex;
   flex-wrap: wrap;
   gap: var(--e-2) var(--e-5);
-  margin: var(--e-4) 0 0;
+  margin: var(--e-3) 0 0;
   font-size: var(--t-s);
 }
 
@@ -1006,10 +1001,8 @@ function enllacPortal() {
 }
 
 .dades-oficials dt {
-  font-family: var(--mono);
-  font-size: var(--t-2xs);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: var(--t-xs);
+  font-weight: 600;
   color: var(--ink-faint);
 }
 
@@ -1070,9 +1063,8 @@ function enllacPortal() {
 }
 
 .rajola-titol {
-  font-size: var(--t-2xs);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: var(--t-xs);
+  font-weight: 600;
   color: var(--ink-faint);
 }
 
@@ -1202,7 +1194,7 @@ function enllacPortal() {
 
 .novetats-llista li {
   display: grid;
-  grid-template-columns: 6.5rem minmax(0, 1fr);
+  grid-template-columns: 10rem minmax(0, 1fr);
   gap: var(--e-3);
   padding: var(--e-2) 0;
   border-bottom: var(--vora);
@@ -1211,7 +1203,7 @@ function enllacPortal() {
 .nova-data {
   font-size: var(--t-2xs);
   color: var(--ink-faint);
-  padding-top: 0.15rem;
+  white-space: nowrap;
 }
 
 .nova-cos {

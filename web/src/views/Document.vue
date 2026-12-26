@@ -30,6 +30,23 @@ const iframePdf = ref(null)
 
 let observador = null
 
+// Les adreces senceres al peu de procedència trencaven la línia a qualsevol
+// lloc (overflow-wrap: anywhere) i el text quedava fet un manyoc de trossos
+// d'URL. Es mostra l'amfitrió amb el camí escapçat a sota; l'adreça sencera va
+// a l'enllaç i al `title`, i els lectors de pantalla la reben igual perquè
+// l'el·lipsi és només visual.
+function partsUrl(url) {
+  if (!url) return null
+  try {
+    const u = new URL(url)
+    const host = u.host.replace(/^www\./, '')
+    const cami = decodeURI(u.pathname + u.search)
+    return { host, cami: cami === '/' ? '' : cami }
+  } catch {
+    return { host: url, cami: '' }
+  }
+}
+
 const slug = (text, i) =>
   `s-${String(text)
     .toLowerCase()
@@ -410,16 +427,16 @@ const metode = computed(() => {
         <div class="columna-text">
           <header class="cap">
             <p class="eyebrow">
-              {{ municipi?.nom }}
-              <template v-if="doc.grup"> · {{ doc.grup }}</template>
-              <template v-if="doc.data"> · {{ doc.data }}</template>
+              <RouterLink :to="`/municipi/${ine}`">{{ municipi?.nom }}</RouterLink>
             </p>
             <h1 class="titol">{{ doc.titol ?? `${doc.id} — no publicada` }}</h1>
             <p class="meta">
               <span class="estat" :class="doc.estat">{{ estatText }}</span>
-              <span v-if="doc.pagines" class="mono">{{ doc.pagines }} pàgines</span>
-              <span v-if="metode" class="mono">{{ metode }}</span>
-              <span v-if="!esPdf" class="mono">{{ nomFormat }}</span>
+              <span v-if="doc.grup">{{ doc.grup }}</span>
+              <span v-if="doc.data">{{ doc.data }}</span>
+              <span v-if="doc.pagines">{{ doc.pagines }} pàgines</span>
+              <span v-if="metode">{{ metode }}</span>
+              <span v-if="!esPdf">{{ nomFormat }}</span>
             </p>
           </header>
 
@@ -442,7 +459,7 @@ const metode = computed(() => {
           </p>
 
           <details v-if="index.length >= 3" class="index-doc">
-            <summary class="mono">Índex del document ({{ index.length }})</summary>
+            <summary>Índex del document ({{ index.length }})</summary>
             <ol>
               <li
                 v-for="entrada in index"
@@ -467,7 +484,16 @@ const metode = computed(() => {
               <div v-if="fontDe(doc)">
                 <dt>Font oficial</dt>
                 <dd>
-                  <EnllacExtern :href="fontDe(doc)">{{ fontDe(doc) }}</EnllacExtern>
+                  <EnllacExtern
+                    :href="fontDe(doc)"
+                    :title="fontDe(doc)"
+                    class="url-curta"
+                  >
+                    <span class="url-host">{{ partsUrl(fontDe(doc))?.host }}</span>
+                    <span v-if="partsUrl(fontDe(doc))?.cami" class="url-cami">{{
+                      partsUrl(fontDe(doc)).cami
+                    }}</span>
+                  </EnllacExtern>
                 </dd>
               </div>
               <div v-if="doc.estat === 'extret' || doc.estat === 'duplicat'">
@@ -490,7 +516,18 @@ const metode = computed(() => {
               </div>
               <div v-if="pdfDe(doc) && pdfDe(doc) !== fontDe(doc)">
                 <dt>{{ nomFormat }}</dt>
-                <dd><EnllacExtern :href="pdfDe(doc)">{{ pdfDe(doc) }}</EnllacExtern></dd>
+                <dd>
+                  <EnllacExtern
+                    :href="pdfDe(doc)"
+                    :title="pdfDe(doc)"
+                    class="url-curta"
+                  >
+                    <span class="url-host">{{ partsUrl(pdfDe(doc))?.host }}</span>
+                    <span v-if="partsUrl(pdfDe(doc))?.cami" class="url-cami">{{
+                      partsUrl(pdfDe(doc)).cami
+                    }}</span>
+                  </EnllacExtern>
+                </dd>
               </div>
               <div v-if="doc.estat !== 'publicada'">
                 <dt>Transcripció</dt>
@@ -610,7 +647,18 @@ const metode = computed(() => {
 .titol {
   font-size: clamp(1.6rem, 3.2vw, 2.3rem);
   line-height: 1.15;
-  max-width: 32ch;
+  max-width: 44ch;
+}
+
+.cap .eyebrow a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cap .eyebrow a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
 }
 
 .meta {
@@ -666,10 +714,9 @@ const metode = computed(() => {
 
 .index-doc summary {
   cursor: pointer;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
+  font-size: var(--t-s);
+  font-weight: 600;
+  color: var(--ink-soft);
 }
 
 .index-doc ol {
@@ -797,29 +844,67 @@ const metode = computed(() => {
 
 .procedencia dl {
   margin: 0;
-  font-size: 0.8rem;
+  font-size: var(--t-s);
 }
 
 .procedencia div {
   display: grid;
-  grid-template-columns: 7rem minmax(0, 1fr);
-  gap: 0.75rem;
-  padding: 0.4rem 0;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: var(--e-3);
+  padding: var(--e-2) 0;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 60%, transparent);
 }
 
 .procedencia dt {
-  font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: var(--t-xs);
+  font-weight: 600;
   color: var(--ink-faint);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 .procedencia dd {
   margin: 0;
   color: var(--ink-soft);
-  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+/* Una adreça en dues peces: l'amfitrió a la primera i el camí escapçat a la
+   segona. Així no es trenca mai a mig camí i l'amplada de la columna no
+   depèn de la llargada de la URL. */
+.url-curta {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0 var(--e-2);
+  max-width: 100%;
+  text-decoration: none;
+}
+
+.url-host {
+  flex: 0 1 auto;
+  min-width: 4rem;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 0.2em;
+}
+
+.url-cami {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--t-xs);
+  color: var(--ink-faint);
+}
+
+.url-curta:hover .url-host,
+.url-curta:hover .url-cami {
+  color: var(--accent);
 }
 
 .panell-pdf {

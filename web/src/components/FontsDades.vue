@@ -285,10 +285,8 @@ const errorsButlleti = computed(() =>
 
   .taula-fonts td[data-etiqueta]::before {
     content: attr(data-etiqueta) " ";
-    font-family: var(--mono);
     font-size: var(--t-2xs);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
+    font-weight: 600;
     color: var(--ink-faint);
   }
 }

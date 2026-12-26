@@ -143,12 +143,10 @@ const grups = computed(() =>
 }
 
 .grup-nom {
-  font-size: 0.78rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
+  font-size: var(--t-s);
+  font-weight: 700;
+  color: var(--ink);
   margin: 0 0 0.6rem;
-  font-weight: 500;
 }
 
 .grup-nom .recompte-grup {
@@ -164,12 +162,9 @@ const grups = computed(() =>
 
 .taula-ooff thead th {
   text-align: left;
-  font-family: var(--mono);
-  font-size: 0.65rem;
-  font-weight: 400;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
+  font-size: var(--t-xs);
+  font-weight: 600;
+  color: var(--ink-soft);
   padding: 0.35rem 0.6rem 0.35rem 0;
   border-bottom: 2px solid var(--ink);
 }
@@ -193,17 +188,13 @@ const grups = computed(() =>
 }
 
 .generic {
-  font-size: 0.62rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
   margin-left: 0.35rem;
 }
 
 .estat {
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-size: var(--t-2xs);
   white-space: nowrap;
   color: var(--ink-faint);
 }
