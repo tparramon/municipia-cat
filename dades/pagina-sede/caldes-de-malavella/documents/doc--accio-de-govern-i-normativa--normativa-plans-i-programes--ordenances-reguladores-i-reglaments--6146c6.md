@@ -1,0 +1,4800 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6146c6"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17033"
+titol: "02.2-PMF3-Antecedents i Previs"
+url: "https://caldesdemalavella.eadministracio.cat/preview-document/3ab4b332-ae8c-422e-9183-b5fb638a8f0d"
+pdf: "https://caldesdemalavella.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiuZVcCRrNwfNml63OU2CdqJfxtvl0In7cKf3xVv4GUQeUijhoPJvct5I6doDI6vW2xBcahb6P1Bdm4H3A-xDMzrXfs2LjFTt7nave6aD8N3ZUTKvVWy5FktN4qn7RtIJkI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 14
+paraules: 11368
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+2
+1/1000
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-A01- PPLAN.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+20
+26
+PLÀNOL DE PLANEJAMENT
+2.PMF3.A.1
+DILIGÈNCIA: El Projecte ha estat 
+aprovat definitivament per la JGL del dia 
+01/02/2023. La Secretària. 
+Maria Casadevall 
+Viñas - DNI 
+40300535G (SIG)
+Signat digitalment per Maria 
+Casadevall Viñas - DNI 40300535G 
+(SIG) 
+Data: 2023.02.16 08:15:26 +01'00'
+
+<!-- pàgina 2 -->
+
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+EIX 5A
+EIX 5A
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+296.461 m2
+E8-5p
+163 m2
+T
+OA1.7
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1/1000
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-A01- PPLAN.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+21
+26
+PLÀNOL DE PLANEJAMENT
+2.PMF3.A.1
+
+<!-- pàgina 3 -->
+
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+EIX 5B
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+1/1000
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-A01- PPLAN.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+22
+26
+PLÀNOL DE PLANEJAMENT
+2.PMF3.A.1
+
+<!-- pàgina 4 -->
+
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+1/1000
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-A01- PPLAN.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+23
+26
+PLÀNOL DE PLANEJAMENT
+2.PMF3.A.1
+
+<!-- pàgina 5 -->
+
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+8.963 m2
+V
+1/1000
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-A01- PPLAN.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+24
+26
+PLÀNOL DE PLANEJAMENT
+2.PMF3.A.1
+
+<!-- pàgina 6 -->
+
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+22.688 m2
+E8-5p
+173 m2
+T
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+1/1000
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-A01- PPLAN.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+25
+26
+PLÀNOL DE PLANEJAMENT
+2.PMF3.A.1
+
+<!-- pàgina 7 -->
+
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+669 m2
+1/1000
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-A01- PPLAN.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+26
+26
+PLÀNOL DE PLANEJAMENT
+2.PMF3.A.1
+
+<!-- pàgina 8 -->
+
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+EB
+EB
+EB
+EB
+EB
+EB
+EB
+EB
+EB
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-B01- SERV.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+1/6500
+1
+7
+PLÀNOLS DE SERVITUDS DE SERVEIS
+PLANTA GENERAL
+                            SERVITUD AIGÜES PLUVIALS
+                            SERVITUD AIGÜES RESIDUALS
+                            SERVITUD AIGUA
+                            SERVITUD ELÈCTRIC
+                            SERVITUD TELECOMUNICACIONS
+                            SERVITUD GAS
+2.PMF3.B.1
+
+<!-- pàgina 9 -->
+
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+1/6500
+2
+7
+PLÀNOL DE SERVITUDS
+AIGÜES PLUVIALS
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-B01- SERV.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+                            SERVITUD AIGÜES PLUVIALS
+2.PMF3.B.1
+
+<!-- pàgina 10 -->
+
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+EB
+EB
+EB
+EB
+EB
+EB
+EB
+EB
+EB
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+1/6500
+3
+7
+PLÀNOL DE SERVITUDS
+AIGÜES RESIDUALS
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-B01- SERV.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+                            SERVITUD AIGÜES RESIDUALS
+2.PMF3.B.1
+
+<!-- pàgina 11 -->
+
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+1/6500
+4
+7
+PLÀNOL DE SERVITUDS
+AIGUA
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-B01- SERV.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+                            SERVITUD AIGUA
+2.PMF3.B.1
+
+<!-- pàgina 12 -->
+
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+CT
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+1/6500
+5
+7
+PLÀNOL DE SERVITUDS
+ELÈCTRIC
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-B01- SERV.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+                            SERVITUD ELÈCTRIC
+2.PMF3.B.1
+
+<!-- pàgina 13 -->
+
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+1/6500
+6
+7
+PLÀNOL DE SERVITUDS
+TELECOMUNICACIONS
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-B01- SERV.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+                            SERVITUD TELECOMUNICACIONS
+2.PMF3.B.1
+
+<!-- pàgina 14 -->
+
+ROT. 6.3
+ROT. 6.3
+VIAL
+ACCÉS PGA
+VIAL 6
+ROTONDA ACCÉS PGA
+L. P. RAE6
+DEPURADORA
+EXISTENT
+BOMBEIG
+EXISTENT
+PER REG
+GOLF
+AMPLIACIÓ
+DEPURADORA
+EIX 2
+PUNT D'INFORMACIÓ
+EIX 2A
+EIX 2A
+EIX 2A1
+EIX 2B
+EIX 2B
+EIX 2B
+EIX 2
+EIX 2
+EIX 2
+EIX 2A
+EIX 2
+EIX 4
+EIX 4
+EIX 5
+EIX 5
+EIX 5A
+EIX 5A
+EIX 5A
+EIX 5B
+EIX 5B
+EIX 5B1
+FORAT  DIPOSIT
+CAMP DE PRACTIQUES
+pendiente: 30%
+SALA DE
+CLORACIÓ
+SALA
+DE
+BOMBES
+EIX 2B1
+EIX 4
+VIAL 3
+EIX 2B1
+EIX 2B2
+EIX 2B2
+EIX 2B1
+VIAL 6.1
+14.666 m2
+A9.1
+8.400 m2 st
+40 hab
+5.571 m2
+V
+2.132 m2
+E
+13.781 m2
+4c3. OA1
+2.000 m2 st
+5 hab
+11.743 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+3.162 m2
+4c3. OA2
+500 m2 st
+2 hab
+8.595 m2
+4c3. OA2
+2.000 m2 st
+8 hab
+6.452 m2
+4c3. OA2
+1.640 m2 st
+4 hab
+14.750 m2
+4c3. OA2
+3.000 m2 st
+10 hab
+9.807 m2
+4c3. OA3
+3.000 m2 st
+12 hab
+10.831 m2
+4c3. OV1
+4.120 m2 st
+22 hab
+6.701 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+6.653 m2
+4c3. OV1
+3.000 m2 st
+12 hab
+4.009 m2
+4c3. OV1
+1.360 m2 st
+8 hab
+15.613 m2
+4c3. OV1
+3.000 m2 st
+15 hab
+7.180 m2 st
+61 hab
+1000 m2 st
+comercial
+24.987 m2
+PMU 10
+8.550 m2 st
+56 hab
+15.243 m2
+E8-5p
+214.114 m2
+E8-5p
+214.114 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+320.584 m2
+E8-5p
+61.128 m2
+E8-5p
+22.688 m2
+E8-5p
+296.461 m2
+E8-5p
+669 m2
+E8-5p
+1.002 m2
+E8-5p
+296.461 m2
+E8-5p
+82.197 m2
+E8-5p
+208.735 m2
+E8-5p
+4.000 m2 st
+16.782 m2
+E8-1p
+E8-2p
+7.493 m2
+E8-6p
+4.000 m2 st
+16.782 m2
+E8-1p
+6.316 m2
+E8-6p
+53.226 m2
+E8-5p
+1.911  m2
+E8-6p
+4.770 m2
+E8-5p
+42.604 m2
+V
+12.997 m2
+V
+2.183 m2
+T
+2.583 m2
+T
+1.865 m2
+T
+2.829 m2
+T
+125 m2
+T
+21 m2
+T
+136 m2
+T
+163 m2
+T
+170 m2
+T
+143 m2
+T
+10.273 m2
+4c3. OA2
+2.500 m2 st
+10 hab
+12.000 m2 st
+71.586 m2
+E7
+11.319 m2 st
+22.637 m2
+E7
+OA2.6
+OA2.7
+OV1.6
+OV1.2
+OV1.3
+OV2.1
+OA2.4
+OA2.5
+OV1.7
+OA1.7
+OV1.8
+OA2.8
+OA3.1
+OA2.3
+15.363  m2
+E8-5p
+173 m2
+T
+282 m2
+T
+21 m2
+T
+100  m2 st
+504 m2
+E8-4p2
+53.226 m2
+E8-5p
+8.215 m2
+4c3. OA1
+1.600 m2 st
+4 hab
+OA1.5
+OV3
+8.963 m2
+V
+16.628 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+14.042 m2
+4c3. OA1 
+2.800 m2 st
+7 hab
+17.522 m2
+4c3. OA1
+2.800 m2 st
+7 hab
+OA1.1
+OA1.3
+OA1.2
+9.039 m2
+4c3. OA2
+2.450 m2 st
+8 hab
+4.080 m2
+4c3. OA1
+800 m2 st
+2 hab
+5.454 m2
+4c3. OA3
+1.837,5 m2 st
+6 hab
+10.766 m2
+4c3. OA2
+2.400 m2 st
+9 hab
+6.533 m2
+4c3. OV1
+1.800 m2 st
+9 hab
+OA2.1
+OA3.2
+OA2.2
+OV1.1
+OA1.4
+1784 m2
+4c3. OA3
+612,5  m2 st
+2 hab
+OA3.3
+8896  m2
+4c3. OA1
+1.600 m2 st
+4 hab
+1.900 m2 st
+20.325 m2
+E8-4p1
+OA1.6
+10.507 m2
+4c3. OV1
+1.600 m2 st
+4 hab
+OV1.5
+1.500 m2 st
+3.198 m2
+E8-3p
+7.113 m2
+4.000 m2 st
+4c3. OV2.2
+33 hab
+OV2.2
+21.005 m2
+4c3. OV2.1
+35.502 m2
+18.000 m2 st
+2000 m2 st
+edif. aux.
+14.130  m2
+4c3. OV3
+4000 m2 st
+0 hab (7 hab)
+6.165 m2
+4c3. OV1
+2.750 m2 st
+11 hab
+OV1.4
+1/6500
+7
+7
+PLÀNOL DE SERVITUDS
+GAS
+REDACCIÓ:
+DATA:
+NOM ARXIU:
+PLÀNOL NÚM:
+FULL.........DE.......
+DESEMBRE 2021
+DIN A3:
+02-PMF3-B01- SERV.dwg
+PROJECTE D'URBANITZACIÓ REFÓS DEL PAU 1 DEL GOLF DE CALDES DE MALAVELLA
+TÍTOL DEL PROJECTE:
+ESCALA:
+NOM DEL PLÀNOL:
+                            SERVITUD GAS
+2.PMF3.B.1
+
