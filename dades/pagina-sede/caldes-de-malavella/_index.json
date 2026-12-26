@@ -636,21 +636,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 194,
+  "total": 201,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 194,
-  "documents_text": 188,
+  "documents": 201,
+  "documents_text": 195,
   "sense_text": 0,
   "errors": 3,
-  "paraules": 891749,
+  "paraules": 1313207,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2627
+  "pagines_pdf": 3669
  },
  "documents": [
   {
@@ -4511,9 +4511,474 @@
     "modificacio": true,
     "detall": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2025"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cd41b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2025_Actualitzat modificació octubre 2024",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/42abf8c6-336d-44fe-a0bc-dc453782b059",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 75566,
+   "pagines": 190,
+   "extraccio": "text-natiu",
+   "sha256": "f8d9775db45676817c06dbcd650ccb9d548f1b41a91e395b7a80be206af2631f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0cd41b.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2025_Actualitzat modificació octubre 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e82362",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2024_Actualitzat modificació novembre 2023",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/c55f0a30-088d-468f-ac07-c6b2c6e3f26e",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 70630,
+   "pagines": 176,
+   "extraccio": "text-natiu",
+   "sha256": "9ebf9e49cee4e9ef3ccc8b1ab6546006372b2e4048fec5fc39b8d543b4ac4ba6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e82362.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2024_Actualitzat modificació novembre 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebe688",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2024",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/ae6e450d-c87e-4f29-b63d-106c823f392f",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 70546,
+   "pagines": 176,
+   "extraccio": "mixt",
+   "sha256": "ba89d3b4019bfdce37491fb462c32fbf433879acf7d79744d0ca3ce608cdd168",
+   "format": "pdf",
+   "avisos": "1 de 176 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebe688.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9eeb3e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "MODIFICACIÓ ORDENANÇA PREU PÚBLIC PISCINA",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/d7904832-5849-481e-8dd6-346aa79b8007",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 447,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2937d80908bee94a4cbf34cff219bba566df524f387bffd31b91a001ec40594f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9eeb3e.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "MODIFICACIÓ ORDENANÇA PREU PÚBLIC PISCINA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a39027",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEX REFÓS MODIFICACIÓ ORDENANCES FISCALS 2023",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/73476946-8a59-46b4-9646-d30f8c784f84",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 70293,
+   "pagines": 176,
+   "extraccio": "text-natiu",
+   "sha256": "27f73cd404ebf739f7589f7216538590f7f54a5d1206af5bde79e0a369e5200e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a39027.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2023,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "TEX REFÓS MODIFICACIÓ ORDENANCES FISCALS 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34146c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEXT REFÓS MOD. ORDENANCES FISCALS 2022 _ actualitzat amb la mod. IIVT abril 2022",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/28d48f3c-cd1e-432b-b4e8-7c63bd245ec6",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 68454,
+   "pagines": 165,
+   "extraccio": "text-natiu",
+   "sha256": "9b7f8901bec30122f198654a1fc02cd4b51f2aebc36a52ebf202aae0f8495348",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34146c.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "TEXT REFÓS MOD. ORDENANCES FISCALS 2022 _ actualitzat amb la mod. IIVT abril 2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d299aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEXT REFÓS MOD. ORDENANCES FISCALS 2022",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/2ff0a7fa-53bf-43be-b259-1b9a84aa7f43",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 65522,
+   "pagines": 158,
+   "extraccio": "text-natiu",
+   "sha256": "143e05c0e42299eda324aa22f6e1c90957ea16b221f8b1b56763fa234c4934ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d299aa.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS",
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ],
+     "PP-ESPORTS": [
+      "1"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "TEXT REFÓS MOD. ORDENANCES FISCALS 2022"
+   }
   }
  ],
- "pendents": 603,
+ "pendents": 596,
  "avisos": [
   "caldes-de-malavella: 566 dels 626 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]

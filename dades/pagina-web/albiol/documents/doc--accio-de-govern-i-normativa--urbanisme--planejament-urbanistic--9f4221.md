@@ -1,0 +1,38 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9f4221"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43003"
+titol: "ORDRE DEL DIA 2016-4-29"
+url: "https://albiol.cat/wp-content/uploads/2021/12/ORDRE-DEL-DIA-2016-4-29.pdf"
+data: "2021-12-09"
+pdf: "https://albiol.cat/wp-content/uploads/2021/12/ORDRE-DEL-DIA-2016-4-29.pdf"
+pagines: 1
+paraules: 217
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>ÒRGAN MUNICIPAL: CLASSE DE SESSIÓ:</u>** 
+
+**<u>DATA DE LA SESSIÓ:</u>** 
+
+Ajuntament Ple **.** Ordinària **Dia: 29 Mes: ABRIL** Any: 2016 Hora: 19,30 h. Lloc: Oficines de Masies Catalanes **ORDRE DEL DIA** 
+
+|1.-|INFORMACIÓ D’ALCALDIA/REGIDORIES|
+|---|---|
+|2.-|APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR|
+|3.-|DONAR COMPTE DE DECRETS D’ALCALDIA|
+|4.-|DONAR COMPTE DE LA RESOLUCIÓ D’ALCALDIA PER LA QUAL S’APROVA LA<br>LIQUIDACIÓ DEL PRESSUPOST 2015|
+|5.-|DONAR COMPTE DELS INFORMES DE TRESORERIA/INTERVENCIÓ A QUÈ FA<br>REFERÈNCIA LA LLEI 15/2012, DE 5 DE JULIOL, REFERENT AL QUART TRIMESTRE<br>DE 2015|
+|6.-|PROPOSTA D’ACORD DE RATIFICACIÓ DE L’ACORD DE SOL·LICITUD DE<br>SUBVENCIÓ AL DEPARTAMENT DE GOVERNACIÓ DE LA GENERALITAT DE<br>CATALUNYA PER A COMPENSACIONS ECONÒMIQUES PER RETRIBUCIONS A<br>CÀRRECS ELECTES|
+|7.-|7.- PROPOSTA D’ACORD D’APROVACIÓ DEL MODEL DE LA RELACIÓ DE BÉNS<br>PATRIMONIALS I DEL MODEL DEL REGISTRE D’INTERESSOS PER A LA SEVA<br>INCLUSIÓ EN EL PORTAL DE LA TRANSPARÈNCIA|
+|8.-|PROPOSTA D’ACORD DE FORMAR PART DE L’ASSOCIACIÓ MICROPOBLES DE<br>CATALUNYA|
+|9.-|PROPOSTA D’ACORD DE MODIFICACIÓ DE LES ORDENANCES FISCALS<br>MUNICIPALS|
+|10.-|MOCIONS, PRECS I PREGUNTES|
+
+
+Plaça Sant Miquel,5    Telèfon 977846160     43479 - L’ALBIOL   ajuntament@albiol.cat
+
