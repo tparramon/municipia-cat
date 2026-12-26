@@ -66,24 +66,24 @@
    }
   ]
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 200,
+  "total": 229,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 200,
-  "documents_text": 148,
+  "documents": 229,
+  "documents_text": 177,
   "sense_text": 51,
   "errors": 0,
-  "paraules": 1562322,
+  "paraules": 1634919,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 4174
+  "pagines_pdf": 4300
  },
  "documents": [
   {
@@ -4304,7 +4304,8 @@
      "TX-ACTIVITATS",
      "TX-SUBMINISTRAMENTS",
      "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -4347,6 +4348,9 @@
      ],
      "TX-ESPORTS": [
       "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
      ]
     },
     "detall": "Bop157"
@@ -4588,7 +4592,1180 @@
     },
     "detall": "Bop183"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b39b13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop179",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2010-bop179.pdf",
+   "data": "2010",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2010-bop179.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1691,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "039c32f2a9c50d04be028f172550cbec68897f08529d24fdbd2b2f6f47a6e06e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b39b13.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "Bop179"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac0989",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop184",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2011-bop184.pdf",
+   "data": "2011",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2011-bop184.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3370,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "46243994d0deb969de98b545eaa33f94004b53725fb3c54f55f612a8117d23d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac0989.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-TAULES",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "Bop184"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ca21f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop181",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2009-bop181.pdf",
+   "data": "2009",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2009-bop181.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5796,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "3b7f82942162d05526d0427d88d9c5d4a5e8f6c40953076c6c257b468229bbeb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ca21f.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "26"
+     ],
+     "TX-GRUA": [
+      "32"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "Bop181"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a9e1c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop178",
+   "url": "https://www.rossello.cat/fitxers/publicacions-oficials-2012/bop178.pdf",
+   "data": "2012",
+   "pdf": "https://www.rossello.cat/fitxers/publicacions-oficials-2012/bop178.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1063,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "107779209fd4ae21848edce0d5f4222f0dea12c20f895b2316f49f6871646606",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a9e1c.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "detall": "Bop178"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--167d53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "2019bop 249b",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2019bop_249b.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2019bop_249b.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 631,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "335fca4a23a88a5eb5eddb4ea71e7e1a95e404f315f6b68243e856ed09711401",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--167d53.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "2019bop 249b"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b8e13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop184",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2007-bop184.pdf",
+   "data": "2007",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2007-bop184.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3633,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "75844384d36228d52a8dba02e2aa993dab15827497643e2bbe9053a957abdc39",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b8e13.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-OVP-MATERIALS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "23"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-OVP-MATERIALS": [
+      "28"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "Bop184"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--009aa2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop160",
+   "url": "https://www.rossello.cat/fitxers/ordenances/1992-bop160.pdf",
+   "data": "1992",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/1992-bop160.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 41,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "1547454feca4a6846d86be5c8c2c9d6f7002a02e178b571d2c43823f168aa5f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--009aa2.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Bop160"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14b697",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "2017bop247",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2017bop247.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2017bop247.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1701,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fa949c199ec0131fb24adb773fbaaa0c2d7c2cdc5031d0e6d1849a2947ca3568",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14b697.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "2017bop247"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--49d963",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 249c",
+   "url": "https://www.rossello.cat/fitxers/ordenances/bop_249c.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/bop_249c.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1124,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b8985c1972dcea4b539fb5d87b89640b8a2b355a44c6f552dbbc8f1e50c06bba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--49d963.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "detall": "Bop 249c"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e7654",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop165",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2004-bop165.pdf",
+   "data": "2004",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2004-bop165.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3427,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "985db838e0076cc4adbce8e471b79751715860111916d0552e4304d2cac583ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e7654.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "24"
+     ]
+    },
+    "detall": "Bop165"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6991a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "2021bop 252",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2021bop_252.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2021bop_252.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 463,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2e8984a38173d939d807fce4a32d967c062a91627897d4d28172374a15f82504",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6991a.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "detall": "2021bop 252"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0459d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "2024bop 037",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2024bop_037.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2024bop_037.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4660,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "e12580d2fdfd09850746902c7b445049c8f8051c00a135b3782d49ee0891ac7c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0459d0.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "detall": "2024bop 037"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fad87",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop175",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2006-bop175.pdf",
+   "data": "2006",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2006-bop175.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7246,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0e9d996cf8c660c1726886e4a1ac85232db929fabb296d209afff711bbb51caf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fad87.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-OVP-MATERIALS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "22"
+     ],
+     "TX-GUALS": [
+      "29"
+     ],
+     "TX-OVP-MATERIALS": [
+      "28"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "Bop175"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17ad40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 245",
+   "url": "https://www.rossello.cat/fitxers/2023/publicacions-oficials/bop_245.pdf",
+   "data": "2023",
+   "pdf": "https://www.rossello.cat/fitxers/2023/publicacions-oficials/bop_245.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1416,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9a117661c2eddc765113592a0130a99520bbe4943822a97e5464e98b65cedf33",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17ad40.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "detall": "Bop 245"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5788f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "BOPnm.2432024",
+   "url": "https://www.rossello.cat/fitxers/ordenances/6_BOPnm.2432024.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/6_BOPnm.2432024.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1063,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "862a0b3bf72ced874ffe87ec07fb96b3770d3338a85d80c353f9788757517489",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5788f.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "6"
+     ]
+    },
+    "detall": "BOPnm.2432024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00c0e5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "BOPnm.2432024",
+   "url": "https://www.rossello.cat/fitxers/2023/publicacions-oficials/8_BOPnm.2432024.pdf",
+   "data": "2023",
+   "pdf": "https://www.rossello.cat/fitxers/2023/publicacions-oficials/8_BOPnm.2432024.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1803,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "baad4eba4d74e42bc0d92ae7722d7ca35e9fdbc267b952118476d3f316d89a15",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00c0e5.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "detall": "BOPnm.2432024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2edde",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop029",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2008-bop029.pdf",
+   "data": "2008",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2008-bop029.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1363,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2dbaf6986b9a1b1ec112c1c08d4399dae7c6347284e17af54fa5f0cca55b7cd9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2edde.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-GRUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "31"
+     ]
+    },
+    "detall": "Bop029"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8fe549",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "2018bop070",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2018bop070.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2018bop070.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1055,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "69907f914a4a2c21d671df35fb43961ac84462befa50ec1b328731b7d50b110e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8fe549.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "2018bop070"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3747f8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 104a",
+   "url": "https://www.rossello.cat/fitxers/ordenances/bop_104a.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/bop_104a.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1148,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "325fc3ba35ce19cff21d1dd5187da3eef85447fbbf25e60dddd8177c32dcf072",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3747f8.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "Bop 104a"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--311b6c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop157",
+   "url": "https://www.rossello.cat/fitxers/ordenances/1998-bop157.pdf",
+   "data": "1998",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/1998-bop157.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11813,
+   "pagines": 11,
+   "extraccio": "mixt",
+   "sha256": "35dc022e57274060a7e58c91de8f8a51dda78d400964f466c813d7ac74f82d88",
+   "format": "pdf",
+   "avisos": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--311b6c.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "18"
+     ],
+     "TX-TAULES": [
+      "13"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "20"
+     ]
+    },
+    "detall": "Bop157"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dae694",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 142a",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2022_bop_142a.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2022_bop_142a.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1066,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "eb945e5f2eafd850acbfbfbe9eee46929f5cf8fa04fcd3ac5d0f05fc2c35a899",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dae694.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "19"
+     ]
+    },
+    "detall": "Bop 142a"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d99c5a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 078",
+   "url": "https://www.rossello.cat/fitxers/ordenances/bop_078.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/bop_078.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 294,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6278b9d4e6370bda7c675f19176ffe2a48e90ef96caed4ba995d84f3f3429ce9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d99c5a.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Bop 078"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--883520",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 211",
+   "url": "https://www.rossello.cat/fitxers/ordenances/bop_211.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/bop_211.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6957,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "64daf9d4fb322e3f7688f41213a4fdbfcdf700b74c825dfd5aa5eef9d0240449",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--883520.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "23"
+     ]
+    },
+    "detall": "Bop 211"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f42b20",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 142b",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2022_bop_142b.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2022_bop_142b.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1266,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "4af031dfe8141f811fa6ce8c4b5a48750c2d2ac9e188e0567486344d3267415d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f42b20.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "Bop 142b"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7dc978",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop038",
+   "url": "https://www.rossello.cat/fitxers/ordenances/2007-bop038.pdf",
+   "data": "2007",
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/2007-bop038.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2182,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0d73bc20f25ce3e53a18a3a97db520158a5283244dabda9297975f6cc480fe07",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7dc978.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "29"
+     ]
+    },
+    "detall": "Bop038"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d689c1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "BOPnm.2432024",
+   "url": "https://www.rossello.cat/fitxers/ordenances/13_BOPnm.2432024.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/13_BOPnm.2432024.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1584,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "39c7db7f211e612ad0cedb7a38bed93ad84015132d6df44ffb84718dba4e5121",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d689c1.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "13"
+     ]
+    },
+    "detall": "BOPnm.2432024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b28d99",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 197",
+   "url": "https://www.rossello.cat/fitxers/ordenances/bop_197.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/bop_197.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 551,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "605f39b72e49a5b7a72123bb053cafa1f1fc4f72756cc3b4f3b2db755f38257d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b28d99.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Bop 197"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fb841c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "Bop 226",
+   "url": "https://www.rossello.cat/fitxers/ordenances/bop_226.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/bop_226.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2847,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "02383603872d7692abe9bf229d742088a04884195b50d4540f35f874731274cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fb841c.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Bop 226"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72a973",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25189",
+   "titol": "BOPnm.2432024",
+   "url": "https://www.rossello.cat/fitxers/ordenances/36_BOPnm.2432024.pdf",
+   "data": null,
+   "pdf": "https://www.rossello.cat/fitxers/ordenances/36_BOPnm.2432024.pdf",
+   "dins_de": "https://www.rossello.cat/ajuntament/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1343,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "d2d710ab73e5cf3f17df94524836d74d3b2038413bf97ac1e4c731ccff12afce",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72a973.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "36"
+     ]
+    },
+    "detall": "BOPnm.2432024"
+   }
   }
  ],
- "pendents": 190
+ "pendents": 161,
+ "en_curs": true
 }
