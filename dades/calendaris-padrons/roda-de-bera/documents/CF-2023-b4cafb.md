@@ -1,0 +1,39 @@
+---
+id: "CF-2023-b4cafb"
+tipus: "calendaris-padrons"
+municipi: "43131"
+titol: "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa pel subministrament d'aigua, 3r trimestre (BOPT 0)"
+data: "2023-10-09"
+font:
+  url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231009&anyp=2023&num=08564&v=i"
+  pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231009&anyp=2023&num=08564&v=i"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "b49c6529c21448bc"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/14364859"
+---
+
+<!-- pàgina 1 -->
+
+Ajuntament de Roda de Berà 
+
+# **EDICTE** 
+
+Aprovat per la Junta de Govern Local en sessió celebrada el dia 28 de setembre de 2023, el padró fiscal de la taxa pel subministrament d’aigua corresponent a l’exercici del 3r trimestre del 2023, aquest s’exposa al públic per termini d’un mes a comptar des del dia següent de la publicació d’aquest edicte al Butlletí Ofcial de la Província de Tarragona. El mateix restarà a disposició dels interessats, en horari d’oficina, a les dependències municipals (C/ Joan Carles I, 15). 
+
+D’acord amb el que disposen els articles 102.3 de la Llei 58/2003, de 17 de desembre, general tributària i l’article 14.2c) del RD Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei  d’hisendes locals, es notifiquen col·lectivament els rebuts derivats d’aquest padró. 
+
+Contra aquesta resolució es podrà interposar recurs de reposició, previ al contenciós administratiu, davant el mateix òrgan que l’ha dictat, durant el període d’1 mes a comptar de l’endemà del finiment de l’exposició pública, el qual s’entendrà desestimat si transcorre 1 mes des la interposició sense notificació de la resolució. 
+
+Contra la desestimació del recurs de reposició es podrà interposar recurs contenciós- administratiu davant del Jutjat Contenciós Administratiu de Tarragona, en el termini de 2 mesos a comptar des de l’endemà de la notificació, o, si no es notifiqués cap acord resolutori, en 6 mesos a comptar de l’endemà del dia que s’hagi d’entendre desestimat. 
+
+El període de pagament en voluntària serà del 2 d’octubre de 2023 al 1 de desembre de 2023. 
+
+Transcorregut el període de pagament en voluntària s’iniciarà el període executiu, que determina la meritació del recàrrec de constrenyiment i dels interessos de demora, d’acord amb l’ establert amb l’article 28 de la Llei 58/2003, general tributària. 
+
+L’Alcalde Pere Virgili Domínguez 
+
+Roda de Berà, document signat electrònicament al marge.
