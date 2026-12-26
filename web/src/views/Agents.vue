@@ -227,7 +227,9 @@ const preguntes = [
   padding: var(--e-3) var(--e-4);
   border-left: 4px solid var(--groc);
   color: var(--ink);
-  overflow-wrap: anywhere;
+  font-size: var(--t-s);
+  line-height: 1.5;
+  overflow-x: auto;
 }
 
 .targeta p {

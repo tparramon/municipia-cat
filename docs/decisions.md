@@ -2001,3 +2001,29 @@ repositori de la part pública i es tanca del tot la porta als correus.
   tindrà el botó resolt; el text de la pàgina de contacte ho diu clarament («els
   botons obren el teu programa de correu amb l'adreça ja posada»). És el preu de
   no deixar l'adreça a la vista, i s'accepta.
+
+
+## 79. Fora el trencament de paraules forçat a tota la web
+
+El disseny de la 77 va deixar propietats que trenquen el text a mig mot o que
+retallen les línies per quadrar-les: `text-wrap: balance` als títols,
+`text-wrap: pretty` a les entradetes i notes, `overflow-wrap: anywhere` a la
+fitxa, al detall de fonts i a la citació, i `overflow-wrap: break-word` a les
+taules dels documents. El 2026-12-26 es treuen totes. El text torna a fer el
+salt de línia natural, només entre paraules.
+
+- **Cap propietat de trencament a `web/src`**: ni `text-wrap`, ni
+  `overflow-wrap`, ni `word-wrap`, ni `word-break`. També es corregeix el
+  `white-space: normal ch` invàlid de la matriu d'ordenances, que era un valor
+  que el navegador descartava.
+- **Els contenidors s'adapten al contingut, no al revés**: les fitxes de
+  dades generals (amb adreces senceres de MUNICAT, visors i seus) van dins d'un
+  marc que es desplaça horitzontalment si no hi cap; la citació de `/agents`
+  baixa de cos i també té desplaçament horitzontal de reserva. Les taules
+  grans ja tenien el seu marc amb `overflow-x: auto`.
+- **Els documents transcrits** mantenen el seu format de lectura, però tampoc
+  no cal forçar-hi el trencament: les taules ja es desplacen dins del marc.
+- Es verifica amb `rg` (cap declaració a `web/src`), `npm run build`,
+  `node --test tests/seo.test.js tests/publica.test.js` i una passada de
+  captures en escriptori i mòbil comprovant que no hi hagi desbordament
+  horitzontal de pàgina.
