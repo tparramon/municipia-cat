@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 102,
-  "amb_text": 84,
+  "total": 104,
+  "amb_text": 86,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 16,
-  "pagines": 374,
+  "pagines": 393,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-54d033",
@@ -1963,6 +1963,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12156361"
+  },
+  {
+   "id": "RP-2021-64f0cd",
+   "titol": "Borsa de treball de places d'Educador Infantil per a la Llar d'Infants Municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-08-27",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=317685&idens=808260009",
+   "pdf": "https://tauler.seu-e.cat/api/documents/28c8b7d8-134c-4ec3-aed3-f412953a07e3/info?ens=808260009",
+   "fitxer": "documents/RP-2021-64f0cd.md",
+   "pagines": 3,
+   "paraules": 1070,
+   "sha256": "58b24faf8e7508be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12156361"
+  },
+  {
+   "id": "RP-2021-7fd27c",
+   "titol": "Borsa de treball de places d'Educador Infantil per a la Llar d'Infants Municipal — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-08-16",
+   "url": "http://bop.diba.cat/anunci/3114969",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3114969",
+   "fitxer": "documents/RP-2021-7fd27c.md",
+   "pagines": 16,
+   "paraules": 6507,
+   "sha256": "42d2854b761517b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/12156361"
   }

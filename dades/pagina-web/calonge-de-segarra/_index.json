@@ -4,40 +4,28 @@
   "nom": "Calonge de Segarra",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://www.calongesegarra.cat",
+  "web": "https://www.calongesegarra.cat",
   "slug_portal": "calongedesegarra"
  },
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-    "url": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ajuts-i-subvencions"
-   },
-   {
-    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/perfil-de-contractant"
-   },
-   {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/normativa--ordenances-generals"
-   },
-   {
     "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals"
+    "url": "https://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals"
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 16,
   "pagines": 0,
   "pagines_text": 0,
   "documents": 16,
-  "documents_text": 16,
+  "documents_text": 0,
   "sense_text": 0,
   "errors": 0,
   "paraules": 60863,
@@ -47,19 +35,19 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 142
+  "pagines_pdf": 0
  },
  "documents": [
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--872c37",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--651a1e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "ORDENANÇA GENERAL DE GESTIÓ, INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET PÚBLIC MUNICIPALS",
-   "url": "http://www.calongesegarra.cat/media/repository/OG-2025.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OG-2025.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OG-2025.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OG-2025.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--872c37",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 18218,
@@ -67,8 +55,8 @@
    "extraccio": "text-natiu",
    "sha256": "ee69a4089205cf395a25ba799839338e0d4026063eeaa84c8f77b2bf6102b370",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--872c37.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--872c37).",
    "classificacio": {
     "codis": [
      "OGGIR"
@@ -81,50 +69,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20f0f1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08036",
-   "titol": "OF 1_IMPOST SOBRE BÉNS IMMOBLES",
-   "url": "http://www.calongesegarra.cat/media/repository/OF1-2025-IBI.pdf",
-   "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF1-2025-IBI.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 6315,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "1b6399d332b397a632911e0515ea1fbcef483a84acb56ab2c8f822060158caf6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20f0f1.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "detall": "OF 1_IMPOST SOBRE BÉNS IMMOBLES"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--200b0c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--64c99f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 2_IMPOST SOBRE ACTIVITATS ECONÒMIQUES",
-   "url": "http://www.calongesegarra.cat/media/repository/OF2-2025-IAE.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF2-2025-IAE.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF2-2025-IAE.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF2-2025-IAE.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--200b0c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 4105,
@@ -132,8 +85,8 @@
    "extraccio": "text-natiu",
    "sha256": "24e3cadfc78c2778e6683bccc55301717429c32e96268dc15048fbd1d88587fc",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--200b0c.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--200b0c).",
    "classificacio": {
     "codis": [
      "IAE"
@@ -151,15 +104,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7275f6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--350488",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 3_IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA",
-   "url": "http://www.calongesegarra.cat/media/repository/OF3-2025-IVTM.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF3-2025-IVTM.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF3-2025-IVTM.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF3-2025-IVTM.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7275f6",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3479,
@@ -167,8 +120,8 @@
    "extraccio": "text-natiu",
    "sha256": "a225ce51b744fffb3ec96836a6cb59aad75bb2fee7798c5284e78829644b7f20",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7275f6.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7275f6).",
    "classificacio": {
     "codis": [
      "IVTM"
@@ -186,15 +139,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69ddfa",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--039362",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 4_IMPOST SOBRE L'INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA",
-   "url": "http://www.calongesegarra.cat/media/repository/OF4-2025-PLUSVALUA.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF4-2025-PLUSVALUA.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF4-2025-PLUSVALUA.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF4-2025-PLUSVALUA.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69ddfa",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 6706,
@@ -202,8 +155,8 @@
    "extraccio": "text-natiu",
    "sha256": "ab0c3616457ec50bae0ff09de2e31615eb37b9fe4ae227190ba1ec00f5a3633a",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69ddfa.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--69ddfa).",
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -221,15 +174,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f212f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09bcf9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 5_IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
-   "url": "http://www.calongesegarra.cat/media/repository/OF5-2025-ICIO.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF5-2025-ICIO.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF5-2025-ICIO.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF5-2025-ICIO.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f212f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 4679,
@@ -237,8 +190,8 @@
    "extraccio": "text-natiu",
    "sha256": "51c1f99d8cde86714a677bd36c0ea863b6e9e9a5e70052bc3cab96bd27730044",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f212f.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f212f).",
    "classificacio": {
     "codis": [
      "ICIO"
@@ -256,15 +209,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c869fd",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--616248",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 6_TAXA PER OCUPACIONS DEL SUBSÒL, EL SÒL I LA VOLADA DE LA VIA PÚBLICA",
-   "url": "http://www.calongesegarra.cat/media/repository/OF6-2025-OCUPACIONS.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF6-2025-OCUPACIONS.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF6-2025-OCUPACIONS.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF6-2025-OCUPACIONS.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c869fd",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2724,
@@ -272,8 +225,8 @@
    "extraccio": "text-natiu",
    "sha256": "e14da7e47f9fef8d45578c8a1c1b2873030355bd11715bc84fca0bfaf7c834fe",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c869fd.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c869fd).",
    "classificacio": {
     "codis": [
      "TX-OVP-GENERAL"
@@ -291,15 +244,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--153cec",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62590e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 7_TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D'EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D'INTERÈS GENERAL",
-   "url": "http://www.calongesegarra.cat/media/repository/OF7-2025-APROFITAMENTS.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF7-2025-APROFITAMENTS.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF7-2025-APROFITAMENTS.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF7-2025-APROFITAMENTS.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--153cec",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2310,
@@ -307,8 +260,8 @@
    "extraccio": "text-natiu",
    "sha256": "879688bf949eef6080666a465d739f1e115b6c51ab1fcb20c1daafbf5bcc90fd",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--153cec.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--153cec).",
    "classificacio": {
     "codis": [
      "TX-SUBMINISTRAMENTS"
@@ -326,15 +279,50 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01d2a9",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4780e0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08036",
+   "titol": "OF 1_IMPOST SOBRE BÉNS IMMOBLES",
+   "url": "https://www.calongesegarra.cat/media/repository/OF1-2025-IBI.pdf",
+   "data": "2025",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF1-2025-IBI.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20f0f1",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6315,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "1b6399d332b397a632911e0515ea1fbcef483a84acb56ab2c8f822060158caf6",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20f0f1).",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "OF 1_IMPOST SOBRE BÉNS IMMOBLES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f7fc5b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 8_TAXA REGULADORA PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS",
-   "url": "http://www.calongesegarra.cat/media/repository/OF_TAXA8_RECTIFICADA.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF_TAXA8_RECTIFICADA.pdf",
    "data": null,
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF_TAXA8_RECTIFICADA.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF_TAXA8_RECTIFICADA.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01d2a9",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2498,
@@ -342,8 +330,8 @@
    "extraccio": "text-natiu",
    "sha256": "71f5156475704573b091ec5af36ada13ffd8bdf900ebaea035ad2f28aadddfb1",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01d2a9.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01d2a9).",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -361,15 +349,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ed127",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c5f34d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 9_TAXA PER EXPEDICIÓ DE DOCUMENTS ADMINISTRATIUS",
-   "url": "http://www.calongesegarra.cat/media/repository/OF9-2025-DOCUMENTS.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF9-2025-DOCUMENTS.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF9-2025-DOCUMENTS.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF9-2025-DOCUMENTS.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ed127",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1231,
@@ -377,8 +365,8 @@
    "extraccio": "text-natiu",
    "sha256": "bb69cacf17cd886547ec339ef0a8cee1401db8a979da330443e163104b9f208e",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ed127.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ed127).",
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS"
@@ -396,15 +384,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f3dc6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ea3ad2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 10_TAXA DE PRESTACIÓ DE SERVEIS DE CEMENTIRIS",
-   "url": "http://www.calongesegarra.cat/media/repository/OF10-2025-CEMENTIRIS.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF10-2025-CEMENTIRIS.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF10-2025-CEMENTIRIS.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF10-2025-CEMENTIRIS.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f3dc6",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 975,
@@ -412,8 +400,8 @@
    "extraccio": "text-natiu",
    "sha256": "6b6a06df848d706a07f7a655bcb98ea3529add92293976e51f0103286566e4d6",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f3dc6.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f3dc6).",
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -431,15 +419,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e5a7c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43ef93",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 11_TAXA PEL SUBMINISTRAMENT D'AIGUA",
-   "url": "http://www.calongesegarra.cat/media/repository/OF11-2025-AIGUA.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF11-2025-AIGUA.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF11-2025-AIGUA.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF11-2025-AIGUA.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e5a7c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1343,
@@ -447,8 +435,8 @@
    "extraccio": "text-natiu",
    "sha256": "ba533c161650d061ff5cdeccd2440063807a889843015d027d7e023cf129d538",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e5a7c.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e5a7c).",
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -466,15 +454,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ace19e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--856ed6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 12_ORDENANÇA FISCAL GENERAL REGULADORA DE CONTRIBUCIONS ESPECIALS",
-   "url": "http://www.calongesegarra.cat/media/repository/OF12-2025-CONTRIBUCIONS.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF12-2025-CONTRIBUCIONS.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF12-2025-CONTRIBUCIONS.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF12-2025-CONTRIBUCIONS.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ace19e",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3865,
@@ -482,8 +470,8 @@
    "extraccio": "text-natiu",
    "sha256": "705367e5faec9c6c2823085348b487d89f38a75089bc097e15950f79cba168dc",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ace19e.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ace19e).",
    "classificacio": {
     "codis": [
      "CE"
@@ -492,24 +480,19 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
-    "numeros": {
-     "CE": [
-      "12"
-     ]
-    },
     "detall": "OF 12_ORDENANÇA FISCAL GENERAL REGULADORA DE CONTRIBUCIONS ESPECIALS"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f3b76",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97be1e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 14_TAXA PEL SERVEI DE TINENÇA D'ANIMALS DOMÈSTICS I DE COMPANYIA",
-   "url": "http://www.calongesegarra.cat/media/repository/OF14-2025-ANIMALS.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF14-2025-ANIMALS.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF14-2025-ANIMALS.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF14-2025-ANIMALS.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f3b76",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1025,
@@ -517,8 +500,8 @@
    "extraccio": "text-natiu",
    "sha256": "1084fbc71c28673e96f45b3c87877b05a013898190317d286de16d969babd3f3",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f3b76.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f3b76).",
    "classificacio": {
     "codis": [
      "TX-ANIMALS"
@@ -536,15 +519,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4d22d",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--427b10",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 15_TAXA PER LA PRESTACIÓ D'ACTIVITATS FORMATIVES I RECREATIVES",
-   "url": "http://www.calongesegarra.cat/media/repository/OF15-2025-ACTIVITATS_FORMATIVES.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF15-2025-ACTIVITATS_FORMATIVES.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF15-2025-ACTIVITATS_FORMATIVES.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF15-2025-ACTIVITATS_FORMATIVES.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4d22d",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 667,
@@ -552,8 +535,8 @@
    "extraccio": "text-natiu",
    "sha256": "88f0cfa1323e6c5f7bc869f85789afe932ce25dcffd7ec7e5e58278b31bb86a9",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4d22d.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4d22d).",
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -571,15 +554,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e63c6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24019c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08036",
    "titol": "OF 16_TAXA PER PRESTACIÓ DE SERVEU DE MÀQUINA BIOTRITURADORA DE RESTES VEGETALS",
-   "url": "http://www.calongesegarra.cat/media/repository/OF16-2025-MAQUINA_BIOTRITURADORA.pdf",
+   "url": "https://www.calongesegarra.cat/media/repository/OF16-2025-MAQUINA_BIOTRITURADORA.pdf",
    "data": "2025",
-   "pdf": "http://www.calongesegarra.cat/media/repository/OF16-2025-MAQUINA_BIOTRITURADORA.pdf",
-   "dins_de": "http://www.calongesegarra.cat/ajuntament-seu-electronica/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.calongesegarra.cat/media/repository/OF16-2025-MAQUINA_BIOTRITURADORA.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e63c6",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 723,
@@ -587,8 +570,8 @@
    "extraccio": "text-natiu",
    "sha256": "30895762388fbfb082a0ffd0623edfff5367e229d78fa8d303e18699a00f780d",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e63c6.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e63c6).",
    "classificacio": {
     "codis": [
      "TX-GENERAL"
