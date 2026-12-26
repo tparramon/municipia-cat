@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/espinelves/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 42,
+  "pagines": 0,
   "publicacions": 4,
-  "publicacions_text": 4,
-  "amb_text": 4
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2024,
@@ -36,44 +36,25 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPG 210)",
    "data": "2023-11-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321009065.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321009065.pdf",
-   "fitxer": "documents/OF-2023-84d089.md",
-   "pagines": 1,
-   "paraules": 387,
-   "sha256": "3585d58ceb601c95",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321009065.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/210/202321009065.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16302005",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-PARADES"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "16"
-     ],
-     "TX-PARADES": [
-      "11"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -89,44 +70,25 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPG 247)",
    "data": "2023-12-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010944.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010944.pdf",
-   "fitxer": "documents/OF-2023-26b788.md",
-   "pagines": 30,
-   "paraules": 11397,
-   "sha256": "c419f5fa098e203a",
-   "extraccio": "mixt",
-   "estat": "extret",
-   "error": "1 de 30 pagines sense capa de text, llegides amb OCR.",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010944.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/247/2023247010944.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 30,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16302005",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-PARADES"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "ICIO": [
-      "5"
-     ],
-     "TX-RESIDUS": [
-      "16"
-     ],
-     "TX-PARADES": [
-      "11"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -142,19 +104,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 21, taxa per la prestació del servei de cementiri (BOPG 214)",
    "data": "2024-11-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409638.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409638.pdf",
-   "fitxer": "documents/OF-2024-d27b93.md",
-   "pagines": 5,
-   "paraules": 1848,
-   "sha256": "c84f3d9d3dcb17e3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409638.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/214/202421409638.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 5,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18371732",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -162,7 +124,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-CEMENTIRI": [
       "21"
@@ -182,19 +144,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 21, taxa per la prestació del servei de cementiri (BOPG 248)",
    "data": "2024-12-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011514.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011514.pdf",
-   "fitxer": "documents/OF-2024-99d15b.md",
-   "pagines": 6,
-   "paraules": 1769,
-   "sha256": "ef1a264bace183be",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011514.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011514.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 6,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18371732",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -202,7 +164,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-CEMENTIRI": [
       "21"

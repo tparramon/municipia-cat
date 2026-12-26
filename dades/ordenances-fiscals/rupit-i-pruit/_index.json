@@ -1,753 +1,956 @@
 {
-  "municipi": {
-    "ine": "08901",
-    "nom": "Rupit i Pruit",
-    "comarca": "Osona",
-    "provincia": "Barcelona",
-    "web": "https://www.rupitpruit.cat",
-    "slug_portal": "rupitipruit"
-  },
-  "font": {
-    "datasets": [
-      "agn-n-ordenances-fiscals"
-    ],
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "portal": "https://seu-e.cat/ca/web/rupitipruit/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "orgt": {
-      "codi_oficina": "185",
-      "nom": "RUPIT I PRUIT",
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "exercici": 2026
-    }
-  },
-  "revisat": "2026-12-25",
-  "resum": {
-    "total": 4,
-    "exercicis": [
-      2023,
-      2025,
-      2026,
-      2027
-    ],
-    "pagines": 68,
-    "publicacions": 20,
-    "publicacions_text": 9,
-    "amb_text": 9
-  },
-  "exercicis": [
-    2023,
-    2025,
-    2026,
-    2027
+ "municipi": {
+  "ine": "08901",
+  "nom": "Rupit i Pruit",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.rupitpruit.cat",
+  "slug_portal": "rupitipruit"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
   ],
-  "documents": [
-    {
-      "id": "OF-2023-ed00bf",
-      "titol": "Pla de mesures antifrau — Aprovació inicial — Inclou 4 annexos (BOPB 0)",
-      "data": "2023-02-20",
-      "url": "http://bop.diba.cat/anunci/3394028",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3394028",
-      "fitxer": "documents/OF-2023-ed00bf.md",
-      "pagines": 1,
-      "paraules": 285,
-      "sha256": "e150eafb0b0a99c9",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 1,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/14938446",
-      "classificacio": {
-        "codis": [],
-        "metode": "cap",
-        "versio_cataleg": 2,
-        "confianca": 0.0,
-        "contingut": "fora",
-        "fase": "inicial",
-        "detall": "Inclou 4 annexos",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2023-9019fe",
-      "titol": "Pla de mesures antifrau — Aprovació definitiva — Inclou 4 annexos (BOPB 0)",
-      "data": "2023-08-09",
-      "url": "http://bop.diba.cat/anunci/3507258",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3507258",
-      "fitxer": "documents/OF-2023-9019fe.md",
-      "pagines": 26,
-      "paraules": 7494,
-      "sha256": "a025e503c7427f0f",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 26,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/14938446",
-      "classificacio": {
-        "codis": [],
-        "metode": "cap",
-        "versio_cataleg": 2,
-        "confianca": 0.0,
-        "contingut": "fora",
-        "fase": "definitiva",
-        "detall": "Inclou 4 annexos",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2024-9cbe1e",
-      "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
-      "data": "2024-11-11",
-      "url": "http://bop.diba.cat/anunci/3695512",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695512",
-      "fitxer": "documents/OF-2024-9cbe1e.md",
-      "pagines": 2,
-      "paraules": 694,
-      "sha256": "5b0b2cfe8edf5317",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 2,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/18383913",
-      "classificacio": {
-        "codis": [],
-        "metode": "cap",
-        "versio_cataleg": 2,
-        "confianca": 0.0,
-        "contingut": "resum",
-        "exercici": 2025,
-        "fase": "inicial",
-        "modificacio": true,
-        "detall": "1 ordenança fiscal sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2024-09dab0",
-      "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
-      "data": "2024-12-30",
-      "url": "http://bop.diba.cat/anunci/3714871",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714871",
-      "fitxer": "documents/OF-2024-09dab0.md",
-      "pagines": 78,
-      "paraules": 38400,
-      "sha256": "9d967556713a9ddd",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": "1–78",
-      "pagines_text": 78,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/18383913",
-      "classificacio": {
-        "codis": [],
-        "metode": "cap",
-        "versio_cataleg": 2,
-        "confianca": 0.0,
-        "contingut": "resum",
-        "exercici": 2025,
-        "fase": "definitiva",
-        "modificacio": true,
-        "detall": "1 ordenança fiscal sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2025-8a1cb4",
-      "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 22, del preu públic del servei de recàrrega de vehicles elèctrics (BOPB 0)",
-      "data": "2025-01-08",
-      "url": "https://bop.diba.cat/anunci/3716782/",
-      "pdf": null,
-      "fitxer": null,
-      "pagines": null,
-      "paraules": 0,
-      "sha256": null,
-      "extraccio": null,
-      "estat": "error",
-      "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": null,
-      "motor": "3",
-      "fitxa": null,
-      "classificacio": {
-        "codis": [
-          "PP-EQUIPAMENTS"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "anunci",
-        "exercici": 2025,
-        "fase": "definitiva",
-        "detall": "OF núm. 22, del preu públic del servei de recàrrega de vehicles elèctrics",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2025-a0e8d9",
-      "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 30/12/2024 / OF núm. 3, Impost sobre vehicles de tracció mecànica (BOPB 0)",
-      "data": "2025-01-13",
-      "url": "http://bop.diba.cat/anunci/3718611",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3718611",
-      "fitxer": "documents/OF-2025-a0e8d9.md",
-      "pagines": 2,
-      "paraules": 406,
-      "sha256": "d1e07116081c097e",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 2,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/18383913",
-      "classificacio": {
-        "codis": [
-          "IVTM"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "anunci",
-        "numeros": {
-          "IVTM": [
-            "3"
-          ]
-        },
-        "exercici": 2025,
-        "fase": "correccio",
-        "detall": "Anunci 30/12/2024 / OF núm. 3, Impost sobre vehicles de tracció mecànica",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2025-fcc8a4",
-      "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-      "data": "2025-10-10",
-      "url": "http://bop.diba.cat/anunci/3830117",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3830117",
-      "fitxer": "documents/OF-2025-fcc8a4.md",
-      "pagines": 2,
-      "paraules": 636,
-      "sha256": "023b1e18aa936526",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 2,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/20409584",
-      "classificacio": {
-        "codis": [],
-        "metode": "cap",
-        "versio_cataleg": 2,
-        "confianca": 0.0,
-        "contingut": "resum",
-        "exercici": 2026,
-        "fase": "inicial",
-        "modificacio": true,
-        "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2025-2b26c6",
-      "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
-      "data": "2025-12-02",
-      "url": "http://bop.diba.cat/anunci/3864986",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3864986",
-      "fitxer": "documents/OF-2025-2b26c6.md",
-      "pagines": 106,
-      "paraules": 44089,
-      "sha256": "9861ad2a98329af7",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": "1–106",
-      "pagines_text": 106,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/20409584",
-      "classificacio": {
-        "codis": [],
-        "metode": "cap",
-        "versio_cataleg": 2,
-        "confianca": 0.0,
-        "contingut": "resum",
-        "exercici": 2026,
-        "fase": "definitiva",
-        "modificacio": true,
-        "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2026-20b8df",
-      "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-      "data": "2026-10-22",
-      "url": "http://bop.diba.cat/anunci/4005108",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005108",
-      "fitxer": "documents/OF-2026-20b8df.md",
-      "pagines": 2,
-      "paraules": 637,
-      "sha256": "a3c24ab9e7ad37a2",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 2,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/22364984",
-      "classificacio": {
-        "codis": [],
-        "metode": "cap",
-        "versio_cataleg": 2,
-        "confianca": 0.0,
-        "contingut": "resum",
-        "exercici": 2027,
-        "fase": "inicial",
-        "modificacio": true,
-        "detall": "2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-2026-62be91",
-      "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
-      "data": "2026-12-21",
-      "url": "http://bop.diba.cat/anunci/4028330",
-      "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028330",
-      "fitxer": "documents/OF-2026-62be91.md",
-      "pagines": 46,
-      "paraules": 3623,
-      "sha256": "04ce244318e02b2f",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": "1–2, 20–21, 30–31, 34–37, 45–46",
-      "pagines_text": 12,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/22364984",
-      "classificacio": {
-        "codis": [],
-        "metode": "cap",
-        "versio_cataleg": 2,
-        "confianca": 0.0,
-        "contingut": "resum",
-        "exercici": 2027,
-        "fase": "definitiva",
-        "modificacio": true,
-        "detall": "2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-        "butlleti": {
-          "nom": "BOPB",
-          "num": 0
-        }
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-4d9d33",
-      "titol": "Impost sobre béns immobles urbans — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-4d9d33.md",
-      "pagines": 16,
-      "paraules": 6357,
-      "sha256": "4d9d33fa8bd7a130",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 16,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "IBI"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "base",
-        "numeros": {
-          "IBI": [
-            "1"
-          ]
-        },
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-e3845f",
-      "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-e3845f.md",
-      "pagines": 9,
-      "paraules": 3497,
-      "sha256": "e3845f9a63838763",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 9,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "IVTM"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "base",
-        "numeros": {
-          "IVTM": [
-            "3"
-          ]
-        },
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-2876f5",
-      "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-2876f5.md",
-      "pagines": 10,
-      "paraules": 6468,
-      "sha256": "2876f53fd70e9c55",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 10,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "IIVTNU"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "base",
-        "numeros": {
-          "IIVTNU": [
-            "4"
-          ]
-        },
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-ebf12b",
-      "titol": "Impost sobre activitats economiques — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-ebf12b.md",
-      "pagines": 6,
-      "paraules": 3719,
-      "sha256": "ebf12b478f50182a",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 6,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "IAE"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "base",
-        "numeros": {
-          "IAE": [
-            "2"
-          ]
-        },
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-a88f94",
-      "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-a88f94.md",
-      "pagines": 8,
-      "paraules": 3131,
-      "sha256": "a88f94d752ad4123",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 8,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "TX-RESIDUS"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "base",
-        "numeros": {
-          "TX-RESIDUS": [
-            "15"
-          ]
-        },
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-c1b668",
-      "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-c1b668.md",
-      "pagines": 4,
-      "paraules": 1095,
-      "sha256": "c1b668309dbf141b",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 4,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "TX-CEMENTIRI"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "base",
-        "numeros": {
-          "TX-CEMENTIRI": [
-            "14"
-          ]
-        },
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-bf6bb7",
-      "titol": "Taxa per subministrament d'aigua — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": null,
-      "pagines": 4,
-      "paraules": 0,
-      "sha256": "bf6bb7ed47b977dc",
-      "extraccio": "text-natiu",
-      "estat": "pendent-ocr",
-      "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 0,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "TX-AIGUA"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 1.0,
-        "contingut": "base",
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-3b7d3b",
-      "titol": "Taxa per ocupacio de via publica — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-3b7d3b.md",
-      "pagines": 4,
-      "paraules": 1191,
-      "sha256": "3b7d3bab7ff9646b",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 4,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "TX-TAULES"
-        ],
-        "metode": "regla-cos",
-        "versio_cataleg": 2,
-        "confianca": 0.85,
-        "contingut": "base",
-        "numeros": {
-          "TX-TAULES": [
-            "7"
-          ]
-        },
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-d4ba34",
-      "titol": "Taxa per aprofitaments especials — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-d4ba34.md",
-      "pagines": 4,
-      "paraules": 2270,
-      "sha256": "d4ba346d8061b5cd",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 4,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "TX-SUBMINISTRAMENTS"
-        ],
-        "metode": "regla-cos",
-        "versio_cataleg": 2,
-        "confianca": 0.85,
-        "contingut": "base",
-        "numeros": {
-          "TX-SUBMINISTRAMENTS": [
-            "6"
-          ]
-        },
-        "exercici": 2026
-      }
-    },
-    {
-      "id": "OF-ORGT-2026-b8d526",
-      "titol": "Taxa per manteniment xarxa tv — Ordenances fiscals 2026",
-      "data": "2026-01-01",
-      "any": 2026,
-      "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
-      "pdf": null,
-      "fitxer": "documents/OF-ORGT-2026-b8d526.md",
-      "pagines": 3,
-      "paraules": 1049,
-      "sha256": "b8d52664501c4581",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 3,
-      "motor": "3",
-      "fitxa": null,
-      "origen": "orgt",
-      "codi_oficina": "185",
-      "classificacio": {
-        "codis": [
-          "TX-GENERAL"
-        ],
-        "metode": "regla-titol",
-        "versio_cataleg": 2,
-        "confianca": 0.8,
-        "contingut": "base",
-        "numeros": {
-          "TX-GENERAL": [
-            "18"
-          ]
-        },
-        "exercici": 2026
-      }
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/rupitipruit/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "185",
+   "nom": "RUPIT I PRUIT",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 4,
+  "exercicis": [
+   2023,
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 299,
+  "publicacions": 20,
+  "publicacions_text": 18,
+  "amb_text": 18
+ },
+ "exercicis": [
+  2023,
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2023-ed00bf",
+   "titol": "Pla de mesures antifrau — Aprovació inicial — Inclou 4 annexos (BOPB 0)",
+   "data": "2023-02-20",
+   "url": "http://bop.diba.cat/anunci/3394028",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3394028",
+   "fitxer": "documents/OF-2023-ed00bf.md",
+   "pagines": 1,
+   "paraules": 285,
+   "sha256": "e150eafb0b0a99c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14938446",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "fase": "inicial",
+    "detall": "Inclou 4 annexos",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
     }
-  ]
+   }
+  },
+  {
+   "id": "OF-2023-9019fe",
+   "titol": "Pla de mesures antifrau — Aprovació definitiva — Inclou 4 annexos (BOPB 0)",
+   "data": "2023-08-09",
+   "url": "http://bop.diba.cat/anunci/3507258",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3507258",
+   "fitxer": "documents/OF-2023-9019fe.md",
+   "pagines": 26,
+   "paraules": 7494,
+   "sha256": "a025e503c7427f0f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14938446",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "fase": "definitiva",
+    "detall": "Inclou 4 annexos",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-9cbe1e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-11-11",
+   "url": "http://bop.diba.cat/anunci/3695512",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695512",
+   "fitxer": "documents/OF-2024-9cbe1e.md",
+   "pagines": 2,
+   "paraules": 694,
+   "sha256": "5b0b2cfe8edf5317",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383913",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-PARADES": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "13",
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-09dab0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3714871",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714871",
+   "fitxer": "documents/OF-2024-09dab0.md",
+   "pagines": 78,
+   "paraules": 38400,
+   "sha256": "9d967556713a9ddd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (78 pàgines). S'ha transcrit el que fa referència a Rupit i Pruit (pàg. 1–78); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–78",
+   "pagines_text": 78,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383913",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-PARADES": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "13",
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 8 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-8a1cb4",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 22, del preu públic del servei de recàrrega de vehicles elèctrics (BOPB 0)",
+   "data": "2025-01-08",
+   "url": "https://bop.diba.cat/anunci/3716782/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 22, del preu públic del servei de recàrrega de vehicles elèctrics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-a0e8d9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 30/12/2024 / OF núm. 3, Impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "data": "2025-01-13",
+   "url": "http://bop.diba.cat/anunci/3718611",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3718611",
+   "fitxer": "documents/OF-2025-a0e8d9.md",
+   "pagines": 2,
+   "paraules": 406,
+   "sha256": "d1e07116081c097e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383913",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "correccio",
+    "detall": "Anunci 30/12/2024 / OF núm. 3, Impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fcc8a4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-10-10",
+   "url": "http://bop.diba.cat/anunci/3830117",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3830117",
+   "fitxer": "documents/OF-2025-fcc8a4.md",
+   "pagines": 2,
+   "paraules": 636,
+   "sha256": "023b1e18aa936526",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409584",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-PARADES": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2b26c6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-02",
+   "url": "http://bop.diba.cat/anunci/3864986",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3864986",
+   "fitxer": "documents/OF-2025-2b26c6.md",
+   "pagines": 106,
+   "paraules": 44089,
+   "sha256": "9861ad2a98329af7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (106 pàgines). S'ha transcrit el que fa referència a Rupit i Pruit (pàg. 1–106); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–106",
+   "pagines_text": 106,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20409584",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-PARADES": [
+      "8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 6 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-20b8df",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-10-22",
+   "url": "http://bop.diba.cat/anunci/4005108",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005108",
+   "fitxer": "documents/OF-2026-20b8df.md",
+   "pagines": 2,
+   "paraules": 637,
+   "sha256": "a3c24ab9e7ad37a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22364984",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-TAULES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-AIGUA": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-62be91",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-21",
+   "url": "http://bop.diba.cat/anunci/4028330",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028330",
+   "fitxer": "documents/OF-2026-62be91.md",
+   "pagines": 46,
+   "paraules": 3623,
+   "sha256": "04ce244318e02b2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (46 pàgines). S'ha transcrit el que fa referència a Rupit i Pruit (pàg. 1–2, 20–21, 30–31, 34–37, 45–46); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 20–21, 30–31, 34–37, 45–46",
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22364984",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-TAULES",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "15"
+     ],
+     "TX-TAULES": [
+      "7",
+      "11"
+     ],
+     "TX-ESPORTS": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-4d9d33",
+   "titol": "Impost sobre béns immobles urbans — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-4d9d33.md",
+   "pagines": 16,
+   "paraules": 6357,
+   "sha256": "4d9d33fa8bd7a130",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-e3845f",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-e3845f.md",
+   "pagines": 9,
+   "paraules": 3497,
+   "sha256": "e3845f9a63838763",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-2876f5",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-2876f5.md",
+   "pagines": 10,
+   "paraules": 6468,
+   "sha256": "2876f53fd70e9c55",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-ebf12b",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-ebf12b.md",
+   "pagines": 6,
+   "paraules": 3719,
+   "sha256": "ebf12b478f50182a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-a88f94",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-a88f94.md",
+   "pagines": 8,
+   "paraules": 3131,
+   "sha256": "a88f94d752ad4123",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "15"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-c1b668",
+   "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-c1b668.md",
+   "pagines": 4,
+   "paraules": 1095,
+   "sha256": "c1b668309dbf141b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-bf6bb7",
+   "titol": "Taxa per subministrament d'aigua — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "bf6bb7ed47b977dc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-3b7d3b",
+   "titol": "Taxa per ocupacio de via publica — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-3b7d3b.md",
+   "pagines": 4,
+   "paraules": 1191,
+   "sha256": "3b7d3bab7ff9646b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "7"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-d4ba34",
+   "titol": "Taxa per aprofitaments especials — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-d4ba34.md",
+   "pagines": 4,
+   "paraules": 2270,
+   "sha256": "d4ba346d8061b5cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-b8d526",
+   "titol": "Taxa per manteniment xarxa tv — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-b8d526.md",
+   "pagines": 3,
+   "paraules": 1049,
+   "sha256": "b8d52664501c4581",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "185",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "18"
+     ]
+    },
+    "exercici": 2026
+   }
+  }
+ ]
 }

@@ -1,70 +1,70 @@
 {
-  "municipi": {
-    "ine": "08199",
-    "nom": "Sant Bartomeu del Grau",
-    "comarca": "Osona",
-    "provincia": "Barcelona",
-    "web": "https://www.sbg.cat",
-    "slug_portal": "santbartomeudelgrau"
+ "municipi": {
+  "ine": "08199",
+  "nom": "Sant Bartomeu del Grau",
+  "comarca": "Osona",
+  "provincia": "Barcelona",
+  "web": "https://www.sbg.cat",
+  "slug_portal": "santbartomeudelgrau"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/santbartomeudelgrau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-1998-e7e45d",
+   "titol": "Estatuts d'El Grau",
+   "data": "1998-12-01",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981201/BOPB_19981201_048_048.pdf&59d34be01e34b4171977fdcb7021d9f2b70a91264884e377fd4f4379b7b7e32a",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_12_19981201_BOPB_19981201_048_048.pdf",
+   "fitxer": "documents/ET-1998-e7e45d.md",
+   "pagines": 1,
+   "paraules": 135,
+   "sha256": "98b0219751240bc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/73759"
   },
-  "font": {
-    "datasets": [
-      "agn-n-estatuts"
-    ],
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
-    "portal": "https://seu-e.cat/ca/web/santbartomeudelgrau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
-  },
-  "revisat": "2026-12-25",
-  "resum": {
-    "total": 2,
-    "amb_text": 0,
-    "sense_document": 0,
-    "sense_text": 0,
-    "pendent_ocr": 0,
-    "errors": 2,
-    "pagines": 0,
-    "ocr": 0,
-    "pendents": 0
-  },
-  "pendents": 0,
-  "documents": [
-    {
-      "id": "ET-1998-e7e45d",
-      "titol": "Estatuts d'El Grau",
-      "data": "1998-12-01",
-      "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981201/BOPB_19981201_048_048.pdf&59d34be01e34b4171977fdcb7021d9f2b70a91264884e377fd4f4379b7b7e32a",
-      "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_12_19981201_BOPB_19981201_048_048.pdf",
-      "fitxer": "documents/ET-1998-e7e45d.md",
-      "pagines": 1,
-      "paraules": 135,
-      "sha256": "98b0219751240bc0",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 1,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/73759"
-    },
-    {
-      "id": "ET-1998-270ad7",
-      "titol": "Estatuts d'El Grau — Aprovació inicial i creació d'un ens (BOPB 277)",
-      "data": "1998-11-19",
-      "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981119/BOPB_19981119_048_051.pdf&59417013a609e3d4d67a3c09e4839ac385095875549a4bea86a380ff8f482598",
-      "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_11_19981119_BOPB_19981119_048_051.pdf",
-      "fitxer": "documents/ET-1998-270ad7.md",
-      "pagines": 4,
-      "paraules": 3236,
-      "sha256": "aec764925bbb5e9b",
-      "extraccio": "text-natiu",
-      "estat": "extret",
-      "error": null,
-      "format": "pdf",
-      "finestra": null,
-      "pagines_text": 4,
-      "motor": "3",
-      "fitxa": "https://cido.diba.cat/normativa_local/73759"
-    }
-  ]
+  {
+   "id": "ET-1998-270ad7",
+   "titol": "Estatuts d'El Grau — Aprovació inicial i creació d'un ens (BOPB 277)",
+   "data": "1998-11-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981119/BOPB_19981119_048_051.pdf&59417013a609e3d4d67a3c09e4839ac385095875549a4bea86a380ff8f482598",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_1998_11_19981119_BOPB_19981119_048_051.pdf",
+   "fitxer": "documents/ET-1998-270ad7.md",
+   "pagines": 4,
+   "paraules": 3236,
+   "sha256": "aec764925bbb5e9b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/73759"
+  }
+ ]
 }
