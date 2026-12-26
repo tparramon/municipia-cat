@@ -1,0 +1,111 @@
+{
+ "municipi": {
+  "ine": "25122",
+  "nom": "Linyola",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.ajuntamentdelinyola.cat",
+  "slug_portal": "linyola"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.ajuntamentdelinyola.cat/actualitat/les-actuacions-subministrament-dun-equip-per-a-la-producci-de-calor-per-a-ledifici-polifuncional-cal-formiguera-de-linyola-i-subministrament-dun-equip-per-a-la-producci-de-fred-per-a-ledifici-polifuncional-cal-formiguera-de-linyola-han-estat-subvencionades-per-la-diputaci-de-lleida-pel-pla-de-cooperaci-municipal-de-suport-al-finanament-de-les-despeses-de-capital-als-ajuntaments-del-territori-de-lleida-de-lany-per-un-import-de-3832509-/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.ajuntamentdelinyola.cat/ordenances-fiscals-vigents/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.ajuntamentdelinyola.cat/subvencions-atorgades-a-ajuntament-de-linyola/"
+   },
+   {
+    "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+    "url": "https://www.ajuntamentdelinyola.cat/periode-mig-de-pagament-a-proveidors/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.ajuntamentdelinyola.cat/poum/"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 2989,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 9
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--993621",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "25122",
+   "titol": "https://www.ajuntamentdelinyola.cat/docs/uploads/actuacions-subministraments-dequips-de-climatitzacio-337",
+   "url": "https://www.ajuntamentdelinyola.cat/docs/uploads/actuacions-subministraments-dequips-de-climatitzacio-337.pdf",
+   "data": null,
+   "pdf": "https://www.ajuntamentdelinyola.cat/docs/uploads/actuacions-subministraments-dequips-de-climatitzacio-337.pdf",
+   "dins_de": "https://www.ajuntamentdelinyola.cat/actualitat/les-actuacions-subministrament-dun-equip-per-a-la-producci-de-calor-per-a-ledifici-polifuncional-cal-formiguera-de-linyola-i-subministrament-dun-equip-per-a-la-producci-de-fred-per-a-ledifici-polifuncional-cal-formiguera-de-linyola-han-estat-subvencionades-per-la-diputaci-de-lleida-pel-pla-de-cooperaci-municipal-de-suport-al-finanament-de-les-despeses-de-capital-als-ajuntaments-del-territori-de-lleida-de-lany-per-un-import-de-3832509-/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 92,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f9b984cfe7684f16b8611315c158a4a1c3653febcc5b31fce3e090c71e05dcdf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--993621.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--988da6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25122",
+   "titol": "IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA",
+   "url": "https://www.ajuntamentdelinyola.cat/docs/uploads/of-2-impost-vehicles-traccio-mecanica.pdf",
+   "data": null,
+   "pdf": "https://www.ajuntamentdelinyola.cat/docs/uploads/of-2-impost-vehicles-traccio-mecanica.pdf",
+   "dins_de": "https://www.ajuntamentdelinyola.cat/ordenances-fiscals-vigents/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2897,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "0331a323944e0e1bca6b5be2bbabaa84a5d9fe16b9d1f0c14e02ede422a85e62",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--988da6.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA"
+   }
+  }
+ ],
+ "pendents": 56,
+ "en_curs": true
+}
