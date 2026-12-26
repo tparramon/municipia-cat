@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/lesavellanesisantalinya/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 153,
   "amb_text": 152,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 174,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-ae7728",
@@ -2668,10 +2670,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/148641"
   },
   {
-   "id": "PR-2006-b0cc97",
+   "id": "PR-2006-bac3f1",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPL 6)",
    "data": "2006-01-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/01/20060111/BOPL_20060111_021_021.pdf&5674d7963f731f7fc1528d357e78e255a1ecef3a162b9d42cdd59a723365d315",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/01/20060111/BOPL_20060111_021_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2679,7 +2681,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/01/20060111/BOPL_20060111_021_021.pdf&5674d7963f731f7fc1528d357e78e255a1ecef3a162b9d42cdd59a723365d315 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/01/20060111/BOPL_20060111_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/01/20060111/BOPL_20060111_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

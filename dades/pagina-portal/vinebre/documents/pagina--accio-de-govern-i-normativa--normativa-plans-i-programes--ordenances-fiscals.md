@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43177"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/vinebre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 121
+paraules: 167
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,8 @@ Per últim, adjuntem el text íntegre de les ordenances fiscals vigents per aque
 | ORDENANCES EXERCICI 2021 | 31-12-2020 | [https://cido.diba.cat/normativa_local/10915857/ordenances-fiscals-per-a-lany-2021-ajuntament-de-vinebre](https://cido.diba.cat/normativa_local/10915857/ordenances-fiscals-per-a-lany-2021-ajuntament-de-vinebre) |
 | ORDENANCES FISCALS 2022 | 31-12-2021 | [https://cido.diba.cat/normativa_local/12462197/ordenances-fiscals-per-a-lany-2022-ajuntament-de-vinebre](https://cido.diba.cat/normativa_local/12462197/ordenances-fiscals-per-a-lany-2022-ajuntament-de-vinebre) |
 | Ordenances fiscals 2023 | 31-12-2022 | [https://cido.diba.cat/normativa_local/14363672/ordenances-fiscals-per-a-lany-2023-ajuntament-de-vinebre](https://cido.diba.cat/normativa_local/14363672/ordenances-fiscals-per-a-lany-2023-ajuntament-de-vinebre) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20507708) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-05-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18392150) | True |

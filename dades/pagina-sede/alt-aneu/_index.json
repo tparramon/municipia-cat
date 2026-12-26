@@ -4,7 +4,7 @@
   "nom": "Alt Àneu",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://www.altaneu.cat",
+  "web": "https://www.altaneu.cat",
   "slug_portal": "altaneu"
  },
  "font": {
@@ -29,7 +29,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 7,
@@ -50,6 +50,25 @@
  },
  "documents": [
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fcf29e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25024",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://altaneu.eadministracio.cat/preview-document/ab7dbfe3-5a17-46cd-a795-d654332b201c",
+   "data": null,
+   "dins_de": "https://altaneu.eadministracio.cat/transparency/7aef0628-9908-46ea-890d-ab342e2fc5fb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 284,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4b6989cb7612681988e0688ac9a67339f28565d2d7b46be5033662de354a24e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fcf29e.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--ec8f0a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -68,44 +87,6 @@
    "avisos": "28 de 172 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ec8f0a.md"
-  },
-  {
-   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--9b61fa",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-   "ine": "25024",
-   "titol": "20240530_Publicació_Anunci_13 Anunci en el Butlletí Oficial de la Província",
-   "url": "https://altaneu.eadministracio.cat/preview-document/560b2497-d0b3-4438-801f-a22fb5580d3d",
-   "data": null,
-   "dins_de": "https://altaneu.eadministracio.cat/transparency/bee3bfd8-9865-48d6-8420-ece4de00f96d/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 332,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7904f125d27be21122db3fb3fa2ca5d2ad3599b452afd78b0b05a702534cea6f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--9b61fa.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fcf29e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25024",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://altaneu.eadministracio.cat/preview-document/ab7dbfe3-5a17-46cd-a795-d654332b201c",
-   "data": null,
-   "dins_de": "https://altaneu.eadministracio.cat/transparency/7aef0628-9908-46ea-890d-ab342e2fc5fb/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 284,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "4b6989cb7612681988e0688ac9a67339f28565d2d7b46be5033662de354a24e0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fcf29e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--383919",
@@ -182,6 +163,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--38254e.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--9b61fa",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+   "ine": "25024",
+   "titol": "20240530_Publicació_Anunci_13 Anunci en el Butlletí Oficial de la Província",
+   "url": "https://altaneu.eadministracio.cat/preview-document/560b2497-d0b3-4438-801f-a22fb5580d3d",
+   "data": null,
+   "dins_de": "https://altaneu.eadministracio.cat/transparency/bee3bfd8-9865-48d6-8420-ece4de00f96d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 332,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7904f125d27be21122db3fb3fa2ca5d2ad3599b452afd78b0b05a702534cea6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--9b61fa.md"
   }
  ],
  "pendents": 0

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/soriguera/govern-obert-i-transparencia/informacio
 data: "2016-04-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 371
+paraules: 640
 extraccio: "html"
 motor: "6"
 ---
@@ -220,3 +220,7 @@ Homes 6,6
 Dones 5,8
 
 Total 12,3
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plaça Mare de Déu de Medina | Soriguera | 973620609 | 973-620538 | P2525900C | Pallars Sobirà | 8102650006 | Lleida | 8002550006 | N | 2025 | 446 | 2 | 1.061 |  | Municipis | 25566 | dilluns a divendres 9-14h / dilluns de 16h-20h | N | PS | 1.192 | H | Vilamur | ajuntament@soriguera.ddl.net | ajuntament@soriguera.ddl.net | [enllaç](http://soriguera.ddl.net) | Tremp | Tremp |  | Vilamur (Soriguera) | Alt Pirineu i Aran | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=2520810007) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=348634.6055&lat=4693563.4458) | [enllaç](https://goo.gl/maps/GA25fuWkjGLL1aYW9) |  | Benvolgut Alcalde President | 2023-03-01 | Ajuntament de Soriguera | Ajuntament de Soriguera | L01252081 |

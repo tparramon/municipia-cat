@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/vinebre/govern-obert-i-transparencia/informacio-i
 data: "2026-12-05"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 148
+paraules: 364
 extraccio: "html"
 motor: "6"
 ---
@@ -20,3 +20,13 @@ Aquesta taula recull un resum de la informació subministrada pels càrrecs elec
 La publicació d’aquesta informació respon al compromís de l’Ajuntament de Vinebre amb la transparència institucional i el bon govern, i s’emmarca dins les obligacions de publicitat activa establertes per la normativa esmentada.
 
 - [Descarrega Declaració-Bens-Activitats-Vinebre_23_27.pdf](https://seu-e.cat/documents/702177/10823957/Declaraci%C3%B3-Bens-Activitats-Vinebre_23_27.pdf/fbad5a14-1322-4281-b0a1-feb1b0946e32)
+
+| CARREC | NOM_REGIDOR | PARTIT | AREA | MUNICIPI_REPRESENTA | DATA_NOMENAMENT | E_MAIL | SEXE | ORDRE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Regidor | JORDI ALONSO BELLIDO | CM | Festes |  | 04/07/2024 |  | H | 7 |
+| 1a Tinent d'Alcalde | "MARIA PILAR """"PILI"""" RAMS CASTILLO""" | CM | Turisme, Tasques de coordinació de regidores amb les entitats |  | 04/07/2024 |  | D | 2 |
+| Regidor | JOSEP COLOM DE OSSÓ | CM | Sanitat, Mobilitat Urbana |  | 04/07/2024 |  | H | 6 |
+| Regidor | MARC CUBELLS DAUDER | PxV - AM | Esports, Agricultura |  | 04/07/2024 |  | H | 5 |
+| 2a Tinent d'Alcalde | ROSA MARIA PROS JORDÀ | PxV - AM | Cultura, Premi narrativa, Educació |  | 04/07/2024 |  | D | 3 |
+| Regidor | EDUARD PORTA MIRÓ | PxV - AM | Sala de fitness, Brigada, Transició Energètica, Obres i Aigües |  | 04/07/2024 |  | H | 4 |
+| Alcaldessa Presidenta | SANDRA RICO JUAN | PxV - AM | Urbanisme, Igualtat i Feminismes, Entitats, Protecció Civil |  | 04/07/2024 |  | D | 1 |

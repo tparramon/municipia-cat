@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lesavellanesisantalinya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 41,
   "amb_text": 41,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 109,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-5e5ad8",
@@ -141,31 +143,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16506029"
   },
   {
-   "id": "OR-2023-9597c9",
-   "titol": "Pla de mesures antifrau — Aprovació definitiva (TA 0)",
-   "data": "2023-11-23",
-   "url": "https://avellanes.ddl.net/ajuntament/pla-antifrau/pla-antifrau-ajuntament-de-les-avellanes-i-santa-linya-pdf_signat.pdf/view",
-   "pdf": "https://avellanes.ddl.net/ajuntament/pla-antifrau/pla-antifrau-ajuntament-de-les-avellanes-i-santa-linya-pdf_signat.pdf/view",
-   "fitxer": "documents/OR-2023-9597c9.md",
-   "pagines": 5,
-   "paraules": 447,
-   "sha256": "1f24dc537f0878cb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 5,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16428832"
-  },
-  {
-   "id": "OR-2023-806b91",
-   "titol": "Pla de mesures antifrau",
+   "id": "OR-2023-1adcca",
+   "titol": "Pla de mesures antifrau — Aprovació definitiva (BOPL 226)",
    "data": "2023-11-23",
    "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/226/202322609737.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/226/202322609737.pdf",
-   "fitxer": "documents/OR-2023-806b91.md",
+   "fitxer": "documents/OR-2023-1adcca.md",
    "pagines": 1,
    "paraules": 171,
    "sha256": "7fb5aa289dc7e5d2",
@@ -175,6 +158,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16428832"
+  },
+  {
+   "id": "OR-2023-0fb3ea",
+   "titol": "Pla de mesures antifrau",
+   "data": "2023-11-23",
+   "url": "https://avellanes.ddl.net/ajuntament/pla-antifrau/pla-antifrau-ajuntament-de-les-avellanes-i-santa-linya-pdf_signat.pdf/view",
+   "pdf": "https://avellanes.ddl.net/ajuntament/pla-antifrau/pla-antifrau-ajuntament-de-les-avellanes-i-santa-linya-pdf_signat.pdf/view",
+   "fitxer": "documents/OR-2023-0fb3ea.md",
+   "pagines": 5,
+   "paraules": 447,
+   "sha256": "bce7e1387154c1e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16428832"
   },

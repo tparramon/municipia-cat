@@ -4,7 +4,7 @@
   "nom": "Alt Àneu",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://www.altaneu.cat",
+  "web": "https://www.altaneu.cat",
   "slug_portal": "altaneu"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/altaneu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 58,
-  "amb_text": 57,
-  "sense_document": 1,
+  "amb_text": 58,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 335,
-  "ocr": 1
+  "pagines": 354,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-dd9e4e",
@@ -202,19 +204,19 @@
    "titol": "Ordenança especial general que regula l'ús i gaudi dels béns comunals — Aprovació inicial de modificació (TA 0)",
    "data": "2025-01-27",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=545049&idens=2502410007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/f763b754-5375-42b2-90f8-91e4a4e24224/info?ens=2502410007",
+   "fitxer": "documents/OR-2025-e74f50.md",
+   "pagines": 19,
+   "paraules": 6282,
+   "sha256": "e6d16fe5b6bba482",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 19,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/8050767"
   },
   {
    "id": "OR-2024-ec43a4",

@@ -4,7 +4,7 @@
   "nom": "Vilada",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.vilada.cat",
+  "web": "https://www.vilada.cat",
   "slug_portal": "vilada"
  },
  "font": {
@@ -20,7 +20,7 @@
    "exercici": null
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -155,7 +155,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/108/202510804996.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/108/202510804996.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/108/202510804996.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/108/202510804996.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
