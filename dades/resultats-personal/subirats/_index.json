@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 151,
-  "amb_text": 126,
+  "total": 152,
+  "amb_text": 127,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 19,
-  "pagines": 486,
+  "pagines": 492,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-c171e8",
@@ -2875,6 +2875,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8849840"
+  },
+  {
+   "id": "RP-2019-7a60a3",
+   "titol": "1 plaça de Peó de brigada (PFO) — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2019-05-17",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019008747.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019008747.pdf&1",
+   "fitxer": "documents/RP-2019-7a60a3.md",
+   "pagines": 6,
+   "paraules": 2970,
+   "sha256": "bd74a1e4df9e6ca2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8849840"
   },
