@@ -4,7 +4,7 @@
   "nom": "Febró",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.lafebro.altanet.org",
+  "web": "https://lafebro.altanet.org",
   "slug_portal": "lafebro"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lafebro/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 7,
   "amb_text": 6,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 14,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2024-86c235",
@@ -141,10 +143,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7319773"
   },
   {
-   "id": "OR-2010-e7602a",
+   "id": "OR-2010-3bc7c1",
    "titol": "Nomenclàtor de les vies urbanes",
    "data": "2010-05-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100505/BOPT_20100505_053_053.pdf&3331fd8869a46646d73a652b81cacbe9993bdc8d070c2f6555b31efdf8bab984",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100505/BOPT_20100505_053_053.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -152,7 +154,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100505/BOPT_20100505_053_053.pdf&3331fd8869a46646d73a652b81cacbe9993bdc8d070c2f6555b31efdf8bab984 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100505/BOPT_20100505_053_053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100505/BOPT_20100505_053_053.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

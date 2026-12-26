@@ -1,0 +1,126 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c7f2ee"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "25110"
+titol: "solicitud_personesfisiques"
+url: "https://www.guissona.cat/wp-content/uploads/2024/11/solicitud_personesfisiques.docx"
+data: "2024-11-03"
+pdf: "https://www.guissona.cat/wp-content/uploads/2024/11/solicitud_personesfisiques.docx"
+pagines: 1
+paraules: 540
+extraccio: "docx"
+motor: "6"
+---
+| DADES DEL SOL·LICITANT | |
+
+| --- | --- |
+
+| Nom i cognoms: | DNI: |
+
+| Adreça: | Població: : |
+
+| CP: | |
+
+| Persona de contacte | |
+
+| Nom: | Càrrec: |
+
+| Telèfon: | E-mail: |
+
+| Vull rebre comunicacions i notificacions electròniques relacionades amb aquest servei pel següent correu electrònic: | E-mail: |
+
+| OBJECTE |
+
+| --- |
+
+| Línia: b) Subvencions destinades a projectes d’activitats d’entitats culturals, activitats de lleure i entitats juvenils. |
+
+| Programa: b.1) Promoció de la cultura, llengua, dansa, música i festa tradicional catalana i altres cultures arrelades a la vila. |
+
+| Títol de l’actuació: |
+
+| Criteri de subvenció: 20% |
+
+| Cost de l’actuació a realitzar: € |
+
+| Import: € |
+
+| DOCUMENTACIÓ TÈCNICA QUE S’ADJUNTA A LA SOL·LICITUD |
+
+| --- |
+
+| Pressupost que estableix el cost de l’actuació. |
+
+| Memòria de l’activitat per la qual se sol·licita la subvenció. |
+
+| PREVISIÓ DE FINANÇAMENT: |
+
+| --- |
+
+| Subvenció demanada: € |
+
+| Fons propis: € |
+
+| Altres subvencions: € |
+
+| € |
+
+| Ingressos que genera l’actuació € |
+
+| € |
+
+| TOTAL FINANÇAMENT € |
+
+| 5. DECLARACIÓ: |
+
+| --- |
+
+| Reunir els requisits de les bases de la convocatòria de subvencions i acceptació de les mateixes. Declaració responsable d’estar al corrent de pagament de les obligacions tributàries i de la Seguretat Social. Declaració responsable de que la persona sol·licitant desenvolupa aquesta activitat sense ànim de lucre. Estic d’acord amb tot lo que aquí es declara. |
+
+| INFORMACIÓ BÀSICA SOBRE PROTECCIÓ DE DADES: |
+
+| --- |
+
+| Tractament: Gestió de subvencions. Responsable del tractament: ajuntament@guissona.cat Delegat de protecció de dades: LEFEBVRE EL DERECHO, S.A. giraom@yahoo.es Finalitat: El compliment del disposat a la legislació general de subvencions i a la de transparència i bon govern. Legitimació: Exercici de poders públics. Destinataris: A la resta de sol·licitants o als seus representants legals; als membres de la corporació que ho sol·licitin; als jutjats i tribunals, per als efectes de resolució dels recursos judicials que es puguin interposar; al Ministeri fiscal, al Síndic de Greuges i al Síndic de Comptes, en tant que sigui necessari per a l’exercici de les seves funcions; a les persones que ho demanin acollint-se al que disposa la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern; a l’Agencia Estatal d’Administració Tributaria, a la Tresoreria General de la Seguretat Social, a l’Organisme Autònom de Gestió i Recaptació de Tributs Locals per tal d’acreditar estar al corrent en el compliment de les seves obligacions; a la Base de Dades Nacional de Subvencions, en tant que Sistema Nacional d’informació de Subvencions; al Butlletí Oficial de la Província de Lleida i a la Web corporatiu, a la Seu Electrònica i al Portal de Transparència de l’Ajuntament de Guissona. No hi ha previstes transferències internacionals de les dades. Drets: Drets d’accés a les seves dades, així com també a la seva rectificació. També podrà demanar l’oposició, limitació del tractament, la portabilitat de les dades i la supressió. He llegit la informació bàsica sobre protecció de dades i autoritzo el seu tractament. |
+
+ç
+
+| PETICIÓ |
+
+| --- |
+
+| El/la sotasignat, en nom propi/ en la representació que manifesta actuar, demana li sigui atorgat l’ajut de l’Ajuntament de Guissona. |
+
+com a
+
+de l’entitat,
+
+signo aquesta sol·licitud a Guissona el dia de de 2024
+
+| DADES DEL SOL·LICITANT | |
+
+| --- | --- |
+
+| Nom i cognoms: | DNI: |
+
+| PREVISIÓ DE DESPESES | |
+
+| --- | --- |
+
+| CONCEPTE | IMPORT |
+
+| | € |
+
+| | € |
+
+| | € |
+
+| | € |
+
+| | € |
+
+| DESPESES TOTALS | € |
+
+SCIONS A LES ASSOCIACIONS I ENTITATS PER AL
