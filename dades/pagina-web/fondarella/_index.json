@@ -1,0 +1,1708 @@
+{
+ "municipi": {
+  "ine": "25093",
+  "nom": "Fondarella",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.fondarella.cat",
+  "slug_portal": "fondarella"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 47,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 47,
+  "documents_text": 47,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 55652,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 258
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2cde20",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "1. OF IBI",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-1.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-1.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2631,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f297dc30fcba8bee313aa4b0340f939726890f661d96d8a84bf81d341e82f4cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2cde20.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "1. OF IBI"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c026c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 2",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-2.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-2.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2069,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "e1f263203c1346ce67b77351c2b478d5bc9d3b05c55a8866c09d83dcad990926",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c026c.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "detall": "ordenança 2"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31886d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "3. OF ICIO",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-3.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-3.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 628,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "82c516c4d8b695849d3ce019740bce4329463574f4087cf97d80da4481ee75e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--31886d.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "detall": "3. OF ICIO"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a44dcd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 4",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-4.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-4.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2052,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a5b002ee6b1fbb87cdd2ee764e6b675d1668fe61ce08f4b9e58c7428511d8f82",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a44dcd.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "4"
+     ]
+    },
+    "detall": "ordenança 4"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fc74e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 6",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-6.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-6.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1364,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "09c044c8b1c5ee4b41c6bfbaef5caaa83bb5d80c9a271dd3dfa49848239d39ff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fc74e.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "ordenança 6"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efcb21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 7",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-7.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-7.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 778,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d378dbe77805a26e828c683c87c0138a0e77222f33d9c297fa52f544e977dfcd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efcb21.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
+    "detall": "ordenança 7"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17f6a4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "5.OF IIVTNU",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-5.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-5.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6282,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "367accbe1d864c0338cac3d9d376f2e07283e740af442fe0b9dadc26f38f3818",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17f6a4.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "detall": "5.OF IIVTNU"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b5ae6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 8",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-8.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-8.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 930,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9c7b83ed807159d7898edf0d77c64a739c5408dee38bec1b1d3c0be0a038cf17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b5ae6.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
+    "detall": "ordenança 8"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f3c659",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "10. TAXA PISCINES",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-10.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-10.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 582,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5fd587427346565a03a9a966cfafdf1c7cf30e2bd2addeefbb3f9f45f8ac525e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f3c659.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "10. TAXA PISCINES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fed63",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 9",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-9.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-9.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1306,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "7b9f13358ca5c021f5165f0e3f3273880565878c96ff68d6a1cc8c42886de932",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fed63.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "detall": "ordenança 9"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9127c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 12",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-12.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-12.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1034,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "55d5960525eb67868906e0951e3aaa22a534393dc8e342bb86837845887f8bc8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9127c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ]
+    },
+    "detall": "ordenança 12"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21bbf5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 13",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-13.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-13.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1055,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0ee592f3e5fa1364a473065f7d895d477b6b2decd7cc5d1d33223e48fca1a792",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21bbf5.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "13"
+     ]
+    },
+    "detall": "ordenança 13"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e802e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 11",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-11.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-11.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4602,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "4fa98448a2ce0ae2cee81c67d60ac8a3dd3a6f0b26a9bf89cc5078d2f63f2972",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3e802e.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "11"
+     ]
+    },
+    "detall": "ordenança 11"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25980a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "15. TAXA EXPEDICIO DE DOC ADMINISTRATIUS",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/15-taxa-expedicio-de-doc-administratius.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/15-taxa-expedicio-de-doc-administratius.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 920,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6f44f995ca4df1814b6fffed7d6672493794f8de43947c3c88c00e9265c1c46d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25980a.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "15"
+     ]
+    },
+    "detall": "15. TAXA EXPEDICIO DE DOC ADMINISTRATIUS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d0db4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "ordenança 14",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-14.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-14.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2138,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d55b40b1e98034dcf0be93c97bfc23ce6a38089d9270a13992083cab58f2be3e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d0db4.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "15"
+     ],
+     "TX-PARADES": [
+      "14"
+     ]
+    },
+    "detall": "ordenança 14"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--add328",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "17.ORDENANÇA TAULES I CADIRES",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/17-ordenanca-taules-i-cadires.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/17-ordenanca-taules-i-cadires.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1169,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0ea1a2ddc0be44eea5f51b741bd2a0af0f9dd4b071cc5c8999d8c5321c5552ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--add328.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "17"
+     ]
+    },
+    "detall": "17.ORDENANÇA TAULES I CADIRES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43590e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "18. ORDENANÇA CIVISME",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/18-ordenanca-civisme.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/18-ordenanca-civisme.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2739,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "792d891e0602c67cde1454b24f5a95dd33567083b0a6b04fb25f1266dea4204d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43590e.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "18. ORDENANÇA CIVISME"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b4912",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "16. ORDENANÇA GESTIO DE RESIDUS",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/16-ordenanca-gestio-de-residus.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/16-ordenanca-gestio-de-residus.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2204,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "aa49cb69a50b0afb157f69454e55d7cb6a02546a656c518c5c642053d7858eb0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b4912.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ]
+    },
+    "detall": "16. ORDENANÇA GESTIO DE RESIDUS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9c5aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "19. ORDENANÇA UTILITZACIO INSTALACIONS",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/19-ordenanca-utilitzacio-instalacions.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/19-ordenanca-utilitzacio-instalacions.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 561,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3dac66e7116d40a720db2b774da18b0f8deed412ad0ad5a746bb4fc1eb0f030e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9c5aa.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "19"
+     ]
+    },
+    "detall": "19. ORDENANÇA UTILITZACIO INSTALACIONS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1d208",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "20. ORDENANÇA TAXA LLICENCIA AUTO-TAXI",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/20-ordenanca-taxa-llicencia-auto-taxi.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/20-ordenanca-taxa-llicencia-auto-taxi.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 616,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1fa50bbec2cd72fa54a41d82fbbdb361af71ba9e032d8ce9f097aa0877147189",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1d208.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "20"
+     ]
+    },
+    "detall": "20. ORDENANÇA TAXA LLICENCIA AUTO-TAXI"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--147732",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "22. TAXA OBERTURA ESTABLIMENTS",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/22-taxa-obertura-establiments.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/22-taxa-obertura-establiments.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1247,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "42029cb4f8b50f62e94f7d04513c4f59221aa63145572c0318b7b9016cee042d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--147732.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "22"
+     ]
+    },
+    "detall": "22. TAXA OBERTURA ESTABLIMENTS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--509155",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "21. ORDENANÇA MANTENIMENT PATIS",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/21-ordenanca-manteniment-patis.pdf/@@download/file",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/21-ordenanca-manteniment-patis.pdf/@@download/file",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1611,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "da0695b76c18a843a8ad5ed595755e6f93ccd1ccb6176569657680c60df4cb10",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--509155.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "21. ORDENANÇA MANTENIMENT PATIS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c3e034",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "1. Impost sobre béns immobles",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-1.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-1.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 711,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5d81b4583e7260c8fa16041987ba149817e160efd43a07435256dbc8fe2b327a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c3e034.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1",
+      "3"
+     ]
+    },
+    "detall": "1. Impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2636d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "2. Impost sobre vehicles de tracció mecànica",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-2.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-2.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 710,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "8468971ba5809734b3dbec38fd0251f29f4248c4f70bb9c83bd196d2f9d28d33",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2636d6.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2",
+      "3"
+     ]
+    },
+    "detall": "2. Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39e945",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "3. Impost sobre construccions, instal·lacions i obres",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-3.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-3.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 710,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "e700730c438a356f999ea6e943bdf34d337f5e6509f917e34178d80202a75474",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39e945.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "detall": "3. Impost sobre construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c17b6f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "4. Impost sobre activitats econòmiques",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-4.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-4.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 706,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "2705b9c540f0b595f1c28f1ab3a74a7eb616a791c42f6497575a9926f6113611",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c17b6f.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3",
+      "4"
+     ]
+    },
+    "detall": "4. Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--574c50",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "5. Impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-5.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-5.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 718,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "2887daec1c5d3d25e473593476b0c9eb26e6747816accb0cd9baa0bfd9de2787",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--574c50.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "3",
+      "5"
+     ]
+    },
+    "detall": "5. Impost sobre l'increment del valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66b1a3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "6. TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL ...",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-6.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-6.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 714,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "4ab6929557819be5cd0b956bf880e0d8753f59531b4daba17260dc2e9268d3a1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66b1a3.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "6. TAXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL ..."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ddc7cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "7. Taxa de cementiri",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-7.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-7.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 710,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "2d7bba84643a6df7d03140408233a0047cce7a38c347ce585ec90a15ddcb491c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ddc7cb.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "3",
+      "7"
+     ]
+    },
+    "detall": "7. Taxa de cementiri"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8db5c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "8. Taxa de clavegueram",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-8.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-8.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 710,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "3c6d1d00698b92e61b54ef817ff96b26199a30e1c83e2043e9ce8142ef2cc69e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8db5c8.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "3",
+      "8"
+     ]
+    },
+    "detall": "8. Taxa de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--331bac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "9. TAXA DE RECOLLIDA D'ESCOMBRARIES",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-9.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-9.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 708,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bc8b3c37377a60f13fbe7d1bbb38487ffb6af1582638d124b008f1443eca0fb7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--331bac.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3",
+      "9"
+     ]
+    },
+    "detall": "9. TAXA DE RECOLLIDA D'ESCOMBRARIES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66af0c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "10. TAXA PER LA PRESTACIÓ DE SERVEIS DE PISCINA",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-10.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-10.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 712,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a36b77dca1ab3f0022dcc48530faab31121f4392b86828ca507bab8ad51d3cd7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66af0c.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ESPORTS",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "3",
+      "10"
+     ]
+    },
+    "detall": "10. TAXA PER LA PRESTACIÓ DE SERVEIS DE PISCINA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf3f8e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "11. ORDENANÇA REGULADORA DE LA TINENÇA D’ANIMALS",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-11.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-11.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 712,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "520a1e28040d947cbdb719de86a04620dd1ca01ab64cdb04da9babb62020760e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf3f8e.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "3",
+      "11"
+     ]
+    },
+    "detall": "11. ORDENANÇA REGULADORA DE LA TINENÇA D’ANIMALS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57f9cc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "12. TAXA PER LA PRESTACIÓ DE SERVEIS DE LLAR D’INFANTS MUNICIPAL",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-12.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-12.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 720,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "27015657b2952fe2184affb588c9218c70034a6e2d37fe7fb4fb26d5e6e4635d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--57f9cc.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "3",
+      "12"
+     ]
+    },
+    "detall": "12. TAXA PER LA PRESTACIÓ DE SERVEIS DE LLAR D’INFANTS MUNICIPAL"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e4bf1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "13. TAXA PEL SUBMINISTRAMENT D'AIGUA",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-13.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-13.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 708,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f5176e092422208a50d335869c0aca35f96bc4c150d71e9923eb64416f645943",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1e4bf1.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-AIGUA",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "3",
+      "13"
+     ]
+    },
+    "detall": "13. TAXA PEL SUBMINISTRAMENT D'AIGUA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21d3e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "14. TAXA PER INSTAL•LACIÓ DE PARADES, BARRAQUES, ...",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-14.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/ordenanca-14.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 714,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "eba0111a22859a53c6bde27073192d39e092d10c30f80bd42a810f8e231068bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21d3e9.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-PARADES",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "3",
+      "14"
+     ]
+    },
+    "detall": "14. TAXA PER INSTAL•LACIÓ DE PARADES, BARRAQUES, ..."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5868ee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "15. TAXA EXPEDICIO DE DOC ADMINISTRATIUS",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/15-taxa-expedicio-de-doc-administratius.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/15-taxa-expedicio-de-doc-administratius.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 711,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "fee963a6df43dce8749b348b4312dd815be29e33dcfde2ef71b60534a2597992",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5868ee.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "15. TAXA EXPEDICIO DE DOC ADMINISTRATIUS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fd1d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "16. Gestió de residus procedents de la construcció i la demolició.",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/16-ordenanca-gestio-de-residus.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/16-ordenanca-gestio-de-residus.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 756,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "df573597a479c12a12b472cfe4149b4ae7b200e8568b8167fa3e5a38c32aeedb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fd1d0.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3"
+     ]
+    },
+    "detall": "16. Gestió de residus procedents de la construcció i la demolició."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a7822",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "17. OCUPACIÓ DE TERRENYS D’US PÚBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/17-ordenanca-taules-i-cadires.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/17-ordenanca-taules-i-cadires.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 752,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "288c9e423be3c4b606430f457c97b6194d6db8d6e68f607a12c7bbe35708edc9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a7822.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "17. OCUPACIÓ DE TERRENYS D’US PÚBLIC AMB TAULES I CADIRES AMB FINALITAT LUCRATIVA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e9971",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "18. Civisme i convivència ciutadana",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/18-ordenanca-civisme.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/18-ordenanca-civisme.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 772,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e1e776825a9290dc944e05a96d64175fd3a85074d6ba2a165efcce79aa06a819",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e9971.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "18. Civisme i convivència ciutadana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c21173",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "19. Ordenança fiscal de la taxa per a la utilització d’instal·lacions i equipaments municipals",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/19-ordenanca-utilitzacio-instalacions.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/19-ordenanca-utilitzacio-instalacions.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 731,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "edd2541ed3911ed8995aa2082f38205fe099da80b5fb6c1998f7bbdb01d15163",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c21173.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "3",
+      "19"
+     ]
+    },
+    "detall": "19. Ordenança fiscal de la taxa per a la utilització d’instal·lacions i equipaments municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faa8b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "20. Ordenança fiscal de la taxa d’autotaxi i altres vehicles de lloguer",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/20-ordenanca-taxa-llicencia-auto-taxi.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/20-ordenanca-taxa-llicencia-auto-taxi.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 723,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "9a05e77a6182ed3a5bc0d6f9e0110944d20564f987c54e84120d349abfe8cd94",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--faa8b2.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "3",
+      "20"
+     ]
+    },
+    "detall": "20. Ordenança fiscal de la taxa d’autotaxi i altres vehicles de lloguer"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d67fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "21. ORDENANÇA MUNICIPAL REGULADORA DE LA CONSERVACIÓ, NETEJA I TANCAMENT DE SOLARS I TERRENYS, I PAVIMENTACIO DE VORERES AL TERME MUNICIPAL DE FONDARELLA",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/21-ordenanca-manteniment-patis.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/21-ordenanca-manteniment-patis.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 750,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "38cb407de3253ab9d6bdd86f120971b4edb9f0b3c913ee09306b3d6778f669ad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d67fb.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "21. ORDENANÇA MUNICIPAL REGULADORA DE LA CONSERVACIÓ, NETEJA I TANCAMENT DE SOLARS I TERRENYS, I PAVIMENTACIO DE VORERES AL TERME MUNICIPAL DE FONDARELLA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--646351",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "22. Taxa obertura d'establiments",
+   "url": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/22-taxa-obertura-establiments.pdf/view",
+   "data": null,
+   "pdf": "https://www.fondarella.cat/ajuntament/ordenances-fiscals/22-taxa-obertura-establiments.pdf/view",
+   "dins_de": "https://www.fondarella.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 705,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d71a03c9173d01377c5dac5ce2baaf077829571ea8ee5b7502c3809e61165e95",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--646351.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "3"
+     ]
+    },
+    "detall": "22. Taxa obertura d'establiments"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b3729",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "View",
+   "url": "https://www.fondarella.cat/tramits/abonament-piscines-estiu-2021/normativa-piscines-estiu-2021.pdf/view",
+   "data": "2023-06-10",
+   "pdf": "https://www.fondarella.cat/tramits/abonament-piscines-estiu-2021/normativa-piscines-estiu-2021.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 422,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "328ccbb885f0255002d095711a9af004ff7be6f9b6427c6d3406018e2f13e8fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b3729.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12dc5c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "View",
+   "url": "https://www.fondarella.cat/tramits/abonament-piscines-estiu-2021/com-obtenir-abonament-online-2021.pdf/view",
+   "data": "2023-06-10",
+   "pdf": "https://www.fondarella.cat/tramits/abonament-piscines-estiu-2021/com-obtenir-abonament-online-2021.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 424,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8260929d5231006efc3f546ab0c43bdfe5f24badfda46e6ba41ac9df88d473c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12dc5c.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "View"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--245e23",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25093",
+   "titol": "View",
+   "url": "https://www.fondarella.cat/tramits/abonament-piscines-estiu-2021/sol-licitud-abonament-online-2021.pdf/view",
+   "data": "2023-06-10",
+   "pdf": "https://www.fondarella.cat/tramits/abonament-piscines-estiu-2021/sol-licitud-abonament-online-2021.pdf/view",
+   "dins_de": "sitemap",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 425,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "ce8678b0eb5fb7c2364d4fbd20c62b8c6c9e44032719262adcb55d44995171d3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--245e23.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "View"
+   }
+  }
+ ],
+ "pendents": 0
+}
