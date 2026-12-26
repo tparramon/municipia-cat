@@ -21,7 +21,7 @@ Funcions: El Delegat de Protecció de Dades exerceix les funcions establertes pe
 
 Dades de contacte:
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#83e7f3e7ade2e9eeecedf7f0e6edfac3e7eae1e2ade0e2f7)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#315541551f505b5c5e5f4542545f4871555853501f525045)
 
 - Telèfon: 934 726 500
 

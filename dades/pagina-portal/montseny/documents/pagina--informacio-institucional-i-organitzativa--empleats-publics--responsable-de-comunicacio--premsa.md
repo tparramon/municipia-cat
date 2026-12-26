@@ -19,4 +19,4 @@ Núria Masnou Pujol
 
 Alcaldessa de l'Ajuntament de Montseny
 
-Correu electrònic de contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#81ece0f2efeef4f1efc1eceeeff5f2e4eff8afe2e0f5)
+Correu electrònic de contacte: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#365b57455859434658765b5958424553584f18555742)

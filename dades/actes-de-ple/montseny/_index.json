@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/montseny/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 215,
   "amb_text": 213,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 2008,
-  "ocr": 3
+  "ocr": 3,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-95209b",
@@ -312,25 +314,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2025-f86074",
-   "titol": "Acta del Ple extraordinària del 26 de setembre de 2025",
-   "data": "2025-09-26",
-   "url": "https://media.seu-e.cat/acteca/813790004/2025/61b72f93-1763-46d0-a647-7d53a23dfbd3/Ple%20Extraordinari%20ESA%20Montseny%2026092025.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/813790004/2025/61b72f93-1763-46d0-a647-7d53a23dfbd3/Ple%20Extraordinari%20ESA%20Montseny%2026092025.pdf",
-   "fitxer": "documents/AP-2025-f86074.md",
-   "pagines": 5,
-   "paraules": 1559,
-   "sha256": "d0fe5d514e034a4a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 5,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2025-d4e635",
    "titol": "Acta del Ple extraordinària del 26 de setembre de 2025",
    "data": "2025-09-26",
@@ -346,6 +329,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 33,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-f86074",
+   "titol": "Acta del Ple extraordinària del 26 de setembre de 2025",
+   "data": "2025-09-26",
+   "url": "https://media.seu-e.cat/acteca/813790004/2025/61b72f93-1763-46d0-a647-7d53a23dfbd3/Ple%20Extraordinari%20ESA%20Montseny%2026092025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/813790004/2025/61b72f93-1763-46d0-a647-7d53a23dfbd3/Ple%20Extraordinari%20ESA%20Montseny%2026092025.pdf",
+   "fitxer": "documents/AP-2025-f86074.md",
+   "pagines": 5,
+   "paraules": 1559,
+   "sha256": "d0fe5d514e034a4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   },
@@ -654,25 +656,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2024-911d8f",
-   "titol": "Acta del Ple ordinària del 22 de abril de 2024",
-   "data": "2024-04-22",
-   "url": "https://media.seu-e.cat/acteca/813790004/2024/c56ea59a-35f0-460d-a809-b361bc32220d/Acta%20Ple%20Ordinari%2022042024.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/813790004/2024/c56ea59a-35f0-460d-a809-b361bc32220d/Acta%20Ple%20Ordinari%2022042024.pdf (https://media.seu-e.cat/acteca/813790004/2024/c56ea59a-35f0-460d-a809-b361bc32220d/Acta%20Ple%20Ordinari%2022042024.pdf: HTTP Error 404: Not Found)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2024-5230cc",
    "titol": "Acta del Ple ordinària del 22 de abril de 2024",
    "data": "2024-04-22",
@@ -688,6 +671,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2024-911d8f",
+   "titol": "Acta del Ple ordinària del 22 de abril de 2024",
+   "data": "2024-04-22",
+   "url": "https://media.seu-e.cat/acteca/813790004/2024/c56ea59a-35f0-460d-a809-b361bc32220d/Acta%20Ple%20Ordinari%2022042024.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/813790004/2024/c56ea59a-35f0-460d-a809-b361bc32220d/Acta%20Ple%20Ordinari%2022042024.pdf (https://media.seu-e.cat/acteca/813790004/2024/c56ea59a-35f0-460d-a809-b361bc32220d/Acta%20Ple%20Ordinari%2022042024.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
    "fitxa": null
   },
@@ -1927,25 +1929,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2018-3a9d99",
-   "titol": "Acta del Ple extraordinària del 14 de juny de 2018",
-   "data": "2018-06-14",
-   "url": "https://media.seu-e.cat/acteca/813790004/2018/c30d67f0-2cb1-4ade-8cd3-94802a2125fb/Acta%20Serveis%20Municipals%20de%20Montseny%2014-06-2018.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/813790004/2018/c30d67f0-2cb1-4ade-8cd3-94802a2125fb/Acta%20Serveis%20Municipals%20de%20Montseny%2014-06-2018.pdf",
-   "fitxer": "documents/AP-2018-3a9d99.md",
-   "pagines": 4,
-   "paraules": 1022,
-   "sha256": "6c1c3a9a4fead1f7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 4,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2018-6cb6aa",
    "titol": "Acta del Ple extraordinària del 14 de juny de 2018",
    "data": "2018-06-14",
@@ -1961,6 +1944,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2018-3a9d99",
+   "titol": "Acta del Ple extraordinària del 14 de juny de 2018",
+   "data": "2018-06-14",
+   "url": "https://media.seu-e.cat/acteca/813790004/2018/c30d67f0-2cb1-4ade-8cd3-94802a2125fb/Acta%20Serveis%20Municipals%20de%20Montseny%2014-06-2018.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/813790004/2018/c30d67f0-2cb1-4ade-8cd3-94802a2125fb/Acta%20Serveis%20Municipals%20de%20Montseny%2014-06-2018.pdf",
+   "fitxer": "documents/AP-2018-3a9d99.md",
+   "pagines": 4,
+   "paraules": 1022,
+   "sha256": "6c1c3a9a4fead1f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   },
