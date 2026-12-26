@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 20,
-  "amb_text": 15,
+  "total": 21,
+  "amb_text": 16,
   "sense_document": 4,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 104,
+  "pagines": 109,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-d6c34d",
@@ -405,6 +405,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13418686"
+  },
+  {
+   "id": "RP-2022-9f9019",
+   "titol": "1 plaça d'Arquitecte — Oferta pública (BOPB 0)",
+   "data": "2022-05-23",
+   "url": "http://bop.diba.cat/anunci/3241598",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3241598",
+   "fitxer": "documents/RP-2022-9f9019.md",
+   "pagines": 5,
+   "paraules": 1141,
+   "sha256": "1e2d814cf76d0324",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13418686"
   }
