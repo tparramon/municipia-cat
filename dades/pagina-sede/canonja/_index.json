@@ -484,21 +484,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 501,
+  "total": 502,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 501,
-  "documents_text": 476,
+  "documents": 502,
+  "documents_text": 477,
   "sense_text": 1,
   "errors": 0,
-  "paraules": 4128412,
+  "paraules": 4152086,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 10985
+  "pagines_pdf": 11099
  },
  "documents": [
   {
@@ -10930,9 +10930,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--49f1e9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ed39a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43907",
+   "titol": "MP POUM -10-MEMORIA",
+   "url": "https://lacanonja.eadministracio.cat/preview-document/418fb970-5548-4cd7-9760-bbd6f0e671a7",
+   "data": null,
+   "dins_de": "https://lacanonja.eadministracio.cat/transparency/8d46b315-59a5-492a-a821-de665f3b7232/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 23674,
+   "pagines": 114,
+   "extraccio": "mixt",
+   "sha256": "ffa37f62e01930920034ff02916fa33d2e1ce9c12692f994e7df95b0da400e84",
+   "format": "pdf",
+   "avisos": "28 de 114 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ed39a2.md"
   }
  ],
- "pendents": 34,
+ "pendents": 33,
  "avisos": [
   "canonja: 3 dels 63 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
