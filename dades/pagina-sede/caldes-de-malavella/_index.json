@@ -636,21 +636,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 174,
+  "total": 194,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 174,
-  "documents_text": 169,
+  "documents": 194,
+  "documents_text": 188,
   "sense_text": 0,
   "errors": 3,
-  "paraules": 634173,
+  "paraules": 891749,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1989
+  "pagines_pdf": 2627
  },
  "documents": [
   {
@@ -2825,7 +2825,6 @@
    "titol": "Anunci al Portal de Transparència",
    "url": "https://caldesdemalavella.eadministracio.cat/preview-document/4f14bd93-d460-4518-bf1d-d491533e4333",
    "data": null,
-   "pdf": null,
    "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/32e4d24f-06ab-4394-8493-83e1f6ff5ae8/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -2841,7 +2840,6 @@
    "titol": "ANUNCI Pròrroga III Pla de Polítiques de Gènere",
    "url": "https://caldesdemalavella.eadministracio.cat/preview-document/061b4d7b-1b67-4742-8283-45775288991b",
    "data": null,
-   "pdf": null,
    "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/32e4d24f-06ab-4394-8493-83e1f6ff5ae8/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -2857,7 +2855,6 @@
    "titol": "INSTRUCCIÓ per a la implantació d´un sistema d´informació intern ha estat aprovada per resolució de l´alcaldia del dia 30/11/2023",
    "url": "https://caldesdemalavella.eadministracio.cat/preview-document/5eeff66f-b891-4520-83f3-112a816727d8",
    "data": null,
-   "pdf": null,
    "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/65ec0afb-a1b4-4432-afa4-e3a9f40bdf84/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -3969,10 +3966,555 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--50eda9.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dd089a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Anunci nomenament funcionari de carrera_TAG",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/137b2495-00bf-4b3f-8749-594ff3cffcf9",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 132,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3491028a6f18f1d4fc74033ff44e976b54924d0bf3e1919ef412bd83a1250cec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dd089a.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--8622f4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Anunci nomenament funcionari de carrera_Arq. Obres i Manteniment",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/db3d6a21-693a-4ce3-a806-dcc01208c47f",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 133,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6c2e6135a3137d1aff89cc49d9a1f6019f0f78289b6912a8fdae9413b90d6c3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--8622f4.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5a2ed1",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Anunci nomenament funcionari de carrera_Arquitecte",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/66044716-a8f4-49c8-99c3-154deb688120",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 129,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "52085f287ba57ac88c44c143b88c6db18de559569f6eeff0d4303e5c3d9005c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5a2ed1.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--7b8ec4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Anunci de contractació de personal laboral fixe_Tècnic Esports",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/4bdedda0-bf9f-40d8-aff3-125222f2ba95",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 118,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c22bbf89a712e3a7482c683655033d93a4c868eeb57b8ef8b575da90417e4090",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--7b8ec4.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--494d51",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Edicte de contractació de personal i nomenaments de funcionaris",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/3bb45417-5a43-4448-b6e5-26e12b888226",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 643,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f81d12d911673efcb21911ce4bb984710fb7025b7c8ee1775a665fa281d32280",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--494d51.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--02d56b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Edicte de contractació de personal i nomenaments de funcionaris",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/45e55b8a-14dd-449c-a147-39ab9ac641a2",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 694,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2ccc5021aec31d45eae1a5e6fd0cbbd4b46affca8d66512f545353a510801df8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--02d56b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--c68e21",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Anunci de contractació de personal laboral fixe",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/82d03ab9-a4e4-45d5-bbe4-84445b74df9e",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 119,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "db9c7e5067fce502dcda0ae49103414a4fbd3fbf06510b8b9540f670522102a9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--c68e21.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6a858c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Anunci de contractació de personal laboral fixe",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/559547e2-f614-461f-953a-fd3e8154fa04",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 281,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2f92e8716180a030cf9a26a20a5023d16594186aac4b1780547add63af6e43df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6a858c.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--74b46f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17033",
+   "titol": "Edicte de contractació de personal i nomenaments de funcionaris_BOP",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/0033bc68-81b7-4627-b21a-794b2a21f87d",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/11bfe457-d0cf-4af6-aca4-944768c45758/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 512,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a1d9efd37ac4af41ea4be505375c4d870f57c4bc4a747d5423d28cdfab30ba11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--74b46f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7e0376",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17033",
+   "titol": "EDICTE increment retribucions del personal",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/89251e14-d1d2-4c82-86e1-2a8765788911",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/aafa328b-0553-4dbe-9046-b976032864f0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 128,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8e308173b7dc999f3b40f7efe7d0bb7b4b5d16b940951277cd2f8ad889747036",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7e0376.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d1e6a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17033",
+   "titol": "EDICTE increment retribucions del personal",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/71c99f10-fed8-4b78-937a-3c8f63ea7c07",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/aafa328b-0553-4dbe-9046-b976032864f0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 145,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c3ef109ab9d8d2a376c8888cc110faa40be1a15fe009e473d9657cca62f5d8df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d1e6a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a9e9d2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17033",
+   "titol": "EDICTE increment retribucions del personal",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/d6c6927f-d869-40ff-b38d-fb77319e0f1c",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/aafa328b-0553-4dbe-9046-b976032864f0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 145,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9c33687c494af8bfce716a94d47ec72cf47da0f82c6026ccc1a8da041a4a594e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a9e9d2.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--58d715",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17033",
+   "titol": "Registre d&#039;Activitats de Tractament",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/c8e9fc36-e99c-42e0-b0c2-44503a83c6f3",
+   "data": null,
+   "dins_de": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--8652bb",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7749,
+   "pagines": 31,
+   "extraccio": "text-natiu",
+   "sha256": "66738554ce38ffbd54a3b79d16768fe275021ce5797334c059d7d6ea5e40c0cc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--8652bb)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--14d892",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17033",
+   "titol": "CERTIFICAT Acord Ple_26052026",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/0a4aec51-faac-4099-bd53-4bbe7f61e35f",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/69643f35-2ab7-43f5-81d7-4d2133529b1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1304,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "b2d47cddd39c7e7f9310de95c5df304984f770d8a690d6f50b831800f216ec30",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--14d892.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ee5277",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17033",
+   "titol": "PUBLICACIÓ DOGC_Aprovació inicial de l&#039;admissió de nous membres i de la modificació dels Estatuts del Consorci de les Gavarres",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/2221d32a-a3aa-4684-9f38-6b1aa3befb6b",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/69643f35-2ab7-43f5-81d7-4d2133529b1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 10907,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "cbb5783c5c41729cf856d3e613c0023d8ceb9a84ea284faa2ab25c5632e62bea",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ee5277.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--75d50f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17033",
+   "titol": "ANUNCI aprovació inicial dels estatuts del Consorci de les Gavarres i de l&#039;Ardenya - Cadiretes i de l&#039;adhesió de l&#039;Ajuntament al Consorci",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/ff7dcbf4-40ce-4aa1-a8f8-3291805a74ff",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/69643f35-2ab7-43f5-81d7-4d2133529b1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 248,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0971cf762dd048f3c145c635d2888e1abf003ab4062c0ecf4bb9b06176cb4515",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--75d50f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f245f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17033",
+   "titol": "CERTIFICAT ACORD JGL_20220914",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/1536a5f2-e39a-49ca-b3d7-a62e6303ab39",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/182337ee-a080-417b-9c70-6c0e17525836/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9931,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "82cffad5b0b679012e9dc54e36e9a7afd2aed893e5b24912ce3d242cf2aca2ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f245f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b47fba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2027",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/f8712e3b-12e2-417c-8da5-174fea7a741c",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 77071,
+   "pagines": 193,
+   "extraccio": "text-natiu",
+   "sha256": "712286cd377fcf7d43faa5888d9d3f02e10d45a88fa7174db69d7404f354b45d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b47fba.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a34484",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2026",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/92da97f3-c49c-419b-8971-1e5d64691036",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 76947,
+   "pagines": 193,
+   "extraccio": "text-natiu",
+   "sha256": "e017b99edd48b3eb9329aaa3107c39a8a2cab30806198b803feab4b493677143",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a34484.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5411d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17033",
+   "titol": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2025",
+   "url": "https://caldesdemalavella.eadministracio.cat/preview-document/5ac25ded-14fb-4d82-9b63-6d1f57ac5955",
+   "data": null,
+   "dins_de": "https://caldesdemalavella.eadministracio.cat/transparency/9a08e15b-11bf-4bbb-838a-1641f86e3cdc/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 70240,
+   "pagines": 179,
+   "extraccio": "text-natiu",
+   "sha256": "1f8d651f0131275060b50f05a568d843efe55f186beb694b2b64cd704a39d5c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5411d.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "3"
+     ],
+     "TX-ESPORTS": [
+      "5"
+     ],
+     "TX-ENSENYAMENT": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "TEXT REFÓS MODIFICACIÓ ORDENANCES FISCALS 2025"
+   }
   }
  ],
- "pendents": 626,
+ "pendents": 603,
  "avisos": [
-  "caldes-de-malavella: 623 dels 683 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "caldes-de-malavella: 566 dels 626 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

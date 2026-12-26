@@ -14,21 +14,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 237,
+  "total": 238,
   "pagines": 135,
   "pagines_text": 40,
-  "documents": 102,
-  "documents_text": 100,
+  "documents": 103,
+  "documents_text": 101,
   "sense_text": 95,
   "errors": 0,
-  "paraules": 1935949,
+  "paraules": 1942997,
   "actualitzat": "2026-12-26",
   "seccions_amb_data": 35,
   "seccions_antigues": 8,
   "actualitzat_propi": "2019-10-29",
   "seccions_propies_amb_data": 10,
   "actualitzat_extern": "2026-12-26",
-  "pagines_pdf": 4673
+  "pagines_pdf": 4695
  },
  "documents": [
   {
@@ -4045,8 +4045,26 @@
    "avisos": "11 de 81 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--44cb85.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5d13ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08213",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/821350006/2013/03918ffc-fd13-4b9a-be98-31a89623880a/1213.03.012%20Ple%20ordinari%209-10-13%20X%20ADM.pdf",
+   "data": "2013",
+   "pdf": "https://media.seu-e.cat/acteca/821350006/2013/03918ffc-fd13-4b9a-be98-31a89623880a/1213.03.012%20Ple%20ordinari%209-10-13%20X%20ADM.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 7048,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "ef6b410f502bc8676b71497fb44752439e352bd34e5f466f03d0819fbe2d9f9a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5d13ff.md"
   }
  ],
- "pendents": 2157,
+ "pendents": 2156,
  "en_curs": true
 }
