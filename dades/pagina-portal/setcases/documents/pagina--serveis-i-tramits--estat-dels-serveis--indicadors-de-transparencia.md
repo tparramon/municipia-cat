@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-t
 data: "2024-11-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 32
+paraules: 31
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Dades d'emplenament ](https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia)
 
@@ -19,8 +19,8 @@ motor: "3"
 
 - [Informe anual del Síndic de Greuges.](https://www.sindic.cat/ca/page.asp?id=356)
 
+-
+
 Avaluació del compliment normatiu en matèria de transparència 2024: EXCEL.
 
 - [Descarrega Excel transparencia 2024](https://seu-e.cat/documents/3283976/18224586/Excel+transparencia+2024/7e32410b-2e9f-4d7e-ab9c-cedc8cecf956)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

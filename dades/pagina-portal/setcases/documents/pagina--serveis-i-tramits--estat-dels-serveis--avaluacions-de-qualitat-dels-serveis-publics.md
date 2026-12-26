@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-t
 data: "2024-11-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 87
+paraules: 85
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 #### Avaluacions de la qualitat dels serveis públics
 
@@ -32,5 +32,3 @@ Si que tenim informes dels:
 - Serveis de turisme: Xarxa de senders Itinerània, centre de BTT del Ripollès, etc.
 
 - Serveis i consultes de l'APP Natura Local per les rutes de Setcases.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

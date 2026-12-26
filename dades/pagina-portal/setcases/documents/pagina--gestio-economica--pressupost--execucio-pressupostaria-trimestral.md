@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/gestio-econ
 data: "2024-11-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 35
+paraules: 33
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En l'enllaç adjunt, trobareu les dades de l’execució del pressupost de l’Ajuntament de Setcases, tant pel que fa a les despeses com els ingressos.
 
 - [Descarrega 2024_PRIMER SEMESTRE INFORMACIÓ EXECUCIÓ PRESSUPOSTÀRIA ART. 207](https://seu-e.cat/documents/3283976/18224586/2024_PRIMER+SEMESTRE+INFORMACI%C3%93+EXECUCI%C3%93+PRESSUPOST%C3%80RIA+ART.+207/c63b89f7-4c84-4c18-bfcf-f9e345efb7f2)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

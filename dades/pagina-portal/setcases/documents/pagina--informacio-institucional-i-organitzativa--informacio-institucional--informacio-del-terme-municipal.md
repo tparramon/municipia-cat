@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "17192"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-13"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 534
+paraules: 792
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Font: XIFRA informació estadística local de Setcases - Diputació de Girona](https://www.ddgi.cat/xifra/menu_mun.asp)
 
@@ -129,4 +129,6 @@ A l'enllaç trobaràs informació de diferents dades disponibles per Setcases, a
 
 - Mobilitat espacial de la població: Moviment de treballadors fora del municipi per fe
 
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Carrer del Rec, 5 | Setcases | 972-136089 | 972-136089 | P1720400I | Ripollès | 8103110007 | Girona | 8001760009 | N | 2025 | 195 | 2 | 4.882 |  | Municipis | 17869 | dilluns a divendrs de 9h-13h | N | RI | 1.265 | H | Setcases | info@setcases.cat | info@setcases.cat | [enllaç](http://www.setcases.cat) | Ripoll | Puigcerdà | setcasencs | Setcases | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1719250006) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=442481.7366&lat=4691645.7309) | [enllaç](https://goo.gl/maps/VH913f9GhYfnSUWj6) |  | Benvolgut Alcalde President | 2018-01-24 | Ajuntament de Setcases | Ajuntament de Setcases | L01171925 |

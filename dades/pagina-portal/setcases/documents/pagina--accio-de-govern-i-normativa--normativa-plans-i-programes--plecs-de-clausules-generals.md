@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2026-12-01"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 45
+paraules: 43
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Plecs de clàusules generals de l'Ajuntament de Setcases
 
 En aquests moments les clàusules que s'apliquen als contractes de serveis, de subministraments, d'obres, instal·lacions entre d'altres, són específics per a cada contracte, i per tant no hi ha un plec de clàusules generals aprovat.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

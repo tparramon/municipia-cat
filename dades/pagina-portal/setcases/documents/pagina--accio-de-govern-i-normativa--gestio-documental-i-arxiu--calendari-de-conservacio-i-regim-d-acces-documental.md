@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 472
+paraules: 470
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 #### Què és el calendari de conservació i règim d’accés documental?
 
@@ -42,5 +42,3 @@ Pel que fa a l’accés la LTAIPBG va introduir canvis en la Llei d’arxius i g
 Actualment: gestor d'expedients informàtic.
 
 Anteriorment: Arxiu documental. Es disposa d'un fons documental classificat.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

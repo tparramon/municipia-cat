@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-t
 data: "2024-11-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 63
+paraules: 61
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 #### Incidències dels serveis
 
@@ -20,5 +20,3 @@ Els canals per on l'Ajuntament de Setcases comunicarà les incidències dels ser
 La pàgina web oficial de l'Ajuntament, les xarxes socials com Facebook, Instagram i Twitter, i el canal de WhatsApp de l'Ajuntament.
 
 A través d'aquests mitjans, els ciutadans poden informar-se sobre l'estat dels serveis, les novetats, i el restabliment del seu servei.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

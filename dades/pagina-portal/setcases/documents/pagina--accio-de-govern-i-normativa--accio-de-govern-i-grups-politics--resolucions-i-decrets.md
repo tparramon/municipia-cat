@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 77
+paraules: 75
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consulta dels Decrets d'Alcaldia a les Actes dels Plens Municipals
 
@@ -24,5 +24,3 @@ ANY 2024
 Ple de data 12/03/2024: Es dona compte dels decret des del desembre del 2023 al febrer 2024
 
 - [Descarrega Decrets del 18 de noivembre 2023 A L'1 de març de 2024](https://seu-e.cat/documents/3283976/18224586/Decrets+del+18+de+noivembre+2023+A+L%271+de+mar%C3%A7+de+2024/58e88102-5503-426b-83a7-73b2f27b2a88)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

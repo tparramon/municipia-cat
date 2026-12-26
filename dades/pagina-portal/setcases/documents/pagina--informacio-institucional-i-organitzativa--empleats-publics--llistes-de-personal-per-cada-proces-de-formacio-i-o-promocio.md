@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 95
+paraules: 93
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Aquest any, l'Ajuntament de Setcases no ha sufragat formacions per als treballadors municipals, amb cost de formació.
 
@@ -32,5 +32,3 @@ Sí que el seu personal s'ha format en diferents matèries.
 - Protecció de Dades - Augusta Abogados
 
 - Actualització del gestor d'expedients - Diputació de Girona
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

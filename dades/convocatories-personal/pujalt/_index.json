@@ -14,36 +14,38 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/pujalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 5,
-  "amb_text": 4,
-  "sense_document": 1,
+  "amb_text": 5,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 13,
-  "ocr": 0
+  "pagines": 14,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-8dfb66",
    "titol": "1 plaça de Peó de la brigada municipal. Pla Local d'Ocupació — Bases específiques. Convocatòria (TA 0)",
    "data": "2026-05-21",
    "url": "https://tauler.seu-e.cat/detall?idEns=817640003&idEdicte=628803",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/140ce432-b08a-46c6-ad6d-e13b5c106d73/info?ens=817640003",
+   "fitxer": "documents/CP-2026-8dfb66.md",
+   "pagines": 1,
+   "paraules": 231,
+   "sha256": "62fcd443d9b02e81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21623897"
   },
   {
    "id": "CP-2026-b39b59",

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 46
+paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu demanar més informació a:
 
@@ -22,5 +22,3 @@ Podeu demanar més informació a:
 - Mitjançant la seu electrònica: accediu a la nostra plataforma en línia per gestionar la vostra cita.
 
 Estarem encantats d'atendre-us!
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

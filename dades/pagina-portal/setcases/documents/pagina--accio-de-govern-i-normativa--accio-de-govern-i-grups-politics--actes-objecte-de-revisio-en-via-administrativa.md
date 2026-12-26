@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 44
+paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest apartat l'Ajuntament de Setcases, donat el cas, informarà sobre: Els actes administratius que hagin estat revisats mitjançant procediments administratius de revisió d’ofici d’actes nuls, de declaració de lesivitat o de revocació, o mitjançant l’estimació total o parcial d’un recurs administratiu.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

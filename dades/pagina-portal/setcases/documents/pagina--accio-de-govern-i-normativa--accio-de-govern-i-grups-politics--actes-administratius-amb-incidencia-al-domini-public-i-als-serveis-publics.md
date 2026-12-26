@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 38
+paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consulta d'Actes Administratius amb Incidència al Domini Públic i als Serveis Públics
 
 Per obtenir informació detallada sobre els actes administratius que afecten el domini públic i els serveis públics, podeu adreçar-vos directament a l'Ajuntament de Setcases.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
