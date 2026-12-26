@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 250,
-  "amb_text": 117,
+  "total": 251,
+  "amb_text": 118,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 126,
   "errors": 7,
   "pagines": 3838,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-8339fc",
@@ -4769,6 +4769,25 @@
    "pagines": null,
    "paraules": 3029,
    "sha256": "32c94f36a01466f4",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-3ed457",
+   "titol": "Acta del Ple ordinària del 11 de setembre de 2010",
+   "data": "2010-09-11",
+   "url": "https://media.seu-e.cat/acteca/4313250006/2010/491d2f19-3a96-4816-abe9-28773ba9336e/11%20-%20SETEMBRE%2013.09.10.doc",
+   "pdf": "https://media.seu-e.cat/acteca/4313250006/2010/491d2f19-3a96-4816-abe9-28773ba9336e/11%20-%20SETEMBRE%2013.09.10.doc",
+   "fitxer": "documents/AP-2010-3ed457.md",
+   "pagines": null,
+   "paraules": 1427,
+   "sha256": "8ea2cb49dbbc8786",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",
