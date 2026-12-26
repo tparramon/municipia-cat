@@ -173,21 +173,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 600,
+  "total": 602,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 600,
-  "documents_text": 593,
+  "documents": 602,
+  "documents_text": 595,
   "sense_text": 3,
   "errors": 4,
-  "paraules": 3773225,
+  "paraules": 3825232,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 7061
+  "pagines_pdf": 7359
  },
  "documents": [
   {
@@ -12553,7 +12553,49 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--039edc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9bbcaa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08158",
+   "titol": "Memòria Annex 6B, 7 i 8",
+   "url": "https://www.elpapiol.cat/media/repository/Planejament_Urbanisme/ProjectesExpo/2026_SalaPolivalent/045_MEMORIA_ANNEX_6B_7_8_PROJECTE_OBRES.PDF",
+   "data": null,
+   "pdf": "https://www.elpapiol.cat/media/repository/Planejament_Urbanisme/ProjectesExpo/2026_SalaPolivalent/045_MEMORIA_ANNEX_6B_7_8_PROJECTE_OBRES.PDF",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/planejament-urbanistic-gestio-urbanistica-i-activitats/projectes-en-exposicio-publica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 13675,
+   "pagines": 137,
+   "extraccio": "text-natiu",
+   "sha256": "cac4d1fcf8ffc1cf1750cba209e0f96883ca22b0b95c9157f5c0996eb3648bee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9bbcaa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ec37b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08158",
+   "titol": "Memòria Annex 6A",
+   "url": "https://www.elpapiol.cat/media/repository/Planejament_Urbanisme/ProjectesExpo/2026_SalaPolivalent/046_MEMORIA_ANNEX_6A_PROJECTE_OBRES.PDF",
+   "data": null,
+   "pdf": "https://www.elpapiol.cat/media/repository/Planejament_Urbanisme/ProjectesExpo/2026_SalaPolivalent/046_MEMORIA_ANNEX_6A_PROJECTE_OBRES.PDF",
+   "dins_de": "https://www.elpapiol.cat/ajuntament/informacio-publica-oficial/planejament-urbanistic-gestio-urbanistica-i-activitats/projectes-en-exposicio-publica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 38332,
+   "pagines": 161,
+   "extraccio": "mixt",
+   "sha256": "ac9bee10d20f60085e0a1990a9bb9e98f0ef664e10ee7f6476d62bfbfea85da5",
+   "format": "pdf",
+   "avisos": "5 de 161 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ec37b2.md"
   }
  ],
- "pendents": 182
+ "pendents": 180,
+ "en_curs": true
 }

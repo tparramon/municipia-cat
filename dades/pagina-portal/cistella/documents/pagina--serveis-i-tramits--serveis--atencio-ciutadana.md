@@ -1,0 +1,20 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "17051"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/cistella/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+pagines: 1
+paraules: 397
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plaça Major, 4 | Cistella | 972-547093 | 972-547093 | P1705600C | Alt Empordà | 8100220002 | Girona | 8001760009 | N | 2025 | 283 | 2 | 2.563 |  | Municipis | 17741 |  | N | AE | 130 | H | Cistella | ajuntament@cistella.cat | ajuntament@cistella.cat | [enllaç](http://www.cistella.cat) | Figueres | Figueres | cistellencs | Cistella | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1705190004) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=487481.715&lat=4679595.3709) | [enllaç](https://goo.gl/maps/9KZijwNU3rybQt9K8) |  | Benvolgut Alcalde President | 2018-01-24 | Ajuntament de Cistella | Ajuntament de Cistella | L01170519 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.cistella.cat) | [enllaç](https://seu-e.cat/ca/web/cistella/tramits-i-gestions) | [enllaç](https://www.seu-e.cat/web/cistella/govern-obert-i-transparencia/serveis-i-tramits) | [enllaç](https://www.seu-e.cat/mygov/1705190004) | [enllaç](https://www.seu-e.cat/web/cistella) | [enllaç](https://tauler.seu.cat/inici.do?idens=1705190004) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/17390793) | Amb seguretat i publicació d'evidències |  | [enllaç](http://ptop.gencat.cat/muc-visor/AppJava/home.do?municipi=17051&set-locale=es) | [enllaç](https://www.seu-e.cat/ca/web/cistella/govern-obert-i-transparencia/serveis-i-tramits/tramits/notificacions-electroniques) | [enllaç](https://efact.aoc.cat/bustia/home.htm?siteLanguage=ca) | NO | SÍ | SÍ | NO | NO | NO |  | [enllaç](https://seu-e.cat/web/cistella/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica) | [enllaç](https://seu-e.cat/ca/web/cistella/tramits-i-gestions/-/tramits/tramit/12369372) | [enllaç](https://seu-e.cat/ca/web/cistella/tramits-i-gestions/-/tramits/tramit/12369392) |

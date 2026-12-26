@@ -4,7 +4,8 @@
   "nom": "Foixà",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.foixa.cat"
+  "web": "http://www.foixa.cat",
+  "slug_portal": "foixa"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,257 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/foixa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 6,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-ac90b9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3. 4, taxa per la prestació del servei municipal de recollida i tractament de deixalles (BOPG 216)",
+   "data": "2024-11-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/216/202421609873.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/216/202421609873.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/216/202421609873.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3. 4, taxa per la prestació del servei municipal de recollida i tractament de deixalles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2024-faa39c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3. 4, taxa per la prestació del servei municipal de recollida i tractament de deixalles (BOPG 248)",
+   "data": "2024-12-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011657.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011657.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011657.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3. 4, taxa per la prestació del servei municipal de recollida i tractament de deixalles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2025-0ca271",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa per l'aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 224)",
+   "data": "2025-11-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010611.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010611.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010611.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa per l'aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 224
+    }
+   }
+  },
+  {
+   "id": "OF-2025-e7071e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1.4, impost sobre construccions, instal·lacions i obres (ICIO) (BOPG 224)",
+   "data": "2025-11-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010610.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010610.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010610.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "1.4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1.4, impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 224
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f62caa",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1.4, impost sobre construccions, instal·lacions i obres (ICIO) (BOPG 16)",
+   "data": "2026-01-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/16/2026160312.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/16/2026160312.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/16/2026160312.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "1.4"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1.4, impost sobre construccions, instal·lacions i obres (ICIO)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 16
+    }
+   }
+  },
+  {
+   "id": "OF-2026-648cf1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa per l'aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 20)",
+   "data": "2026-01-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200548.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200548.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/20/2026200548.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per l'aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 20
+    }
+   }
+  }
+ ]
 }

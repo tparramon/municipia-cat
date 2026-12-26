@@ -23,4 +23,4 @@ Els drets que acabem d’enumerar es poden exercir adreçant una sol·licitud a 
 
 Si no s’ha obtingut resposta satisfactòria en l’exercici dels drets és possible presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades, per mitjà dels formularis o altres canals accessibles des de la seva web ([www.apdcat.gencat.cat](https://apdcat.gencat.cat/ca/inici)).
 
-En tots els casos, ja sigui per presentar reclamacions, demanar aclariments o fer arribar suggeriments, és possible adreçar-se al Delegat de Protecció de Dades mitjançant missatge de correu electrònic a l’adreça [d](https://seu-e.cat/cdn-cgi/l/email-protection#e48c8b97908588968d87a48c8b97908588968d87ca878590)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection).
+En tots els casos, ja sigui per presentar reclamacions, demanar aclariments o fer arribar suggeriments, és possible adreçar-se al Delegat de Protecció de Dades mitjançant missatge de correu electrònic a l’adreça [d](https://seu-e.cat/cdn-cgi/l/email-protection#2d45425e594c415f444e6d45425e594c415f444e034e4c59)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection).

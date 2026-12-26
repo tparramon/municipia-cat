@@ -4,7 +4,7 @@
   "nom": "Ivars de Noguera",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://ivarsnoguera.ddl.net",
+  "web": "https://ivarsnoguera.ddl.net",
   "slug_portal": "ivarsdenoguera"
  },
  "font": {
@@ -57,7 +57,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 21,
@@ -114,25 +114,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b0a466.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4a0ddd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25112",
-   "titol": "INVERSIONS 2019",
-   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/89a83554-cd86-445b-aa72-447a41114041",
-   "data": null,
-   "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/31f09b30-c1b1-4368-a94b-f0c8048003c2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 165,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "136c18f5022d40c35180a1d0878e054fc390099263a233aeabfaa899da013da0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4a0ddd.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--c220e8",
@@ -211,6 +192,25 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--cddd9e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4a0ddd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25112",
+   "titol": "INVERSIONS 2019",
+   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/89a83554-cd86-445b-aa72-447a41114041",
+   "data": null,
+   "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/31f09b30-c1b1-4368-a94b-f0c8048003c2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 165,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "136c18f5022d40c35180a1d0878e054fc390099263a233aeabfaa899da013da0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4a0ddd.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--031421",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -287,25 +287,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ba754d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3cf7a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25112",
-   "titol": "ACTES PLE 2024-0006 [ACTA PO 14 MAIG DE 2024 (AMB ELS PUNTS URGENCIA INCLOSSO)]",
-   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/e5a2b72b-f4e4-45fa-9534-45dd41c26d5e",
-   "data": null,
-   "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/f2825062-e069-425e-93fb-5437ff619bba/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4501,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "4c6a7c935749a8e2a0b500bd74ee8c3e2609f59b6de1055dc73ffdd2d2bc4bbc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3cf7a.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36fe0a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -363,23 +344,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--70979b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c36b1",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3cf7a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25112",
-   "titol": "ACTES PLE 2024-0010 [Esborrany d&#039;acta]",
-   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/4ada9e2f-f3af-4c49-b17b-3b397ac8fb92",
+   "titol": "ACTES PLE 2024-0006 [ACTA PO 14 MAIG DE 2024 (AMB ELS PUNTS URGENCIA INCLOSSO)]",
+   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/e5a2b72b-f4e4-45fa-9534-45dd41c26d5e",
    "data": null,
    "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/f2825062-e069-425e-93fb-5437ff619bba/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1301,
-   "pagines": 6,
+   "paraules": 4501,
+   "pagines": 13,
    "extraccio": "text-natiu",
-   "sha256": "7296836a5f1acdef02631b53495297194af7172f8d3845a3c8c97c5baf230031",
+   "sha256": "4c6a7c935749a8e2a0b500bd74ee8c3e2609f59b6de1055dc73ffdd2d2bc4bbc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c36b1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3cf7a.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--95b48f",
@@ -460,6 +441,25 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c36b1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25112",
+   "titol": "ACTES PLE 2024-0010 [Esborrany d&#039;acta]",
+   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/4ada9e2f-f3af-4c49-b17b-3b397ac8fb92",
+   "data": null,
+   "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/f2825062-e069-425e-93fb-5437ff619bba/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1301,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "7296836a5f1acdef02631b53495297194af7172f8d3845a3c8c97c5baf230031",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c36b1.md"
   }
  ],
  "pendents": 5

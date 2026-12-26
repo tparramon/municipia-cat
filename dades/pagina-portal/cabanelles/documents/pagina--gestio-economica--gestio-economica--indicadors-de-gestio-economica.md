@@ -6,13 +6,15 @@ seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
 municipi: "17031"
 titol: "Indicadors de gestió econòmica"
 url: "https://seu-e.cat/ca/web/cabanelles/govern-obert-i-transparencia/gestio-economica/gestio-economica/indicadors-de-gestio-economica"
-data: "2025-11-17"
+data: "2026-12-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 62
+paraules: 72
 extraccio: "html"
 motor: "6"
 ---
+- [Descarrega INFORME SINDICATURA COMPTE GENERAL CORPORACIONS LOCALS EXERCICI 2024](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+COMPTE+GENERAL+CORPORACIONS+LOCALS+EXERCICI+2024/37d8fedf-8027-42c4-be67-56f5733c3ccf)
+
 - [Descarrega INFORME SINDICATURA COMPTE GENERAL CORPORACIONS LOCALS EXERCICI 2023](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+COMPTE+GENERAL+CORPORACIONS+LOCALS+EXERCICI+2023/da9c7048-c4bf-43b9-b9f9-c0be69c7087d)
 
 - [Descarrega INFORME SINDICATURA COMPTE GENERAL CORPORACIONS LOCALS EXERCICI 2022](https://seu-e.cat/documents/491207/17802580/INFORME+SINDICATURA+COMPTE+GENERAL+CORPORACIONS+LOCALS+EXERCICI+2022/e2c1ca3a-3b6d-4e3a-8d8c-56216c9f6367)

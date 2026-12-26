@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/aguilardesegarra/govern-obert-i-transparencia/acc
 data: "2026-05-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 33
+paraules: 30
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Per trobar les dades, feu clic a l'enllaç [Instruments de descripció documental](https://dadesobertes.diba.cat/datasets/inventaris-documentals-dels-arxius-municipals).
 
 Una vegada a la pàgina de la Diputació de Barcelona nomès haureu de buscar Ajuntament d'Aguilar de Segarra.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/aguilardesegarra/indicadors-de-transparencia)
