@@ -65,21 +65,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 423,
+  "total": 424,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 423,
-  "documents_text": 387,
+  "documents": 424,
+  "documents_text": 388,
   "sense_text": 0,
   "errors": 4,
-  "paraules": 6844693,
+  "paraules": 6846178,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 14305
+  "pagines_pdf": 14310
  },
  "documents": [
   {
@@ -8582,8 +8582,28 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a1756e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6251e0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43150",
+   "titol": "Bases",
+   "url": "https://www.tivissa.cat/wp-content/uploads/Bases.pdf",
+   "data": "2019-09-30",
+   "pdf": "https://www.tivissa.cat/wp-content/uploads/Bases.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1485,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "06de9b2d6dcc84c6388d710076734b0c26a227ccf4061bd795be6b9ca520c3c1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6251e0.md"
   }
  ],
- "pendents": 43,
+ "pendents": 42,
  "en_curs": true
 }
