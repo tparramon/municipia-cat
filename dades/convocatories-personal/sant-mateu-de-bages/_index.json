@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 86,
-  "amb_text": 61,
+  "total": 88,
+  "amb_text": 62,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
-  "errors": 20,
-  "pagines": 270,
+  "errors": 21,
+  "pagines": 271,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-74b0d4",
@@ -1661,6 +1661,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8855783"
+  },
+  {
+   "id": "CP-2016-9c7c46",
+   "titol": "1 plaça de Treballador familiar",
+   "data": "2016-05-26",
+   "url": "https://www.santmateudebages.cat/documents/[Sin_titulo]_2605201611033400.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://www.santmateudebages.cat/documents/[Sin_titulo]_2605201611033400.pdf (https://www.santmateudebages.cat/documents/[Sin_titulo]_2605201611033400.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2016-7abd49",
+   "titol": "1 plaça de Treballador familiar — Convocatòria (BOPB 0)",
+   "data": "2016-04-04",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&04/022016004831.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&04/022016004831.pdf&1",
+   "fitxer": "documents/CP-2016-7abd49.md",
+   "pagines": 1,
+   "paraules": 325,
+   "sha256": "fd47377498193a71",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6348075"
   }
  ]
 }

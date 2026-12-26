@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-25",
  "resum": {
-  "total": 180,
-  "amb_text": 180,
+  "total": 182,
+  "amb_text": 182,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1470,
+  "pagines": 1491,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-ca5b6b",
@@ -3445,6 +3445,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-baafed",
+   "titol": "Acta del Ple extraordinària del 30 de octubre de 2010",
+   "data": "2010-10-30",
+   "url": "https://media.seu-e.cat/acteca/1706750006/2010/d199f099-04c2-4997-afed-7100dacf295c/05%20ple%20bis%20extraordinari%20n%fam.%2005-08%20bis%20de%2030%20d%27ocubre%20de%202010.be.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706750006/2010/d199f099-04c2-4997-afed-7100dacf295c/05%20ple%20bis%20extraordinari%20n%fam.%2005-08%20bis%20de%2030%20d%27ocubre%20de%202010.be.pdf",
+   "fitxer": "documents/AP-2010-baafed.md",
+   "pagines": 2,
+   "paraules": 475,
+   "sha256": "67273a5ac4ff7fea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-f921ac",
+   "titol": "Acta del Ple ordinària del 30 de setembre de 2010",
+   "data": "2010-09-30",
+   "url": "https://media.seu-e.cat/acteca/1706750006/2010/d9fbe1a0-af5f-4359-b30a-d690a85c8b57/05%20ple%20ordinari%20n%fam.%2005-2010%20de%2030%20de%20setembre%20de%202010.BE.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706750006/2010/d9fbe1a0-af5f-4359-b30a-d690a85c8b57/05%20ple%20ordinari%20n%fam.%2005-2010%20de%2030%20de%20setembre%20de%202010.BE.pdf",
+   "fitxer": "documents/AP-2010-f921ac.md",
+   "pagines": 19,
+   "paraules": 7673,
+   "sha256": "a0c7a15936911883",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
    "motor": "3",
    "fitxa": null
   }

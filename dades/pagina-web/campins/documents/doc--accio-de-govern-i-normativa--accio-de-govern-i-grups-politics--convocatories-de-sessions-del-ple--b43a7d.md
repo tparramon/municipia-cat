@@ -1,0 +1,46 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b43a7d"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08039"
+titol: "llistat-biblioteca-_-teatre"
+url: "https://campins.cat/wp-content/uploads/2020/02/llistat-biblioteca-_-teatre.pdf"
+data: "2020-02-20"
+pdf: "https://campins.cat/wp-content/uploads/2020/02/llistat-biblioteca-_-teatre.pdf"
+pagines: 1
+paraules: 179
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Full1 
+
+|EL SOMBRERO DE TRES PICOS|ALARCÓN PEDRO ANTONIO DE<br>|TEATRE<br>|
+|---|---|---|
+|EL SOMBRERO DE TRES PICOS|ALARCÓN,PEDRO ANTONIO DE|TEATRE|
+|NO<br>|AUB,MAX|TEATRE|
+|COMEDIA. CASCANDO. PALABRAS Y MÚSICA|BECKETT,SAMUEL|TEATRE|
+|HISTORIA DE UNA ESCALERA - LAS MENINAS|BUERO VALLEJO,ANTONIO|TEATRE|
+|LA GAVIOTA,EL TIO VANIA I ALTRES|CHEJOV,ANTON|TEATRE|
+|ANTÍGONA - REINALDO Y ARMIDA|COCTEAUU,JEAN|TEATRE|
+|DON GIL DE LAS CALZAS VERDES|DE MOLINA,TIRSO|TEATRE|
+|EL CABALLERO DE OLMEDO|DE VEGA,LOPE|TEATRE|
+|EL SÍ DE LAS NIÑAS|FERNÁNDEZ DE MORATÍN|TEATRE|
+|LA CASA DE BERNARDA ALBA|GARCÍA LORCA,FEDERICO|TEATRE|
+|ELS BAIXOS FONS|GORKI,MÀXIM|TEATRE|
+|MAR I CEL,TERRA BAIXA,LA FILLA DEL MAR|GUIMERÀ,ÀNGEL|TEATRE|
+|ELOÍSA ESTÁ DEBAJO DE UN ALMENDRO|JARDIEL PONCELA,ENRIQUE|TEATRE|
+|TOUT UBU|JARRY,ALFRED|TEATRE|
+|TEATRE I|MAIAKOVSKI,VLADIMIR|TEATRE|
+|COMÈDIES BURLESQUES|MOLIÈRE|TEATRE|
+|TARTUFO|MOLIÈRE,|TEATRE|
+|ADRÓMACA - FEDRA|RACINE,JEAN|TEATRE|
+|LA TEMPESTAD - LA DOMA DE LA BRAVÍA|SHAKESPEARE,WILLIAM|TEATRE|
+|LUCES DE BOHEMIA|VALLE-INCLÁN,RAMÓN DE|TEATRE|
+|EL ABANICO DE LADY WINDERMERE|WILDE,OSCAR|TEATRE|
+
+
+Pàgina 1
+

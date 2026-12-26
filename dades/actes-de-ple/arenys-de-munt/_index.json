@@ -4,7 +4,7 @@
   "nom": "Arenys de Munt",
   "comarca": "Maresme",
   "provincia": "Barcelona",
-  "web": "http://www.arenysdemunt.cat",
+  "web": "https://www.arenysdemunt.cat",
   "slug_portal": "arenysdemunt"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/arenysdemunt/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 222,
   "amb_text": 222,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 7742,
-  "ocr": 26
+  "ocr": 26,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-7d888b",
@@ -2763,25 +2765,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2015-cd83e0",
-   "titol": "Acta del Ple ordinària del 12 de novembre de 2015",
-   "data": "2015-11-12",
-   "url": "https://media.seu-e.cat/acteca/800760009/2015/e7299ec5-30c6-4568-a1de-fa11b1b9059b/14.%20Ple%20121115.docx",
-   "pdf": "https://media.seu-e.cat/acteca/800760009/2015/e7299ec5-30c6-4568-a1de-fa11b1b9059b/14.%20Ple%20121115.docx",
-   "fitxer": "documents/AP-2015-cd83e0.md",
-   "pagines": null,
-   "paraules": 26169,
-   "sha256": "34370a721ab893b8",
-   "extraccio": "docx",
-   "estat": "extret",
-   "error": null,
-   "format": "docx",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2015-0c3c7f",
    "titol": "Acta del Ple ordinària del 12 de novembre de 2015",
    "data": "2015-11-12",
@@ -2797,6 +2780,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 42,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2015-cd83e0",
+   "titol": "Acta del Ple ordinària del 12 de novembre de 2015",
+   "data": "2015-11-12",
+   "url": "https://media.seu-e.cat/acteca/800760009/2015/e7299ec5-30c6-4568-a1de-fa11b1b9059b/14.%20Ple%20121115.docx",
+   "pdf": "https://media.seu-e.cat/acteca/800760009/2015/e7299ec5-30c6-4568-a1de-fa11b1b9059b/14.%20Ple%20121115.docx",
+   "fitxer": "documents/AP-2015-cd83e0.md",
+   "pagines": null,
+   "paraules": 26169,
+   "sha256": "34370a721ab893b8",
+   "extraccio": "docx",
+   "estat": "extret",
+   "error": null,
+   "format": "docx",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
    "fitxa": null
   },

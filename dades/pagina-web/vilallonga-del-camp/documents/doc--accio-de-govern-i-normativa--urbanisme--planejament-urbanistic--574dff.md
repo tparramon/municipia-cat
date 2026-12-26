@@ -1,0 +1,82 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--574dff"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43166"
+titol: "inscripcio-carnaval2023"
+url: "https://www.vilallongadelcamp.cat/wp-content/uploads/2023/01/inscripcio-carnaval2023.docx"
+data: "2023-01-22"
+pdf: "https://www.vilallongadelcamp.cat/wp-content/uploads/2023/01/inscripcio-carnaval2023.docx"
+pagines: 1
+paraules: 579
+extraccio: "docx"
+motor: "6"
+---
+SOL·LICITUD D’INSCRIPCIÓ CARNAVAL VILALLONGA DEL CAMP 2023
+
+Persona sol·licitant (cap de colla)
+
+Nom i CognomsDNI Telèfon
+
+Dono permís a que l’Ajuntament contacti amb mi per WhatsApp. Sí No
+
+Participo a la Rua de Carnaval 2023 en categoria de:
+
+INDIVIDUAL PARELLA GRUP (de 3 a 9 persones) COMPARSA CARROSSA
+
+Voleu confeti? (un sac per colla) Sí No
+
+Nom del grup Número de participants
+
+DADES BANCÀRIES _____________________________________________________________
+
+Número de compte on s’ingressarà la subvenció i si fos premiat, el premi (Art. 12 bases generals reguladores de la Rua de Carnaval de Vilallonga del Camp.)
+
+Número de compte Titular
+
+DNI
+
+Jo, sota signant d’aquest document sol·licito la subvenció de 100 € per participar en modalitat de comparsa, o de 150 € per participar en modalitat de carrossa a la rua de Carnaval 2023, que organitza l’ajuntament de Vilallonga que contempla a les Bases especifiques d’enguany i s’ingressarà l’import al número de compte que facilito. Així com en el cas de ser premiat, rebre l’import monetari que figura en les bases especifiques rua de Carnaval 2023.
+
+CARROSSES I/O VEHICLES PARTICIPANTS EN LA RUA
+
+Documentació a presentar del vehicle en qual es participarà.
+
+Matrícula
+
+Vehicle (tractor, cotxe)
+
+ITV
+
+Assegurança Permís de circulació
+
+Dades del conductor
+
+Nom i cognoms
+
+DNI
+
+Permís de conduir
+
+Qui signa la inscripció manifesta tenir coneixement dels requisits per a formar part com a comparsa, recollits al document annex publicitat juntament amb aquest model d’inscripció, per participar a la rua de Carnaval, i posa de manifest l’acceptació i compliment de les Bases de Carnaval de Vilallonga del Camp aprovades pel Ple de la Corporació en data 11-01-2022 i publicades en el BOPT en data 21-01-2022.
+
+Signatura
+
+A Vilallonga del Camp, a ______ de_____________ de 2023.
+
+Article 4 Requisits de participació, a l’apart 1 punt 3: Els menors de 18 anys que no vagin acompanyats per un adult i que vulguin participar en la rua cal que presentin un document d’autorització signat pel, pare, mare o tutor al responsable del grup al qual pertany.
+
+REUNIÓ
+
+La reunió amb els Caps de Colla o amb la persona que cada colla designi serà el dia 8 de febrer de 2023, a les 19 h, a la Sala d’Actes del Centre Recreatiu. On s’acabarà d’acordar, entre altres coses, l’ordre de desfilada a la rua.
+
+_____________________________________________________________________________
+
+Informació sobre el tractament de dades personals
+
+Conforme al Reglament 2016/679 General de Protecció de Dades i LO 3/2018, de 5 de desembre (LOPDGDD)informen al sol·licitant que tractarem les dades personals facilitades en les termes que s’exposen a continuació:Responsable: Ajuntament de Vilallonga del Camp – Plaça de l’Església, 1, 43141 Vilallonga del Camp. Finalitat: Gestionar les inscripcions a la Rua de CarnavalLegitimació: Consentiment exprés de l’interessat. Conservació: Les dades seran conservades mentre sigui legítim per la finalitat per les que es van captar, i en seu cas, durant el termini establert.Destinataris: Els Responsables podrà comunicar a les autoritat competents en la matèria.Drets: Les persones sol·licitants poden exercir els drets d’accés , rectificació , limitació, supressió, oposició o portabilitat, adreçant-se per escrit al registre de la plaça de l’Església 1, 43141, Vilallonga del Camp. Cal adjuntar fotocòpia del DNI o signar el correu electrònic amb una signatura electrònica reconeguda. Reclamacions: Pot presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades (apdcat.gencat.cat)
+
+ANNEX
+
+Participants

@@ -1,0 +1,126 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--251c81"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08053"
+titol: "DECRETS ALCALDIA 2021-0130 [APROVACIÓ DE LA LLISTA PROVISIONAL DE PROCÉS SELECCIÓ PERSONAL LABORAL INTERÍ: TREBALLADOR/A SOCIAL, I PER A LA CONSTITUCIÓ D’UNA BORSA DE TREBALL]"
+url: "https://castellbellielvilar.eadministracio.cat/preview-document/616611ea-ebc0-482c-b991-2c09febfbfef"
+pdf: "https://castellbellielvilar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpzEqiQ5XnLz6UKZDnsg4Hhau1QgP5L6K7kA_hc8WwgInFxKXnny9YDG1EBqVZ_P52xBcahb6P1Bdm4H3A-xDMwbpYTS6mK6sCcGfq5Pu_WTpiPLgb-LHPSYBR0h8Idqqy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 3
+paraules: 842
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Expedient núm.:** 2418/2020 **Resolució amb número i data establerts al marge Procediment:** Seleccions de Personal i Provisions de Llocs de treball **Data d'iniciació:** 26/11/2020 
+
+# **DECRET D'ALCALDIA** 
+
+# **APROVACIÓ DE LA LLISTA PROVISIONAL DE PROCÉS SELECCIÓ PERSONAL LABORAL INTERÍ: TREBALLADOR/A SOCIAL, I PER A LA CONSTITUCIÓ D’UNA BORSA DE TREBALL** 
+
+La Junta de Govern Local, de data 15 de desembre de 2020, va aprovar les bases reguladores de la convocatòria que té per objecte de cobrir mitjançant procediment de concurs-oposició lliure, una plaça de treballador/a social, de l’àrea de Serveis generals, en règim laboral interí, fins la cobertura definitiva de la plaça; i la creació d’una borsa de treball a fi de cobrir de manera ràpida i àgil el lloc de treball quan aquest pugui quedar vacant. 
+
+El text íntegre de les bases es va publicar en el BOPB  de data 28 de gener de 2021 (CVE 202120001990), en el DOGC núm. 8336, de data 08 de febrer de 2021 i es va exposar al Tauler d’Anuncis municipal i a la pàgina municipal <u>www.castellbellielvilar.cat. Es va realitzar una modificació de les bases del procés de</u> selecció de personal que es va publicar en el BOPB de data 05 de març de 2021 i en el DOGC núm. 8357 de data 05 de març de 2021. 
+
+El termini de presentació d’instàncies per prendre part en aquest procés de selecció va començar el 08 de març de 2021 i va finalitzar el 29 de març de 2021. 
+
+Una vegada examinada la documentació que l'acompanya i de conformitat amb el que disposa l'article 78 del Reglament del personal al servei de les entitats locals aprovat pel Decret 214/1990, de 30 de juliol, i de l’article 21.1.g) de la Llei 7/1985, de 2 d’abril, de Bases del Règim Local, 
+
+# **RESOLC** 
+
+
+# **PRIMER.** Aprovar la següent relació provisional d'aspirants admesos i exclosos: 
+
+Per tal de donar compliment al que estableix la Llei Orgànica 3/2018, de 5 de de desembre, de protecció de dades personals i garantia dels drets digitals , la llista d’aspirants admesos i exclosos es publicarà només amb el registre d’entrada de la sol·licitud. 
+
+# ASPIRANTS ADMESOS: 
+
+|Registre entrada|Prova de Català|Observacions|
+|---|---|---|
+|2021-E-RC-1281|No exempt/a||
+|2021-E-RC-1280|Exempt/a||
+|2021-E-RC-1377|Exempt/a||
+|2021-E-RC-1423|Exempt/a||
+|2021-E-RC-1458|Exempt/a||
+|2021-E-RC-1554|Exempt/a||
+
+
+# ASPIRANTS EXCLOSOS:
+
+<!-- pàgina 2 -->
+
+|Registre entrada|Prova de Català|Motiu|
+|---|---|---|
+|2021-E-RC-1493|Exempt/a|Manca còpia títol exigit|
+|2021-E-RC-1592|Exempt/a|Manca còpia títol exigit|
+
+
+Els aspirants exclosos disposen d'un termini de deu dies hàbils, a partir de la publicació d'aquest anunci en el Tauler d’anuncis de la corporació i a la web municipal, per formular reclamacions o esmenar els defectes que hagin motivat la seva exclusió. 
+
+ASPIRANTS QUE HAURIEN DE PRESENTAR LA SEVA VIDA LABORAL SI VOLEN QUE ELS SEUS MÉRITS PROFESIONALS SIGUIN CORRECTAMENT VALORATS: 
+
+|Registre entrada|
+|---|
+|2021-E-RC-1280|
+
+
+**SEGON** . Determinació de la composició del Tribunal qualificador que estarà format pels membres següents: 
+
+<u>President:</u> Mireia Tudela Torrens, Tècnica del Territori de l’Ajuntament de Castellbell i el Vilar. 
+
+<u>President suplent: Eva Muñoz Gallardo, Arquitecta de l’Ajuntament de Castellbell i el</u> Vilar 
+
+|Dos Vocals titulars:|
+|---|
+
+
+Victor Durán Olmos, Educador Social de l’Ajuntament de Castellbell i el Vilar. 
+
+Christa Brugues Vilella, Acció Social, Ajuntament de Sabadell. 
+
+|Dos vocals suplents:|
+|---|
+
+
+Susanna Casas Bou, Tècnica d’Educació i Juventud de l’Ajuntament de Castellbell i el Vilar. 
+
+Meritxell Lloret Monter, Acció Social. Secretaria Tècnica. Ajuntament de Sabadell. 
+
+<u>Un secretari:</u> Griselda Serra Prat, Auxiliar Admistrativa funcionaria de l’Ajuntament de Castellbell i el Vilar. 
+
+<u>Secretari suplent:</u> Cristina Carmona Ledesma, Administrativa Àrea de Urbanisme de 
+
+l’Ajuntament de Castellbell i el Vilar. 
+
+**TERCER.** Convocar als membres de l’òrgan qualificador i fixar el dia, l’hora i lloc que s’assenyala a continuació per a la seva constitució: 
+
+- Dia 26 de maig de 2021 a les 8:00 hores al Centre Cultural Joan Masats, al carrer Burés, número 8, de Castellbell i el Vilar. 
+
+**QUART.** Convocar al personal aspirant admès, i fixar el dia, l’hora i lloc que s’assenyala a continuació per a la realització de les proves de la fase d’oposició, que corresponen a la prova pràctica, prova de coneixement de la llengua catalana i prova de coneiximent de la llengua castellana si s’escau: 
+
+- 26 de maig de 2021 a les 9:00, al Centre Cultural Joan Masats, al carrer Burés , número 8, de Castellbell i el Vilar, havent-se de presentar amb el Document Nacional d’Identitat.
+
+<!-- pàgina 3 -->
+
+**CINQUÈ.** Publicar el present acord en la web municipal, www.castellbellielvilar.cat,  i en el Tauler d’anuncis d’aquest Ajuntament. 
+
+|Castellbell i el Vilar|
+|---|
+
+
+|Alcaldessa – Presidenta|
+|---|
+
+
+|Davant meu,|
+|---|
+
+
+|Secretària – Interventora|
+|---|
+
+
+Document signat electrònicament al marge per delegació.
+

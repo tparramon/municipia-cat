@@ -1,0 +1,20395 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--acabe3"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "08267"
+titol: "PROJECT_Projecte tècnic part 2/4"
+url: "https://sentmenat.eadministracio.cat/preview-document/d5beab3d-df3b-4424-a019-78a9473db02b"
+pdf: "https://sentmenat.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnTPvJydE5LGVMFoKwqRMXmVWkl4QUTQaaY6r8v1Er07lPHzK_U9zIK3vpB5uhmgjGxBcahb6P1Bdm4H3A-xDMzlvh_OIN9XfGZDHELACkfW8jtIwLiSRK3n-OqnQ6sqgEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 271
+paraules: 54283
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+TONICASAMOR ANNACODINA VOL STUDIO ARCHITECTURE, SLP 
+MARÇ  2025 
+PROJECTE BÀSIC, EXECUTIU DEL NOU EQUIPAMENT DE PISCINA MUNICIPAL DESCOBERTA DE SENTMENAT 
+(AMB L’ENDERROC DE LES PISCINES EXISTENTS) 
+Tom 2/4
+BARCELONA, MARÇ 2025
+Client : AJUNTAMENT DE SENTMENAT 
+Autors del projecte: Toni Casamor Maldonado, arquitecte; Anna Codina Ramells, arquitecta 
+TONICASAMOR ANNACODINA VOL STUDIO ARCHITECTURE, SLP 
+46224394Y 
+ANTONIO 
+CASAMOR 
+(R: 
+B64202443)
+Firmado 
+digitalmente por 
+46224394Y 
+ANTONIO 
+CASAMOR (R: 
+B64202443) 
+Fecha: 2025.04.08 
+12:32:41 +02'00'
+CODINA 
+RAMELLS 
+ANNA 
+MARIA - 
+78150162A
+Firmado 
+digitalmente por 
+CODINA RAMELLS 
+ANNA MARIA - 
+78150162A 
+Fecha: 2025.04.08 
+12:34:21 +02'00'
+
+<!-- pàgina 2 -->
+
+ÍNDEX GENERAL  
+ 
+ 
+ 
+I. 
+MEMÒRIA 
+ 
+DD  
+DADES GENERALS 
+ 
+MD    
+MEMÒRIA DESCRIPTIVA 
+ 
+MC  
+ MEMÒRIA CONSTRUCTIVA 
+ 
+II. 
+DOCUMENTACIÓ GRÀFICA 
+ 
+III. 
+PRESSUPOST 
+ 
+IV. 
+ANNEXOS
+
+<!-- pàgina 3 -->
+
+PROJECTE BASIC I EXECUTIU 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MARÇ 2025 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+II. 
+DOCUMENTACIÓ GRÀFICA
+
+<!-- pàgina 4 -->
+
+COD CAP.
+TÍTOL
+SUB.TÍTOL
+1 DG.EA
+ESTAT ACTUAL
+DG.EA.01.1
+SITUACIÓ ORTOFOTO
+1/5.000
+DG.EA.01.2
+SITUACIÓ 
+1/5.000
+DG.EA.02.1
+EMPLAÇAMENT GENERAL ORTOFOTO
+1/750
+DG.EA.02.2
+EMPLAÇAMENT GENERAL CARTOGRAFIA
+1/750
+DG.EA.03.1
+PLANEJAMENT URBANÍSTIC
+1/10000
+DG.EA.04.1
+TOPOGRÀFIC PLANTA BAIXA
+1/300
+DG.EA.04.2
+TOPOGRÀFIC PLANTA SOTERRANI
+1/300
+DG.EA.05.1
+PLANTA SOTERRANI
+1/500
+DG.EA.05.2
+PLANTA BAIXA 
+1/500
+DG.EA.05.3
+PLANTA PRIMERA 
+1/500
+DG.EA.05.4
+PLANTA SEGONA
+1/500
+DG.EA.05.5
+PLANTA COBERTA
+1/500
+DG.EA.06.1
+PLANTA SOTERRANI ACOTADA
+1/300
+DG.EA.06.2
+PLANTA BAIXA ACOTADA
+1/300
+DG.EA.06.3
+PLANTA PRIMERA ACOTADA
+1/300
+DG.EA.07.1
+PLANTA SOTERRANI SUPERFÍCIES 
+1/300
+DG.EA.07.2
+PLANTA BAIXA SUPERFÍCIES
+1/300
+DG.EA.07.3
+PLANTA PRIMERA SUPERFÍCIES
+1/300
+DG.EA.08.1
+SECCIONS LONGITUDINALS
+1/300
+DG.EA.08.2
+SECCIONS TRANSVERSALS
+1/300
+DG.EA.08.3
+SECCIONS RELACIÓ EDIFICIS CONTIGUS
+1/100
+DG.EA.09.1
+REPORTATGE FOTOGRÀFIC I
+S.E
+DG.EA.09.2
+REPORTATGE FOTOGRÀFIC II
+S.E
+DG.EA.09.3
+REPORTATGE FOTOGRÀFIC III
+S.E
+2 DG.EN 
+ENDERROC I OBRA NOVA
+DG.EN.01.1
+PLANTA SOTERRANI
+1/300
+DG.EN.01.2
+PLANTA BAIXA
+1/300
+DG.EN.01.3
+PLANTA PRIMERA
+1/300
+DG.EN.02.1
+SECCIONS LONGITUDINALS
+1/200
+DG.EN.02.2
+SECCIONS TRANSVERSALS
+1/200
+DG.EN.03.1
+MOVIMENT DE TERRES - PLANTA
+1/300
+DG.EN.04.1
+MOVIMENT DE TERRES - SECCIONS GENERALS
+1/200
+3 DG.A
+PROPOSTA ARQUITECTÒNICA
+DG.A.01.1
+EMPLAÇAMENT
+1/750
+DG.A.02.1
+ESQUEMES DE GENERACIÓ 
+1/2000
+DG.A.03.0
+PLANTA IMPLANTACIÓ
+1/300
+DG.A.03.1
+PLANTA BAIXA GENERAL
+1/300
+DG.A.03.2
+PLANTA PRIMERA GENERAL
+1/300
+DG.A.03.3
+PLANTA SEGONA GENERAL
+1/300
+DG.A.03.4
+PLANTA COBERTA GENERAL
+1/300
+DG.A.04.1
+PLANTA BAIXA  ARQUITECTURA
+1/200
+DG.A.04.2
+PLANTA PRIMERA  ARQUITECTURA
+1/200
+DG.A.04.3
+PLANTA COBERTA  ARQUITECTURA
+1/200
+DG.A.05.1
+PLANTA BAIXA ACOTADA
+1/300
+DG.A.05.2
+PLANTA PRIMERA ACOTADA
+1/300
+DG.A.05.3
+PLANTA SEGONA ACOTADA
+1/300
+DG.A.05.4
+PLANTA COBERTA ACOTADA
+1/300
+DG.A.06.1
+PLANTA BAIXA SUPERFÍCIES
+1/500
+DG.A.06.2
+PLANTA PRIMERA SUPERFÍCIES
+1/500
+DG.A.06.3
+PLANTA SEGONA SUPERFÍCIES
+1/500
+DG.A.06.4
+ESQUEMA D'ACCESSIBILITAT - PLANTES
+1/300
+DG.A.07.1
+SECCIONS TRANSVERSALS GENERALS I
+1/250
+DG.A.07.2
+SECCIONS TRANSVERSALS GENERALS II
+1/250
+DG.A.07.3
+SECCIONS LONGITUDINALS GENERALS I
+1/250
+DG.A.07.4
+SECCIONS LONGITUDINALS GENERALS II
+1/250
+DG.A.08.1
+SECCIONS TRANSVERSALS I
+1/200
+DG.A.08.2
+SECCIONS TRANSVERSALS II
+1/200
+DG.A.08.3
+SECCIONS LONGITUDINALS I
+1/200
+DG.A.08.4
+SECCIONS LONGITUDINALS II
+1/200
+DG.A.09.1
+SECCIÓ TRANSVERSAL DETALL 01
+1/100
+DG.A.09.2
+SECCIÓ LONGITUDINAL DETALL 02
+1/100
+DG.A.10.1
+IMATGE ACCÉS A PISCINES I POLIESPORTIU
+S.E
+DG.A.10.2
+IMATGE PISCINA
+S.E
+DG.A.10.3
+IMATGE PISCINA 2
+S.E
+3.1 DG.A.DB
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+DG.A.DB.01.1
+PLANTA COBERTA
+1/100
+DG.A.DB.01.2
+PLANTA NIVELL BAR
+1/100
+DG.A.DB.01.3
+PLANTA NIVELL BAR - PAVIMENTS
+1/100
+DG.A.DB.01.4
+PLANTA BAIXA
+1/100
+DG.A.DB.02.1
+ALÇAT FRONTAL
+1/100
+ÍNDEX PLÀNOLS
+DG.A.DB.02.2
+ALÇATS LATERALS
+1/100
+DG.A.DB.02.3
+ALÇAT POSTERIOR
+1/100
+DG.A.DB.03.1
+SECCIÓ LONGITUDINAL
+1/100
+DG.A.DB.03.2
+SECCIÓ TRANSVERSAL
+1/100
+DG.A.DB.04.1
+SECCIÓ TRANSVERSAL BARRA
+1/50
+DG.A.DB.04.2
+SECCIÓ TRANSVERSAL LAVABOS
+1/50
+DG.A.DB.04.3
+SECCIÓ TRANSVERSAL PORXO ACCÉS
+1/50
+DG.A.DB.04.4
+SECCIÓ LONGITUDINAL DETALL
+1/50
+4 DG.CE
+SISTEMES CONSTRUCTIUS EXTERIORS
+DG.CE.01.1
+MURS DE CONTENCIÓ P.BAIXA
+1/400 - 1/20
+DG.CE.01.2
+ELEMENTS VERTICALS P.BAIXA
+1/400 - 1/20
+DG.CE.01.3
+ELEMENTS VERTICALS P.PRIMERA
+1/400 - 1/20
+DG.CE.01.4
+ELEMENTS VERTICALS P.SEGONA
+1/400 - 1/20
+DG.CE.02.1
+REVESTIMENTS P.BAIXA
+1/400 - 1/20
+DG.CE.02.2
+REVESTIMENTS P.PRIMERA
+1/400 - 1/20
+DG.CE.02.3
+REVESTIMENTS P.SEGONA
+1/400 - 1/20
+DG.CE.03.1
+COBERTES I PAVIMENTS EXTERIORS P.BAIXA
+1/400 - 1/20
+DG.CE.03.2
+COBERTES I PAVIMENTS EXTERIORS P.PRIMERA
+1/400 - 1/20
+DG.CE.03.3
+COBERTES I PAVIMENTS EXTERIORS P.SEGONA
+1/400 - 1/20
+DG.CE.03.4
+COBERTES I PAVIMENTS EXTERIORS P.COBERTA
+1/400 - 1/20
+5 DG.CI
+SISTEMES CONSTRUCTIUS INTERIORS
+DG.CI.01.1
+ELEMENTS VERTICALS P.BAIXA
+1/400 - 1/20
+DG.CI.01.2
+ELEMENTS VERTICALS P.PRIMERA
+1/400 - 1/20
+DG.CI.02.1
+ACABATS INTERIORS P.BAIXA
+1/400 - 1/20
+DG.CI.02.2
+ACABATS INTERIORS P.PRIMERA
+1/400 - 1/20
+DG.CI.03.1
+PAVIMENTS INTERIORS P.BAIXA
+1/400 - 1/20
+DG.CI.03.2
+PAVIMENTS INTERIORS P.PRIMERA
+1/400 - 1/20
+DG.CI.04.1
+CEL RASOS P.BAIXA
+1/400 - 1/20
+DG.CI.04.2
+CEL RASOS P.SEGONA
+1/400 - 1/20
+6 DG.CEE
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DG.CEE.01.0
+CONJUNT VASOS
+1/150
+DG.CEE.01.1
+DEFINICIÓ PISCINA VAS 1
+1/100
+DG.CEE.01.2
+DEFINICIÓ PISCINA VAS 2
+1/75
+DG.CEE.01.3
+DEFINICIÓ PISCINA VAS 3
+1/75
+DG.CEE.01.4
+DEFINICIÓ GEOMÈTRICA VASOS
+1/200
+DG.CEE.01.5
+DEFINICIÓ GEOMÈTRICA I PROFUNDITATS VAS I
+1/100
+DG.CEE.01.6
+DEFINICIÓ GEOMÈTRICA I PROFUNDITATS VAS II
+1/75
+DG.CEE.01.7
+DEFINICIÓ GEOMÈTRICA I PROFUNDITATS VAS III
+1/75
+DG.CEE.02.1
+DETALLS PERÍMETRES PISCINA VAS I
+1/20
+DG.CEE.02.2
+DETALLS PERÍMETRES PISCINA VAS II
+1/20
+DG.CEE.02.3
+DETALLS PERÍMETRES PISCINA VAS III
+1/20
+DG.CEE.03.1
+DEFINICIÓ ELEMENTS DE PISCINA
+1/20
+DG.CEE.04.1
+JARDINERIA
+1/300
+DG.CEE.05.1
+PENDENTS I PLUVIALS P.BAIXA
+1/300
+DG.CEE.05.2
+PENDENTS I PLUVIALS P.PRIMERA I SEGONA
+1/300
+DG.CEE.05.3
+PENDENTS I PLUVIALS P.COBERTA
+1/300
+DG.CEE.06.1
+PLANILLA ENLLUMENAT P.BAIXA
+1/300
+DG.CEE.06.2
+PLANILLA ENLLUMENAT EXTERIOR P.PRIMERA I SEGONA
+1/300
+DG.CEE.06.3
+PLANILLA ENLLUMENAT INTERIOR P.PRIMERA I SEGONA
+1/300
+DG.CEE.06.4
+DEFINICIO ENLLUMENAT EXTERIOR
+1/50
+DG.CEE.07.1
+PLANILLA MOBILIARI EXTERIOR P.BAIXA
+1/300
+DG.CEE.07.2
+DEFINICIÓ MOBILIARI EXTERIOR P.BAIXA
+1/50
+DG.CEE.08.1
+PLANILLA MOBILIARI EXTERIOR P.PRIMERA I SEGONA
+1/300
+DG.CEE.08.2
+DEFINICIÓ MOBILIARI EXTERIOR P.PRIMERA I SEGONA
+1/100 - 1/50
+DG.CEE.09.1
+ESQUEMA D'INTERVENCIÓ I APROXIMACIÓ BOMBERS
+1/500
+DG.CEE.09.2
+ESQUEMA D'INTERVENCIÓ I APROXIMACIÓ BOMBERS ZOOM
+1/300
+7 DG.FS
+FUSTERIA I SERRALLERIA
+DG.FS.01.1
+PLANILLA FUSTERIES EXTERIORS - PLANTA BAIXA
+1/300
+DG.FS.02.1
+FUSTERIES EXTERIORS I
+1/50
+DG.FS.02.2
+FUSTERIES EXTERIORS II
+1/50
+DG.FS.02.3
+FUSTERIES EXTERIORS III
+1/50
+DG.FS.03.1
+PLANILLA FUSTERIES EXTERIORS - PLANTA PRIMERA I SEGONA
+1/300
+DG.FS.04.1
+FUSTERIES EXTERIORS BAR
+1/50
+DG.FS.05.1
+PLANILLA FUSTERIES INTERIORS - PLANTA BAIXA
+1/300
+DG.FS.05.2
+PLANILLA FUSTERIES INTERIORS - PLANTA PRIMERA I SEGONA
+1/300
+DG.FS.06.1
+FUSTERIES INTERIORS 
+1/50
+DG.FS.07.1
+PLANILLA SERRALLERIA - PLANTA BAIXA
+1/300
+DG.FS.07.2
+PLANILLA SERRALLERIA - PLANTA PRIMERA I SEGONA
+1/300
+DG.FS.08.1
+SERRALLERIA PORTES I
+1/50
+DG.FS.08.2
+SERRALLERIA PORTES II
+1/50
+DG.FS.08.3
+SERRALLERIA BARANES I
+1/50
+DG.FS.08.4
+SERRALLERIA BARANES II - ELEMENTS SINGULARS
+1/50
+DG.FS.08.5
+SERRALLERIA BARANES PISCINA I TANCA
+1/50
+
+<!-- pàgina 5 -->
+
+8 DG.CS
+SISTEMES CONSTRUCTIUS DETALLS
+DG.CS.01.1
+SECCIÓ T01' 
+1/50
+DG.CS.02.1
+SECCIÓ L04'
+1/50
+DG.CS.03.1
+SECCIÓ L02'
+1/50
+DG.CS.04.1
+DETALLS SECCIÓ T01' 
+1/20
+DG.CS.05.1
+DETALLS SECCIÓ L04' A
+1/20
+DG.CS.06.1
+DETALLS SECCIÓ L04' B
+1/20
+DG.CS.07.1
+DETALLS SECCIÓ L02' 
+1/20
+DG.CS.08.1
+DEFINICIÓ ESCALA 1
+1/50
+DG.CS.08.2
+DEFINICIÓ ESCALA 2
+1/50
+DG.CS.08.3
+DEFINICIÓ ESCALA 3
+1/50
+DG.CS.08.4
+DEFINICIÓ ESCALA 4
+1/50
+9 DG.DI
+DEFINICIÓ INTERIOR
+DG.DI.01.0
+CONJUNT VESTUARIS
+1/150
+DG.DI.01.1
+DEFINICIÓ VESTUARIS I
+1/100
+DG.DI.01.2
+DEFINICIÓ VESTUARIS II
+1/100
+DG.DI.01.3
+DEFINICIÓ VESTUARIS EXTERIOR
+1/100 - 1/150
+DG.DI.01.4
+DEFINICIÓ MUR VESTUARIS
+1/20
+DG.DI.02.1
+DEFINICIÓ SALA POLIVALENT I VESTÍBUL
+1/100
+DG.DI.02.2
+DEFINICIÓ ACCÉS VESTÍBUL 
+1/100
+DG.DI.03.1
+DEFINICIÓ BAR
+1/100
+DG.DI.04.1
+DEFINICIÓ INFERMERIA POLIESPORTIU
+1/100
+DG.DI.05.1
+PLANILLA MOBILIARI PLANTA BAIXA
+1/300
+DG.DI.06.1
+MOBILIARI INTERIOR PLANTA BAIXA I
+1/50
+DG.DI.06.2
+MOBILIARI INTERIOR PLANTA BAIXA II
+1/50
+DG.DI.06.3
+MAMPARES BANYS PLANTA BAIXA
+1/50
+DG.DI.07.1
+PLANILLA MOBILIARI PLANTA PRIMERA I SEGONA
+1/300
+DG.DI.08.1
+MOBILIARI INTERIOR PLANTA PRIMERA I SEGONA
+1/50
+DG.DI.08.2
+MOBILIARI INTERIOR CUINA BAR
+1/50
+10 DG.E
+ESTRUCTURA
+11 DG.I
+INSTAL·LACIONS
+
+<!-- pàgina 7 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:5.000
+ESTAT ACTUAL
+SITUACIÓ (ORTOFOTO)
+DG.EA
+01.1
+N
+
+<!-- pàgina 8 -->
+
+Ajuntament
+Alfonso i Orfila
+Biblioteca F.
+de Maig
+Pavelló Primer
+Señora del Pilar
+Col·legi Nuestra
+Joan Font
+Espai
+Cal Pates
+Font de
+la Serra
+Font de
+del Boter
+Granja
+Pujol
+Torre
+Costa
+Torre
+Vilardell
+Casa
+la Colomina
+de
+Plaça
+la Filatura
+de
+Plaça
+de Can Palau
+Mausoleu romà
+Caterina
+Santa
+Tèxtil Besòs
+Centre esportiu
+de Sentmenat
+Deixalleria
+Ramoneda
+Casa Domènec
+de Can Sorts
+Zona esportiva
+Sentmenat
+Institut
+Can Sorts
+Escola
+Catalunya
+de
+Plaça
+Menna
+Sant
+de Sant Menna
+Campanar romànic
+Dalt
+de
+Plaça
+la Vila
+de
+Plaça
+de la Riba
+Can Castellet
+el Coro
+Parc de la Riera
+Can Baixeres
+Can Palau
+Can Peric
+a
+d
+e
+n
+o
+Can Vilar
+m
+a
+R
+Cal Milionari
+n
+a
+C
+r
+o
+d
+i
+s
+o
+C
+la Colomina
+Can Guixer
+e
+d
+t
+n
+e
+r
+r
+o
+Can Baixeres
+Can Palau
+Can Sorts
+T
+t
+a
+n
+e
+m
+t
+n
+e
+S
+e
+d
+a
+r
+e
+i
+R
+t
+e
+l
+l
+e
+t
+s
+a
+C
+n
+a
+C
+u
+a
+l
+a
+P
+n
+a
+C
+t
+a
+n
+e
+m
+t
+n
+e
+S
+e
+d
+a
+r
+e
+i
+R
+c
+i
+r
+e
+P
+n
+a
+C
+l
+a
+u
+g
+i
+a
+B
+n
+a
+C
+s
+t
+r
+o
+S
+n
+a
+C
+e
+d
+c
+s
+o
+B
+u
+a
+l
+a
+P
+n
+a
+C
+e
+d
+c
+s
+o
+B
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:5.000
+ESTAT ACTUAL
+SITUACIÓ
+DG.EA
+01.2
+N
+
+<!-- pàgina 9 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:750
+ESTAT ACTUAL
+EMPLAÇAMENT GENERAL (ORTOFOTO)
+DG.EA
+02.1
+N
+
+<!-- pàgina 10 -->
+
+CAMÍ BOSC DE CAN SORTS
+AV. SALVADOR ESPRIU
+POLÍGON CAN VERNEDA
+TORRENT DEL COSIDOR
+CD SENTMENAT
+PAVELLÓ ESPORTIU CAN SORTS
+PISCINA CAN SORTS
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:750
+ESTAT ACTUAL
+EMPLAÇAMENT GENERAL (CARTOGRAFIA)
+DG.EA
+02.2
+N
+
+<!-- pàgina 11 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:10.000
+ESTAT ACTUAL
+PLANEJAMENT URBANÍSTIC
+DG.EA
+03.1
+N
+
+<!-- pàgina 12 -->
+
+Pal_tel.
+(Fusta)
+Registre
+Pal_tel.
+(Fusta)
+Banqueta de 0.150m, a la cota 210.650-210.70
+Registre
+Registre
+Portal d'accés
+al pavelló
+Embornal
+Embornal
+Escales
+Registres
+Registres
+Registre
+Registre
+Registres
+Registre
+Registre
+Registre
+Registre
+Registre
+Registre
+Clav.
+Reixa
+Porta
+d'accés.
+Registre
+aigua
+Cota a l'entrada
+210.776m.
+Cota a l'entrada
+210.650m.
+Registres
+aigua
+Registre
+gas
+Armari de
+serveis.
+Registre
+Registre tel.
+Registre
+gas
+Armari de
+serveis.
+Porta
+d'accés.
+Torre i
+armari elec.
+Registres
+Font
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Registre
+Registre
+Registre
+Clav.
+Cota del pavelló
+208.450m.
+Cota del pavelló
+208.468m.
+Cota del pavelló
+208.441m.
+Cota del pavelló
+208.469m.
+Sortida
+d'emergència.
+Sortida
+d'emergència.
+Sortida
+d'emergència.
+Registre
+Vestuaris.
+Registre
+Escales
+Rampa
+Rampa
+Rampa
+Porta d'accés
+a la piscina.
+Escales
+Porta.
+Porta.
+Porta.
+Porta.
+Porta.
+Porta.
+Porta.
+Porta.
+Porta.
+Porta.
+Registre
+Registre
+Porta d'accés
+a la piscina.
+Portes
+d'accés.
+Clav.
+Clav.
+Porta.
+Cota del banc
+208.800m.
+Cota del banc
+208.800m.
+Cota del banc
+208.800m.
+Cota de la grada
+213.875m.
+Cota del passadís dels
+vestuaris 210.089m.
+Cota de la grada
+213.895m.
+Cota del passadís dels
+vestuaris 210.089m.
+Cota del passadís dels
+vestuaris 210.100m.
+Cota de la grada
+213.908m.
+Clav.
+Reixa i canal de captació
+de l'aigua sobrant
+Escales
+Escales
+Escales
+Escales
+Escales
+Registres
+Registre
+Registre
+Registre
+Registre
+Registre
+Registre
+Reixa i canal de captació
+de l'aigua sobrant
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Escocell
+Registre
+Registre
+Escales
+Escales
+Cota sota sostre
+210.861m.
+Cota sota sostre
+210.285m.
+Cota sota sostre
+210.141m.
+Voladiu.
+Voladiu.
+Reixa
+Porta.
+Registre
+Portes
+d'accés al bar.
+Reixa
+208.26
+208.18
+208.01
+208.025
+208.10
+207.93
+208.10
+208.14
+208.17
+208.12
+207.80
+207.75
+207.50
+207.25
+206.90
+206.80
+206.70
+207.20
+207.50
+207.30
+207.30
+207.05
+207.15
+207.50
+207.80
+207.80
+207.75
+207.90
+208.03
+208.25
+207.85
+208.03
+208.06
+208.28
+208.05
+207.95
+208.45
+208.10
+208.26
+208.23
+208.25
+208.03
+208.10
+208.08
+208.02
+208.06
+208.15
+208.08
+208.20
+208.10
+208.30
+208.21
+208.22
+208.26
+208.35
+208.45
+208.37
+208.45
+208.49
+208.41
+208.29
+208.35
+208.44
+208.49
+208.96
+208.96
+208.70
+208.44
+208.83
+209.12
+208.25
+211.75
+208.25
+208.30
+208.23
+208.20
+208.11
+208.11
+208.08
+208.20
+208.20
+208.20
+208.20
+208.22
+208.20
+208.00
+208.26
+208.23
+208.17
+208.20
+208.14
+208.20
+208.18
+208.22
+208.18
+208.23
+208.28
+208.27
+208.18
+208.27
+208.10
+207.80
+208.14
+207.80
+207.85 207.88
+208.21
+208.53
+209.32
+209.97
+210.49
+210.78
+210.65
+209.90
+209.50
+209.45
+209.87
+209.60
+209.57
+209.69
+209.43
+209.34
+209.16
+208.89
+208.66
+208.39
+209.27
+208.40
+208.90
+208.97
+209.30
+209.36
+209.45
+209.17
+208.80
+209.12
+209.18
+208.38
+208.34
+209.10
+209.23
+208.55
+208.63
+208.57
+208.51
+208.53
+208.76
+208.69
+208.35
+208.35
+208.35
+208.38209.15
+209.28
+209.45
+208.40
+208.40
+206.23
+208.40
+206.41
+206.41
+208.40
+208.40
+208.40
+207.20
+207.01
+208.40
+208.40
+208.37
+208.39
+208.38
+208.43
+208.36
+208.37
+208.37
+208.37
+208.37
+208.38
+208.37
+208.38
+210.10
+208.38
+207.96
+208.26
+207.96
+207.95
+208.30
+208.32
+208.30
+207.96
+208.23
+208.47
+208.47
+208.41
+208.27
+208.29
+208.25
+210.65
+h:210.86
+h:210.14
+cota terrat 212.37
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+ESTAT ACTUAL
+TOPOGRÀFIC P.BAIXA
+DG.EA
+04.1
+
+<!-- pàgina 13 -->
+
+Cota del banc
+208.800m.
+Escales accés
+soterrani
+Porta.Embornal
+soterrani
+Embornal
+soterrani
+Embornal
+soterrani
+Embornal
+soterrani
+Embornal
+soterrani
+Embornal
+soterrani
+205.19
+205.19
+h:207.97
+205.21
+205.18
+205.12
+205.12
+205.20
+205.19
+205.09
+205.20
+205.14
+205.22
+205.22
+205.21
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+ESTAT ACTUAL
+TOPOGRÀFIC P.SOTERRANI
+DG.EA
+04.2
+
+<!-- pàgina 14 -->
+
++205.21
++205.19
++205.19
++205.20
++207.01
++207.02
++206.40
++208.32
++206.40
++206.40
++206.41
++208.32
++205.19
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+N
+ESTAT ACTUAL
+PLANTA SOTERRANI
+DG.EA
+05.1
+
+<!-- pàgina 15 -->
+
++208.41
++208.40
++208.40
++208.40
++210.09
++208.46
++208.19
++208.46
++208.24
++207.95
++208.46
++207.93
++208.23
++208.39
++208.36
++208.36
++208.36
++210.37
++209.29
++209.21
++209.00
++208.70
++210.39
++208.80
++208.80
++208.40
++208.41
++210.10
++208.20
++207.26
++208.03
++208.38
++209.15
++209.28
++209.18
++208.24
++208.50
++210.65
++208.41
++207.98
++208.06
++208.08
++209.22
++208.96
++206.92
++208.40
++206.00
++207.04
++208.67
++209.92
++210.49
++210.78
++210.10
++210.09
++210.58
++208.28
++208.08
++208.21
++208.41
++207.84
++208.46
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+ESTAT ACTUAL
+PLANTA BAIXA
+DG.EA
+05.2
+N
+
+<!-- pàgina 16 -->
+
++208.46
++210.09
++209.50
++210.10
++210.09
++212.20
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+N
+ESTAT ACTUAL
+PLANTA PRIMERA
+DG.EA
+05.3
+
+<!-- pàgina 17 -->
+
++213.88
++213.91
++213.94
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+N
+ESTAT ACTUAL
+PLANTA SEGONA
+DG.EA
+05.4
+
+<!-- pàgina 18 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+N
+ESTAT ACTUAL
+PLANTA COBERTA
+DG.EA
+05.5
+
+<!-- pàgina 19 -->
+
++205.21
++205.19
++205.19
++205.20
++207.01
++207.02
++206.40
++208.32
++206.40
++206.40
++206.41
++208.32
++205.19
+13,18
+4,41
+3,46
+3,55
+20,75
+5,53
+27,26
+11,30
+14,90
+26,80
+17,59
+15,17
+4,82
+8,26
+2,60
+24,10
+36,15
+5,42
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ESTAT ACTUAL
+PLANTA SOTERRANI ACOTADA
+DG.EA
+06.1
+N
+
+<!-- pàgina 20 -->
+
++208.41
++208.40
++208.40
++208.40
++210.09
++208.46
++208.24
++207.95
++208.46
++207.93
++208.23
++208.39
++208.36
++208.36
++208.36
++209.29
++209.21
++209.00
++208.70
++208.80
++208.80
++208.40
++208.41
++210.10
++208.03
++208.38
++209.15
++209.28
++209.18
+208.24
++208.50
++208.06
++208.08
++209.22
++208.96
++210.10
++210.09
++208.28
++208.08
++208.21
++208.41
+12,38
+0,80
+0,80
+4,08
+0,75
+1,06
+3,06
+0,86
+5,75
+2,77
+2,90
+2,49
+4,23
+21,12
+13,37
+2,48
+4,43
+21,87
+7,96
+1,86
+9,40
+4,08
+3,33
+6,82
+3,30
+2,45
+1,53
+8,51
+5,20
+34,17
+8,51
+5,40
+1,65
+0,75
+4,05
+25,79
+1,80
+9,66
+3,92
+0,45
+9,68
+22,58
+0,75
+19,18
+46,12
+60,02
+66,19
+52,41
++208.46
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ESTAT ACTUAL
+PLANTA BAIXA ACOTADA
+DG.EA
+06.2
+N
+
+<!-- pàgina 21 -->
+
++208.46
++210.09
++209.50
++210.10
++210.09
++212.20
+2,84 0,40
+4,76
+0,40
+4,41
+0,36
+10,33
+2,37
+7,96
+15,30
+32,05
+10,27
+21,87
+19,18
+11,48
+22,64
+3,12
+3,07
+3,07
+3,07
+3,12
+3,12
+3,12
+3,12
+3,12
+3,12
+1,86
+32,26
+8,51
+5,40
+0,58
+3,39
+9,70
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ESTAT ACTUAL
+PLANTA PRIMERA ACOTADA
+DG.EA
+06.3
+N
+
+<!-- pàgina 22 -->
+
+Quadre de superficies Planta Soterrani Piscina Sentmenat
+5. Logística
+5.. 0anteniment 9as 
+5.. 9as d
+intercanYi
+5.. ,nstalÃlacions
+Superficie útil
+Superficie construida
+.
+.
+.
+.
+.5
+5.. 0anteniment 9as 
+. m²
+. m²
+ m²
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ESTAT ACTUAL
+PLANTA SOTERRANI SUPERFÍCIES
+DG.EA
+07.1
+1
+
+<!-- pàgina 23 -->
+
+Quadre de superficies Planta Baixa Piscina Sentmenat
+1. Piscina
+1.1. Vas 1
+1.2. Vas 2
+1.3. PlatMa dura
+2. Serveis públic
+2.1. 7aTuilla
+2.2. ,nfermeria
+2.3. &ontrol
+3. Vestidors Piscina
+3.1. Vestidors masculins
+3.2. Vestidors femenins
+5. Logística Piscina
+5.1. 0agat]em Piscina
+8. Accés i circulació
+8.1. +all d
+entrada
+8.2. Zones de pas
+Superficie útil
+Superficie construida
+.86
+2.53
+644.2
+7.82
+65.27
+65.4
+1.26
+38.6
+54.
+2.24
+47.8
+11.57
+8.66
+3151.8
+5.2. ,nstalÃlacions Piscina
+1.4. Zona arbrada
+127.35
+6. Logística Poliesportiu
+6.1. 0agat]em Poliesportiu
+74.2
+8.24
+6.2. ,nstalÃlacions Poliesportiu
+7. Zona de restauració
+7.1. Bar
+68.6
+23.12
+7.2. &uina
+24.67
+7.3. 0agat]em
+5.6
+7.4. Ban\
+234.4m²
+56.68
+13.76
+57.23
+8.32
+121.45 m²
+4. Vestidors Poliesportiu
+4.1. Vestidors masculins
+4.2. Vestidors femenins
+3.85
+38.25
+6.1
+16.6
+6.3. Quadres elqctrics pavelló
+276.6
+8.3. Accés a vestidors
+118.5
+234.4
+m²
+exterior)
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
++(
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ESTAT ACTUAL
+PLANTA BAIXA SUPERFÍCIES
+DG.EA
+07.2
+1
+
+<!-- pàgina 24 -->
+
+Quadre de superficies Planta Primera Piscina Sentmenat
+1. Logística
+1.1. 0agat]em futEol
+2. Accés i circulació
+2.1. 7errassa
+Superficie útil
+Superficie construida
+6.1
+28.4
+336.14
+28.4
+6.1
+387.97
+ m²
+ m²
+ m²
+ m²
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ESTAT ACTUAL
+PLANTA PRIMERA SUPERFÍCIES
+DG.EA
+07.3
+1
+
+<!-- pàgina 25 -->
+
+208.80
+208.35
+209.20
+209.30
+209.50
+209.60
+209.45
+208.35
++0.00
+4.00
++2.82
+5.6
+9.56
+10.87
+207,95
+208.47
+208.45
++0.00
+4.00
++2.82
+5.6
+9.56
+10.87
+208.60
+207.797
+208.416
+213.985
+209.24
+205.20
+207,95
+208.47
+208.45
+1:300
+ESTAT ACTUAL
+SECCIONS LONGITUDINALS
+DG.EA
+08.1
+N
+SL01
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL01
+SL02
+SL02
+
+<!-- pàgina 26 -->
+
+210.36
+208.38
+208.66
+208.89
+209.16
+209.34
+209.43
+209.45
+210.10
+210.376
+208.404
+208.41
+205.20
++0.00
+4.00
++2.82
+5.6
+9.56
+10.87
+208,31
+207,95
+210.376
++0.00
+4.00
++2.82
+5.6
+9.56
+10.87
+1:300
+ESTAT ACTUAL
+SECCIONS TRANSVERSALS
+DG.EA
+08.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+ST02
+ST01
+ST02
+ST01
+ST03
+ST03
+
+<!-- pàgina 27 -->
+
+210.36
+209.45
+210.10
+207,95
+1:100
+ESTAT ACTUAL
+SECCIONS RELACIÓ EDIFICIS CONTIGUS
+DG.EA
+08.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+ST01
+ST02
+ST02
+ST01
+SL01
+SL01
+
+<!-- pàgina 28 -->
+
+S.E.
+ESTAT ACTUAL
+REPORTATGE FOTOGRÀFIC I
+DG.EA
+09.1
+01
+02
+03
+04
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+01
+02
+03
+04
+
+<!-- pàgina 29 -->
+
+S.E.
+ESTAT ACTUAL
+REPORTATGE FOTOGRÀFIC II
+DG.EA
+09.2
+05
+06
+07
+08
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+05
+06
+07
+08
+
+<!-- pàgina 30 -->
+
+S.E.
+ESTAT ACTUAL
+REPORTATGE FOTOGRÀFIC III
+DG.EA
+09.3
+11
+13
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+10
+12
+10
+11
+12
+13
+
+<!-- pàgina 32 -->
+
+reomplert
+escapçar de cota 208,40 a 207,7
+reomplert
+escapçar 
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ENDERROC I OBRA NOVA
+PLANTA SOTERRANI
+DG.EN
+01.1
+N
+ENDERROC
+OBRA NOVA
+OBRA NOVA
+E: 1/750
+ENDERROC
+E: 1/750
+
+<!-- pàgina 33 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ENDERROC I OBRA NOVA
+PLANTA BAIXA
+DG.EN
+01.2
+N
+ENDERROC
+OBRA NOVA
+OBRA NOVA
+E: 1/750
+ENDERROC
+E: 1/750
+
+<!-- pàgina 34 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ENDERROC I OBRA NOVA
+PLANTA PRIMERA
+DG.EN
+01.3
+N
+ENDERROC
+OBRA NOVA
+OBRA NOVA
+E: 1/750
+ENDERROC
+E: 1/750
+
+<!-- pàgina 35 -->
+
+1:200
+ENDERROC I OBRA NOVA
+SECCIONS LONGITUDINALS
+DG.EN
+02.1
+N
+SL01
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL01
+SL02
+SL02
+ENDERROC
+OBRA NOVA
+
+<!-- pàgina 36 -->
+
+1:200
+ENDERROC I OBRA NOVA
+SECCIONS TRANSVERSALS
+DG.EN
+02.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+ST01
+ST01
+ST02
+ST02
+ENDERROC
+OBRA NOVA
+
+<!-- pàgina 37 -->
+
+208.23
+208.25
+208.03
+208.10
+208.08
+208.02
+208.06
+208.15
+208.08
+208.20
+208.10
+208.30
+208.21
+208.22
+208.26
+208.35
+208.45
+208.37
+208.45
+208.49
+208.41
+208.29
+208.35
+208.44
+208.49
+208.96
+208.96
+208.70
+208.44
+208.83
+209.12
+208.25
+211.75
+208.25
+208.30
+208.23
+208.20
+208.11
+208.11
+208.08
+208.20
+209.90
+209.50
+209.45
+209.87
+209.60
+209.57
+209.69
+209.43
+209.34
+209.16
+208.89
+208.66
+208.39
+209.27
+208.40
+208.90
+208.97
+209.30
+209.36
+209.45
+209.17
+208.80
+209.12
+209.18
+208.38
+208.34
+209.10
+209.23
+208.55
+208.63
+208.57
+208.51
+208.53
+208.76
+208.69
+208.35
+208.35
+208.35
+208.38209.15
+209.28
+209.45
+208.40
+208.40
+206.23
+206.41
+206.41
+208.40
+208.40
+207.20
+207.01
+208.37
+208.38
+208.43
+208.36
+204.90
+208.38
+208.37
+208.38
+210.10
+208.38
+207.96
+208.26
+207.96
+207.95
+208.30
+208.32
+208.30
+207.96
+208.23
+h:210.86
+h:210.14
+cota terrat 212.37
++ 0,80 / + 1,00
++ 1,00 / + 1,20
++ 1,20 / + 1,40
++ 0,80 / + 1,00
++ 0,60 / + 0,80
++ 0,60 / + 0,80
++ 1,40 / + 1,60
++ 1,40 / + 1,60
++ 1,40 / + 1,60
++ 1,20 / + 1,40
++ 1,60 / + 1,80
++ 1,60 / + 1,80
++ 1,80 / + 2,00
++ 2,00 / + 2,20
++ 1,40 / + 1,60
++ 1,60 / + 1,80
++ 2,00 / + 2,20
++ 1,80 / + 2,00
++ 2,20 / + 2,40
++ 1,80 / + 2,00
++ 2,00 / + 2,20
++ 2,20 / + 2,40
++ 2,40 / + 2,60
++ 2,60 / + 2,80
++ 0,40 / + 0,60
++ 0,40 / + 0,60
++ 2,00 / + 2,20
++ 1,80 / + 2,00
+204.90
+204.90
++ 2,20 / + 2,40
++ 2,20 / + 2,40
++ 0,80 / + 1,00
++ 2,60 / + 2,80
+MOVIMENT DE TERRES  ENDERROCS
+MOVIMENT DE TERRES
++ 0,20 / + 0,60
++ 0,60 / + 0,80
++ 1,00 / + 1,20
++ 1,20 / + 1,40
++ 1,40 / + 1,60
++ 1,60 / + 1,80
++ 1,80 / + 2,00
++ 2,00 / + 2,20
++ 2,20 / + 2,40
++ 2,40 / + 2,60
+10.40
+25.21
+362.25
+123.35
+m2
+m2
+m2
+m2
+433.17m2
+104.34m2
+271.10m2
+75.70 m2
+103.08m2
+256.51m2
+212.14m2
+448.96m2
++ 2,80 / + 5,00
+10.40 m2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+ENDERROC I OBRA NOVA
+MOVIMENT DE TERRES - PLANTA
+DG.EN
+03.1
+N
+
+<!-- pàgina 38 -->
+
+208.30
+209.90
+207.90
+208.50
+207.60
+211.00
+211.40
+209.20
+209.20
+208.85
+206.40
+204.90
+208.10
+208.30
+209.80
+207.90
+208.50
+207.60
+209.20
+209.20
+208.85
+206.40
+204.90
+208.10
+209.70
+209.20
+207.60
+211.15
+208.85
+205.20
+208.10
+207.90
+208.50
+1:200
+ENDERROC I OBRA NOVA
+MOVIMENT DE TERRES - SECCIONS GENERALS
+DG.EN
+04.1
+N
+SL03
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL03
+SL01
+SL02
+SL02
+SL01
+
+<!-- pàgina 40 -->
+
+CAMÍ BOSC DE CAN SORTS
+AV. SALVADOR ESPRIU
+POLÍGON CAN VERNEDA
+TORRENT DEL COSIDOR
+CD SENTMENAT
+PAVELLÓ ESPORTIU CAN SORTS
+PISCINA CAN SORTS
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:750
+PROPOSTA ARQUITECTÒNICA
+EMPLAÇAMENT GENERAL (CARTOGRAFIA)
+DG.A
+01.1
+N
+
+<!-- pàgina 41 -->
+
+1:2000
+PROPOSTA ARQUITECTÒNICA
+ESQUEMES DE GENERACIÓ
+DG.A
+02.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1
+2
+3
+4
+5
+1
+2
+3 i 4
+5
+SECCIONS
+PLANTES
+
+<!-- pàgina 42 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA IMPLANTACIÓ
+DG.A
+03.0
+PC
+
+<!-- pàgina 43 -->
+
++210.09
++208.46
++208.19
++208.46
++208.20
++207.26
++210.65
++208.41
++206.00
++207.04
++208.67
++209.92
++210.78
++210.10
++210.09
++207.84
++210.65
++208.41
++210.78
++208.46
++210.37
++208.50
++208.50
++209.50
++208.40
++208.50
++208.45
++208.25
++208.05
++208.50
++207.90
++207.90
++208.45
++209.00
++208.72
+4%
+8%
+4%
+2%
+2%
+8%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+4%
+4%
++208.50
++210.10
++208.20
+10%
+2%
++210.40
++207.90
++207.90
++208.50
++208.26
++208.10
++208.26
++208.03
++208.25
++207.90
++207.75
++207.30
++207.80
++208.10
++208.00
++209.53
+209.45
+209.43
+209.34
+209.16
+208.89
+208.66
+208.39
+209.03
+208.96
+208.85
+209.23
+208.18
+208.03
+208.06
+208.46
+208.57
+208.51
+208.41
+208.49
+208.38
+8%
+2%
+8%
+2%
+2%
+5%
+208.30
+8%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+PROPOSTA ARQUITECTÒNICA
+PLANTA BAIXA GENERAL
+DG.A
+03.1
+N
+PB
+
+<!-- pàgina 44 -->
+
++210.09
++208.46
++208.19
++208.46
++208.20
++207.26
++210.65
++208.41
++206.00
++207.04
++208.67
++209.92
++210.78
++210.10
++210.09
++207.84
++210.65
++208.41
++210.78
++208.46
++210.37
++208.45
++211.42
++212.50
++211.45
++212.50
++211.40
++211.00
++211.35
++211.45
++212.50
++212.50
++211.00
++211.20
++211.20
++211.35
++211.35
++211.20
++211.20
++211.20
++211.20
++211.31
++211.20
++210.75
++211.20
++210.80
++210.70
++210.20
++210.00
++211.35
++211.35
++211.30
++211.05
++211.30
++211.60
++210.90
++210.80
++210.80
++210.91
++210.80
++211.25
++211.28
++211.25
++211.25
++211.00
++210.20
++209.88
++209.76
++209.60
++210.70
++212.50
++210.70
++210.50
++210.85
+212.45+
++208.40
++208.25
++208.05
+40%
+40%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+4%
+4%
+4%
+1.5%
+2%
+1.5%
+4%
+4%
+3.5%
+3.5%
+3.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+3.5%
+1.5%
+3.5%
+1.5%
+1.5%
+1.5%
+8%
+8%
+1,5%
+4%
+4%
+1.5%
+1,5%
+4.3%
+6%
+4%
+4%
+4%
+10%
+1.5%
+1.5%
+1.5%
+4%
++208.50
+209.45
+209.43
+209.34
+209.16
+208.89
+208.66
+208.39
+209.03
+208.96
+208.85
+209.23
+208.18
+208.03
+208.06
+208.46
+208.57
+208.51
+208.41
+208.49
+8%
+2%
+8%
+2%
++208.20
++210.00
++210.10
+4%
++208.26
++208.10
++208.26
++208.03
++208.25
++207.90
++207.75
++207.30
++207.80
++208.10
++208.00
+2%
++209.53
++211.00
++210.20
++210.60
++210.30
++210.20
++209.98
+2%
+5%
+3.5%
+2%
+8%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA PRIMERA GENERAL
+DG.A
+03.2
+P01
+
+<!-- pàgina 45 -->
+
++213.94
++213.88
++210.37
++214.00
++214.00
++211.35
++210.70
++210.20
++210.00
++211.30
++211.60
++210.20
++209.88
++209.76
++209.60
++210.70
+40%
+40%
+1.5%
+4%
+4%
+4.3%
+4%
+4%
+4%
+8%
+2%
+8%
+2%
++210.00
+4%
++209.53
++210.20
++210.60
++210.20
++209.98
+2%
+5%
++212.50
+212.45+
+1.5%
++208.45
++211.42
++212.50
++211.45
++212.50
++211.40
++211.00
++211.35
++211.45
++212.50
++212.50
++211.00
++211.20
++211.20
++211.35
++211.35
++211.20
++211.20
++211.20
++211.20
++211.31
++211.20
++210.75
++211.20
++210.80
++211.35
++211.30
++211.05
++210.90
++210.80
++210.80
++210.91
++210.80
++211.25
++211.28
++211.25
++211.25
++211.00
++210.70
++210.50
++210.85
++208.40
++208.25
++208.05
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+4%
+4%
+4%
+3.5%
+1.5%
+3.5%
+3.5%
+3.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+3.5%
+3.5%
+1.5%
+8%
+8%
+1,5%
+4%
+4%
+1.5%
+1,5%
+6%
+4%
+10%
+1.5%
+1.5%
++208.50
+209.45
+209.43
+209.34
+209.16
+208.89
+208.66
+208.39
+209.03
+208.96
+208.85
+209.23
+208.18
+208.03
+208.06
+208.46
+208.57
+208.51
+208.41
+208.49
++208.20
++211.00
++210.10
++208.26
++208.10
++208.26
++208.03
++208.25
++207.90
++207.75
++207.30
++207.80
++208.10
++208.00
++215.35
+1.5%
+1.5%
+1.5%
+1.5%
+8%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA SEGONA GENERAL
+DG.A
+03.3
+P02
+
+<!-- pàgina 46 -->
+
++213.94
++213.88
++214.00
++210.37
+9%
+9%
+1,5%
+9%
++211.35
++216.35
++216.35
++216.95
++216.95
++215.35
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA COBERTA GENERAL
+DG.A
+03.4
+PC
+
+<!-- pàgina 47 -->
+
++208.46
++208.46
++208.50
++208.50
++209.50
++208.40
++208.50
++208.45
++208.25
++208.05
++208.50
++207.90
++207.90
++208.45
++209.00
++208.72
+4%
+8%
+4%
+2%
+2%
+8%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+4%
+4%
++208.50
++210.10
++208.20
+10%
+2%
++210.40
++207.90
++207.90
++208.50
++208.26
++209.53
+208.18
+208.03
+208.06
+208.46
+208
+208.38
+2%
+2%
+5%
+208.30
+8%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:200
+PROPOSTA ARQUITECTÒNICA
+PLANTA BAIXA ARQUITECTURA
+DG.A
+04.1
+N
+
+<!-- pàgina 48 -->
+
++208.45
++211.42
++212.50
++211.45
++212.50
++211.40
++211.35
++211.45
++212.50
++212.50
++211.20
++211.20
++211.35
++211.35
++211.20
++211.20
++211.20
++211.20
++211.31
++211.20
++210.75
++211.20
++210.80
++210.70
++210.20
++210.00
++211.35
++211.35
++211.30
++211.05
++211.60
++210.90
++210.80
++210.80
++210.91
++210.80
++211.25
++211.28
++211.25
++211.25
++211.00
++212.50
++210.70
++210.50
++210.85
+212.45+
+208.40
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+4%
+4%
+4%
+2%
+1.5%
+4%
+4%
+3.5%
+3.5%
+3.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+3.5%
+1.5%
+3.5%
+1.5%
+1.5%
+1.5%
+8%
+8%
+1,5%
+4%
+4%
+1.5%
+1,5%
+6%
+4%
+4%
+10%
+1.5%
+1.5%
+4%
++208.50
+208.03
+208.06
+208.46
+208.57
+208.51
+208.49
+8%
+2%
+8%
+2%
++208.20
++210.10
+4%
+2%
++209.53
++211.00
++210.20
++210.30
+2%
+5%
+3.5%
+2%
+8%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:200
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA PRIMERA ARQUITECTURA
+DG.A
+04.2
+
+<!-- pàgina 49 -->
+
+9%
+9%
+1,5%
+9%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:200
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA COBERTA ARQUITECTURA
+DG.A
+04.3
+
+<!-- pàgina 50 -->
+
+5,61
+4,43
+2,00
+6,00
+1,50
+6,00
+1,50
+6,00
+8,32
+2,84
+6,90
+3,92
+1,86
+7,41
+2,89
+4,17
+2,12
+26,00
+4,35
+1,40
+7,69
+1,73
+7,56
+3,84
+4,35
+2,90
+33,50
+21,33
+5,96
+8,86
+21,51
+6,01
+2,95
+1,30
+3,70
+3,70
+3,70
+3,70
+3,70
+3,70
+2,21
+9,20
+1,79
+4,26
+6,44
+2,83
+2,38
+2,57
+4,47
+4,44
+6,37
+8,82
+11,97
+6,83
+5,30
+3,76
+4,32
+4,25
+2,66
+12,21
+5,41
+23,42
+14,77
+4,39
+2,08
+1,95
+5,30
+2,64
+3,32
+6,49
+11,05
+4,72
+1,76 1,92
+6,51
+11,09
+26,59
+29,78
+5,45
+7,67
+2,20
+4,19
+2,02
+4,33
+5,81
+4,89
+4,09
+3,55
+14,39
+9,06
+9,21
+9,61
+0,00
+3,50
+12,57
+2,80
+2,39
+2,31
+3,68
+3,56
+6,05
+13,07
+17,67
+8,62
+10,11
+12,23
+2,04
+4,81
+9,16
+8,13
+4,97
+3,10
+1,23
+9,78
+6,42
+5,27
+3,66
+3,31
+9,30
+5,01
+8,33
+30,63
+5,30
+14,88
+11,97
+9,00
+4,36
+3,72
+12,01
+11,96
+73,45
+2,27
+6,74
+14,82
+3,37
+27,22
+3,13
+2,57
+62,83
+0,50
+1,32
+0,83
+2,50
+1,50
+2,50
+2,50
+13,89
+13,14
+6,33
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+PROPOSTA ARQUITECTÒNICA
+PLANTA BAIXA - ACOTADA
+DG.A
+05.1
+N
+
+<!-- pàgina 51 -->
+
+2,78
+1,50
+1,20
+6,00
+6,00
+1,20
+3,89
+2,20
+2,51
+24,89
+4,03
+4,94
+5,45
+25,49
+4,21
+6,78
+9,38
+5,19
+17,93
+10,53
+1,75
+4,86
+1,78
+7,05
+2,70
+7,80
+1,50
+2,33
+6,35
+3,40
+9,30
+6,00
+1,50
+5,97
+22,09
+6,27
+2,55
+4,20
+5,72
+24,88
+4,00
+4,29
+2,88
+18,95
+13,54
+14,75
+20,16
+17,37
+10,01
+15,26
+14,69
+4,39
+4,43
+3,00
+3,69
+11,50
+9,24
+9,24
+6,87
+9,26
+29,69
+17,93
+8,34
+10,19
+12,97
+9,15
+48,32
+72,76
+4,52
+67,89
+12,13
+10,05
+16,36
+44,39
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA PRIMERA - ACOTADA
+DG.A
+05.2
+
+<!-- pàgina 52 -->
+
+3,15
+1,75
+1,50
+1,20
+6,00
+6,00
+1,20
+17,93
+10,53
+6,00
+1,50
+5,97
+22,09
+6,27
+2,55
+4,20
+5,72
+24,88
+4,00
+4,33
+2,88
+2,20
+1,50
+14,21
+4,25
+3,38
+5,43
+6,50
+4,86
+1,78
+7,21
+2,30
+5,46
+2,03
+3,37
+3,38
+4,53
+3,32
+7,12
+3,30
+2,40
+2,15
+4,86
+1,12
+5,22
+0,89
+2,20
+24,89
+4,03
+4,94
+5,45
+25,49
+4,21
+18,95
+13,54
+14,75
+20,16
+17,37
+10,01
+15,26
+14,69
+4,39
+4,43
+3,00
+3,69
+11,50
+9,24
+9,24
+29,69
+17,93
+8,34
+10,19
+12,97
+9,15
+30,75
+73,23
+12,13
+22,16
+5,88
+67,21
+29,50
+8,92
+12,55
+17,77
+31,85
+12,01
+6,31
+8,50
+7,80
+2,65
+1,50
+8,06
+30,63
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA SEGONA - ACOTADA
+DG.A
+05.3
+
+<!-- pàgina 53 -->
+
+1,20
+7,80
+19,38
+30,80
+28,55
+9,00
+20,95
+14,21
+4,25
+3,38
+5,43
+2,78
+1,50
+1,20
+6,00
+6,00
+1,20
+3,89
+2,20
+2,51
+24,89
+4,03
+4,94
+5,45
+25,49
+4,21
+6,78
+9,38
+5,19
+17,93
+10,53
+1,75
+4,86
+1,78
+7,05
+2,70
+7,80
+1,50
+2,33
+6,35
+3,40
+9,30
+6,00
+1,50
+5,97
+22,09
+6,27
+2,55
+4,20
+5,72
+24,88
+4,00
+4,29
+2,88
+18,95
+13,54
+14,75
+20,16
+17,37
+10,01
+15,26
+14,69
+4,39
+4,43
+3,00
+3,69
+11,50
+9,24
+9,24
+6,87
+9,26
+29,69
+17,93
+8,34
+10,19
+12,97
+9,15
+73,23
+67,21
+4,40
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+N
+PROPOSTA ARQUITECTÒNICA
+PLANTA COBERTA - ACOTADA
+DG.A
+05.4
+
+<!-- pàgina 54 -->
+
+6.2.
+1.1
+2.2.
+2.1.
+3.4
+6.1.
+3.1.
+1.3.
+1.2.
+3.2.
+3.3.
+3.5.
+5.1.
+5.2.
+5.2.
+3.6.
+3.10.
+7.3.
+7.2.
+7.1.
+2.3.
+2.4.
+2.5.
+1.2.
+3.7.
+5.1.
+5.1.
+4.3.
+4.2.
+6.2.
+4.1.
+2.6.
+3.8.
+3.9.
+4.3.
+Quadre de superficies Planta Bai[a
+5. CIRC8/ACIÐ I P2R;AD(S
+5.1. Distribuidor
+2. S(RV(IS PISCINA
+2.1. Vestidors I
+238.50
+1. (SPAI 7ËCNIC PISCINA
+351.89 m²
+5.2. Zones de pas i estada
+3. (SPAIS C2M8NS
+3.1. Vestíbul
+3.2. Banys
+1.1. Instal·lacions piscina
+236.77
+1.2. Galeria tècnica
+40.22
+72.99
+3.3. Consergeria i control
+3.4. Vestidor consergeria
+347.37
+49.65
+36.15
+18.70
+9.60
+223.46
+107.05
+232.82
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+2.2. Vestidors II
+85.62
+ m²
+2.3. Vestidor familiar I
+14.16 m²
+2.4. Vestidor familiar II
+13.32 m²
+3.6. Sala de reunió
+ m²
+4.1. Magatzem
+ m²
+3.5. Sala polivalent
+108.58 m²
+6. Z2N(S (;7(RI2RS
+6.1. Pati poliesportiu
+6.2. Pati piscina
+330.23
+176.35
+153.88
+ m²
+ m²
+ m²
+7. 8RBANI7ZACIÐ
+7.1. Parquing
+7.2. Accés
+297.47
+41.45
+155.28
+ m²
+ m²
+ m²
+727A/ S8P. Ô7I/
+1202.43 m²
+7.3. Rampa general
+100.74 m²
+4. /2GÌS7ICA
+41.21 m²
+4.2. Quartet de neteja i residus
+9.36
+ m²
+(DI)ICACIÐ
+1.3. Sota vas piscina gran
+74.90 m²
+727A/ S8P. C2NS7R8ÎDA
+1488.54 m²
+8RBANI7ZACIÐ
+116.41
+computa 1/2
+727A/ S8P. IN7(RV(NCIÐ
+627.70 m²
+4.3. Instal·lacions
+16.31 m²
+3.7. Infermeria poliesportiu
+ m²
+8.36
+8.96
+7.49
+ m²
+ m²
+2.5. Infermeria
+2.6. Magatzem de piscina
+44.92
+15.53
+3.8. Magatzem entitat 1
+3.9. Magatzem entitat 2
+3.10. Magatzem entitat 3
+33.87
+45.85
+27.65
+ m²
+ m²
+ m²
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+PROPOSTA ARQUITECTÒNICA
+PLANTA BAIXA - SUPERFÍCIES
+DG.A
+06.1
+N
+
+<!-- pàgina 55 -->
+
+4.1.
+2.1.
+2.2.
+2.3.
+3.1.
+3.3.
+4.3.
+2.4.
+3.4.
+3.4.
+3.4.
+3.3.
+3.2.
+3.2.
+3.2.
+3.2.
+4.5.
+4.4.
+4.5.
+4.2.
+4.2.
+3.5.
+3.5.
+4uadre de superficies Planta Primera
+4. &,R&8/$&,Ð , $/TRE6
+4.1. Rampa accés general
+4.2. Rampa accés piscina
+313.57
+101.46
+44.44 m²
+ m²
+ m²
+ m²
+ m²
+ m²
+2. V$626 P,6&,N$
+2.1. Vas gran (p.2,20m)
+2.2. Vas mitjà (p.1,20m)
+2.3. Vas infantil (p. 0,50m)
+3. Z2N$ ''E6T$'$ P,6&,N$
+3.1. Zona gespa
+3.4. Platja dura
+ m²
+ m²
+ m²
+530.19
+998.99
+2295.07
+171.35
+93.85
+304.22
+474.18
+ m²
+8R%$N,TZ$&,Ð
+ m²
+3073.47
+T2T$/ 68P. ,NTERVEN&,Ð
+4.3. Escala vestuaris
+ m²
+8.25
+14.71 m²
+2.4. Passera submergida
+ m²
+3.2. Zona picnic
+ m²
+3.3. Talusos d'estada
+560.84
+51.31
+4.4. Zona socorrista
+ m²
+12.36
+4.5. Zona dutxes
+ m²
+18.41
+ m²
+3.5. Talusos perimetrals
+153.74
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+PROPOSTA ARQUITECTÒNICA
+PLANTA PRIMERA - SUPERFÍCIES
+DG.A
+06.2
+N
+
+<!-- pàgina 56 -->
+
+2.1.
+3.1.
+4.1.
+4.2.
+1.1.
+4.3.
+1.4.
+1.2.
+1.2.
+1.3.
+4uaGre Ge superIicies Planta 6egona
+3. TERR$66$ B$R
+3.1. Terrassa general
+175.57
+112.84 m²
+4. $CCE626 , C,RC8/$C,Ð
+4.1. Escales Bar
+4.2. Rampa piscina
+175.57
+4.3. Escales Futbol
+127.96
+49.37
+16.17
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+ m²
+computa 1/2
+T2T$/ 68P. C2N6TR8Î'$
+ m²
+1. =2N$ 'E RE6T$8R$C,Ð
+1.1. Bar
+1.2. Cuina
+1.3. Banys
+1.4. Magatzems
+ m²
+138.19
+2. =2NE6 P2R;$'E6
+2.1. Porxo Bar
+18.09
+18.09
+ m²
+ m²
+9.05
+T2T$/ 68P. ÔT,/
+ m²
+121.89
+E',F,C$C,Ð
+8RB$N,T=$C,Ð
+T2T$/ 68P. ,NTER9ENC,Ð
+ m²
+303.53
+62.42
+63.68
+14.48
+7.92
+26.77
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+PROPOSTA ARQUITECTÒNICA
+PLANTA SEGONA - SUPERFICIES
+DG.A
+06.3
+N
+
+<!-- pàgina 57 -->
+
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+4,00
+1,80
+1,50m
+1,50m
+1,10
++h:-0,65
+1,60
+1,42
+1,50m
+0,80
+1,50m
+0,78
+0,95
+2,50
+4%
+10%
+4%
+4%
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,20
+1,20
+1,20
+1,20
+2,47
+1,31
+0,90
+0,80
+1,80
+1,80
+0,90,70
+0,90
+0,80
+1,20
+1,20
+0,90
+0,85
+2,03
+0,80
+0,80
+0,80
+0,80
++h:2,50
++h:2,30
++h:2,50
++h:2,50
++h:2,30
++h:2,50
++h:3,50
++h:3,50
++h:3,50
++h:3,50
++h:3,50
++h:3,50
++h:2,50
++h:2,50
++h:2,50
++h:2,50
++h:2,50
++h:2,30
++h:3,50
++h:3,50
++h:3,50
++h:3,00
+0,80
+1,50m
++h:2,50
+1,50m
+1,25
+0,80
+1,82
++h:3,50
+1,99
+1,50m
+1,50m
+1,50
+2,65
+4,00
+0,90
+1,50m
+1,50m
++h:2,61
++h:2.25
++h:1,86
++h:2,85
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
++h:1,47
++h:1,08
++h:1,08
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+PROPOSTA ARQUITECTÒNICA
+ESQUEMA ACCESSIBILITAT - PLANTES
+DG.A
+06.4
+N
+PLANTA BAIXA
+PLANTA BAIXA
+
+<!-- pàgina 58 -->
+
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+211.35
+3.5%
+212.50
+1.5%
+208.47
+208.50
+208.50
+208.50
+207.90
+212.48
+214.00
+211.20
+214.00
+210.90
+211.20
+209.70
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+208.66
+210.60
+210.25
+210.10
+210.30
+209.53
+210.80
+209.50
+211.20
+211.30
+209.00
+212.50
+208.72
+4%
+4%
+208.50
+208.25
+208.05
+1.5%
+208.25
+1:250
+PROPOSTA ARQUITECTÒNICA
+SECCIONS TRANSVERSALS GENERALS I
+DG.A
+07.1
+N
+ST02
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+ST02
+ST01
+ST01
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 59 -->
+
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+210.10
+210.10
+214.00
+208.47
+214.00
+214.00
+208.50
+8%
+2%
+8%
+2%
+8%
+2%
+4%
+NIVELL GRADA
+NIVELL PASSADIS
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+3.5%
+6%
+208.47
+214.00
+208.50
+208.50
+208.50
+212.50
+209.90
+211.35
+211.20
+214.00
+211.32
+211.00
+214.00
+211.43
+1:250
+PROPOSTA ARQUITECTÒNICA
+SECCIONS TRANSVERSALS GENERALS II
+DG.A
+07.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+ST04
+ST03
+ST03
+ST04
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 60 -->
+
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+209.50
+210.65
+211.20
+211.50
+212.50
+211.15
+211.40
+209.75
+211.50
+211.27
+211.50
+212.50
+209.43
+209.45
+209.16
+208.89
+208.66
+208.38
+209.34
+210.37
+210.10
+214.00
+211.45
+211.20
+211.50
+207.90
+207.20
+209.70
+211.40
+211.50
+212.50
+212.50
+1:250
+PROPOSTA ARQUITECTÒNICA
+SECCIONS LONGITUDINALS GENERALS I
+DG.A
+07.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL02
+SL01
+SL02
+SL01
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 61 -->
+
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+208.75
+208.50
+212.50
+212.50
+211.50
+208.50
+210.37
+210.10
+214.00
+212.50
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+210.38
+210.10
+214.00
+208.50
+211.50
+208.50
+208.50
+208.45
+212.50
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+208.50
+212.50
+211.50
+208.50
+208.50
+212.50
+214.00
+210.00
+1:250
+PROPOSTA ARQUITECTÒNICA
+SECCIONS LONGITUDINALS GENERALS II
+DG.A
+07.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL03
+SL04
+SL04
+SL03
+SL05
+SL05
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 62 -->
+
+3,10
+2,95
+3,50
+2,58
+3,00
+2,50
+3,80
+2,50
+208.66
+210.60
+210.25
+210.10
+210.30
+209.53
+210.80
+209.50
+211.20
+211.30
+209.00
+212.50
+208.72
+4%
+4%
+208.50
+208.25
+208.05
+1.5%
+1:200
+PROPOSTA ARQUITECTÒNICA
+SECCIONS TRANSVERSALS I
+DG.A
+08.1
+N
+ST02
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+ST02
+ST01
+ST01
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 63 -->
+
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+210.10
+210.10
+214.00
+08.47
+214.00
+214.00
+208.50
+8%
+2%
+8%
+2%
+8%
+2%
+4%
++0.00 (208.50)
++1.60 (210.10)
++2.70 (211.20)
++3.00 (211.50)
++4.00 (212.50)
++5.50 (214.00)
++7.90 (216.40)
++8.50 (217.00)
++9.46 (217.96)
++10.77 (219.27)
+3.5%
+6%
+08.47
+1,41
+2,58
+3,00
+2,92
+214.00
+208.50
+208.50
+208.50
+212.50
+209.90
+211.35
+211.20
+214.00
+211.32
+211.00
+214.00
+211.43
+1:200
+PROPOSTA ARQUITECTÒNICA
+SECCIONS TRANSVERSALS II
+DG.A
+08.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+ST04
+ST03
+ST03
+ST04
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 64 -->
+
+209.50
+210.65
+211.20
+211.50
+212.50
+211.15
+211.40
+209.75
+211.50
+211.27
+211.50
+212.50
+209.43
+209.45
+209.16
+208.89
+208.66
+208.38
+209.34
+210.10
+214.00
+211.45
+211.20
+211.50
+207.90
+207.20
+209.70
+211.40
+211.50
+212.50
+212.50
+1:200
+PROPOSTA ARQUITECTÒNICA
+SECCIONS LONGITUDINALS I
+DG.A
+08.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL02
+SL01
+SL02
+SL01
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 65 -->
+
+208.75
+208.50
+212.50
+212.50
+211.50
+208.50
+210
+210.10
+214.00
+2,10
+3,50
+3,90
+2,50
+212.50
+4,33
+210.10
+214.00
+208.50
+211.50
+208.50
+208.50
+208.45
+212.50
+3,00
+3,58
+2,42
+2,33
+3,55
+1:200
+PROPOSTA ARQUITECTÒNICA
+SECCIONS LONGITUDINALS II
+DG.A
+08.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL03
+SL04
+SL04
+SL03
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 66 -->
+
+3,10
+2,95
+3,50
+211.35
+212.50
+2,58
+1.5%
+208.50
+208.50
+208.50
+207.90
+212.48
+214.00
+211.20
+3,00
+2,50
+3,80
+2,50
+1:100
+PROPOSTA ARQUITECTÒNICA
+SECCIÓ TRANSVERSAL DETALL 01
+DG.A
+09.1
+N
+STD01
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+STD01
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 67 -->
+
+207.20
+209.70
+211.40
+211.50
+212.50
+211.45
+212.50
+1:100
+PROPOSTA ARQUITECTÒNICA
+SECCIÓ LONGITUDINAL DETALL 02
+DG.A
+09.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SLD01
+SLD01
+*DEFINICIÓ DETALLADA A PLÀNOLS I MEMÒRIA CORRESPONENTS
+
+<!-- pàgina 68 -->
+
+PROPOSTA ARQUITECTÒNICA
+IMATGE ACCÉS A PISCINES I POLIESPORTIU
+DG.A
+10.1
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+S.E.
+N
+
+<!-- pàgina 69 -->
+
+S.E.
+PROPOSTA ARQUITECTÒNICA
+IMATGE PISCINA
+DG.A
+10.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+Sheet: 1
+File: ..\..\..\VOLarchitecture Dropbox\TÉCNIC VOLstudio\02_PROJECTES\51_PISCINA SENTMENAT\2_IMATGES\RENDERS\19 03 25\v_1.pdf
+Missing or invalid reference
+
+<!-- pàgina 70 -->
+
+S.E.
+PROPOSTA ARQUITECTÒNICA
+IMATGE PISCINA 2
+DG.A
+10.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 72 -->
+
++216.35
+9%
+1,5%
++216.95
++216.35
++216.95
+9%
++212.50
+1.5%
+1.5%
++216.95
++216.35
+9%
+7,94
+1,03
+22,25
+4,88
+6,21
+2,15
+2,08
+2,09
+1,30
+0,70
+0,10
+7,24
+0,10
+3,66
+4,28
+0,10
+0,10
+0,10
+0,10
+8,14
+0,78
+4,72
+4,72
+4,72
+3,70
+7,50
+0,10
+0,10
+7,32
+0,10
+18,07
+4,66
+7,42
+23,19
++215.00
+8%
+8%
+1:100
+DG.A.DB
+01.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+PLANTA COBERTES
+
+<!-- pàgina 73 -->
+
+1,03
+6,35
++212.50
+1.5%
+1.5%
+8%
+8%
+1,90
+1,80
+4,72
+4,72
+4,72
+4,14
+6,88
+7,50
+3,70
+0,92
+0,92
+0,92
+0,92
+2,15
+2,08
+1,49
+0,60
+2,15
+2,08
+1,49
+1,90
+1,03
+2,15
+2,08
+2,09
+1,30
+1,30
+4,81
+5,37
+5,92
+6,47
++212.50
++212.50
++212.50
++208.45
++211.00
+1:100
+DG.A.DB
+01.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+PLANTA NIVELL BAR
+
+<!-- pàgina 74 -->
+
++212.50
+1.5%
+1.5%
+8%
+8%
+1,90
+8,40
+4,00
+2,20
+1,50
+0,30
+4,47
+4,51
+0,21
+4,51
+0,21
+0,19
+4,07
+6,80
+7,42
+0,20
+3,50
+0,30
+0,30
+13,92
+4,36
+0,20
+3,50
+3,30
+0,08
+7,12
+0,10
+3,32
+1,43
+1,33
+1,76
+0,30
+0,30
+3,90
+2,15
+3,34
+6,60
+2,47
+0,89
+3,60
+4,83
+0,30
+0,10
+0,10
+2,21
+0,89
+3,79
+5,66
+0,30
+0,17
+1,89
+0,89
+2,05
+3,21
+0,30
+0,10
+0,10
+0,30
+5,20
++212.50
++212.50
++212.50
++208.45
++211.00
+1:100
+DG.A.DB
+01.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+PLANTA NIVELL BAR PAVIMENTS
+
+<!-- pàgina 75 -->
+
+1,90
+8,73
+0,67
+5,30
+4,72
+4,72
+4,72
+4,88
++208.45
++208.50
++208.50
++208.45
++209.00
++208.72
+4%
+8%
+4%
+2%
+2%
+8,19
++208.50
++208.50
+1:100
+DG.A.DB
+01.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+PLANTA BAIXA
+
+<!-- pàgina 76 -->
+
+208.75
+208.50
+212.50
+2,10
+3,50
+3,90
+2,50
+212.50
+4,33
+1:100
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+ALÇAT FRONTAL
+DG.A.DB
+02.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 77 -->
+
+208.50
+212.50
+3,50
+2,10
+1.5%
+212.50
+208.45
+0,92
+2,00
+211.50
+1:100
+DG.A.DB
+02.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+AL02
+AL01
+AL01
+AL02
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+ALÇATS LATERALS
+
+<!-- pàgina 78 -->
+
+212.50
+208.45
+208.50
+212.50
+211.50
+3,45
+3,00
+2,38
+1:100
+DG.A.DB
+02.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+ALÇAT POSTERIOR
+
+<!-- pàgina 79 -->
+
+211.50
+208.50
+208.50
+208.45
+212.50
+3,00
+3,58
+2,42
+2,33
+3,55
+1:100
+DG.A.DB
+03.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+SECCIÓ LONGITUDINAL
+
+<!-- pàgina 80 -->
+
+3,10
+2,95
+3,50
+211.35
+212.50
+2,58
+1.5%
+208.50
+208.50
+208.50
+207.90
+212.48
+214.00
+211.20
+3,00
+2,50
+3,80
+2,50
+1:100
+DG.A.DB
+03.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+SECCIÓ TRANSVERSAL
+
+<!-- pàgina 81 -->
+
+3,10
+3,50
+211.35
+212.50
+2,58
+1.5%
+208.50
+208.50
+208.50
+212.48
+3,00
+2,50
+3,80
+2,50
+1:50
+DG.A.DB
+04.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+SECCIÓ TRANSVERSAL BARRA
+
+<!-- pàgina 82 -->
+
+2,10
+208.50
+211.50
+212.50
+208.50
+3,00
+2,50
+4,33
+2,50
+1:50
+DG.A.DB
+04.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+SECCIÓ TRANSVERSAL LAVABOS
+
+<!-- pàgina 83 -->
+
+211.30
+209.00
+212.50
+208.72
+4%
+208.50
+1:50
+DG.A.DB
+04.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+SECCIÓ TRANSVERSAL PORXO ACCÉS
+
+<!-- pàgina 84 -->
+
+211.50
+208.50
+5
+2,33
+1:50
+DG.A.DB
+04.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+PROPOSTA ARQUITECTÒNICA - DEFINICIÓ BAR
+SECCIÓ LONGITUDINAL DETALL
+
+<!-- pàgina 86 -->
+
+EVACUACIÓ AIGUA PER DRENATGE EX
+PATILLES L=20CM
+CLAU DE TALLANT
+Estrat natural
+ESPERES
+FORJAT INCIDENT
+ARMAT DE REFORÇ
+1Ø8C/20CM L=(20+50+180CM)
+ARMAT BÀSIC
+#1Ø10C/20CM (COSTAT TERRES)
+ARMAT BÀSIC #1Ø10C/20CM
+MUR DE FORMIGÓ CONTENCIÓ
+ E=30CM
+LÀMINA IMPERMEABLE BETUM LBM
+LÀMINA NODULAR DRENATGE VER
+BOSSA DE GRAVES EN GEOTÈXTIL
+LLOSA DE FONAMENTACIÓ e=30cm
+A.B. #1Ø12c/30cm
+ambdues cares
+FORMIGÓ DE NETEJA e=10cm
+SUBBASE DE GRAVES e
+Mc.B
+MUR DE CONTENCIÓ-TANCAMENT V
+Mur de contenció de formigó i tancam
+entre el recinte registrabre dels vasos 
+rampa d'accés
+SOLERA HM-20 e=20CM
+CAPA DE NETEJA I PENDE
+ACABAT RASPATLLAT ~8 
+''TOT-U'' 20CM
+REPLENAT DE GRAVES H=100CM
+REPLENAT DE GRAVES H=10
+EVACUACIÓ AIGUA PER DRENATGE EX
+TERRAPLENAT
+PATILLES L=20CM
+CLAU DE TALLANT
+Estrat natural
+ESPERES
+FORJAT INCIDENT
+ARMAT DE REFORÇ
+1Ø8C/20CM L=(20+50+180CM)
+ARMAT BÀSIC
+#1Ø10C/20CM (COSTAT TERRES)
+ARMAT BÀSIC #1Ø10C/20CM
+MUR DE FORMIGÓ CONTENCIÓ
+ E=30CM
+Mc.A
+MUR DE CONTENCIÓ TERRES PISCI
+Mur de contenció de formigó i períme
+reomplert de terres de la platja de pisc
+LÀMINA IMPERMEABLE BETUM LBM
+LÀMINA NODULAR DRENATGE VER
+BOSSA DE GRAVES EN GEOTÈXTIL
+LLOSA DE FONAMENTACIÓ e=30cm
+A.B. #1Ø12c/30cm
+ambdues cares
+FORMIGÓ DE NETEJA e=10cm
+SUBBASE DE GRAVES e
+1:20
+1:400
+SISTEMES CONSTRUCTIUS EXTERIOR
+MURS DE CONTENCIÓ P.BAIXA
+DG.CE
+01.1
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+*MURS DE CONTENCIÓ DEFINITS A DG.ESTRUCTURA
+
+<!-- pàgina 87 -->
+
+Me.A
+TANCAMENT DE FAÇANA EXTERIOR AÏLLAT
+MXU GH WRW[DQD GH [[PP DFDEDW
+HQUDMRODW DUUHERVVDW FP DwOODPHQW SODFD UtJLGD GH
+OODQD GH URFD L WDQFDPHQW LQWHULRU GH SODGXU 
+DwOODPHQW L UDMROD R SLQWDW
+Me.B
+TANCAMENT EXTERIOR TOTXANA
+MXU GH WRW[DQD GH [[PP DFDEDW
+DUUHERVVDW L SLQWDW
+Me.C
+TANCAMENT EXTERIOR TERMOARCILLA
+TDQFDPHQW H[WHULRU GH WRW[DQD [[PP
+ILQV K P DFDEDW YLVW R SLQWDW DHILQLFLy D
+DGDI
+Me.D
+TRASDÓS
+TUDVGyV GH WRW[DQD GH [[PP VREUH
+VXSRUW GH SDUHW H[LVWHQW DFDEDW DUUHERVVDW L SLQWDW
+ILQV D KP L KP
+
+
+EXT
+INT
+
+
+EXT
+INT
+EXT
+
+INT
+EXT
+
+EXISTENT
+
+
+Me.E
+TANCAMENT DE BLOC DE FORMIGÓ
+TDQFDPHQW GH EORF GH IRUPLJy [[
+DFDEDW YLVW R SLQWDW
+TOTXANA DE XX MM
+ARREBOSSAT I 3INTAT
+3LACA RÌGIDA  LLANA DE ROCA
+M: DENSITAT  A  .GM
+
+TOTXANA DE XX MM
+ARREBOSSAT I 3INTAT
+TOTXANA DE XX MM
+ARREBOSSAT
+EXT
+INT
+BLOC FORMIGÓ XX MM
+9IST O 3INTAT
+TERMOARCILLA DE XX MM
+9IST
+KILQV D IRUMDW
+
+SISTEMES CONSTRUCTIUS EXTERIOR
+ELEMENTS VERTICALS P.BAIXA
+DG.CE
+01.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+h1:4.5m
+h2:1.7m
+h:2.1m
+h:2.1m
+
+<!-- pàgina 88 -->
+
+Me.B
+TANCAMENT EXTERIOR TOTXANA
+MXU GH WRW[DQD GH [[PP DFDEDW
+DUUHERVVDW L SLQWDW
+
+EXT
+INT
+
+TOTXANA DE XX 
+ARREBO66AT I 3INTAT
+Me.E
+TANCAMENT DE BLOC DE FORMIGÓ
+TDQFDPHQW GH EORF GH IRUPLJy [[
+DFDEDW YLVW R SLQWDW
+EXT
+INT
+BLOC FORMIGÓ XX
+9I6T O 3INTAT
+
+SISTEMES CONSTRUCTIUS EXTERIOR
+ELEMENTS VERTICALS P.PRIMERA
+DG.CE
+01.3
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+h:2.2m
+h:2.6m
+h:1.5m
+h:1.00m
+(x0.5)
+
+<!-- pàgina 89 -->
+
+Me.A
+TANCAMENT DE FAÇANA EXTERIOR AÏLLAT
+MXU GH WRW[DQD GH [[PP DFDEDW
+HQUDMRODW DUUHERVVDW FP DwOODPHQW SODFD UtJLGD GH
+OODQD GH URFD L WDQFDPHQW LQWHULRU GH SODGXU 
+DwOODPHQW L UDMROD R SLQWDW
+Me.B
+TANCAMENT EXTERIOR TOTXANA
+MXU GH WRW[DQD GH [[PP DFDEDW
+DUUHERVVDW L SLQWDW
+
+
+EXT
+INT
+
+
+EXT
+INT
+TOTXANA DE XX MM
+ARRE%O66AT I 3INTAT
+3LACA RÌ*IDA  LLANA DE ROCA
+M: DEN6ITAT  A  .*M
+
+TOTXANA DE XX M
+ARRE%O66AT I 3INTAT
+SISTEMES CONSTRUCTIUS EXTERIOR
+ELEMENTS VERTICALS P.SEGONA
+DG.CE
+01.4
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+parament superior pati coberta
+
+<!-- pàgina 90 -->
+
+ARREBOSSAT I PINTAT
+AUUHERVVDU L SLQWDU DPE SLQWXUD SOjVWLFD DPE
+DFDEDW OOLV DPE XQD FDSD VHJHOODGRUD L GXHV
+G
+DFDEDW FRORU VHJRQV DF
+Rev.A
+Rev.B
+TRACTAMENT HIDROFUGANT
+AFDEDW YLVW GH SDUDPHQW YHUWLFDO WUDFWDPHQW
+KLGURIXJDQW LQFRORU
+PINTAT
+PLQWDW GH SDUDPHQW YHUWLFDO DPE SLQWXUD SOjVWLFD
+DPE DFDEDW OOLV DPE XQD FDSD VHJHOODGRUD L GX
+G
+DFDEDW FRORU VHJRQV DF
+Rev.C
+SISTEMES CONSTRUCTIUS EXTERIOR
+REVESTIMENTS P.BAIXA
+DG.CE
+02.1
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+h1:4.5m
+h2:1.7m
+h:2.5m
+
+<!-- pàgina 91 -->
+
+ARREBOSSAT I PINTAT
+AUUHERVVDU L SLQWDU DPE SLQWXUD SOjVWLFD D
+DFDEDW OOLV DPE XQD FDSD VHJHOODGRUD L G
+G
+DFDEDW FRORU VHJRQV D)
+Rev.A
+PINTAT
+PLQWDW GH SDUDPHQW YHUWLFDO DPE SLQWXUD SOj
+DPE DFDEDW OOLV DPE XQD FDSD VHJHOODGRUD
+G
+DFDEDW FRORU VHJRQV D)
+Rev.C
+Rev.E
+ENRAJOLAT DE PARAMENT
+EQUDMRODW GH SDUDPHQW YHUWLFDO H[WHULRU DPE UDMR
+GH FHUjPLFD SUHPVDGD HVPDOWDGD PDW UDMROD G
+YDOqQFLD GH IRUPD UHFWDQJXODU R TXDGUDGD
+FROÃORFDGHV DPE DGKHVLX FLPHQWyV WLSXV F FR
+VHJRQV D)
+SISTEMES CONSTRUCTIUS EXTERIOR
+REVESTIMENTS P.PRIMERA
+DG.CE
+02.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+h:2.2m
+h:1.0m
+
+<!-- pàgina 92 -->
+
+Rev.F
+XAPA MICROPERFORADA
+XDSD PLFURSHUIRUDGD GH PP SLQWDGD DPE
+VXEHVWUXFWXUD LQFORVD FRORU VHJRQV DF
+SHJRQV GHWDOO GREOH VXSHULRU L LQIHULRU NRPpV
+LQIHULRU PDUDPHQW YHUWLFDO
+Rev.D
+PINTAT D'ESTRUCTURA
+PLQWDW G'HVWUXFWXUD PHWjOÃOLFD LPSULPDFLy
+DQWLR[LGDQW L SLQWDW D O'HVPDOW DPE DFDEDW OOLV VREU
+HOHPHQWV PHWjOÃOLF FRORU VHJRQV DF
+ARREBOSSAT I PINTAT
+AUUHERVVDU L SLQWDU DPE SLQWXUD SOjVWLFD DPE
+DFDEDW OOLV DPE XQD FDSD VHJHOODGRUD L GXHV
+G'DFDEDW FRORU VHJRQV DF
+Rev.A
+SISTEMES CONSTRUCTIUS EXTERIOR
+REVESTIMENTS P.SEGONA
+DG.CE
+02.3
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+parament superior pati coberta
+RE9F
+parament vertical
+simple inferior
+doble sup.-inf.
+
+<!-- pàgina 93 -->
+
+Pe.A
+Pe.E
+PRAT NATURALITZAT
+THUUD YHJHWDO GH SUDW QDWXUDOLW]DW VREUH WHUUHQ\ QDWXUDO
+TERREN< EXISTENT
+Pe.D
+PAVIMENT CONTINU DE FORMIGÓ ANTILLISCANT
+PDYLPHQW FRQWLQX GH IRUPLJy DQWLOOLVFDQW VREUH VROHUD VXEEDVH
+GH TOTU L VROHUD H[LVWHQW
+Pe.B
+PAVIMENT FORMIGÓ RASPATLLAT SOBRE SOLERA EXISTENT
+PDYLPHQW GH IRUPLJy HVFRPEUDW DPE UDVSDOO VREUH VROHUDDVIDOW
+H[LVWHQW
+PINTAT I ACONDICIONAT PLACES DE PÀRQUING
+PLQWDW GH SODFHV GH SjUTXLQJ VREUH DFDEDW G'DVIDOW SUHYLDPHQW
+DFRQGLFLRQDW L UHSDUDW
+SOLERA FA
+SUBBASE DE TOTU
+CAPA DE NETE-A I PENDENT  FP
+TERRA COMPACTADA
+CAPA D'ASFALT
+Pe.F
+SAULÓ
+SDXOy JDUEHOODW FRPSDFWDW DO  HFP
+SAULÓ
+TERRA COMPACTADA
+Pe.C
+PAVIMENT FORMIGÓ RASPATLLAT SOBRE REBLERT O
+SOLERA
+PDYLPHQW GH IRUPLJy HVFRPEUDW DPE UDVSDOO VREUH TOTU L
+VROHUD H[LVWHQW
+SOLERA EXISTENT
+SUBBASE DE TOTU
+CAPA DE NETE-A I PENDENT
+ACABAT FORMIGÓ RATLLAT
+TERRA COMPACTADA
+SOLERA EXISTENT
+SOLERA FA O REBLERT
+SUBBASE DE TOTU
+CAPA DE NETE-A I PENDENT
+ACABAT FORMIGÓ RATLLAT
+PRAT NATURALITZAT
+TERRA VEGETAL  FP
+SOLERA EXISTENT
+SOLERA FA
+SUBBASE DE TOTU
+CAPA DE NETE-A I PENDENT
+ACABAT FORMIGÓ POLIT
+EXISTENT
+Pe.G
+PAVIMENT DE GRES
+PDYLPHQW GH SHFHV GH JUHV SRUFHOOjQLF SUHPVDW HVPDOWDW
+DQWLOOLVFDQW GH IRUPD UHFWDQJXODU R TXDGUDGD DF FDSD GH
+QHWHMD L DQLYHOODPHQW  FP GH JUXL[ DPE PRUWHU GH FLPHQW 
+UHFUHVFXGD L DQLYHOODPHQW GHO VXSRUW GH  PP GH JUXL[ DPE
+SDVWD DXWRDQLYHOODQW GH FLPHQW VzFRO KLGUzIXJ GH  FP
+G'DOojULD DFDEDW ODFDW L SLQWDW D O'HVPDOW VLQWqWLF
+SOLERA FA CM
+PAVIMENT DE GRES ANTILLISCAN
+ X CM
+CAPA DE NETE-A I ANIVELLAMEN
+ CM
+RECRESCUDA I ANIVELLAMENT
+TERREN< NATURAL
+GRAVES CM
+AÎLLAMENT XPS
+LÀMINA PLÀSTICA
+Pe.H
+ENCITAT D'ACER GALVANITZAT
+EQFLQWDW GH [DSD G'DFHU JDOYDQLW]DW GH UHPDW
+GH SDYLPHQW GH IRUPLJy HPP KFP
+XAPA D'ACER GALVANITZAT
+HPP K  FP
+ANCLATGE I SUPORT
+SISTEMES CONSTRUCTIUS EXTERIOR
+PAVIMENTS P.BAIXA
+DG.CE
+03.1
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+
+<!-- pàgina 94 -->
+
+Pe.C
+PAVIMENT FORMIGÓ RASPATLLAT ANTILLISCANT SOBR
+REBLERT O SOLERA
+PDYLPHQW GH IRUPLJy HVFRPEUDW DPE UDVSDOO DQWLOOLVFDQW V
+TOTU L VROHUD H[LVWHQW
+SOLERA EXISTENT
+SOLERA FA O REBLERT
+SUBBASE DE TOTU
+CAPA DE NETEJA I PENDENT
+ACABAT FORMIGÓ RATLLAT
+Pe.I
+PAVIMENT DE PEÇA DE FORMIGÓ PREFABRICADA
+PDYLPHQW GH SHoD SUHIDEULFDGD GH IRUPLJy WLSXV SFHQLF PRROV GH
+BUHLQFR R HTXLYDOHQW [[FP DGKHULGD VREUH FP GH PRUWHU
+NJP VREUH VXSRUW GH OORVD L FDSD GH SHQGHQW SURMHFWDW GH
+SROLXUHD
+MORTER D'AD+ERËNCIA CM
+FORJAT DE LLOSA DE FA
+PEÇA DE FORMIGÓ XCM
+AÎLLAMENT INTERIOR I
+PLACA DE GUIX SEGONS DGCI
+
+CAPA DE NETEJA I PENDENT
+
+Pe.J
+PAVIMENT CONTINU D'EPOXI VORA PISCINA
+PDYLPHQW FRQWLQX DPE UHVLQHV G'HSR[L DQWLOOLVFDQW DPE WU
+FDSHV LQFOzV UHDOLW]DFLy GH PLWMD FDQ\D SHULPHWUDO DPE P
+FLPHQW HVSROYRUHMDW G'jULG SHU VXSHUItFLH DQWLOOLVFDQW L DF
+SLQWDW DPE GXHV FDSHV GH SLQWXUD HSR[LGLFD
+POLIUREA IMPERMEABILITZACIÓ
+FORJAT DE LLOSA DE FA
+CAPA DE NETEJA I PENDENT
+POLIUREA IMPERMEABILITZA
+ CAPES DE RESINES EPOXI
+Pe.E
+PRAT NATURALITZAT
+THUUD YHJHWDO GH JHVSD QDWXUDO G'HVSqFLH UHVLVWHQW DO F
+PHGLWHUUDQL WLSXV FHVWXFD DUXQGLQDFHDC\QRGRQ GDF
+VREUH WHUUHQ\ QDWXUDO
+TERREN< NATURAL
+PRAT NATURALITZAT
+TERRA VEGETAL  FP
+Pe.L
+ESCALES DE FORMIGÓ AMB REMAT DE GALVANITZAT
+GUDRQV GH IRUPLJy KP GH [[FPVREUH XQD ED
+VROHUD GH IRUPLJy L DPE UHPDW HQ DFHU JDOYDQLW]DW GH HP
+KFP
+XAPA D' ACER GALVANITZAT
+H PP K FP
+FORMIGÓ +M
+PLETINA D'ANCORATGE
+SOLERA FA CM
+CANT
+MENT
+Pe.H
+ENCITAT D'ACER GALVANITZAT
+EQFLQWDW GH [DSD G'DFHU JDOYDQLW]DW GH UHPDW
+GH SDYLPHQW GH IRUPLJy HPP KFP
+XAPA D'ACER GALVANITZAT
+HPP K  FP
+ANCLATGE I SUPORT
+Pe.C''
+PAVIMENT FORMIGÓ RASPATLLAT ANTILLISCANT SOBRE
+FORJAT
+PDYLPHQW GH IRUPLJy HVFRPEUDW DPE UDVSDOO DQWLOOLVFDQW VR
+IRUMDW
+FORJAT FA
+CAPA DE NETEJA I PENDENT
+ACABAT FORMIGÓ RATLLAT
+POLIUREA IMPERMEABILITZACI
+SISTEMES CONSTRUCTIUS EXTERIOR
+COBERTES I PAVIMENTS P.PRIMERA
+DG.CE
+03.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+
+<!-- pàgina 95 -->
+
+Pe.K
+PAVIMENT DE PEÇA DE FORMIGÓ ''LLOSA VULCANO''
+PDYLPHQW GH SHoD SUHIDEULFDGD GH IRUPLJy WLSXV OORVD YXOFDQR GH
+BUHLQFR R HTXLYDOHQW [[FP DGKHULGD VREUH FP GH
+PRUWHU NJP VREUH VXSRUW GH OORVD L FDSD GH SHQGHQW
+SURMHFWDW GH SROLXUHD
+FOR-AT DE LLOSA DE FA
+LLOSA VULCANO ;;CM
+AÎLLAMENT INTERIOR I
+PLACA DE GUI; SEGONS DGCI
+
+
+CAPA DE NETE-A I PENDENT
+POLIUREA IMPERMEABILITZACIÓ
+MORTER D'AD+ERËNCIA CM
+Pe.L
+ESCALES DE FORMIGÓ AMB REMAT DE GALVANITZAT
+GUDRQV GH IRUPLJy KP GH [[FPVREUH XQD EDV
+VROHUD GH IRUPLJy L DPE UHPDW HQ DFHU JDOYDQLW]DW GH HP
+KFP
+;APA D' ACER GALVANITZAT
+H PP K FP
+FORMIGÓ +M
+PLETINA D'ANCORATGE
+SOLERA FA CM
+1:20
+1:400
+SISTEMES CONSTRUCTIUS EXTERIOR
+COBERTES I PAVIMENTS P.SEGONA
+DG.CE
+03.3
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+
+<!-- pàgina 96 -->
+
+Pe.M
+PAVIMENT DE PEÇA DE FORMIGÓ
+PDYLPHQW GH SHoD SUHIDEULFDGD GH IRUPLJy WLSXV OORVD YXOFDQR GH
+BUHLQFR R HTXLYDOHQW [[FP DGKHULGD VREUH FP GH
+PRUWHU NJP VREUH DwOODPHQW ;P6 FP SURMHFWDW GH
+SROLXUHD FDSD GH SHQGHQW L IRUMDW GH OORVD
+FOR-AT DE //O6A DE FA
+CAPA DE NETE-A I PENDENT
+PO/I8REA IMPERMEABI/IT=ACIÓ
+AÎ//AMENT ;P6 CM
+PEÇA DE FORMIGÓ ;;CM
+MORTER D
+AD+ERËNCIA CM
+Pe.N
+COBERTA DE BAR
+CREHUWD OOHXJHUD GH SDQHOO VDQGZLWFK LQ VLWX H FP DPE
+DwOODPHQW ;P6 L OjPLQD LPSHUPHDEOH LQFORVD VREUH IRUMDW
+FROÃODERUDQW L HVWUXFWXUD G
+DFHU
+E6TR8CT8RA MET­/Ã/ICA
+FOR-AT CO/Ã/ABORANT DGE
+/­MINA IMPERMEAB/E
+PANE// 6AND:ITC+ IN 6IT8
+SISTEMES CONSTRUCTIUS EXTERIOR
+COBERTES I PAVIMENTS P.COBERTA
+DG.CE
+03.4
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+
+<!-- pàgina 98 -->
+
+Mi.A
+MUR DE FAÇANA INTERIOR DE TOTXANA
+MXU GH WRW[DQD GH [[PP DFDEDW
+DSODFDWR DUUHERVVDW SLQWDW WDQFDPHQW LQWHULRU GH
+SODGXU DFDEDW SLQWDW VHQVH DwOODU
+Mi.B
+Mi.D
+TANCAMENT TERMOARCILLA
+TDQFDPHQW H[WHULRU GH WRW[DQD [[
+ILQV K P DFDEDW YLVW R SLQWDW
+INT
+INT
+TRASDÓS DE CARTRÓ GUIX HIDRÒFUG
+TUDVGRVVDW GH FDUWUy JXL[ IRUPDW SHU HVWUXFWXUD VHQ]LOOD
+WLSXV ´NQDXIµ GH SODQ[D G'DFHU JDOYDQLW]DW PXQWDQWV FDGD
+PP GH PP L FDQDOV GH PP GH JUXL[ DwOODPHQW
+TXDQ V'HVFDX GH SODTXHV VHPLUtJLGHV OODQD GH URFD PP
+L PP SHU GDYDQW GH SLODU XQD SODFD GH FDUWy JXL[ WLSXV
+KLGUzIXJ H PP DFDEDW HQUDMRODW
+INT
+INT
+TOTXANA
+[[MM
+Mi.C
+TRASDÓS DE CARTRÓ GUIX ESTÀNDARD
+TUDVGRVVDW GH FDUWUy JXL[ IRUPDW SHU HVWUXFWXUD VHQ]LOOD
+WLSXV ´NQDXIµ GH SODQ[D G'DFHU JDOYDQLW]DW PXQWDQWV FDGD
+PP GH PP L FDQDOV GH PP GH JUXL[ DwOODPHQW
+TXDQ V'HVFDX SODTXHV VHPLUtJLGHV OODQD GH URFD  PP L
+PP SHU GDYDQW GH SLODU XQD SODFD GH FDUWy JXL[ WLSXV
+HVWjQGDUG A PP DFDEDW HQ DSODFDW GH IXVWD R SLQWDW
+INT
+INT
+3LACA DE CARTRÓ GUIX ESTÀNDARD
+PP
+ESTRC D'ACER GALVAT
+C PP PP
+3INTATO A3LACAT
+AÎLLAMENT LLANA DE ROCA
+PP
+BANDA ELÀSTICA
+BANDA ELÀSTICA
+3LACA DE CARTRÓ GUIX HIDRÒFUG
+PP
+ESTRC D'ACER GALVAT
+C PP PP
+ENRA-OLAT CERÀMIC
+PP
+AÎLLAMENT LLANA DE ROCA
+PP
+BANDA ELÀSTICA
+BANDA ELÀSTICA
+INT
+
+INT
+TERMOARCILLA
+DE XX
+MM
+VIST
+Mi.F
+TRASDÓS SOBRE TANCAMENT EXISTENT
+TUDVGRVVDW GH FDUWUy JXL[ SHU FREULU WDQFDPHQW H[LVWHQW
+IRUPDW SHU HVWUXFWXUD VHQ]LOOD WLSXV ´NQDXIµ GH SODQ[D
+G'DFHU JDOYDQLW]DW PXQWDQWV FDGD PP GH PP L
+FDQDOV GH PP GH JUXL[ DwOODPHQW GH SODTXHV
+VHPLUtJLGHV OODQD GH URFD PP SODFD GH FDUWy JXL[ WLSXV
+HVWjQGDUG A PP EI
+Mi.G
+DIVISÒRIA DE TAULELL FENÒLIC
+DLYLVzULD GH WDXOHOO IHQzOLF DFDEDW HQ PHODPLQD GH
+FRORU DF DPE IHUUDPHQWD G'DFHU LQR[LGDEOH
+3LACA DE CARTRÓ GUIX ESTÀNDARD
+PP
+ESTRC D'ACER GALVAT
+C PP PP
+AÎLLAMENT LLANA DE ROCA
+PP
+A3LACAT DE FUSTAMIRALL
+ENRA-OLAT PP
+TAULELL FENÒLIC
+MM
+ACABAT DE MELAMINA
+INT
+TANCAMENT
+EXISTENT
+INT
+INT
+ÒFUG
+Mi.H
+ENVÀ DIVISORI D'ESTANCES ESTÀNDAR-HIDRÒFUG
+EQYj GH FDUWUy JXL[ IRUPDW SHU HVWUXFWXUD VHQ]LOOD WLSXV
+´NQDXIµ GH SODQ[D G'DFHU JDOYDQLW]DW PXQWDQWV FDGD
+PP GH PP L FDQDOV GH PP GH JUXL[
+DwOODPHQW GH SODTXHV VHPLUtJLGHV OODQD GH URFD  PP
+XQD SODFD GH FDUWy JXL[ KLGUzIXJ H PP DFDEDW
+HQUDMRODW L XQD HVWjQGDUG A DFDEDW SLQWDW D O'DOWUD
+FDUD
+INT
+INT
+3LACA DE CARTRÓ GUIX HIDRÒFUG
+PP
+AÎLLAMENT LLANA DE ROCA
+PP
+ENRA-OLAT CERÀMIC
+PP
+ESTRUC D'ACER GALVAT
+C PP PP
+BANDA ELÀSTICA
+3LACA DE CARTRÓ GUIX ESTÀNDAR
+PP
+BANDA ELÀSTICA
+BANDA ELÀSTICA
+1:20
+1:400
+SISTEMES CONSTRUCTIUS INTERIOR
+ELEMENTS VERTICALS P.BAIXA
+DG.CI
+01.1
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+h:3.5m
+h:1.5m
+h:2.3m
+
+<!-- pàgina 99 -->
+
+Mi.B
+TRASDÓS DE CARTRÓ GUIX HIDRÒFUG
+TUDVGRVVDW GH FDUWUy JXL[ IRUPDW SHU HVWUXFWXUD VHQ]LOOD
+WLSXV ´NQDXIµ GH SODQ[D G'DFHU JDOYDQLW]DW PXQWDQWV FDGD
+PP GH PP L FDQDOV GH PP GH JUXL[ DwOODPHQW
+TXDQ V'HVFDX GH SODTXHV VHPLUtJLGHV OODQD GH URFD PP
+L PP SHU GDYDQW GH SLODU XQD SODFD GH FDUWy JXL[ WLSXV
+KLGUzIXJ H PP DFDEDW HQUDMRODW
+INT
+INT
+Mi.C
+TRASDÓS DE CARTRÓ GUIX ESTÀNDARD
+TUDVGRVVDW GH FDUWUy JXL[ IRUPDW SHU HVWUXFWXUD VHQ]LOOD
+WLSXV ´NQDXIµ GH SODQ[D G'DFHU JDOYDQLW]DW PXQWDQWV FDG
+PP GH PP L FDQDOV GH PP GH JUXL[ DwOODPHQW
+TXDQ V'HVFDX SODTXHV VHPLUtJLGHV OODQD GH URFD  PP
+PP SHU GDYDQW GH SLODU XQD SODFD GH FDUWy JXL[ WLSXV
+HVWjQGDUG A PP DFDEDW HQ DSODFDW GH IXVWD R SLQWD
+INT
+INT
+3/ACA DE CARTRÓ GUIX ESTÀN
+PP
+ESTRC D'ACER GA/VAT
+C PP PP
+3INTATO A3/ACAT
+AÎ//A0ENT //ANA DE ROCA
+PP
+%ANDA E/ÀSTICA
+%ANDA E/ÀSTICA
+3/ACA DE CARTRÓ GUIX HIDRÒFUG
+PP
+ESTRC D'ACER GA/VAT
+C PP PP
+ENRA-O/AT CERÀ0IC
+PP
+AÎ//A0ENT //ANA DE ROCA
+PP
+%ANDA E/ÀSTICA
+%ANDA E/ÀSTICA
+Mi.E
+ENVÀ DIVISORI D'ESTANCES HIDRÒFUG-HIDRÒFUG
+EQYj GH FDUWUy JXL[ IRUPDW SHU HVWUXFWXUD VHQ]LOOD WLSXV
+´NQDXIµ GH SODQ[D G'DFHU JDOYDQLW]DW PXQWDQWV FDGD
+PP GH PP L FDQDOV GH PP GH JUXL[
+DwOODPHQW GH SODTXHV VHPLUtJLGHV OODQD GH URFD  PP
+SODFD GH FDUWy JXL[ KLGUzIXJ H PP D DPEGyV
+FDUHV DFDEDW HQUDMRODW
+INT
+INT
+3/ACA DE CARTRÓ GUIX HIDRÒ
+PP
+AÎ//A0ENT //ANA DE ROCA
+PP
+ENRA-O/AT CERÀ0IC
+PP
+ESTRUC D'ACER GA/VAT
+C PP PP
+%ANDA E/ÀSTICA
+%ANDA E/ÀSTICA
+Mi.H
+ENVÀ DIVISORI D'ESTANCES ESTÀNDAR-HIDRÒFUG
+EQYj GH FDUWUy JXL[ IRUPDW SHU HVWUXFWXUD VHQ]LOOD WLSXV
+´NQDXIµ GH SODQ[D G'DFHU JDOYDQLW]DW PXQWDQWV FDGD
+PP GH PP L FDQDOV GH PP GH JUXL[
+DwOODPHQW GH SODTXHV VHPLUtJLGHV OODQD GH URFD  PP
+XQD SODFD GH FDUWy JXL[ KLGUzIXJ H PP DFDEDW
+HQUDMRODW L XQD HVWjQGDUG A DFDEDW SLQWDW D O'DOWUD
+FDUD
+INT
+INT
+3/ACA DE CARTRÓ GUIX HIDRÒF
+PP
+AÎ//A0ENT //ANA DE ROCA
+PP
+ENRA-O/AT CERÀ0IC
+PP
+ESTRUC D'ACER GA/VAT
+C PP PP
+%ANDA E/ÀSTICA
+3/ACA DE CARTRÓ GUIX ESTÀN
+PP
+%ANDA E/ÀSTICA
+SISTEMES CONSTRUCTIUS INTERIOR
+ELEMENTS VERTICALS P.PRIMERA
+DG.CI
+01.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+
+<!-- pàgina 100 -->
+
+PINTAT
+Pintat Ge parament arreEossat o plaGur amE
+pintura pljstiFa amE aFaEat llis amE una Fapa
+seJellaGora i Gues G'aFaEat Folor seJons D)
+Ac.A
+Ac.B
+APLACAT ACÚSTIC
+AplaFat Ge panell perforat aF~stiF llana Ge roFa i
+Fontra[apat laFat transparent Ge K m a sostre
+Ac.C
+Ac.E
+MIRALL
+Mirall fins a K m
+Ac.D
+ARREBOSSAT IMPERMEABLE PINTAT
+ArreEossat impermeaEle llisFat aFaEat amE
+pintura pljstiFa amE aFaEat llis amE una Fapa
+seJellaGora i Gues G'aFaEat proteFFiy antiKumitat
+Folor seJons D)
+ENRAJOLAT DE PARAMENT
+EnraMolat Ge parament YertiFal interior amE raMola
+Ge FerjmiFa premsaGa esmaltaGa mat raMola Ge
+YalqnFia Ge forma reFtanJular o TuaGraGa
+FolÃloFaGes amE aGKesiu Fimentys tipus F Folor
+seJons D)
+Ac.F
+PINTAT D'ESTRUCTURA
+Pintat G'estruFtura metjlÃliFa imprimaFiy
+antio[iGant i pintat a l'esmalt amE aFaEat llis
+elements metjlÃliF Folor seJons D)
+SISTEMES CONSTRUCTIUS INTERIOR
+ACABATS P.BAIXA
+DG.CI
+02.1
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+Infermeria poliesportiu
+
+<!-- pàgina 101 -->
+
+PINTAT
+PLQWDW GH SDUDPHQW DUUHERVVDW R SODGXU D
+SLQWXUD SOjVWLFD DPE DFDEDW OOLV DPE XQD
+VHJHOODGRUD L GXHV G
+DFDEDW FRORU VHJRQV
+Ac.A
+Ac.C
+ENRAJOLAT DE PARAMENT
+EQUDMRODW GH SDUDPHQW YHUWLFDO LQWHULRU DPE UDM
+GH FHUjPLFD SUHPVDGD HVPDOWDGD PDW UDMROD
+YDOqQFLD GH IRUPD UHFWDQJXODU R TXDGUDGD
+FROÃORFDGHV DPE DGKHVLX FLPHQWyV WLSXV F F
+VHJRQV D)
+SISTEMES CONSTRUCTIUS INTERIOR
+ACABATS P.PRIMERA
+DG.CI
+02.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+
+<!-- pàgina 103 -->
+
+Pi.A''
+RAJOLA TERRATZO COMUNA
+CAPA DE NETEJA I ANIVELLAMENT
+5 CM
+CAPA D'ADHERÈNCIA
+PAVIMENT DE TERRATZO
+Paviment de rajola de terratzo comuna, de forma
+rectangular, de 28x28 cm, de color vermell, confirmar D.F,
+capa de neteja i anivellament 5 cm de gruix, amb morter de
+ciment 1:8. recrescuda i anivellament del suport de 30 mm
+de gruix, amb pasta autoanivellant de ciment, aïllament de
+llana de roca 10cm de gruix
+FORJAT DE LLOSA DE F.A 22CM
+AÏLLAMENT INTERIOR LLANA DE ROC
+PLACA DE GUIX (SEGONS DG.CI)
+SISTEMES CONSTRUCTIUS INTERIOR
+PAVIMENTS P.PRIMERA
+DG.CI
+03.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+GRAVES Ø5-7CM
+
+<!-- pàgina 104 -->
+
+CEL RAS ACÚSTIC DESPENJAT ACÚSTIC h:3,5/2,5m
+CHO UDV FRQWiQX IRUmDW SHU SODTXHV GH FDUWUyJXi[ ODmiQDW DF~VWiF,
+H 5mm, DmE SiQWXUD SOjVWiFD, DmE XQD FDSD VHJHOODGRUD i GXHV
+G
+DFDEDW, FRORU D GHIiQiU SHU OD G.I. DmE Ii[DFiRQV mHFjQiTXHV
+RFXOWHV.IQFOzV DwOODmHQW WqUmiF GH OODQD GH URFD.
+Si.C
+FORJAT NO INCLÐS
+PERFILERIA D
+ACER GAL9ANIT=AT C DESPENJADA
+PLA4UES DE CARTRÐ GUI; ACÚSTIC
+E:500 CARGOLADES A PERFILERIA
+ACA%AT PINTAT
+AÏLLA0ENT TËR0IC LLANA DE ROCA C0
+Si.A
+CEL RAS CONTIGU HIDRÒFUG AÏLLAT h:2,5
+CHO UDV FRQWiQX HQJDQ[DW D IRUMDW, IRUmDW SHU SODTXHV GH FDUWUyJXi[
+ODmiQDW hiGUzIXJ h, H 5mm, DmE SiQWXUD SOjVWiFD, DmE XQD FDSD
+VHJHOODGRUD i GXHV G
+DFDEDW, FRORU D GHIiQiU SHU OD D.F. DmE Ii[DFiRQV
+mHFjQiTXHV RFXOWHV. IQFOzV DwOODmHQW WqUmiF GH OODQD GH URFD.
+FORJAT NO INCLÐS
+PERFILERIA D
+ACER GAL9ANIT=AT C
+PLA4UES DE CARTRÐ GUI; HIDRÒFUG
+E:500 CARGOLADES A PERFILERIA
+ACA%AT PINTAT
+AÏLLA0ENT TËR0IC LLANA DE ROCA C0
+SISTEMES CONSTRUCTIUS INTERIOR
+CEL RAS P.BAIXA
+DG.CI
+04.1
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+h=3m
+h=2.5m
+h=2.5m
+
+<!-- pàgina 105 -->
+
+CEL RAS HIDRÒFUG DESPENJAT AÏLLAT h:2,5m
+CHO UDV FRQWiQX IRUmDW SHU SODTXHV GH FDUWUyJXi[ ODmiQDW hiGUzIXJ,
+H 5mm, DmE SiQWXUD SOjVWiFD, DmE XQD FDSD VHJHOODGRUD i GXHV
+G'DFDEDW, FRORU D GHIiQiU SHU OD G.I. DmE Ii[DFiRQV mHFjQiTXHV RFXOWHV.
+IQFOzV DwOODmHQW WqUmiF GH OODQD GH URFD.
+Si.B
+F2RJAT N2 INCLÐS
+PERFILERIA D'ACER GAL9ANIT=AT C DESPENJADA
+PLA4UES DE CARTRÐ GUI; HIDRÒFUG
+E:500 CARG2LADES A PERFILERIA
+ACABAT PINTAT
+AÏLLA0ENT TËR0IC LLANA DE R2CA C0
+Ac.F
+PINTAT D'ESTRUCTURA
+PiQWDW G'HVWUXFWXUD mHWjOÃOiFD, imSUimDFiy
+DQWiR[iGDQW i SiQWDW D O'HVmDOW DmE DFDEDW OOiV, VREUH
+HOHmHQWV mHWjOÃOiF, FRORU VHJRQV D.F
+SISTEMES CONSTRUCTIUS INTERIOR
+CEL RAS P.SEGONA
+DG.CI
+04.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+1:20
+1:400
+h=2.5m
+
+<!-- pàgina 106 -->
+
+CEE | SISTEMES CONSTRUCTIUS D'ESPAIS EXTERIORS
+
+<!-- pàgina 107 -->
+
++211.42
+212.50
++211.45
++211.40
++211.35
++211.45
+212.50
++211.20
++211.20
++211.35
++211.35
++211.20
++211.20
++211.20
++211.20
++211.31
++211.20
++210.75
++211.20
++210.80
++210.70
++210.20
++211.35
++211.35
++211.30
++211.05
++210.90
++210.80
++210.80
++210.91
++210.80
++211.25
++211.28
++211.25
++211.25
++211.00
++210.70
++210.50
++210.85
++211.00
++210.20
+211.35
+211.20
+7.5%
+211.20
+211.20
+211.20
+211.20
+211.35
+210.00
+10%
+10%
+6%
+10%
+2%
+3.5%
+3.5%
+5%
+210.90
+3.5%
+211.35
+211.20
+211.35
+211.28
+211.25
+-2.20
+-2.15
+10%
+10%
+-1.20
+-0.50
+2%
+2%
+10%
+10%
+8%
+8%
+6%
+211.18
+211.20
+210.80
+210.30
+210.80
+210.91
+210.80
+10%
+5.5%
+3.5%
+211.35
+2%
+1.5%
+1.5%
+2%
+4%
+10%
+10%
+2%
+2%
+211.18
+211.00
+210.83
+210.65
+210.50
+3%
+3%
+3%
+3%
+210.55
+4%
+210.60
+210.60
+210.95
+8%
+1%
+210.65
+210.65
+210.65
+210.50
+210.50
+210.50
+10%
+211.00
+10%
+8%
+10%
+10%
+211.35
+211.35
+2%
+209.06
+209.00
+209.00
+209.06
+209.06
+-2.15
+-2.15
+209.40
+209.80
+210.20
+210.60
+210.00
+1:150
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+CONJUNT VASOS
+DG.CEE
+01.0
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+N
+
+<!-- pàgina 108 -->
+
+2%
+1.5%
+2%
+208.50
+207.90
+207.90
+209.14
+211.35
+2%
+2%
+1,20
+211.20
+211.20
+211.20
+7.5%
+210.60
+210.20
+10%
+10%
+10%
+209.80
+209.80
+209.00
+7.5%
+1,86
+2,25
+2,61
+2,89
+2,99
+1,47
+1,08
+1,08
+3,10
+211.50
+207.90
+208.50
+211.18
+10%
+PISCINA
+3%
+10%
++0.15
+10%
+210.00
+3%
+10%
+6%
+211.35
+4%
+210.50210.55
+2,83
+2 8
+0,80
+0,15
+0,80
+0,15
+1,78
+3,10
+2,50
+0,65
+0,65
+0,90
+0,65
+2
+210.05
+SCINA
+207.90
+1,51
+2,88
+211.35
+211.20
+7.5%
+211.20
+211.20
+211.20
+211.20
+211.35
+210.00
+10%
+10%
+6%
+10%
+2%
+3.5%
+3.5%
+5%
+210.90
+3.5%
+211.35
+211.20
+211.35
+211.28
+211.25
+-2.20
+-2.15
+10%
+10%
+-1.20
+-0.50
+2%
+2%
+3%
+8%
+8%
+6%
+211.18
+211.20
+210.80
+210.30
+210.80
+210.91
+210.80
+3%
+5.5%
+3.5%
+211.35
+2%
+1.5%
+1.5%
+2%
+4%
+10%
+10%
+2%
+2%
+211.18
+211.00
+210.83
+210.65
+210.50
+3%
+3%
+3%
+3%
+210.55
+4%
+210.60
+210.60
+210.95
+8%
+1%
+210.65
+210.65
+210.65
+210.50
+210.50
+210.50
+10%
+211.00
+10%
+8%
+10%
+10%
+211.35
+211.35
+2%
+209.06
+209.00
+209.00
+209.06
+209.06
+-2.15
+-2.15
+209.40
+209.80
+210.20
+210.60
+210.00
+210.35
+1
+2
+3
+4
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
++0.15
+0.00 PISCINA  
+0%
+-1.40
+0.00 PISCINA  
+-1.40
+-1.40
++0.15
+0.00 PISCINA  
+0%
+-1.80
+0.00 PISCINA  
+-1.80
+-1.80
++0.15
+0.00 PISCINA  
+2%
+-2.15
+0.00 PISCINA  
+-2.15
+2%
+-2.2
+211.35
+211.32
+3.5%
+211.20 PISCINA  
+211.20 PISCINA  
+210.20
+210.20
++0.15
+0.00 PISCINA  
+0%
+-1.00
+0.00 PISCINA  
+2%
+210.20
+207.90
+207.90
+2,06
+2,50
+3,10
+2,94
+-1.00
+-1.00
+210.90
+10%
+210.60
+4%
+211.35
+211.18
+10%
+211.35
+211.20
+0,60
+0,60
+0,90
+-2.2
+2%
+-2.15
++0.15
+0.00 PISCINA
+0.00 PISCINA
+7.5%
+10%
+10%
+10%
+7.5%
+1:100
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ PISCINA VAS I
+DG.CEE
+01.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+S.LONGITUDINAL
+E: 1/200
+VAS I GRAN
+SUPERFÍCIE 313.57 m2
+PROFUNDITAT MÀX. 2.20 m
+VOLUM 337,60m3 -> 337.600L
+PROFUNDITATS VAS I
+S.TRANSVERSAL 1
+PROFUNDITATS VAS I
+ZONA MÀXIMA PROFUNDITAT 2.20m
+ST4
+ST1
+SL
+VAS I
+ST5
+PLATJA D'ACCÉS
+ST5
+INSTAL·LACIÓ HIDRÀULICA I DESAIGÜE
+DESCRITA A APARTAT INTAL·LACIONS
+DETALL ESTRUCTURAL
+DESCRIT A APARTAT ESTRUCTURA
+ST2
+ST3
+ST4
+PROFUNDITAT 1.80m
+ST3
+PROFUNDITAT 1.40m
+ST2
+PROFUNDITAT 1.00m
+ST1
+
+<!-- pàgina 109 -->
+
+211.50
+207.90
+208.50
+211.18
+10%
+PISCINA
+3%
+10%
++0.15
+10%
+210.00
+3%
+10%
+6%
+211.35
+4%
+210.50210.55
+2,83
+2 8
+0,80
+0,15
+0,80
+0,15
+1,78
+3,10
+2,50
+0,65
+0,65
+0,90
+0,65
+2
+210.05
+SCINA
+207.90
+1,51
+2,88
+211.35
+211.20
+7.5%
+211.20
+211.20
+211.20
+211.20
+211.35
+210.00
+10%
+10%
+6%
+10%
+2%
+3.5%
+3.5%
+5%
+210.90
+3.5%
+211.35
+211.20
+211.35
+211.28
+211.25
+-2.20
+-2.15
+10%
+10%
+-1.20
+-0.50
+2%
+2%
+3%
+8%
+8%
+6%
+211.18
+211.20
+210.80
+210.30
+210.80
+210.91
+210.80
+3%
+5.5%
+3.5%
+211.35
+2%
+1.5%
+1.5%
+2%
+4%
+10%
+10%
+2%
+2%
+211.18
+211.00
+210.83
+210.65
+210.50
+3%
+3%
+3%
+3%
+210.55
+4%
+210.60
+210.60
+210.95
+8%
+1%
+210.65
+210.65
+210.65
+210.50
+210.50
+210.50
+10%
+211.00
+10%
+8%
+10%
+10%
+211.35
+211.35
+2%
+209.06
+209.00
+209.00
+209.06
+209.06
+-2.15
+-2.15
+209.40
+209.80
+210.20
+210.60
+210.00
+210.35
+1
+2
+3
+4
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+207.90
+211.18
+211.20
+10%
+PISCINA  0.00
+PISCINA  0.00
+3%
+10%
+6%
++0.15
+10%
+210.00
+3%
+10%
+6%
+211.35
+2%
+4%
+-1.20
+210.50
+210.55
+2,83
+2,88
+0,80
+0,15
+1,20
+0,80
+0,15
+1,20
+1,78
+3,10
+2,50
+0,65
+0,65
+0,90
+0,65
+1
+2
+3
+4
+1,20
+211.18
+210.55
+210.35
+211.20
+211.20
+207.90
+207.90
+210.90
+2,42
+3,12
+1:75
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ PISCINA VAS II
+DG.CEE
+01.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+S.TRANSEVRSAL
+VAS II MITJÀ
+SUPERFÍCIE 101.46 m2
+PROFUNDITAT MÀX. 1.20 m
+VOLUM 71,85m3 -> 71.850L
+PROFUNDITATS VAS II
+E: 1/200
+ST
+VAS II
+S.LONGITUDINAL
+SL
+INSTAL·LACIÓ HIDRÀULICA I DESAIGÜE
+DESCRITA A APARTAT INTAL·LACIONS
+DETALL ESTRUCTURAL
+DESCRIT A APARTAT ESTRUCTURA
+
+<!-- pàgina 110 -->
+
+211.50
+207.90
+208.50
+211.18
+10%
+PISCINA
+3%
+10%
++0.15
+10%
+210.00
+3%
+10%
+6%
+211.35
+4%
+210.50210.55
+2,83
+2 8
+0,80
+0,15
+0,80
+0,15
+1,78
+3,10
+2,50
+0,65
+0,65
+0,90
+0,65
+2
+210.05
+SCINA
+207.90
+1,51
+2,88
+211.35
+211.20
+7.5%
+211.20
+211.20
+211.20
+211.20
+211.35
+210.00
+10%
+10%
+6%
+10%
+2%
+3.5%
+3.5%
+5%
+210.90
+3.5%
+211.35
+211.20
+211.35
+211.28
+211.25
+-2.20
+-2.15
+10%
+10%
+-1.20
+-0.50
+2%
+2%
+3%
+8%
+8%
+6%
+211.18
+211.20
+210.80
+210.30
+210.80
+210.91
+210.80
+3%
+5.5%
+3.5%
+211.35
+2%
+1.5%
+1.5%
+2%
+4%
+10%
+10%
+2%
+2%
+211.18
+211.00
+210.83
+210.65
+210.50
+3%
+3%
+3%
+3%
+210.55
+4%
+210.60
+210.60
+210.95
+8%
+1%
+210.65
+210.65
+210.65
+210.50
+210.50
+210.50
+10%
+211.00
+10%
+8%
+10%
+10%
+211.35
+211.35
+2%
+209.06
+209.00
+209.00
+209.06
+209.06
+-2.15
+-2.15
+209.40
+209.80
+210.20
+210.60
+210.00
+210.35
+1
+2
+3
+4
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+0,50
+5.5%
+3.5%
+2%
+210.80
+210.80
+5%
+-0.50
+0.00
+210.80 PISCINA INFANTIL 0.00
+0.00
+210.65
+210.80
+1.5%
+1,20
+1.5%
+210.05
+PISCINA GRAN 0.00
+1.13
+211.20 PISCINA
+210.30
+2,88
+0,43
+0,40
+0,50
+0,15
+0,15
+210.50
+5.5%
+5%
+1,20
+2%
+3.5%
+2%
+2%
+2%
+210.80 PISCINA
+210.30
+210.35
+0,15
+3%
+3%
+0,15
+0.00 PISCINA
+-0.50
+210.65 210.50
+210.35
+210.80 PISCINA
+-0.45
+3%
+3%
+-0.15
+-0.30
+-0.45
+1:75
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ PISCINA VAS III
+DG.CEE
+01.3
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+S.TRANSEVRSAL
+VAS III INFANTIL
+SUPERFÍCIE 44,44 m2
+PROFUNDITAT MÀX. 0,50 m
+VOLUM 11,55 m3 -> 11.550L
+PROFUNDITATS VAS III
+E: 1/200
+ST
+VAS III
+DETALL ESTRUCTURAL
+DESCRIT A APARTAT ESTRUCTURA
+SL
+S.LONGITUDINAL
+PROFUNDITATS VAS III
+INSTAL·LACIÓ HIDRÀULICA I DESAIGÜE
+DESCRITA A APARTAT INTAL·LACIONS
+
+<!-- pàgina 111 -->
+
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+5%
+-0.50
+3%
+11,26
+12,88
+1,80
+R1,00
+R1,00
+5,53
+6,51
+8,30
+5,53
+6,23
+4,48
+6,07
+R2,80
+R2,50
+4,87
+7,46
+6,00
+10,17
+4,07
+5,56
+1,40
+7,15
+4,00
+3,50
+6%
+210.30
+3%
+5.5%
+1,20
+1,80
+1,20
+1,20
+210.95
+8%
+210.65
+210.65
+210.65
+210.50
+210.50
+210.50
+10%
+210.35
+209.70
+210.05
+SCINA
+207.90
+1,51
+2,88
+210.00
+10%
+10%
+6%
+210.90
+-1.20
+11,26
+12,88
+3,41
+1,10
+1,80
+2,79
+10,50
+8,33
+1,60
+12,43
+8,82
+11,96
+2,32
+4,39
+1,15
+6,17
+6,15
+1,21
+3,20
+R2,50
+R0,80
+13,82
+13,14
+R2,80
+1,80
+3,54
+1,80
+8,30
+4,07
+4,00
+3,27
+6,84
+8,98
+9,42
+8%
+8%
+6%
+211.18
+4%
+1,00
+1,00
+10%
+10%
+211.18
+211.00
+210.83
+210.65
+210.50
+3%
+3%
+3%
+3%
+210.55
+4%
+8%
+210.00
+7.5%
+10%
+5%
+210.90
+-2.20
+-2.15
+10%
+10%
+-0.50
+2%
+2%
+3%
+R0,80
+R0,80
+R4,00
+R4,00
+30,23
+23,77
+6,96
+8,34
+14,45
+19,41
+21,99
+17,42
+19,61
+11,26
+12,88
+R5,00
+3,41
+1,10
+4,16
+1,80
+1,80
+2,79
+10,50
+8,33
+1,60
+12,43
+15
+6,15
+1,21
+3,20
+13,14
+R1,00
+R1,00
+5,53
+6,51
+8,30
+5,53
+4,48
+6,07
+R2,80
+R2,50
+6,00
+10,17
+5,56
+1,40
+7,15
+2,00
+3,50
+8%
+6%
+211.18
+210.30
+3%
+5.5%
+1,20
+1,20
+1,80
+4%
+1,00
+1,00
+10%
+10%
+1,20
+1,20
+211.18
+211.00
+210 83
+210.50
+3%
+3%
+3%
+3%
+210.55
+4%
+210.60
+210.60
+210.95
+8%
+1%
+210.65
+210.65
+210.65
+210.50
+210.50
+210.50
+10%
+211.00
+10%
+8%
+10%
+10%
+2%
+209.06
+209.00
+209.00
+209.06
+209.06
+-2.15
+-2.15
+209.40
+209.80
+210.20
+210.60
+12,42
+210.35
+1:200
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ GEOMETRIA VASOS
+DG.CEE
+01.4
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+VAS II
+VAS I
+VAS III
+VAS II MITJÀ
+SUPERFÍCIE 101,46 m2
+PROFUNDITAT MÀX. 1,20 m
+VOLUM 71,85m3 -> 71.850L
+VAS III INFANTIL
+SUPERFÍCIE 44,44 m2
+PROFUNDITAT MÀX. 0,50 m
+VOLUM 11,55 m3 -> 11.550L
+VAS I GRAN
+SUPERFÍCIE 313,57 m2
+PROFUNDITAT MÀX. 2,20 m
+VOLUM 337,60m3 -> 337.600L
+
+<!-- pàgina 112 -->
+
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+211.50
+208.50
+3,10
+2,50
+211.35
+211.20
+7.5%
+211.20
+211.20
+211.35
+10%
+2%
+3.5%
+5%
+210.90
+211.35
+211.35
+211.25
+-2.20
+-2.15
+10%
+10%
+-0.50
+2%
+2%
+3%
+R0,80
+R0,80
+R4,00
+R4,00
+30,23
+23,77
+6,96
+8,34
+14,45
+19,41
+21,99
+17,42
+19,61
+11,26
+12,88
+R5,00
+3,41
+1,10
+4,16
+1,80
+1,80
+2,79
+10,50
+8,33
+1,60
+12,43
+6,15
+1,21
+3,20
+13
+8,30
+1,40
+2,00
+3,50
+8%
+6%
+211.18
+211.20
+210.80
+210.30
+3%
+211.35
+2%
+1,20
+1,20
+1,80
+1.5%
+1.5%
+4%
+1,00
+1,00
+10%
+10%
+1,20
+1,20
+211 18
+210.50
+3%
+3%
+3%
+3%
+210.55
+4%
+210.60
+210.60
+210.95
+8%
+1%
+210.65
+210.50
+210
+10%
+211.00
+10%
+8%
+10%
+10%
+211.35
+211.35
+2%
+209.06
+209.00
+209.00
+209.06
+209.06
+-2.15
+-2.15
+209.40
+209.80
+210.20
+210.60
+12,42
+210.35
+7.5%
+10%
+10%
+7.5%
+10%
+2%
+2%
+7.5%
+2%
+10%
+7.5%
+2%
+10%
+10%
+10%
+7.5%
+7.5%
+2%
+2%
+2%
+1:300 / 1:100
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ GEOMÈTRICA I PENDENTS VAS I
+DG.CEE
+01.5
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+VAS II
+VAS I
+VAS III
+VAS I GRAN
+SUPERFÍCIE 313,57 m2
+PROFUNDITAT MÀX. 2,20 m
+VOLUM 337,60m3 -> 337.600L
+AXONOMÈTRICA SUD-EST
+AXONOMÈTRICA NORD-OEST
+AXONOMÈTRICA SUD-OEST
+
+<!-- pàgina 113 -->
+
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+10%
+10%
+8%
+6%
+209.70
+207.90
+1,51
+211.20
+211.20
+211.35
+210.00
+10%
+10%
+6%
+10%
+2%
+3.5%
+210.90
+211.35
+211.20
+211.28
+-1.20
+11,26
+3,41
+1,10
+1,80
+2,79
+10,50
+8,33
+1,60
+12,43
+8,82
+11,96
+2,32
+4,39
+1,15
+6,17
+6,15
+1,21
+3,20
+R2,50
+R0,80
+13,82
+13,14
+R2,80
+1,80
+3,54
+1,80
+4,00
+3,27
+6,84
+8,98
+9,42
+8%
+8%
+211.18
+211.20
+210.80
+211.35
+1.5%
+2%
+4%
+1,00
+1,00
+10%
+10%
+211.18
+211.00
+210.83
+210.65
+210.50
+3%
+3%
+3%
+3%
+210.55
+4%
+8%
+210.00
+10%
+10%
+8%
+8%
+6%
+4%
+10%
+6%
+8%
+10%
+4%
+1:200 / 1:75
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ GEOMÈTRICA I PENDENTS VAS II
+DG.CEE
+01.6
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+VAS II
+VAS I
+VAS III
+AXONOMÈTRICA SUD-EST
+VAS II MITJÀ
+SUPERFÍCIE 101,46 m2
+PROFUNDITAT MÀX. 1,20 m
+VOLUM 71,85m3 -> 71.850L
+AXONOMÈTRICA NORD-OEST
+AXONOMÈTRICA SUD-OEST
+
+<!-- pàgina 114 -->
+
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+3%
+3%
+5%
+5.5%
+3%
+3%
+5%
+5.5%
+3%
+3%
+5%
+5.5%
+211.20
+0%
+2%
+5%
+3.5%
+211.25
+-0.50
+3%
+11,26
+12,88
+1,80
+R1,00
+R1,00
+5,53
+6,51
+8,30
+5,53
+6,23
+4,48
+6,07
+R2,80
+R2,50
+4,87
+7,46
+6,00
+10,17
+4,07
+5,56
+1,40
+7,15
+4,00
+3,50
+4,00
+6%
+210.80
+210.30
+210.80
+210.91
+210.80
+3%
+5.5%
+3.5%
+1,20
+1,80
+1.5%
+1.5%
+2,30
+1,20
+1,20
+2%
+2%
+8%
+210.65
+210.65
+210.65
+210.50
+210.50
+210.50
+10%
+210.35
+1:200 / 1:75
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ GEOMÈTRICA I PENDENTS VAS III
+DG.CEE
+01.7
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+VAS II
+VAS I
+VAS III
+AXONOMÈTRICA SUD-EST
+AXONOMÈTRICA NORD-OEST
+AXONOMÈTRICA SUD-OEST
+VAS III INFANTIL
+SUPERFÍCIE 44,44 m2
+PROFUNDITAT MÀX. 0,50 m
+VOLUM 11,85 m3 -> 11.550L
+
+<!-- pàgina 115 -->
+
+Ps08
+Ps07
+Ps06
+Ps05
+Ps02
+Ps01
+Ps04
+2%
+Ps03
+Ps16
+211.50
+207.90
+208.50
+211.18
+10%
+PISCINA
+3%
+10%
++0.15
+10%
+210.00
+3%
+10%
+6%
+211.35
+4%
+210.50210.55
+2,83
+2 8
+0,80
+0,15
+0,80
+0,15
+1,78
+3,10
+2,50
+0,65
+0,65
+0,90
+0,65
+2
+210.05
+SCINA
+207.90
+1,51
+2,88
+1
+2
+3
+4
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+Ps05
+Ps06
+Ps07
+Ps10
+Ps09
+Ps11
+Ps01
+Ps13
+Ps12
+Ps14
+Ps05
+Ps15
+3.5%
+2%
+PISCINA
+Ps01. Peça prefabricada de formigó de
+remat vora
+Ps02. Sobreeixidor piscina ocult amb
+caixa de registre inferior des de
+corredor de serveis
+Ps03. Xapa metálica de fixació
+Ps04. Peça prefabricada de formigó
+antilliscant
+Ps05. Estructura de formigó armat
+Ps06. Morter de regulació impermeable
+especial piscines i capa poliurea
+Ps07. Revestiment de mosaic de gres
+esmaltat
+Ps08. Projector subaquàtic per a
+piscina de got de formigó.
+Ps09. Sobreeixidor piscina
+Ps10. Embornal de pluvials
+Ps11. Reixeta sobreeixidor Piscina
+Ps12. Pletina de xapa metàl·lica de
+remat
+Ps13. Doble capa de resina epoxi
+antilliscant
+Ps14. Capa impermeable de poliurea
+Ps15. Lluminària
+Ps16. Esparrec de subjecció
+Ps17. Massissat de formigó per
+anclatge d'escala.
+Ps18. Junt estructural
+*Detall constructiu/estructural definit a
+   apartat d'estructura
+Ps05
+Ps05
+Ps18
+Ps14
+Ps01
+Ps07
+Ps06
+2%
+1:20
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DETALLS PERÍMETRES PISCINA VAS I
+DG.CEE
+02.1
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+DP.01.1
+DP.02
+SOBREEIXIDOR B - DESBORDANT
+EMBORNAL A - NERVADA
+DP.01
+SOBREEIXIDOR A - OCULT
+EMBORNAL A - NERVADA
+E: 1/200
+DP.02
+VAS I
+DP.01
+RANURA - OCULT
+DP.01.1
+DP.011
+
+<!-- pàgina 116 -->
+
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+Ps05
+Ps06
+Ps07
+Ps10
+Ps09
+Ps11
+Ps01
+Ps15
+2%
+PISCINA
+Ps01. Peça prefabricada de formigó de
+remat vora
+Ps02. Sobreeixidor piscina ocult amb
+caixa de registre inferior des de
+corredor de serveis
+Ps03. Xapa metálica de fixació
+Ps04. Peça prefabricada de formigó
+antilliscant
+Ps05. Estructura de formigó armat
+Ps06. Morter de regulació impermeable
+especial piscines i capa poliurea
+Ps07. Revestiment de mosaic de gres
+esmaltat
+Ps08. Projector subaquàtic per a
+piscina de got de formigó.
+Ps09. Sobreeixidor piscina
+Ps10. Embornal de pluvials
+Ps11. Reixeta sobreeixidor Piscina
+Ps12. Pletina de xapa metàl·lica de
+remat
+Ps13. Doble capa de resina epoxi
+antilliscant
+Ps14. Capa impermeable de poliurea
+Ps15. Lluminària
+Ps16. Esparrec de subjecció
+Ps17. Massissat de formigó per
+anclatge d'escala.
+Ps18. Junt estructural
+*Detall constructiu/estructural definit a
+   apartat d'estructura
+211.50
+207.90
+208.50
+211.18
+10%
+PISCINA
+3%
+10%
++0.15
+10%
+210.00
+3%
+10%
+6%
+211.35
+4%
+210.50210.55
+2,83
+2 8
+0,80
+0,15
+0,80
+0,15
+1,78
+3,10
+2,50
+0,65
+0,65
+0,90
+0,65
+2
+210.05
+SCINA
+207.90
+1,51
+2,88
+1
+2
+3
+4
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+Ps02
+Ps18
+Ps10
+Ps04
+Ps08
+Ps07
+Ps06
+Ps05
+Ps01
+Ps14
+1:20
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DETALLS PERÍMETRES PISCINA VAS II
+DG.CEE
+02.2
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+DP.05
+DP.04
+SOBREEIXIDOR B - DESBORDANT
+EMBORNAL A - NERVADA
+SOBREEIXIDOR B - DESBORDANT
+EMBORNAL A - NERVADA
+E: 1/200
+VAS II
+DP.04
+DP.05
+DP.06
+DP.06
+RANURA - OCULT
+EMBORNAL A - NERVADA
+
+<!-- pàgina 117 -->
+
+1,20
+Ps13
+Ps12
+Ps14
+Ps05
+Ps15
+Ps09
+Ps10
+Ps11
+Ps05
+Ps06
+Ps07
+3.5%
+2%
+0,50
+Ps13
+Ps14
+Ps07
+Ps06
+Ps05
+Ps08
+1.5%
+PISCINA
+Ps01. Peça prefabricada de formigó de
+remat vora
+Ps02. Sobreeixidor piscina ocult amb
+caixa de registre inferior des de
+corredor de serveis
+Ps03. Xapa metálica de fixació
+Ps04. Peça prefabricada de formigó
+antilliscant
+Ps05. Estructura de formigó armat
+Ps06. Morter de regulació impermeable
+especial piscines i capa poliurea
+Ps07. Revestiment de mosaic de gres
+esmaltat
+Ps08. Projector subaquàtic per a
+piscina de got de formigó.
+Ps09. Sobreeixidor piscina
+Ps10. Embornal de pluvials
+Ps11. Reixeta sobreeixidor Piscina
+Ps12. Pletina de xapa metàl·lica de
+remat
+Ps13. Doble capa de resina epoxi
+antilliscant
+Ps14. Capa impermeable de poliurea
+Ps15. Lluminària
+Ps16. Esparrec de subjecció
+Ps17. Massissat de formigó per
+anclatge d'escala.
+Ps18. Junt estructural
+*Detall constructiu/estructural definit a
+   apartat d'estructura
+211.50
+207.90
+208.50
+211.18
+10%
+PISCINA
+3%
+10%
++0.15
+10%
+210.00
+3%
+10%
+6%
+211.35
+4%
+210.50210.55
+2,83
+2 8
+0,80
+0,15
+0,80
+0,15
+1,78
+3,10
+2,50
+0,65
+0,65
+0,90
+0,65
+2
+210.05
+SCINA
+207.90
+1,51
+2,88
+1
+2
+3
+4
+Ps06
+Ps05
+Ps07
+Ps09
+Ps08
+Ps10
+2%
+1,20
+0,40
+Ps13
+Ps12
+Ps14
+Ps05
+Ps10
+Ps15
+2%
+DP.07
+1:20
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DETALLS PERÍMETRES PISCINA VAS III
+DG.CEE
+02.3
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+DP.06
+EMBORNAL A - NERVADA
+SOBREEIXIDOR B - DESBORDANT
+EMBORNAL A - NERVADA
+E: 1/200
+VAS III
+DP.07
+DP.06
+N
+
+<!-- pàgina 118 -->
+
+0,40
+2,00
+0,99
+2,05
+0,15
+0,15
+0,50
+0,97
+0,84
+0,25
+0,18
+0,50
+0,96
+1,58
+Graó inox. Standard
+0,17
+0,45
+0,06
+0,09
+0,39
+0,17
+0,30
+0,70
+0,48
+0,70
+0,10
+Ps17
+Ps17
+P,SC,N$
+Ps01. Peça prefabricada de formigó de
+remat vora
+Ps02. Sobreeixidor piscina ocult amb
+caixa de registre inferior des de
+corredor de serveis
+Ps03. Xapa metálica de fixació
+Ps04. Peça prefabricada de formigó
+antilliscant
+Ps05. Estructura de formigó armat
+Ps06. Morter de regulació impermeable
+especial piscines i capa poliurea
+Ps07. Revestiment de mosaic de gres
+esmaltat
+Ps08. Projector subaquàtic per a
+piscina de got de formigó.
+Ps09. Sobreeixidor piscina
+Ps10. Embornal de pluvials
+Ps11. Reixeta sobreeixidor Piscina
+Ps12. Pletina de xapa metàl·lica de
+remat
+Ps13. Doble capa de resina epoxi
+antilliscant
+Ps14. Capa impermeable de poliurea
+Ps15. Lluminària
+Ps16. Esparrec de subjecció
+Ps17. Massissat de formigó per
+anclatge d'escala.
+Ps18. Junt estructural
+*Detall constructiu/estructural definit a
+   apartat d'estructura
+1:20
+SISTEMES CONSTRUCTIUS D'ESPAIS EXTERIORS
+DEFINICIÓ ELEMENTS DE PISCINA
+DG.CEE
+03.1
+N
+E.2
+5
+E. ESC$L$ DE M8R
+unitats
+E.3
+5
+D. D87X$ EX7ER,2R
+unitats
+E: 1/200
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+7ub d'acer inoxidable amb graó d'inox standard.
+Model 1000 $stralPool o similar.
+7ub d'acer inoxidable.
+Ruixador $%S cromat anticalç. 7apa plàstic i silicona color gris.
+E.1
+4
+S$L9$9,D$S
+unitats
+$ro salvavidas de piscina.
+Poliestirq expandit i tela acrilica.
+DP.08
+DP.09
+
+<!-- pàgina 119 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+JARDINERIA
+DG.CEE
+04.1
+N
+FA0,L,A A
+Arbres perennes
+Pinus pinea io halepensis (Pí)
+Brachychiton populneus (Arbre ampolla)
+Arbutus unedo (Arboç)
+Casuarina cunnighamiana (Casuarina)
+FA0,L,A B
+Principalment de flor o fruit de tons grocs vermells
+7ipuana tipu (7ipuana)
+Prunus serrulata 'Amanogawa' (Cirerer del Japó)
+Enagnus angustifolia (Arbre argentat)
+Erythrina cafra (Arbre del coral del Cap)
+FA0,L,A C
+Principalment flor fruit tons blaus liles porpres blancs
+Cercis 6iliquastrum (Arbre de l'amor)
+Jacaranda mimosifòlia (Xicranda)
+Acer campestre (Auró blanc)
+Albizia julibrissin (Acàcia taparera)
+FA0,L,A D
+Arbres perennes
+Cedrus libani (Cedre del Líban)
+Certaonia síliqua (Garrofer)
+Cupressus arizonica i sempervirens (Xiprers)
+Laurus nobilis (Llorer)
+FA0,L,A E
+Arbres caducifoli
+Quercus Faginea (Roure)
+Quercus petraea (Roure)
+Quercus humilis (Roure)
+Quercus cerrioides (Roure)
+F.A
+18
+unitats
+F.B
+5
+unitats
+F.C
+3
+unitats
+F.D
+1
+unitats
+F.E
+1
+unitats
+
+<!-- pàgina 120 -->
+
+4%
+10%
+4%
+2%
+2%
+8%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+4%
+4%
++208.50
++209.50
++208.40
++210.00
++208.50
++208.25
++208.05
++208.26
++208.10
++208.26
++208.03
++208.25
++207.90
++207.75
++207.30
++207.80
++208.10
++208.00
++208.50
++207.90
++209.00
++208.50
++208.50
++208.50
++208.50
++210.10
++210.00
++208.90
++208.80
++208.80
++208.40
++208.50
++208.05
++208.25
++208.25
++208.20
+5%
+2%
+8%
+2%
+8%
+2%
+8%
++208.20
+2%
+1.5%
++208.50
++208.45
+10%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+PENDENTS I PLUVIALS PLANTA BAIXA
+DG.CEE
+05.1
+N
+(0%25N$/'(3/89,$/
+3/$,N&/,N$7'
+(9$&8$&,Ð3/89,$/
+,N',&$'253(N'(N7'(6$,*h(
+
+<!-- pàgina 121 -->
+
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+3.5%
+3.5%
+3.5%
+1.5%
+3.5%
+3.5%
+3.5%
+1.5%
+4%
+4%
+4%
+3.5%
+3.5%
+3.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+1.5%
+3.5%
+1.5%
+3.5%
+1.5%
+1.5%
+1.5%
+8%
+8%
+1,5%
+4%
+4%
+1.5%
+1,5%
+8,5%
+6%
+4%
+4%
+4%
+10%
+1.5%
+1.5%
+1.5%
++211.40
++212.50
++211.45
++212.50
++211.40
++211.35
++211.45
++212.50
++211.00
++211.20
++211.20
++211.35
++211.35
++211.20
++211.20
++211.20
++211.20
++211.31
++211.20
++210.75
++211.20
++210.80
++214.00
++210.70
++210.20
++211.35
++211.35
++211.30
++211.20
++211.30
++211.60
++210.90
++210.85
++210.80
++210.91
++210.80
++211.25
++211.28
++211.25
++211.25
++211.00
++211.25
++210.20
++210.20
++209.88
++209.76
++209.60
++210.70
++211.60
+40%
+40%
++210.75
++210.50
++210.85
+212.45+
++211.35
++211.50
++211.50
++212.50
++212.40
++212.40
++212.45
++212.50
+212.50+
+212.50+
++210.00
++210.75
++210.80
++210.75
++211.30
++209.98
++210.20
+1.5%
+1.5%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+PENDENTS I PLUVIALS PLANTA PRIMERA I SEGONA
+DG.CEE
+05.2
+N
+(0%25N$/'(3/89,$/
+3/$,N&/,N$7'
+(9$&8$&,Ð3/89,$/
+,N',&$'253(N'(N7'(6$,*h(
+
+<!-- pàgina 122 -->
+
+9%
++216.95
++216.95
++216.35
++216.35
+9%
+1,5%
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+PENDENTS I PLUVIALS PLANTA COBERTA
+DG.CEE
+05.3
+N
+(0%25N$/'(3/89,$/
+3/$,N&/,N$7'
+(9$&8$&,Ð3/89,$/
+,N',&$'253(N'(N7'(6$,*h(
+
+<!-- pàgina 123 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+PLANILLA ENLLUMENAT PLANTA BAIXA
+DG.CEE
+06.1
+N
+L.9.)2&2$62675(
+L.8.7,5$L,N($LL(',N7(*5$'$$62675(
+L.8.
+169
+POLQHDOV
+L.9.
+45
+XQLWDWV
+L.10.3$N7$LL$(67$N&$
+L.11.$3L,&'(3$5(7(;7(5,25
+L.10.
+42
+XQLWDWV
+L.11.
+1
+XQLWDWV
+L.9.
+L.8.
+L.8.
+L.8.
+L.8.
+L.8.
+L.8.
+L.9.
+L.9.
+L.9.
+L.9.
+L.9.
+L.9.
+L.9.
+L.9.
+L.9.
+L.8.
+L.9.
+L.9.
+L.9.
+L.8.
+L.10.
+L.10.
+L.10.
+L.10.
+L.10.
+L.10.
+L.10.
+L.10.
+L.10.
+L.8.
+L.8.
+L.11.
+L.11.
+L.11.
+L.11.
+L.11.
+L.11.
+L.11.
+
+<!-- pàgina 124 -->
+
+L.9. FOCO EMPOTRAT A SOSTRE
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+PLANILLA ENLLUMENAT INTERIOR PLANTA PRIMERA I SEGONA
+DG.CEE
+06.2
+N
+L.8. TIRA LINEAL LED INTERIOR INTEGRADA A SOSTRE
+L.8.
+L.8.
+L.8.
+L.9.
+L.8.
+.
+m/lineals
+L.9.
+
+unitats
+
+<!-- pàgina 125 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+PLANILLA ENLLUMENAT EXTERIOR PLANTA PRIMERA I SEGONA
+DG.CEE
+06.3
+N
+L.1.)2&2L('6800(5*,%L(
+L.2.1.)$N$L%5$N&$7,3861
+L.3.7,5$L,N($LL('627$LL$9,6
+L.4.7,5$L,N($LL(',N7(*5$'$$3$66$0$N6
+L.7.$3L,&'(3$5(7(;7(5,25
+L.6.$3L,&$3,L$5(;7(5,253Ë5*2L$
+L.2.2.)$N$L%5$N&$7,3862
+L.5.7,5$L,N($LL('(;7(5,25,N7(*5$'$$62675(
+L.3.
+L.3.
+L.3.
+L.4.
+L.2.2
+L.1.
+L.1.
+L.1.
+L.7.
+1
+XQLWDWV
+L.6.
+3
+XQLWDWV
+L.5.
+36
+L.4
+100
+L.3
+68
+POLQHDOV
+L.1
+10
+XQLWDWV
+L.2.1
+2
+XQLWDWV
+L.2.2
+2
+XQLWDWV
+L.2.3
+2
+XQLWDWV
+L.2.2.)$N$L%5$N&$7,3863
+L.2.1
+L.2.2
+L.2.1
+L.2.3
+L.2.3
+POLQHDOV
+L.4.
+L.4.
+L.7.
+L.6.
+L.6.
+L.6.
+POLQHDOV
+L.8.
+9
+L.8.%$L,6$'(7(55$(;7(5,25Ka2050FP
+XQLWDWV
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+
+<!-- pàgina 126 -->
+
+Ø 14
+Ø 10
+Ø 14
+Ø 12
+Ø 10
+4°
+14°
+160°
+4°
+R0.18
+R0.18
+R0.50
+5.01
+110°
+176°
+5.36
+89°
+6.70
+4.92
+13°
+Ø 16
+Ø 14
+Ø 12
+Ø 10
+4°
+14°
+16°
+R0.18
+R0.50
+R0.40
+4.92
+6.62
+9.70
+160°
+160°
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ ENLLUMENAT EXTERIOR
+DG.CEE
+06.4
+N
+L.2.2
+2
+L.2.2. )$N$L %R$N&$ 7,386 2 '2%L(
+L.2.1
+2
+L.2.1. )$N$L %R$N&$ 7,386 1 6,03L(
+L.6.
+3
+L.6. $3L,& '( 3$R(7 (;7(R,2R 3ËR*2L$
+L.3.
+68
+L.3. 7,R$ L,N($L L(' 627$ LL$9,6
+L.1.
+10
+L.1. )2&2 L(' 6800(R*,%L(
+POLQHDOV
+XQLWDWV
+L.5.
+36
+L.5. 7,R$ L,N($L L(' ,N7(*R$'$ $ 6267R(
+L.4.
+100
+L.4. 7,R$ L,N($L L(' ,N7(*R$'$ $ 3$66$0$N6
+POLQHDOV
+XQLWDWV
+L.7.
+1
+L.7. $3L,& 3$R(7 (;7(R,2R
+XQLWDWV
+POLQHDOV
+L.2.3
+2
+L.2.2. )$N$L %R$N&$ 7,386 3 7R,3L(
+L.8.
+9
+L.8. %$L,6$ '( 7(RR$ (;7(R,2R Ka2050FP
+XQLWDWV
+
+<!-- pàgina 127 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+PLANILLA MOBILIARI EXTERIOR PLANTA BAIXA
+DG.CEE
+07.1
+N
+
+<!-- pàgina 128 -->
+
+9,94
+2,87
+3,71
+1,94
+2,44
+2,84
+1,08
+0,45
+0,83
+0,26
+0,51
+0,29
+0,72
+2,26
+1,50
+0,50
+0,30
+4,86
+2,14
+0,98
+2,73
+58°
+0,45
+4,30
+1,09
+5,51
+1,63
+2,48
+0,45
+5,51
+1,42
+1,26
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ MOBILIARI EXTERIOR PLANTA BAIXA
+DG.CEE
+07.2
+N
+%$N& $ '( )867$ $M% 6832576 '
+$&(5 *$L9$N,7=$7
+- L:12 M
+Me01
+1
+unitats
+%$N& % '
+2%5$ 5(9(67,7 '( 5$-2L$
+- L:7.50 M
+Me02
+1
+unitats
+%$N& & '
+2%5$ 5(9(67,7 '( 5$-2L$
+- L:8.85 M
+Me03
+1
+unitats
+
+<!-- pàgina 129 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+PLANILLA MOBILIARI EXTERIOR PLANTA PRIMERA I SEGONA
+DG.CEE
+08.1
+N
+B$NC '( F25M,*Ð ,N6,78
+Banc de Formigó insitu
+Me.04
+1
+unitats
+3$3(5(5(6 (;,67(N76 7,386 B$5C(/2N$
+Conservació, pintat i recol·locació de papereres
+existents tipus barcelona
+Me.05
+5
+unitats
+
+<!-- pàgina 130 -->
+
+0,45
+12,17
+12,01
+12,24
+0,52
+0,51
+0,45
+Sapata de formigó o paviment
+Cargol
+DIN 633 M10x70
+Tac d'anclaje
+M10
+Volandera
+DIN 9021 M10
+250
+100
+100
+Grosor de la xapa 1,5 mm
+A
+0,05
+0,02
+Ø0
+Ø0,04
+0
+Ø 0,04
+0,04
+0,06
+0,02
+0,02
+0,08
+0,09
+0,05
+0,03
+0,09
+0
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:100
+1:50
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+DEFINICIÓ MOBILIARI EXTERIOR PLANTA PRIMERA I SEGONA
+DG.CEE
+08.2
+N
+5($352),7$M(N7 3$3(5(5(6 (;,67(N76 7,386 %$5C(/2N$
+Conservació, pintat i recol·locació de papereres existents tipus barcelona
+Me05
+5
+unitats
+%$NC '( )25M,*Ð ,N6,78
+Me04
+1
+unitats
+
+<!-- pàgina 131 -->
+
+R5,30
+Ø15,00
+Ø7,20
+6,34
+5,00
+4,00
+Ø15,00
+4,37
+PAS COBERT
+h:3.15m
+3,86
+2,85
+3,29
+4,29
+ACCÉS PISCINA
+VIAL D'APROXIMACIÓ
+SENSE SORTIDA
+CAMÍ CONSIDERAT
+NO APTE
+4,83
+pendent 4%
+~47m
+~18m
+~80m
+HIDRANT MÉS PROPER CONEGUT
+3,50
+~48m
+ACCÉS PRINCIPAL
+ESPAI DE MANIOBRA
+ALÇADA EVACUACIÓ
+DESCENDENT <9m
+P1: GUAL DE MANIOBRA
+P2: UNIFICACIÓ GUAL
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+ESQUEMA D'APROXIMACIÓ I INTERVENCIÓ BOMBERS
+DG.CEE
+09.1
+N
+
+<!-- pàgina 132 -->
+
+R5,30
+Ø15,00
+Ø7,20
+6,34
+5,00
+4,00
+Ø15,00
+4,37
+PAS COBERT
+h:3.15m
+3,86
+2,85
+3,29
+4,29
+ACCÉS PISCINA
+VIAL D'APROXIMACIÓ
+SENSE SORTIDA
+4,83
+pendent 4%
+~47m
+~18m
+3,50
+~48m
+ACCÉS PRINCIPAL
+ESPAI DE MANIOBRA
+ALÇADA EVACUACIÓ
+DESCENDENT <9m
+P1: GUAL DE MANIOBRA
+P2: UNIFICACIÓ GUAL
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:500
+SISTEMES CONSTRUCTIUS D'ELEMENTS EXTERIORS
+ESQUEMA D'APROXIMACIÓ I INTERVENCIÓ BOMBERS ZOOM
+DG.CEE
+09.2
+N
+
+<!-- pàgina 134 -->
+
+Fe.02
+Fe.04
+Fe.03
+Fe.05
+Fe.01
+Pe.01
+Pe.02
+Pe.05
+Pe.05
+Pe.07
+Pe.05
+Pe.05
+Pe.03
+Pe.04
+Pe.06
+Pe.08
+Pe.04
+Pe.05
+Pe.05
+Pe.05
+Pe.04
+Pe.05
+Pe.03
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+FUSTERIA I SERRALLERIA
+PLANILLA FUSTERIES EXTERIORS PLANTA BAIXA
+DG.FS
+01.1
+N
+
+<!-- pàgina 135 -->
+
+2.30
+0.60
+1.90
+2.30
+0.90
+1.60
+2.50
+1.09
+1.09
+1.00
+0.90
+1.60
+2.50
+0.88
+4.10
+2.10
+2.05
+1.38
+0.64
+1.20
+1.80
+0.70
+2.50
+1.47
+1.47
+0.95
+0.95
+1.90
+6.83
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+FUSTERIES EXTERIORS I PLANTA BAIXA
+DG.FS
+02.1
+Fe02
+1
+BATENT +ORITZONTAL VIDRIADA, ALUMINI - 230X60 CM
+BANYS PAVELLÓ
+Fe03
+1
+DOBLE CORREDERA VIDRIADA, ALUMINI - 230X160 CM
+RECEPCIÓ / ACCÉS PISCINA
+Fe04
+1
+VIDRE FIX I OSCILÃLO-BATENT LATERAL, ALUMINI - 100 X 160 CM
+RECEPCIÓ / ACCÉS VESTUARIS
+Fe05
+1
+DOBLE VIDRIADA FIXE I DUES BATENTS VERTICALS LATERALS., ALUMINI - 410X210 CM
+SALA POLIVALENT
+Fe01
+1
+VIDRIADA FIXE OPALINA I BATENT +ORITZONTAL SUP., ALUMINI
+- 120X250 CM
+BANYS PAVELLÓ
+unitats
+unitats
+unitats
+unitats
+unitats
+*Validar dimensions segons replanteig
+SISTEMA COMPARTIMENTACIÓ. FUSTERIES EXTERIOR
+CONJUNTS DE TANCAMENT EXTERIOR DE MIDES DEFINIDES CADASCUNA SEGONS PLANILLA,
+TOTES FORMADES PER:
+-
+FINESTRA FIXA EXTERIOR, AMB PERFILS AMB RUPTURA DE PONT TÈRMIC, JANSEN DE LA SERIE JANISOL 2 O
+EQUIVALENT
+-
+DOBLE VIDRE AMB CÀMARA D'AIRE (4+4)+12+(4+4) AMB BUTIRAL INCOLOR - Uw 0.8 W/m2K
+-
+INCLÒS SUMINISTRE I COL.LOCACIÓ DE PREMARCS D'ACER GALVANITZAT DE TIPUS TUBULAR.
+-
+TOT EL CONJUNT D'ACER LACAT, COLOR SEGONS D.F.
+SERIE JANISOL JANSEN O EQUIVALENT
+PERFILS D'ACER QUALITAT S235JRG2 SEGONS LA EN10025:1993 LAMINATS EN FRED, DE 1,5MM DE GRUIX I 60MM
+D'AMPLADA, I TRACTAMENT SENDZIMIR (ZINCAT EN CALENT) SEGONS LA NORMA UNE 37-508, A L'EXTERIOR I
+INTERIOR DEL PERFIL.
+ESTANQUEÏTAT  DEL SISTEMA MITJANÇANT DOBLE JUNTA EPDM EN EL MARC, AIXÍ COM JUNTA AUTOMÀTICA
+INFERIOR.
+Pe01
+1
+GRUP DE DUES PORTES DOBLES BATENTS VIDRIADES I DOS VIDRES FIXES LATERALS, ALUMINI - 683 X 250 CM
+(panys amb clau electrònica)
+VESTÍBUL
+unitats
+
+<!-- pàgina 136 -->
+
+1.74
+0.90
+0.90
+1.20
+0.90
+2.10
+0.90
+2.10
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+FUSTERIES EXTERIORS II PLANTA BAIXA
+DG.FS
+02.2
+*Validar dimensions segons replanteig
+Pe03
+2
+VIDRE FIXE, I OSCILÃLO-BATENT LATERAL, ALUMINI -  90 X 210 CM
+SALA DE REUNIONS
+(conjunt Pe.04)
+unitats
+Pe04
+3
+PORTA BATENT SIMPLE, ALUMINI - 90 X 210 CM
+SALA DE REUNIONS
+SALA POLIVALENT
+INFERMERIA
+unitats
+SISTEMA COMPARTIMENTACIÓ. FUSTERIES EXTERIOR
+CONJUNTS DE TANCAMENT EXTERIOR DE MIDES DEFINIDES CADASCUNA SEGONS PLANILLA,
+TOTES FORMADES PER:
+-
+FINESTRA FIXA EXTERIOR, AMB PERFILS AMB RUPTURA DE PONT TÈRMIC, JANSEN DE LA SERIE JANISOL 2 O
+EQUIVALENT
+-
+DOBLE VIDRE AMB CÀMARA D'AIRE (4+4)+12+(4+4) AMB BUTIRAL INCOLOR - Uw 0.8 W/m2K
+-
+INCLÒS SUMINISTRE I COL.LOCACIÓ DE PREMARCS D'ACER GALVANITZAT DE TIPUS TUBULAR.
+-
+TOT EL CONJUNT D'ACER LACAT, COLOR SEGONS D.F.
+SERIE JANISOL JANSEN O EQUIVALENT
+PERFILS D'ACER QUALITAT S235JRG2 SEGONS LA EN10025:1993 LAMINATS EN FRED, DE 1,5MM DE GRUIX I 60MM
+D'AMPLADA, I TRACTAMENT SENDZIMIR (ZINCAT EN CALENT) SEGONS LA NORMA UNE 37-508, A L'EXTERIOR I
+INTERIOR DEL PERFIL.
+ESTANQUEÏTAT  DEL SISTEMA MITJANÇANT DOBLE JUNTA EPDM EN EL MARC, AIXÍ COM JUNTA AUTOMÀTICA
+INFERIOR.
+
+<!-- pàgina 137 -->
+
+0.90
+1.60
+2.50
+0.93
+0.93
+0.93
+2.80
+2.00
+3.40
+4.00
+2.50
+0.90
+2.42
+3.40
+2.50
+0.90
+2.42
+3.40
+1.60
+0.90
+0.90
+2.10
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+FUSTERIES EXTERIORS III PLANTA BAIXA
+DG.FS
+02.3
+*Validar dimensions segons replanteig
+Pe06
+1
+PORTA BATENT I FINESTRA BATENT SUP. CONSERGERIA, FUSTA
+- 280X160CM
+Porta plegable en llibret de fusta, de 3 fulles de 63mm d'espessor,tauler
+aglomerat de partícules ignífug, bastidor de fusta massissa.
+unitats
+Pe07
+1
+PORTA CORREDERA VESTÌBUL, FUSTA
+- 200 X 350 CM
+Porta corredissa,acabat superficial de DM pintat, bastiment amb fusta,
+fixada a les guies superiors de superfície.
+unitats
+Pe08
+1
+PORTA BATENT SIMPLE CONSERGERIA, FUSTA
+90 X 250
+(CONJUNT Pe02)
+unitats
+Pe02
+1
+VIDRE FIXE +ORITZONTAL, FUSTA (CONSERGERIA) -
+242 X 160 CM
+(CONJUNT Pe08)
+unitats
+Pe05
+8
+PORTA BATENT SIMPLE, FUSTA - 90 X 210 CM
+VESTIDOR I i II
+VESTIDOR FAMILIAR
+unitats
+FUSTA
+FUSTERIES EXTERIORS. DESCRIPCIÓ GENÈRICA
+CONJUNTS DE TANCAMENTS FORMADES PER:
+-
+BASTIMETNS DE PI DE FLANDES DE 1ª QUALITAT, XAPATS AMB
+DM DE 10mm DE GRUIX A BANDA I BANDA.
+-
+MARCS OCULTS FORMATS PER BASTIMENTS DE PI DE 
+FLANDES DE 1ª QUALITAT.
+-
+FERRATGES PER PENJAR REFORÇATS D'ACER INOX (TIPUS BYP
+SPAIN INOX 18/8_3CM DE L'EIX AL PUNT DE FIXACIÓ), MANETES
+D'ACER INOX TIPUS OCARIZ O EQUIVALENT REF 1993/602, PANY I
+CLAU MESTREJAT.
+-
+MECANISME DE RETENCIÓ TIPUS DORMA ITS 96.
+-
+COLOR A ESCOLLIR PER D.F.
+
+<!-- pàgina 138 -->
+
+Fe.15
+Fe.14
+Pe.10
+Fe.13
+Fe.14
+Fe.17
+Fe.16
+Pe.11
+Fe.17
+Fe.17 Fe.17 Fe.17
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+FUSTERIA I SERRALLERIA
+PLANILLA EXTERIORS PLANTA PRIMERA I SEGONA
+DG.FS
+03.1
+N
+
+<!-- pàgina 139 -->
+
+2.30
+2.45
+2.50
+0.00
+1.53
+0.68
+2.50
+0.80
+4.47
+1.46
+2.45
+3.70
+2.50
+4.43
+0.80
+0.64
+1.49
+1.49
+3.70
+2.45
+2.50
+0.80
+1.70
+1.95
+0.90
+0.80
+1.70
+1.00
+0.90
+0.44
+2.06
+1.00
+0.88
+2.50
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+FUSTERIES EXTERIORS BAR
+DG.FS
+04.1
+VIDRE FIXE I CORREDERA VIDRIADA LATERAL, ALUMINI - 300 X 200 CM
+BAR - LATERAL
+DOBLE VIDRE FIX I DOBLE BATENT VIDRIADA, ALUMINI - 447 X 230 CM
+BAR - FRONTAL
+PORTA BATENT VIDRIADA I VIDRE FIX, ALUMINI
+- 153 X 250 CM
+BAR - LATERAL
+Fe13
+1
+unitats
+Fe15
+1
+unitats
+Pe10
+1
+unitats
+BATENT +ORITZONTAL VIDRIADA, ALUMINI  - 195 X 80 CM
+BAR - SERVEIS
+Fe16
+1
+unitats
+DOBLE VIDRE FIX I CORREDERA VIDRIADA, ALUMINI - 447 X 370 CM
+BAR - FRONTAL
+Fe14
+2
+unitats
+BATENT +ORITZONTAL VIDRIADA, ALUMINI  - 100 X 80 CM
+BAR - SERVEIS
+Fe17
+5
+unitats
+PORTA BATENT VIDRIADA I VIDRE FIXE, ALUMINI - 100 X 250 CM
+BAR - SERVEIS
+Pe11
+1
+unitats
+SISTEMA COMPARTIMENTACIÓ. FUSTERIES EXTERIOR
+CONJUNTS DE TANCAMENT EXTERIOR DE MIDES DEFINIDES CADASCUNA SEGONS PLANILLA,
+TOTES FORMADES PER:
+-
+FINESTRA FIXA EXTERIOR, AMB PERFILS AMB RUPTURA DE PONT TÈRMIC, JANSEN DE LA SERIE JANISOL 2 O
+EQUIVALENT
+-
+DOBLE VIDRE AMB CÀMARA D'AIRE (4+4)+12+(4+4) AMB BUTIRAL INCOLOR - Uw 0.8 W/m2K
+-
+INCLÒS SUMINISTRE I COL.LOCACIÓ DE PREMARCS D'ACER GALVANITZAT DE TIPUS TUBULAR.
+-
+TOT EL CONJUNT D'ACER LACAT, COLOR SEGONS D.F.
+SERIE JANISOL JANSEN O EQUIVALENT
+PERFILS D'ACER QUALITAT S235JRG2 SEGONS LA EN10025:1993 LAMINATS EN FRED, DE 1,5MM DE GRUIX I 60MM
+D'AMPLADA, I TRACTAMENT SENDZIMIR (ZINCAT EN CALENT) SEGONS LA NORMA UNE 37-508, A L'EXTERIOR I
+INTERIOR DEL PERFIL.
+ESTANQUEÏTAT  DEL SISTEMA MITJANÇANT DOBLE JUNTA EPDM EN EL MARC, AIXÍ COM JUNTA AUTOMÀTICA
+INFERIOR.
+
+<!-- pàgina 140 -->
+
+Pi.02
+Pi.03
+Pi.03
+Pi.01
+Pi.05
+Pi.05
+Pi.03
+Pi.03
+Pi.05
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+FUSTERIA I SERRALLERIA
+PLANILLA FUSTERIES INTERIORS PLANTA BAIXA
+DG.FS
+05.1
+N
+D
+
+<!-- pàgina 141 -->
+
+Pi.01
+Pi.06
+Pi.06
+Pi.05
+Pi.06
+Pi.01
+Pi.06
+Pi.07
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+FUSTERIA I SERRALLERIA
+PLANILLA INTERIORS PLANTA PRIMERA I SEGONA
+DG.FS
+05.2
+N
+
+<!-- pàgina 142 -->
+
+0.90
+2.10
+1.68
+0.94
+0.62
+2.10
+0.80
+2.10
+d1
+0.80
+2.10
+0.90
+2.10
+2.10
+2.31
+1.15
+1.15
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+FUSTERIES INTERIORS
+DG.FS
+06.1
+PORTA BATENT, FUSTA - 90 X 210+40 CM
+LAVABOS POLIESPORTIU
+LAVABOS BAR
+MAGATZEM BAR
+Pi01
+3
+unitats
+PORTA BATENT OPACA AMB BANDA - 168 X 210 CM
+SALA POLIVALENT
+Pi02
+1
+unitats
+PORTA BATENT I OPAC FIXE LATERAL., - 80+d1X210CM
+(FUSTA)
+VESTIDORS I i II
+Pi03
+4
+unitats
+PORTA BATENT - 80 X 210 CM
+BANYS ADAPTATS VESTIDORS I i II - PB
+BANY VESTIDOR CONSERGES - PB
+BANY ADAPTAT BAR - P1
+Pi05
+3+1
+unitats
+SISTEMA COMPARTIMENTACIÓ. FUSTERIES INTERIORS.
+CONJUNTS DE TANCAMENT MIDES 90x206cm.
+FORMADES PER:
+-
+PORTA CEGA D'UNA FULLA BATENT DE 90x206CM. PART
+SUPERIOR FIXA DE 90X45cm.
+-
+PORTA DE 50MM DE GRUIX, FORMADA PER BASTIMETNS DE PI
+DE FLANDES DE 1ª QUALITAT, XAPATS AMB DM DE 10mm DE
+GRUIX A BANDA I BANDA.
+-
+MARCS OCULTS FORMATS PER BASTIMENTS DE PI DE 
+FLANDES DE 1ª QUALITAT.
+-
+FERRATGES PER PENJAR REFORÇATS D'ACER INOX (TIPUS BYP
+SPAIN INOX 18/8_3CM DE L'EIX AL PUNT DE FIXACIÓ), MANETES
+D'ACER INOX TIPUS OCARIZ O EQUIVALENT REF 1993/602, PANY I
+CLAU MESTREJAT.
+-
+MECANISME DE RETENCIÓ TIPUS DORMA ITS 96.
+-
+COLOR A ESCOLLIR PER D.F.
+SISTEMA COMPARTIMENTACIÓ. FUSTERIES INTERIORS.
+CONJUNTS DE TANCAMENT MIDES 168x206cm.
+FORMADES PER:
+-
+PORTA CEGA DE DUES FULLES BATENTS DE 168x206cm.
+-
+PORTA DE 50MM DE GRUIX, FORMADA PER BASTIMETNS DE PI
+DE FLANDES DE 1ª QUALITAT, XAPATS AMB DM DE 10mm DE
+GRUIX A BANDA I BANDA. REVESTIMENT INTERIOR FORMAT PER
+TAULONS DE FUSTA MASSISSA DE PI "SUEC" DE PRIMERA DE
+22mm DE GRUIX, 90mm D'AMPLÀRIA I AMB REACIÓ AL FOC
+B-s2-d0, COL.LOCAT A TRENCAJUNTES SOBRE RASTRELLS AMB
+FIXACIONS MECÀNIQUES.
+-
+MARCS OCULTS FORMATS PER BASTIMENTS DE PI DE 
+FLANDES DE 1ª QUALITAT.
+-
+FERRATGES PER PENJAR REFORÇATS D'ACER INOX (TIPUS BYP
+SPAIN INOX 18/8_3CM DE L'EIX AL PUNT DE FIXACIÓ), PANY I
+CLAU MESTREJAT.
+SISTEMA COMPARTIMENTACIÓ. FUSTERIES INTERIORS.
+CONJUNTS DE TANCAMENT MIDES 80X206cm.
+FORMADES PER:
+-
+FULLA PER A PORTA CORREDISSA ENCASTADA AMB UNA LLUM
+DE PAS DE 80X206CM DE 50MM DE GRUIX, FORMADA PER
+BASTIMETNS DE PI DE FLANDES DE 1ª QUALITAT, D'ACABAT
+SUPERFICIAL AMB XAPATS AMB DM DE 10mm DE GRUIX A
+BANDA I BANDA, FIXADA A LA GUIA DE LA CAIXA ENCASTADA.
+-
+CAIXA I BASTIMENT DE BASE PER A PORTA CORREDISSA
+ENCASTADA D'ACER GALVANITZAT, D'1 FULLA DE 80X206CM DE
+LLUM DE PAS, PER A ACABAT AMB PLAQUES DE GUIX LAMINAT,
+MUNTADA.
+-
+FERRAMENTA PER A PORTES CORREDISSES COMPOSADA PER
+GUIA D'ALUMINI ANODITZAT DE 2M, LLARG, PER A UNA PORTA
+DE PES MÀXIM DE 90KG, 2 CARROS PER A SUSPENSIÓ DE LA
+PORTA, TOPALLS RETENEDORS, PEÇA DE GUIAT INFERIOR I
+ELEMENTS DE FIXACIÓ, MUNTADA ALS PARAMENTS DE SUPORT I
+A LA PORTA.
+-
+FERRAMENTA ENCASTAT D'ACER INOX TIPUS "CAÇOLETA" DE
+OCARIZ O EQUIVALENT.
+-
+COLOR A ESCOLLIR PER D.F.
+SISTEMA COMPARTIMENTACIÓ. FUSTERIES INTERIORS.
+CONJUNTS DE TANCAMENT INTERIOR DE MIDES 100x280cm,
+FORMADES PER:
+-
+PORTES I PECES ADJECENTS AMB PERFILS DE FUSTA I VIDRES
+4+4 AMB BUTIRAL
+-
+FERRATGES PER PENJAR REFORÇATS D'ACER INOX (TIPUS BYP
+SPAIN INOX 18/8_3CM (1) DE L'EIX AL PUNT DE FIXACIÓ),
+MANETES D'ACER INOX, PANY I CLAU MESTREJAT.
+-
+INCLÒS SUMINISTRE I COL.LOCACIÓ DE PREMARCS D'ACER
+GALVANITZAT DE TIPUS TUBULAR.
+-
+TOT EL CONJUNT DE FUSTA PER PINTAR, COLOR SEGONS D.F.
+PINTAT AMB UNA CAPA D'IMPRIMACIÓ I DUES CAPES DE
+PINTURA D'ACABAT.
+-
+CONJUNT ENRASADA A LA CARA DEL MUR.
+d1  variable segons forat de finestre
+PORTA BATENT - 90 X 210 CM
+CUINA BAR
+BANYS BAR
+SERVEIS PISCINA
+Pi06
+4
+unitats
+PORTA CORREDERA VIDRIADA AMB BANDA FIXE - 231 X 210 CM
+SERVEIS BAR
+Pi07
+1
+unitats
+
+<!-- pàgina 143 -->
+
+Ps.17
+Ps.01
+B.02
+B.03
+Ps.03
+Ps.05
+Ps.04
+S.04
+B.01
+Ps.02
+Ps.06
+B.06
+Ps.11
+Ps.15
+Ps.12
+Ps.13
+Ps.15
+Ps.15
+Ps.14
+Ps.14
+S.04
+B.01
+Ps.16
+Ps.15
+Ps.15
+Ps.14
+Ps.14
+Ps.15
+Ps.15
+B.05
+B.12
+Ps.16
+S.01
+Ps.17
+Ps.17
+Ps.17
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+FUSTERIA I SERRALLERIA
+PLANILLA SERRALLERIA PLANTA BAIXA
+DG.FS
+07.1
+N
+
+<!-- pàgina 144 -->
+
+B.05
+B.05
+B.05
+B.05
+B.05
+B.09
+S.02
+S.03
+Ps.07
+Ps.08
+Ps.09
+B.05
+B.05
+B.05
+Ps.10
+S.05
+B.08
+B.10
+B.11
+B.09
+B.05
+B.05
+B.05
+B.12
+B.04
+B.05
+B.12
+B.12
+B.05
+B.13
+B.13
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+FUSTERIA I SERRALLERIA
+PLANILLA SERRALLERIA PLANTA PRIMERA I SEGONA
+DG.FS
+07.2
+N
+
+<!-- pàgina 145 -->
+
+4.17
+1.35
+2.52
+2.50
+1.24
+1.04
+2.10
+2.00
+0.50
+6.00
+2.05
+3.60
+2.97
+0.40
+0.38
+0.13
+2.12
+2.50
+2.20
+2.50
+1.00
+0.80
+2.00
+1.81
+1.61
+2.10
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+SERRALLERIA PORTES I
+DG.FS
+08.1
+DOBLE PORTA BATENT - 417X250CM
+ACCÉS PISCINES
+Ps01
+1
+unitats
+PORTA BATENT - 124X210CM
+ACCÉS VESTUARIS
+Ps02
+1
+unitats
+REIXAT )IXE I PORTA- 377 X 250CM
+DIVISÒRIA PEUS BRUTS-PEUS NETS
+Ps05
+1
+unitats
+REIXA PRACTICABLE A MA4UINARIA DE PISCINA AMB REIXA )IXE - 296 X 115 CM
+Ps06
+1
+1
+3
+2
+1
+3
+2
+3
+1
+2
+1
+4
+2
+4
+unitats
+1. Marc de pletines d'acer galvanitzat e:15mm a:100mm
+2.Suport de tub rectangular 40x40mm sobre dau sabata
+3.Tancament de xapa en L 100x50 mm d'acer galvanitzat e:6mm
+4.Barrots rodons de 1.5mm ø d'acer galvanitzat
+5.Xapa d'acer galvanitzat e:1mm sobre costelles estructurals
+6.Reixa metàl·lica  amb tela metàl·lica de torsió simple amb acabat
+galvanitzat i plastificat tipus model RITMO de la marca RIVISA
+7.Xapa Lacada d'acer galvanitzat
+8.Porta d'acer galvanitzat per pintar
+9. Lames tubulars existents
+10.Barana de passamà de pletina-xapa galvanitzada 100x80mm e:6mm
+11.Barrots de 15mm ø d'acer galvanitzat
+12.Suport de pletina cada 1m
+13.Anclatge de xapa anclada a forjat
+14.Passamans d'acer galvanitzat tubular 40mm ø anclat
+mecanicament o soldat
+15.Pals de tub galvanitzat i plastificat de diàmetre 50 mm
+REIXAT )IXE I PORTA- 220 X 250CM
+ACCÉS RAMPA A GESPA
+Ps12
+1
+unitats
+REIXAT )IXE I PORTA- 212 X 250CM
+ACCÉS MAGATZEMS SOTA PISCINA
+Ps13
+1
+unitats
+Ps14
+4
+PORTA BATENT DE PROTECCIÐ - 100X200CM
+PASSADÍS MAGATZEMS
+unitats
+PORTA BATENT - 181X210CM
+ACCÉS VESTUARIS
+Ps17
+1
+unitats
+1
+3
+2
+
+<!-- pàgina 146 -->
+
+1.60
+2.50
+1.20
+2.10
+0.90
+2.10
+1.80
+0.90
+2.00
+1.70
+2.00
+2.02
+1.10
+0.93
+1.10
+2.32
+1.10
+1.53
+2.10
+0.90
+2.10
+1.80
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+SERRALLERIA PORTES II
+DG.FS
+08.2
+1. Marc de pletines d'acer galvanitzat e:15mm a:100mm
+2.Suport de tub rectangular 40x40mm sobre dau sabata
+3.Tancament de xapa en L 100x50 mm d'acer galvanitzat e:6mm
+4.Barrots rodons de 1.5mm ø d'acer galvanitzat
+5.Xapa d'acer galvanitzat e:1mm sobre costelles estructurals
+6.Reixa metàl·lica  amb tela metàl·lica de torsió simple amb acabat
+galvanitzat i plastificat tipus model RITMO de la marca RIVISA
+7.Xapa Lacada d'acer galvanitzat
+8.Porta d'acer galvanitzat per pintar
+9. Lames tubulars existents
+10.Barana de passamà de pletina-xapa galvanitzada 100x80mm e:6mm
+11.Barrots de 15mm ø d'acer galvanitzat
+12.Suport de pletina cada 1m
+13.Anclatge de xapa anclada a forjat
+14.Passamans d'acer galvanitzat tubular 40mm ø anclat
+mecanicament o soldat
+15.Pals de tub galvanitzat i plastificat de diàmetre 50 mm
+PORTA BATENT DE PROTECCIÐ - 160X250CM
+ACCÉS INSTAL·LACIONS
+Porta de planxa d'acer galvanitzat per a pintar, una fulla
+batent ,amb reixeta de ventilació, pany i clau.
+Ps03
+1
+unitats
+Ps04
+1
+PORTA CORREDERA DE PROTECCIÐ - 120 X 210 CM
+EXT SOTA ESCALA
+Porta de planxa d'acer galvanitzat per a pintar, una
+fulla corredissa ,amb reixeta de ventilació, pany i clau.
+unitats
+DOBLE PORTA BATENT DE PROTECCIÐ  - 180X210CM
+ARMARI RAC
+Porta de planxa d'acer galvanitzat per a pintar, doble fulla
+batent ,amb reixeta de ventilació, pany i clau.
+Ps11
+1
+unitats
+Ps15
+7
+PORTA DOBLE BATENT DE PROTECCIÐ - 170X200CM
+ACCÉS MAGATZEMS
+Porta de planxa d'acer galvanitzat per a pintar, doble fulla
+batent ,amb reixeta de ventilació, pany i clau. Reixeta de
+ventil·lació superior inclosa.
+unitats
+Ps16
+3
+PORTA BATENT DE PROTECCIÐ - 90X200CM
+ACCÉS MAQUINES
+ACCÉS VESTIDORS CAMP DE FÚTBOL
+Porta de planxa d'acer galvanitzat per a pintar, una
+fulla batent ,amb reixeta de ventilació, pany i clau.
+Reixeta de ventil·lació superior inclosa.
+unitats
+PORTA CORREDERA - 202 X 110 CM
+ACCÉS PISCINA-BAR
+Ps07
+1
+unitats
+PORTA BATENT - 93 X 110 CM
+ACCÉS PISCINA-BAR
+Ps08
+1
+unitats
+PORTA DOBLE BATENT - 232 X 110 CM
+ACCÉS BAR-FUTBOL
+Ps09
+1
+unitats
+PORTA BATENT- 153 X 210 CM
+ACCÉS BAR
+Ps10
+1
+unitats
+DOBLE PORTA BATENT DE SECTORITZACIÐ EI90
+- 180X210CM
+PORTES SECTOR POLIESPORTIU I VESTIDORS FUTBOL
+Porta tallafocs de planxa d'acer galvanitzat per a pintar,
+doble fulla batent, amb tanca antipànic
+Ps17
+4
+unitats
+
+<!-- pàgina 147 -->
+
+2.74
+0.85
+3.13
+0.85
+2.80
+1.10
+1.10
+1.10
+2.93
+3.14
+1.10
+0.08
+0.10
+2.05
+2.05
+4.10
+1.10
+2.70
+0.70
+2.78
+1.50
+0.05
+9.35
+0.10
+0.90
+0.90
+3.11
+3.09
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+SERRALLERIA III
+DG.FS
+08.3
+BARANA ACCeS PRINICPAL AL BAR - h: 1.10 M
+B01
+2
+BARNA ACCeS A *RA'ES 'E PISTA 'E )8TBOL - h: 1.10 M
+B04
+1
+unitats
+unitats
+BARANA MET­L·LICA, PASSAM­ L I BARILLES
+CIRC8LARS - h: 1.10 M (E:1/20)
+B05
+181,25
+m/lineals
+10
+12
+12
+13
+1. Marc de pletines d'acer galvanitzat e:15mm a:100mm
+2.Suport de tub rectangular 40x40mm sobre dau sabata
+3.Tancament de xapa en L 100x50 mm d'acer galvanitzat e:6mm
+4.Barrots rodons de 1.5mm ø d'acer galvanitzat
+5.Xapa d'acer galvanitzat e:1mm sobre costelles estructurals
+6.Reixa metàl·lica  amb tela metàl·lica de torsió simple amb acabat
+galvanitzat i plastificat tipus model RITMO de la marca RIVISA
+7.Xapa Lacada d'acer galvanitzat
+8.Porta d'acer galvanitzat per pintar
+9. Lames tubulars existents
+10.Barana de passamà de pletina-xapa galvanitzada 100x80mm e:6mm
+11.Barrots de 15mm ø d'acer galvanitzat
+12.Suport de pletina cada 1m
+13.Anclatge de xapa anclada a forjat
+14.Passamans d'acer galvanitzat tubular 40mm ø anclat
+mecanicament o soldat
+15.Pals de tub galvanitzat i plastificat de diàmetre 50 mm
+TANCAMENT, BARANA I PORTA ''ACCeS A PISCINA 'ES'E VEST8ARIS - 935 X 410 CM
+B02
+2
+unitats
+BARANA ACCeS A VESTI'ORS 'E )8TBOL - h: 0.90 M
+B03
+1
+unitats
+
+<!-- pàgina 148 -->
+
+2.78
+0.70
+3.16
+1.93
+1.10
+1.10
+1.10
+0.08
+0.10
+0.80
+0.14
+0.10
+3.65
+0.03
+0.12
+4,72
+4,72
+4,72
+4,72
+6,38
+14,27
+2,50
+4,72
+4,72
+4,72
+14,17
+0,10
+0,25
+0,10
+0,10
+SOLDAT A PILAR
+240x100
+240x100
+240x100
+240x100
+240x100
+240x100
+2,50
+4,69
+5,24
+5,79
+0,25
+0,10
+SOLDAT A PILAR
+0.25
+0.35
+0.51
+1.10
+0.08
+0.10
+0.20
+1.00
+0.20
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50 / 1:100
+N
+FUSTERIA I SERRALLERIA
+SERRALLERIA BARANES II i ELEMENTS SINGULARS
+DG.FS
+08.4
+TANCAMENT, BARANA I PORTA D'ACCeS A PISCINA DESDE VEST8ARIS - 935 X 410 CM
+B06
+1
+unitats
+BARNA ACCeS A BAR DE PISCINA - h: 1.10 M
+B08
+1
+unitats
+1. Marc de pletines d'acer galvanitzat e:15mm a:100mm
+2.Suport de tub rectangular 40x40mm sobre dau sabata
+3.Tancament de xapa en L 100x50 mm d'acer galvanitzat e:6mm
+4.Barrots rodons de 1.5mm ø d'acer galvanitzat
+5.Xapa d'acer galvanitzat e:1mm sobre costelles estructurals
+6.Reixa metàl·lica  amb tela metàl·lica de torsió simple amb acabat
+galvanitzat i plastificat tipus model RITMO de la marca RIVISA
+7.Xapa Lacada d'acer galvanitzat
+8.Porta d'acer galvanitzat per pintar
+9. Lames tubulars existents
+10.Barana de passamà de pletina-xapa galvanitzada 100x80mm e:6mm
+11.Barrots de 15mm ø d'acer galvanitzat
+12.Suport de pletina cada 1m
+13.Anclatge de xapa anclada a forjat
+14.Passamans d'acer galvanitzat tubular 40mm ø anclat
+mecanicament o soldat
+15.Pals de tub galvanitzat i plastificat de diàmetre 50 mm
+B09
+13.5
+m/lineals
+PASSAM­ L
+- h: 1.10 M (E:1/20)
+S02
+31
+CANALÓ DE XAPA - (E:1/20)
+m/lineals
+LAMES MET­L·LI48ES +ORIT=ONTALS (noves)
+- 775 X 365 CM (x2)
+S04
+15.75
+m/lineals
+7
+10
+PeR*OLA DEL BAR - h: 2.50 M
+detall e:1:20
+Pérgola d'acer galvanitzat formada per perfils tubulars 240x100, 100x100,
+unions soldades i pletina d'acoratge, segons detalls. Incorpora guíes per a
+tendals mòbils
+S05
+1
+unitats
+S03
+49
+CANALÓ DE XAPA POLIESPORTI8
+ - (E:1/20)
+m/lineals
+B12
+57.5
+m/lineals
+PASSAM­ SENSE BARROTS
+- h: 1.10 M (E:1/20)
+7
+S01
+16.5
+R­)EC DE XAPA D'ACER
+*ALVANIT=AT AMB COSTELLES
+- VOL: 1M
+m2
+
+<!-- pàgina 149 -->
+
+0.90
+6.04
+0.90
+0.65
+1.02
+0.04
+2.04
+0.90
+0.65
+1.02
+0.04
+4.06
+0.90
+0.90
+0.65
+1.02
+0.04
+2.00
+0.10
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+FUSTERIA I SERRALLERIA
+SERRALLERIA BARANES PISCINA I TANCA
+DG.FS
+08.5
+B$R$N$ M(7­/·/,&$ '( R$M3$ $&&(66,B/( 3,6&,N$ V$6 M,7-­, $MB'Ð6 &267$76, 3$66$M­ &,R&8/$R, '2B/( $ 8N &267$7
+- h: 0,9 M i h:0,65, acer inoxidable
+B10
+1
+unitats
+B$R$N$ M(7­/·/,&$ $8;,/,$R '( 3/$7-$ '
+(N7R$'$ 3,6&,N$ V$6 *R$N,
+3$66$M­ &,R&8/$R - h: 0,90 M acer inoxidable
+B13
+1
+unitats
+B11
+1
+unitats
+B$R$N$ M(7­/·/,&$ '( R$M3$ $&&(66,B/( 3,6&,N$ V$6 *R$N, $MB'Ð6 &267$76, 3$66$M­ &,R&8/$R, '2B/( $ 8N &267$7
+- h: 0,9 M i h:0,65, acer inoxidable
+7$N&$ M(7­/·/,&$ '( 72R6,Ð 6,M3/( - h: 2 M tipus Ritmo de Rivisa o similar, acabat
+galvanitzat i plastificat, tubs galvanitzats de 50mm de diàmetre col·locats cada 3m ancorats a obra
+V01
+120
+m/lineals
+
+<!-- pàgina 151 -->
+
+212.50
+C01
+C03
+C04
+C05
+Me7
+Me1
+Me1
+Me7
+Me12
+Me12
+Me2
+Me3
+S04
+S02
+C03
+Pi1
+Pi2
+Pi3
+Pi2
+Pi3
+Pi1
+C07
+Mi3
+Me13
+Mi2
+Mi1
+Me2
+Me3
+C10
+Me2
+Me3
+Pi2
+Pi1
+C07
+Pi2
+Pi6
+Pi1
+C07
+Pi6
+Me14
+Me15
+Pe12
+Mi2
+Mi5
+Mi3
+Mi1
+Mi4
+Mi3
+Mi2
+Mi1
+Mi2
+Mi5
+Mi3
+Mi1
+Mi2
+Mi1
+C03
+C04
+C09
+C02
+C07
+C04
+S05
+S04
+S03
+S02
+S01
+C01
+C03
+C04
+C05
+Mi3
+Mi2
+Mi1
+Me2
+Me3
+Me13
+1.5%
+8.6%
+8.6%
+208.50
+208.50
+208.50
+212.48
+C01
+C03
+C04
+C05
+C06
+Pi2
+Pi6
+Pi1
+C07
+Me14
+Me15
+Pe12
+S06
+Pi1
+Pi2
+Pi6
+S06
+Pi1
+Pi2
+Pi3
+S05
+S04
+S03
+S02
+S01
+Me16
+Me17
+Me19
+Me18
+MURS EXTERIORS
+Me1
+ Xapa de remat  amb peça de solapament plegada e=5mm
+Me2
+ Fulla exterior de peça ceràmica 14x28x5cm
+Me3
+ Arrebossat acabat a bona vista 15mm
+Me4
+ Bloc de formigó armat 40x20x20cm (20cm) amb armadura
+ Ø10mm
+Me5
+ Sócol trusplas de 300x150x20mm
+Me6
+ Perfil metàlic L galvanitzat de 16x20cm
+Me7
+ Perfil metàlic IPN 160 (estructura)
+Me8
+ Peça ceràmica tipus matximbrat 5cm
+Me9
+ Estructura d'acer galvanitzat per al fals sostre exterior
+Me10 Placa de ciment lleugera per exterior tipus Aquapanel 12,5mm
+Me11 Enmarcat de xapa d'acer 20mm subestructura
+Me12 Aïllament tèrmic poliestiré extrusionat 8cm.  0,035W/m²K
+Me13 Placa de cartró guix laminat (Pladur) 15mm
+Me14 Premarc d'alumini per finestra
+Me15 Marc de fusta de finestra corredissa doble fulla amb doble 
+ vidre i cambra d'aire.                                                              
+Me16 Pletina metàl·lica galvanitzada h=30cm i e=5mm
+Me17 Canal estanca amb tapa de reixa superior.
+Me18 Pletina metàl·lica galvanitzada plegada per al remat del canto
+ de paviment amb el forjat de formigó armat.
+Me19 Anclatge de pletina a forjat de formigó
+PA9IMENTS INTERIORS
+Pi1 
+ Capa d'anivellament 5 cm
+Pi2
+ Capa d'adherència o recrescuda
+Pi3
+ Lineoleum pintat 3mm
+Pi4
+ Paviment de gres 30x60cm
+Pi5
+ Peça ceràmica
+Pi6
+ Rajola de terrazo comuna
+Pi7
+ Capa de neteja i pendent acabat ratllat
+COBERTES
+C01
+ Forjat xapa colaborant 60mm+40mm
+C02
+ Morter base per a colocació de pendent
+C03
+ Impermeabilització doble làmina LBM politaber POL PY30
+ 0,035 W/m²K
+C04
+ Aïllament térmic poliestiré extrusionat 120mm.
+C05
+ Xapa lacada
+C06
+ Canaló de xapa plegada
+C07
+ Estructura de fomigó armat HA-25
+C08
+ Lamina geotextil
+C09
+ Graves reciclades de neteja
+C10
+ Xapa perforada de protecció
+C11
+ Estructura metàl·lica formada per vigues UPN 240 i IPN 240
+C12
+ Tubolar metàl·lic galvanitzat de 10x10 cm
+PA9IMENTS EXTERIORS
+Pe1
+ Capa d'anivellament 8 cm
+Pe2
+ Capa d'adherència o recrescuda i anivllament
+Pe3
+ Capa d'asfalt
+Pe4
+ Rajola de terrazo comuna
+Pe5
+ Terra vegetal
+Pe6
+ Escorça
+Pe7
+ Grava
+Pe8
+ Llosa vulcano 40x40x3,5cm
+Pe9
+ Graó superstep 120x40x15cm
+Pe10 Llit de grava 5cm
+Pe11 Llosa filtre 60x40x10cm
+Pe12 Poliurea impermeabilització
+Pe13 Tres capes de resines de epoxi
+Pe14 Gespa natural
+Pe15 Capa de neteja i pendent acabat ratllat
+CONTACTE AMB EL TERRENY
+S01
+ Terreny compactat 98%
+S02
+ Grava de matxuqueix 150mm
+S03
+ Làmina de butyl per impedir pas d'aigua
+S04
+ Aïllament tèrmic de poliestiré extrusionat 50mm. 0,035W/m²K
+S05
+Làmina geotextil separadora
+S06
+Solera de formigó 150mm armada
+MURS INTERIORS
+Mi1
+ Entremat de suport de pladur
+Mi2
+ Placa de cartró guix laminat (Pladur) 15mm
+Mi3
+ Aïllament plaques llana de roca MW 45-50 50mm.0,035 W/m²K
+Mi4
+ Aplacat de fusta de DM sobre rastrell
+Mi5
+ Mirall
+Mi6
+ Fusteria
+DG.CS
+01.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+ST01'
+1:50
+SISTEMES CONSTRUCTIUS
+SECCIÓ T01'
+
+<!-- pàgina 152 -->
+
+Me2
+Me1
+Me3
+Mi3
+Mi2
+Mi1
+C08
+C04
+C09
+C02
+C07
+C10
+Me2
+Me3
+Mi3
+Mi2
+Mi1
+C01
+C03
+C04
+C05
+Mi3
+Mi2
+Mi1
+S06
+Pi2
+Pe4
+S06
+Pe15
+Me14
+Me15
+CO11
+C01
+C05
+Pi1
+C04
+C03
+C04
+C09
+C02
+C07
+C04
+Pi2
+Mi1
+Mi2
+Mi3
+C07
+Pi1
+Pi6
+Pi1
+Me2
+Me3
+CO11
+Me12
+211.50
+5
+S05
+S04
+S03
+S02
+S01
+MURS EXTERIORS
+Me1
+ Xapa de remat  amb peça de solapament plegada e=5mm
+Me2
+ Fulla exterior de peça ceràmica 14x28x5cm
+Me3
+ Arrebossat acabat a bona vista 15mm
+Me4
+ Bloc de formigó armat 40x20x20cm (20cm) amb armadura
+ Ø10mm
+Me5
+ Sócol trusplas de 300x150x20mm
+Me6
+ Perfil metàlic L galvanitzat de 16x20cm
+Me7
+ Perfil metàlic IPN 160 (estructura)
+Me8
+ Peça ceràmica tipus matximbrat 5cm
+Me9
+ Estructura d'acer galvanitzat per al fals sostre exterior
+Me10 Placa de ciment lleugera per exterior tipus Aquapanel 12,5mm
+Me11 Enmarcat de xapa d'acer 20mm subestructura
+Me12 Aïllament tèrmic poliestiré extrusionat 8cm.  0,035W/m²K
+Me13 Placa de cartró guix laminat (Pladur) 15mm
+Me14 Premarc d'alumini per finestra
+Me15 Marc de fusta de finestra corredissa doble fulla amb doble 
+ vidre i cambra d'aire.                                                              
+Me16 Pletina metàl·lica galvanitzada h=30cm i e=5mm
+Me17 Canal estanca amb tapa de reixa superior.
+Me18 Pletina metàl·lica galvanitzada plegada per al remat del canto
+ de paviment amb el forjat de formigó armat.
+Me19 Anclatge de pletina a forjat de formigó
+PA9IMENTS INTERIORS
+Pi1 
+ Capa d'anivellament 5 cm
+Pi2
+ Capa d'adherència o recrescuda
+Pi3
+ Lineoleum pintat 3mm
+Pi4
+ Paviment de gres 30x60cm
+Pi5
+ Peça ceràmica
+Pi6
+ Rajola de terrazo comuna
+Pi7
+ Capa de neteja i pendent acabat ratllat
+COBERTES
+C01
+ Forjat xapa colaborant 60mm+40mm
+C02
+ Morter base per a colocació de pendent
+C03
+ Impermeabilització doble làmina LBM politaber POL PY30
+ 0,035 W/m²K
+C04
+ Aïllament térmic poliestiré extrusionat 120mm.
+C05
+ Xapa lacada
+C06
+ Canaló de xapa plegada
+C07
+ Estructura de fomigó armat HA-25
+C08
+ Lamina geotextil
+C09
+ Graves reciclades de neteja
+C10
+ Xapa perforada de protecció
+C11
+ Estructura metàl·lica formada per vigues UPN 240 i IPN 240
+C12
+ Tubolar metàl·lic galvanitzat de 10x10 cm
+PA9IMENTS EXTERIORS
+Pe1
+ Capa d'anivellament 8 cm
+Pe2
+ Capa d'adherència o recrescuda i anivllament
+Pe3
+ Capa d'asfalt
+Pe4
+ Rajola de terrazo comuna
+Pe5
+ Terra vegetal
+Pe6
+ Escorça
+Pe7
+ Grava
+Pe8
+ Llosa vulcano 40x40x3,5cm
+Pe9
+ Graó superstep 120x40x15cm
+Pe10 Llit de grava 5cm
+Pe11 Llosa filtre 60x40x10cm
+Pe12 Poliurea impermeabilització
+Pe13 Tres capes de resines de epoxi
+Pe14 Gespa natural
+Pe15 Capa de neteja i pendent acabat ratllat
+CONTACTE AMB EL TERRENY
+S01
+ Terreny compactat 98%
+S02
+ Grava de matxuqueix 150mm
+S03
+ Làmina de butyl per impedir pas d'aigua
+S04
+ Aïllament tèrmic de poliestiré extrusionat 50mm. 0,035W/m²K
+S05
+Làmina geotextil separadora
+S06
+Solera de formigó 150mm armada
+MURS INTERIORS
+Mi1
+ Entremat de suport de pladur
+Mi2
+ Placa de cartró guix laminat (Pladur) 15mm
+Mi3
+ Aïllament plaques llana de roca MW 45-50 50mm.0,035 W/m²K
+Mi4
+ Aplacat de fusta de DM sobre rastrell
+Mi5
+ Mirall
+Mi6
+ Fusteria
+C011
+C01
+C05
+Me2
+Me3
+Me3
+C07
+S06
+C010
+Mi3
+Me1
+Mi2
+Mi1
+Me2
+S05
+S04
+S03
+S02
+S01
+Pi2
+Pe4
+Me15
+Pi1
+C01
+C03
+C04
+C05
+C12
+Me1
+Mi3
+Me1
+Mi2
+Mi1
+Mi4
+Me2
+212.50
+Mi3
+Mi2
+Mi1
+Me2
+Me3
+Me13
+Pi2
+C07
+Pi1
+Pi6
+Pi1
+C01
+C03
+C04
+C05
+CO11
+S05
+S04
+S03
+S02
+S01
+DG.CS
+02.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL04'
+1:50
+SISTEMES CONSTRUCTIUS
+SECCIÓ L04'
+
+<!-- pàgina 153 -->
+
+210.10
+214.00
+211.45
+212.50
+Pi2
+Pe15
+Pe2
+Pe3
+Pe12
+Me2
+Me3
+C10
+Mi3
+C05
+S06
+S05
+S04
+S03
+S02
+S01
+Me15
+Me16
+Pe1
+Pe1
+MURS EXTERIORS
+Me1
+ Xapa de remat  amb peça de solapament plegada e=5mm
+Me2
+ Fulla exterior de peça ceràmica 14x28x5cm
+Me3
+ Arrebossat acabat a bona vista 15mm
+Me4
+ Bloc de formigó armat 40x20x20cm (20cm) amb armadura
+ Ø10mm
+Me5
+ Sócol trusplas de 300x150x20mm
+Me6
+ Perfil metàlic L galvanitzat de 16x20cm
+Me7
+ Perfil metàlic IPN 160 (estructura)
+Me8
+ Peça ceràmica tipus matximbrat 5cm
+Me9
+ Estructura d'acer galvanitzat per al fals sostre exterior
+Me10 Placa de ciment lleugera per exterior tipus Aquapanel 12,5mm
+Me11 Enmarcat de xapa d'acer 20mm subestructura
+Me12 Aïllament tèrmic poliestiré extrusionat 8cm.  0,035W/m²K
+Me13 Placa de cartró guix laminat (Pladur) 15mm
+Me14 Premarc d'alumini per finestra
+Me15 Marc de fusta de finestra corredissa doble fulla amb doble 
+ vidre i cambra d'aire.                                                              
+Me16 Pletina metàl·lica galvanitzada h=30cm i e=5mm
+Me17 Canal estanca amb tapa de reixa superior.
+Me18 Pletina metàl·lica galvanitzada plegada per al remat del canto
+ de paviment amb el forjat de formigó armat.
+Me19 Anclatge de pletina a forjat de formigó
+PA9IMENTS INTERIORS
+Pi1 
+ Capa d'anivellament 5 cm
+Pi2
+ Capa d'adherència o recrescuda
+Pi3
+ Lineoleum pintat 3mm
+Pi4
+ Paviment de gres 30x60cm
+Pi5
+ Peça ceràmica
+Pi6
+ Rajola de terrazo comuna
+Pi7
+ Capa de neteja i pendent acabat ratllat
+COBERTES
+C01
+ Forjat xapa colaborant 60mm+40mm
+C02
+ Morter base per a colocació de pendent
+C03
+ Impermeabilització doble làmina LBM politaber POL PY30
+ 0,035 W/m²K
+C04
+ Aïllament térmic poliestiré extrusionat 120mm.
+C05
+ Xapa lacada
+C06
+ Canaló de xapa plegada
+C07
+ Estructura de fomigó armat HA-25
+C08
+ Lamina geotextil
+C09
+ Graves reciclades de neteja
+C10
+ Xapa perforada de protecció
+C11
+ Estructura metàl·lica formada per vigues UPN 240 i IPN 240
+C12
+ Tubolar metàl·lic galvanitzat de 10x10 cm
+PA9IMENTS EXTERIORS
+Pe1
+ Capa d'anivellament 8 cm
+Pe2
+ Capa d'adherència o recrescuda i anivllament
+Pe3
+ Capa d'asfalt
+Pe4
+ Rajola de terrazo comuna
+Pe5
+ Terra vegetal
+Pe6
+ Escorça
+Pe7
+ Grava
+Pe8
+ Llosa vulcano 40x40x3,5cm
+Pe9
+ Graó superstep 120x40x15cm
+Pe10 Llit de grava 5cm
+Pe11 Llosa filtre 60x40x10cm
+Pe12 Poliurea impermeabilització
+Pe13 Tres capes de resines de epoxi
+Pe14 Gespa natural
+Pe15 Capa de neteja i pendent acabat ratllat
+CONTACTE AMB EL TERRENY
+S01
+ Terreny compactat 98%
+S02
+ Grava de matxuqueix 150mm
+S03
+ Làmina de butyl per impedir pas d'aigua
+S04
+ Aïllament tèrmic de poliestiré extrusionat 50mm. 0,035W/m²K
+S05
+Làmina geotextil separadora
+S06
+Solera de formigó 150mm armada
+MURS INTERIORS
+Mi1
+ Entremat de suport de pladur
+Mi2
+ Placa de cartró guix laminat (Pladur) 15mm
+Mi3
+ Aïllament plaques llana de roca MW 45-50 50mm.0,035 W/m²K
+Mi4
+ Aplacat de fusta de DM sobre rastrell
+Mi5
+ Mirall
+Mi6
+ Fusteria
+DG.CS
+03.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+SL02'
+1:50
+SISTEMES CONSTRUCTIUS
+SECCIÓ L02'
+
+<!-- pàgina 154 -->
+
+Me1
+Me7
+Me12
+Me12
+Me2
+Me3
+8.6%
+C01
+C03
+C04
+C05
+C06
+Pi2
+Pi3
+Pi1
+C07
+C10
+Me2
+Me3
+Mi3
+Mi2
+Mi1
+Mi2
+Mi5
+Mi3
+Mi1
+Mi2
+Mi1
+C03
+C04
+C09
+C02
+C07
+C04
+S04
+S02
+C03
+Pi1
+Pi2
+Pi3
+Mi2
+Mi5
+Mi3
+Mi1
+S05
+S04
+S03
+S02
+S01
+C01
+C03
+C04
+C05
+Me7
+Me1
+C01
+C03
+C04
+C05
+8.6%
+Pi2
+Pi1
+C07
+Pi2
+Pi6
+Pi1
+C07
+Pi6
+Me14
+Me15
+Pe12
+Mi3
+Mi2
+Mi1
+Me2
+Me3
+Me13
+Me2
+Me3
+Mi3
+Me13
+Mi2
+Mi1
+Mi4
+S06
+Pi1
+Pi2
+Pi6
+S06
+Pi1
+Pi2
+Pi3
+S05
+S04
+S03
+S02
+S01
+MURS EXTERIORS
+Me1
+ Xapa de remat  amb peça de solapament plegada e=5mm
+Me2
+ Fulla exterior de peça ceràmica 14x28x5cm
+Me3
+ Arrebossat acabat a bona vista 15mm
+Me4
+ Bloc de formigó armat 40x20x20cm (20cm) amb armadura
+ Ø10mm
+Me5
+ Sócol trusplas de 300x150x20mm
+Me6
+ Perfil metàlic L galvanitzat de 16x20cm
+Me7
+ Perfil metàlic IPN 160 (estructura)
+Me8
+ Peça ceràmica tipus matximbrat 5cm
+Me9
+ Estructura d'acer galvanitzat per al fals sostre exterior
+Me10 Placa de ciment lleugera per exterior tipus Aquapanel 12,5mm
+Me11 Enmarcat de xapa d'acer 20mm subestructura
+Me12 Aïllament tèrmic poliestiré extrusionat 8cm.  0,035W/m²K
+Me13 Placa de cartró guix laminat (Pladur) 15mm
+Me14 Premarc d'alumini per finestra
+Me15 Marc de fusta de finestra corredissa doble fulla amb doble 
+ vidre i cambra d'aire.                                                              
+Me16 Pletina metàl·lica galvanitzada h=30cm i e=5mm
+Me17 Canal estanca amb tapa de reixa superior.
+Me18 Pletina metàl·lica galvanitzada plegada per al remat del canto
+ de paviment amb el forjat de formigó armat.
+Me19 Anclatge de pletina a forjat de formigó
+PA9IMENTS INTERIORS
+Pi1 
+ Capa d'anivellament 5 cm
+Pi2
+ Capa d'adherència o recrescuda
+Pi3
+ Lineoleum pintat 3mm
+Pi4
+ Paviment de gres 30x60cm
+Pi5
+ Peça ceràmica
+Pi6
+ Rajola de terrazo comuna
+Pi7
+ Capa de neteja i pendent acabat ratllat
+COBERTES
+C01
+ Forjat xapa colaborant 60mm+40mm
+C02
+ Morter base per a colocació de pendent
+C03
+ Impermeabilització doble làmina LBM politaber POL PY30
+ 0,035 W/m²K
+C04
+ Aïllament térmic poliestiré extrusionat 120mm.
+C05
+ Xapa lacada
+C06
+ Canaló de xapa plegada
+C07
+ Estructura de fomigó armat HA-25
+C08
+ Lamina geotextil
+C09
+ Graves reciclades de neteja
+C10
+ Xapa perforada de protecció
+C11
+ Estructura metàl·lica formada per vigues UPN 240 i IPN 240
+C12
+ Tubolar metàl·lic galvanitzat de 10x10 cm
+PA9IMENTS EXTERIORS
+Pe1
+ Capa d'anivellament 8 cm
+Pe2
+ Capa d'adherència o recrescuda i anivllament
+Pe3
+ Capa d'asfalt
+Pe4
+ Rajola de terrazo comuna
+Pe5
+ Terra vegetal
+Pe6
+ Escorça
+Pe7
+ Grava
+Pe8
+ Llosa vulcano 40x40x3,5cm
+Pe9
+ Graó superstep 120x40x15cm
+Pe10 Llit de grava 5cm
+Pe11 Llosa filtre 60x40x10cm
+Pe12 Poliurea impermeabilització
+Pe13 Tres capes de resines de epoxi
+Pe14 Gespa natural
+Pe15 Capa de neteja i pendent acabat ratllat
+CONTACTE AMB EL TERRENY
+S01
+ Terreny compactat 98%
+S02
+ Grava de matxuqueix 150mm
+S03
+ Làmina de butyl per impedir pas d'aigua
+S04
+ Aïllament tèrmic de poliestiré extrusionat 50mm. 0,035W/m²K
+S05
+Làmina geotextil separadora
+S06
+Solera de formigó 150mm armada
+MURS INTERIORS
+Mi1
+ Entremat de suport de pladur
+Mi2
+ Placa de cartró guix laminat (Pladur) 15mm
+Mi3
+ Aïllament plaques llana de roca MW 45-50 50mm.0,035 W/m²K
+Mi4
+ Aplacat de fusta de DM sobre rastrell
+Mi5
+ Mirall
+Mi6
+ Fusteria
+Pi2
+Pi6
+Pi1
+C07
+Me14
+Me15
+Pe12
+Me16
+Me17
+Me19
+Me18
+DG.CS
+04.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:20
+SISTEMES CONSTRUCTIUS
+DETALLS SECCIÓ T01'
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+
+<!-- pàgina 155 -->
+
+Mi3
+Mi2
+Mi1
+C01
+C03
+C04
+C05
+CO11
+C01
+C05
+Me2
+Me3
+CO11
+Me12
+Me2
+Me1
+Me3
+Mi3
+Mi2
+Mi1
+C08
+C04
+C09
+C02
+C07
+C10
+Me2
+Me3
+Mi3
+Mi2
+Mi1
+C04
+C03
+C04
+C09
+C02
+C07
+C04
+211.50
+S06
+Pi2
+Pe4
+S06
+Pe15
+Me14
+Me15
+Pi1
+S05
+S04
+S03
+S02
+S01
+MURS EXTERIORS
+Me1
+ Xapa de remat  amb peça de solapament plegada e=5mm
+Me2
+ Fulla exterior de peça ceràmica 14x28x5cm
+Me3
+ Arrebossat acabat a bona vista 15mm
+Me4
+ Bloc de formigó armat 40x20x20cm (20cm) amb armadura
+ Ø10mm
+Me5
+ Sócol trusplas de 300x150x20mm
+Me6
+ Perfil metàlic L galvanitzat de 16x20cm
+Me7
+ Perfil metàlic IPN 160 (estructura)
+Me8
+ Peça ceràmica tipus matximbrat 5cm
+Me9
+ Estructura d'acer galvanitzat per al fals sostre exterior
+Me10 Placa de ciment lleugera per exterior tipus Aquapanel 12,5mm
+Me11 Enmarcat de xapa d'acer 20mm subestructura
+Me12 Aïllament tèrmic poliestiré extrusionat 8cm.  0,035W/m²K
+Me13 Placa de cartró guix laminat (Pladur) 15mm
+Me14 Premarc d'alumini per finestra
+Me15 Marc de fusta de finestra corredissa doble fulla amb doble 
+ vidre i cambra d'aire.                                                              
+Me16 Pletina metàl·lica galvanitzada h=30cm i e=5mm
+Me17 Canal estanca amb tapa de reixa superior.
+Me18 Pletina metàl·lica galvanitzada plegada per al remat del canto
+ de paviment amb el forjat de formigó armat.
+Me19 Anclatge de pletina a forjat de formigó
+PA9IMENTS INTERIORS
+Pi1 
+ Capa d'anivellament 5 cm
+Pi2
+ Capa d'adherència o recrescuda
+Pi3
+ Lineoleum pintat 3mm
+Pi4
+ Paviment de gres 30x60cm
+Pi5
+ Peça ceràmica
+Pi6
+ Rajola de terrazo comuna
+Pi7
+ Capa de neteja i pendent acabat ratllat
+COBERTES
+C01
+ Forjat xapa colaborant 60mm+40mm
+C02
+ Morter base per a colocació de pendent
+C03
+ Impermeabilització doble làmina LBM politaber POL PY30
+ 0,035 W/m²K
+C04
+ Aïllament térmic poliestiré extrusionat 120mm.
+C05
+ Xapa lacada
+C06
+ Canaló de xapa plegada
+C07
+ Estructura de fomigó armat HA-25
+C08
+ Lamina geotextil
+C09
+ Graves reciclades de neteja
+C10
+ Xapa perforada de protecció
+C11
+ Estructura metàl·lica formada per vigues UPN 240 i IPN 240
+C12
+ Tubolar metàl·lic galvanitzat de 10x10 cm
+PA9IMENTS EXTERIORS
+Pe1
+ Capa d'anivellament 8 cm
+Pe2
+ Capa d'adherència o recrescuda i anivllament
+Pe3
+ Capa d'asfalt
+Pe4
+ Rajola de terrazo comuna
+Pe5
+ Terra vegetal
+Pe6
+ Escorça
+Pe7
+ Grava
+Pe8
+ Llosa vulcano 40x40x3,5cm
+Pe9
+ Graó superstep 120x40x15cm
+Pe10 Llit de grava 5cm
+Pe11 Llosa filtre 60x40x10cm
+Pe12 Poliurea impermeabilització
+Pe13 Tres capes de resines de epoxi
+Pe14 Gespa natural
+Pe15 Capa de neteja i pendent acabat ratllat
+CONTACTE AMB EL TERRENY
+S01
+ Terreny compactat 98%
+S02
+ Grava de matxuqueix 150mm
+S03
+ Làmina de butyl per impedir pas d'aigua
+S04
+ Aïllament tèrmic de poliestiré extrusionat 50mm. 0,035W/m²K
+S05
+Làmina geotextil separadora
+S06
+Solera de formigó 150mm armada
+MURS INTERIORS
+Mi1
+ Entremat de suport de pladur
+Mi2
+ Placa de cartró guix laminat (Pladur) 15mm
+Mi3
+ Aïllament plaques llana de roca MW 45-50 50mm.0,035 W/m²K
+Mi4
+ Aplacat de fusta de DM sobre rastrell
+Mi5
+ Mirall
+Mi6
+ Fusteria
+S06
+C011
+C01
+C05
+C010
+DG.CS
+05.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:20
+SISTEMES CONSTRUCTIUS
+DETALLS SECCIÓ L04' A
+D9
+D10
+D11
+D12
+D14
+D15
+
+<!-- pàgina 156 -->
+
+C01
+C03
+C04
+C05
+C12
+Me1
+Mi3
+Me1
+Mi2
+Mi1
+Mi4
+Me2
+Mi3
+Me1
+Mi2
+Mi1
+Me2
+S05
+S04
+S03
+S02
+S01
+Pi2
+Pe4
+Me15
+Pi1
+MURS EXTERIORS
+Me1
+ Xapa de remat  amb peça de solapament plegada e=5mm
+Me2
+ Fulla exterior de peça ceràmica 14x28x5cm
+Me3
+ Arrebossat acabat a bona vista 15mm
+Me4
+ Bloc de formigó armat 40x20x20cm (20cm) amb armadura
+ Ø10mm
+Me5
+ Sócol trusplas de 300x150x20mm
+Me6
+ Perfil metàlic L galvanitzat de 16x20cm
+Me7
+ Perfil metàlic IPN 160 (estructura)
+Me8
+ Peça ceràmica tipus matximbrat 5cm
+Me9
+ Estructura d'acer galvanitzat per al fals sostre exterior
+Me10 Placa de ciment lleugera per exterior tipus Aquapanel 12,5mm
+Me11 Enmarcat de xapa d'acer 20mm subestructura
+Me12 Aïllament tèrmic poliestiré extrusionat 8cm.  0,035W/m²K
+Me13 Placa de cartró guix laminat (Pladur) 15mm
+Me14 Premarc d'alumini per finestra
+Me15 Marc de fusta de finestra corredissa doble fulla amb doble 
+ vidre i cambra d'aire.                                                              
+Me16 Pletina metàl·lica galvanitzada h=30cm i e=5mm
+Me17 Canal estanca amb tapa de reixa superior.
+Me18 Pletina metàl·lica galvanitzada plegada per al remat del canto
+ de paviment amb el forjat de formigó armat.
+Me19 Anclatge de pletina a forjat de formigó
+PA9IMENTS INTERIORS
+Pi1 
+ Capa d'anivellament 5 cm
+Pi2
+ Capa d'adherència o recrescuda
+Pi3
+ Lineoleum pintat 3mm
+Pi4
+ Paviment de gres 30x60cm
+Pi5
+ Peça ceràmica
+Pi6
+ Rajola de terrazo comuna
+Pi7
+ Capa de neteja i pendent acabat ratllat
+COBERTES
+C01
+ Forjat xapa colaborant 60mm+40mm
+C02
+ Morter base per a colocació de pendent
+C03
+ Impermeabilització doble làmina LBM politaber POL PY30
+ 0,035 W/m²K
+C04
+ Aïllament térmic poliestiré extrusionat 120mm.
+C05
+ Xapa lacada
+C06
+ Canaló de xapa plegada
+C07
+ Estructura de fomigó armat HA-25
+C08
+ Lamina geotextil
+C09
+ Graves reciclades de neteja
+C10
+ Xapa perforada de protecció
+C11
+ Estructura metàl·lica formada per vigues UPN 240 i IPN 240
+C12
+ Tubolar metàl·lic galvanitzat de 10x10 cm
+PA9IMENTS EXTERIORS
+Pe1
+ Capa d'anivellament 8 cm
+Pe2
+ Capa d'adherència o recrescuda i anivllament
+Pe3
+ Capa d'asfalt
+Pe4
+ Rajola de terrazo comuna
+Pe5
+ Terra vegetal
+Pe6
+ Escorça
+Pe7
+ Grava
+Pe8
+ Llosa vulcano 40x40x3,5cm
+Pe9
+ Graó superstep 120x40x15cm
+Pe10 Llit de grava 5cm
+Pe11 Llosa filtre 60x40x10cm
+Pe12 Poliurea impermeabilització
+Pe13 Tres capes de resines de epoxi
+Pe14 Gespa natural
+Pe15 Capa de neteja i pendent acabat ratllat
+CONTACTE AMB EL TERRENY
+S01
+ Terreny compactat 98%
+S02
+ Grava de matxuqueix 150mm
+S03
+ Làmina de butyl per impedir pas d'aigua
+S04
+ Aïllament tèrmic de poliestiré extrusionat 50mm. 0,035W/m²K
+S05
+Làmina geotextil separadora
+S06
+Solera de formigó 150mm armada
+MURS INTERIORS
+Mi1
+ Entremat de suport de pladur
+Mi2
+ Placa de cartró guix laminat (Pladur) 15mm
+Mi3
+ Aïllament plaques llana de roca MW 45-50 50mm.0,035 W/m²K
+Mi4
+ Aplacat de fusta de DM sobre rastrell
+Mi5
+ Mirall
+Mi6
+ Fusteria
+S05
+S04
+S03
+S02
+S01
+212.50
+Mi3
+Mi2
+Mi1
+Me2
+Me3
+Me13
+Pi2
+C07
+Pi1
+Pi6
+Pi1
+C01
+C03
+C04
+C05
+CO11
+DG.CS
+06.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:20
+SISTEMES CONSTRUCTIUS
+DETALLS SECCIÓ L04' B
+D18
+D19
+D20
+D15
+D16
+D17
+
+<!-- pàgina 157 -->
+
+Pe2
+Pe3
+Pe12
+Me2
+Me3
+C10
+Mi3
+C05
+Pe1
+Pi2
+Pe15
+S06
+S05
+S04
+S03
+S02
+S01
+Me15
+Me16
+Pe1
+MURS EXTERIORS
+Me1
+ Xapa de remat  amb peça de solapament plegada e=5mm
+Me2
+ Fulla exterior de peça ceràmica 14x28x5cm
+Me3
+ Arrebossat acabat a bona vista 15mm
+Me4
+ Bloc de formigó armat 40x20x20cm (20cm) amb armadura
+ Ø10mm
+Me5
+ Sócol trusplas de 300x150x20mm
+Me6
+ Perfil metàlic L galvanitzat de 16x20cm
+Me7
+ Perfil metàlic IPN 160 (estructura)
+Me8
+ Peça ceràmica tipus matximbrat 5cm
+Me9
+ Estructura d'acer galvanitzat per al fals sostre exterior
+Me10 Placa de ciment lleugera per exterior tipus Aquapanel 12,5mm
+Me11 Enmarcat de xapa d'acer 20mm subestructura
+Me12 Aïllament tèrmic poliestiré extrusionat 8cm.  0,035W/m²K
+Me13 Placa de cartró guix laminat (Pladur) 15mm
+Me14 Premarc d'alumini per finestra
+Me15 Marc de fusta de finestra corredissa doble fulla amb doble 
+ vidre i cambra d'aire.                                                              
+Me16 Pletina metàl·lica galvanitzada h=30cm i e=5mm
+Me17 Canal estanca amb tapa de reixa superior.
+Me18 Pletina metàl·lica galvanitzada plegada per al remat del canto
+ de paviment amb el forjat de formigó armat.
+Me19 Anclatge de pletina a forjat de formigó
+PA9IMENTS INTERIORS
+Pi1 
+ Capa d'anivellament 5 cm
+Pi2
+ Capa d'adherència o recrescuda
+Pi3
+ Lineoleum pintat 3mm
+Pi4
+ Paviment de gres 30x60cm
+Pi5
+ Peça ceràmica
+Pi6
+ Rajola de terrazo comuna
+Pi7
+ Capa de neteja i pendent acabat ratllat
+COBERTES
+C01
+ Forjat xapa colaborant 60mm+40mm
+C02
+ Morter base per a colocació de pendent
+C03
+ Impermeabilització doble làmina LBM politaber POL PY30
+ 0,035 W/m²K
+C04
+ Aïllament térmic poliestiré extrusionat 120mm.
+C05
+ Xapa lacada
+C06
+ Canaló de xapa plegada
+C07
+ Estructura de fomigó armat HA-25
+C08
+ Lamina geotextil
+C09
+ Graves reciclades de neteja
+C10
+ Xapa perforada de protecció
+C11
+ Estructura metàl·lica formada per vigues UPN 240 i IPN 240
+C12
+ Tubolar metàl·lic galvanitzat de 10x10 cm
+PA9IMENTS EXTERIORS
+Pe1
+ Capa d'anivellament 8 cm
+Pe2
+ Capa d'adherència o recrescuda i anivllament
+Pe3
+ Capa d'asfalt
+Pe4
+ Rajola de terrazo comuna
+Pe5
+ Terra vegetal
+Pe6
+ Escorça
+Pe7
+ Grava
+Pe8
+ Llosa vulcano 40x40x3,5cm
+Pe9
+ Graó superstep 120x40x15cm
+Pe10 Llit de grava 5cm
+Pe11 Llosa filtre 60x40x10cm
+Pe12 Poliurea impermeabilització
+Pe13 Tres capes de resines de epoxi
+Pe14 Gespa natural
+Pe15 Capa de neteja i pendent acabat ratllat
+CONTACTE AMB EL TERRENY
+S01
+ Terreny compactat 98%
+S02
+ Grava de matxuqueix 150mm
+S03
+ Làmina de butyl per impedir pas d'aigua
+S04
+ Aïllament tèrmic de poliestiré extrusionat 50mm. 0,035W/m²K
+S05
+Làmina geotextil separadora
+S06
+Solera de formigó 150mm armada
+MURS INTERIORS
+Mi1
+ Entremat de suport de pladur
+Mi2
+ Placa de cartró guix laminat (Pladur) 15mm
+Mi3
+ Aïllament plaques llana de roca MW 45-50 50mm.0,035 W/m²K
+Mi4
+ Aplacat de fusta de DM sobre rastrell
+Mi5
+ Mirall
+Mi6
+ Fusteria
+DG.CS
+07.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:20
+SISTEMES CONSTRUCTIUS
+DETALLS SECCIÓ L02'
+D21
+D22
+
+<!-- pàgina 158 -->
+
++208.45
+23
+22
+21
+20
+19
+18
+17
+9
+10
+11
+12
+13
+14
+15
+16
+1
+2
+3
+4
+5
+6
+7
+8
++0.00
++4.05
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+1.20
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+1.20
+2.48
+1.21
+2.48
+1.21
+2.13
+9.51
+9
+10
+11
+1
+2
+3
+4
+5
+6
+7
+8
++0.00
++1.94
++208.45
++212.50
+0.18
+0.40
++212.50
+h barana 110 cm
+4.05
++208.45
++212.50
+h barana 110 cm
+1.10
+0.01
+0.17
+Llosa formigó
+Pletina 5mm
+Anclatge
+0.18
+0.35
+1:50
+SISTEMES CONSTRUCTIUS DETALLS
+DEFINICIÓ ESCALA 1
+DG.CS
+08.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+E1
+ESCALA 1 - ACCÉS A BAR
+DETALL EXECUCIÓ GRAONS
+1/10
+PLANTA A
+PLANTA B
+P A
+P B
+S
+SECCIÓ
+ALÇAT
+A
+
+<!-- pàgina 159 -->
+
++208.50
++211.50
++0.00
++3.00
+1
+2
+3
+4
+5
+6
+7
+8
+9
+11
+12
+13
+14
+15
+16
+17
+10
+0.30
+0.30
+0.30
+0.30
+0.30
+0.30
+0.30
+0.30
+1.00
+0.30
+0.30
+0.30
+0.30
+0.30
+0.30
+0.30
+2.40
+1.00
+2.10
+5.50
+1.50
+2.56
+0.18
++208.50
++211.50
+0.40
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+3.00
+1.10
+0.01
+0.17
+Llosa formigó
+Pletina 5mm
+Anclatge
+0.18
+0.35
+1:50
+SISTEMES CONSTRUCTIUS DETALLS
+DEFINICIÓ ESCALA 2
+DG.CS
+08.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+E2
+ESCALA 2 - ACCÉS VESTUARIS A PISCINA
+DETALL EXECUCIÓ GRAONS
+1/10
+PLANTA A
+S
+SECCIÓ
+ALÇAT
+
+<!-- pàgina 160 -->
+
++0.00
++1.60
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+3.15
+2.03
+3.15
+2.80
+5.95
++208.50
++210.10
+1
+2
+3
+4
+5
+6
+7
+8
+9
++208.50
++210.10
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0.18
+0.40
+h barana 90 cm
+1.60
+0.90
++208.50
++210.10
+1.60
+0.90
+0.01
+0.17
+Llosa formigó
+Pletina 5mm
+Anclatge
+0.18
+0.35
++208.50
++210.10
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0.18
+h barana 90 cm
+1.60
+0.90
+1:50
+SISTEMES CONSTRUCTIUS DETALLS
+DEFINICIÓ ESCALA 3
+DG.CS
+08.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+E3
+ESCALA 3 - ACCÉS FUTBOL A POLIESPORTIU
+DETALL EXECUCIÓ GRAONS
+1/10
+PLANTA
+S
+SECCIÓ
+ALÇAT 2
+ALÇAT 1
+A1
+A2
+
+<!-- pàgina 161 -->
+
+1
++0.00
++1.50
++212.50
++214.00
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+0.35
+3.86
+2.82
+1.77
+2
+3
+4
+5
+6
+7
+8
+9
++212.50
++214.00
+1.60
+1.10
+0.20
++214.00
+9
+8
+7
+6
+5
+4
+3
+2
+1
+h barana 110 cm
+0.01
+0.17
+Llosa formigó
+Pletina 5mm
+Anclatge
+0.18
+0.35
+0.17
+0.20
++212.50
++214.00
+9
+8
+7
+6
+5
+4
+3
+2
+1
+h barana 110 cm
+1:50
+SISTEMES CONSTRUCTIUS DETALLS
+DEFINICIÓ ESCALA 4
+DG.CS
+08.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+E4
+ESCALA 4 - ACCÉS BAR A GRADES FUTBOL
+DETALL EXECUCIÓ GRAONS
+1/10
+PLANTA
+S2
+SECCIÓ 1
+ALÇAT
+SECCIÓ 2
+S1
+A
+
+<!-- pàgina 163 -->
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:150
+N
+DEFINICIÓ INTERIOR
+CONJUNT VESTUARIS
+DG.DI
+01.0
+
+<!-- pàgina 164 -->
+
+Sa2.1
+Sa7
+Sa5
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+0,85
++h:2,30
++h:2,50
++h:2,50
++h:3,50
+1,50m
+1,50m
++h:
+1
+2
+3
+5
+4
+Sa1.2
+Sa4.2
+Sa6
+Sa4.2
+Sa1.2
+Ac.D
+Ac.D
+Ac.D
+Pi.C
+Pi.C
+Pi.C
+Pi.C
+2,10
+2,10
+2,43
+2,56
+3,07
+1,76
+2
+Ac.C
+Sa4.1
+Sa4.2
+Sa3
+Ma02
+Ma02
+Sa1.1
+Pi.C
+0,40
+1,00
+0,82
+2,10
+8,28
+0,97
+3,50
+1
+Sa4.2
+M1
+Sa2.1
+Sa7
+Sa5
+Sa6
+Mi14
+Mi15
+Ma02
+Sa3
+Sa4.2
+2,10
+9,21
+5
+Sa2.2
+Sa2.2
+Sa5
+Sa7
+Sa7
+Pi.C
+0,85
+2,10
+3,50
+4,88
+1,87
+Sa8
+3
+Pi.C
+11,72
+4
+Mi14
+Mi14
+Pi.C
+Mi14
+5,59
+4,60
+3,50
+Ac.D
+Ac.D
+Ac.D
+Ac.C
+Ac.D
+Ac.D
+Ac.D
+Ac.D
+Ac.D
+Ac.D
+Ac.C
+Ac.D
+Ac.D
+M2B,L,A5, ,NTE5,25
+Mi14.  Mòdul de guixeta de 220cm d'alçada, 30cm
+d'amplada i 50cm de fons, amb porte,
+construïda en pannells fenòlics hpl.
+Mi15.  Banc amb estructura d'acer i seient de panells
+fenòlics hpl, 45cm de profunditat.
+MAMPA5A
+Ma01. Divisòria panell fenòlic banys Poliesportiu
+Ma02. Divisòria panell fenòlic banys Vestidors 1
+Ma03. Divisòria panell fenòlic banys Vestidors 2
+SAN,TA5,S , ELEMENTS
+Sa1.1. Vàter de porcellana esmaltada amb fluxor
+model victoria roca o equiv. amb seient i tapa.
+Sa1.2. Vàter de porcellana esmaltada amb fluxor
+model adaptat roca o equiv. amb seient i tapa.
+Sa2.1.Lavabo de porcellana esmaltada mural model
+ona roca o equiv. dimensions 45x36 cm, blanc.
+Sa2.2.Lavabo de porcellana esmaltada sota taulell
+model berna de roca o equivalent de
+dimensions 56x42 cm, color blanc.
+Sa3
+Dutxa ruixador antivandàlic instal·lació mural,
+acabat cromat i pulsador temporitzat,
+instal·lació encastada.
+Sa4.1 Seient dutxa abatible amb pota de suport en
+acer inox aisi 304 recobert amb una capa de
+niló de 5mm de gruix, dimensions 45x40 cm,
+marca genwec o equiv.
+Sa4.2 Barra de recolzament abatible de gir vertical
+amb pota de suport, d'acer inox aisi 304
+recobert amb una capa de niló de 5mm de
+gruix, marca genwec o equiv.
+Sa5
+Mirall de lluna de 5mm encolat a paret.
+Sa6
+Dosificador de sabó líquid de 1,5l de capacitat
+d'acer 3016l satinat 24x11x13cm col·locat.
+Sa7
+Eixugamans per aire calent amb sensor
+Sa8
+Taulell de hpl compact, de color a df, de 13
+mm de gruix i 52cm d'amplada, acabat amb
+cantell vist, fixat a estructura de base o
+verticals de suport. inclou forat per a lavabos.
+ACABATS
+Ac.A Pintat amb pintura plàstica
+Ac.B
+Aplacat de panell perforat acústic
+Ac.C Enrajolat interior amb rajola de gres porcellànic
+Ac.D Arrebossat hidròfug acabat pintat.
+Ac.E Mirall
+Ac.G Pavés
+Pi.A
+Paviment de terratzo
+Pi.C
+Paviment de gres
+Pi.D
+Paviment de formigó
+Pi.E
+Paviment existent
+Pi.F
+Paviment de peça de formigó
+Si.C    Cel ras acustic despenjat
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:100
+DEFINICIÓ INTERIOR
+DEFINICIÓ BANYS I DUTXES VESTUARIS I
+DG.DI
+01.1
+N
+
+<!-- pàgina 165 -->
+
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+1,50m
+0,90
+0,80
++h:2,50
++h:2,30
++h:3,50
+0,80
+1,50m
+1,50m
+1,50m
+1
+3
+4
+2
+Ac.C
+Sa4.1
+Sa4.2
+6,81
+2,10
+Sa3
+Pi.C
+Ma03
+0,82
+1,00
+0,40
+0,97
+Ma03
+2,50
+3,50
+Sa2.2
+Sa2.2
+Sa5
+Sa7
+Pi.C
+Sa8
+9,15
+0,10
+Sa7
+2,10
+2,50
+3,50
+3
+9,54
+2,50
+Pi.C
+Sa3
+Sa4.2
+Ma03
+Mi14
+8,10
+2,10
+Pi.C
+Mi14
+Mi15
+1
+6,73
+2,10
+Pi.C
+3,50
+2,54
+Sa1.2
+Sa4.2
+Pi.C
+2,70
+Sa1.2
+Sa4.2
+Pi.C
+1,60
+2,10
+Pi.C
+3,14
+Sa1.2
+Sa4.2
+Sa2.1
+Sa5
+Sa6
+Pi.C
+Sa7
+5
+4
+2
+5
+3,50
+Ac.A
+Ac.D
+Ac.D
+Ac.D
+Ac.D
+Ac.C
+Ac.D
+Ac.D
+Ac.D
+M2B,L,A5, ,NTE5,25
+Mi14.  Mòdul de guixeta de 220cm d'alçada, 30cm
+d'amplada i 50cm de fons, amb porte,
+construïda en pannells fenòlics hpl.
+Mi15.  Banc amb estructura d'acer i seient de panells
+fenòlics hpl, 45cm de profunditat.
+MAMPA5A
+Ma01. Divisòria panell fenòlic banys Poliesportiu
+Ma02. Divisòria panell fenòlic banys Vestidors 1
+Ma03. Divisòria panell fenòlic banys Vestidors 2
+SAN,TA5,S , ELEMENTS
+Sa1.1. Vàter de porcellana esmaltada amb fluxor
+model victoria roca o equiv. amb seient i tapa.
+Sa1.2. Vàter de porcellana esmaltada amb fluxor
+model adaptat roca o equiv. amb seient i tapa.
+Sa2.1.Lavabo de porcellana esmaltada mural model
+ona roca o equiv. dimensions 45x36 cm, blanc.
+Sa2.2.Lavabo de porcellana esmaltada sota taulell
+model berna de roca o equivalent de
+dimensions 56x42 cm, color blanc.
+Sa3
+Dutxa ruixador antivandàlic instal·lació mural,
+acabat cromat i pulsador temporitzat,
+instal·lació encastada.
+Sa4.1 Seient dutxa abatible amb pota de suport en
+acer inox aisi 304 recobert amb una capa de
+niló de 5mm de gruix, dimensions 45x40 cm,
+marca genwec o equiv.
+Sa4.2 Barra de recolzament abatible de gir vertical
+amb pota de suport, d'acer inox aisi 304
+recobert amb una capa de niló de 5mm de
+gruix, marca genwec o equiv.
+Sa5
+Mirall de lluna de 5mm encolat a paret.
+Sa6
+Dosificador de sabó líquid de 1,5l de capacitat
+d'acer 3016l satinat 24x11x13cm col·locat.
+Sa7
+Eixugamans per aire calent amb sensor
+Sa8
+Taulell de hpl compact, de color a df, de 13
+mm de gruix i 52cm d'amplada, acabat amb
+cantell vist, fixat a estructura de base o
+verticals de suport. inclou forat per a lavabos.
+ACABATS
+Ac.A Pintat amb pintura plàstica
+Ac.B
+Aplacat de panell perforat acústic
+Ac.C Enrajolat interior amb rajola de gres porcellànic
+Ac.D Arrebossat hidròfug acabat pintat.
+Ac.E Mirall
+Ac.G Pavés
+Pi.A
+Paviment de terratzo
+Pi.C
+Paviment de gres
+Pi.D
+Paviment de formigó
+Pi.E
+Paviment existent
+Pi.F
+Paviment de peça de formigó
+Si.C    Cel ras acustic despenjat
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:100
+DEFINICIÓ INTERIOR
+DEFINICIÓ BANYS I DUTXES VESTUARI II
+DG.DI
+01.2
+N
+
+<!-- pàgina 166 -->
+
+2,50
+2,10
+3,50
+4,05
+2,50
+3,50
+2,50
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.D
+Rev.D
+Rev.D
+2,10
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.B
+Rev.D
+2,10
+0,40
+2,50
+1,40
+3,50
+Rev.D
+ACABAT6 (;T(R,2R6
+Rev.A Pintat de parament arrebossat, amb pintura
+plàstica amb acabat llis, amb una capa
+segelladora i dues d'acabat color segons D.F.
+Rev.B Acabat vist amb tractament hidrofugat incolor. i
+amb remat de peça ceràmica massissa.
+Rev.C Tauler de particules de fusta aglomerades amb
+resina sintètica, de 16 mm de gruix, per a
+ambient sec tipus p2, reacció al foc b-s2, d0,
+acabat no revestit, tallat a mida, col·locat am
+fixacions mecàniques sobre el parament vertical.
+Rev.D Termoarcilla en gelosia amb tractament
+hidrofugat incolor.
+Rev.B
+Rev.B
+Rev.B
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:100 / 1:150
+DEFINICIÓ INTERIOR
+DEFINICIÓ VESTUARIS EXTERIOR
+DG.DI
+01.3
+N
+AL02
+AL01
+AL02
+AL01
+DES01
+DES02
+DES02
+AL04
+AL03
+AL04
+AL03
+DES01
+DES03
+DES03
+E:     1:100
+E:     1:150
+
+<!-- pàgina 167 -->
+
+ACABATS EXTERIORS
+RHYA 3LQWDW GH SDUDPHQW DUUHERVVDW DPE SLQWXUD
+SOjVWLFD DPE DFDEDW OOLV DPE XQD FDSD
+VHJHOODGRUD L GXHV G
+DFDEDW FRORU VHJRQV ')
+RHYB AFDEDW YLVW DPE WUDFWDPHQW KLGURIXJDW LQFRORU L
+DPE UHPDW GH SHoD FHUjPLFD PDVVLVVD
+RHYC TDXOHU GH SDUWLFXOHV GH IXVWD DJORPHUDGHV DPE
+UHVLQD VLQWqWLFD GH  PP GH JUXL[ SHU D
+DPELHQW VHF WLSXV S UHDFFLy DO IRF EV G
+DFDEDW QR UHYHVWLW WDOODW D PLGD FROÃORFDW DP
+IL[DFLRQV PHFjQLTXHV VREUH HO SDUDPHQW YHUWLFDO
+RHY' THUPRDUFLOOD HQ JHORVLD DPE WUDFWDPHQW
+KLGURIXJDW LQFRORU
+
+ 
+
+
+ 
+
+
+ 
+
+
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:20
+DEFINICIÓ INTERIOR
+DEFINICIÓ MUR VESTUARIS
+DG.DI
+01.4
+1
+
+<!-- pàgina 168 -->
+
+1,50m
+1,50m
+1,80
+1,80
+0,90
+0,70
+0,90
+2,03
++h:3,50
++h:2,50
++h:3,00
++
+1,50m
+2%
+1
+2
+3
+4
+1
+2
+3
+4
+5
+5
+Ac.E
+Ac.B
+Si.C
+Si.C
+Pi.A
+Mi4
+Mi3
+Si.C
+Ac.B
+Pi.A
+Ac.A
+Pi.A
+Ac.A
+Ac.A
+Ac.B
+Ac.B
+Ac.A
+Ac.B
+Ac.A
+Ac.B
+Ac.A
+Ac.B
+Ac.A
+Pi.A
+Ac.B
+Si.C
+Pi.A
+Mi3
+Mi4
+Si.C
+Pi.A
+Pi.A
+2,50
+3,50
+4,35
+12,65
+8,50
+7,50
+3,50
+13,23
+6,34
+8,23
+2,10
+2,10
+2,10
+2,10
+2,10
+2,10
+M2B,L,A5, ,1TE5,25
+Mi14.  Mòdul de guixeta de 220cm d'alçada, 30cm
+d'amplada i 50cm de fons, amb porte,
+construïda en pannells fenòlics hpl.
+Mi15.  Banc amb estructura d'acer i seient de panells
+fenòlics hpl, 45cm de profunditat.
+MAMPA5A
+Ma01. Divisòria panell fenòlic banys Poliesportiu
+Ma02. Divisòria panell fenòlic banys Vestidors 1
+Ma03. Divisòria panell fenòlic banys Vestidors 2
+SA1,TA5,S , ELEME1TS
+Sa1.1. Vàter de porcellana esmaltada amb fluxor
+model victoria roca o equiv. amb seient i tapa.
+Sa1.2. Vàter de porcellana esmaltada amb fluxor
+model adaptat roca o equiv. amb seient i tapa.
+Sa2.1.Lavabo de porcellana esmaltada mural model
+ona roca o equiv. dimensions 45x36 cm, blanc.
+Sa2.2.Lavabo de porcellana esmaltada sota taulell
+model berna de roca o equivalent de
+dimensions 56x42 cm, color blanc.
+Sa3
+Dutxa ruixador antivandàlic instal·lació mural,
+acabat cromat i pulsador temporitzat,
+instal·lació encastada.
+Sa4.1 Seient dutxa abatible amb pota de suport en
+acer inox aisi 304 recobert amb una capa de
+niló de 5mm de gruix, dimensions 45x40 cm,
+marca genwec o equiv.
+Sa4.2 Barra de recolzament abatible de gir vertical
+amb pota de suport, d'acer inox aisi 304
+recobert amb una capa de niló de 5mm de
+gruix, marca genwec o equiv.
+Sa5
+Mirall de lluna de 5mm encolat a paret.
+Sa6
+Dosificador de sabó líquid de 1,5l de capacitat
+d'acer 3016l satinat 24x11x13cm col·locat.
+Sa7
+Eixugamans per aire calent amb sensor
+Sa8
+Taulell de hpl compact, de color a df, de 13
+mm de gruix i 52cm d'amplada, acabat amb
+cantell vist, fixat a estructura de base o
+verticals de suport. inclou forat per a lavabos.
+ACABATS
+Ac.A Pintat amb pintura plàstica
+Ac.B
+Aplacat de panell perforat acústic
+Ac.C Enrajolat interior amb rajola de gres porcellànic
+Ac.D Arrebossat hidròfug acabat pintat.
+Ac.E Mirall
+Ac.G Pavés
+Pi.A
+Paviment de terratzo
+Pi.C
+Paviment de gres
+Pi.D
+Paviment de formigó
+Pi.E
+Paviment existent
+Pi.F
+Paviment de peça de formigó
+Si.C    Cel ras acustic despenjat
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:100
+DEFINICIÓ INTERIOR
+DEFINICIÓ SALA POLIVALENT I VESTÍBUL
+DG.DI
+02.1
+
+<!-- pàgina 169 -->
+
+2%
+1,95
+2,20
+3
+1
+2
+Pi.D
+Ac.A
+Ac.A
++208.45
++208.50
+Pi.D
+Ac.A
+Ac.A
+Pi.D
+M2B,L,A5, ,1TE5,25
+Mi14.  Mòdul de guixeta de 220cm d'alçada, 30cm
+d'amplada i 50cm de fons, amb porte,
+construïda en pannells fenòlics hpl.
+Mi15.  Banc amb estructura d'acer i seient de panells
+fenòlics hpl, 45cm de profunditat.
+MAMPA5A
+Ma01. Divisòria panell fenòlic banys Poliesportiu
+Ma02. Divisòria panell fenòlic banys Vestidors 1
+Ma03. Divisòria panell fenòlic banys Vestidors 2
+SA1,TA5,S , ELEME1TS
+Sa1.1. Vàter de porcellana esmaltada amb fluxor
+model victoria roca o equiv. amb seient i tapa.
+Sa1.2. Vàter de porcellana esmaltada amb fluxor
+model adaptat roca o equiv. amb seient i tapa.
+Sa2.1.Lavabo de porcellana esmaltada mural model
+ona roca o equiv. dimensions 45x36 cm, blanc.
+Sa2.2.Lavabo de porcellana esmaltada sota taulell
+model berna de roca o equivalent de
+dimensions 56x42 cm, color blanc.
+Sa3
+Dutxa ruixador antivandàlic instal·lació mural,
+acabat cromat i pulsador temporitzat,
+instal·lació encastada.
+Sa4.1 Seient dutxa abatible amb pota de suport en
+acer inox aisi 304 recobert amb una capa de
+niló de 5mm de gruix, dimensions 45x40 cm,
+marca genwec o equiv.
+Sa4.2 Barra de recolzament abatible de gir vertical
+amb pota de suport, d'acer inox aisi 304
+recobert amb una capa de niló de 5mm de
+gruix, marca genwec o equiv.
+Sa5
+Mirall de lluna de 5mm encolat a paret.
+Sa6
+Dosificador de sabó líquid de 1,5l de capacitat
+d'acer 3016l satinat 24x11x13cm col·locat.
+Sa7
+Eixugamans per aire calent amb sensor
+Sa8
+Taulell de hpl compact, de color a df, de 13
+mm de gruix i 52cm d'amplada, acabat amb
+cantell vist, fixat a estructura de base o
+verticals de suport. inclou forat per a lavabos.
+ACABATS
+Ac.A Pintat amb pintura plàstica
+Ac.B
+Aplacat de panell perforat acústic
+Ac.C Enrajolat interior amb rajola de gres porcellànic
+Ac.D Arrebossat hidròfug acabat pintat.
+Ac.E Mirall
+Ac.G Pavés
+Pi.A
+Paviment de terratzo
+Pi.C
+Paviment de gres
+Pi.D
+Paviment de formigó
+Pi.E
+Paviment existent
+Pi.F
+Paviment de peça de formigó
+Si.C    Cel ras acustic despenjat
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:100
+DEFINICIÓ INTERIOR
+DEFINICIÓ ACCÉS VESTÍBUL
+DG.DI
+02.2
+
+<!-- pàgina 170 -->
+
+0,80
++h:2,30
+1.5%
+1
+2
+3
+2
+1
+3
+4
+5
+5
+4
+6
+6
+Sa1.2
+Sa4.2
+Sa1.1
+Sa1.1
+Sa2.1
+Sa5
+Ac.C
+Ac.C
+Ac.C
+Ac.A
+Ac.A
+Ac.A
+Si.C
+Si.C
+Ac.C
+Ac.C
+Ac.C
+Mi13
+Mi11
+Pi.A
+Pi.A
+Pi.A
+Pi.A
+Pi.A
+Ac.A
+Ac.C
+Pi.A
+Ac.A
+Ac.A
+Pi.A
+Ac.A
+Ac.A
+Pi.A
+Ac.E
+Ac.C
+Pi.A
+Ac.A
+Mi10
+Mi9
+Ac.A
+Si.C
+Pi.A
+Ac.A
+Ac.A
+Pi.A
+Ac.A
+Ac.A
+Pi.A
+Ac.B
+Ac.A
+Ac.A
+Pi.A
+3,70
+0,90
+2,00
+0,90
+2,50
++212.50
+M2B,L,A5, ,1TE5,25
+Mi14.  Mòdul de guixeta de 220cm d'alçada, 30cm
+d'amplada i 50cm de fons, amb porte,
+construïda en pannells fenòlics hpl.
+Mi15.  Banc amb estructura d'acer i seient de panells
+fenòlics hpl, 45cm de profunditat.
+MAMPA5A
+Ma01. Divisòria panell fenòlic banys Poliesportiu
+Ma02. Divisòria panell fenòlic banys Vestidors 1
+Ma03. Divisòria panell fenòlic banys Vestidors 2
+SA1,TA5,S , ELEME1TS
+Sa1.1. Vàter de porcellana esmaltada amb fluxor
+model victoria roca o equiv. amb seient i tapa.
+Sa1.2. Vàter de porcellana esmaltada amb fluxor
+model adaptat roca o equiv. amb seient i tapa.
+Sa2.1.Lavabo de porcellana esmaltada mural model
+ona roca o equiv. dimensions 45x36 cm, blanc.
+Sa2.2.Lavabo de porcellana esmaltada sota taulell
+model berna de roca o equivalent de
+dimensions 56x42 cm, color blanc.
+Sa3
+Dutxa ruixador antivandàlic instal·lació mural,
+acabat cromat i pulsador temporitzat,
+instal·lació encastada.
+Sa4.1 Seient dutxa abatible amb pota de suport en
+acer inox aisi 304 recobert amb una capa de
+niló de 5mm de gruix, dimensions 45x40 cm,
+marca genwec o equiv.
+Sa4.2 Barra de recolzament abatible de gir vertical
+amb pota de suport, d'acer inox aisi 304
+recobert amb una capa de niló de 5mm de
+gruix, marca genwec o equiv.
+Sa5
+Mirall de lluna de 5mm encolat a paret.
+Sa6
+Dosificador de sabó líquid de 1,5l de capacitat
+d'acer 3016l satinat 24x11x13cm col·locat.
+Sa7
+Eixugamans per aire calent amb sensor
+Sa8
+Taulell de hpl compact, de color a df, de 13
+mm de gruix i 52cm d'amplada, acabat amb
+cantell vist, fixat a estructura de base o
+verticals de suport. inclou forat per a lavabos.
+ACABATS
+Ac.A Pintat amb pintura plàstica
+Ac.B
+Aplacat de panell perforat acústic
+Ac.C Enrajolat interior amb rajola de gres porcellànic
+Ac.D Arrebossat hidròfug acabat pintat.
+Ac.E Mirall
+Ac.G Pavés
+Pi.A
+Paviment de terratzo
+Pi.C
+Paviment de gres
+Pi.D
+Paviment de formigó
+Pi.E
+Paviment existent
+Pi.F
+Paviment de peça de formigó
+Si.C    Cel ras acustic despenjat
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+DG.DI
+03.1
+1:100
+DEFINICIÓ INTERIOR
+BAR
+
+<!-- pàgina 171 -->
+
+4
+3
+2
+1
+Ac.C
+Pi.E
+Sa2.2
+1
+2
+3
+4
+Ac.G
+Ac.G
+Ac.G
+Ac.C
+Ac.C
+Pi.E
+Pi.E
+Pi.E
+M2B,L,A5, ,NTE5,25
+Mi14.  Mòdul de guixeta de 220cm d'alçada, 30cm
+d'amplada i 50cm de fons, amb porte,
+construïda en pannells fenòlics hpl.
+Mi15.  Banc amb estructura d'acer i seient de panells
+fenòlics hpl, 45cm de profunditat.
+MAMPA5A
+Ma01. Divisòria panell fenòlic banys Poliesportiu
+Ma02. Divisòria panell fenòlic banys Vestidors 1
+Ma03. Divisòria panell fenòlic banys Vestidors 2
+SAN,TA5,S , ELEMENTS
+Sa1.1. Vàter de porcellana esmaltada amb fluxor
+model victoria roca o equiv. amb seient i tapa.
+Sa1.2. Vàter de porcellana esmaltada amb fluxor
+model adaptat roca o equiv. amb seient i tapa.
+Sa2.1.Lavabo de porcellana esmaltada mural model
+ona roca o equiv. dimensions 45x36 cm, blanc.
+Sa2.2.Lavabo de porcellana esmaltada sota taulell
+model berna de roca o equivalent de
+dimensions 56x42 cm, color blanc.
+Sa3
+Dutxa ruixador antivandàlic instal·lació mural,
+acabat cromat i pulsador temporitzat,
+instal·lació encastada.
+Sa4.1 Seient dutxa abatible amb pota de suport en
+acer inox aisi 304 recobert amb una capa de
+niló de 5mm de gruix, dimensions 45x40 cm,
+marca genwec o equiv.
+Sa4.2 Barra de recolzament abatible de gir vertical
+amb pota de suport, d'acer inox aisi 304
+recobert amb una capa de niló de 5mm de
+gruix, marca genwec o equiv.
+Sa5
+Mirall de lluna de 5mm encolat a paret.
+Sa6
+Dosificador de sabó líquid de 1,5l de capacitat
+d'acer 3016l satinat 24x11x13cm col·locat.
+Sa7
+Eixugamans per aire calent amb sensor
+Sa8
+Taulell de hpl compact, de color a df, de 13
+mm de gruix i 52cm d'amplada, acabat amb
+cantell vist, fixat a estructura de base o
+verticals de suport. inclou forat per a lavabos.
+ACABATS
+Ac.A Pintat amb pintura plàstica
+Ac.B
+Aplacat de panell perforat acústic
+Ac.C Enrajolat interior amb rajola de gres porcellànic
+Ac.D Arrebossat hidròfug acabat pintat.
+Ac.E Mirall
+Ac.G Pavés
+Pi.A
+Paviment de terratzo
+Pi.C
+Paviment de gres
+Pi.D
+Paviment de formigó
+Pi.E
+Paviment existent
+Pi.F
+Paviment de peça de formigó
+Si.C    Cel ras acustic despenjat
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:100
+DEFINICIÓ INTERIOR
+DEFINICIÓ INFERMERIA POLIESPORTIU
+DG.DI
+04.1
+N
+
+<!-- pàgina 172 -->
+
+Mi.01
+Mi.02
+Mi.04
+Mi.03
+Mi.06
+Mi.07
+Mi.08
+Mi.05
+Mi.10
+Mi.11
+Mi.13
+Mi.09
+Mi.15
+Mi.12
+Mi.14
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+DEFINICIÓ INTERIOR
+PLANILLA MOBILIARI
+DG.DI
+05.1
+N
+D
+
+<!-- pàgina 173 -->
+
+2.10
+0.55
+1.10
+0.32
+2.10
+0.48
+0.95
+0.32
+2.10
+0.71
+1.43
+0.74
+2.10
+0.74
+0.60
+0.65
+0.44
+2.92
+1.30
+0.94
+0.55
+1.10
+1.40
+2.85
+1.04
+0.99
+2.95
+0.75
+0.60
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50 / 1:10
+N
+DEFINICIÓ INTERIOR
+MOBILIARI INTERIOR PLANTA BAIXA I
+DG.DI
+06.1
+Mi02
+1
+Mi05
+1
+A5MA5,  TA8LA C2N6(5*(5ÌA 1- 285X60 CM
+Armari amb porta doble batent, taulers de partícules de fusta aglomerades amb resina sintètica, acabat lacat color a decidir per DF, i taulells de silestone o similar, color a decidir per DF.
+Taula amb taulers de tancament de partícules de fusta aglomerades amb resina sintètica, i llistons travessers de fusta de roure 30x30.
+Mi01
+1
+A5MA5, ,N6TALÃLAC,2N6 V(6T,%8L 1  - 140X220 CM
+Armari amb porta doble batent, taulers de partícules de fusta
+aglomerades amb resina sintètica, acabat lacat color a decidir per DF.
+unitats
+unitats
+unitats
+*Validar dimensions segons replanteig
+A5MA5, ,N6TALÃLAC,2N6 V(6T,%8L 2  - 0,95X220 CM
+Armari amb porta doble batent, taulers de partícules de fusta aglomerades
+amb resina sintètica, acabat lacat color a decidir per DF.
+Mi03
+1
+unitats
+A5MA5, 6ALA 32L,VAL(NT 1  - 143X220 CM
+Armari amb porta doble batent, taulers de partícules de fusta aglomerades
+amb resina sintètica, acabat lacat color a decidir per DF, i taulells de silestone
+o similar, color a decidir per DF.
+Mi04
+1
+unitats
+A5MA5, 6ALA 32L,VAL(NT 2  - 452X220 CM
+Armari de cinc portes batents i armari amb porta doble batent, taulers de partícules de fusta aglomerades amb resina sintètica, acabat lacat color a decidir per DF, i taulells de silestone o similar, color a decidir per DF.
+Mi06
+1
+TA8LA C2N6(5*(5ÌA 2- 295X60 CM
+Taula amb taulers de tancament de partícules de fusta aglomerades amb resina sintètica, i llistons travessers de fusta de roure 30x30.
+unitats
+1.Llistó travesser de fusta de roure 30x30
+2.Tauler de tancament de partícules de fusta aglomerades amb resina sintética
+1
+2
+2
+1
+
+<!-- pàgina 174 -->
+
+0.85
+3,19
+4,75
+0,50
+1,56
+3,19
+1,05
+1,05
+2,10
+5.60
+0.50
+5.48
+0.85
+5.49
+1.00
+2.00
+0.50
+0.30
+0.50
+1.57
+3.15
+0.30
+0.30
+3.00
+2.10
+1.05
+0.30
+2.40
+0.40
+0.40
+0.30
+0.60
+5.70
+0.50
+1.05
+2.10
+0.30
+1.20
+0.40
+0.40
+0.30
+1.20
+0.50
+2.10
+0.40
+0.50
+1.50
+3.00
+0.30
+1.20
+0.30
+0.50
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+DEFINICIÓ INTERIOR
+MOBILIARI INTERIOR PLANTA BAIXA II
+DG.DI
+06.2
+Mi08
+1
+Mi07
+1
+B$NC VE67,D25 )$M,/,$5 1  - 458X50 CM
+Banc amb estructura d'acer i seient de panells fenòlics hpl, 50cm de profunditat.
+unitats
+unitats
+*Validar dimensions segons replanteig
+B$NC VE67,D25 )$M,/,$5 2  - 560X50 CM
+Banc amb estructura d'acer i seient de panells fenòlics hpl, 50cm de profunditat.
+Mi09
+1
+B$NC VE67,D25 ,  - 200X30 CM
+ Estructura d'acer i seient de panells fenòlics hpl, 50cm d'alçadat.
+unitats
+Mi12
+7
+B$NC6 VE67,D25 ,,  - 315X30 CM
+Bancs amb estructura d'acer i seient de panells fenòlics hpl, 50cm d'alçada.
+unitats
+Mi11
+28
+*U,XE7E6 VE67,D25 ,  - 30X40 CM
+Dos blocs de 10 mòduls i un bloc de 8 mòduls. Mòdul de guixeta de 220cm d'alçada, 30cm d'amplada i 40cm de fons, amb porta,
+construïda en panells fenòlics hpl.
+unitats
+Mi13
+23
+unitats
+*U,XE7E6 VE67,D25 ,,  - 30X40 CM
+Un bloc de 19 mòduls i un bloc de 4 mòduls. Mòdul de guixeta de 220cm d'alçada, 30cm d'amplada i 40cm de fons, amb porta, construïda en panells fenòlics hpl. Bancs amb
+estructura d'acer i seient de panells fenòlics hpl, 50cm d'alçada.
+Mi14
+4
+unitats
+*U,XE7E6 VE67,D25 $D$37$7   - 30X40 CM
+Mòdul de guixeta de 220cm d'alçada, 30cm d'amplada i 40cm de fons,
+amb porta, construïda en panells fenòlics hpl.
+Mi10
+5
+B$NC6 VE67,D25 ,  - 200X30 CM
+ Estructura d'acer i seient de panells fenòlics hpl, 50cm d'alçadat.
+unitats
+Mi15
+1
+B$NC VE67,D25 $D$37$7,  - 120X30 CM
+Bancs amb estructura d'acer i seient de panells fenòlics hpl, 50cm d'alçada.
+unitats
+unitats
+
+<!-- pàgina 175 -->
+
+0.97
+0.82
+1.50
+2.89
+3.96
+2.10
+1.60
+2.10
+0.97
+3.33
+9.01
+1.75
+2.10
+1.35
+0.82
+0.97
+2.89
+3.81
+1.60
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+DEFINICIÓ INTERIOR
+MAMPARES BANYS PLANTA BAIXA
+DG.DI
+06.3
+*Validar dimensions segons replanteig
+Ma02
+1
+%AN<S V(STUA5,S 1
+Tres cabines individuals, vàter de porcellana esmaltada amb fluxor model victoria roca o equiv. amb seient i tapa.
+Tres cabines de dutxa, ruixador antivandàlic instal·lació mural, acabat cromat i polsador temporitzat, instal·lació encastada. Una cabina de dutxa adaptada, ruixador antivandàlic instal·lació mural, acabat cromat i
+polsador temporitzat, instal·lació encastada, Seient dutxa abatible amb pota de suport en acer inox aisi 304 recobert amb una capa de niló de 5mm de gruix, dimensions 45x40 cm, marca genwec o equiv.
+unitats
+MA.01
+1
+%AN<S 32/,(S325T,U
+Sis cabines individuals, vàter de porcellana esmaltada amb fluxor model victoria roca o equiv. amb seient i tapa. Una cabina adaptada, vàter de
+porcellana esmaltada amb fluxor model adaptat roca o equiv. amb seient i tapa. Divisòries de panells fenòlics.
+unitats
+Ma02
+1
+%AN<S V(STUA5,S 2
+Tres cabines individuals, vàter de porcellana esmaltada amb fluxor model victoria roca o equiv. amb seient i tapa.
+Tres cabines de dutxa, ruixador antivandàlic instal·lació mural, acabat cromat i polsador temporitzat, instal·lació encastada. Una cabina de dutxa adaptada, ruixador antivandàlic instal·lació mural, acabat cromat i
+polsador temporitzat, instal·lació encastada, Seient dutxa abatible amb pota de suport en acer inox aisi 304 recobert amb una capa de niló de 5mm de gruix, dimensions 45x40 cm, marca genwec o equiv.
+unitats
+
+<!-- pàgina 176 -->
+
+Mi.12 Mi.13
+Mi.09
+Mi.11
+Mi.10
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:300
+DEFINICIO INTERIOR
+PLANILLA MOBILIARI PLANTA PRIMERA I SEGONA
+DG.DI
+07.1
+N
+
+<!-- pàgina 177 -->
+
+6.22
+1.07
+0.95
+6.10
+0.60
+0.95
+0.60
+0.80
+0.60
+0.60
+0.60
+0.80
+0.80
+0.65
+0.65
+4.12
+0.89
+ESPAI PER NEVERAS
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50 / 1:10
+N
+DEFINICIO INTERIOR
+MOBILIARI INTERIOR PLANTA PRIMERA I SEGONA
+DG.DI
+08.1
+Mi09
+1
+B$55$ B$5- 712X110 CM
+Barra de bloc amb taulell de fusta revestida de xapa d'acer inoxidable
+unitats
+Mi11
+1
+M2B/( B$5- 712X95 CM
+Moble amb quatre mòduls baixos de 80cm, cinc mòduls baixos de 60cm, i dos mòduls baixos de 45cm, acabats en acer
+inoxidables, possibilitat de refrigeradors
+unitats
+Mi10
+1
+B2T(//(5 B$55$ B$5 - 712X110 CM
+Moble refrigerador i congeladors sota barra, acabats en acer inoxidables
+unitats
+1.Xapa d'acer inoxidable 1mm
+2.Tauler de fusta 3cm
+3.Subestructura metal·lica 3cm
+4.Pared de bloc armat de formigó reomplert
+5.Xapa d'acer inoxidable 1mm
+3
+2
+1
+4
+5
+5
+Me1
+
+<!-- pàgina 178 -->
+
+0.05
+0.77
+3.32
+0.60
+0.60
+0.60
+0.60
+0.60
+0.32
+0.60
+0.13
+0.77
+0.50
+0.60
+0.05
+0.77
+0.50
+0.60
+2.72
+0.60
+0.60
+0.60
+0.60
+0.32
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Març 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+1:50
+N
+DEFINICIO INTERIOR
+MOBILIARI CUINA BAR PLANTA PRIMERA I SEGONA
+DG.DI
+08.2
+Mi12
+1
+C8,N$ 1- 332X60 CM
+Moble cuina amb cinc mòduls baixos de 60cm i una calaixera baixa de 32cm, únicament amb fogons i possibilitat de nevera.
+unitats
+Mi13
+1
+C8,N$ 2- 272X60 CM
+Moble cuina amb tres mòduls baixos de 60cm, calaixera baixa de 60cm i una de 32cm, equipada amb aigüera i fogons, amb
+possibilitat de nevera.
+unitats
+
+<!-- pàgina 214 -->
+
+DESCRIPCIÓ
+CODI 
+ESCALA A1
+ESCALA A3
+DG
+IN
+INSTAL·LACIÓ DE FONTANERIA. PLANTA BAIXA
+DG.I.01.1
+1/125
+1/250
+INSTAL·LACIÓ DE FONTANERIA. PLANTA 1ª
+DG.I.01.2
+1/125
+1/250
+INSTAL·LACIÓ DE REG. ZONA EXTERIOR
+DG.I.01.3
+1/125
+1/250
+INSTAL·LACIÓ DE FILTRATGE. PLANTA BAIXA. SALA TÈCNICA
+DG.I.01.4
+1/50
+1/100
+INSTAL·LACIÓ DE FILTRATGE. PLANTA CONSTRUCTIVA. CONFIGURACIÓ ELEMENTS PISCINES
+DG.I.01.5
+1/125
+1/250
+INSTAL·LACIÓ DE FILTRATGE. PLANTA CONSTRUCTIVA. TRAÇAT DE CANONDES
+DG.I.01.6
+1/125
+1/250
+INSTAL·LACIÓ DE FILTRATGE. ESQUEMA DE PRINCIPI PISCINA LÚDICA
+DG.I.01.7
+S/E
+S/E
+INSTAL·LACIÓ DE FILTRATGE. ESQUEMA DE PRINCIPI PISCINA INFANTIL
+DG.I.01.8
+S/E
+S/E
+INSTAL·LACIÓ DE REG. ESQUEMA DE PRINCIPI
+DG.I.01.9
+S/E
+S/E
+INSTAL·LACIÓ DE FONTANERIA. ESQUEMA DE PRINCIPI
+DG.I.01.10
+S/E
+S/E
+INSTAL·LACIÓ DE FONTANERIA. DETALLS I NOTES GENERALS
+DG.I.01.11
+S/E
+S/E
+INSTAL·LACIÓ DE SANEJAMENT. PLANTA COBERTA
+DG.I.02.1
+1/125
+1/250
+INSTAL·LACIÓ DE SANEJAMENT. PLANTA 2ª
+DG.I.02.2
+1/125
+1/250
+INSTAL·LACIÓ DE SANEJAMENT. PLANTA 1ª
+DG.I.02.3
+1/125
+1/250
+INSTAL·LACIÓ DE SANEJAMENT. PLANTA BAIXA
+DG.I.02.4
+1/125
+1/250
+INSTAL·LACIÓ DE SANEJAMENT. PLANTA BAIXA
+DG.I.02.5
+1/125
+1/250
+INSTAL·LACIÓ DE SANEJAMENT. DETALLS I NOTES GENERALS
+DG.I.02.6
+S/E
+S/E
+INSTAL·LACIÓ D'ELECTRICITAT. XARXA DE TERRES
+DG.I.03.1
+1/125
+1/250
+INSTAL·LACIÓ D'ELECTRICITAT. PLANTA BAIXA
+DG.I.03.2
+1/125
+1/250
+INSTAL·LACIÓ D'ELECTRICITAT. PLANTA 1ª
+DG.I.03.3
+1/125
+1/250
+INSTAL·LACIÓ D'ELECTRICITAT. ESQUEMA ELÈCTRIC UNIFILAR - QUADRE GENERAL
+DG.I.03.4
+S/E
+S/E
+INSTAL·LACIÓ D'ELECTRICITAT. ESQUEMA ELÈCTRIC UNIFILAR - QUADRE GENERAL
+DG.I.03.5
+S/E
+S/E
+INSTAL·LACIÓ D'ELECTRICITAT. ESQUEMA ELÈCTRIC UNIFILAR - QUADRE GENERAL
+DG.I.03.6
+S/E
+S/E
+INSTAL·LACIÓ D'ELECTRICITAT. ESQUEMA ELÈCTRIC UNIFILAR - SUBQUADRE PLANTA 1ª
+DG.I.03.7
+S/E
+S/E
+INSTAL·LACIÓ D'ELECTRICITAT. XARXA DE TERRES. DETALLS I NOTES GENERALS
+DG.I.03.8
+S/E
+S/E
+INSTAL·LACIÓ SOLAR FOTOVOLTAICA. PLANTA BAIXA  
+DG.I.03.9
+1/125
+1/250
+INSTAL·LACIÓ SOLAR FOTOVOLTAICA. PLANTA COBERTA
+DG.I.03.10
+1/125
+1/250
+INSTAL·LACIÓ SOLAR FOTOVOLTAICA. ESQUEMA ELÈCTRIC UNIFILAR 
+DG.I.03.11
+S/E
+S/E
+INSTAL·LACIÓ D'ENLLUMENAT. PLANTA BAIXA
+DG.I.03.12
+1/125
+1/250
+INSTAL·LACIÓ D'ENLLUMENAT. PLANTA 1ª
+DG.I.03.13
+1/125
+1/250
+INSTAL·LACIÓ D'ENLLUMENAT. PLANTA 2ª I ZONA EXTERIOR PISCINA
+DG.I.03.14
+1/125
+1/250
+INSTAL·LACIÓ D'ENLLUMENAT. PLANTA 2ª ZONA EXTERIOR PISCINA
+DG.I.03.15
+1/125
+1/250
+INSTAL·LACIÓ D'ENLLUMENAT. DETALL FANALS TIPUS 1 I TIPUS 2
+DG.I.03.16
+S/E
+S/E
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS. INSTAL·LACIONS ACTIVES. PLANTA BAIXA
+DG.I.03.17
+1/125
+1/250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS. INSTAL·LACIONS ACTIVES. PLANTA 1ª
+DG.I.03.18
+1/125
+1/250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS. RECORREGUTS I INSTAL·LACIONS PASSIVES. PLANTA BAIXA
+DG.I.03.19
+1/125
+1/250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS. RECORREGUTS I INSTAL·LACIONS PASSIVES. PLANTA 1ª
+DG.I.03.20
+1/125
+1/250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS. ESPAIS EXTERIORS SEGURS. PLANTA 1ª
+DG.I.03.21
+1/125
+1/250
+INSTAL·LACIÓ DE CLIMATITZACIÓ. PLANTA BAIXA
+DG.I.04.1
+1/125
+1/250
+INSTAL·LACIÓ DE CLIMATITZACIÓ. PLANTA 1ª
+DG.I.04.2
+1/125
+1/250
+INSTAL·LACIÓ DE CLIMATITZACIÓ. PLANTA 2ª (SOSTRE BAR)
+DG.I.04.3
+1/125
+1/250
+INSTAL·LACIÓ DE CLIMATITZACIÓ. ESQUEMA DE PRINCIPI HIDRÀULIC UNITATS INTERIORS - BAR I CAFETERIA
+DG.I.04.4
+S/E
+S/E
+INSTAL·LACIÓ DE CLIMATITZACIÓ. ESQUEMA DE PRINCIPI HIDRÀULIC UNITATS INTERIORS - SALA POLIVALENT
+DG.I.04.5
+S/E
+S/E
+INSTAL·LACIÓ DE CLIMATITZACIÓ. ESQUEMA DE PRINCIPI ELÈCTRIC UNITATS INTERIORS - BAR I CAFETERIA
+DG.I.04.6
+S/E
+S/E
+INSTAL·LACIÓ DE CLIMATITZACIÓ. ESQUEMA DE PRINCIPI ELÈCTRIC UNITATS INTERIORS - SALA POLIVALENT
+DG.I.04.7
+S/E
+S/E
+INSTAL·LACIÓ DE CLIMATITZACIÓ. LLEGENDES 
+DG.I.04.8
+S/E
+S/E
+INSTAL·LACIÓ DE VENTILACIÓ I EXTRACCIÓ. PLANTA BAIXA
+DG.I.05.1
+1/125
+1/250
+INSTAL·LACIÓ DE VENTILACIÓ I EXTRACCIÓ. PLANTA 1ª
+DG.I.05.2
+1/125
+1/250
+INSTAL·LACIÓ DE VENTILACIÓ I EXTRACCIÓ. PLANTA 2ª (SOSTRE BAR)
+DG.I.05.3
+1/125
+1/250
+INSTAL·LACIÓ DE VENTILACIÓ. DETALLS I NOTES GENERALS
+DG.I.05.4
+S/E
+S/E
+INSTAL·LACIÓ DE TELECOMUNICACIONS. PLANTA BAIXA
+DG.I.06.1
+1/125
+1/250
+INSTAL·LACIÓ DE MEGAFONIA. PLANTA BAIXA. ELEMENTS
+DG.I.07.1
+1/125
+1/250
+INSTAL·LACIÓ DE MEGAFONIA. PLANTA BAIXA. ZONA D'ABAST
+DG.I.07.2
+1/125
+1/250
+INSTAL·LACIÓ DE MEGAFONIA. ESQUEMA DE PRINCIPI
+DG.I.07.3
+S/E
+S/E
+INSTAL·LACIÓ DE PARALLAMPS. PLANTA COBERTA
+DG.I.08.1
+1/250
+1/500
+INSTAL·LACIÓ DE PARALLAMPS. DETALLS I NOTES GENERALS
+DG.I.08.2
+S/E
+S/E
+INSTAL·LACIÓ DE PROTECCIÓ I SEGURETAT. PLANTA BAIXA. ZONA EXTERIOR
+DG.I.09.1
+1/125
+1/250
+SISTEMES DE CONDIONAMENTS, INSTAL.LACIONS I SERVEIS
+INSTAL·LACIONS TÈRMIQUES
+INSTAL·LACIÓ DE VENTILACIÓ
+INSTAL·LACIONS ELÈCTRIQUES
+INSTAL·LACIONS ELÈCTRIQUES
+INSTAL·LACIONS DE PROTECCIÓ CONTRA INCENDIS
+PROTECCIÓ CONTRA INCENDIS
+SOLAR FOTOVOLTAICA
+INSTAL·LACIONS ELÈCTRIQUES
+INSTAL·LACIÓ CLIMATITZACIÓ
+SISTEMES DE VENTILACIÓ
+INSTAL·LACIONS D'IL·LUMINACIÓ
+IL·LUMINACIÓ
+03
+06
+05
+03
+03
+03
+04
+DOCUMENTACIÓ GRÀFICA. LLISTAT DE PLÀNOLS
+INSTAL·LACIO D'AIGUA
+INSTAL·LACIÓ DE FONTANERIA, REG I FILTRATGE
+EVACUACIÓ D'AIGÜES
+01
+02
+INSTAL·LACIÓ DE SANEJAMENT
+SISTEMES DE PROTECCIÓ AL LLAMP
+INSTAL·LACIÓ DE PARALLAMPS
+SISTEMES DE PROTECCIÓ I SEGURETAT
+INSTAL·LACIÓ DE SEGURETAT 
+TELECOMUNICACIONS
+INSTAL·LACIÓ DE TELECOMUNICACIONS 
+09
+07
+MEGAFONIA
+INSTAL·LACIÓ DE MEGAFONIA
+08
+
+<!-- pàgina 215 -->
+
+REGISTRE EXISTENT
+ESCOMESA AIGUA PISCINES
+COMPTADOR: DN65
+PUJADA CANONADA A
+FALS SOSTRE. Ø 90 mm
+CANVI A Ø50 mm
+CANONADA SOTERRADA
+EXISTENT. Ø 90 mm
+ALIMENTACIÓ CONSUMS
+PLANTA 1ª. Ø 32 mm
+I DISTRIBUCIÓ P. BAIXA
+AF: Ø20
+LV
+LV
+LV
+IN
+IN
+IN
+IN
+IN
+IN
+AF: Ø50
+AF: Ø50
+AF: Ø25
+AF: Ø25
+LV
+IN
+IN
+VASOS
+AF: Ø20
+AF: Ø40
+ACS: Ø20
+ACR: Ø20
+IN IN
+LV
+LV
+DUDUDU DU
+AF: Ø20
+IN
+AF: Ø20
+LV
+LV
+AF: Ø20
+LV
+AF: Ø20
+IN IN IN
+DUDUDU
+DU
+LV
+LV
+IN
+IN
+DU
+DU
+LV
+IN
+DU
+IN
+PUJADA A DUTXES
+EXTERIORS. Ø20 mm
+PUJADA A DUTXES
+EXTERIORS. Ø20 mm
+AF: Ø32
+AF: Ø25
+ACS: Ø20
+ACR: Ø20
+AF: Ø20
+ACS: Ø20
+ACR: Ø20
+AF: Ø32
+ACS: Ø25
+ACR: Ø20
+ACUMULACIÓ 1.000L
+1.050 mm (DIÀMETRE)
+1.840 mm (ALTURA)
+ACS
+1.600 mm (AMPLADA)
+1.600 mm (ALTURA)
+820 mm (PROFUNDITAT)
+DIPÒSIT SOTERRAT DE 8.000L
+RECOLLIDA AIGUA DE
+RENTAT DE FILTRES
+A REG DE LA ZONA
+ENJARDINADA EXTERIOR
+AF: Ø40
+ACS: Ø40
+AF: Ø40
+ACS: Ø40
+ACR: Ø20
+ACS: Ø20
+ACR: Ø20
+AF: Ø50
+ENT
+SOR
+REGSITRE
+AF: Ø25
+ACS: Ø20
+ACR: Ø20
+AF: Ø40
+ACS: Ø25
+ACR: Ø20
+AF: Ø32
+ACS: Ø25
+ACR: Ø20
+AF: Ø32
+ACS: Ø25
+ACR: Ø20
+AF: Ø32
+ACS: Ø25
+ACR: Ø20
+DIÀMETRE MÍNIM
+(mm)
+INODOR AMB CISTERNA
+LAVABO
+DUTXA
+TIPUS D'APARELL
+IN
+LV
+DU
+NOMENCLATURA
+APARELL
+AIGÜERA INDUSTRIAL
+AI
+Ø20
+RENTAVAIXELLES INDUSTRIAL
+RV
+Ø20
+AIXETA AÏLLADA
+A
+DIÀMETRES MÍNIMS DE DERIVACIÓ ALS APARELLS
+Ø12
+Ø12
+Ø12
+Ø12
+EMPLENAT HIDROKIT
+HD
+(HIDROKIT)
+Ø12
+DIPÒSIT ACS
+Ø20
+LLEGENDA FONTANERIA
+CLAU D'APARELL CONSUM D'AIGUA FREDA
+CANONADA D'AIGUA FREDA (AF)
+CANONADA D'AIGUA CALENTA (ACS)
+CLAU D'APARELL CONSUM D'AIGUA CALENTA
+MUNTANTS/BAIXANTS D'AIGUA FREDA I D'AIGUA CALENTA SANITÀRIA
+PUNT DE CONSUM D'AIGUA FREDA DUTXES
+PUNT DE CONSUM D'AIGUA CALENTA DUTXES
+TERMO ELÈCTRIC ACUMULADOR 150 LITRES DE CAPACITAT
+XX
+XX
+XX
+XX
+SAFATA SOTA BARRA AMB CUBETA
+CU
+RENTAGOTS
+RG
+Ø50
+TIRADOR DE CERVESA
+TI
+CAFETERA
+CA
+FABRICADOR DE GLAÇONS
+FG
+Ø50
+Ø50
+Ø50
+Ø50
+CLAU DE TALL D'AIGUA CALENTA
+CLAU DE TALL D'AIGUA FREDA
+PERICÓ PER ALLOTJAMENT CLAU INTERNA D'ESCOMESA I COMPTADOR
+NOTA:
+EL SISTEMA DE PRODUCCIÓ D'ACS ES SITUARÀ A DALT DEL MAGATZEM ON ES TROBA
+INDICAT EN PLÀNOL. ENTRE ELS DOS SOSTRES QUE HI HA PREVI LES HAMAQUES EN PLANTA
+SUPERIOR.
+ZONA D'UBICACIÓ DE CLAUS DE TALL
+1 / 250
+INSTAL·LACIÓ DE FONTANERIA
+PLANTA BAIXA
+DG.I
+01.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 216 -->
+
+TERMO ELÈCTRIC
+93L
+ALIMENTACIÓ CONSUMS
+PLANTA 1ª. Ø 32 mm
+AI
+RV
+CA
+RG
+TI
+IN
+IN
+LV
+LV
+AF: Ø20
+ACS: Ø20
+AF: Ø20
+ACS: Ø20
+AF: Ø25
+ACS: Ø20
+AF: Ø32
+ACS: Ø32
+AF: Ø25
+ACS: Ø25
+LV
+LV
+IN IN
+LV
+AF: Ø20
+ACS: Ø20
+ACR: Ø16
+AF: Ø20
+ACS: Ø20
+ACR: Ø16
+IN
+DU
+PUJADA
+Ø20 mm
+DU
+DU
+PUJADA
+Ø20 mm
+DU
+DU
+DIÀMETRE MÍNIM
+(mm)
+INODOR AMB CISTERNA
+LAVABO
+DUTXA
+TIPUS D'APARELL
+IN
+LV
+DU
+NOMENCLATURA
+APARELL
+AIGÜERA INDUSTRIAL
+AI
+Ø20
+RENTAVAIXELLES INDUSTRIAL
+RV
+Ø20
+AIXETA AÏLLADA
+A
+DIÀMETRES MÍNIMS DE DERIVACIÓ ALS APARELLS
+Ø12
+Ø12
+Ø12
+Ø12
+EMPLENAT HIDROKIT
+HD
+(HIDROKIT)
+Ø12
+DIPÒSIT ACS
+Ø20
+LLEGENDA FONTANERIA
+CLAU D'APARELL CONSUM D'AIGUA FREDA
+CANONADA D'AIGUA FREDA (AF)
+CANONADA D'AIGUA CALENTA (ACS)
+CLAU D'APARELL CONSUM D'AIGUA CALENTA
+MUNTANTS/BAIXANTS D'AIGUA FREDA I D'AIGUA CALENTA SANITÀRIA
+PUNT DE CONSUM D'AIGUA FREDA DUTXES
+PUNT DE CONSUM D'AIGUA CALENTA DUTXES
+TERMO ELÈCTRIC ACUMULADOR 150 LITRES DE CAPACITAT
+XX
+XX
+XX
+XX
+SAFATA SOTA BARRA AMB CUBETA
+CU
+RENTAGOTS
+RG
+Ø50
+TIRADOR DE CERVESA
+TI
+CAFETERA
+CA
+FABRICADOR DE GLAÇONS
+FG
+Ø50
+Ø50
+Ø50
+Ø50
+CLAU DE TALL D'AIGUA CALENTA
+CLAU DE TALL D'AIGUA FREDA
+PERICÓ PER ALLOTJAMENT CLAU INTERNA D'ESCOMESA I COMPTADOR
+NOTA:
+EL SISTEMA DE PRODUCCIÓ D'ACS ES SITUARÀ A DALT DEL MAGATZEM ON ES TROBA
+INDICAT EN PLÀNOL. ENTRE ELS DOS SOSTRES QUE HI HA PREVI LES HAMAQUES EN PLANTA
+SUPERIOR.
+ZONA D'UBICACIÓ DE CLAUS DE TALL
+1 / 250
+INSTAL·LACIÓ DE FONTANERIA
+PLANTA 1ª
+DG.I
+01.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 217 -->
+
+XARXA DE REG PRIMÀRIA
+CONDUCCIÓ DES DE DIPÒSIT EXISTENT
+FINS A PERICÓ AMB BY-PASS MESTRE
+(TOT EN SALA TÈCNICA DIPÒSIT EXISTENT)
+PERCIÓ AMB BY-PASS AMB PREVISIÓ
+DE REG DE SISTEMA D'AIGÜES DE FILTRATGE
+LLEGENDA JARDINERIA
+CANONADA DE PEBD Ø50 mm 10ATM. ARBRES FAMÍLIA C
+CANONADA DE PEBD Ø50 mm 10ATM. ARBRES FAMÍLIA A
+DIFUSOR EMERGENT 10 cm
+CANONADA DE PEBD Ø50 mm 10ATM. ARBRES FAMÍLIA B
+CANONADA DE PEBD Ø50 mm 10ATM. ARBRES FAMÍLIA D
+PERICÓ 60x60 PER CONNEXIÓ D'INSTAL.LACIÓ NOVA A EXECUTAR A
+XARXA SECUNDARI AMB VÀLVULERIA NORMALITZADA A NORMATIVA,
+BY-PASS SECTORIAL, FILTRE DE 300 MICRES I REDUCTOR DE PRESSIÓ DE
+10 A 0.5 ATM I ELECTROVÀLVULA
+PERICÓ DE 60x60 cm AMB DESGUÀS CONNECTAT A LA XARXA DE
+SANEJAMENT, VÀLVULA DE VENTOSA I VÀLVULA RÀCORD PLA MANUAL
+DE 1 RENTATGE
+CANONADA DE PEBD Ø63 mm 10ATM. XARXA PRIMÀRIA DE REG
+ANELL OBERT DE DEGOTERS INSERITS 30 cm. 7 UT. DE 3.5 L/H PE 16 mm
+Ø 4 ATM AUTOCOMPENSANT AMB TUB DREN 50mm PER DEGOTERS
+D'ARBRAT.
+ARBRES PERENNES (FAMÍLIA A)
+FLOR O FRUIT DE TONS GROCS, VERMELLS (FAMÍLIA B)
+FLOR, FRUIT, TONS BLAUS, LILES, PORPRES, BLANCS (FAMÍLIA C)
+ARBRES PERENNES (FAMÍLIA D)
+ARBRES PERENNES (FAMÍLIA E)
+LLEGENDA REG
+CANONADA DE PEBD Ø40 mm 10ATM. GESPA PISCINA
+NOTA:
+TOTS ELS ELEMENTS DE REG ES SITUARAN A LA SALA TÈCNICA ON ACTUALMENT HI HA EL
+DIPÒSIT EXISTENT QUE DÓNA SERVEI AL CAMP DE FUTBOL.
+1 / 250
+INSTAL·LACIÓ DE REG
+ZONA EXTERIOR
+DG.I
+01.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 218 -->
+
+REIXA VENTILACIÓ
+3.000 X 300 mm
+DIPÒSIT APQ-6
+1.000L
+HIPOCLÒRIT
+FLOC
+FLOC
+DIPÒSIT
+DESAIGÜE
+QUADRE ELÈCTRIC
+DESINFECCIÓ I CLORACIÓ
+DIPÒSIT APQ-6
+1.000L
+PH
+BOMBES
+   CLOR
+BOMBES
+     PH
+B-1
+B-2
+B-1
+B-2
+VAS COMPENSACIÓ
+PISCINA INFANTIL
+VOLUM: 7,97 m³
+ALTURA ÚTIL: 0,8 m
+DN90
+DN63
+DN110
+DN110
+DN110
+DN90
+DN90
+BOMBES VICTORIA
+V.S PLUS - 3CV
+VAS COMPENSACIÓ
+PISCINA LÚDICA
+VOLUM: 38,58 m³
+ALTURA ÚTIL: 1,0 m
+      F-1
+Ø1.200 mm
+DN225
+DN200
+BOMBES MAXIM
+2.860 rpm - 4,5 CV
+DN225
+DN110
+DN160
+DN110
+DN110
+DN110
+DN200
+DN160
+2xØ63
+DN160
+ESTRUCTURA
+PINTADA I TRACTADA
+(DAMUNT VAS)
+ESTRUCTURA
+PINTADA I TRACTADA
+(DAMUNT VAS)
+EMPLENAT XARXA
+(VEURE DG.I.01.1)
+AF. Ø50
+       F-3
+Ø1.600 mm
+       F-2
+Ø1.600 mm
+       F-1
+Ø1.600 mm
+AIGUA RENTAT
+DE FILTRES
+AIGUA RENTAT
+DE FILTRES
+AF: Ø50
+AF: Ø50
+DIPÒSIT SOTERRAT
+8.000 LITRES
+VEURE PLÀNOL
+DG.I.01.1
+PRESA D'ASPIRACIÓ (NETEJA FONS) SITUADA EN PARET
+BROQUET D'IMPULSIÓ SITUAT AL TERRA
+CANONADA DE PVC D'IMPULSIÓ D'AIGUA PISCINA
+BUNERA PER PISCINA
+CANONADA DE PVC DE RETORN D'AIGUA PISCINA
+CANONADA DE PVC D'ASPIRACIÓ DE VAS DE PISCINA
+LLEGENDA FILTRATGE PISCINES
+NOTA:
+L'UBICACIÓ DELS VASOS DE COMPENSACIÓ POT VARIAR EN EXECUCIÓ D'OBRA.
+L'UBICACIÓ DE TOTS ELS ELEMENTS DEL SISTEMA DE FILTRATGE POT VARIAR EN EL SEU
+REPLANTEIG EN EXECUCIÓ D'OBRA.
+S'HA TINGUT EN COMPTE EL SEU DIMENSIONAT PER VERIFICAR QUE HI CAP DINS LA SALA
+TÈCNICA HABILITADA.
+NOTA:
+L'UBICACIÓ DELS VASOS DE COMPENSACIÓ POT VARIAR EN EXECUCIÓ D'OBRA.
+L'UBICACIÓ DE TOTS ELS ELEMENTS DEL SISTEMA DE FILTRATGE POT VARIAR EN EL SEU
+REPLANTEIG EN EXECUCIÓ D'OBRA.
+S'HA TINGUT EN COMPTE EL SEU DIMENSIONAT PER VERIFICAR QUE HI CAP DINS LA SALA
+TÈCNICA HABILITADA.
+1 / 100
+INSTAL·LACIÓ DE FILTRATGE
+PLANTA BAIXA. SALA TÈCNICA
+DG.I
+01.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 219 -->
+
+PRESA D'ASPIRACIÓ (NETEJA FONS) SITUADA EN PARET
+BROQUET D'IMPULSIÓ SITUAT AL TERRA
+CANONADA DE PVC D'IMPULSIÓ D'AIGUA PISCINA
+BUNERA PER PISCINA
+CANONADA DE PVC DE RETORN D'AIGUA PISCINA
+CANONADA DE PVC D'ASPIRACIÓ DE VAS DE PISCINA
+LLEGENDA FILTRATGE PISCINES
+NOTA:
+L'UBICACIÓ DELS VASOS DE COMPENSACIÓ POT VARIAR EN EXECUCIÓ D'OBRA.
+L'UBICACIÓ DE TOTS ELS ELEMENTS DEL SISTEMA DE FILTRATGE POT VARIAR EN EL SEU
+REPLANTEIG EN EXECUCIÓ D'OBRA.
+S'HA TINGUT EN COMPTE EL SEU DIMENSIONAT PER VERIFICAR QUE HI CAP DINS LA SALA
+TÈCNICA HABILITADA.
+1 / 250
+INSTAL·LACIÓ DE FILTRATGE
+PLANTA CONSTRUCTIVA. CONFIGURACIÓ ELEMENTS PISCINES
+DG.I
+01.5
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 220 -->
+
+DIPÒSIT APQ-6
+1.000L
+HIPOCLÒRIT
+FLOC
+FLOC
+DIPÒSIT
+DIPÒSIT APQ-6
+1.000L
+PH
+DIPÒSIT 8.000L
+(VEURE DG.I.01.4)
+Ø110
+Ø63
+Ø63
+Ø90
+Ø90
+Ø90
+Ø90
+Ø63
+Ø110
+Ø110
+PER A MÉS DETALL
+VEURE DG.I.01.4
+Ø225
+Ø200
+Ø200
+Ø63
+Ø63
+Ø110
+2xØ63
+Ø160
+Ø200
+Ø200
+Ø200
+Ø160
+Ø160
+Ø200
+Ø63
+Ø63
+Ø63
+Ø63
+Ø63
+Ø160
+Ø160
+Ø200
+2xØ63
+PRESA D'ASPIRACIÓ (NETEJA FONS) SITUADA EN PARET
+BROQUET D'IMPULSIÓ SITUAT AL TERRA
+CANONADA DE PVC D'IMPULSIÓ D'AIGUA PISCINA
+BUNERA PER PISCINA
+CANONADA DE PVC DE RETORN D'AIGUA PISCINA
+CANONADA DE PVC D'ASPIRACIÓ DE VAS DE PISCINA
+LLEGENDA FILTRATGE PISCINES
+NOTA:
+L'UBICACIÓ DELS VASOS DE COMPENSACIÓ POT VARIAR EN EXECUCIÓ D'OBRA.
+L'UBICACIÓ DE TOTS ELS ELEMENTS DEL SISTEMA DE FILTRATGE POT VARIAR EN EL SEU
+REPLANTEIG EN EXECUCIÓ D'OBRA.
+S'HA TINGUT EN COMPTE EL SEU DIMENSIONAT PER VERIFICAR QUE HI CAP DINS LA SALA
+TÈCNICA HABILITADA.
+1 / 250
+INSTAL·LACIÓ DE FILTRATGE
+PLANTA CONSTRUCTIVA. TRAÇAT DE CANONADES
+DG.I
+01.6
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 223 -->
+
+DIPÒSIT D'ABASTAMENT DE REG
+EXISTENT CAMP DE FUTBOL
+PROGRAMADOR 
+D
+B
+OFF
+C
+A
++
+ON
+NEXT
+TORO
+-
+SENSOR PLUJA
+AF:PE Ø40
+0 
+10 
+20 
+30 
+40 
+50 
+60 
+°C 
+COL·LECTOR 7 ELECTROVÀLVULES 3"
+EMPLENAT AIGUA XARXA
+DEGOTERS ARBRES FAMÍLIA A
+PEBD DN63
+PEBD DN50
+ZONES EXTERIOR. ZONA ENJARDINADA PISCINA
+M
+CONTROL
+ELECTROVÀLVULES
+RECOLLIDA COBERTES
+PAVELLÓ I BAR
+EMPLENATS DIPÒSIT EXISTENT
+CL
+2%
+Ø160mm
+SOBREIXIDOR
+1
+2
+3
+4
+NIVELL
+EMPLENAT
+CI
+CG
+DH
+M
+CADA ZONA DE REG ES CONTROLADA
+PER UN SENSOR D'HUMITAT
+CABLE DE CONTROL
+PEBD DN63
+BOMBA
+SUBMERGIBLE
+FAMÍLIA A
+DEGOTERS ARBRES FAMÍLIA B
+PEBD DN50
+FAMÍLIA B
+RESERVA
+XARXA PRIMÀRIA
+CG I CI S'INSTAL·LARAN EN ZONES MOLT PROPERES A
+L'ELECTROVÀLVULA PER FACILITAR L'OPERATIVA
+PEBD DN63
+DEGOTERS ARBRES FAMÍLIA C
+FAMÍLIA C
+PEBD DN50
+DEGOTERS FAMÍLIA D
+FAMÍLIA D
+EXISTENT
+EXISTENT CAMP FUTBOL
+PEBD DN50
+PEBD DN40
+GESPA
+ASPERSORS GESPA PISCINA
+RECOLLIDA EXISTENT
+CAMP FUTBOL 11
+M
+PEBD DN63
+BY-PASS ZONA REG
+AIGUA DE FILTRES
+ES PREVEU UN ABASTAMENT DE REG
+ADDICIONAL A PARTIR DEL DIPÒSIT DE
+EMMAGATZEMATGE DE AIGUA DELS 
+RENTATS DELS FILTRES DELS VASOS
+S / E
+INSTAL·LACIÓ DE REG
+ESQUEMA DE PRINCIPI
+DG.I
+01.9
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 224 -->
+
+XARXA AIGUA FREDA
+AF
+DISTRIBUCIÓ ACS
+BAECLEAN B10
+EMPLENAT
+T
+T
+bomba circuladora
+detector de flux
+BAEHEAT B30
+S
+sonda control
+RECIRCULACIÓ
+S / E
+INSTAL·LACIÓ DE FONTANERIA
+ESQUEMA DE PRINCIPI
+DG.I
+01.10
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 225 -->
+
+CONNEXIÓ A LA XARXA
+PÚBLICA D'AIGUA SANITÀRIA
+CLAU DE PRESA EN CÀRREGA
+ESQUEMA ARMARI COMPTADOR AIGUA SANITÀRIA
+ESCALA: S/E
+0.70 mín.
+0.50 m mín.
+0.10 m
+RASA DE CONDUCCIÓ D'AIGUA
+PAVIMENT/JARDI
+REPLENAT DE TERRA DE LA
+PRÒPIA EXCAVACIÓ
+TUB D'AIGUA Ø63
+BASE DE SORRA DE NOVA
+APORTACIÓ
+1
+2
+3
+4
+1
+2
+3
+4
+0.10 m
+1. LA VELOCITAT DE L'AIGUA S'HA LIMITAT A 2 m/s.
+2. LA DISTRIBUCIÓ DE CANONADES SERÀ HORITZONTAL, PER FALS SOSTRE EN LES ZONES QUE DISPOSIN DEL MATEIX, I
+ENCASTAT EN PARET O DE FORMA VISTA EN LES ZONES ON NO HI HAGI.
+3. LA CANONADA ENCASTADA ES PROTEGIRÀ AMB TUB DE PVC FLEXIBLE BLAU (AF) I VERMELL (AF, ACS).
+4. ELS ESPESSORS MÍNIMS D'AÏLLAMENT DE LES XARXES DE CANONADES QUE TINGUIN FUNCIONAMENT  TOT L'ANY, HAURAN
+DE SER ELS  INDICATS A LES TAULES ANTERIORS AUGMENTATS EN 5 mm.
+5. L'AÏLLAMENT EN LA SEVA DISTRIBUCIÓ PER L'EXTERIOR ESTARÀ RECOBERTA PER XAPA D'ALUMINI DE 0,6mm.
+6. EL MATERIAL DEL TUB D'ALIMENTACIÓ FINS EL COMPTADOR SERÀ PEAD PN-16.
+ESCALA: S/E
+NOTES
+TAULA DE GRUIX MÍNIM D'AÏLLAMENT TÈRMIC SEGONS IT 1.2.4.2.1.
+FLUID INTERIOR CALENT PER EXTERIOR EDIFICI
+DIÀMETRE EXTERIOR
+TEMPERATURA DEL FLUID (ºC)
+40 a 60
+60 a 100
+100 a 180
+35
+40
+45
+40
+40
+35
+40
+50
+40
+50
+40
+40
+50
+50
+50
+D <= 35
+35 < D <= 60
+60 < D <= 90
+90 < D <= 140
+140 < D
+TAULA DE GRUIX MÍNIM D'AÏLLAMENT TÈRMIC SEGONS IT 1.2.4.2.1.
+FLUID INTERIOR CALENT PER INTERIOR EDIFICI
+DIÀMETRE EXTERIOR
+TEMPERATURA DEL FLUID (ºC)
+40 a 60
+60 a 100
+100 a 180
+25
+30
+35
+25
+30
+40
+30
+40
+30
+40
+50
+40
+50
+D <= 35
+35 < D <= 60
+60 < D <= 90
+90 < D <= 140
+140 < D
+30
+30
+1
+ELEMENTS PART SUPERIOR MUNTANT
+ESCALA: S/E
+2
+PURGADOR
+CLAU DE TALL
+1
+2
+CLAU DETALL
+VÀLVULA DE RETENCIÓ
+AIXETA DE BUIDAT
+1
+2
+3
+ELEMENTS A PEU DE  MUNTANT
+ESCALA: S/E
+1
+2
+3
+DISTANCIA EN METRES
+ENTRE SUPORTS
+DIÀMETRE DE
+CANONADA
+6,00
+DN125
+DN40
+100x3
+2,50
+ANTI-VIBRATORIA
+4,00
+5,00
+3,00
+1,80
+3,00
+ANTIOXIDANTE
+SUPORT CANONADES EN DISTRIBUCIÓ HORITZONTAL
+VOLANDERA
+CAPAS DE PINTURA
+DN150
+M-10
+3,00
+CARGOL
+3,50
+DN15
+DN25
+PLETINA
+DN80
+DN10
+2 PERFILS EN L
+CARGOL
+DN65
+2,50
+DN100
+60x60x6
+VOLANDERA
+DN20
+DN50
+PLETINA
+SPIT-ROCK
+ESCALA: S/E
+PLETINA
+1,80
+JUNTA DE GOMA
+ESPESSOR 10mm
+2,80
+M10 CROMAT O
+VARETA ROSCADA
+M-10
+DN32
+PAVONAT
+FEMELLA
+FEMELLA
+VOLANDERA GOMA
+PATÍ LLISCANT
+SOPORTE PINTADO CON DOS
+CARGOL
+M-10
+CARGOL
+M-8
+XAPA DE 120x100x5
+SPIT-ROCK
+PERFIL EN L 60x60x6
+VOLANDERA
+FEMELLA
+SUPORT PINTAT  AMB DUES
+CAPES DE PINTURA ANTIOXIDANT
+XAPA DE 120x100x5
+CARGOL m-10
+FEMELLA
+VOLANDERA
+JUNTA DE GOMA O AMIANT
+PERFIL EN L 60x60x6
+SOLDADURA ELÈCTRICA
+CARGOL m-8
+SOLDADURA ELÈCTRICA
+DN15
+DN20
+DN25
+DN32
+DN50
+DN65
+DN100
+DN80
+DN150
+DN125
+DN200
+DN250
+2,5
+3
+3
+3
+3,5
+3,5
+4,5
+4,5
+4,5
+5
+6
+6
+DN40
+6
+SUPORT CANONADES EN DISTRIBUCIÓ VERTICAL
+ESCALA: S/E
+DISTANCIA EN METRES
+ENTRE SUPORTS
+DIÀMETRE DE
+CANONADA
+TRAM VERTICAL
+ELEMENTS DE SORTIDA DEL MUNTANT
+ESCALA: S/E
+1
+2
+3
+4
+5
+6
+7
+CANONADA AIGUA FREDA
+CANONADA AIGUA CALENTA
+CANONADA RETORN AIGUA CALENTA
+CLAU DE TALL
+VÀLVULA REGULADORA DE PRESSIÓ
+TERMÒMETRE
+VÀLVULA D'EQUILIBRAT
+1
+2
+3
+4
+5
+6
+7
+ELEMENTS ULTIMA SORTIDA DEL MUNTANT
+1
+2
+3
+4
+5
+6
+7
+CANONADA AIGUA FREDA
+CANONADA AIGUA CALENTA
+CANONADA RETORN AIGUA CALENTA
+CLAU DE TALL
+VÀLVULA REGULADORA DE PRESSIÓ
+TERMÒMETRE
+VÀLVULA D'EQUILIBRAT
+PURGADOR
+1
+2
+3
+4
+5
+6
+7
+8
+8
+ESCALA: S/E
+DETALL ZONA UBICACIÓ CLAUS DE TALL DE SALA
+ESCALA: S/E
+CANONADA AIGUA FREDA
+CANONADA AIGUA CALENTA
+CANONADA RETORN AIGUA CALENTA
+CLAU DE TALL
+VÀLVULA D'EQUILIBRAT RETORN
+1
+2
+3
+4
+5
+T
+T
+1
+2
+3
+4
+5
+T
+T
+R
+R
+R
+R
+S / E
+INSTAL·LACIÓ DE FONTANERIA
+DETALLS I NOTES GENERALS
+DG.I
+01.11
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 226 -->
+
+CANALÓ RECOLLIDA
+AIGÜES PLUVIALS.
+Ø NOMINAL: 250 mm
+P.COB.1
+Ø 160 mm
+CANALÓ RECOLLIDA
+AIGÜES PLUVIALS.
+Ø NOMINAL: 200 mm
+2%
+2%
+2%
+2%
+P.COB.3
+Ø 160 mm
+9%
+9%
+1,5%
+P.COB.4
+Ø 160 mm
+P.COB.2
+Ø 160 mm
+PUJADA A
+COBERTA
+Ø 40
+INODOR AMB CISTERNA
+DIÀMETRES DE CONNEXIÓ
+DIÀMETRE MÍNIM
+(mm)
+Ø 50
+Ø 110
+LAVABO
+DUTXA
+AIGÜERA
+BUNERA
+RENTAVAIXELLES
+TIPUS D'APARELL
+Ø 50
+Ø 50
+Ø 50
+IN
+LV
+DU
+AI
+BU
+RV
+NOMENCLATURA
+APARELL
+HIDROKIT
+Ø 20
+HD
+AIXETA AÏLLADA
+Ø 32
+A
+Ø 40
+LLEGENDA SANEJAMENT
+CANONADA AIGÜES RESIDUALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+CANONADA AIGÜES PLUVIALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+VÀLVULA DE RETENCIÓ D'AIGÜES RESIDUALS / PLUVIALS
+MUNTANT ASCENDENT/DESCENDENT D'AIGÜES RESIDUALS I PLUVIALS
+PUNT DE DESGUÀS D'APARELL A LA MATEIXA PLANTA / PLANTA INFERIOR
+PUNT DE DESGUÀS SIFÒNIC DE FANCOILS
+BUNERA EXTERIOR
+BUNERA INTERIOR INOX Ø50 mm
+PUNT DE DESGUÀS BUNERA A LA MATEIXA PLANTA
+SIFÓ EN LÍNIA AIGÜES RESIDUALS / PLUVIALS
+PERICÓ REGISTRABLE PREFABRICAT EN PVC AMB VÀLVULA ANTIRETORN
+BUNERA INTERIOR INOX Ø110 mm
+REIXA DE RECOLLIDA D'AIGÜES PLUVIALS
+TAP NETEJA CANONADA D'AIGÜES RESIDUALS / PLUVIALS
+CANALÓ DE RECOLLIDA D'AIGÜES PLUVIALS
+CANONADA AIGÜES DE FANCOILS PENJADA PER SOSTRE
+RE
+TERMO ELÈCTRIC
+TE
+NOTA:
+ES DEIXARÀ UNA PREVISIÓ DE CONNEXIÓ A L'AIGÜERA PEL RENTAVAIXELLES A PLANTA 1ª
+L'EQUIPAMENT DEFINITIU DEL BAR QUEDA PENDENT DE DEFINIR EN EXECUCIÓ D'OBRA
+BU
+RE
+BAIXANTS DE CONTORN PISCINA I BAIXANTS DE RECOLLIDA DE PLUVIALS
+1 / 250
+INSTAL·LACIÓ DE SANEJAMENT
+PLANTA COBERTA
+DG.I
+02.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 227 -->
+
+P.COB.1
+Ø 160 mm
+PROTECCIÓ
+BAIXANT
+P.COB.3
+Ø 160 mm
+P.COB.4
+Ø 160 mm
+P.COB.2
+Ø 160 mm
+PUJADA A
+COBERTA
+1,5%
+1,5%
+Ø 40
+INODOR AMB CISTERNA
+DIÀMETRES DE CONNEXIÓ
+DIÀMETRE MÍNIM
+(mm)
+Ø 50
+Ø 110
+LAVABO
+DUTXA
+AIGÜERA
+BUNERA
+RENTAVAIXELLES
+TIPUS D'APARELL
+Ø 50
+Ø 50
+Ø 50
+IN
+LV
+DU
+AI
+BU
+RV
+NOMENCLATURA
+APARELL
+HIDROKIT
+Ø 20
+HD
+AIXETA AÏLLADA
+Ø 32
+A
+Ø 40
+LLEGENDA SANEJAMENT
+CANONADA AIGÜES RESIDUALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+CANONADA AIGÜES PLUVIALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+VÀLVULA DE RETENCIÓ D'AIGÜES RESIDUALS / PLUVIALS
+MUNTANT ASCENDENT/DESCENDENT D'AIGÜES RESIDUALS I PLUVIALS
+PUNT DE DESGUÀS D'APARELL A LA MATEIXA PLANTA / PLANTA INFERIOR
+PUNT DE DESGUÀS SIFÒNIC DE FANCOILS
+BUNERA EXTERIOR
+BUNERA INTERIOR INOX Ø50 mm
+PUNT DE DESGUÀS BUNERA A LA MATEIXA PLANTA
+SIFÓ EN LÍNIA AIGÜES RESIDUALS / PLUVIALS
+PERICÓ REGISTRABLE PREFABRICAT EN PVC AMB VÀLVULA ANTIRETORN
+BUNERA INTERIOR INOX Ø110 mm
+REIXA DE RECOLLIDA D'AIGÜES PLUVIALS
+TAP NETEJA CANONADA D'AIGÜES RESIDUALS / PLUVIALS
+CANALÓ DE RECOLLIDA D'AIGÜES PLUVIALS
+CANONADA AIGÜES DE FANCOILS PENJADA PER SOSTRE
+RE
+TERMO ELÈCTRIC
+TE
+NOTA:
+ES DEIXARÀ UNA PREVISIÓ DE CONNEXIÓ A L'AIGÜERA PEL RENTAVAIXELLES A PLANTA 1ª
+L'EQUIPAMENT DEFINITIU DEL BAR QUEDA PENDENT DE DEFINIR EN EXECUCIÓ D'OBRA
+BU
+RE
+BAIXANTS DE CONTORN PISCINA I BAIXANTS DE RECOLLIDA DE PLUVIALS
+1 / 250
+INSTAL·LACIÓ DE SANEJAMENT
+PLANTA 2ª
+DG.I
+02.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 228 -->
+
+LV
+P.COB.1
+Ø 160 mm
+PROTECCIÓ
+BAIXANT
+IN
+IN LV
+IN
+TI
+RG
+AI
+RV
+CA
+Ø32
+Ø32
+Ø32
+1,5%
+1,5%
+1,5%
+1,5%
+1,5%
+1,5%
+1,5%
+1,5%
+1,5%
+1,5%
+3,5%
+1,5%
+REIXA 4
+Ø 125 mm
+LV
+LV
+IN
+IN
+LV
+3,5%
+3,5%
+3,5%
+3,5%
+1,5%
+3,5%
+3,5%
+LV
+P.COB.3
+Ø 160 mm
+P.COB.4
+Ø 160 mm
+Ø32
+1,5%
+1,5%
+1,5%
+1,5%
+P.COB.2
+Ø 160 mm
+PUJADA A
+COBERTA
+8%
+8%
+1,5%
+1,5%
+4%
+1,5%
+4%
+1,5%
+4%
+4%
+4%
+4%
+8,5%
+3,5%
+3,5%
+4%
+6%
+3,5%
+3,5%
+BAIXANT
+DOBLE
+BAIXANT
+DOBLE
+BAIXANT
+DOBLE
+BAIXANT
+DOBLE
+Ø 40
+INODOR AMB CISTERNA
+DIÀMETRES DE CONNEXIÓ
+DIÀMETRE MÍNIM
+(mm)
+Ø 50
+Ø 110
+LAVABO
+DUTXA
+AIGÜERA
+BUNERA
+RENTAVAIXELLES
+TIPUS D'APARELL
+Ø 50
+Ø 50
+Ø 50
+IN
+LV
+DU
+AI
+BU
+RV
+NOMENCLATURA
+APARELL
+HIDROKIT
+Ø 20
+HD
+AIXETA AÏLLADA
+Ø 32
+A
+Ø 40
+LLEGENDA SANEJAMENT
+CANONADA AIGÜES RESIDUALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+CANONADA AIGÜES PLUVIALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+VÀLVULA DE RETENCIÓ D'AIGÜES RESIDUALS / PLUVIALS
+MUNTANT ASCENDENT/DESCENDENT D'AIGÜES RESIDUALS I PLUVIALS
+PUNT DE DESGUÀS D'APARELL A LA MATEIXA PLANTA / PLANTA INFERIOR
+PUNT DE DESGUÀS SIFÒNIC DE FANCOILS
+BUNERA EXTERIOR
+BUNERA INTERIOR INOX Ø50 mm
+PUNT DE DESGUÀS BUNERA A LA MATEIXA PLANTA
+SIFÓ EN LÍNIA AIGÜES RESIDUALS / PLUVIALS
+PERICÓ REGISTRABLE PREFABRICAT EN PVC AMB VÀLVULA ANTIRETORN
+BUNERA INTERIOR INOX Ø110 mm
+REIXA DE RECOLLIDA D'AIGÜES PLUVIALS
+TAP NETEJA CANONADA D'AIGÜES RESIDUALS / PLUVIALS
+CANALÓ DE RECOLLIDA D'AIGÜES PLUVIALS
+CANONADA AIGÜES DE FANCOILS PENJADA PER SOSTRE
+RE
+TERMO ELÈCTRIC
+TE
+NOTA:
+ES DEIXARÀ UNA PREVISIÓ DE CONNEXIÓ A L'AIGÜERA PEL RENTAVAIXELLES A PLANTA 1ª
+L'EQUIPAMENT DEFINITIU DEL BAR QUEDA PENDENT DE DEFINIR EN EXECUCIÓ D'OBRA
+BU
+RE
+BAIXANTS DE CONTORN PISCINA I BAIXANTS DE RECOLLIDA DE PLUVIALS
+1 / 250
+INSTAL·LACIÓ DE SANEJAMENT
+PLANTA 1ª
+DG.I
+02.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 229 -->
+
+COL·LECTOR GENERAL DE
+SANEJAMENT EXISTENT
+COL·LECTOR GENERAL DE
+SANEJAMENT EXISTENT
+B.R.B.1
+Ø 110mm
+CONNEXIÓ A COL·LECTOR
+GENERAL SANEJAMENT
+CONNEXIÓ A COL·LECTOR
+GENERAL. Ø 110 mm
+LV
+P.COB.1
+Ø 160 mm
+PROTECCIÓ
+BAIXANT
+IN
+IN
+TI
+RG
+AI
+RV
+CA
+Ø110
+Ø110
+Ø110
+2%
+10%
+1,5%
+LV LV
+IN
+LV
+IN
+IN
+IN
+IN
+IN
+REIXA 6
+Ø 150 mm
+REIXA 1
+Ø 150 mm
+REIXA 2
+Ø 100 mm
+Ø110
+Ø40
+Ø110
+LV
+IN
+IN IN IN DUDUDU DU
+CONNEXIÓ RAMALS
+PRINCIPALS. Ø 110 mm
+DU
+IN
+LV
+DU
+IN
+LV
+LV
+IN
+DU
+Ø110
+IN
+IN
+LV
+Ø 110
+CONNEXIÓ A DIPÒSIT
+EXISTENT DE RECOLLIDA
+D'AIGÜES PLUVIALS
+(CAMP DE FUTBOL 11)
+Ø 160
+Ø 160
+Ø 110
+Ø 110
+Ø110
+Ø40
+Ø110
+Ø110
+Ø110
+CONNEXIÓ A COL·LECTOR
+GENERAL SANEJAMENT
+Ø160
+Ø160
+DIPÒSIT RECOLLIDA PLUVIALS E
+CAMP DE FUTBOL 11 (VEURE PL
+Ø 160
+Ø110
+Ø110
+Ø32
+Ø32
+Ø32
+Ø32
+REIXA 3
+Ø 110 mm
+Ø 110 mm
+1,5%
+1,5%
+IN
+LV
+LV
+LV
+LV
+LV
+LV
+IN
+P.COB.3
+Ø 160 mm
+P.COB.4
+Ø 160 mm
+DESPLAÇAMENT
+BAIXANT
+BAIXADA A TERRA
+(TRAÇAT SOTERRAT)
+Ø 110
+IN IN
+DU
+DU
+LV
+Ø 50
+REIXA 5
+Ø 150 mm
+Ø 110
+Ø110
+UNIÓ A XARXA
+RESIDUALS BANYS
+P.COB.2
+Ø 160 mm
+5%
+2%
+8%
+2%
+2%
+10%
+1,5%
+1,5%
+1,5%
+1,5%
+4%
+2%
+8%
+4%
+4%
+4%
+1,5%
+1,5%
+Ø110
+Ø110
+Ø110
+Ø125
+Ø110
+Ø110
+Ø110
+Ø110
+8%
+2%
+8%
+CONNEXIÓ
+DIRECTA
+SOSTRE VIST
+Ø110 mm
+FALS SOSTRE
+Ø110 mm
+REIXA 4
+Ø 110 mm
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 160
+Ø160
+Ø160
+Ø125
+Ø125
+CONNEXIÓ A COL·LECTOR
+GENERAL SANEJAMENT
+C
+G
+REIXA ZONA SUPERIOR
+PLATJA PISCINES
+Ø110
+Ø 40
+INODOR AMB CISTERNA
+DIÀMETRES DE CONNEXIÓ
+DIÀMETRE MÍNIM
+(mm)
+Ø 50
+Ø 110
+LAVABO
+DUTXA
+AIGÜERA
+BUNERA
+RENTAVAIXELLES
+TIPUS D'APARELL
+Ø 50
+Ø 50
+Ø 50
+IN
+LV
+DU
+AI
+BU
+RV
+NOMENCLATURA
+APARELL
+HIDROKIT
+Ø 20
+HD
+AIXETA AÏLLADA
+Ø 32
+A
+Ø 40
+LLEGENDA SANEJAMENT
+CANONADA AIGÜES RESIDUALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+CANONADA AIGÜES PLUVIALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+VÀLVULA DE RETENCIÓ D'AIGÜES RESIDUALS / PLUVIALS
+MUNTANT ASCENDENT/DESCENDENT D'AIGÜES RESIDUALS I PLUVIALS
+PUNT DE DESGUÀS D'APARELL A LA MATEIXA PLANTA / PLANTA INFERIOR
+PUNT DE DESGUÀS SIFÒNIC DE FANCOILS
+BUNERA EXTERIOR
+BUNERA INTERIOR INOX Ø50 mm
+PUNT DE DESGUÀS BUNERA A LA MATEIXA PLANTA
+SIFÓ EN LÍNIA AIGÜES RESIDUALS / PLUVIALS
+PERICÓ REGISTRABLE PREFABRICAT EN PVC AMB VÀLVULA ANTIRETORN
+BUNERA INTERIOR INOX Ø110 mm
+REIXA DE RECOLLIDA D'AIGÜES PLUVIALS
+TAP NETEJA CANONADA D'AIGÜES RESIDUALS / PLUVIALS
+CANALÓ DE RECOLLIDA D'AIGÜES PLUVIALS
+CANONADA AIGÜES DE FANCOILS PENJADA PER SOSTRE
+RE
+TERMO ELÈCTRIC
+TE
+NOTA:
+ES DEIXARÀ UNA PREVISIÓ DE CONNEXIÓ A L'AIGÜERA PEL RENTAVAIXELLES A PLANTA 1ª
+L'EQUIPAMENT DEFINITIU DEL BAR QUEDA PENDENT DE DEFINIR EN EXECUCIÓ D'OBRA
+BU
+RE
+BAIXANTS DE CONTORN PISCINA I BAIXANTS DE RECOLLIDA DE PLUVIALS
+1 / 250
+INSTAL·LACIÓ DE SANEJAMENT
+PLANTA BAIXA
+DG.I
+02.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 230 -->
+
+COL·LECTOR GENERAL DE
+SANEJAMENT EXISTENT
+B.R.B.1
+Ø 110mm
+CONNEXIÓ A COL·LECTOR
+GENERAL SANEJAMENT
+CONNEXIÓ A COL·LECTOR
+GENERAL. Ø 110 mm
+LV
+P.COB.1
+Ø 160 mm
+PROTECCIÓ
+BAIXANT
+IN
+IN
+TI
+RG
+AI
+RV
+CA
+Ø110
+Ø110
+Ø110
+2%
+10%
+1,5%
+LV LV
+IN
+LV
+IN
+IN
+IN
+IN
+IN
+REIXA 1
+Ø 150 mm
+REIXA 2
+Ø 100 mm
+Ø110
+Ø40
+Ø110
+LV
+IN
+IN IN IN DUDUDU DU
+CONNEXIÓ RAMALS
+PRINCIPALS. Ø 110 mm
+DU
+IN
+LV
+DU
+IN
+LV
+LV
+IN
+DU
+Ø110
+IN
+IN
+LV
+Ø 110
+CONNEXIÓ A DIPÒSIT
+EXISTENT DE RECOLLIDA
+D'AIGÜES PLUVIALS
+(CAMP DE FUTBOL 11)
+Ø 160
+Ø 160
+Ø 110
+Ø 110
+Ø110
+Ø40
+Ø110
+Ø110
+Ø110
+CONNEXIÓ A COL·LECTOR
+GENERAL SANEJAMENT
+Ø160
+Ø160
+DIPÒSIT RECOLLIDA PLUVIALS EXISTENT
+CAMP DE FUTBOL 11 (VEURE PLÀNOLS REG)
+Ø 160
+Ø110
+Ø110
+Ø32
+Ø32
+Ø32
+Ø32
+REIXA 3
+Ø 110 mm
+Ø 110 mm
+1,5%
+1,5%
+IN
+LV
+LV
+LV
+LV
+LV
+LV
+IN
+P.COB.3
+Ø 160 mm
+P.COB.4
+Ø 160 mm
+DESPLAÇAMENT
+BAIXANT
+BAIXADA A TERRA
+(TRAÇAT SOTERRAT)
+Ø 110
+IN IN
+DU
+DU
+LV
+Ø 50
+REIXA 5
+Ø 150 mm
+Ø 110
+Ø110
+UNIÓ A XARXA
+RESIDUALS BANYS
+P.COB.2
+Ø 160 mm
+5%
+2%
+8%
+2%
+2%
+10%
+1,5%
+1,5%
+1,5%
+1,5%
+4%
+2%
+8%
+4%
+4%
+4%
+1,5%
+1,5%
+Ø110
+Ø110
+Ø110
+Ø125
+Ø110
+Ø110
+Ø110
+Ø110
+8%
+2%
+8%
+CONNEXIÓ
+DIRECTA
+SOSTRE VIST
+Ø110 mm
+FALS SOSTRE
+Ø110 mm
+REIXA 4
+Ø 110 mm
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 110
+Ø 160
+Ø160
+Ø160
+Ø125
+Ø125
+CONNEXIÓ A COL·LECTOR
+GENERAL SANEJAMENT
+CONNEXIÓ A COL·LECTOR
+GENERAL SANEJAMENT
+REIXA ZONA SUPERIOR
+PLATJA PISCINES
+Ø110
+Ø 40
+INODOR AMB CISTERNA
+DIÀMETRES DE CONNEXIÓ
+DIÀMETRE MÍNIM
+(mm)
+Ø 50
+Ø 110
+LAVABO
+DUTXA
+AIGÜERA
+BUNERA
+RENTAVAIXELLES
+TIPUS D'APARELL
+Ø 50
+Ø 50
+Ø 50
+IN
+LV
+DU
+AI
+BU
+RV
+NOMENCLATURA
+APARELL
+HIDROKIT
+Ø 20
+HD
+AIXETA AÏLLADA
+Ø 32
+A
+Ø 40
+LLEGENDA SANEJAMENT
+CANONADA AIGÜES RESIDUALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+CANONADA AIGÜES PLUVIALS SOTERRADA O INSTAL.LADA PER LA MATEIXA
+PLANTA
+VÀLVULA DE RETENCIÓ D'AIGÜES RESIDUALS / PLUVIALS
+MUNTANT ASCENDENT/DESCENDENT D'AIGÜES RESIDUALS I PLUVIALS
+PUNT DE DESGUÀS D'APARELL A LA MATEIXA PLANTA / PLANTA INFERIOR
+PUNT DE DESGUÀS SIFÒNIC DE FANCOILS
+BUNERA EXTERIOR
+BUNERA INTERIOR INOX Ø50 mm
+PUNT DE DESGUÀS BUNERA A LA MATEIXA PLANTA
+SIFÓ EN LÍNIA AIGÜES RESIDUALS / PLUVIALS
+PERICÓ REGISTRABLE PREFABRICAT EN PVC AMB VÀLVULA ANTIRETORN
+BUNERA INTERIOR INOX Ø110 mm
+REIXA DE RECOLLIDA D'AIGÜES PLUVIALS
+TAP NETEJA CANONADA D'AIGÜES RESIDUALS / PLUVIALS
+CANALÓ DE RECOLLIDA D'AIGÜES PLUVIALS
+CANONADA AIGÜES DE FANCOILS PENJADA PER SOSTRE
+RE
+TERMO ELÈCTRIC
+TE
+NOTA:
+ES DEIXARÀ UNA PREVISIÓ DE CONNEXIÓ A L'AIGÜERA PEL RENTAVAIXELLES A PLANTA 1ª
+L'EQUIPAMENT DEFINITIU DEL BAR QUEDA PENDENT DE DEFINIR EN EXECUCIÓ D'OBRA
+BU
+RE
+BAIXANTS DE CONTORN PISCINA I BAIXANTS DE RECOLLIDA DE PLUVIALS
+1 / 250
+INSTAL·LACIÓ DE SANEJAMENT
+PLANTA BAIXA
+DG.I
+02.5
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 231 -->
+
+DETALL ABRAÇADORA HORITZONTAL
+ESCALA: S/E
+1
+ABRAÇADORA ISOFÒNICA
+1
+L
+L
+DETALL TIPUS ABRAÇADORES VERTICALS
+ESCALA: S/E
+DETALL BAIXANT
+ESCALA: S/E
+250mm
+ABRAÇADORA GUIA
+1
+ABRAÇADORA FIXA
+2
+1
+1
+1
+1
+2
+2
+150
+150
+VARIABLE
+VARIABLE
+200
+200
+Ø
+VARIABLE
+RASA TIPUS
+ACABAT PAVIMENT
+OMPLENAT DE RASA AMB CAPES DE TERRA COMPTADA C/15cm
+AMB UN 95% DE PROCTOR MODIFICAT
+TUB DE PVC
+SORRA
+1
+2
+3
+4
+2
+3
+4
+1
+ESCALA: S/E
+SUBSISTEMA DE VENTILACIÓ AMB VÀLVULES D'AIREIG
+ESCALA: S/E
+AIREJADOR Ø110 mm
+AIREJADOR Ø40 mm
+BAIXANT D'AIGÜES RESIDUALS
+RAMAL D'AIGUA RESIDUAL
+ELEMENT SANITARI
+1
+2
+3
+4
+1
+2
+3
+4
+5
+...
+5
+5
+<4,00 m
+o màx. 5 elements
+<4,00 m
+o màx. 5 elements
+>5,00 m
+2
+>1,00 m
+INICI DE COLZE
+ESCALA: S/E
+INICI DEL COLZE AMB TAP DE REGISTRE
+250mm
+A
+150
+P
+100
+150
+150
+50
+B
+150
+PERICÓ DE PAS REGISTRABLE
+TAPA DE FUNDICIÓ
+MARC DE PERFIL L
+MUR DE GERO DE 15 cm
+TUB DE PVC
+ARREBOSSAT MUR
+SOLERA DE FORMIGÓ
+2
+3
+4
+5
+6
+1
+2
+3
+5
+4
+6
+SECCIÓ LONGITUDINAL
+1
+PLANTA
+ESCALA: S/E
+PF
+PF
+DISTÀNCIA ENTRE ABRAÇADERES (mm)
+DIÀMETRE DE CANONADES (mm)
+0,4
+40
+125
+0,7
+0,5
+PG
+50
+75
+1
+1
+110
+1,5
+160
+ESCALA: S/E
+DETALL EVACUACIÓ EN POSICIÓ HORITZONTAL
+LA FIXACIÓ ES REALITZARÀ AMB EL TERRA O PARET AMB UNA ABRAÇADERA DE FIXACIÓ (PF) EN LA ZONA DE LA EMBOCADURA I UNA
+ABRAÇADERA DE GUIAT (PG) EN LES MATEIXES INTERMITGES. LA DISTÀNCIA ENTRE ABRAÇADERES HA DE SER DE 10 x Ø mm.
+S / E
+INSTAL·LACIÓ DE SANEJAMENT
+PLANTA BAIXA
+DG.I
+02.5
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 232 -->
+
+PONT COMPROVACIÓ
+PER PARALLAMPS
+PONT COMPROVACIÓ
+PER INST. GENERAL
+PICA XARXA DE TERRA 2.5 m  Ø18.3 mm
+CABLE CU NU DE 35 mm² SOTERRAT A 0,5 m DE PROFUNDITAT
+CONNEXIÓ EQUIPOTENCIAL AMB UNIÓ A PRESSIÓ I BRIDA
+NORMALITZADA
+PONT DE COMPROVACIÓ EN CAIXA DE REGISTRE (GENERAL)
+CABLE DE Cu DE 50 mm² SOTA TUB PROTECTOR (PARALLAMPS)
+PONT DE COMPROVACIÓ EN CAIXA DE REGISTRE (PARALLAMPS)
+LLEGENDA XARXA DE TERRES
+1 / 250
+INSTAL·LACIÓ D'ELECTRICITAT
+XARXA DE TERRES
+DG.I
+03.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 233 -->
+
+RACK
+TV
+F
+QUADRE ELÈCTRIC
+GENERAL
+NOU RACK PISCINA
+(VEURE DG.I.06.1)
+ESCOMESA ELÈCTRICA
+EXISTENT PISCINES
+(SOTERRADA)
+C5
+C5
+C2
+C2
+C2
+C2
+C2
+A SUBQUADRE
+PLANTA 1ª
+QUADRE EXISTENT
+PAVELLÓ
+FV EXISTENT
+I NOVA PAVELLÓ
+C5
+C5
+PT1
+C2
+C2
+C2
+CS1
+CS1
+CS2
+CS3
+CS4
+C2
+C2
+C2
+C2
+C5
+DIPÒSIT
+BOMBA REG
+CLOR
+C5
+C2
+C2
+C2
+C2
+C2
+C2C2
+C2
+PT1
+ACS
+EXTRACTOR
+RC-2
+Q.E ENCESES
+QUADRE ELÈCTRIC
+FILTRATGE
+C5
+ACS ACS
+C5
+ACS
+EXTRACTOR
+PREVISIÓ
+PRESA CORRENT 16A SIMPLE BIPOLAR AMB T.T. ENCASTAT
+PRESA CORRENT 16A SIMPLE ESTANCA BIPOLAR AMB T.T.
+PRESA CORRENT 16A SIMPLE BIPOLAR AMB T.T. ENCASTAT
+(PER EIXUGAMANS)
+QUADRE ELÈCTRIC DE DISTRIBUCIÓ
+QUADRE D'ENCESES
+WIFI
+PUNTS DE CONNEXIÓ ELÈCTRICA EXTERIOR
+RACK DE DISTRIBUCIÓ DE VEU I DADES
+VIDEOPROJECTOR EN SOSTRE
+CONNECTOR VGA
+COMANDAMENT PER PANTALLA
+PREVISIÓ CONNEXIÓ ELEMENT CLIMA O CUINA (CAIXA REGISTRE + TUB
+CORRUGAT Ø20 FINS AL QUADRE ELÈCTRIC)
+PUNT DE TELEVISIÓ EQUIPAT AMB:
+4x      + HDMI
+PUNT DE CONNEXIÓ EQUIPOTENCIAL
+RACK
+TV
+F
+LLEGENDA MECANISMES
+TUB CORRUGAT PER MUNTANTS D'ELECTRICITAT
+PUNT DE TREBALL ENCASTAT EN PARET EQUIPAT AMB:
+4x     +2 PRESES DE VEU I DADES RJ45
+PT1
+1 / 250
+INSTAL·LACIÓ D'ELECTRICITAT
+PLANTA BAIXA
+DG.I
+03.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 234 -->
+
+TV
+TV
+C5
+C5
+C2
+C5
+AI
+DE QUADRE GENERAL
+DE PLANTA BAIXA
+SUBQUADRE
+PLANTA 1ª
+C2
+C2
+C2
+C5
+C2 - NEVERA
+C2 - MICROONES
+C2
+C2
+C5
+C2
+C3 - FUMS
+C4.2 - RENTAPLATS
+C3 - INDUCCIÓ
+C5
+C5
+EXTRACTOR
+CS1
+CS3
+CS3
+RC-3
+C5
+PRESA CORRENT 16A SIMPLE BIPOLAR AMB T.T. ENCASTAT
+PRESA CORRENT 16A SIMPLE ESTANCA BIPOLAR AMB T.T.
+PRESA CORRENT 16A SIMPLE BIPOLAR AMB T.T. ENCASTAT
+(PER EIXUGAMANS)
+QUADRE ELÈCTRIC DE DISTRIBUCIÓ
+QUADRE D'ENCESES
+WIFI
+PUNTS DE CONNEXIÓ ELÈCTRICA EXTERIOR
+RACK DE DISTRIBUCIÓ DE VEU I DADES
+VIDEOPROJECTOR EN SOSTRE
+CONNECTOR VGA
+COMANDAMENT PER PANTALLA
+PREVISIÓ CONNEXIÓ ELEMENT CLIMA O CUINA (CAIXA REGISTRE + TUB
+CORRUGAT Ø20 FINS AL QUADRE ELÈCTRIC)
+PUNT DE TELEVISIÓ EQUIPAT AMB:
+4x      + HDMI
+PUNT DE CONNEXIÓ EQUIPOTENCIAL
+RACK
+TV
+F
+LLEGENDA MECANISMES
+TUB CORRUGAT PER MUNTANTS D'ELECTRICITAT
+PUNT DE TREBALL ENCASTAT EN PARET EQUIPAT AMB:
+4x     +2 PRESES DE VEU I DADES RJ45
+PT1
+1 / 250
+INSTAL·LACIÓ D'ELECTRICITAT
+PLANTA 1ª
+DG.I
+03.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 235 -->
+
+S / E
+INSTAL·LACIÓ D'ELECTRICITAT
+ESQUEMA ELÈCTRIC UNIFILAR - QUADRE GENERAL
+DG.I
+03.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 236 -->
+
+S / E
+INSTAL·LACIÓ D'ELECTRICITAT
+ESQUEMA ELÈCTRIC UNIFILAR - QUADRE GENERAL
+DG.I
+03.5
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 237 -->
+
+S / E
+INSTAL·LACIÓ D'ELECTRICITAT
+ESQUEMA ELÈCTRIC UNIFILAR - QUADRE GENERAL
+DG.I
+03.6
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 238 -->
+
+S / E
+INSTAL·LACIÓ D'ELECTRICITAT
+ESQUEMA ELÈCTRIC UNIFILAR - SUBQUADRE PLANTA 1ª
+DG.I
+03.7
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 239 -->
+
+2.00
+BARRA DE POSADA A TERRA COL·LOCADES
+BARRA DE POSADA A TERRA
+ESCALA: S/E
+1
+CONDUCTOR NU DE XARXA DE TERRES
+2
+SECCIÓ
+SECCIÓ
+DETALL DE PRESA DE TERRA
+ESCALA: S/E
+1
+2
+TAPA DE REGISTRE
+1
+PERICÓ
+TUB AMB PUNTA D'ACER I BRIDA DE CONNEXIÓ
+2
+1
+2
+3
+3
+DETALL  XARXA DE TERRES
+ESCALA: S/E
+1
+2
+3
+IEP-4 CONDUCCIÓ SOTERRADA
+PERICÓ DE CONNEXIÓ
+IEP-1 CABLE CONDUCTOR EN CONTACTE AMB EL TERRENY, I A UNA PROFUNDITAT NO MENOR DE 80 cm A PARTIR DE
+L'ÚLTIMA SOLERA TRANSITABLE. ELS SEUS UNIONS ES FARAN MITJANÇANT SOLDADURA ALUMINOTÈRMICA.
+PICA PRESA DE TERRA
+CABLE POSADA A TERRA Cu 35 mm²
+NOTA:
+LES ESTRUCTURES METÀL·LIQUES I ARMADURES DE MURS O SUPORTS DE FORMIGÓ ES SOLDARAN, MITJANÇANT UN
+CABLE CONDUCTOR, A LA CONDUCCIÓ SOTERRADA, EN PUNTS SITUATS PER SOBRE DE LA SOLERA O DEL FORJAT DE
+COTA INFERIOR.
+1
+2
+4
+4
+5
+3
+5
+S / E
+INSTAL·LACIÓ D'ELECTRICITAT
+XARXA DE TERRES. DETALLS I NOTES GENERALS
+DG.I
+03.8
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 240 -->
+
+FV EN ARMARI
+BAIXADA CABLEJAT CC
+DIRECTAMENT DINS
+INVERSOR EXISTENT
+(VERMELL) SERÀ RETIRAT
+NOU INVERSOR (BLANC) A
+INSTAL·LAR
+CABLEJAT TRAM EN CONTÍNUA NEGRE EXISTENT (6 mm²)
+MÒDULS SOLARS FOTOVOLTAICS EXISTENT EN COBERTA PLANA DE LES
+PISCINES EXISTENTS I QUE SERAN APROFITATS PER LA NOVA INSTAL·LACIÓ
+SOLAR FOTOVOLTAICA.
+EN EXECUCIÓ D'OBRA ES VALORARÀ EL SEU ESTAT PER A L'APROFITAMENT
+CABLEJAT TRAM EN CONTÍNUA VERMELL EXISTENT (6 mm²)
+NOTA:
+LA BAIXADA DEL CABLEJAT DE TRAM EN CONTÍNUA EXISTENT FINS A L'INVERSOR DE 15
+kWn ES REALITZARÀ DE FORMA VERTICAL FINS ENTRAR DIRECTAMENT A L'ARMARI  ON
+S'UBICARÀ EL MATEIX (ARMARI DE SALA POLIVALENT)
+LLEGENDA SOLAR FOTOVOLTAICA
+MÒDULS SOLARS FOTOVOLTAICS NOUS A INSTAL·LAR  EN COBERTA
+INCLINADA DEL PAVELLÓ PER AMPLIAR LA POTÈNCIA PIC DE CAMP SOLAR.
+MARCA JINKO SOLAR I MODEL JKM550M-72HL4 O SIMILAR.
+- 550W DE POTÈNCIA
+- 21,33% EFICIÈNCIA
+1 / 250
+INSTAL·LACIÓ SOLAR FOTOVOLTAICA
+PLANTA BAIXA
+DG.I
+03.9
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 241 -->
+
+BAIXADA VERTICAL FINS
+A ARMARI INVERSOR
+MÒDULS EXISTENTS EN COBERTA
+PLANA DE LES PISCINES ACTUALS PER
+A APROFITAR
+MÒDULS NOUS EN COBERTA
+A INSTAL·LAR ADDICIONALMENT
+CABLEJAT TRAM EN CONTÍNUA NEGRE EXISTENT (6 mm²)
+MÒDULS SOLARS FOTOVOLTAICS EXISTENT EN COBERTA PLANA DE LES
+PISCINES EXISTENTS I QUE SERAN APROFITATS PER LA NOVA INSTAL·LACIÓ
+SOLAR FOTOVOLTAICA.
+EN EXECUCIÓ D'OBRA ES VALORARÀ EL SEU ESTAT PER A L'APROFITAMENT
+CABLEJAT TRAM EN CONTÍNUA VERMELL EXISTENT (6 mm²)
+NOTA:
+LA BAIXADA DEL CABLEJAT DE TRAM EN CONTÍNUA EXISTENT FINS A L'INVERSOR DE 15
+kWn ES REALITZARÀ DE FORMA VERTICAL FINS ENTRAR DIRECTAMENT A L'ARMARI  ON
+S'UBICARÀ EL MATEIX (ARMARI DE SALA POLIVALENT)
+LLEGENDA SOLAR FOTOVOLTAICA
+MÒDULS SOLARS FOTOVOLTAICS NOUS A INSTAL·LAR  EN COBERTA
+INCLINADA DEL PAVELLÓ PER AMPLIAR LA POTÈNCIA PIC DE CAMP SOLAR.
+MARCA JINKO SOLAR I MODEL JKM550M-72HL4 O SIMILAR.
+- 550W DE POTÈNCIA
+- 21,33% EFICIÈNCIA
+1 / 250
+INSTAL·LACIÓ SOLAR FOTOVOLTAICA
+PLANTA COBERTA
+DG.I
+03.10
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 242 -->
+
+=
+~
+INVERSOR MONOFÀSIC
+PROTECCIÓ
+ SISTEMA TT
+1x35mm² nu
+3 x 10 mm²/1kV
+40A / 30mA
+CAIXA CA
+PARTS EXISTENTS
+IGA
+A QUADRE
+DISTRIBUCIÓ
+PROTECCIÓ
+ SISTEMA TT
+1x35mm² nu
+1
+2
+11
+...
++ -
++ -
++ -
++ -
+PROTECCIÓ
+ SISTEMA TT
+1x35mm² nu
+1
+2
+11
+...
++ -
++ -
++ -
++ -
+MPPT 1
+MPPT 2
+DE LA MARCA GOODWE
+GW15KN-DT
+CAIXA CC
+15A
+2 x 6 mm²/1kV
+  Vocmax 697,20 V
+Iscmax 13,99 A
+1.000Vdc
+CAIXA CC
+15A
+2 x 6 mm²/1kV
+  Vocmax 647,40 V
+Iscmax 13,99 A
+1.000Vdc
+40A
+ICP
+DIF.
+3 x 10mm²/1kV
+40A
+MPPT 2
+MPPT 1
+2 x 6 mm²/1kV
+2 x 6 mm²/1kV
+EN EXECUCIÓ D'OBRA ES COMPROVARÀ L'ESTAT DE TOTS ELS MÒDULS SOLAR PER A
+VALORAR EL SEU APROFITAMENT, AIXÍ COM L'ESTAT DEL CABLEJAT I DE LES CAIXES DE CC I CA
+APROFITAMENT INSTAL·LACIÓ SOLAR FOTOVOLTAICA EXISTENT EN PAVELLÓ
+PER CONNEXIÓ A NOU QUADRE ELÈCTRIC GENERAL DE LES NOVES PISCINES
+PREVISIÓ PER
+AMPLIACIÓ POTÈNCIA
+COMPLIMENT HE5
+XX
++ -
+XX
++ -
+XX
++ -
+XX
++ -
+INTERRUPTOR DIFRENCIAL
+SECCIONADOR FUSIBLE EN CÀRREGA
+INTERRUPTOR MAGNETOTÈRMIC
+= ~
+INVERSOR MONOFÀSIC DE 15 kW NOMINALS,
+CONNEXIÓ WIFI, DE LA MARCA GOODWE I
+MODEL GW15KN-DT
+PROTECTOR SOBRETENSIONS TRANSITÒRIES
+INTERRUPTOR AUTOMÀTIC
+LLEGENDA ESQUEMA ELÈCTRIC UNIFILAR
+S / E
+INSTAL·LACIÓ SOLAR FOTOVOLTAICA
+ESQUEMA ELÈCTRIC UNIFILAR
+DG.I
+03.11
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 243 -->
+
+L.8
+L.8
+L.9
+L.8
+L.8
+L.8
+L.8
+L.9
+L.9
+L.9
+L.9
+L.8
+L.9
+L.9
+L.9
+L.9
+L.9
+L.11
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.9
+L.9
+L.9
+L.9
+L.9
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.9
+L.9
+L.9
+L.9
+L.8
+L.8
+L.9
+L.8
+L.8
+L.8
+L.8
+L.8
+L.9
+L.9
+L.9
+L.10
+L.10
+L.10
+L.10
+L.10
+L.10
+L.11
+L.11
+L.11
+L.11
+L.11
+L.11
+TIRA LED INTEGRADA A SOSTRE (L.8)
+FOCUS A SOSTRE (L.9)
+PANTALLA ESTANCA (L.10)
+INTERRUPTOR SIMPLE 10A ENCASTAT
+INTERRUPTOR-DETECTOR DE MOVIMENT ENCASTAT
+PANTALLA CONTROL ENLLUMENAT
+LLEGENDA ENLLUMENAT
+LLEGENDA INTERRUPTORS
+QUADRE D'ENCESES
+APLIC DE PARET EXTERIOR (L.11)
+NOTA:
+TOTES LES ENCESES ES REALITZARAN DES DE QUADRE ELÈCTRIC D'ENCESES I DES DE LA
+PANTALLA DE CONTROL A EXCEPCIÓ DE:
+-
+MAGATZEMS I SALA DE REUNIONS (INTERRUPTORS)
+-
+SALA POLIVALENT I CONSERGES (INTERRUPTORS)
+-
+BAR - CAFETERIA (INTERRUPTORS)
+-
+BANYS INDEPENENTS I DE VESTIDORS (DETECTOR DE MOVIMENT)
+FOCUS LED SUBMERGIBLE (L.1)
+FANAL BRANCA TIPUS 1 (L.2.1)
+FANAL BRANCA TIPUS 2 (L.2.2)
+TIRA LINEAL LED SOTA LLAVIS (L.3)
+TIRA LINEAL LED INTEGRADA EN PASSAMANS (L.4)
+TIRA LINEAL LED EXTERIOR INTEGRADA A SOSTRE (L.5)
+APLIC A PILAR EXTERIOR PÈRGOLA (L.6)
+APLIC DE PARET EXTERIOR (L.7)
+1 / 250
+INSTAL·LACIÓ D'ENLLUMENAT
+PLANTA BAIXA
+DG.I
+03.12
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 244 -->
+
+L.9
+L.9
+L.9
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.9
+L.9
+L.9
+L.9
+L.9
+L.9
+TIRA LED INTEGRADA A SOSTRE (L.8)
+FOCUS A SOSTRE (L.9)
+PANTALLA ESTANCA (L.10)
+INTERRUPTOR SIMPLE 10A ENCASTAT
+INTERRUPTOR-DETECTOR DE MOVIMENT ENCASTAT
+PANTALLA CONTROL ENLLUMENAT
+LLEGENDA ENLLUMENAT
+LLEGENDA INTERRUPTORS
+QUADRE D'ENCESES
+APLIC DE PARET EXTERIOR (L.11)
+NOTA:
+TOTES LES ENCESES ES REALITZARAN DES DE QUADRE ELÈCTRIC D'ENCESES I DES DE LA
+PANTALLA DE CONTROL A EXCEPCIÓ DE:
+-
+MAGATZEMS I SALA DE REUNIONS (INTERRUPTORS)
+-
+SALA POLIVALENT I CONSERGES (INTERRUPTORS)
+-
+BAR - CAFETERIA (INTERRUPTORS)
+-
+BANYS INDEPENENTS I DE VESTIDORS (DETECTOR DE MOVIMENT)
+FOCUS LED SUBMERGIBLE (L.1)
+FANAL BRANCA TIPUS 1 (L.2.1)
+FANAL BRANCA TIPUS 2 (L.2.2)
+TIRA LINEAL LED SOTA LLAVIS (L.3)
+TIRA LINEAL LED INTEGRADA EN PASSAMANS (L.4)
+TIRA LINEAL LED EXTERIOR INTEGRADA A SOSTRE (L.5)
+APLIC A PILAR EXTERIOR PÈRGOLA (L.6)
+APLIC DE PARET EXTERIOR (L.7)
+1 / 250
+INSTAL·LACIÓ D'ENLLUMENAT
+PLANTA 1ª
+DG.I
+03.13
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 245 -->
+
+L.7
+L.5
+L.5
+L.2.3
+L.6
+L.3
+L.3
+L.3
+L.3
+L.1
+L.1
+L.1
+L.1
+L.1
+L.1
+L.1
+L.1
+L.1
+L.4
+L.2.2
+L.2.3
+L.2.1
+L.2.1
+L.8
+L
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.2.2
+L.4
+L.4
+L.6
+L.6
+TIRA LED INTEGRADA A SOSTRE (L.8)
+FOCUS A SOSTRE (L.9)
+PANTALLA ESTANCA (L.10)
+INTERRUPTOR SIMPLE 10A ENCASTAT
+INTERRUPTOR-DETECTOR DE MOVIMENT ENCASTAT
+PANTALLA CONTROL ENLLUMENAT
+LLEGENDA ENLLUMENAT
+LLEGENDA INTERRUPTORS
+QUADRE D'ENCESES
+APLIC DE PARET EXTERIOR (L.11)
+NOTA:
+TOTES LES ENCESES ES REALITZARAN DES DE QUADRE ELÈCTRIC D'ENCESES I DES DE LA
+PANTALLA DE CONTROL A EXCEPCIÓ DE:
+-
+MAGATZEMS I SALA DE REUNIONS (INTERRUPTORS)
+-
+SALA POLIVALENT I CONSERGES (INTERRUPTORS)
+-
+BAR - CAFETERIA (INTERRUPTORS)
+-
+BANYS INDEPENENTS I DE VESTIDORS (DETECTOR DE MOVIMENT)
+FOCUS LED SUBMERGIBLE (L.1)
+FANAL BRANCA TIPUS 1 (L.2.1)
+FANAL BRANCA TIPUS 2 (L.2.2)
+TIRA LINEAL LED SOTA LLAVIS (L.3)
+TIRA LINEAL LED INTEGRADA EN PASSAMANS (L.4)
+TIRA LINEAL LED EXTERIOR INTEGRADA A SOSTRE (L.5)
+APLIC A PILAR EXTERIOR PÈRGOLA (L.6)
+APLIC DE PARET EXTERIOR (L.7)
+1 / 250
+INSTAL·LACIÓ D'ENLLUMENAT
+PLANTA 2ª I ZONA EXTERIOR PISCINA
+DG.I
+03.14
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 246 -->
+
+L.7
+L.5
+L.5
+L.2.3
+L.6
+L.3
+L.3
+L.3
+L.3
+L.1
+L.1
+L.1
+L.1
+L.1
+L.1
+L.1
+L.1
+L.1
+L.4
+L.2.2
+L.2.3
+L.2.1
+L.2.1
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.8
+L.2.2
+L.4
+L.4
+L.6
+L.6
+TIRA LED INTEGRADA A SOSTRE (L.8)
+FOCUS A SOSTRE (L.9)
+PANTALLA ESTANCA (L.10)
+INTERRUPTOR SIMPLE 10A ENCASTAT
+INTERRUPTOR-DETECTOR DE MOVIMENT ENCASTAT
+PANTALLA CONTROL ENLLUMENAT
+LLEGENDA ENLLUMENAT
+LLEGENDA INTERRUPTORS
+QUADRE D'ENCESES
+APLIC DE PARET EXTERIOR (L.11)
+NOTA:
+TOTES LES ENCESES ES REALITZARAN DES DE QUADRE ELÈCTRIC D'ENCESES I DES DE LA
+PANTALLA DE CONTROL A EXCEPCIÓ DE:
+-
+MAGATZEMS I SALA DE REUNIONS (INTERRUPTORS)
+-
+SALA POLIVALENT I CONSERGES (INTERRUPTORS)
+-
+BAR - CAFETERIA (INTERRUPTORS)
+-
+BANYS INDEPENENTS I DE VESTIDORS (DETECTOR DE MOVIMENT)
+FOCUS LED SUBMERGIBLE (L.1)
+FANAL BRANCA TIPUS 1 (L.2.1)
+FANAL BRANCA TIPUS 2 (L.2.2)
+TIRA LINEAL LED SOTA LLAVIS (L.3)
+TIRA LINEAL LED INTEGRADA EN PASSAMANS (L.4)
+TIRA LINEAL LED EXTERIOR INTEGRADA A SOSTRE (L.5)
+APLIC A PILAR EXTERIOR PÈRGOLA (L.6)
+APLIC DE PARET EXTERIOR (L.7)
+1 / 250
+INSTAL·LACIÓ D'ENLLUMENAT
+PLANTA 2ª I ZONA EXTERIOR PISCINA
+DG.I
+03.15
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 247 -->
+
+Ø 14
+Ø 10
+Ø 14
+Ø 12
+Ø 10
+Ø 16
+Ø 14
+Ø 12
+Ø 10
+1 / 250
+INSTAL·LACIÓ D'ENLLUMENAT
+DETALL FANALS TIPUS 1 I TIPUS 2
+DG.I
+03.16
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+4,92
+6,62
+9,70
+6,70
+4,92
+5,01
+5,36
+110º
+4°
+176°
+89º
+4°
+14°
+16°
+14°
+4°
+
+<!-- pàgina 248 -->
+
+ESCOMESA XARXA
+BIE'S EXISTENT
+SORTIDA 
+Implanorm
+79,9/11/1380-K-W UNE 23035
+D<11m    H.T.241754-06/03
+D'EMERGENCIA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+ESCALA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+CO₂
+EXTINTOR
+NO UTILITZAR
+EN CAS
+D'INCENDI
+CO₂
+EXTINTOR
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA 
+Implanorm
+79,9/11/1380-K-W UNE 23035
+D<11m    H.T.241754-06/03
+D'EMERGENCIA
+SORTIDA 
+Implanorm
+79,9/11/1380-K-W UNE 23035
+D<11m    H.T.241754-06/03
+D'EMERGENCIA
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+CO₂
+EXTINTOR
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+CO₂
+EXTINTOR
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+CO₂
+EXTINTOR
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+CO₂
+EXTINTOR
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+NO SORTIDA
+NO SORTIDA
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA 
+Implanorm
+79,9/11/1380-K-W UNE 23035
+D<11m    H.T.241754-06/03
+D'EMERGENCIA
+SORTIDA 
+Implanorm
+79,9/11/1380-K-W UNE 23035
+D<11m    H.T.241754-06/03
+D'EMERGENCIA
+INSTAL·LACIONS ACTIVES EN EL PAVELLÓ MUNICIPAL QUEDEN
+FORA D'ÀMBIT DEL PROJECTE EXECUTIU.
+ES NECESSITA LLICÈNCIA DE PREVENCIÓ D'INCENDIS ACTUAL
+DE L'ESPAI (PAVELLÓ)
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+INSTAL·LACIONS ACTIVES EN EL CAMP DE FUTBOL MUNICIPAL
+QUEDEN FORA D'ÀMBIT DEL PROJECTE EXECUTIU.
+ES NECESSITA LLICÈNCIA DE PREVENCIÓ D'INCENDIS ACTUAL
+DE L'ESPAI (CAMP DE FUTBOL)
+NO SORTIDA
+LLEGENDA PROTECCIÓ CONTRA INCENDIS
+EXTINTOR POLIVALENT 6 Kg EFICÀCIA 21A/113B. ES SITUARAN DE
+MANERA QUE LA PART SUPERIOR DE L'EXTINTOR QUEDI SITUADA ENTRE
+80 cm i 120 cm SOBRE EL SÒL
+EXTINTOR CO₂.  ES SITUARAN DE MANERA QUE LA PART SUPERIOR DE
+L'EXTINTOR QUEDI SITUADA ENTRE 80 cm i 120 cm SOBRE EL SÒL
+DETECTOR TÈRMOVELOCIMÈTRIC CONVENCIONAL
+DETECTOR ÒPTIC CONVENCIONAL
+CENTRAL DE DETECCIÓ I ALARMA D'INCENDIS CONVENCIONAL
+POLSADOR D'ALARMA. ES SITUARAN DE MANERA QUE LA PART SUPERIOR
+DEL DISPOSITIU QUEDI A UNA ALÇADA ENTRE 80 cm i 120 cm
+SIRENA EXTERIOR ÒPTICA/ACÚSTICA
+DISPOSITIU D'ALARMA INTERIOR ACÚSTIC I VISUAL DE PARET
+BOCA D'INCENDI EQUIPADA TIPUS BIE 25
+RÈTOL SENYALITZACIÓ "SORTIDA"
+LLEGENDA SENYALITZACIÓ
+RÈTOL SENYALITZACIÓ "SORTIDA EMERGÈNCIA"
+RÈTOL SENYALITZACIÓ "SORTIDA A LA DRETA"
+RÈTOL SENYALITZACIÓ "SORTIDA A L'ESQUERRA"
+RÈTOL SENYALITZACIÓ "SORTIDA A LA DRETA ESCALA ASCENDENT"
+RÈTOL SENYALITZACIÓ "SORTIDA A L'ESQUERRA ESCALA ASCENDENT"
+RÈTOL SENYALITZACIÓ "SORTIDA A LA DRETA ESCALA DESCENDENT"
+RÈTOL SENYALITZACIÓ "EXTINTOR POLIVALENT"
+RÈTOL SENYALITZACIÓ "EXTINTOR CO₂"
+RÈTOL SENYALITZACIÓ "POLSADOR D'ALARMA"
+RÈTOL SENYALITZACIÓ "BOCA D'INCENDI"
+RÈTOL SENYALITZACIÓ "NO UTILITZAR EN CAS D'INCENDI"
+RÈTOL SENYALITZACIÓ "FARMACIOLA PRIMERS AUXILIS"
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA 
+Implanorm
+79,9/11/1380-K-W UNE 23035
+D<11m    H.T.241754-06/03
+D'EMERGENCIA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+ESCALA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+ESCALA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+ESCALA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+CO₂
+EXTINTOR
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+NO UTILITZAR
+EN CAS
+D'INCENDI
+LLEGENDA ENLLUMENAT D'EMERGÈNCIA
+APARELL AUTÒNOM D'EMERGÈNCIA I SEGURETAT DE SUPERFÍCIE. NO
+PERMANENT 100lm 1h IP42 IK04
+APARELL AUTÒNOM D'EMERGÈNCIA I SEGURETAT ESTANC DE SUPERFÍCIE.
+NO PERMANENT 250lm 1h IP66 IK10
+1 / 250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS
+INSTAL·LACIONS ACTIVES. PLANTA BAIXA
+DG.I
+03.17
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 249 -->
+
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+NO UTILITZAR
+EN CAS
+D'INCENDI
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+CO₂
+EXTINTOR
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+NO UTILITZAR
+EN CAS
+D'INCENDI
+MUNTANT BIE'S
+PLANTA 1ª
+(2")
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+CO₂
+EXTINTOR
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+DEL TIPUS BALISSA O FANAL
+QUE INDIQUIN EL RECORREGUT
+DEL TIPUS BALISSA O FANAL
+QUE INDIQUIN EL RECORREGUT
+DEL TIPUS BALISSA O FANAL
+QUE INDIQUIN EL RECORREGUT
+DEL TIPUS BALISSA O FANAL
+QUE INDIQUIN EL RECORREGUT
+LLEGENDA PROTECCIÓ CONTRA INCENDIS
+EXTINTOR POLIVALENT 6 Kg EFICÀCIA 21A/113B. ES SITUARAN DE
+MANERA QUE LA PART SUPERIOR DE L'EXTINTOR QUEDI SITUADA ENTRE
+80 cm i 120 cm SOBRE EL SÒL
+EXTINTOR CO₂.  ES SITUARAN DE MANERA QUE LA PART SUPERIOR DE
+L'EXTINTOR QUEDI SITUADA ENTRE 80 cm i 120 cm SOBRE EL SÒL
+DETECTOR TÈRMOVELOCIMÈTRIC CONVENCIONAL
+DETECTOR ÒPTIC CONVENCIONAL
+CENTRAL DE DETECCIÓ I ALARMA D'INCENDIS CONVENCIONAL
+POLSADOR D'ALARMA. ES SITUARAN DE MANERA QUE LA PART SUPERIOR
+DEL DISPOSITIU QUEDI A UNA ALÇADA ENTRE 80 cm i 120 cm
+SIRENA EXTERIOR ÒPTICA/ACÚSTICA
+DISPOSITIU D'ALARMA INTERIOR ACÚSTIC I VISUAL DE PARET
+BOCA D'INCENDI EQUIPADA TIPUS BIE 25
+RÈTOL SENYALITZACIÓ "SORTIDA"
+LLEGENDA SENYALITZACIÓ
+RÈTOL SENYALITZACIÓ "SORTIDA EMERGÈNCIA"
+RÈTOL SENYALITZACIÓ "SORTIDA A LA DRETA"
+RÈTOL SENYALITZACIÓ "SORTIDA A L'ESQUERRA"
+RÈTOL SENYALITZACIÓ "SORTIDA A LA DRETA ESCALA ASCENDENT"
+RÈTOL SENYALITZACIÓ "SORTIDA A L'ESQUERRA ESCALA ASCENDENT"
+RÈTOL SENYALITZACIÓ "SORTIDA A LA DRETA ESCALA DESCENDENT"
+RÈTOL SENYALITZACIÓ "EXTINTOR POLIVALENT"
+RÈTOL SENYALITZACIÓ "EXTINTOR CO₂"
+RÈTOL SENYALITZACIÓ "POLSADOR D'ALARMA"
+RÈTOL SENYALITZACIÓ "BOCA D'INCENDI"
+RÈTOL SENYALITZACIÓ "NO UTILITZAR EN CAS D'INCENDI"
+RÈTOL SENYALITZACIÓ "FARMACIOLA PRIMERS AUXILIS"
+SORTIDA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+SORTIDA 
+Implanorm
+79,9/11/1380-K-W UNE 23035
+D<11m    H.T.241754-06/03
+D'EMERGENCIA
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+ESCALA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+ESCALA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+ESCALA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+EXTINTOR
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+CO₂
+EXTINTOR
+POLSADOR
+D' ALARMA
+AENOR
+Producto
+Certificado
+Aislante Térmico
+Implanorm
+799,9/11/1380-K-W UNE 23035
+D<9,3m    H.T.245291-06/10
+BOCA  
+INCENDI
+NO UTILITZAR
+EN CAS
+D'INCENDI
+LLEGENDA ENLLUMENAT D'EMERGÈNCIA
+APARELL AUTÒNOM D'EMERGÈNCIA I SEGURETAT DE SUPERFÍCIE. NO
+PERMANENT 100lm 1h IP42 IK04
+APARELL AUTÒNOM D'EMERGÈNCIA I SEGURETAT ESTANC DE SUPERFÍCIE.
+NO PERMANENT 250lm 1h IP66 IK10
+1 / 250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS
+INSTAL·LACIONS ACTIVES. PLANTA 1ª
+DG.I
+03.18
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 250 -->
+
+C
+A
+ESPAI EXTERIOR SEGUR
+(PLATJA PISCINES
+A NIVELL SUPERIOR)
+EI120
+R90
+R120
+2p
+2p
+EI₂60C5
+EI₂60C5
+26p
+EI120
+R120
+EI90
+R90
+EI120
+EI120
+R120
+EI120
+R90
+R90
+R90
+R90
+R90
+R90
+B
+PAVIMENT
+EI₂60C5
+A ESCALA
+90°
+EI₂60C5
+EI90
+EI90
+R90
+B
+A
+2p
+2p
+27p
+EI₂60C5
+EI₂60C5
+90°
+2p
+2p
+B
+EI120
+R90
+NO ES POT SORTIR NI PER CAMP DE
+FUTBOL NI PER PAVELLÓ
+(EVACUACIÓ OBLIGATÒRIA PER
+ALTERNATIVA PAVIMENT)
+EI90
+87°
+2p
+26p
+C
+C
+2p
+10p
+225p
+A
+B
+<25m
+<25m
+<50m
+<25m
+<25m
+<50m
+<50m
+<50m
+<25m
+<25m
+<50m
+<50m
+LES PORTES DELS VESTIDORS
+FAMILIARS I CONSERGES NO
+AFECTEN AL RECORREGUT
+S1
+349p
+S2
+R120
+INSTAL·LACIONS PASSIVES EN EL PAVELLÓ MUNICIPAL
+QUEDEN FORA D'ÀMBIT DEL PROJECTE EXECUTIU.
+ES NECESSITA LLICÈNCIA DE PREVENCIÓ D'INCENDIS ACTUAL
+DE L'ESPAI (PAVELLÓ)
+NO ES POT SORTIR NI PER CAMP DE
+FUTBOL NI PER PAVELLÓ
+(EVACUACIÓ OBLIGATÒRIA PER
+ALTERNATIVA PAVIMENT)
+EI₂60C5
+A
+<25m
+554p
+NOMÉS D'ACCÉS
+(NO ES CONSIDERA
+EVACUACIÓ)
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI₂60C5
+R90
+GIR SOBRE SI MATEIX DEL CAMIÓ DE BOMBERS.
+RADI DE GIR LLIURE D'OBSTACLES QUE PUGUI INSCRIURE
+UN CERCEL DE 15 METRES DE DIÀMETRE
+EI120
+R120
+R120
+EI120
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI₂60C5
+R120
+R/REI/EI 60
+LLEGENDA RESISTÈNCIA I ESTABILITAT AL FOC
+R/REI/EI 90
+R/REI/EI 120
+R/REI/EI 30
+LOCAL RISC ESPECIAL BAIX
+PORTA EI₂60C5
+LOCAL RISC ESPECIAL MIG
+R.M
+R.B
+EI₂60C5
+PORTA EI30
+EI30
+PUNT D'ORIGEN D'EVACUACIÓ CONSIDERAT
+LLEGENDA RECORREGUTS EVACUACIÓ
+PUNT AMB RECORREGUTS ALTERNATIUS
+SORTIDA D'EVACUACIÓ
+TRAM DE RECORREGUT D'EVACUACIÓ
+TRAM DE RECORREGUT D'EVACUACIÓ ALTERNATIU
+A
+B
+C
+1 / 250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS
+RECORREGUTS I INSTAL·LACIONS PASSIVES. PLANTA BAIXA
+DG.I
+03.19
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 251 -->
+
+B
+A
+C
+4p
+2p
+ON
+ON
+43p
+3p
+3p
+99°
+ESPAI EXTERIOR SEGUR
+(PLATJA PISCINES)
+A PLANTA BAIXA
+(ZONA ACCÉS)
+40p
+90°
+C
+B
+R90
+R90
+R90
+R90
+R90
+EI90
+EI90
+EI120
+R90
+1p
+2p
+4p
+A
+C
+ESPAI EXTERIOR SEGUR
+(PLATJA PISCINES)
+156p
+68p
+A
+A ACCÉS
+PISCINES
+(SORTIDA PB)
+201p
+81p
+24p
+49p
+81p
+EI₂60C5
+EI₂60C5
+EI₂60C5
+EI30
+<25m
+<25m
+<50m
+<50m
+<25m
+<50m
+NO ES POT SORTIR NI PER CAMP DE
+FUTBOL NI PER PAVELLÓ
+(EVACUACIÓ OBLIGATÒRIA PER
+ALTERNATIVA PAVIMENT)
+FINESTRES
+CUINA RF-60
+MÍNIM
+554p
+R/REI/EI 60
+LLEGENDA RESISTÈNCIA I ESTABILITAT AL FOC
+R/REI/EI 90
+R/REI/EI 120
+R/REI/EI 30
+LOCAL RISC ESPECIAL BAIX
+PORTA EI₂60C5
+LOCAL RISC ESPECIAL MIG
+R.M
+R.B
+EI₂60C5
+PORTA EI30
+EI30
+PUNT D'ORIGEN D'EVACUACIÓ CONSIDERAT
+LLEGENDA RECORREGUTS EVACUACIÓ
+PUNT AMB RECORREGUTS ALTERNATIUS
+SORTIDA D'EVACUACIÓ
+TRAM DE RECORREGUT D'EVACUACIÓ
+TRAM DE RECORREGUT D'EVACUACIÓ ALTERNATIU
+A
+B
+C
+1 / 250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS
+RECORREGUTS I INSTAL·LACIONS PASSIVES. PLANTA 1ª
+DG.I
+03.20
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 252 -->
+
+1 / 250
+INSTAL·LACIÓ DE PROTECCIÓ CONTRA INCENDIS
+ESPAIS EXTERIORS SEGURS. PLANTA 1ª
+DG.I
+03.21
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 253 -->
+
+GAS: 1/4"
+LÍQUID: 3/8"
+MUNTANTS CANONADES
+UNITATS EXTERIORS (1x1)
+GAS: 1/4" - LÍQUID: 3/8"
+CS3
+CS3
+CS2
+CS1
+CS1
+CREUAMENT FALS SOSTRE
+GAS: 1/2" - LÍQUID: 1/4"
+TERMÒSTAT CONTROL
+VESTÍBUL I CONSERGE
+DERIVACIÓ PER REDUCCIÓ
+GAS: 1/2" - LÍQUID: 1/4"
+GAS: 5/8"
+LÍQUID: 3/8"
+REDUCCIÓ CANONADES
+GAS: 1/2" - LÍQUID: 1/4"
+CREUAMENT FALS SOSTRE
+GAS: 1/2" - LÍQUID: 1/4"
+TERMÒSTAT CONTROL
+SALA  POLIVALENT
+LLEGENDA CLIMATITZACIÓ
+TERMÒSTAT
+UNITAT INTERIOR DEL TIPUS CASSETTE 600x600
+CANONADA GAS REFRIGERANT
+LLEGENDA CLIMATITZACIÓ. CANONADES
+CANONADA LÍQUID REFRIGERANT
+TUB CORRUGAT CLIMATITZACIÓ
+NOTA:
+LA DISTRIBUCIÓ DE LES CANONADES FRIGORÍFIQUES DEL SISTEMA VRF I DEL SISTEMA 1x1
+ES DISTRIBUIRAN PER ALS FALSOS SOSTRES CORRESPONENTS EN CADA PLANTA
+UNITAT INTERIOR TIPUS SPLIT DE PARET SISTEMA 1X1 AMB CONNEXIÓ DE
+TUBS FRIGORÍFICS PER SALA REUNIONS
+UNITATS EXTERIORS PER AL SISTEMA 1X1 AMB CONNEXIÓ DE TUBS
+FRIGORÍFICS PER ALS DOS SISTEMES (1x1 I VRF)
+FLETXA INDICADORA EXTRACCIÓ D'AIRE DE LES UNITATS EXTERIORS
+MUNTANTS CANONADES DE GAS I LÍQUID REFRIGERANT
+1 / 250
+INSTAL·LACIÓ DE CLIMATITZACIÓ
+PLANTA BAIXA
+DG.I
+04.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 254 -->
+
+MUNTANTS CANONADES
+UNITATS EXTERIORS
+GAS: 5/8" - LÍQUID: 3/8"
+DERIVACIÓ PER REDUCCIÓ
+GAS: 1/2" - LÍQUID: 1/4"
+CS1
+CS1
+CS1
+DERIVACIÓ A CASSETTE
+GAS: 1/2" - LÍQUID: 1/4"
+GAS: 1/2"
+LÍQUID: 1/4"
+GAS: 1/2"
+LÍQUID: 1/4"
+TERMÒSTAT CONTROL
+BAR I CAFETERIA
+LLEGENDA CLIMATITZACIÓ
+TERMÒSTAT
+UNITAT INTERIOR DEL TIPUS CASSETTE 600x600
+CANONADA GAS REFRIGERANT
+LLEGENDA CLIMATITZACIÓ. CANONADES
+CANONADA LÍQUID REFRIGERANT
+TUB CORRUGAT CLIMATITZACIÓ
+NOTA:
+LA DISTRIBUCIÓ DE LES CANONADES FRIGORÍFIQUES DEL SISTEMA VRF I DEL SISTEMA 1x1
+ES DISTRIBUIRAN PER ALS FALSOS SOSTRES CORRESPONENTS EN CADA PLANTA
+UNITAT INTERIOR TIPUS SPLIT DE PARET SISTEMA 1X1 AMB CONNEXIÓ DE
+TUBS FRIGORÍFICS PER SALA REUNIONS
+UNITATS EXTERIORS PER AL SISTEMA 1X1 AMB CONNEXIÓ DE TUBS
+FRIGORÍFICS PER ALS DOS SISTEMES (1x1 I VRF)
+FLETXA INDICADORA EXTRACCIÓ D'AIRE DE LES UNITATS EXTERIORS
+MUNTANTS CANONADES DE GAS I LÍQUID REFRIGERANT
+1 / 250
+INSTAL·LACIÓ DE CLIMATITZACIÓ
+PLANTA 1ª
+DG.I
+04.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 255 -->
+
+MUNTANTS CANONADES
+UNITATS EXTERIORS
+GAS: 5/8" - LÍQUID: 3/8"
+UNITATS EXTERIORS
+SISTEMA VRF D'EXPANSIÓ DIRECTA
+DIMENSIONS: 950x370x1140 mm
+(AMPLE x PROFUND x ALTURA)
+UE1
+LLEGENDA CLIMATITZACIÓ
+TERMÒSTAT
+UNITAT INTERIOR DEL TIPUS CASSETTE 600x600
+CANONADA GAS REFRIGERANT
+LLEGENDA CLIMATITZACIÓ. CANONADES
+CANONADA LÍQUID REFRIGERANT
+TUB CORRUGAT CLIMATITZACIÓ
+NOTA:
+LA DISTRIBUCIÓ DE LES CANONADES FRIGORÍFIQUES DEL SISTEMA VRF I DEL SISTEMA 1x1
+ES DISTRIBUIRAN PER ALS FALSOS SOSTRES CORRESPONENTS EN CADA PLANTA
+UNITAT INTERIOR TIPUS SPLIT DE PARET SISTEMA 1X1 AMB CONNEXIÓ DE
+TUBS FRIGORÍFICS PER SALA REUNIONS
+UNITATS EXTERIORS PER AL SISTEMA 1X1 AMB CONNEXIÓ DE TUBS
+FRIGORÍFICS PER ALS DOS SISTEMES (1x1 I VRF)
+FLETXA INDICADORA EXTRACCIÓ D'AIRE DE LES UNITATS EXTERIORS
+MUNTANTS CANONADES DE GAS I LÍQUID REFRIGERANT
+1 / 250
+INSTAL·LACIÓ DE CLIMATITZACIÓ
+PLANTA 2ª (SOSTRE BAR)
+DG.I
+04.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 256 -->
+
+BAR - CAFETERIA
+[RAS-5HVRC2E]
+Cooling: 13.7kW
+Heating: 16.8kW
+E-102SN4
+5/8"
+3/8"
+Ind4
+RCIM-1.0FSRE
+Cooling: 2.5kW
+Heating: 3.0kW
+Sensible Cooling: 2.1kW
+1/2"
+1/4"
+E-102SN4
+5/8"
+3/8"
+Ind5
+RCIM-1.5FSRE
+Cooling: 3.7kW
+Heating: 4.6kW
+Sensible Cooling: 2.7kW
+1/2"
+1/4"
+E-102SN4
+5/8"
+3/8"
+Ind6
+RCIM-1.5FSRE
+Cooling: 3.7kW
+Heating: 4.6kW
+Sensible Cooling: 2.7kW
+1/2"
+1/4"
+Piping Correction Factor(Cooling): 0.970
+Piping Correction Factor(Heating): 0.988
+Liquid pipe : Green
+Gas pipe : Red
+S / E
+INSTAL·LACIÓ DE CLIMATITZACIÓ
+ESQUEMA DE PRINCIPI HIDRÀULIC UNITATS INTERIORS - BAR I CAFETERIA
+DG.I
+04.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 257 -->
+
+SALA POLIVALENT
+[RAS-5HVRC2E]
+Cooling: 13.7kW
+Heating: 16.8kW
+E-102SN4
+5/8"
+3/8"
+Ind4
+RCIM-1.0FSRE
+Cooling: 2.5kW
+Heating: 3.0kW
+Sensible Cooling: 2.1kW
+1/2"
+1/4"
+E-102SN4
+5/8"
+3/8"
+Ind5
+RCIM-1.5FSRE
+Cooling: 3.7kW
+Heating: 4.6kW
+Sensible Cooling: 2.7kW
+1/2"
+1/4"
+E-102SN4
+5/8"
+3/8"
+Ind6
+RCIM-1.5FSRE
+Cooling: 3.7kW
+Heating: 4.6kW
+Sensible Cooling: 2.7kW
+1/2"
+1/4"
+Ind7
+RCIM-1.5FSRE
+Cooling: 3.7kW
+Heating: 4.6kW
+Sensible Cooling: 2.7kW
+1/2"
+1/4"
+Piping Correction Factor(Cooling): 0.970
+Piping Correction Factor(Heating): 0.988
+Liquid pipe : Green
+Gas pipe : Red
+S / E
+INSTAL·LACIÓ DE CLIMATITZACIÓ
+ESQUEMA DE PRINCIPI HIDRÀULIC UNITATS INTERIORS - SALA POLIVALENT
+DG.I
+04.5
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 258 -->
+
+1 2
+RAS-5HVRC2E
+3 4
+R S
+BAR - CAFETERIA
+1 2
+RAS-5HVRC2E
+R S
+230V/50Hz/22.5A
+//
+A B
+RCIM-1.0FSRE
+1 2
+R S
+Ind4
+230V/50Hz/0.3A
+A B
+1 2
+R S
+//
+A B
+RCIM-1.5FSRE
+1 2
+R S
+Ind5
+230V/50Hz/0.35A
+A B
+1 2
+R S
+//
+A B
+RCIM-1.5FSRE
+1 2
+R S
+Ind6
+230V/50Hz/0.35A
+A B
+1 2
+R S
+//
+PC-ARFG-E
+PC-ARFG-E
+PC-ARFG-E
+230V/1Ph/50Hz/1.35A
+R S
+Transmission Line
+Electrical power line
+Ground wire
+S / E
+INSTAL·LACIÓ DE CLIMATITZACIÓ
+ESQUEMA DE PRINCIPI ELÈCTRIC UNITATS INTERIORS - BAR I CAFETERIA
+DG.I
+04.6
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 259 -->
+
+1 2
+RAS-5HVRC2E
+3 4
+R S
+SALA POLIVALENT
+1 2
+RAS-5HVRC2E
+R S
+230V/50Hz/22.5A
+//
+A B
+RCIM-1.0FSRE
+1 2
+R S
+Ind4
+230V/50Hz/0.3A
+A B
+1 2
+R S
+//
+A B
+RCIM-1.5FSRE
+1 2
+R S
+Ind5
+230V/50Hz/0.35A
+A B
+1 2
+R S
+//
+A B
+RCIM-1.5FSRE
+1 2
+R S
+Ind6
+230V/50Hz/0.35A
+A B
+1 2
+R S
+//
+A B
+RCIM-1.5FSRE
+1 2
+R S
+Ind7
+230V/50Hz/0.35A
+A B
+1 2
+R S
+//
+PC-ARFG-E
+PC-ARFG-E
+PC-ARFG-E
+PC-ARFG-E
+230V/1Ph/50Hz/1.35A
+R S
+Transmission Line
+Electrical power line
+Ground wire
+S / E
+INSTAL·LACIÓ DE CLIMATITZACIÓ
+ESQUEMA DE PRINCIPI ELÈCTRIC UNITATS INTERIORS - SALA POLIVALENT
+DG.I
+04.7
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 260 -->
+
+S / E
+INSTAL·LACIÓ DE CLIMATITZACIÓ
+LLEGENDES
+DG.I
+04.8
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 261 -->
+
+MUNTANTS A SALA POLIVALENT
+APORTACIÓ I EXTRACCIÓ. Ø350 mm
+REIXA INTEMPÈRIE
+1.000 x 300 mm
+Ø300
+CONVERSIÓ CONDUCTE Ø350 mm
+A RECTANGULAR 700x150 mm
+CONVERSIÓ CONDUCTE Ø350 mm
+A RECTANGULAR 700x150 mm
+R1
+R1
+R1
+350x150
+500x150
+700x150
+R2
+RC-2
+LES REIXES D'APORTACIÓ ANIRAN
+ENCASTADES A FALS SOSTRE
+(CONNEXIÓ AMB CONDUCTE PER
+MITJÀ DE TUB FLEXIBLE)
+R2
+R1
+R1
+Ø300
+Ø300
+LES REIXES D'APORTACIÓ ANIRAN
+ENCASTADES DE FORMA LATERAL
+AL PROPI CONDUCTE CIRCULAR
+REIXA INTEMPÈRIE
+200 x 165 mm
+Ø100
+Ø100
+Ø100
+Ø100
+Ø150
+Ø150 VE-1
+LA REIXA D'EXTRACCIÓ ANIRÀ
+ENCASTADA A FALS SOSTRE
+(CONNEXIÓ AMB CONDUCTE PER
+MITJÀ DE TUB FLEXIBLE)
+Ø100
+Ø100
+VE-1
+REIXA INTEMPÈRIE
+200 x 165 mm
+PORTA REIXADA EN LA PART
+SUPERIOR PER A VENTILACIÓ
+NATURAL DEL MAGATZEM
+PORTA REIXADA EN LA PART
+SUPERIOR PER A VENTILACIÓ
+NATURAL DEL MAGATZEM
+PORTA REIXADA EN LA PART
+SUPERIOR PER A VENTILACIÓ
+NATURAL DEL MAGATZEM
+PORTA REIXADA EN LA PART
+SUPERIOR PER A VENTILACIÓ
+NATURAL DEL MAGATZEM
+REIXA INTEMPÈRIE
+3.000 x 300 mm
+(SALA PH I CLOR)
+REIXA INTEMPÈRIE
+1.000 x 300 mm
+REIXA INTEMPÈRIE
+1.000 x 300 mm
+REIXA 824 x 125 mm
+EXTRACCIÓ BOMBA DE CALOR
+CONDUCTE D'ADMISSIÓ DE VENTILACIÓ
+CONDUCTE D'EXTRACCIÓ DE VENTILACIÓ
+LLEGENDA VENTILACIÓ
+CONDUCTE D'EXTRACCIÓ CAMPANA EXTRACTORA
+CONDUCTE D'EXTRACCIÓ DE BANYS
+REIXA D'EXTRACCIÓ I ADMISSIÓ
+RECUPERADOR DE CALOR PER APORTACIÓ I EXTRACCIÓ D'AIRE PRIMARI
+BOCA D'EXTRACCIÓ BANYS
+VENTILADOR D'EXTRACCIÓ I ADMISSIÓ
+NOTA:
+EL RECUPERADOR DE LA SALA POLIVALENT DE PLANTA BAIXA S'UBICARÀ EN EL SOSTRE DEL
+BAR - CAFETERIA (EXTERIOR).
+EL RECUPERADOR DEL BAR - CAFETERIA S'UBICARÀ EN FALS SOSTRE DE LA ZONA DE BANYS
+DE LA PRÒPIA PLANTA.
+EL RECUPERADOR DEL VESTÍBUL I CONSERGERIA DE LA PLANTA BAIXA S'UBICARÀ EN
+LA PRÒPIA PLANTA (OCULT EN FALS SOSTRE O DE FORMA VISTA)
+1 / 250
+INSTAL·LACIÓ DE VENTILACIÓ I EXTRACCIÓ
+PLANTA BAIXA
+DG.I
+05.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 262 -->
+
+RC-3
+MUNTANTS A SALA POLIVALENT
+APORTACIÓ I EXTRACCIÓ. Ø350 mm
+450x150
+APORTACIÓ I EXTRACCIÓ EN
+ZONA LLIURE ENTRE BAR I PAVELLÓ
+(REIXA INTEMPÈRIE 1.000 x 300 mm)
+R1
+R1
+R1
+350x150
+250x150
+R2
+EXTRACCIÓ EN ZONA LLIURE
+ENTRE BAR I PAVELLÓ
+PREVISIÓ EXTRACCIÓ CAMPANA
+BAR DIRECTE A COBERTA. Ø160 mm
+REIXA INTEMPÈRIE
+200 x 165 mm
+REIXA INTEMPÈRIE
+200 x 165 mm
+Ø100
+Ø100
+Ø100
+LES REIXES D'APORTACIÓ ANIRAN
+ENCASTADES A FALS SOSTRE
+(CONNEXIÓ AMB CONDUCTE PER
+MITJÀ DE TUB FLEXIBLE)
+LA REIXA D'EXTRACCIÓ ANIRÀ
+ENCASTADA A FALS SOSTRE
+(CONNEXIÓ AMB CONDUCTE PER
+MITJÀ DE TUB FLEXIBLE)
+VE-1
+VE-1
+CONDUCTE D'ADMISSIÓ DE VENTILACIÓ
+CONDUCTE D'EXTRACCIÓ DE VENTILACIÓ
+LLEGENDA VENTILACIÓ
+CONDUCTE D'EXTRACCIÓ CAMPANA EXTRACTORA
+CONDUCTE D'EXTRACCIÓ DE BANYS
+REIXA D'EXTRACCIÓ I ADMISSIÓ
+RECUPERADOR DE CALOR PER APORTACIÓ I EXTRACCIÓ D'AIRE PRIMARI
+BOCA D'EXTRACCIÓ BANYS
+VENTILADOR D'EXTRACCIÓ I ADMISSIÓ
+NOTA:
+EL RECUPERADOR DE LA SALA POLIVALENT DE PLANTA BAIXA S'UBICARÀ EN EL SOSTRE DEL
+BAR - CAFETERIA (EXTERIOR).
+EL RECUPERADOR DEL BAR - CAFETERIA S'UBICARÀ EN FALS SOSTRE DE LA ZONA DE BANYS
+DE LA PRÒPIA PLANTA.
+EL RECUPERADOR DEL VESTÍBUL I CONSERGERIA DE LA PLANTA BAIXA S'UBICARÀ EN
+LA PRÒPIA PLANTA (OCULT EN FALS SOSTRE O DE FORMA VISTA)
+1 / 250
+INSTAL·LACIÓ DE VENTILACIÓ I EXTRACCIÓ
+PLANTA 1ª
+DG.I
+05.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 263 -->
+
+APORTACIÓ CONDUÏDA
+25cm PER EVITAR BY-PASS
+RC-1
+MUNTANTS A SALA POLIVALENT
+APORTACIÓ I EXTRACCIÓ. Ø350 mm
+Ø350
+Ø350
+PREVISIÓ EXTRACCIÓ CAMPANA
+BAR DIRECTE A COBERTA. Ø160 mm
+COL·LOCACIÓ EN PART SUPERIOR
+DEL SOSTRE (EXTERIOR)
+CONDUCTE D'ADMISSIÓ DE VENTILACIÓ
+CONDUCTE D'EXTRACCIÓ DE VENTILACIÓ
+LLEGENDA VENTILACIÓ
+CONDUCTE D'EXTRACCIÓ CAMPANA EXTRACTORA
+CONDUCTE D'EXTRACCIÓ DE BANYS
+REIXA D'EXTRACCIÓ I ADMISSIÓ
+RECUPERADOR DE CALOR PER APORTACIÓ I EXTRACCIÓ D'AIRE PRIMARI
+BOCA D'EXTRACCIÓ BANYS
+VENTILADOR D'EXTRACCIÓ I ADMISSIÓ
+NOTA:
+EL RECUPERADOR DE LA SALA POLIVALENT DE PLANTA BAIXA S'UBICARÀ EN EL SOSTRE DEL
+BAR - CAFETERIA (EXTERIOR).
+EL RECUPERADOR DEL BAR - CAFETERIA S'UBICARÀ EN FALS SOSTRE DE LA ZONA DE BANYS
+DE LA PRÒPIA PLANTA.
+EL RECUPERADOR DEL VESTÍBUL I CONSERGERIA DE LA PLANTA BAIXA S'UBICARÀ EN
+LA PRÒPIA PLANTA (OCULT EN FALS SOSTRE O DE FORMA VISTA)
+1 / 250
+INSTAL·LACIÓ DE VENTILACIÓ I EXTRACCIÓ
+PLANTA 2ª (SOSTRE BAR)
+DG.I
+05.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 264 -->
+
+25x8
+25x8
+25x15
+25x12
+25x8
+12
+25x15
+8
+40x15
+12
+4.8
+<200
+1.5 D
+20º
+D
+AxB
+200
+50
+50
+> 5000
+3000 a 5000
+2500 a 3000
+1201 a 1500
+1501 a 2000
+901 a 1200
+601 a 900
+<= 600
+>4.8 
+50x50x5
+35x35x4
+25x25x3
+2x25x12
+2x25x15
+1x25x15
+1x25x12
+1x25x8
+0.7 D
+L=
+AxB
+3
+3
+4.2
+(m)
+2.4
+1.8
+25x15
+40x15
+-
+25x12
+25x8
+10
+12
+25x12
+25x15
+8
+6
+25x10
+25x8
+3
+8
+10
+25x8
+25x12
+6
+6
+25x8
+25x8
+6
+8
+6
+6
+2.4
+1.5
+8
+6
+8
+6
+6
+1.2
+CARACTERÍSTIQUES DELS CONDUCTES DE XAPA, SEGONS NORMES UNE 100-101-84 a 100-104-88
+ESCALA: S/E
+CONSIDERACIONS GENERALS CONDUCTES I ACCESSORIS
+ - PER A LA CORRECTA ESTANQUITAT DELS CONDUCTES DE XAPA SEGONS  S'INDICA A LA NORMA
+UNE 100-104-88 SERÀ NECESSARI SEGELLAR LES UNIONS  TRANSVERSALS I LONGITUDINALS ALS
+CONDUCTES DE CLASSE M.1 Y M.2.
+- ELS CONDUCTES DE XAPA PER TRANSPORT D'AIRE ES CONSTRUIRAN SEGONS LA NORMA UNE
+100-101-88.  - LES UNIONS I REFORÇOS REALITZADES ALS CONDUCTES DE XAPA SERAN SEGONS LA
+NORMA UNE 100-102-88. - EL CONNEXIONAT DEL CONDUCTE CIRCULAR O RECTANGULAR A
+PLENUM ES  FARÀ MANTENIN LES SEGÜENTS PROPORCIONS:
+CONNEXIÓ D'UN CONDUCTE
+CIRCULAR  A UN PLENUM.
+CONNEXIÓ D'UN CONDUCTO
+RECTANGULAR A UN PLENUM.
+- ELS CANVIS DE SECCIÓ ES REALITZARAN AMB UNIONS D'UN 20 % O DEL 30 % SEGONS EL FLUXE
+D'AIRE SIGUI DIVERGENT O CONVERGENT,  RESPECTIVAMENT.
+- LES UNIONS DELS CONDUCTES CIRCULARS DE XAPA METÀL.LICA ES REALITZARAN SEGONS LA
+NORMA UNE 100-102-88.
+UNIONS
+LONGITUDINALS
+UNIÓ
+TRANSVERSAL
+MATRIZAT A  PUNTA
+DE DIAMANT
+TANCAMENT
+LONGITUDINAL
+PITTSBURGH
+VAINA
+RIGIDITZADA
+JUNTA DE
+GOMA
+VAINA
+LLISCANT
+SUPORTACIONS VERTICALS PER CONDUCTES DE XAPA UNE 100-103-84
+- ELS CONDUCTES VERTICALS ES SUPORTARAN PER MITJÀ DE PERFILS A UN  FORJAT O A UNA PARET VERTICAL.
+ - LA DISTÀNCIA MÀXIMA PERMESA ENTRE SUPORTS VERTICALS ES  REALITZARÀ SEGONS ELS SEGÜENTS
+CRITERIS :
+ FINS A 8 m. PER CONDUCTES CIRCULARS FINS 800 mm DE DIÀMETRE I CONDUCTES RECTANGULARS FINS 2 m.
+DE PERÍMETRE. FINS A m. PER CONDUCTES DE DIMENSIONS SUPERIORS A LES  CITADES ANTERIORMENT.
+- EL TIPUS DE SUPORTACIÓ ES REALITZARÀ SEGONS S'INDICA EN ELS DETALLS SEGÜENTS:
+SUPORTS PER CONDUCTES CIRCULARS VERTICALS A PARET.
+PLETINA 30x3
+PER Ø INFERIORS A 600 mm.
+ANGULAR 35x35x4
+PLETINA 40x4
+ANGULAR AMB "JABALCÓN"
+40x40x4
+PER Ø SUPERIORS A 600 mm.
+SUPORTS DE CONDUCTES RECTANGULARS VERTICALS DE FORJATS
+FORJAT
+SUPORTS DE CONDUCTES RECTANGULARS VERTICALS A PARET
+PLETINA DE 30x3
+SUPORT
+ANCLATJE
+ANCLATJE
+PER CONDUCTES FINS Ø2500 mm
+SUPORTACIONS HORITZONTALS PER CONDUCTES DE XAPA UNE 100-103-84
+DIMENSIONS I SEPARACIÓ DE SUPORTS PER CONDUCTES RECTANGULARS:
+MÀXIMA SUMA
+DELS COSTATS O
+SEMIPERÍMETRE.
+DISTANCIA ENTRE PARELLS DE SUPORTS (m)
+PLETINES
+(mm)
+VARILLES
+(mm)
+PLETINES
+(mm)
+VARILLES
+(mm)
+PLETINES
+(mm)
+VARILLES
+(mm)
+PLETINES
+(mm)
+VARILLES
+(mm)
+ES REQUEREIX D'UN ESTUDI DE PESOS
+DIMENSIONS I SEPARACIÓ DE SUPORTS PER CONDUCTES CIRCULARS:
+DIMENSIONS I SUPORTS PER CONDUCTES CIRCULARS
+DISTANCIA MÀXIMA : 3.5 m.
+DIÀMETRE
+(mm)
+PLETINES
+(mm)
+SUPORTS CADA 3.5 m MÀXIM
+PERÍMETRE DEL CONDUCTE
+(mm)
+TAMANY DE L'ANGULAR
+PLETINA O
+ANGULAR
+CONDUCTE
+VARILLA
+ANGULAR
+CONDUCTE
+VARILLA
+CONDUCTE
+PLETINA
+VARILLA
+CONDUCTE
+REFORÇOS
+EXISTENTS
+Pletina
+≥1200 mm
+≥ 10 mm Ø
+ANGULAR
+S / E
+INSTAL·LACIÓ DE VENTILACIÓ
+DETALLS I NOTES GENERALS
+DG.I
+05.4
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 265 -->
+
+ENTRADA XARXA FIBRA ÒPTICA
+(CAMÍ BOSC DE CAN SORTS)
+ENTRADA XARXA FIBRA ÒPTICA
+(CAMÍ BOSC DE CAN SORTS)
+F
+F
+DOMÒTICA SISTEMA
+FILTRATGES PISCINA
+CONSERGERIA
+2 PUNTS DE XARXA
+PER CADA TORN D'ACCÉS
+ARMARI PER A CONTROL
+I GESTIÓ DE SISTEMA ITC
+ANTENA WIFI PER DONAR COBERTURA A ÀMBIT PISCINA
+RACK PRINCIPAL 2000x1000x600mm. 42 UNITATS
+PUNT DE XARXA AMB CONNEXIONAT SENSE EINES
+CANALITZACIÓ EXTERNA FIBRA ÒPTICA EXISTENT
+RACK
+NOTES:
+ES DISPOSARÀ DE L'ARMARI RACK EN ARMARI HABILITAT AL COSTAT DE VESTIDORS PER TAL
+DE INDEPENDITZAR EL SISTEMA D'ALTRES INSTAL·LACIONS.
+EN CAP CAS ES SUPEREN ELS 90 METRES DE XARXA MÀXIMS ENTRE PUNTS POE.
+LLEGENDA TELECOMUNICACIONS
+ESPAIS DE MANTENIMENT RACK PRINCIPAL
+SENYAL WIFI EN SOSTRE (SALA POLIVALENT)
+F
+NOTES:
+EN L'ARMARI RACK DE TELECOMUNICACIONS ES DEIXARAN ELS SEGÜENTS ESPAIS DE
+MANTENIMENT:
+- 40 cm PER LA PART POSTERIOR (DARRERA).
+- 80 cm PER LA PART FRONTAL (DAVANT). AQUESTS SERAN DESPRÉS DE L'OBERTURA DE
+LES PORTES.
+- 60 cm PER UN DELS LATERALS.
+- 10 cm MÍNIM PER A L'ALTRE LATERAL I A LA PART FRONTAL (PRÈVIA OBERTURA DE LES
+PORTES DE L'ARMARI).
+1 / 250
+INSTAL·LACIÓ DE TELECOMUNICACIONS
+PLANTA BAIXA
+DG.I
+06.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 266 -->
+
+Line in
+Mic
+10
+0
+10
+0
+DISTRIBUÏTS EN ZONA
+DE PLANTA PISCINES
+(NIVELL SUPERIOR)
+DISTRIBUÏTS EN ZONA
+DE PLANTA PISCINES
+(NIVELL SUPERIOR)
+DISTRIBUÏTS EN ZONA
+DE PLANTA PISCINES
+(NIVELL SUPERIOR)
+DISTRIBUÏTS EN ZONA
+DE PLANTA PISCINES
+DIFUSOR ACÚSTIC DE SOSTRE 3W (ALTAVEU)
+PROJECTOR ACÚTIC DE PARET 20W (ALTAVEU)
+PUPITRE MICROFÒNIC
+LLEGENDA MEGAFONIA. ELEMENTS
+ENTRADA D'AUDIO LOCAL (SALA POLIVALENT)
+Line in
+Mic
+10
+0
+10
+0
+NOTA:
+ELS PROJECTORS ACÚSTICS (ALTAVEUS) DE PARET EN ZONA EXTERIOR DE PISCINA ES
+SITUARAN A UNA ALTURA QUE NO PERMETI LA SEVA MANIPULACIÓ PER PART DELS
+USUARIS.
+TAMBÉ ES SITUARAN EN LA ZONA DE PLATJA EXTERIOR, ÉS A DIR, EN L'ÀMBIT DIRECTE DE
+LA PISCINA EXTERIOR.
+1 / 250
+INSTAL·LACIÓ DE MEGAFONIA
+PLANTA BAIXA. ELEMENTS
+DG.I
+07.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 267 -->
+
+ZONA 1. SALA POLIVALENT
+ZONA 2. ZONES COMUNS (VESTÍBULS, VESTIDORS I BANYS)
+ZONA 3. ZONA EXTERIOR PISCINA
+LLEGENDA MEGAFONIA. ZONES D'ABAST
+1 / 250
+INSTAL·LACIÓ DE MEGAFONIA
+PLANTA BAIXA. ZONA D'ABAST
+DG.I
+07.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 268 -->
+
+CP40-MP3BT. FONT
+MUSICAL
+1
+0
+POWER
+ON
+OFF
+Line in
+Mic
+10
+0
+10
+0
+PM-2EU. ENTRADA DE
+AUDIO LOCAL PER A LA
+SALA POLIVALENT
+ZONA 1. SALA POLIVALENT
+ZONA 2. ZONES COMUNS
+ZONA 3. ZONA EXTERIOR PISCINA
+CAT5 FTP
+2 x 1,5 mm²
+2 x 1,5 mm²
+2 x 1,5 mm²
+2 x 0,25 mm²
+3 x 0,25 mm² + p
+NOTA-TM. PUPITRE
+MICROFÒNIC
+ZONA CONSERGERIA
+NOVA-500.AMPLIFICADOR
+MASTER 500 W  I 6 ZONES
+ZONA CONSERGERIA
+S / E
+INSTAL·LACIÓ DE MEGAFONIA
+ESQUEMA DE PRINCIPI
+DG.I
+07.3
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 269 -->
+
+CABLE AMB CONDUCTOR DE COURE TRENAT NU DE 50 mm²
+DE RESISTÈNCIA A 20ºC INFERIOR A 0,524 OHM / KM,
+SOTERRAT DIRECTAMENT AL TERRENY A 0,80 M + TUB
+GALVANITZAT DE PROTECCIÓ FINS PLANTA SOTERRANI
+SISTEMA DE CAPTACIÓ. CAPÇAL DEL SISTEMA INGESCO-PDC
+(PARALLAMPS NORMALITZAT) MODEL 6.4 DE 105 m DE RADI
+DE ZONA DE PROTECCIÓ. ACOBLAT A PAL DE TUB
+GALVANITZAT DE 6 m I NIVELL DE PROTECCIÓ REQUERIT: III
+BAIXADA DEL PARALLAMPS (TUB GALVANITZAT DE
+PROTECCIÓ + CABLE NU Cu 50 mm²)
+NOTA:
+RADI DE ZONA DE PROTECCIÓ: 105 m. NIVELL DE PROTECCIÓ REQUERIT: III
+E-EFICACIA : 0.9321. SEGONS CTE-SUA8
+LLEGENDA PROTECCIÓ AL LLAMP
+NOTA:
+L'ABAST DE PROTECCIÓ DEL PARALLAMPS PROPOSAT COBREIX TAMBÉ ELS ALTRES DOS
+EQUIPAMENTS MUNICIPALS (PAVELLÓ I CAMP DE FUTBOL)
+1 / 500
+INSTAL·LACIÓ DE PROTECCIÓ AL LLAMP
+PLANTA COBERTA
+DG.I
+08.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 270 -->
+
+DETALL PARALLAMPS
+CAPÇAL CAPTADOR
+PEÇA D'ADAPTACIÓ DEL CAPÇAL AL MÀSTIL
+MÀSTIL DE 6 METRES
+JOC D'ANCLATGE MÀSTIL
+COMPTADOR D'IMPACTES DE LLAMP
+SUPORT M8 AMB TIRAFONS
+TUB DE PROTECCIÓ BAIXANT
+CABLE TRENAT DE Cu 35 mm²
+PERICÓ DE REGISTRE AMB REGLETA D'EQUIPOTENCIALITAT
+PIQUES DE Cu 300 MICRES AMB GRAPES
+DE LLAUTÓ CONNEXIÓ JABALINA
+2
+3
+4
+5
+6
+1
+1
+2
+3
+4
+4
+5
+6
+6
+6
+7
+7
+8
+9
+10
+8
+9
+10
+ESCALA: S/E
+REGISTRES DE CONNEXIÓ COMPROVACIÓ POSADA A TERRA
+ESCALA: S/E
+CAIXA AÏLLADA IP.55 AMB TAPA REGISTRABLE
+DIMENSIONS: 220 x 175 x 150 mm
+BARRA FIXA PER CONNEXIÓ EQUIPOTENCIAL
+CAIXA AÏLLADA IP.55 AMB TAPA REGISTRABLE
+DIMENSIONS: 220 x 175 x 150 mm
+PONT MÒBIL PER COMPROVACIÓ
+POSICIÓ DEL REGISTRE DE CONNEXIÓ POSADA A TERRA
+ESCALA: S/E
+1,00 m
+A UTILITZACIONS:
+CABLE Cu (1000V) BAIX
+TUB AÏLLAT M-40 BLINDAT (G. PROTECCIÓ 9)
+BARRA DE CONNEXIÓ
+ARMARI AÏLLAT IP.55 AMB TAPA REGISTRABLE
+220 x 175 x 150 mm
+TUB AÏLLAT M-40 BLINDAT (G. PROTECCIÓ 9)
+A XARXA GENERAL DE POSADA A TERRA AMB
+PLETINA D'ACER ZINCAT
+S / E
+INSTAL·LACIÓ DE PROTECCIÓ AL LLAMP
+DETALLS I NOTES GENERALS
+DG.I
+08.2
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+
+<!-- pàgina 271 -->
+
+TV
+CDI
+LLEGENDA PROTECCIÓ I SEGURETAT
+DETECTOR VOLUMÈTRIC PIR DE DOBLE TECNOLOGIA
+TECLAT BIDIRECCIONAL CABLEJAT
+SIRENA INTERIOR / EXTERIOR CABLEJADA
+CÀMARA TUBULAR IP COMPACTA - 8MP SMART IR DE 60 METRES D'ABAST
+MONITOR LCD VIGILÀNCIA
+TV
+CENTRAL D'ALARMA AMB BATERIA 12V
+GRABADOR SISTEMA ANALÍTICA DE DADES
+NOTES:
+TOT EL SISTEMA DE CONTROL I GESTIÓ DE PROTECCIÓ I SEGURETAT ESTARÀ GESTIONAT DES
+DE LA ZONA DE CONSERGERIA DEL VESTÍBUL D'ACCÉS PRINCIPAL AL RECINTE.
+SEGONS INDICACIONS DE LA PROPIETAT, NO ES PREVEU CAP TIPUS DE SISTEMA DE
+PROTECCIÓ I SEGURETAT EN LES INSTAL·LACIONS INTERIORS.
+SEGONS INDICACIONS DE LA PROPIETAT, NOES PREVEU CAP TIPUS DE SISTEMA DE
+PROTECCIÓ I SEGURETAT EN EL BAR-CAFETERIA DE LA PLANTA 1ª (SERÀ GESTIONAT PER A
+L'EXPLOTADOR DEL NEGOCI).
+CDI
+1 / 250
+INSTAL·LACIÓ DE PROTECCIÓ I SEGURETAT
+PLANTA BAIXA. ZONA EXTERIOR
+DG.I
+09.1
+N
+Data :
+Títol del projecte:
+Nom del plànol:
+Plànol
+Escala :
+Fitxer :
+Equip redactor:
+Propietat:
+VOL STUDIO ARCHITECTURE TONI CASAMOR ANNA CODINA
+Abril 2025
+PROJECTE EXECUTIU PER A LA REMODELACIÓ DE LA PISCINA DESCOBERTA DE SENTMENAT
+Toni Casamor
+Anna Codina
+

@@ -4,70 +4,336 @@
   "nom": "Sant Martí Sesgueioles",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://www.sesgueioles.cat",
+  "web": "https://www.sesgueioles.cat",
   "slug_portal": "santmartisesgueioles"
  },
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
     "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-    "url": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme"
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/03-normativa.html"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/perfil-de-contractant"
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/certificat-acord-de-ple-aprovacio-inicial-pla-dordenacio-urbanistica-municipal-de-sant-marti-sesgueioles.html"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/normativa-ordenances-generals"
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-2.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-3.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-4.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-5.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-6.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-7.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-81.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-82.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica.html"
    },
    {
     "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-    "url": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/convenis-i-subvencions"
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-    "url": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/convocatories-de-personal"
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/01-regim-del-sol-i-qualificacions-en-snu-planol.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/02-ordenacio-del-sol-urba-planol.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/03-regulacio-de-ledificacio-al-nucli-urba-planol.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/06-estudi-davaluacio-de-la-mobilitat-generada.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/i-01-topografia-xarxa-hidrica-i-estructura-de-comunicacions-planol.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/i-03-usos-del-sol-planol.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/i-04-ambits-i-elements-objecte-de-proteccio-planol.html"
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 24,
+  "total": 51,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 24,
-  "documents_text": 24,
-  "sense_text": 0,
+  "documents": 51,
+  "documents_text": 21,
+  "sense_text": 6,
   "errors": 0,
-  "paraules": 80797,
+  "paraules": 260385,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 176
+  "pagines_pdf": 510
  },
  "documents": [
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2f7e7",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b9f8f8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "certificat_acord_de_ple_aprovacio_inicial_pla_dordenacio_urbanistica_municipal_de_sant_marti_sesgu",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/certificat_acord_de_ple_aprovacio_inicial_pla_dordenacio_urbanistica_municipal_de_sant_marti_sesgueioles.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/certificat_acord_de_ple_aprovacio_inicial_pla_dordenacio_urbanistica_municipal_de_sant_marti_sesgueioles.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/certificat-acord-de-ple-aprovacio-inicial-pla-dordenacio-urbanistica-municipal-de-sant-marti-sesgueioles.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 989,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "377f6abbc2beb80332d0d7a8c93c091311dbcd9022e92aac34b1d97c08092db8",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b9f8f8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8da177",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica2.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica2.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-2.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2223,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "51b44d88cb058fdb146198af32335ff41b3ec5d60f13ff9818284fd01223d781",
+   "format": "pdf",
+   "avisos": "2 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8da177.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dd0be0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica3.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica3.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-3.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2178,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "d16925fc1f99c47b43447bf4d9bc99d4ee0e79072d17fac40b76691de5fd51c4",
+   "format": "pdf",
+   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dd0be0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3c2b4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica4.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica4.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-4.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1871,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "823344bbb30d8b89a612a75b17eb9e28eb6f1bcacfd420d2aced6bb1fdf9b813",
+   "format": "pdf",
+   "avisos": "2 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3c2b4c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ca655b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "03 Normativa",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/03_normativa.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/03_normativa.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/03-normativa.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 51627,
+   "pagines": 111,
+   "extraccio": "mixt",
+   "sha256": "f0fb2ac54ec3e32696f222151632ac4ec04e2c52b7ea2a8a28500f69abb5dad5",
+   "format": "pdf",
+   "avisos": "8 de 111 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ca655b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--08e010",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica5.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica5.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-5.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 900,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "a7439e22384cd20d44a90238815acbb062d5001bf369f499ceb48851f99db60c",
+   "format": "pdf",
+   "avisos": "4 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--08e010.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4ca80c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica6.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica6.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-6.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3269,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "e7457759a5bf26f4ad0e29917ebe867a0fd4760b34ce4ceb2cfdbd4cd2780e6c",
+   "format": "pdf",
+   "avisos": "2 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4ca80c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6a6db2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica7.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica7.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-7.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 913,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "2d3f3f36948fa955cddb2c9a79ac064cad99e9d7db8746b82a5eb742bb60fcbf",
+   "format": "pdf",
+   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6a6db2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--575491",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica8.2.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica8.2.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-82.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 367,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "6386bd1c802f713e8faba5ed91550ecd0be1b58dbe872fdf61bb1c316b2fdaa6",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--575491.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--530bf4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica8.1.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica8.1.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica-81.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 636,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "a83d8c171b7816a0973965e758535181eaa41d6b73e06a75e5ab85b913dc7443",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--530bf4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--505a76",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_FISCAL NUMERO 3 PER ANY 2024",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_3_PER_ANY_2024_18122023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_3_PER_ANY_2024_18122023__1_.pdf",
    "data": "2024",
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_3_PER_ANY_2024_18122023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_3_PER_ANY_2024_18122023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2f7e7",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3135,
@@ -75,35 +341,28 @@
    "extraccio": "text-natiu",
    "sha256": "aa64fcf92b5f79642597d5bf7e831307829babba77e7077ea6694fce492401c8",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2f7e7.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c2f7e7).",
    "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "ORDEN_FISCAL NUMERO 3 PER ANY 2024"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--658309",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90c246",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_FISCAL NUMERO 13 PER ANY 2024",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_13_PER_ANY_2024_18122023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_13_PER_ANY_2024_18122023__1_.pdf",
    "data": "2024",
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_13_PER_ANY_2024_18122023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_13_PER_ANY_2024_18122023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--658309",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1137,
@@ -111,35 +370,28 @@
    "extraccio": "text-natiu",
    "sha256": "a01278657d0218d766ea73b1358194585a84504a7e4a02177679da755ecea62e",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--658309.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--658309).",
    "classificacio": {
-    "codis": [
-     "PP-ESPORTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "PP-ESPORTS": [
-      "13"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "ORDEN_FISCAL NUMERO 13 PER ANY 2024"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--615f8a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4cece",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_FISCAL NUMERO 23 PER ANY 2024",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_23_PER_ANY_2024_18122023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_23_PER_ANY_2024_18122023__1_.pdf",
    "data": "2024",
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_23_PER_ANY_2024_18122023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_23_PER_ANY_2024_18122023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--615f8a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 765,
@@ -147,35 +399,28 @@
    "extraccio": "text-natiu",
    "sha256": "59cc1a85ef78dcbc4d0195896cdea4a464702d72fcb717fa9f45512c06026f06",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--615f8a.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--615f8a).",
    "classificacio": {
-    "codis": [
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-EQUIPAMENTS": [
-      "23"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "fora",
     "exercici": 2024,
     "detall": "ORDEN_FISCAL NUMERO 23 PER ANY 2024"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b0557",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f40501",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDENANÇA GENERAL DE GESTIO INSPECCIO I REC DELS INGRESSOS DE DRET PUBLIC MUNICIPAL",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDENANcA_GENERAL_DE_GESTIO_INSPECCIO_I_REC_DELS_INGRESSOS_DE_DRET_PUBLIC_MUNICIPAL__30102024__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDENANcA_GENERAL_DE_GESTIO_INSPECCIO_I_REC_DELS_INGRESSOS_DE_DRET_PUBLIC_MUNICIPAL__30102024__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDENANcA_GENERAL_DE_GESTIO_INSPECCIO_I_REC_DELS_INGRESSOS_DE_DRET_PUBLIC_MUNICIPAL__30102024__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDENANcA_GENERAL_DE_GESTIO_INSPECCIO_I_REC_DELS_INGRESSOS_DE_DRET_PUBLIC_MUNICIPAL__30102024__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b0557",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 18024,
@@ -183,8 +428,8 @@
    "extraccio": "text-natiu",
    "sha256": "8d45b363ae872708f8286cd25abea74580b9ad760bb9c0a7a0c76f47c7a34f54",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b0557.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b0557).",
    "classificacio": {
     "codis": [
      "OGGIR"
@@ -197,15 +442,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fb44",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--483968",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL_14022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL_14022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL_14022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL_14022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fb44",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2302,
@@ -213,34 +458,29 @@
    "extraccio": "text-natiu",
    "sha256": "b13fff23004dc266b63b0d00716ce886e50d190d460ea7358434e8f10eb98a04",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fb44.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fb44).",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "base",
-    "numeros": {
-     "TX-SUBMINISTRAMENTS": [
-      "19"
-     ]
-    },
     "detall": "ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7125f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40412f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_20_CAMINS_VIES_RURALS_14022023 (1)",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_20_CAMINS_VIES_RURALS_14022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_20_CAMINS_VIES_RURALS_14022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_20_CAMINS_VIES_RURALS_14022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_20_CAMINS_VIES_RURALS_14022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7125f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1686,
@@ -249,8 +489,8 @@
    "sha256": "6669c42d12898c72f3196b15b849fc50b80f091e679f808c88a736527ce2d39a",
    "format": "pdf",
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7125f.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7125f).",
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -261,15 +501,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc677c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9d9f7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_24_TINENÇA_ANIMALS",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_24_TINENcA_ANIMALS_14022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_24_TINENcA_ANIMALS_14022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_24_TINENcA_ANIMALS_14022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_24_TINENcA_ANIMALS_14022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc677c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2865,
@@ -278,29 +518,27 @@
    "sha256": "f5b4459dc6d2ef881068a1b5c5e7b0e9ab1c7bbf59ef0e45aff7f5f61a714140",
    "format": "pdf",
    "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc677c.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc677c).",
    "classificacio": {
-    "codis": [
-     "TX-ANIMALS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ORDEN_24_TINENÇA_ANIMALS"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da8471",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e15bd2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL_14022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL_14022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL_14022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL_14022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da8471",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 540,
@@ -309,34 +547,27 @@
    "sha256": "78ac1326406880204846d0f4e24d2e2cd17e0eb2cfa91386704d1f86502abd28",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da8471.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da8471).",
    "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.7,
-    "contingut": "base",
-    "numeros": {
-     "PP-GENERAL": [
-      "25"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8be404",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9f9c2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_15_IMPOST_ACT_ECONOM",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_15_IMPOST_ACT_ECONOM_10022023__2_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_15_IMPOST_ACT_ECONOM_10022023__2_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_15_IMPOST_ACT_ECONOM_10022023__2_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_15_IMPOST_ACT_ECONOM_10022023__2_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8be404",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 5396,
@@ -344,34 +575,27 @@
    "extraccio": "text-natiu",
    "sha256": "afaa5879df4af8a29b242f7983a82e6f93b64585560e128180afe9198a20f622",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8be404.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8be404).",
    "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "IAE": [
-      "15"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "detall": "ORDEN_15_IMPOST_ACT_ECONOM"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1daba2",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610396",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS_10022023.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS_10022023.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS_10022023.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS_10022023.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1daba2",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1141,
@@ -379,44 +603,8 @@
    "extraccio": "text-natiu",
    "sha256": "a2bc6ff2c7285c3b058a7ee1ee55d49c9de750c58fb81b9bbc8ef1725c3e6c33",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1daba2.md",
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "TX-DOCUMENTS": [
-      "16"
-     ]
-    },
-    "detall": "ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b72d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08228",
-   "titol": "ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES_14022023.pdf",
-   "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES_14022023.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1935,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "3bcbf83c6759f9fc32ba57516d3ff879291e97fcd3b34420138a6f88b653d0cf",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b72d.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1daba2).",
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -425,24 +613,50 @@
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "17"
-     ]
-    },
+    "detall": "ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6a191",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08228",
+   "titol": "ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES_14022023.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES_14022023.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b72d",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1935,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "3bcbf83c6759f9fc32ba57516d3ff879291e97fcd3b34420138a6f88b653d0cf",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b72d).",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
     "detall": "ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ac2a5",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be2298",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO_14022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO_14022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO_14022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO_14022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ac2a5",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1756,
@@ -450,34 +664,29 @@
    "extraccio": "text-natiu",
    "sha256": "adf2cc265eb357d7a71df9809d835140cabbdbad1df13660370dbfdb560ed795",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ac2a5.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ac2a5).",
    "classificacio": {
     "codis": [
-     "TX-OVP-MATERIALS"
+     "TX-GENERAL"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "base",
-    "numeros": {
-     "TX-OVP-MATERIALS": [
-      "18"
-     ]
-    },
     "detall": "ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5443b3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67f290",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS_09022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS_09022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS_09022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS_09022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5443b3",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3341,
@@ -486,8 +695,8 @@
    "sha256": "a98d1cc479dbe142ec629719e70c1129eb5b70c06678eeb6e0a8c330d01e3b4a",
    "format": "pdf",
    "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5443b3.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5443b3).",
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -496,24 +705,19 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "8"
-     ]
-    },
     "detall": "ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5588a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--519879",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5588a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1949,
@@ -521,8 +725,8 @@
    "extraccio": "text-natiu",
    "sha256": "b6849709031b4003c9013cd83bfb4659d007aede70b0deaec69d7492c56fc0d2",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5588a.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5588a).",
    "classificacio": {
     "codis": [
      "TX-OVP-GENERAL"
@@ -531,24 +735,19 @@
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
-    "numeros": {
-     "TX-OVP-GENERAL": [
-      "9"
-     ]
-    },
     "detall": "ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6b698",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--734d91",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA_09022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA_09022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA_09022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA_09022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6b698",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1049,
@@ -556,34 +755,29 @@
    "extraccio": "text-natiu",
    "sha256": "ba6a69eac9e166c0f9ae9b022c439fe412b8aa469a2a2a52c99fdf04095a22f4",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6b698.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6b698).",
    "classificacio": {
     "codis": [
-     "TX-TAULES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "base",
-    "numeros": {
-     "TX-TAULES": [
-      "10"
-     ]
-    },
     "detall": "ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e0ee3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84a8aa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB_09022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB_09022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB_09022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB_09022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e0ee3",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3665,
@@ -591,8 +785,8 @@
    "extraccio": "text-natiu",
    "sha256": "1fbba9e5c76f09114f26acb9b96189839aa1aa1f9356700781b2e6730ff5fdff",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e0ee3.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e0ee3).",
    "classificacio": {
     "codis": [
      "TX-OVP-GENERAL"
@@ -601,24 +795,19 @@
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
-    "numeros": {
-     "TX-OVP-GENERAL": [
-      "11"
-     ]
-    },
     "detall": "ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610adf",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab2960",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ADJUNT_TAXA_OF NUMERO 14 SUBMINISTRAMENT AIGUA",
-   "url": "http://www.sesgueioles.cat/media/repository/ADJUNT_TAXA_OF_NUMERO_14_SUBMINISTRAMENT_AIGUA__15042025__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ADJUNT_TAXA_OF_NUMERO_14_SUBMINISTRAMENT_AIGUA__15042025__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ADJUNT_TAXA_OF_NUMERO_14_SUBMINISTRAMENT_AIGUA__15042025__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ADJUNT_TAXA_OF_NUMERO_14_SUBMINISTRAMENT_AIGUA__15042025__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610adf",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1192,
@@ -626,8 +815,8 @@
    "extraccio": "text-natiu",
    "sha256": "90f1ce5c7389d20547b0e908807e9b1b66c545d25d939f16367e71f82e55e111",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610adf.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610adf).",
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -645,15 +834,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa43bd",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--471f98",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_1_CONTRIBUC_ESPECIALS",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_1_CONTRIBUC_ESPECIALS_09022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_1_CONTRIBUC_ESPECIALS_09022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_1_CONTRIBUC_ESPECIALS_09022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_1_CONTRIBUC_ESPECIALS_09022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa43bd",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3858,
@@ -661,34 +850,27 @@
    "extraccio": "text-natiu",
    "sha256": "30ecfd5f9556d8248058f58732dcf027c4816b67ee9f644884e3f7b92f266e8f",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa43bd.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa43bd).",
    "classificacio": {
-    "codis": [
-     "CE"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "CE": [
-      "1"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "fora",
     "detall": "ORDEN_1_CONTRIBUC_ESPECIALS"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85f07e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--279577",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_4_IMPOST_CONSTR_INSTAL_OBRES",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_4_IMPOST_CONSTR_INSTAL_OBRES_09022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_4_IMPOST_CONSTR_INSTAL_OBRES_09022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_4_IMPOST_CONSTR_INSTAL_OBRES_09022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_4_IMPOST_CONSTR_INSTAL_OBRES_09022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85f07e",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3381,
@@ -696,34 +878,27 @@
    "extraccio": "text-natiu",
    "sha256": "c6f9fcf45f96c26fa1a19632af61ba5cec357ce725cfbf27015d64426dad25fb",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85f07e.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85f07e).",
    "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "ICIO": [
-      "4"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "detall": "ORDEN_4_IMPOST_CONSTR_INSTAL_OBRES"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b7206",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ae1450",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA",
-   "url": "http://www.sesgueioles.cat/media/repository/ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA_09022023__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA_09022023__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA_09022023__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA_09022023__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b7206",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 9314,
@@ -732,34 +907,27 @@
    "sha256": "7eacd1e52360575701e09c376419a29e36cc04e4397129cbde8d71d5343e4345",
    "format": "pdf",
    "avisos": "16 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b7206.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b7206).",
    "classificacio": {
-    "codis": [
-     "IIVTNU"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "IIVTNU": [
-      "5"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "detall": "ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA"
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b73837",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bca307",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ADJUNT_OF NUMERO 2 IBI",
-   "url": "http://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_2_IBI_23102024__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_2_IBI_23102024__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_2_IBI_23102024__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_2_IBI_23102024__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b73837",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 6324,
@@ -767,8 +935,8 @@
    "extraccio": "text-natiu",
    "sha256": "34e86836208bbaade0e184ccb10d0ea04bda39dd5ee1bff2ac782f8fdb01a8ae",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b73837.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b73837).",
    "classificacio": {
     "codis": [
      "IBI"
@@ -786,15 +954,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5da7b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a75080",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ADJUNT_OF NUMERO 6 TAXA PER LA PRESTACIO DEL SERVEI DE GESTIO DE RESIDUS MUNICIPALS",
-   "url": "http://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_6_TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE_GESTIO_DE_RESIDUS_MUNICIPALS__23102024__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_6_TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE_GESTIO_DE_RESIDUS_MUNICIPALS__23102024__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_6_TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE_GESTIO_DE_RESIDUS_MUNICIPALS__23102024__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_6_TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE_GESTIO_DE_RESIDUS_MUNICIPALS__23102024__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5da7b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2877,
@@ -802,8 +970,8 @@
    "extraccio": "text-natiu",
    "sha256": "7c26a8ee8e7f3c9d35063bbd57197c6706c9c34830d58ac345a1e260dc86a337",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5da7b.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5da7b).",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -821,15 +989,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54912a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7791e8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ADJUNT_OF NUMERO 7 TAXA PEL SERVEI DE CLAVEGUERAM",
-   "url": "http://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_7_TAXA_PEL_SERVEI_DE_CLAVEGUERAM__24102024__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_7_TAXA_PEL_SERVEI_DE_CLAVEGUERAM__24102024__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_7_TAXA_PEL_SERVEI_DE_CLAVEGUERAM__24102024__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_7_TAXA_PEL_SERVEI_DE_CLAVEGUERAM__24102024__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54912a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1347,
@@ -837,8 +1005,8 @@
    "extraccio": "text-natiu",
    "sha256": "3d0e523a96c0947eb2aa1bf3976d99e1ff71113e92ee74a3e4e132953cefbab8",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54912a.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54912a).",
    "classificacio": {
     "codis": [
      "TX-CLAVEGUERAM"
@@ -856,15 +1024,15 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51f61b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13b9eb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08228",
    "titol": "ADJUNT_OF NUMERO 12 ENTRADA DE VEHICLES",
-   "url": "http://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_12_ENTRADA_DE_VEHICLES__24102024__1_.pdf",
+   "url": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_12_ENTRADA_DE_VEHICLES__24102024__1_.pdf",
    "data": null,
-   "pdf": "http://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_12_ENTRADA_DE_VEHICLES__24102024__1_.pdf",
-   "dins_de": "http://www.sesgueioles.cat/ajuntament/informacio-oficial/ordenances-fiscals",
+   "pdf": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_12_ENTRADA_DE_VEHICLES__24102024__1_.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51f61b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1818,
@@ -872,12 +1040,11 @@
    "extraccio": "text-natiu",
    "sha256": "a3cc0d3b6bb7c5f8e5910c1080ce51ae136b26701b3803edddc1ffc070820117",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51f61b.md",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51f61b).",
    "classificacio": {
     "codis": [
-     "TX-GUALS",
-     "TX-EQUIPAMENTS"
+     "TX-GUALS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
@@ -890,6 +1057,359 @@
     },
     "detall": "ADJUNT_OF NUMERO 12 ENTRADA DE VEHICLES"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--73f436",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "bopb",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/bopb.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/bopb.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/anunci-al-bopb.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 693,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f8ef11407cdcf207015501685c44763e5a51fc0c69ad5f189de6c573cf50c416",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--73f436.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5b8e61",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "anunci_dogc_aprovacio_inicial_poum",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/anunci_dogc_aprovacio_inicial_poum.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/anunci_dogc_aprovacio_inicial_poum.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/anunci-dogc-aprovacio-inicial-poum.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 753,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2c5fbd5c01102d2059856cdbb53d12135149d59fb0e474212b62253ea7cb1d54",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5b8e61.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--965312",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Edicte",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/edicte.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/edicte.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/edicte.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 658,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2f19caf7a0ac4d58b02034869c36626049ea0292a81e9a8b696953eb90c37e00",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--965312.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2bb207",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Edicte 2",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/edicte_2.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/edicte_2.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/edicte-2.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 666,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2c70c79a386c58d57f5352137c0930d5fbfd272fb8afab93b1e91822a7de63e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2bb207.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--240580",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "Informació Urbanística",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/informacio_urbanistica.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/informacio-urbanistica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3932,
+   "pagines": 20,
+   "extraccio": "mixt",
+   "sha256": "c0b1b6195240307689b289c4f0ae2189b9f0cc1fc4103476cb0fa7055ecda239",
+   "format": "pdf",
+   "avisos": "3 de 20 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--240580.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b377dd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "02c Catàleg de masies",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/02c_cataleg_de_masies.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/02c_cataleg_de_masies.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/02c-cataleg-de-masies.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1156,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "7f2a87af5cdc0150f9524c0af2e8ba4e9ad0bc961e91dbc53686a47061ac47b1",
+   "format": "pdf",
+   "avisos": "1 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b377dd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c369d4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "02b_cataleg_de_bens_a_protegir",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/02b_cataleg_de_bens_a_protegir.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/02b_cataleg_de_bens_a_protegir.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/02b-cataleg-de-bens-a-protegir.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6154,
+   "pagines": 30,
+   "extraccio": "mixt",
+   "sha256": "c67fe05b7313916b49582bcfc6b9233cdd016901402c4953bea5ad25d21da204",
+   "format": "pdf",
+   "avisos": "4 de 30 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c369d4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c46ea5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "04 Memòria Social",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/04_memoria_social.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/04_memoria_social.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/04-memoria-social.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9467,
+   "pagines": 25,
+   "extraccio": "mixt",
+   "sha256": "7b4a032a5722e7f0dc303bde5014f7aefd00cc4f31c16c2a94a87bc782a6095c",
+   "format": "pdf",
+   "avisos": "1 de 25 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c46ea5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b0c163",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "02 Memòria de l'ordenació proposada",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/02_memoria_de_lordenacio_proposada.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/02_memoria_de_lordenacio_proposada.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/02-memoria-de-lordenacio-proposada.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 22809,
+   "pagines": 60,
+   "extraccio": "mixt",
+   "sha256": "5dfada0c8f6490519f41c23ab8ab555c91a62385b714c7b174c4109bdb34133e",
+   "format": "pdf",
+   "avisos": "15 de 60 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b0c163.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--141804",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "01 Regim del sòl i qualificacions en SNU (plànol)",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/01_regim_del_sol_i_qualificacions_en_snu_planol.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/01_regim_del_sol_i_qualificacions_en_snu_planol.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/01-regim-del-sol-i-qualificacions-en-snu-planol.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c434230ae70ab07beaaa3f46d08db7926a24af2d0e5a86dd095c239fc5268e90",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eaca41",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "02 Ordenació del sòl urbà (plànol)",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/02_ordenacio_del_sol_urba_planol.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/02_ordenacio_del_sol_urba_planol.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/02-ordenacio-del-sol-urba-planol.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "55b818dc743703c4f7d08ad69df724e282b92d77bdce415eae1cd514809e6873",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4c146d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "03 Regulació de l'edificació al nucli urbà (plànol)",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/03_regulacio_de_ledificacio_al_nucli_urba_planol.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/03_regulacio_de_ledificacio_al_nucli_urba_planol.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/03-regulacio-de-ledificacio-al-nucli-urba-planol.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8bfc05e57979b1c8b2a120369c86dbacbf789525a5540a33d63cbccac414d6a3",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2d9746",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "06 Estudi d'Avaluació de la Mobilitat Generada",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/06_estudi_davaluacio_de_la_mobilitat_generada.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/06_estudi_davaluacio_de_la_mobilitat_generada.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/06-estudi-davaluacio-de-la-mobilitat-generada.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 16232,
+   "pagines": 44,
+   "extraccio": "mixt",
+   "sha256": "08d77a3eb33e6b8d812fce8f7410e6c7197fdca58c15efd8a194bce5fa23b6cd",
+   "format": "pdf",
+   "avisos": "4 de 44 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2d9746.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--80a326",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "i 01 Topografia, xarxa hídrica i estructura de comunicacions (plànol)",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/i_01_topografia_xarxa_hidrica_i_estructura_de_comunicacions_planol.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/i_01_topografia_xarxa_hidrica_i_estructura_de_comunicacions_planol.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/i-01-topografia-xarxa-hidrica-i-estructura-de-comunicacions-planol.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4b23180263e1e7c86ffcaf5a47578d23d4d4c795209801dfea384af178ae2f6c",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6c9e7e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "i 03 Usos del sòl (plànol)",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/i_03_usos_del_sol_planol.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/i_03_usos_del_sol_planol.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/i-03-usos-del-sol-planol.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a7cfa78a71d9ff52796e0b30d14caa1f3224d9e4e4543c763f1cc5209c23adf2",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4e8230",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "i 04 Àmbits i elements objecte de protecció (plànol)",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/i_04_ambits_i_elements_objecte_de_proteccio_planol.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/i_04_ambits_i_elements_objecte_de_proteccio_planol.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/i-04-ambits-i-elements-objecte-de-proteccio-planol.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b04c8eaaf220932c33b5fd58064c40623cfb3accc6bcb54494d2dbcbac8e2fe8",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--188f1a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08228",
+   "titol": "05 Informe de sostenibilitat Ambiental",
+   "url": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/05_informe_de_sostenibilitat_ambiental.pdf",
+   "data": null,
+   "pdf": "https://www.sesgueioles.cat/media/repository/documents_oficials/normativa_urbanistica/aprovacioinicialpoum/05_informe_de_sostenibilitat_ambiental.pdf",
+   "dins_de": "https://www.sesgueioles.cat/ajuntament/informacio-oficial/urbanisme/poum/05-informe-de-sostenibilitat-ambiental.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 52095,
+   "pagines": 138,
+   "extraccio": "mixt",
+   "sha256": "0139aaea2a114101109a9a7e33dfdfa0eb339af66a609e7c5935290d34eaff7f",
+   "format": "pdf",
+   "avisos": "18 de 138 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--188f1a.md"
   }
  ],
  "pendents": 0

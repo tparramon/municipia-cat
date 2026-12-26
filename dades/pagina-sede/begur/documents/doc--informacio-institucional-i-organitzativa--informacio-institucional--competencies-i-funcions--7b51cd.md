@@ -1,0 +1,147 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7b51cd"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "17013"
+titol: "PLE 17-12-2024 - Certificat d&#039;acord PUNT 6.- Aprovació de la tercera modificació de la relació de llocs de treball del personal funcionari i laboral de l’Ajuntament de Begur (Exp. 2921/2024)."
+url: "https://begur.eadministracio.cat/preview-document/3324803e-286e-4e77-bbbb-b8a3dce0e644"
+pdf: "https://begur.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk7i59W0mME3RTJFUAAkJWFHaW1XMN7ga4n_er0lA1OfOvCFICQg9UuLHJ1egEQXSmxBcahb6P1Bdm4H3A-xDMxpAxWIjX2WJmiOKFWuk9lvUS8NT33slB-IugHNGyASjS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 5
+paraules: 1947
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Begur** 
+
+
+# CERTIFICAT 
+
+|**EXPEDIENT NÚM.**|**ÒRGAN COL·LEGIAT**|**DATA DE LA SESSIÓ**|
+|---|---|---|
+|2921/2024|EL PLE DE L'AJUNTAMENT DE BEGUR|17/12/2024|
+
+
+**Jordi BARCONS PUJOL, Secretari de l'Ajuntament de Begur (Baix Empordà),** 
+
+#### **CERTIFICO:** 
+
+**El Ple de l’Ajuntament, en sessió duta a terme en la data indicada a l’encapçalament, va acordar en la part que interessa el següent:** 
+
+- **6.- APROVACIÓ DE LA TERCERA MODIFICACIÓ DE LA RELACIÓ DE LLOCS DE TREBALL DEL PERSONAL FUNCIONARI I LABORAL DE L’AJUNTAMENT DE BEGUR (EXP. 2921/2024).** 
+
+Favorable Tipus de votació: Unanimitat/Assentiment 
+
+## **FETS I FONAMENTS DE DRET** 
+
+Vista la proposta de resolució PR/2024/2774 de 11 / de desembre / 2024. 
+
+## **RESOLUCIÓ** 
+
+
+L’Ajuntament de Begur ha fet l’encàrrec de revisar i actualitzar la VLLT i ajustar la política retributiva de l’Ajuntament. En aquest context, des de la Xarxa de Consultors s’han dut a terme les següents accions: 
+
+1.  Recopilació d’informació de les actualitzacions salarials realitzades de l’aprovació de la VLLT i dels acords establerts a l’aplicació de les millores salarials requerides. 
+
+2.  Revisar el procediment d’actualització salarial i càlcul de CPT realitzat els darrers anys. 
+
+3.  Actualitzar la VLLT a l’organigrama actual de l’Ajuntament amb la creació de nous llocs de treball i eliminació de les fitxes corresponents a llocs de treball amortitzats. 
+
+4.  Analitzar les VLLT en relació als requeriments reals dels llocs de treball, ajustant les puntuacions relacionades amb la funció de comandament.
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Begur** 
+
+
+5.  Incorporar nous factors de valoració per corregir problemes detectats en la VLLT els primers anys d’implantació. 
+
+En aquest sentit s’ha afegit un nou factor de responsabilitat directiva i s’ha modificat el factor de perillositat incorporat al Manual de Valoració de la Diputació de Barcelona. 
+
+6.  Aplicar la política retributiva resultant al Complement Específic (en comptes de al salari global). 
+
+En data de 15 de novembre de 2024, es va mantenir una reunió amb els representants dels treballadors, per tal d’informar-los de la proposta de modificació de la relació de llocs de treball i de la política retributiva resultant de l’ajust. 
+
+En data de 5 i 9 de desembre de 2024, prèvia convocatòria, es reuneix la mesa de negociació, com també la mesa sectorial de la Policia Local, per tal de tractar aquesta proposta de revisió i d’actualització de la valoració de llocs de treball i d’ajust de la política retributiva, amb resultat favorable. 
+
+La relació de llocs de treball és la llista de tots els llocs de treball de funcionaris, personal laboral i personal eventual, incloent els directrius definits en l’EBEP existents en l’ organització de l’Ajuntament. La RLT és un instrument d’ordenació dels llocs de treball en relació als seus requisits i funcions. Aquest llistat ha de recollir com a mínim la denominació del lloc i l’enquadrament orgànic; si ha de ser desenvolupat per personal funcionari, laboral o eventual; funcions i característiques del lloc; requisits per a la seva provisió; requisits per al seu desenvolupament; característiques retributives i altres característiques com la jornada, dotació, efectius reals, etc. 
+
+Tal com estableix l’article 15.1 de la Llei 23/1988 de 28 de juliol de modificació de la Llei de mesures per a la reforma de la FP, “les relacions de llocs de treball de l’Administració de l’ Estat són l’instrument tècnic mitjançant el qual es realitza l’ordenació del personal, d’acord amb les necessitats dels serveis i es precisen els requisits del seu acompliment de cada lloc.” 
+
+El Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de l’Estatut Bàsic de l’Empleat Públic estableix al seu article 74, malgrat trobar-se pendent de desenvolupament autonòmic, que “Las Administraciones Públicas estructurarán su organización a través de relaciones de puestos de trabajo u otros instrumentos organizativos similares que comprenderán, al menos, la denominación de los puestos, los grupos de clasificación profesional, los cuerpos o escalas, en su caso, a que estén adscritos, los sistemas de provisión y las retribuciones complementarias. Dichos instrumentos serán públicos.” 
+
+En tal sentit, consta a l’expedient, igualment organigrama aprovat pel Ple en data 21 de maig de 2021, vigent, on es determina l’enquadrament orgànic del personal de l’Ajuntament, que requereix actualització.
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Begur** 
+
+
+De conformitat amb el que disposa l’article 37 de l’EBEP aquesta modificació ha estat objecte de negociació amb els representants dels treballadors pel que fa a la determinació de retribucions complementàries i criteris generals en matèria d’accés, jornades etc... 
+
+S’han emès els informes preceptius per part del Secretari i de la Interventora de la Corporació. 
+
+### **Fonaments de dret d’aquesta proposta** 
+
+L’article 69.1 del Reial Decret Legislatiu 5/2015, de 30 de octubre, pel que s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat Públic, estableix: “La planificación de los recursos humanos en las Administraciones Públicas tendrá como objetivo contribuir a la consecución de la eficacia en la prestación de los servicios y de la eficiencia en la utilización de los recursos económicos disponibles mediante la dimensión adecuada de sus efectivos, su mejor distribución, formación, promoción profesional y movilidad.” 
+
+Articles 84 i 88 del Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’estatut bàsic de l’empleat públic. 
+
+Articles 71, 72 i 73 del Decret Legislatiu 1/1997, de 31 d'octubre, pel qual s'aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública. 
+
+L’article 283.2 del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, estableix: “Els ens locals han de formar la relació de llocs de treball de llur organització, d’acord amb el que estableix la legislació bàsica de l'Estat i de desenvolupament de la Generalitat.” 
+
+Article 294 del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya. 
+
+Els articles 29.1, 29.2, i 29.4 del Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament de personal al servei de les entitats locals, disposen: “La relació de llocs de treball, com a expressió ordenada del conjunt de llocs de treball que pertanyen a una entitat local, inclou la totalitat dels existents a l’organització i correspon tant a funcionaris com al personal eventual i al laboral”. “Mitjançant les relacions de llocs de treball s’assignen les funcions, atribucions i comeses que ha de realitzar el personal que ocupa els respectius llocs de treball, i es determinen, en el cas de personal funcionari, l’escala, la subescala, la classe i la categoria a què ha de pertànyer la persona que ocupa cada lloc de treball”, i ” En tot moment correspon al president de l’entitat local assignar, per decret, les funcions específiques de les contingudes amb caràcter genèric en la relació de llocs de treball quan raons de servei així ho requereixin”. 
+
+L’article 30.2 del Decret 214/1990, de 30 de juliol, disposa: “Per a cada lloc de treball s’han d’indicar, almenys: a) La denominació del lloc i el seu enquadrament orgànic. b) Les característiques essencials del lloc, incloent, si s’escau, les funcions específiques atribuïdes. c) Els requisits exigits per ocupar el lloc de treball. d) El complement de
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Begur** 
+
+
+destinació que tingui assignat i el seu nivell orgànic, com també, si s’escau, el complement específic corresponent. e) La forma de provisió del lloc”. 
+
+Els articles 31.1, i 31.2 del Decret 214/1990, de 30 de juliol, disposen: “L’elaboració de la relació de llocs de treball s’ha d’ajustar a criteris de racionalitat, economia i eficàcia. Per a la seva justificació s’han d’incorporar en aquestes relacions els documents següents: a) L’ estudi justificatiu de l’estructura administrativa o el seu organigrama funcional. b) La definició de cada lloc o grup de llocs de treball atenent, en tot cas, els criteris de titulació, especialització, responsabilitat, comandament, esforç, dificultat, dedicació, incompatibilitat, perillositat i penositat”, “La definició dels llocs de treball requereix l’anàlisi prèvia i la descripció de cada lloc i la seva posterior classificació, a l’efecte de determinar, en el cas de llocs reservats a funcionaris de carrera, un dels trenta nivells que quantifiquen el complement de destinació assignat i, si s’escau, el complement específic”. 
+
+L’article 32.1 del Decret 214/1990, de 30 de juliol, disposa: “La relació de llocs de treball documentada en la forma que s’expressa a l'article 29 d’aquest Reglament l’ha d'aprovar el ple de la corporació o l’òrgan corporatiu superior de l’entitat local. Igualment, el mateix òrgan ha d'aprovar les modificacions que es produeixin”. 
+
+L’article 127 del Reial Decret legislatiu 781/1986, de 18 d’abril, estableix que una vegada aprovada la plantilla i la relació de llocs de treball es remetrà còpia a l’administració de l’ Estat i en el seu cas a la comunitat autònoma respectiva en el termini de trenta dies, sense perjudici de la seva publicació en el BOP. 
+
+L’article 22.2.i) de la Llei 7/1985, de 2 d’abril, disposa que correspon al Ple de la Corporació l’aprovació de la plantilla de personal, així com la modificació, i la relació de llocs de treball o la seva modificació, i la fixació de la quantia de les retribucions complementaries fixes i periòdiques dels funcionaris i el nombre i règim del personal eventual. 
+
+Atesos aquests antecedents, es proposa al Ple de l'Ajuntament l’adopció dels següents acords: 
+
+PRIMER.- Aprovar la tercera modificació de la relació de llocs de treball de l’Ajuntament de Begur, de conformitat amb la memòria tècnica elaborada i que incorpora la següent documentació annexa: 
+
+1.  Manual de funcions modificat. 
+
+2.  Nou estudi retributiu. 
+
+3.  Altres disposicions en matèria de personal. 
+
+SEGON.- Publicar la referida modificació de la relació de llocs de treball mitjançant el corresponent anunci en el Butlletí Oficial de la Província de Girona, en el Diari Oficial de la Generalitat de Catalunya, en el tauler d’anuncis de la seu electrònica municipal i al Portal de transparència, als efectes del seu coneixement general i entrada en vigor a partir de l’1 de gener de 2025.
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Begur** 
+
+
+TERCER.- Trametre l’acord adoptat, juntament amb una còpia de la relació de llocs de treball i documentació annexa, a la Subdelegació del Govern de l’Estat i a la Direcció General d’Administració Local de la Generalitat de Catalunya. 
+
+QUART.- Traslladar aquest acord al Comitè de personal per al seu coneixement i efectes oportuns. 
+
+**Sotmesa a votació la proposta, s’aprova per unanimitat de tots els regidors assistents (5 del grup JxCat – JUNTS - CM, 2 del grup +BE – C, 2 del grup TxBE – TE, 1 del grup PSC-CP i 1 no adscrit).** 
+
+I perquè així consti i tingui els efectes que corresponguin, expedeixo el present, d'ordre i amb el vistiplau de la Sra. Alcaldessa, a reserva dels termes que resultin de l'aprovació de l'acta, de conformitat amb el que determina l'art. 206 del Reglament d'Organització, Funcionament i Règim Jurídic de les Entitats Locals aprovat per Reial decret 2568/1986, de 28 de novembre. 
+
+BEGUR, _document signat electrònicament_ . 
+
+Vistiplau 
+
+### **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

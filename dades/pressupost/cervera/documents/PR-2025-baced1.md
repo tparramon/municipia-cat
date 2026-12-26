@@ -1,0 +1,42 @@
+---
+id: "PR-2025-baced1"
+tipus: "pressupost"
+municipi: "25072"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 5/25 (BOPL 150)"
+data: "2025-08-07"
+font:
+  url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/150/202515006610.pdf"
+  pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/150/202515006610.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "824dae54605b6ecb"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/18992679"
+---
+
+<!-- pàgina 1 -->
+
+# **EDICTE** 
+
+# **Aprovació inicial modificació de crèdits núm. 5/2025** 
+
+El Ple municipal, en sessió ordinària celebrada el dia 31/07/2025, ha aprovat inicialment l’expedient de modificació de crèdits número 5/2025, en les modalitats de crèdit extraordinari, suplement de crèdit i transferències de crèdits. 
+
+L’expedient es sotmet a informació pública pel termini de quinze dies hàbils comptats des de l’endemà de la publicació de l’edicte al Butlletí Oficial de la Província de Lleida, als efectes d’examen i, si s’escau, presentació de reclamacions. 
+
+Si durant aquest termini no es presenta cap reclamació, la modificació del pressupost es considerarà aprovada definitivament sense necessitat de nou acord exprés. 
+
+L’expedient podrà ser consultat a la Paeria de Cervera, Plaça Major, 1 de Cervera, en horari d’atenció al públic (de dilluns a divendres, de 9 a 14h). 
+
+El Paer en cap 
+
+# **DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+
+Adreça: Pl. Major 1, 25200 - Cervera Telèfons 973 53 00 25 e-mail: intervencio@cerverapaeria.cat 
+
+Signat per: Diputació de Lleida 
+
+Document signat per JAN POMÉS LÓPEZ -  (FIRMA) en data 01/08/2025

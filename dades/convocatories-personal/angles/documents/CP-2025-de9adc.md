@@ -1,0 +1,54 @@
+---
+id: "CP-2025-de9adc"
+tipus: "convocatories-personal"
+municipi: "17008"
+titol: "3 places d'Agent de la Policia Local — Convocatòria (BOE 136)"
+data: "2025-06-06"
+font:
+  url: "https://www.boe.es/boe/dias/2025/06/06/pdfs/BOE-A-2025-11373.pdf"
+  pdf: "https://www.boe.es/boe/dias/2025/06/06/pdfs/BOE-A-2025-11373.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "afb4289402273dc4"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/15180820"
+---
+
+<!-- pàgina 1 -->
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**Núm. 136** 
+
+**Viernes 6 de junio de 2025** 
+
+
+**Sec. II.B.   Pág. 74400** 
+
+## **II. AUTORIDADES Y PERSONAL** 
+
+## **B. Oposiciones y concursos** 
+
+# ADMINISTRACIÓN LOCAL 
+
+**11373** _Resolución de 28 de mayo de 2025, del Ayuntamiento de Anglès (Girona), referente a la convocatoria para proveer varias plazas._ 
+
+En el «Boletín Oficial de la Provincia de Girona» número 98, de 23 de mayo de 2025, se han publicado las bases que han de regir la convocatoria para proveer: 
+
+Tres plazas de Agentes de la Policia Local, pertenecientes a la escala de Administración Especial, subescala Servicios especiales y clase Policía Local y sus auxiliares, por el sistema de concurso-oposición, en turno libre. 
+
+Se ha publicado, asimismo, un extracto de la convocatoria en el «Diari Oficial de la Generalitat de Catalunya» número 9422, de 28 de mayo de 2025. 
+
+El plazo de presentación de solicitudes será de veinte días naturales a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado». 
+
+Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases. 
+
+Anglès, 28 de mayo de 2025.–El Alcalde, Jordi Pibernat Casas. 
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**https://www.boe.es** 
+
+**D. L.: M-1/1958 - ISSN: 0212-033X**

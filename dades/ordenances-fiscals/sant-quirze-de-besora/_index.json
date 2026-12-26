@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 90,
+  "pagines": 466,
   "publicacions": 18,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "publicacions_text": 17,
+  "amb_text": 17
  },
  "exercicis": [
   2025,
@@ -44,25 +44,73 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 11 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2024-10-28",
    "url": "http://bop.diba.cat/anunci/3689530",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689530",
+   "fitxer": "documents/OF-2024-8c45ac.md",
+   "pagines": 2,
+   "paraules": 798,
+   "sha256": "0c91187be7003709",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18315120",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "38"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "22",
+      "35"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "37"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-PUBLICITAT": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -78,25 +126,74 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 11 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2024-12-16",
    "url": "http://bop.diba.cat/anunci/3709987",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3709987",
+   "fitxer": "documents/OF-2024-825cca.md",
+   "pagines": 152,
+   "paraules": 61558,
+   "sha256": "ec5614d16676db8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (152 pàgines). S'ha transcrit el que fa referència a Sant Quirze de Besora (pàg. 1–152); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–152",
+   "pagines_text": 152,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18315120",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "38"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "22",
+      "35"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "37"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-PUBLICITAT": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -112,19 +209,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 73, taxa per la prestació dels serveis socials especialitzats de la residència municipal assistida (BOPB 0)",
    "data": "2025-04-10",
    "url": "http://bop.diba.cat/anunci/3755089",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3755089",
+   "fitxer": "documents/OF-2025-c75535.md",
+   "pagines": 2,
+   "paraules": 438,
+   "sha256": "ed43105e712d8c2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18315120",
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -153,25 +250,45 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2025-10-10",
    "url": "http://bop.diba.cat/anunci/3830116",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3830116",
+   "fitxer": "documents/OF-2025-c23f24.md",
+   "pagines": 2,
+   "paraules": 585,
+   "sha256": "f59129ab74aaeafb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20409605",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "38"
+     ],
+     "TX-AUTOTAXI": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "73"
+     ]
+    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -187,19 +304,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 75, taxa pel Servei d'Atenció Integral a la Gent Gran en l'Àmbit Rural (SAIAR) (BOPB 0)",
    "data": "2025-11-28",
    "url": "http://bop.diba.cat/anunci/3866450",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3866450",
+   "fitxer": "documents/OF-2025-ec5745.md",
+   "pagines": 1,
+   "paraules": 312,
+   "sha256": "6946a8d741b0f371",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20409605",
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -227,25 +344,50 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre taxes, 3 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2025-12-01",
    "url": "http://bop.diba.cat/anunci/3865864",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3865864",
+   "fitxer": "documents/OF-2025-c36a33.md",
+   "pagines": 95,
+   "paraules": 35801,
+   "sha256": "bbb1e25361db2866",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (95 pàgines). S'ha transcrit el que fa referència a Sant Quirze de Besora (pàg. 1–95); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–95",
+   "pagines_text": 95,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20409605",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-AIGUA": [
+      "38"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-AUTOTAXI": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "73"
+     ]
+    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -261,19 +403,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 75, taxa pel Servei d'Atenció Integral a la Gent Gran en l'Àmbit Rural (SAIAR) (BOPB 0)",
    "data": "2026-01-23",
    "url": "http://bop.diba.cat/anunci/3889265",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3889265",
+   "fitxer": "documents/OF-2026-08ca08.md",
+   "pagines": 6,
+   "paraules": 1852,
+   "sha256": "60e420f1289e0756",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20409605",
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -281,7 +423,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-SERVEIS-SOCIALS": [
       "75"
@@ -301,19 +443,19 @@
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 75, taxa pel Servei d'Atenció Integral a la Gent Gran en l'Àmbit Rural (SAIAR) (BOPB 0)",
    "data": "2026-04-23",
    "url": "http://bop.diba.cat/anunci/3930509",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3930509",
+   "fitxer": "documents/OF-2026-a4a627.md",
+   "pagines": 8,
+   "paraules": 2060,
+   "sha256": "73411d1ba12b045c",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "6 de 8 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20409605",
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -321,7 +463,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-SERVEIS-SOCIALS": [
       "75"
@@ -342,25 +484,53 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
    "data": "2026-10-08",
    "url": "http://bop.diba.cat/anunci/3998866",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3998866",
+   "fitxer": "documents/OF-2026-30ed0c.md",
+   "pagines": 2,
+   "paraules": 596,
+   "sha256": "954e7045244c6a2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22297127",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "73",
+      "75"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
@@ -376,25 +546,54 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 6 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-11-26",
    "url": "http://bop.diba.cat/anunci/4019716",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4019716",
+   "fitxer": "documents/OF-2026-8e65bd.md",
+   "pagines": 106,
+   "paraules": 40888,
+   "sha256": "aaae84d43a6b015d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (106 pàgines). S'ha transcrit el que fa referència a Sant Quirze de Besora (pàg. 1–106); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–106",
+   "pagines_text": 106,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22297127",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "16"
+     ],
+     "TX-CEMENTIRI": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-AUTOTAXI": [
+      "13"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "73",
+      "75"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

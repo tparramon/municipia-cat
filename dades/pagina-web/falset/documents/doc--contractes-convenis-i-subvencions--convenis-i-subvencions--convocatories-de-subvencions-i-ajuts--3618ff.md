@@ -1,0 +1,370 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3618ff"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43055"
+titol: "programa fira del vi 2025 PDF · 1.35 MB Descarrega"
+url: "https://www.falset.org/sites/default/files/subvencions/pdf/programa-fira-del-vi-2025.pdf"
+data: "2025"
+pdf: "https://www.falset.org/sites/default/files/subvencions/pdf/programa-fira-del-vi-2025.pdf"
+pagines: 4
+paraules: 1165
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Mostra i mercat de vins de la DOQ Priorat i la DO Montsant 2, 3 I 4 DE MAIG DE 2025 PROGRAMA D’ACTES EXPRÈS LA TEVA GUIA DEL CAP DE SETMANA
+
+<!-- pàgina 2 -->
+
+**FALSET** 
+
+**COMARCA** 
+
+# DV. 2 DE MAIG 
+
+**INAUGURACIÓ DE LA FIRA** 
+
+18.00 h Escenari del recinte firal 
+
+**TASTS I MERCAT DE VINS ALS ESTANDS** De 18 a 21 h Recinte firal de l’Euterpe 
+
+**TINTA: DE LA VINYA AL PAPER** 
+
+10.30 h Arxiu Comarcal del Priorat (castell) 
+
+# DS. 3 DE MAIG 
+
+**TASTS I MERCAT DE VINS ALS ESTANDS** D’11 a 21 h Recinte firal de l’Euterpe 
+
+**EXPOSICIÓ:** 
+
+**CUPATGE GRÀFIC / PAISATGE DE SOL I VI** 
+
+D’11 a 21 h Casa de la Festa (placeta de Neus Català) 
+
+**TAST A CÀRREC DE PRIORAT ENOTURISME** 11.15 h Espai Winelover (recinte firal) 
+
+**INAUGURACIÓ EXPOSICIÓ: CUPATGE GRÀFIC / PAISATGE DE SOL I VI** 
+
+11.30 h Casa de la Festa (placeta de Neus Català) 
+
+**TAST INCAVI: CATALUNYA, ON EL VI ÉS CULTURA** 11.30 h Absis del castell 
+
+**VERMUSIC & COOP. CONCERT VERMUT** 12 h Celler Cooperatiu (Falset) 
+
+# DG. 4 DE MAIG 
+
+**TASTS I MERCAT DE VINS ALS ESTANDS** D’11 a 21 h Recinte firal de l’Euterpe 
+
+**TAST: UN POBLE, DOS DO’S** D’11 a 15 h Celler Rocarella (Falset) 
+
+**EXPOSICIÓ: CUPATGE GRÀFIC / PAISATGE DE SOL I VI** D’11 a 21 h Casa de la Festa (placeta de Neus Català) 
+
+## **EXPOSICIÓ:** 
+
+**CUPATGE GRÀFIC / PAISATGE DE SOL I VI** 
+
+D’18 a 21 h Casa de la Festa (placeta de Neus Català) 
+
+**TAST A CÀRREC DE PRIORAT ENOTURISME** 
+
+19.15 h Espai Winelover (recinte firal) 
+
+**ELS CAMINS DE L’OLI VERGE EXTRA** 
+
+12.15 h Escenari del recinte firal 
+
+## **TAST A CÀRREC DE LA DO MONTSANT** 
+
+12.30 Espai Winelover (recinte firal) 
+
+**TAST INCAVI: CATALUNYA, ON EL VI ÉS CULTURA** 
+
+13 h Absis del castell 
+
+**CONCERT: LANDRY FiM** 
+
+13 h Escenari del recinte firal 
+
+**TAST D’OLIS DOP SIURANA** 13.45 h Espai Winelover (recinte firal) 
+
+**TAST DE VINS DEL CELLER CAIRATS** 15.45 h Espai Winelover (recinte firal) 
+
+**TAST DE VINS DEL CELLER CONSTEL·LATS** 17 h Espai Winelover (recinte firal) 
+
+**TAST A CÀRREC DE PRIORAT ENOTURISME** 11.15 h Espai Winelover (recinte firal) 
+
+**TAST A CÀRREC DE LA DOQ PRIORAT** 12.30 h Espai Winelover (recinte firal) 
+
+**CONCERT: SARDINES** 13 h Recinte firal de l’Euterpe 
+
+## **CONCERT: DONA NEGRA CANTA** 
+
+## **Garbinada Pop** 
+
+19.30 h 
+
+Escenari del recinte firal 
+
+**TAST DE VINS DE MALLORCA** 
+
+20.15 Espai Winelover (recinte firal) 
+
+## **EXHIBICIÓ CASTELLERA** 
+
+18 h Carrer Miquel Barceló (Falset) 
+
+**CERCAVILA DELS** 
+
+## **GEGANTS DE FALSET** 
+
+18 h Carrer de Baix, davant la Biblioteca (punt de sortida) 
+
+**TAST A CÀRREC DE LA DOQ PRIORAT** 
+
+18.15 h Espai Winelover (recinte firal) 
+
+**CONCERT: ANDREU PERAL FiM** 
+
+18.30 h Escenari del recinte firal 
+
+**TAST DE VINS DEL CELLER COCA I FITÓ** 
+
+19.30 h Espai Winelover (recinte firal) 
+
+**TAST A CÀRREC DE PRIORAT ENOTURISME** 
+
+20.45 h Espai Winelover (recinte firal) 
+
+**CONCERT: THE PRIORATIANS I MÚSICS DE CARRER Garbinada Pop** 23 h Pista de la piscina (Falset) 
+
+**TAST DE VINS DEL CELLER LA PLACETA** 13.45 h Espai Winelover (recinte firal) 
+
+**TAST A CÀRREC DE LA DO MONTSANT** 17 h Espai Winelover (recinte firal) 
+
+**CONCERT: RAMBALAYA Garbinada Pop** 18.30 h Recinte firal de l’Euterpe 
+
+# DV. 2 DE MAIG 
+
+## **VIVIVI: EXPERIÈNCIA SENSORIAL AMB VI, VIOLÍ I VIOLONCEL** 
+
+18 h Sala de botes de Perinet (POBOLEDA) 
+
+## **CARINYENES DE PORRERA** 
+
+20 h Pàrquing de l’Horta (PORRERA) 
+
+# DS. 3 DE MAIG 
+
+**TAST AMB DONES** 11 h Clos Figueras (GRATALLOPS) 
+
+**TAST DE LES MINES** 11.30 h Museu de les Mines (BELLMUNT DEL PRIORAT) 
+
+**TAST AMB LLOPS (18 ANYS)** 18 h Plaça de Dalt (GRATALLOPS) 
+
+## **VI-NIGHT** 
+
+20.30 h Clos Figueras (GRATALLOPS) 
+
+# DG. 4 DE MAIG 
+
+**XVI TAST DE CAL COMPTE** 11 h Cal Compte (TORROJA DEL PRIORAT)
+
+<!-- pàgina 3 -->
+
+di Fira del Vi 7
+
+FALSET
+
+CELLERS PARTICIPANTS
+
+ON Sa B do N —
+co
+
+ao a a -m
+ou NN am O
+
+14
+
+ALICIA I JOSEP VITICULTORS / DOQ PRIORAT
+
+CELLER VENDRELL RIVED / DO MONTSANT
+CONSTEL:LATS / DO MONTSANT I DOQ PRIORAT
+
+CELLER COOPERATIU EL MOLAR / DO MONTSANT
+GRATAVINUM / DOQ PRIORAT
+
+CELLER DE L'ERA / DO MONTSANT
+
+CELLERS UNIÓ / DO MONTSANT I DOQ PRIORAT
+
+CELLER BURGOS PORTA - MAS SINÉN / DOQ PRIORAT
+ACAPELLA / DOQ PRIORAT
+
+CELLERS DE SCALA DEI / DOQ PRIORAT
+
+CELLER ANGUERA DOMÈNECH - DARMÓS / DO MONTSANT
+PERINET / DOQ PRIORAT
+
+CELLER DE CAPÇANES / DO MONTSANT
+
+15-16 JOSEP GRAU VITICULTOR / DO MONTSANT I DOQ PRIORAT
+
+17
+
+18
+
+ACÚSTIC CELLER /DO MONTSANT
+RITME CELLER / DOO PRIORAT
+COCA I FITÓ /DO MONTSANT
+SAMSARA PRIORAT / DOQ PRIORAT
+
+19-20 CASA GRAN DEL SIURANA / DOQ PRIORAT
+
+VINS DE GRAN RECORREGUT / DO MONTSANT I DOQ PRIORAT
+
+29-30 MAS MARTINET VITICULTORS / DOO PRIORAT
+
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+
+LES COUSINS / DOQ PRIORAT
+
+VENUS LA UNIVERSAL / DO MONTSANT
+
+CIMS DE PORRERA / DOO PRIORAT
+
+LA TRIBU DEL MILLONARI / DOO PRIORAT
+
+CELLER SABATÉ - VINS PLANTADETA / DOQ PRIORAT
+BELL CROS / DO MONTSANT
+
+ORTO VINS / DO MONTSANT
+
+BODEGAS Y VINEDOS DE CAL GRAU / DO0 PRIORAT
+CELLER CAIRATS / DO MONTSANT
+
+CELLER JOAN AMETLLER / DOQ PRIORAT
+
+LA PLACETA / DO MONTSANT
+
+ELS VIL-LUSIONISTES / DOQ PRIORAT
+
+CELLER MASROIG / DO MONTSANT
+
+CELLER COMUNICA / DO MONTSANT
+
+CELLERS SANT RAFEL / DO MONTSANT
+
+CELLER CESCA VICENT / DOQ PRIORAT
+
+ARETHEAL PRIORAT / DOQ PRIORAT
+
+GRAN CLOS / DOQ PRIORAT
+
+45-46 COOPERATIVA FALSET MARÇÀ / DO MONTSANT
+
+21 L'EXCEPCIONAL. FAMÍLIA CUBELLS RIUS / DOO PRIORAT VINÍCOLA DEL PRIORAT / DOQ PRIORAT
+22 HODGRINSON PRIORAT / DOQ PRIORAT 47 ESTONES VINS / DO MONTSANT
+23 CELLER CAL PLA / DOQ PRIORAT 48 CLOS PACHEM / DOQ PRIORAT
+24 CELLER MAS DE LES VINYES / DO MONTSANT 49 COSTERS DEL PRIORAT / DOQ PRIORAT
+25 ROCARELLA I DIATRIBA / DO MONTSANT I DOQ PRIORAT 50 CELLERS PASCONA / DO MONTSANT
+26 CELLER CEDÓ ANGUERA / DO MONTSANT 51 CELLER PASANAU / DOQ PRIORAT
+27 CELLER MAS D'EN BLEI / DOQ PRIORAT 52 CELLER JOAN SIMÓ / DOO PRIORAT
+28 TERRAVINYADA / DO MONTSANT
+ESPAI GASTRONÒMIC TERRITORI
+1 EL LLAGUT A DOQ PRIORAT
+2 FORMATGERIA LINENS B VINS DE MALLORCA
+3 PIAZZA FALSET C DO MONTSANT
+4 EL BAR DE LA QUARTERA D ESCOLA D'ENOLOGIA INS PRIORAT
+5 RAFFA GELATI
+6 RESTAURANT BRICHS PAISATGE
+7 RUSTIRA BUFONA CERVESA ARTESANA E OFICINA DE TURISME / CONSELL COMARCAL DEL PRIORAT
+8 PIZZES EL SIRIÀ FE PATRONAT MUNICIPAL TURISME TARRAGONA
+9 CAFETERIA ÀGORA FALSET G PRIORAT ENOTURISME
+10 DELTAMAR
+11 PASTISSERIA I FORN AMORÓS OLI TU
+12 MANS D'OR FALSET H COOPERATIVA CABACÉS
+l LA TRULLOLA. L'OLI DELS SENTITS
+J MOLIDELOLI CAVALOCA
+R DOP SIURANA
+
+CASA DE LA FESTA
+Pl. Neus Català
+
+01 le)
+AE 8
+
+ay)
+
+So
+je)
+m0)
+
+—A
+
+Q È
+a)
+
+o
+
+i /
+
+TERRITORI M
+
+—i —é —
+— LL
+
+Je CNS
+
+- N )
+/
+J
+
+ms D
+
+SERVEIS DD
+lé D'EMERGÈNCIES
+celó
+
+C. Miquel Bari
+
+MAGATZEM DEL VI
+Ctra. Alcolea del Pinar, 8
+(Autocars Domènech)
+
+—
+
+<!-- pàgina 4 -->
+
+ORGANITZA MÉS INFORMACIÓ I RESERVES **firadelvi.org** COL·LABORA 
+
+## SEGUEIX-NOS 
+
+PROGRAMA 
+
+CATÀLEG VINS 
+
+APARCAMENT 
+
+## AMB EL SUPORT 
+
+MAGATZEM DEL VI 
+
+FIRA ALS CELLERS
+

@@ -1,0 +1,42 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9621d2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "08007"
+titol: "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3839877"
+data: "2025-10-27"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3839877"
+fitxa: "https://cido.diba.cat/normativa_local/20498583"
+pagines: 1
+paraules: 297
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# EDICTE 
+
+El Ple de l’Ajuntament d’Arenys de Munt, en sessió ordinària celebrada en data 21/10/2025, ha pres l’acord d’aprovar provisionalment, per a l’exercici de 2026 i següents, la modificació de l’Ordenança general i de les Ordenances fiscals que a continuació es relacionen (Exp. 1121/2025): 
+
+|Ordenança fiscal número 0|ORDENANÇA GENERAL DE GESTIÓ, LIQUIDACIÓ,<br>INSPECCIÓ I RECAPTACIÓ DELS INGRESSOS DE DRET<br>PÚBLIC MUNICIPALS|
+|---|---|
+|Ordenança fiscal número 1|IMPOST SOBRE BÉNS IMMOBLES|
+|Ordenança fiscal número 2|IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA|
+|Ordenança fiscal número 3|IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I<br>OBRES|
+||IMPOST SOBRE L’INCREMENT DE VALOR DE TERRENYS<br>DE|
+|Ordenança fiscal número 4|NATURALESA URBANA|
+|Ordenança fiscal número 5|IMPOST SOBRE ACTIVITATS ECONÒMIQUES|
+|Ordenança fiscal número 6|TAXA PER EXPEDICIÓ DE DOCUMENTS<br>ADMINISTRATIUS|
+|Ordenança fiscal número 11|TAXA PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE<br>RESIDUS MUNICIPALS|
+
+
+Durant trenta dies hàbils des de l’endemà de la seva publicació al Butlletí Oficial de la Província de Barcelona, els qui tinguin un interès directe o resultin afectats, en els termes previstos a l’article 18 del text refós de la Llei reguladora de les Hisendes Locals, podran examinar l’expedient i presentar-hi les reclamacions que estimin oportunes. Transcorregut el període d’exposició pública sense haver-se presentat reclamacions, els acords adoptats restaran definitivament aprovats, i entraran en vigor a partir del dia 1 de gener del 2026. 
+
+Aquest edicte també es publicarà al tauler electrònic municipal i, des d’aquest, es podrà consultar la documentació de l’expedient accedint al següent enllaç: <u>https://tauler.seu.cat/inici.do?idens=800760009</u> 
+
+La secretària, M Carmen Gómez Muñoz-Torrero Arenys de Munt, 22 d’octubre de 2025 
+
+_____
+

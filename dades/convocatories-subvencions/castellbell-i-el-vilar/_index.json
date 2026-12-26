@@ -14,14 +14,14 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/castellbellielvilar/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 50,
   "amb_text": 41,
-  "sense_document": 3,
+  "sense_document": 4,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 6,
+  "errors": 5,
   "pagines": 173,
   "ocr": 5,
   "pendents": 0
@@ -799,8 +799,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/8188954 (http://www.castellbellielvilar.cat/web/documents/fitxa_sol.licitud_subv_18.doc: HTTP Error 404: Not Found)",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

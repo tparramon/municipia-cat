@@ -1,0 +1,49 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1fb2b6"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43003"
+titol: "ORDRE DEL DIA 2016-12-28"
+url: "https://albiol.cat/wp-content/uploads/2021/12/ORDRE-DEL-DIA-2016-12-28.pdf"
+data: "2021-12-09"
+pdf: "https://albiol.cat/wp-content/uploads/2021/12/ORDRE-DEL-DIA-2016-12-28.pdf"
+pagines: 1
+paraules: 292
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**<u>ÒRGAN MUNICIPAL: CLASSE DE SESSIÓ:</u>** 
+
+**<u>DATA DE LA SESSIÓ:</u>** 
+
+Ajuntament Ple Ordinària **Dia: 28 Mes: DE DESEMBRE** Any: 2016 Hora: 18,30 h. Lloc: Oficines de Masies Catalanes 
+
+# **<u>CONVOCATÒRIA:</u>** 
+
+D’ordre de la Sra. Alcaldessa el/la convoco a la sessió a celebrar el dia i hora indicats, sota l’ordre del dia que s’expressa a continuació 
+
+# **ORDRE DEL DIA** 
+
+I.- APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR 
+
+II – INFORMACIÓ D’ALCALDIA/REGIDORES 
+
+III- ASSUMPTES ADMINISTRATIUS 
+
+|3.1.-|DONAR COMPTE DE DECRETS D’ALCALDIA|
+|---|---|
+|3.2.-|DONAR COMPTE DELS INFORMES DE TRESORERIA/INTERVENCIÓ A QUÈ FA<br>REFERÈNCIA LA LLEI 15/2012, DE 5 DE JULIOL, REFERENT AL SEGON TRIMESTRE<br>DE 2016|
+|3.3.-|PROPOSTA D’APROVACIÓ DEL PRESSUPOST MUNICIPAL PER A L’EXERCICI 2017|
+|3.4.-|PROPOSTA D’ACORD DE RATIFICACIÓ DEL CONVENI ENTRE EL CONSELL<br>COMARCAL DEL BAIX CAMP I L’AJUNTAMENT DE L’ALBIOL PER DESENVOLUPAR<br>EL PROGRAMA “JOVES AMB TALENT A LA COMARCA DEL BAIX CAMP”|
+|3.5.-|APROVACIÓ INICIAL, SI S’ESCAU, DE LES BASES REGULADORES DELS AJUTS<br>ECONÒMICS A PERSONES GRAVADES PER L’IBI URBÀ L’ANY 2017 QUE SIGUIN<br>FAMILIES NOMBROSES, UN DELS MEMBRES DE LA UNITAT FAMILIAR TINGUI<br>UNA MINUSVALIA SUPERIOR AL 33% O SIGUI TITULARS DE MASIES<br>DISSEMINADES QUE REALITZIN TASQUES DE MANTENIMENT DE CAMINS<br>MUNICIPALS|
+|3.6.-|PROPOSTA D’ACORD DE MODIFICACIÓ DE L’ORDENANÇA FISCAL NÚM. 7<br>REGULADORA DE TAXA DEL CEMENTIRI LOCAL.|
+|3.7.-|PROPOSTA D’ACORD D’APROVACIÓ DE LA RELACIÓ DE LLOCS DE TREBALL (RLT)<br>DE L’AJUNTAMENT DE L’ALBIOL|
+
+
+IV – MOCIONS, PRECS I PREGUNTES 
+
+Plaça Sant Miquel,5    Telèfon 977846160     43479 - L’ALBIOL   ajuntament@albiol.cat
+

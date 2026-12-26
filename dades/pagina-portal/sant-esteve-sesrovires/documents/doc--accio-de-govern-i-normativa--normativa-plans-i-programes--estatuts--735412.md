@@ -1,0 +1,332 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--735412"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+municipi: "08208"
+titol: "ESTATUTS CONSELL ADMINISTRACIO SOCIETAT MERCANTIL"
+url: "https://seu-e.cat/documents/29383/3523774/ESTATUTS+CONSELL+ADMINISTRACIO+SOCIETAT+MERCANTIL.pdf/2df925e6-a91d-4ef7-8c92-89df8fbfcb91"
+pdf: "https://seu-e.cat/documents/29383/3523774/ESTATUTS+CONSELL+ADMINISTRACIO+SOCIETAT+MERCANTIL.pdf/2df925e6-a91d-4ef7-8c92-89df8fbfcb91"
+pagines: 11
+paraules: 4015
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ESTATUTS** 
+
+# **<mark>SERVEIS MUNICIPALS DE SANT ESTEVE SESROVIRES,SL (ABANS CENTRE DE SERVEIS</mark> GERIÀTRICS SANT ESTEVE SESROVIRES, SL )** 
+
+# **CAPÍTOL I. DENOMINACIÓ, OBJECTE, DURACIÓ I DOMICILI** 
+
+# **<mark>Article 1</mark>** 
+
+La Societat es denomina “Serveis Municipals de Sant Esteve Sesrovires, SL.,” i té la naturalesa de societat mercantil unipersonal de responsabilitat limitada amb capital íntegrament pertanyent a l’ajuntament de Sant Esteve Sesrovires. 
+
+La Societat es regirà pels preceptes d’aquests Estatuts, per les normes generals administratives que li siguin d’aplicació i per la llei de societats de responsabilitat limitada. 
+
+# **<mark>Article 2</mark>** 
+
+# Objecte Social: 
+
+**A)** Prestació de serveis geriàtrics i assistencials a les persones grans, mitjançant la modalitat de residència i/o centre de dia així com activitats de promoció, suport, participació i integració de la gent gran en la vida econòmica i social i, en general, en qualsevol activitat i servei que afecti a aquest sector de població. 
+
+Dins d’aquest objecte social, es comprenen les següents activitats, les quals es relacionen amb caràcter informatiu i no restrictiu, atès que es podran realitzar activitats complementàries, accessòries o merament necessàries relacionades amb l’objecte social 
+
+- a) Prestació de serveis de residència geriàtrica a la gent gran. 
+
+- b) Prestació dels serveis de centre de dia. 
+
+- c) Prestació de serveis relacionats amb els anteriors com el servei de transport als usuaris, d’assistència domiciliaria, de serveis de menjador, de serveis de rehabilitació, i, la prestació de qualsevol altre servei destinat a les necessitats quotidianes de les persones grans. Aquestes prestacions seran sempre dins l’àmbit de gestió de la Residència i Centre de Dia. 
+
+- d) Prestació de serveis social als usuaris i a les persones del seu entorn. 
+
+- e) Assessorar i informar als usuaris sobre les possibilitats de sol·licitar ajuts per a finançar la prestació del serveis. 
+
+- f) La realització d’estudis generals sobre tots els sectors d’actuació, com també facilitar els resultats i les conclusions a les persones físiques i jurídiques interessades. 
+
+- g) Realitzar projecte i activitats de col·laboració i formació en l’àmbit educatiu i del treball intentant el cofinançament d’aquests projectes i activitats amb les administracions públiques. 
+
+- h) Gestionar les rendes que s’obtinguin per l’explotació dels equipaments i serveis públics.
+
+<!-- pàgina 2 -->
+
+- i) Formalitzar convenis i acords de col·laboració amb les administracions públiques amb competències concurrents amb els objectius de la societat i sol·licitar qualsevol mena de subvencions i ajuts. 
+
+- j) lloguer de béns mobles i immobles. 
+
+**B)** Prestació del servei públic municipal d’aparcament. 
+
+# **Article 3** 
+
+<mark>La societat tindrà una duració indefinida. Les seves activitats començaran el dia d'atorgament de l'escriptura</mark> fundacional. 
+
+# **<mark>Article 4</mark>** 
+
+La societat té el seu domicili a la seu de “Serveis Municipals de Sant Esteve Sesrovires, SL.,” al carrer Major núm.8-10 de Sant Esteve Sesrovires. 
+
+El Consell d’Administració podrà traslladar el domicili social dintre del mateix terme municipal. 
+
+# **CAPÍTOL II. CAPITAL SOCIAL** 
+
+# **Article 5** 
+
+<mark>El capital social és de  TRES MIL CENT EUROS (3.100,00 €), dividit en trenta-una  participacions socials de</mark> 100 euros cadascuna d'elles, completament subscrites i alliberades, i intransferibles del seu únic titular, l'Ajuntament de Sant Esteve Sesrovires. 
+
+<mark>Les participacions socials estan numerades de l'1 al 31, ambdós inclosos; són iguals, acumulables i</mark> indivisibles. No podran incorporar-se a títols negociables ni denominar-se accions. 
+
+<mark>Les participacions socials no es representaran en cap cas per títols especials, nominatius o al portador, ni</mark> s'expediran resguards acreditatius d'una o diverses participacions socials. L'únic títol de propietat serà <mark>l'escriptura fundacional i, en la resta de supòsits de modificació del capital social, els altres documents</mark> públics que puguin atorgar-se. 
+
+# **CAPÍTOL III. ÒRGANS DE LA SOCIETAT** 
+
+# **Article 6** 
+
+La direcció i administració de la societat correspondrà als òrgans següents: 
+
+_a_ ) Ple de l'Ajuntament, que exercirà les funcions de Junta General. 
+
+_b_ ) Consell d'Administració. 
+
+_<mark>c</mark>_ <mark>) Gerència.</mark>
+
+<!-- pàgina 3 -->
+
+**_Secció 1. L'Ajuntament_** 
+
+# **Article 7** 
+
+<mark>El Ple de l'Ajuntament de l</mark> ’ <mark>Ajuntament de Sant Esteve Sesrovires exercirà les funcions de Junta General de la societat expressant mitjançant els seus acords les decisions del soci únic de la societat, en la forma i amb les</mark> atribucions i facultats que determinen les lleis i els presents Estatuts. 
+
+# **Article 8** 
+
+<mark>El Ple de l'Ajuntament, en funcions de Junta General, es reunirà amb caràcter ordinari i obligatori com a mínim un cop l'any, dintre del primer semestre de cada exercici, per censurar la gestió social, aprovar els comptes anuals i l'informe de gestió de l'exercici anterior i resoldre el que sigui procedent sobre l'aplicació</mark> dels resultats. 
+
+<mark>No obstant, el Ple de l</mark> ’ <mark>Ajuntament es podrà reunir en caràcter extraordinari en qualsevol moment, per</mark> resoldre qüestions de la seva competència. 
+
+<mark>En tot cas s</mark> ’ <mark>haurà de reunir quan ho sol·licitin membres de la corporació municipal legalment capacitats per</mark> exigir-ho. 
+
+# **Article 9** 
+
+<mark>La convocatòria, constitució, procediment, votacions i adopció d'acords, per part del Ple de l'Ajuntament, en</mark> funcions de Junta General, s'ajustarà a les disposicions administratives que li siguin aplicables. 
+
+Per a la resta de qüestions socials, seran aplicables les normes que regulen les societats de responsabilitat limitada. 
+
+# **Article 10** 
+
+<mark>De cada reunió s'estendrà una acta, la qual serà aprovada i constarà en els termes que determini la legislació</mark> administrativa i mercantil, i s'inscriurà en el llibre d'actes del Ple de l'Ajuntament, amb la signatura del <mark>president i del secretari i en el llibre de les decisions del soci únic als efectes de l'article 127 de la Llei de</mark> societats de responsabilitat limitada, amb les formalitats corresponents. 
+
+<mark>Un cop aprovada l'acta, els acords seran immediatament executius, llevat d'una disposició legal o</mark> jurisdiccional en contra. 
+
+# **Article 11** 
+
+<mark>Actuaran com a president i secretari del Ple de l'Ajuntament, en funcions de Junta General, l'alcalde o alcaldessa de Sant Esteve Sesrovires i el secretari o secretària de l'Ajuntament, respectivament, o les persones</mark> que els substitueixin d'acord amb la llei.
+
+<!-- pàgina 4 -->
+
+# **Article 12** 
+
+Corresponen al Ple de l'Ajuntament, a més de les facultats esmentades a l'article 8, les següents: 
+
+1. Nomenar i renovar el Consell d’Administració. 
+
+2. Modificar els Estatuts de la societat. 
+
+3. Augmentar o disminuir el capital social. 
+
+4. Nomenar el gerent. 
+
+5. Aprovar el pressupost de l’exercici. 
+
+6. Les altres que la legislació societària atribueix a la Junta General. 
+
+<mark>A més, el Ple de l'Ajuntament podrà impartir instruccions a l'òrgan d'administració o sotmetre a autorització l'adopció pel dit òrgan de decisions o acords sobre determinats assumptes de gestió, sens perjudici del que</mark> estableix l'article 63 de la LSRL. 
+
+# **_Secció 2. El Consell d'Administració_** 
+
+# **Article 13** 
+
+El Consell d'Administració és l'òrgan d'administració, gestió i representació permanent de la societat. 
+
+Estarà format per un nombre de membres determinat pel Ple de l'Ajuntament, no inferior a 3 ni superior a 9 **.** 
+
+Els consellers, els designarà el Ple de l'Ajuntament. 
+
+# **Article 14** 
+
+<mark>Els consellers es nomenaran per períodes de quatre anys. Això no obstant, el seu mandat no podrà ser</mark> superior al del consistori, i cessarà amb ell. 
+
+# **Article 15** 
+
+<mark>Queda prohibit ocupar càrrecs en el Consell d'Administració a les persones que estiguin incloses en les incompatibilitats legalment establertes, així com aquelles a les que es refereix l'article 58.3 de la Llei 2/1995,</mark> de 23 de març.
+
+<!-- pàgina 5 -->
+
+# **<mark>Article 16</mark>** 
+
+Serà President del Consell d’Administració l’Alcalde o Alcaldessa de Sant Esteve Sesrovires. El consell d’Administració nomenarà d’entre els seus membres un vicepresident. <mark>Així mateix, el Consell nomenarà la persona que, pertanyent-hi o no, exercirà el càrrec de secretari del</mark> Consell d'Administració. 
+
+# **Article 17** 
+
+<mark>El president és l'òrgan executiu del Consell d'Administració i, amb aquest caràcter, representarà la societat en judici i fora d'ell; podrà comparèixer sense necessitat de poder previ i especial davant tota classe de jutjats i tribunals, Estat, comunitats autònomes, corporacions locals i altres ens públics, i davant tota classe de persones privades, físiques o jurídiques. També podrà atorgar les substitucions necessàries per al</mark> compliment d'aquests fins. 
+
+<mark>El vicepresident substituirà el president en totes les seves atribucions en casos d'absència, malaltia, vacant o</mark> qualsevol altra impossibilitat. 
+
+# **Article 18** 
+
+1.El Consell d'Administració es reunirà periòdicament, mitjançant convocatòria del president o de qui el <mark>substitueixi. També el convocarà el president quan hi hagi la sol·licitud escrita de, com a mínim, un terç del nombre de membres del Consell, indicant els punts a tractar en l'ordre del dia. En aquest darrer cas, el president convocarà el Consell en el termini de set dies des de la recepció de la sol·licitud, i hauran de constar a l'ordre del dia els punts que hi estiguin inclosos, a més d'aquells altres que el president estimi</mark> pertinents. 
+
+2.La convocatòria es cursarà mitjançant carta o telegrama dirigits a tots i cadascun dels seus components, amb vint-i-quatre hores com a mínim d’antelació. 
+
+# **Article 19** 
+
+<mark>El Consell s'entendrà vàlidament constituït quan hi concorrin, presents o representats, la meitat més un dels membres que el conformin. Tots els acords s'adoptaran per majoria absoluta dels membres concurrents a la</mark> sessió, llevat que una disposició legal estableixi un quòrum diferent. 
+
+# **Article 20** 
+
+<mark>El president podrà disposar l'assistència a les sessions del Consell d'Administració de persones que no en</mark> formin part, amb veu però sense vot.
+
+<!-- pàgina 6 -->
+
+# **Article 21** 
+
+<mark>Els acords del Consell d'Administració es reflectiran en actes, les quals es transcriuran en el llibre</mark> corresponent amb la signatura del president i del secretari. 
+
+<mark>En cas d'absència o impossibilitat del secretari, assistirà a la reunió i aixecarà acta la persona que determini el</mark> Consell mateix. 
+
+# **Article 22** 
+
+El Consell d'Administració tindrà les més àmplies facultats per a la gestió de la societat i la seva <mark>representació en tots els assumptes propis del seu tràfic, tant en judici com fora d'ell. Li corresponen totes les facultats no expressament reservades per la llei o per aquests Estatuts al Ple de l'Ajuntament, a la Junta</mark> General o al soci únic. 
+
+<mark>Amb aquesta finalitat, i amb caràcter merament enunciatiu, li corresponen les facultats d'alienar, gravar,</mark> hipotecar o executar actes de rigorós domini sobre tota classe de béns patrimonials, mobles i immobles, <mark>transigir qüestions i sotmetre-les a arbitratge, comparèixer davant tota classe d'Autoritats i Tribunals, dur a terme tot tipus d'actes, contractes i negocis jurídics de qualsevol tipus, amb els pactes i condicions que estimi pertinents, exercitar tot tipus d'accions, excepcions, recursos i reclamacions, realitzar tota classe d'actes d'administració, concertar préstecs, girar, acceptar, endossar, intervenir, cobrar i protestar lletres de canvi i</mark> altres documents de gir, obrir, disposar i cancel·lar comptes corrents i qualssevol dipòsits en Bancs i entitats de crèdit, contractar i acomiadar personal, conferir poders de totes classes, modificar-los i revocar-los. 
+
+Sense que això suposi cap limitació dels paràgrafs anteriors, li corresponen també les següents facultats: 
+
+<mark>1) elaborar el pressupost de l'empresa per a l'exercici o exercicis successius, elevant-lo al Ple de l'Ajuntament</mark> per a la seva aprovació; 
+
+<mark>2) formular els comptes anuals i l'informe de gestió de l'exercici precedent dintre del primer trimestre de</mark> cada any, i elevar-lo al Ple de l'Ajuntament per a la seva aprovació; 
+
+<mark>3) formular al Ple de l'Ajuntament propostes en relació amb aspectes de competència municipal que puguin</mark> tenir incidència en l'activitat de la societat. 
+
+# **Article 23** 
+
+<mark>El Consell d'Administració podrà nomenar un o més consellers delegats, amb les facultats que l'acord de</mark> nomenament estableixi. 
+
+# **Article 24** 
+
+<mark>El càrrec de conseller serà gratuït. Percebran, si s</mark> ’ <mark>escau, les indemnitzacions i dietes que corresponguin.</mark>
+
+<!-- pàgina 7 -->
+
+# **_Secció 3. La Gerència_** 
+
+# **<mark>Article 25</mark>** 
+
+El gerent és l’òrgan social en qui recauen la gestió i la direcció immediates de les activitats diàries de la societat, de conformitat amb les directrius i les ordres del Consell d’Administració i els acords de la Junta General. 
+
+Assistirà, amb veu i sense vot, a les reunions de la Junta General, del Consell d'Administració i de qualsevol altra comissió o comitè que es constituís, llevat que el president disposés el contrari. El gerent serà nomenat pel Ple en funcions de Junta General. 
+
+Les atribucions que corresponen a la gerència són les següents: 
+
+1. Sense que es requereixi l’autorització prèvia del Consell d’Administració: 
+
+   - a) Dirigir tota l’activitat econòmica de societat, amb facultats de regir i administrar tots els seus establiments, oficines i dependències, tant a la seu social com a les seves sucursals, delegacions, agències, representacions i qualsevol altres dependències, actuals o futures, tenint cura de la gestió econòmica i de la diligent prestació del serveis, determinar i establir els acords i contractes referents a l'adquisició de serveis, mercaderies i qualsevol béns mobles, o la realització de subministraments, atenent d'una manera general el desenvolupament econòmic de la companyia, la complimentació de les ordres i comandes a càrrec d'aquesta, i l'organització i bona marxa de totes les seves instal·lacions, dependències i serveis. 
+
+   - b) Representar, totalment i plenament la societat, davant de particulars i tercers, oficines, dependències i organismes de l'Estat, autonòmics, provincials, comarcals i municipals, tribunals, jutjats, fiscalies, sindicats, delegacions, comitès, juntes, jurats i comissions, i, en ells, instar, seguir i acabar com a actor, demandat, o en qualsevol altre concepte, tota classe d'expedients, judicis i procediments, civils, penals, administratius, contenciós-administratius, governatius i laborals en tots els graus, jurisdiccions i instàncies, elevant peticions i exercint accions i excepcions en qualsevol procediments, tràmits i recursos, fins i tot de cassació; i prestar, quan es requereixi, la ratificació personal. 
+
+   - c) Despatxar i retirar, amb la seva firma, la correspondència postal, telegràfica o de qualsevol altra classe, amb inclusió de la certificada, girs postals i telegràfics, paquets i valors declarats; sol·licitar, prorrogar, modificar i cancel·lar direccions telegràfiques i apartats de correus. 
+
+   - d) Dirigir i portar la comptabilitat i autoritzar les certificacions i extractes d'aquesta; i tenir cura de satisfer impostos i reclamar contra aquests; preparar balanços i presentar-los al Consell d'Administració per a la seva aprovació ulterior per la Junta General, així com declaracions, diligenciar les classificacions tributàries, altes, traspassos i baixes i impugnar-les, sol·licitar i rebre devolucions i subscriure o refusar les actes i invitacions de caràcter fiscal. Sol·licitar desgravacions fiscals i devolució d'ingressos indeguts.
+
+<!-- pàgina 8 -->
+
+2. Amb autorització prèvia del Consell d’Administració, que serà conferida en cada circumstància i en que en cap cas serà considerada de manera genèrica: 
+
+   - a) Contractar i acomiadar el personal tècnic, administratiu o de qualsevol altra classe, i atendre el compliment de les disposicions del règim obligatori d'assegurances socials i de la legislació laboral, i atorgar contractes de treball. 
+
+   - b) Celebració i execució d'actes i contractes, comprar, vendre, permutar i, per qualsevol altre títol onerós, alienar i adquirir, purament o condicional, amb preu confessat, ajornat o pagat al comptat, tota classe de béns mobles i serveis. 
+
+   - c) La contractació, pròrroga, modificació, subscripció, rescissió i liquidació d'assegurances contra tota classe de riscs, el rescat, pignoració, pagament de les seves primes i concertació i percepció de les liquidacions i indemnitzacions de sinistre, així com també de les comissions que corresponguin. 
+
+   - d) Disposar dels fons i pertinences socials en caixes i bancs, fins i tot, en el Banc d'Espanya, Caixa General de Dipòsits, i les seves respectives sucursals, i en la resta de bancs i establiments i instituts de crèdit, estalvi i previsió; ordenar i efectuar cobraments i pagaments, prosseguir, obrir, seguir, saldar i cancel·lar comptes corrents, d'estalvi o de crèdit, comercials o bancaris i caixes de seguretat, subscrivint, acceptant o impugnant els seus extractes, càrrecs, abonaments, imposicions, disposicions, transferències i traspassos. Concedir, reconèixer, acceptar, prorrogar, modificar, liquidar i retre comptes. No obstant, el gerent podrà disposar, sense autorització prèvia del Consell d’Administració i per atendre obligacions pròpies de la gestió del servei, d’un màxim de 3.000 euros. 
+
+   - e) Percebre lliuraments en qualsevol caixa o pagadoria de l'Administració Pública, delegacions d'Hisenda, o altres centres, establiments o dependències de caràcter oficial, fins i tot devolucions d'ingressos indeguts. 
+
+   - f) Lliurar, prendre, negociar, endossar, acceptar, pagar, cobrar, descomptar i protestar, per manca d'acceptació o de pagament, lletres de canvi comercials o financeres, xecs, talons i d'altres documents de gir o de crèdit; protestar i acceptar avals, garanties i fiances de tot ordre. 
+
+   - g) Constituir, modificar, prorrogar, transferir, cancel·lar i retirar, totalment o parcialment, dipòsits i consignacions d'efectiu o valors, provisionals o definitius, mercaderies, i percebre els seus interessos, dividends o cupons. 
+
+   - h) Subscriure i autoritzar tota la documentació necessària per portar a terme les operacions de dipòsit i custòdia dels valors de la societat; firmar actes i notes d'intervenció que realitzin els funcionaris del Ministeri d'Hisenda en les inspeccions pròpies per a la bona marxa de la societat.
+
+<!-- pàgina 9 -->
+
+- i) Establir amb qualsevol persona privada, física o jurídica, o amb l'Administració pública, estatal, autonòmica, provincial, comarcal, municipal i institucional tota mena de contractes d'obres, serveis i subministraments necessaris per complir l'objecte social sense que tot això tingui cap altra limitació que la que els Estatuts de la societat i la legislació aplicable atribueixen a les juntes generals. 
+
+- j) Concórrer, amb veu i vot, a juntes de creditors, judicials o privades, i a qualsevol altres juntes on es citi la societat o hi estigui interessada, ja sigui directament o per delegació de tercers, amb facultat, fins i tot, d'exercitar tots aquells drets que li corresponguin. 
+
+- k) Instar actes notarials de totes classes. Fer, acceptar i contestar notificacions i requeriments; aixecar actes; recollir i formular notificacions, declaracions, reserves, protestes i descàrrecs, presentar i retirar proves i documents, i requerir la intervenció de notaris, autoritats, agents i qualsevol funcionaris; representar, activament o passivament, la personalitat jurídica de la societat davant qualsevol departament ministerial, autoritats, corporacions, dependències i serveis de l'Administració pública, central, autonòmica, provincial, comarcal o local, magistratures, Banc d'Espanya, delegacions d'Hisenda, i d'altres centres i organismes de caràcter oficial, i davant els seus funcionaris i auxiliars, promovent, substanciant i acabant per tots els seus tràmits, recursos o incidents, i qualsevol expedients o actuacions, amb facultat, per tant, de presentar i retirar escrits, sol·licituds i declaracions, formular compareixences i interposar les ratificacions que siguin necessàries, produir i retirar documents, recollir llicències, guies, autoritzacions i resguards, practicar i impugnar proves, assistir a diligències, instar i obtenir devolucions, constituir, modificar i retirar caucions, dipòsits i fiances, rebre notificacions, assistir, amb avinença o sense, a actes de conciliació, establir i ratificar desestimacions, cancel·lacions i renúncies, aplanar-se a les resolucions que es dictin o deduir contra elles els recursos ordinaris o extraordinaris que siguin procedents i, en general, portar la representació activa o passiva de la societat davant els Tribunals de Justícia de qualsevol ordre o jurisdicció, fins i tot absoldre posicions, interposar i ratificar tota classe de querelles, recursos, fins i tot l'extraordinari de cassació, bé directament, o bé a través dels advocats, procuradors i gestors administratius col·legiats, als quals podrà designar i atorgar a l'efecte poders generals i especials per a conciliacions, plets i causes. 
+
+- l) Conferir poders a mandataris de la seva lliure elecció per a la realització en nom i per compte de la societat, amb les facultats que detalli; revocar i modificar poders i substitucions, constituir-ne altres de nous, i acceptar, exercir i renunciar mandats i poders conferits a la seva persona. 
+
+- m) Ostentar la plena representació de qualsevol persona, natural o jurídica, que a la vegada l'hagi conferit, mitjançant els corresponents poders, a la societat o als representants legals de la pròpia societat. 
+
+- n) Atorgar i subscriure, en el exercici de les presents atribucions, els documents públics i privats que calguin o consideri convenients, i sol·licitar tota classe de còpies, certificacions, testimonis i altres documents.
+
+<!-- pàgina 10 -->
+
+# **CAPÍTOL IV. EXERCICI SOCIAL I COMPTES ANUALS** 
+
+# **Article 26** 
+
+<mark>L'exercici social coincidirà amb l'any natural, llevat del primer exercici social, que s'iniciarà el dia</mark> d'atorgament de l'escriptura fundacional i finalitzarà el dia 31 de desembre del mateix any. 
+
+# **Article 27** 
+
+<mark>La societat que quedarà sotmesa al règim de comptabilitat pública haurà de dur una comptabilitat ordenada, d'acord amb les disposicions del Codi de Comerç i complint tots els requisits legals. Els llibres seran</mark> legalitzats pel Registre mercantil corresponent al domicili social. 
+
+# **Article 28** 
+
+<mark>Dins dels tres mesos següents al tancament de cada exercici social, el Consell d'Administració formularà els comptes anuals, l'informe de gestió i, en el seu cas, la proposta d'aplicació de resultats. Els esmentats documents seran tramesos a l'Ajuntament, el qual haurà d'adoptar els acords pertinents dintre del primer</mark> semestre de cada any. 
+
+# **Article 29** 
+
+<mark>En cas d'existir beneficis, el resultat es distribuirà tal com acordi el Ple de l'Ajuntament, d'acord amb les</mark> determinacions imperatives de la Llei de societats de responsabilitat limitada. 
+
+# **Article 30** 
+
+<mark>Dintre del mes següent a l'aprovació dels comptes anuals, aquests seran dipositats, juntament amb la certificació acreditativa de l'aprovació dels comptes i de l'aplicació del resultat, al Registre mercantil, en la</mark> forma establerta per la llei. 
+
+# **Article 31** 
+
+<mark>En cap cas els òrgans de la societat podran atorgar subvencions o fer donacions que responguin a criteris de</mark> mera liberalitat.
+
+<!-- pàgina 11 -->
+
+# **Article 32** 
+
+<mark>Els membres dels òrgans de govern de la societat respondran civilment davant de l'Ajuntament dels seus</mark> actes i omissions que per dol, culpa o negligència greu, haguessin causat danys greus a l'Ajuntament, a la <mark>societat o a tercers, si aquests últims haguessin estat indemnitzats per la Corporació local. L'exigència</mark> d'aquesta responsabilitat es farà efectiva per la via civil. 
+
+# **CAPÍTOL V. PERSONAL I CONTRACTACIÓ** 
+
+# **Article 33** 
+
+<mark>El personal tindrà caràcter laboral, els quals no adquireixen en cap cas la condició de funcionari. Per a la</mark> selecció d’aquest personal regeixen els principis d’igualtat, publicitat, capacitat i mèrit. 
+
+# **Article 34** 
+
+<mark>L</mark> ’ <mark>adquisició del béns immobles i la contractació d</mark> ’ <mark>obres s</mark> ’ <mark>han de sotmetre a un procediment que s</mark> ’ <mark>adapti als</mark> principis de publicitat i de concurrència de la contractació. 
+
+**CAPÍTOL VI. DISSOLUCIÓ I LIQUIDACIÓ** 
+
+# **Article 35** 
+
+<mark>La societat es dissoldrà per les causes previstes a la Llei de societats de responsabilitat limitada i per la</mark> supressió del servei per l'acord del Ple de l'Ajuntament. 
+
+# **Article 36** 
+
+<mark>En cas de dissolució, cessarà la representació dels Consellers per concloure nous contractes i contreure noves</mark> obligacions, i en la mateixa Sessió del Ple de l'Ajuntament en què s'acordi la dissolució es nomenarà un <mark>nombre senar de liquidadors que tindran les funcions i realitzaran les operacions de liquidació establertes en</mark> la Llei de societats de responsabilitat limitada. 
+
+# **DISPOSICIÓ ADDICIONAL TRANSITÒRIA ÚNICA** 
+
+El Ple de l’Ajuntament, en funció de Junta General, assumirà totes les funcions pròpies del Consell <mark>d</mark> ’ <mark>Administració, mentre aquest òrgan no estigui creat. S</mark> ’ <mark>estableix un període de 6 mesos, a partir de la inscripció en el Registre Mercantil de la societat, per nomenar els consellers que hauran de formar-ne part.</mark>
+

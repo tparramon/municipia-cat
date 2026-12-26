@@ -1,0 +1,329 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--38f890"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17049"
+titol: "Pressupost de despeses 2026 (resum per àrea de despesa i article)"
+url: "https://www.celra.cat/ajuntament/documents/2026/pressupost_2026/pressupost_2026_despeses_resum_area_despesa_article.pdf"
+data: "2026"
+pdf: "https://www.celra.cat/ajuntament/documents/2026/pressupost_2026/pressupost_2026_despeses_resum_area_despesa_article.pdf"
+pagines: 9
+paraules: 1725
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_Data obtenció_ 
+
+_17/12/2025 13:20:57 Pàg. 1_ 
+
+**PRESSUPOST 2026** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>0<br>DEUTE PÚBLIC.|||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE|Denominació dels conceptes|||TOTA<br>PER ARTICLE|LS<br>PER CAPÍTOL|
+|||DESPESES FINANCERES.<br>_3_<br>_CAPÍTOL_|||||
+|**0**|**31**|DE PRÉSTECS I ALTRES OPERACIONS FINANCERES EN EUROS.|||3.000,00||
+|||TOTAL CAPÍTOL<br>3<br>DEL ÀREA DE DESPESA|0|||3.000,00|
+|||**0**<br>**TOTAL DEL ÀREA DE DESPESA**||**3.000,00**|||
+||||||**Total General. . . .**|**3.000,00**|
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+
+_17/12/2025_ 
+
+_13:20:57_ 
+
+_Pàg._ 
+
+_2_ 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+**PRESSUPOST 2026** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>1<br>SERVEIS PÚBLICS BÀSICS||||
+|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Denominació dels concetes||TOTA|LS|
+|DESPESA||p||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_||||
+|**1**|**12**|PERSONAL FUNCIONARI.||264.063,80||
+|**1**|**13**|PERSONAL LABORAL.||439.464,39||
+|**1**|**14**|ALTRE PERSONAL.||1.497,14||
+|**1**|**15**|INCENTIUS AL RENDIMENT.||29.360,00||
+|**1**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||264.599,09||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|1||998.984,42|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_||||
+|**1**|**20**|ARRENDAMENTS I CÀNONS.||16.800,00||
+|**1**|**21**|ARRANJAMENTS, MANTENIMENT I CONSERVACIÓ.||235.500,00||
+|**1**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.||1.349.437,00||
+|**1**|**25**|TREBALLS REALITZATS PER ADMINISTRACIONS PÚBLIQUES||70.650,15||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|1||1.672.387,15|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_||||
+|**1**|**46**|A ENTITATS LOCALS.||11.900,00||
+|**1**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.||7.550,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|1||19.450,00|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_||||
+|**1**|**60**|INVERS NOVA EN INFRAESTRUCTURES I BÉNS DEST A L'ÚS GRAL||315.079,09||
+|**1**|**61**|INVERS DE REPOSICIÓ DE INFRAES I BÉNS DEST A L'ÚS GRAL||1.563.214,28||
+|**1**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.||510.000,00||
+|**1**|**63**|INV DE REPOS ASSOCIADA AL FUNCIONAMENT OPERAT DELS SERV||260.000,00||
+|**1**|**64**|DESPESES EN INVERSIONS DE CARÀCTER IMMATERIAL.||120.000,00||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|1||2.768.293,37|
+
+<!-- pàgina 3 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_17/12/2025_ 
+
+_17/12/2025 13:20:57 Pàg. 3_ **PRESSUPOST 2026** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>1<br>SERVEIS PÚBLICS BÀSICS|||
+|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Denominació dels concetes|TOTA|LS|
+|DESPESA||p|PER ARTICLE|PER CAPÍTOL|
+|||TRANSFERÈNCIES DE CAPITAL.<br>_7_<br>_CAPÍTOL_|||
+|**1**|**78**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.|26.000,00||
+|||TOTAL CAPÍTOL<br>7<br>1<br>DEL ÀREA DE DESPESA||26.000,00|
+|||**1**<br>**TOTAL DEL ÀREA DE DESPESA**<br>**5.485.114,94**|||
+||||**Total General. . . .**|**5.488.114,94**|
+
+<!-- pàgina 4 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+
+_17/12/2025_ 
+
+_13:20:57_ 
+
+_Pàg._ 
+
+_4_ 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+**PRESSUPOST 2026** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>2<br>ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.|||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Denominació dels concetes|||TOTA|LS|
+|DESPESA||p|||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_|||||
+|**2**|**13**|PERSONAL LABORAL.|||31.103,73||
+|**2**|**15**|INCENTIUS AL RENDIMENT.|||1.000,00||
+|**2**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.|||11.508,38||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|2|||43.612,11|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_|||||
+|**2**|**21**|ARRANJAMENTS, MANTENIMENT I CONSERVACIÓ.|||12.500,00||
+|**2**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.|||115.600,00||
+|**2**|**25**|TREBALLS REALITZATS PER ADMINISTRACIONS PÚBLIQUES|||273.476,23||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|2|||401.576,23|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_|||||
+|**2**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.|||9.500,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|2|||9.500,00|
+|||**2**<br>**TOTAL DEL ÀREA DE DESPESA**||**454.688,34**|||
+||||||**Total General. . . .**|**5.942.803,28**|
+
+<!-- pàgina 5 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+
+_17/12/2025_ 
+
+_Pàg._ 
+
+_5_ 
+
+_13:20:57_ 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+# **PRESSUPOST** 
+
+**2026** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>3<br>PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PRE|FERENT.||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Dnminió dl nt|||TOTA|LS|
+|DESPESA||eoac es cocepes|||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_|||||
+|**3**|**13**|PERSONAL LABORAL.|||699.842,58||
+|**3**|**14**|ALTRE PERSONAL.|||17.000,00||
+|**3**|**15**|INCENTIUS AL RENDIMENT.|||4.500,00||
+|**3**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.|||259.941,76||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|3|||981.284,34|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_|||||
+|**3**|**20**|ARRENDAMENTS I CÀNONS.|||9.900,00||
+|**3**|**21**|ARRANJAMENTS, MANTENIMENT I CONSERVACIÓ.|||113.100,00||
+|**3**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.|||1.293.400,00||
+|**3**|**23**|INDEMNITZACIONS PER RAÓ DEL SERVEI.|||200,00||
+|**3**|**25**|TREBALLS REALITZATS PER ADMINISTRACIONS PÚBLIQUES|||15.500,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|3|||1.432.100,00|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_|||||
+|**3**|**45**|A COMUNITATS AUTÒNOMES.|||4.400,00||
+|**3**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.|||97.700,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|3|||102.100,00|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_|||||
+|**3**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.|||325.000,00||
+|**3**|**63**|INV DE REPOS ASSOCIADA AL FUNCIONAMENT OPERAT DELS SERV|||490.000,00||
+|**3**|**68**|DESPESES EN INVERSIONS DE BÉNS PATRIMONIALS.|||15.000,00||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|3|||830.000,00|
+|||**3**<br>**TOTAL DEL ÀREA DE DESPESA**||**3.345.484,34**|||
+
+<!-- pàgina 6 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+
+_17/12/2025 Pàg._ 
+
+_13:20:57_ 
+
+_6_ 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+# **PRESSUPOST 2026** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA|3<br>PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.|||
+|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE||Denominació dels conceptes|TOT<br>PER ARTICLE|ALS<br>PER CAPÍTOL|
+|||||**Total General. . . .**|**9.288.287,62**|
+
+<!-- pàgina 7 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+
+_17/12/2025_ 
+
+_13:20:57_ 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_Pàg._ 
+
+_7_ 
+
+**PRESSUPOST 2026** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DE|SPESA<br>4<br>ACTUACIONS DE CARÀCTER ECONÒMIC.|||||
+|---|---|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE||Denominació dels conceptes|||TOTA|LS|
+|DESPESA||||||PER ARTICLE|PER CAPÍTOL|
+|||_CAPÍTOL_|DESPESES DE PERSONAL.<br>_1_|||||
+|**4**|**13**|PERSONAL L|ABORAL.|||31.807,79||
+|**4**|**15**|INCENTIUS A|L RENDIMENT.|||500,00||
+|**4**|**16**|QUOTES, PR|ESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.|||11.768,88||
+||||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|4|||44.076,67|
+|||_CAPÍTOL_|DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_|||||
+|**4**|**22**|MATERIAL, S|UBMINISTRAMENTS I ALTRES.|||33.500,00||
+||||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|4|||33.500,00|
+|||_CAPÍTOL_|TRANSFERÈNCIES CORRENTS.<br>_4_|||||
+|**4**|**46**|A ENTITATS|LOCALS.|||16.300,00||
+|**4**|**48**|A FAMÍLIES I|INSTITUCIONS SENSE FINS DE LUCRE.|||6.500,00||
+||||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|4|||22.800,00|
+|||_CAPÍTOL_|INVERSIONS REALS.<br>_6_|||||
+|**4**|**62**|INVERSIÓ N|OVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.|||4.000,00||
+||||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|4|||4.000,00|
+||||**4**<br>**TOTAL DEL ÀREA DE DESPESA**||**104.376,67**|||
+|||||||**Total General. . . .**|**9.392.664,29**|
+
+<!-- pàgina 8 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+
+_17/12/2025_ 
+
+_13:20:57_ 
+
+_Pàg._ 
+
+_8_ 
+
+**PRESSUPOST 2026** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>9<br>ACTUACIONS DE CARÀCTER GENERAL.||||
+|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Denominació dels conceptes||TOTA|LS|
+|DESPESA||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_||||
+|**9**|**10**|ÒRGANS DE GOVERN I PERSONAL DIRECTIU.||108.487,54||
+|**9**|**12**|PERSONAL FUNCIONARI.||359.935,74||
+|**9**|**13**|PERSONAL LABORAL.||223.131,49||
+|**9**|**15**|INCENTIUS AL RENDIMENT.||16.200,00||
+|**9**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||263.050,25||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|9||970.805,02|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_||||
+|**9**|**20**|ARRENDAMENTS I CÀNONS.||14.000,00||
+|**9**|**21**|ARRANJAMENTS, MANTENIMENT I CONSERVACIÓ.||43.800,00||
+|**9**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.||393.798,61||
+|**9**|**23**|INDEMNITZACIONS PER RAÓ DEL SERVEI.||15.700,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|9||467.298,61|
+|||DESPESES FINANCERES.<br>_3_<br>_CAPÍTOL_||||
+|**9**|**35**|INTERESSOS DE DEMORA I ALTRES DESPESES FINANCERES.||22.000,00||
+|||TOTAL CAPÍTOL<br>3<br>DEL ÀREA DE DESPESA|9||22.000,00|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_||||
+|**9**|**46**|A ENTITATS LOCALS.||32.275,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|9||32.275,00|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_||||
+|**9**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.||152.000,00||
+|**9**|**63**|INV DE REPOS ASSOCIADA AL FUNCIONAMENT OPERAT DELS SERV||52.807,31||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|9||204.807,31|
+|||ACTIUS FINANCERS.<br>_8_<br>_CAPÍTOL_||||
+
+<!-- pàgina 9 -->
+
+**AJUNTAMENT DE CELRÀ** 
+
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_17/12/2025_ 
+
+_17/12/2025 13:20:57 Pàg. 9_ **PRESSUPOST 2026** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA|9<br>ACTUACIONS DE CARÀCTER GENERAL.||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE||Denominació dels conceptes||TOTA<br>PER ARTICLE|LS<br>PER CAPÍTOL|
+|**9**|**83**|CONCESSIÓ DE PRÉSTE|CS FORA DEL SECTOR PÚBLIC.||15.000,00||
+||||TOTAL CAPÍTOL<br>8<br>DEL ÀREA DE DESPESA|9||15.000,00|
+||||**9**<br>**TOTAL DEL ÀREA DE DESPESA**|**1.712.185,94**|||
+||||||**Total General. . . .**|**11.104.850,23**|
+

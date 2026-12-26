@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "08208",
+  "nom": "Sant Esteve Sesrovires",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "https://www.sesrovires.cat",
+  "slug_portal": "santestevesesrovires"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2006-5d90c8",
+   "titol": "Ajuntament de Sant Esteve Sesrovires, personal laboral",
+   "data": "2006-11-15",
+   "url": "https://cido.diba.cat/convenis_collectius/7448",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_10_20011001_DOGC_20011001_022_024.pdf",
+   "fitxer": "documents/CV-2006-5d90c8.md",
+   "pagines": 3,
+   "paraules": 3957,
+   "sha256": "2ea6f8f62be4c7a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2002-3ba556",
+   "titol": "Patronat Municipal de Sant Esteve Sesrovires, personal laboral",
+   "data": "2002-09-05",
+   "url": "https://cido.diba.cat/convenis_collectius/8443",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_09_20020905_DOGC_20020905_020_022.pdf",
+   "fitxer": "documents/CV-2002-3ba556.md",
+   "pagines": 3,
+   "paraules": 3792,
+   "sha256": "364393f2312907f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2002-ca5b62",
+   "titol": "Ajuntament de Sant Esteve Sesrovires, personal funcionari",
+   "data": "2002-01-18",
+   "url": "https://cido.diba.cat/convenis_collectius/7692",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_01_20020118_DOGC_20020118_024_026.pdf",
+   "fitxer": "documents/CV-2002-ca5b62.md",
+   "pagines": 3,
+   "paraules": 4026,
+   "sha256": "9f520a108b65e75a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

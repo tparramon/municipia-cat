@@ -1,0 +1,1305 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--b76ebb"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08213"
+titol: "pressupost despeses 2016"
+url: "https://santfruitosdebages.eadministracio.cat/preview-document/56974a54-ef02-47b3-946b-2a43961a5399"
+pdf: "https://santfruitosdebages.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoploFcDg5KtwVus0bR5pSz2saUmZoblNAHdmg2Q0k0hm2hQgLu5Y-xGJJGNRL5hRmxBcahb6P1Bdm4H3A-xDMwC8Scky_3ADzNN4HwGE_DBeifvwTxq8bu7uuePJtzBaUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 33
+paraules: 8431
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció_ 
+
+_05/05/2016_ 
+
+_6:16:43PM_ 
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_Pàg._ 
+
+_1_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+||Classifica|ció|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|10000|912|13|RETRIBUCIONS CÀRRECS ELECTES|179.999,82|||||
+|**10000**|||**Retribucions bàsiques**||**179.999,82**||||
+|**100**|||**Retribucions bàsiques i altres remuneracions dels**<br>**membres**|||**179.999,82**|||
+|**10**|||**Òrgans de govern i personal directiu**||||**179.999,82**||
+|12000|150|13|SOUS DEL GRUP A1|44.472,66|||||
+|12000|920|13|SOUS DEL GRUP A1|65.704,04|||||
+|**12000**|||**Sous del Grup A1**||**110.176,70**||||
+|12001|150|13|SOUS GRUP A2|26.071,20|||||
+|12001|1501|13|SOUS DEL GRUP A2 (PPO DIBA)||||||
+|12001|231|13|COMPLEMENT ESPECIFIC|13.534,66|||||
+|12001|920|13|SOUS DEL GRUP A2|119.409,79|||||
+|**12001**|||**Sous del Grup A2**||**159.015,65**||||
+|12003|132|13|SOUS DEL GRUP C1|169.724,94|||||
+|12003|150|13|SOUS DEL GRUP C1|39.935,28|||||
+|12003|330|13|SOUS GRUP C1|17.471,69|||||
+|12003|920|13|SOUS DEL GRUP C1|106.160,02|||||
+|**12003**|||**Sous del Grup C1**||**333.291,93**||||
+|12004|132|13|SOUS DEL GRUP C2||||||
+|12004|330|13|SOUS DEL GRUP C2|10.174,49|||||
+|12004|920|13|SOUS DEL GRUP C2|10.718,97|||||
+|12004|9201|13|SOUS DEL GRUP C2 (PPO DIBA)|784,99|||||
+|**12004**|||**Sous del Grup C2**||**21.678,45**||||
+|12005|132|13|SOUS DEL GRUP E|7.755,44|||||
+||||Sumen els crèdits . . .|811.917,99|804.162,55|179.999,82|179.999,82||
+
+<!-- pàgina 2 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_Pàg._ 
+
+_2_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+||Classifica|ció|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|12005|231|13|SOUS DEL GRUP AP|3.102,18|||||
+|12005|920|13|SOUS DEL GRUP E|7.755,44|||||
+|**12005**|||**Sous del Grup E**||**18.613,06**||||
+|12006|132|13|TRIENNIS|5.517,92|||||
+|12006|150|13|TRIENNIS|12.276,60|||||
+|12006|231|13|TRIENIS|1.260,44|||||
+|12006|330|13|TRIENIS|364,88|||||
+|12006|920|13|TRIENIS|32.183,43|||||
+|**12006**|||**Triennis**||**51.603,27**||||
+|12009|920|13|RECUPERACIÓ DE LA PAGA EXTRAORDINÀRIA DE<br>DESEMBRE 2012|36.753,86|||||
+|**12009**|||**Altres retribucions bàsiques**||**36.753,86**||||
+|**120**|||**Retribucions bàsiques**|||**731.132,92**|||
+|12100|132|13|COMPLEMENT DE DESTI|77.943,18|||||
+|12100|150|13|COMPLEMENT DE DESTI|61.921,58|||||
+|12100|1501|13|COMPLEMENT DE DESTI (PPO DIBA)||||||
+|12100|231|13|COMPLEMENT DE DESTI|20.441,83|||||
+|12100|330|13|COMPLEMENT DE DESTI|11.809,96|||||
+|12100|920|13|COMPLEMENT DE DESTI|171.316,51|||||
+|12100|9201|13|COMPLEMENT DE DESTI (PPO DIBA)|341,47|||||
+|**12100**|||**Complement de destinació**||**343.774,53**||||
+|12101|132|13|COMPLEMENT ESPECIFIC|189.386,40|||||
+|12101|150|13|COMPLEMENT ESPECIFIC|100.503,76|||||
+|12101|1501|13|COMPLEMENT ESPECIFIC (PPO DIBA)||||||
+||||Sumen els crèdits . . .|1.544.797,43|1.254.907,27|911.132,74|179.999,82||
+
+<!-- pàgina 3 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_Pàg._ 
+
+_3_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+||Classifica|ció|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|12101|231|13|SOUS DEL GRUP A2|34.762,03|||||
+|12101|330|13|COMPLEMENT ESPECIFIC|18.111,35|||||
+|12101|920|13|COMPLEMENT ESPECIFIC|283.540,63|||||
+|12101|9201|13|COMPLEMENT ESPECIFIC (PPO DIBA)|362,56|||||
+|**12101**|||**Complement específic**||**626.666,73**||||
+|12103|132|13|ALTRES COMPLEMENTS|25.373,46|||||
+|**12103**|||**Altres complements**||**25.373,46**||||
+|**121**|||**Retribucions complementàries**|||**995.814,72**|||
+|**12**|||**Personal Funcionari**||||**1.726.947,64**||
+|13000|150|13|RETRIBUCIONS BASIQUES|156.274,54|||||
+|13000|231|13|RETRIBUCIONS BASIQUES|50.044,54|||||
+|13000|323|13|RETRIBUCIONS BASIQUES|140.902,99|||||
+|13000|330|13|RETRIBUCIONS BASIQUES|48.613,10|||||
+|13000|342|13|RETRIBUCIONS BASIQUES|7.755,44|||||
+|13000|920|13|RETRIBUCIONS BASIQUES|2.620,91|||||
+|**13000**|||**Retribucions bàsiques**||**406.211,52**||||
+|13001|150|13|HORES EXTRAORDINARIES|8.000,00|||||
+|13001|323|13|HORES EXTRAORDINARIES|100,00|||||
+|13001|330|13|HORES EXTRAORDINARIES|1.900,00|||||
+|13001|342|13|HORES EXTRAORDINARIES|1.200,00|||||
+|**13001**|||**Hores extraordinàries**||**11.200,00**||||
+|13002|150|13|ALTRES REMUNERACIONS-COMPLEMENTARIES|188.719,20|||||
+|13002|231|13|ALTRES REMUNERACIONS-COMPLEMENTARIES|77.617,62|||||
+|13002|323|13|ALTRES REMUNERACIONS-COMPLEMENTARIES|166.071,39|||||
+||||Sumen els crèdits . . .|2.756.767,19|2.324.358,98|1.906.947,46|1.906.947,46||
+
+<!-- pàgina 4 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_Pàg._ 
+
+_4_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+||Classific|ació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|13002|330|13|ALTRES REMUNERACIONS-COMPLEMENTARIES|69.866,29|||||
+|13002|342|13|ALTRES REMUNERACIONS-COMPLEMENTARIES|11.360,44|||||
+|13002|920|13|ALTRES REMUNERACIONS-COMPLEMENTARIES|2.716,10|||||
+|**13002**|||**Altres remuneracions**||**516.351,04**||||
+|13006|920|13|RECUPERACIÓ DE LA PAGA EXTRAORDINARIA DE<br>DESEMBRE 2012|16.441,60|||||
+|**13006**|||**ENDARRERIMENTS PAGA EXTRA ESTIU 2013**<br>**PERSONAL RESIDÈNCIA**||**16.441,60**||||
+|**130**|||**Laboral Fix**|||**950.204,16**|||
+|13100|150|13|RETRIBUCIONS PERSONAL LABORAL TEMPORAL|17.447,36|||||
+|13100|231|13|RETRIBUCIONS PERSONAL LABORAL TEMPORAL|25.479,79|||||
+|13100|323|13|RETRIBUCIONS PERSONAL LABORAL TEMPORAL|56.300,16|||||
+|13100|330|13|RETRIBUCIONS PERSONAL LABORAL TEMPORAL|7.080,26|||||
+|13100|342|13|RETRIBUCIONS PERSONAL LABORAL TEMPORAL|1,00|||||
+|13100|433|13|RETRIBUCIONS PERSONAL LABORAL<br>DESENVOLUPAMENT EMPRESARIAL|26.632,54|||||
+|**13100**|||**RETR. LABORAL EVENTUAL**||**132.941,11**||||
+|13101|231|13|HORES EXTRAORDINARIES|60,00|||||
+|13101|231|33|PPO DIPUTACIÓ DE BARCELONA|3.523,26|||||
+|13101|433|13|HORES EXTRAORDINARIES|1.200,00|||||
+|**13101**|||**HORES EXTRAORDINARIES PERSONAL LABORAL**||**4.783,26**||||
+|13104|920|13|RETRIBUCIONS LABORAL TEMPORAL SERVEIS<br>GENERALS (PPO LOCALS)|1,00|||||
+|**13104**|||**LABORAL TEMPORAL.**||**1,00**||||
+|13106|150|13|RETRIBUCIONS PERSONAL LABORAL TEMPORAL<br>URBANISME (PPO DIPU)|4.181,07|||||
+|13106|342|13|<br>RETRIBUCIONS PERSONAL LABORAL TEMPORAL<br>(PPOO DIBA)||||||
+||||Sumen els crèdits . . .|2.999.058,06|2.994.876,99|2.857.151,62|1.906.947,46||
+
+<!-- pàgina 5 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_Pàg._ 
+
+_5_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+||Classific|ació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**13106**|||**RETRIBUCIONS PERSONAL LABORAL TEMPORAL**<br>**PPOO DIBA**||**4.181,07**||||
+|**131**|||**Laboral temporal**|||**141.906,44**|||
+|**13**|||**Personal Laboral**||||**1.092.110,60**||
+|15100|132|13|GRATIFICACIONS SEGURETAT CIUTADANA|26.000,00|||||
+|15100|150|13|GRATIFICACIONS URBANISME|1.800,00|||||
+|15100|330|13|GRATIFICACIONS CULTURA|1.500,00|||||
+|15100|920|13|GRATIFICACIONS SERVEIS GENERALS|1.500,00|||||
+|**15100**|||**GRATIFICACIONES FUNCIONARIOS**||**30.800,00**||||
+|**151**|||**Gratificacions**|||**30.800,00**|||
+|**15**|||**Incentius al rendiment**||||**30.800,00**||
+|16000|132|13|SEGURETAT SOCIAL SEGURETAT CIUTADANA|147.902,28|||||
+|16000|150|13|SEGURETAT SOCIAL URBANISME|216.265,32|||||
+|16000|231|13|SEGURETAT SOCIAL SERVEIS SOCIALS|65.855,35|||||
+|16000|323|13|SEGURETAT SOCIAL EDUCACIÓ|115.425,08|||||
+|16000|330|11|SEGURETAT SOCIAL CULTURA|54.210,64|||||
+|16000|342|13|SEGURETAT SOCIAL ESPORTS|7.435,61|||||
+|16000|433|13|SEGURETAT SOCIAL DESENVOLUPAMENT<br>EMPRESARIAL|9.114,85|||||
+|16000|912|13|SEGURETAT SOCIAL CÀRRECS ELECTES|58.589,94|||||
+|16000|920|13|SEGURETAT SOCIAL SERVEIS GENERALS|213.209,71|||||
+|**16000**|||**Seguretat Social**||**888.008,78**||||
+|16001|150|13|SEGURETAT SOCIAL URBANISME (PPO DIBA)|1.580,45|||||
+|16001|231|33|SEGURETAT SOCIAL SERVEIS SOCIALS (PPO DIBA)|1.222,57|||||
+|16001|342|13|SEGURETAT SOCIAL PPOO DIBA||||||
+||||Sumen els crèdits . . .|3.920.669,86|3.917.866,84|3.029.858,06|3.029.858,06||
+
+<!-- pàgina 6 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_6_ 
+
+|PRESS|UPOST|DE DESP|ESES DE<br>2016||( Classificaci|ó econòmica )||_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+||Classific|ació||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|16001|9201|13|SEGURETAT SOCIAL SERVEIS GENERALS (PPO DIBA)|475,00|||||
+|**16001**|||**SEGURETAT SOCIAL PPOO DIBA**||**3.278,02**||||
+|16008|920|13|ASSISTENCIA MEDICA FUNCIONARIS I BENEFICIARIS|8.000,00|||||
+|**16008**|||**Assistència medicofarmacèutica**||**8.000,00**||||
+|**160**|||**Quotes socials**|||**899.286,80**|||
+|16200|920|13|FORMACIÓ I PERFECCIONAMENT PERSONAL|8.000,00|||||
+|**16200**|||**Formació i perfeccionament del personal**||**8.000,00**||||
+|16205|920|13|ASSEGURANCES SOCIALS|10.000,00|||||
+|**16205**|||**Assegurances**||**10.000,00**||||
+|16209|221|13|ALTRES DESPESES SOCIALS (LOTS DE NADAL)|2.500,00|||||
+|**16209**|||**D'altres despeses socials**||**2.500,00**||||
+|**162**|||**Despeses socials del personal**|||**20.500,00**|||
+|**16**|||**Quotes, prestacions i despeses socials a càrrec de**<br>**l'ocupado**||||**919.786,80**||
+|**1**|||**DESPESES DE PERSONAL**|||||**3.949.644,86**|
+||||Sumen els crèdits . . .|3.949.644,86|3.949.644,86|3.949.644,86|3.949.644,86|3.949.644,86|
+
+<!-- pàgina 7 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_7_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) _Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|20000|150|12|LLOGUERS SOL URBA, TERRENYS I ALTRES||||||
+|20000|150|14|LLOGUERS SOL URBA, TERRENYS I ALTRES|16.333,75|||||
+|**20000**|||**LLOGUERS SOL URBA, TERRENYS I ALTRES**||**16.333,75**||||
+|**200**|||**Arrendaments de terrenys i béns naturals**|||**16.333,75**|||
+|20200|920|14|LOGUERS D'EDIFICIS I ALTRES CONSTRUC|47.517,60|||||
+|**20200**|||**LOGUERS D'EDIFICIS I ALTRES CONSTRUC**||**47.517,60**||||
+|20201|920|12|CESSIO D'US SALA DE LA COOPERATIVA L'AGRICOLA||||||
+|**20201**|||**CESSIO D'US SALA DE LA COOPERATIVA L'AGRICOLA**||||||
+|**202**|||**Arrendaments d'edificis i altres construccions**|||**47.517,60**|||
+|20300|920|14|LLOGUERS MAQUINARIA, INSTAL. I ESTRIS|10.000,00|||||
+|**20300**|||**LLOGUERS MAQUINARIA, INSTAL. I ESTRIS**||**10.000,00**||||
+|**203**|||**Arrendaments de maquinària, instal·lacions i utillatge**|||**10.000,00**|||
+|20400|132|16|LLOGUERS DE MATERIAL DE TRANSPORT POLICIA|15.619,20|||||
+|20400|920|14|LLOGUERS DE MATERIAL DE TRANSPORT|13.570,38|||||
+|**20400**|||**LLOGUERS DE MATERIAL DE TRANSPORT**||**29.189,58**||||
+|**204**|||**Arrendaments de material de transport**|||**29.189,58**|||
+|20600|920|12|LLOGUERS EQUIPS INFORMATICS I SOFTWARE||||||
+|20600|920|14|LLOGUERS EQUIPS INFORMATICS I SOFTWARE|32.420,15|||||
+|**20600**|||**LLOGUERS EQUIPS INFORMATICS I SOFTWARE**||**32.420,15**||||
+|**206**|||**Arrendaments d'equips per a processos d'informació**|||**32.420,15**|||
+|20800|920|14|LLOGUER FOTOCOPIADORES|19.054,59|||||
+|**20800**|||**LLOGUER FOTOCOPIADORES**||**19.054,59**||||
+|**208**|||**Arrendaments d'altre immobilitzat material**|||**19.054,59**|||
+|20900|920|14|CÀNONS.|100,00|||||
+||||Sumen els crèdits . . .|4.104.260,53|4.104.160,53|4.104.160,53|3.949.644,86|3.949.644,86|
+
+<!-- pàgina 8 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_Pàg._ 
+
+_8_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**20900**|||**CÀNONS.**||**100,00**||||
+|**209**|||**Cànons**|||**100,00**|||
+|**20**|||**Arrendaments i cànons**||||**154.615,67**||
+|21000|150|22|R.,M.I C.INFRAESTRUCTURA ETC.|71.000,00|||||
+|**21000**|||**R.,M.I C.INFRAESTRUCTURA ETC.**||**71.000,00**||||
+|21001|171|22|R.,M. I C.INFRAESTRUCTURA ETC.(JARDINS).|7.000,00|||||
+|**21001**|||**R.,M. I C.INFRAESTRUCTURA ETC.(JARDINS).**||**7.000,00**||||
+|21002|151|22|PLA D'APARCAMENTS (MANTENIMENT)|5.000,00|||||
+|**21002**|||**PLA D'APARCAMENTS**||**5.000,00**||||
+|21004|161|22|MANTENIMENT CLAVAGUERAM|1,00|||||
+|**21004**|||**MANTENIMENT CLAVAGUERAM**||**1,00**||||
+|21005|161|22|SERVEI MANTENIMENT SUBMINISTRAMENT D'AIGUA|1,00|||||
+|**21005**|||**SERVEI MANTENIMENT SUBMINISTRAMENT D'AIGUA**||**1,00**||||
+|**210**|||**Infraestructures i béns naturals**|||**83.002,00**|||
+|21200|231|33|ARRANJAMENT HABITATGES GENT GRAN|800,00|||||
+|21200|920|22|R., M., I. EDIFICIS I ALTRES CONSTRUCCIONS|75.000,00|||||
+|**21200**|||**R., M., I. EDIFICIS I ALTRES CONSTRUCCIONS**||**75.800,00**||||
+|21201|323|22|PAVIMENT PATI ESCOLA MONSENYOR GIBERT|13.000,00|||||
+|21201|323|32|PAVIMENT PATI ESCOLA MONSENYOR GIBERT||||||
+|21201|920|22|CONTRACTES MANTENIM ANUAL INSTAL.L<br>TÈRMIQUES EDIFICIS MUNICI|4.500,00|||||
+|**21201**|||**PAVIMENT PATI ESCOLA MONSENYOR GIBERT**||**17.500,00**||||
+|21202|920|22|CONTRACTE MANTEN ANUAL INSTAL.L PROTEC<br>CONTRA INCENDIS I SEG|6.000,00|||||
+|**21202**|||**CONTRACTE MANTEN ANUAL INSTAL.L PROTEC**<br>**CONTRA INCENDIS I SEG**||**6.000,00**||||
+||||Sumen els crèdits . . .|4.286.562,53|4.286.562,53|4.187.262,53|4.104.260,53|3.949.644,86|
+
+<!-- pàgina 9 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_Pàg._ 
+
+_9_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|21203|920|22|CONTRACTES MANTEN ANUAL INSTAL ELECTRIQ EDIF<br>MUNICIPALS|5.000,00|||||
+|**21203**|||**CONTRACTES MANTEN ANUAL INSTAL ELECTRIQ EDIF**<br>**MUNICIPALS**||**5.000,00**||||
+|21204|1521|22|REFORMA I MANTENIMENT HABITATGES SOCIALS|36.000,00|||||
+|**21204**|||**REFORMA I MANTENIMENT HABITATGES SOCIALS**||**36.000,00**||||
+|**212**|||**Edificis i altres construccions**|||**140.300,00**|||
+|21300|920|22|R., M., I. MAQUINARIA, ETC.|25.000,00|||||
+|**21300**|||**R., M., I. MAQUINARIA, ETC.**||**25.000,00**||||
+|**213**|||**Maquinària, instal·lacions tècniques i utillatge**|||**25.000,00**|||
+|21400|920|12|REPARAC. MANTEN. MATERIAL TRANSPORTE||||||
+|21400|920|14|REPARAC. MANTEN. MATERIAL TRANSPORT|12.000,00|||||
+|**21400**|||**REPARAC. MANTEN. MATERIAL TRANSPORTE**||**12.000,00**||||
+|**214**|||**Elements de transport**|||**12.000,00**|||
+|21500|151|22|R.,M.,I. MOBILIARI, ETC|1.000,00|||||
+|21500|171|22|R.,M.,I. MOBILIARI, ETC|7.000,00|||||
+|21500|920|14|R.,M.,I. MOBILIARI, ETC|1.000,00|||||
+|**21500**|||**R.,M.,I. MOBILIARI, ETC**||**9.000,00**||||
+|21501|320|22|TOLDOS PATI LLAR D'INFANTS|6.000,00|||||
+|**21501**|||**TOLDOS PATI LLAR D'INFANTS**||**6.000,00**||||
+|21502|320|22|PERSIANES MONSENYOR GIBERT|10.000,00|||||
+|**21502**|||**PERSIANES MONSENYOR GIBERT**||**10.000,00**||||
+|**215**|||**Mobiliari**|||**25.000,00**|||
+|21600|920|14|REPARA. MANTEN. EQUIPS INFORMATICS|3.000,00|||||
+|**21600**|||**REPARA. MANTEN. EQUIPS INFORMATICS**||**3.000,00**||||
+||||Sumen els crèdits . . .|4.392.562,53|4.392.562,53|4.389.562,53|4.104.260,53|3.949.644,86|
+
+<!-- pàgina 10 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_10_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**216**|||**Equips per a processos d'informació**|||**3.000,00**|||
+|**21**|||**Reparacions, manteniment i conservació**||||**288.302,00**||
+|22000|912|14|Ordinari no inventariable||||||
+|22000|920|12|ORDINARI NO INVENTARIABLE||||||
+|22000|920|14|MAT OFICINA NO INVENTARIABLE|12.000,00|||||
+|**22000**|||**Ordinari no inventariable**||**12.000,00**||||
+|22001|920|12|PREMSA, REVISTES I ALTRES PUBLICACIONS||||||
+|22001|920|17|PREMSA, REVISTES, LLIBRES ETC|4.000,00|||||
+|**22001**|||**Premsa, revistes, llibres i altres publicacions**||**4.000,00**||||
+|22002|920|14|Material informàtic no inventariable|4.500,00|||||
+|**22002**|||**Material informàtic no inventariable**||**4.500,00**||||
+|**220**|||**Material d'oficina**|||**20.500,00**|||
+|22100|165|14|SUBMINISTRAMENT ENERGIA ELECTRICA|263.000,00|||||
+|22100|1721|24|ACTUACIONS EFICIÈNCIA ENERGÈTICA: PAES|14.000,00|||||
+|22100|920|14|Energia elèctrica|185.000,00|||||
+|**22100**|||**ACTUACIONS EFICIÈNCIA ENERGÈTICA: PAES**||**462.000,00**||||
+|22101|920|14|SUBMINISTRAMENT AIGUA|42.000,00|||||
+|**22101**|||**Aigua**||**42.000,00**||||
+|22102|920|14|SUBMINISTRAMENT GAS|41.000,00|||||
+|**22102**|||**Gas**||**41.000,00**||||
+|22103|920|14|SUBMINISTRAMENT COMBUSTIBLES I CARBURANTS|20.000,00|||||
+|**22103**|||**Combustibles i carburants**||**20.000,00**||||
+|22104|132|11|VESTUARI||||||
+|22104|132|16|SUBMINISTRAMENT VESTUARI|9.500,00|||||
+||||Sumen els crèdits . . .|4.987.562,53|4.978.062,53|4.413.062,53|4.392.562,53|3.949.644,86|
+
+<!-- pàgina 11 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_11_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22104|920|22|SUBMINISTRAMENT VESTUARI|9.500,00|||||
+|**22104**|||**Vestuari**||**19.000,00**||||
+|22105|334|32|PRODUCTES ALIMENTARIS CULTURA|500,00|||||
+|22105|341|31|PRODUCTES ALIMENTARIS||||||
+|22105|341|36|PRODUCTES ALIMENTARIS ESPORTS|500,00|||||
+|22105|920|14|SUBMINISTRAMENT PROD. ALIMENTICIS|600,00|||||
+|**22105**|||**Productes alimentaris**||**1.600,00**||||
+|22106|920|33|SUBMINISTRAMENT PRODUCTES FARMACÈUTICS I<br>MATERIAL SANITARI.|1.000,00|||||
+|**22106**|||**Productes farmacèutics i material sanitari**||**1.000,00**||||
+|22110|920|22|SUBMINISTRAMENT PRODUCTES DE NETEJA I<br>ACONDICIONAMENT|9.000,00|||||
+|**22110**|||**Productes de neteja i sanejament**||**9.000,00**||||
+|22112|920|17|COMPRA DE PANTALLES ELECTRONIQUES<br>INFORMATIVES|5.000,00|||||
+|**22112**|||**Subministraments de material electrònic, elèctric i de**<br>**telec**||**5.000,00**||||
+|22199|132|16|ALTRES SUBMINISTRAMENTS SEGURETAT<br>CIUTADANA|3.500,00|||||
+|22199|151|22|ALTRES SUBMINISTRAMENTS URBANISME I BRIGADA|1.200,00|||||
+|22199|231|33|ALTRES SUBMINISTRAMENTS SERVEIS SOCIALS|1.500,00|||||
+|22199|323|32|ALTRES SUBMINISTRAMENTS||||||
+|22199|323|38|ALTRES SUBMINISTRAMENTS ENSENYAMENT I LLAR<br>D'INFANTS|9.000,00|||||
+|22199|3321|32|DESPESES CEDRO (PRESTECS BIBLIOTECA)|1.500,00|||||
+|22199|333|32|ALTRES DESPESES MUSEU|685,00|||||
+|22199|341|31|ALTRES SUBMINISTRAMENTS||||||
+|22199|341|36|ALTRES SUBMINISTRAMENTS ESPORTS|12.000,00|||||
+||||Sumen els crèdits . . .|5.043.047,53|5.013.662,53|4.413.062,53|4.392.562,53|3.949.644,86|
+
+<!-- pàgina 12 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_12_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22199|920|14|ALTRES SUBMINISTRAMENT SERVEIS GENERALS|1.000,00|||||
+|22199|920|22|SUBMINIST I COL.LOC BARANES I PROTECCIONS<br>GRADERIES PAVELLÓ|5.000,00|||||
+|**22199**|||**Altres subministraments**||**35.385,00**||||
+|**221**|||**Subministraments**|||**635.985,00**|||
+|22200|334|17|ALTRES TREBALLS I SERVEIS DE RADIO|25.000,00|||||
+|22200|912|14|COMUNICACIONS TELEFONIQUES|3.000,00|||||
+|22200|920|14|COMUNICACIONS TELEFONIQUES|47.052,37|||||
+|**22200**|||**Serveis de telecomunicacions**||**75.052,37**||||
+|22201|920|14|COMUNICACIONS POSTALS|10.000,00|||||
+|**22201**|||**Postals**||**10.000,00**||||
+|**222**|||**Comunicacions**|||**85.052,37**|||
+|22300|920|14|TRANSPORTS URGENTS DE NOTIFICACIONS O<br>MATERIAL|400,00|||||
+|**22300**|||**TRANSPORTS**||**400,00**||||
+|22301|231|33|TRANSPORT SERVEIS SOCIALS|500,00|||||
+|22301|338|32|TRANSPORT VIATGE ALCALA DEL VALLE|4.250,00|||||
+|22301|341|36|TRANSPORT ESPORTS|1.500,00|||||
+|**22301**|||**TRANSPORT VIATGE ALCALA DEL VALLE**||**6.250,00**||||
+|**223**|||**Transports**|||**6.650,00**|||
+|22402|920|14|ASSEGURANCES EDIFICIS|12.770,00|||||
+|**22402**|||**ASSEGURANCES EDIFICIS**||**12.770,00**||||
+|22404|920|14|ASSEGURANCES VEHICLES|11.500,00|||||
+|**22404**|||**ASSEGURANCES VEHICLES**||**11.500,00**||||
+|22409|920|14|ALTRES ASSEGURANCES|18.000,00|||||
+||||Sumen els crèdits . . .|5.183.019,90|5.165.019,90|5.140.749,90|4.392.562,53|3.949.644,86|
+
+<!-- pàgina 13 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_13_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**22409**|||**ALTRES ASSEGURANCES**||**18.000,00**||||
+|**224**|||**Primes d'assegurances**|||**42.270,00**|||
+|22500|920|14|TRIBUTS ESTATALS|1.000,00|||||
+|**22500**|||**Tributs estatals**||**1.000,00**||||
+|22501|920|14|TRIBUTS GENERALITAT|1.000,00|||||
+|**22501**|||**Tributs de les comunitats autònomes**||**1.000,00**||||
+|**225**|||**Tributs**|||**2.000,00**|||
+|22601|912|11|ATENCIONS PROTOCOL·LARIES I REPRESENTATIVES|8.000,00|||||
+|**22601**|||**Atencions protocol·làries i representatives**||**8.000,00**||||
+|22602|920|17|PUBLICITAT I PROPAGANDA DIARIS DIFUSIÓ GENERAL|11.500,00|||||
+|**22602**|||**Publicitat i propaganda**||**11.500,00**||||
+|22603|920|11|PUBLICITAT I PROPAGANDA EN DIARIS OFICIALS|11.000,00|||||
+|**22603**|||**Publicació en Diaris Oficials**||**11.000,00**||||
+|22604|920|12|DESPESES DIVERSES PER CONCEPTES JURIDICS I<br>CONTENCIOSOS|20.000,00|||||
+|**22604**|||**Jurídics, contenciosos**||**20.000,00**||||
+|22609|326|38|ACTIVITATS ESCOLARS DIVERSES:HORT VISITA|2.500,00|||||
+|22609|3321|32|ALTRES DESPESES ACTIV CULTURALS BIBLIOTECA I<br>ARXIU HISTÒRIC|12.825,00|||||
+|22609|334|32|ALTRES DESPESES ACTIVITATS CULTURALS|23.000,00|||||
+|22609|337|36|DESPESES PER LA CIUTAT DEL BASQUET 2016|23.990,00|||||
+|22609|341|31|ACTIVITATS CULTURALS I ESPORTIVES||||||
+|22609|341|36|ALTRES DESPESES ACTIVITATS ESPORTIVES|12.000,00|||||
+|**22609**|||**Activitats culturals i esportives**||**74.315,00**||||
+|22699|132|16|ALTRES DESPESES SEGURETAT CIUTADANA|9.600,00|||||
+||||Sumen els crèdits . . .|5.319.434,90|5.309.834,90|5.185.019,90|4.392.562,53|3.949.644,86|
+
+<!-- pàgina 14 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_14_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22699|151|11|EXECUCIONS SUBSIDIARIES|1,00|||||
+|22699|170|24|ALTRES DESPESES DE MEDI AMBIENT|15.115,00|||||
+|22699|241|24|ALTRES DESPESES DIVERSES||||||
+|22699|326|38|PROGRAMA PER ENSENYAMENT PER EL CURS DE<br>PREPARACIÓ ESO|16.000,00|||||
+|22699|334|18|DESPESES DE PARTICIPACIÓ CIUTADANA|5.000,00|||||
+|22699|334|32|SORTIDES AL TEATRE|1,00|||||
+|22699|338|32|DESPESES DE FESTES I CAVALCADA DE REIS|103.500,00|||||
+|22699|338|33|DESPESES DE LA SETMANA DE LA GENT GRAN|7.000,00|||||
+|22699|341|15|CELEBRACIÓ BENET GAMES|32.000,00|||||
+|22699|341|31|ALTRES DESPESES DIVERSES||||||
+|22699|432|15|ALTRES DESPESES TURISME|3.200,00|||||
+|22699|920|14|ALTRES DESPESES DE SERVEIS GENERALS I DE<br>RESP PATRIMONI|4.450,00|||||
+|**22699**|||**Altres despeses diverses**||**195.867,00**||||
+|**226**|||**Despeses diverses**|||**320.682,00**|||
+|22700|163|22|NETEJA DE VIES URBANES|230.000,00|||||
+|22700|920|14|NETEJA INSTAL·LACIONS I EDIFICIS MUNICIPALS|159.000,00|||||
+|**22700**|||**Neteja i lavabo**||**389.000,00**||||
+|22706|151|21|ESTUDIS I TREBALLS TÈCNICS|10.000,00|||||
+|22706|231|22|ESTUDIS I TREBALLS TECNICS||||||
+|22706|4314|22|INSPECCIONS ACTIVITATS A EXECUTAR PER PART<br>D'UNA ECA|6.000,00|||||
+|22706|920|12|ESTUDIS I TREBALLS TECNICS||||||
+|22706|920|14|ESTUDIS I TREBALLS TECNICS-TREBALLS EXTERNS|22.000,00|||||
+|**22706**|||**Estudis i treballs tècnics**||**38.000,00**||||
+||||Sumen els crèdits . . .|5.932.701,90|5.932.701,90|5.505.701,90|4.392.562,53|3.949.644,86|
+
+<!-- pàgina 15 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_15_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22707|151|12|MODIFICACIO PUNTUAL POUM ZONA INDUSTRIAL<br>EEPSA||||||
+|22707|920|12|MODIFICACIO PUNTUAL POUM ZONA INDUSTRIAL<br>EEPSA||||||
+|**22707**|||**MODIFICACIO PUNTUAL POUM ZONA INDUSTRIAL**<br>**EEPSA**||||||
+|22708|932|14|SERVEIS DE RECAPTACIÓ A FAVOR DE L'ENTITAT|125.000,00|||||
+|**22708**|||**Serveis de recaptació a favor de l'entitat**||**125.000,00**||||
+|22709|326|38|ALTRES TREBALLS D'EDUCACIÓ I FORMACIÓ<br>D'ADULTS|25.000,00|||||
+|22709|920|12|ALTRES TREBALLS||||||
+|**22709**|||**ALTRES TREBALLS**||**25.000,00**||||
+|22799|132|16|ALTRES TREBALLS SEGURETAT CIUTADANA|2.800,00|||||
+|22799|1621|22|ALTRES TREBALLS DE RECOLLIDA DE RESIDUS|221.204,96|||||
+|22799|1622|22|ALTRES TREBALLS DE GESTIO I TRACTAMENT DE<br>RESIDUS|276.876,65|||||
+|22799|165|22|ALTRES TREBALLS: MANTENIMENT ENLLUMENAT|90.220,71|||||
+|22799|170|22|ACTUACIONS DE NETEJA  DE LES LLERES|5.000,00|||||
+|22799|170|24|ALTRES TREBALLS DE MEDIAMBIENT|19.115,00|||||
+|22799|171|22|ALTRES TREBALLS PARCS I JARDINS|230.000,00|||||
+|22799|231|33|ALTRES TREBALLS SERVEIS SOCIALS|20.000,00|||||
+|22799|311|31|ALTRES TREBALLS RELATIUS A SANITAT I HIGIENE<br>PUBLICA|25.300,00|||||
+|22799|311|33|ALTRES TREBALLS REALITZATS PER ALTRES<br>EMPRESES I PROFESIONAL||||||
+|22799|323|38|ALTRES TREBALLS DE LA LLAR D'INFANTS|4.200,00|||||
+|22799|326|12|ALTRES TREBALLS REALITZATS PER ALTRES<br>EMPRESES I PROFESIONAL||||||
+|22799|326|32|ALTRES TREBALLS REALITZATS PER ALTRES<br>EMPRESES PROFESIONALS||||||
+||||Sumen els crèdits . . .|6.977.419,22|6.082.701,90|5.505.701,90|4.392.562,53|3.949.644,86|
+
+<!-- pàgina 16 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_16_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22799|326|38|ALTRES TREBALLS CONSERGERIA ESCOLA DE<br>MUSICA|6.534,00|||||
+|22799|330|32|ALTRES TREBALLS CULTURA|12.000,00|||||
+|22799|330|34|Altres treballs realitzats per altres empreses i professiona||||||
+|22799|330|35|ALTRES TREBALLS JOVENTUT|21.000,00|||||
+|22799|341|31|Altres treballs realitzats per altres empreses i professiona||||||
+|22799|341|36|ALTRES TREBALLS ESPORTS|8.000,00|||||
+|22799|342|36|ALTRES TREBALLS REALITZATS PER ALTRES EMPR I<br>PROFES PISCINA|39.657,42|||||
+|22799|4314|15|ALTRES TREBALLS D'ACTUACIÓ EN L'AMBIT<br>COMERCIAL|24.500,00|||||
+|22799|4314|26|ALTRES TREBALLS REALITZATS PER ALTRES<br>EMPRESES I PROFESSIONA||||||
+|22799|433|15|ALTRES TREBALLS D'ACTUACIÓ SECTORIAL AMBIT<br>DESENV EMPRESARIA|11.500,00|||||
+|22799|433|24|ALTRES TREBALLS REALITZATS PER ALTRES<br>EMPRESES I PROFESIONAL||||||
+|22799|920|12|ALTRES TREBALLS REALITZATS PER EMPRESES I<br>PROFESSIONALS||||||
+|22799|920|14|ALTRES TREBALLS SERVEIS GENERALS|5.525,00|||||
+|22799|925|13|ALTRES TREBALLS REALITZATS PER ALTRES<br>EMPRESES I PROFESISONA||||||
+|22799|925|17|ALTRES TREBALLS DE COMUNICACIÓ I PARTICIPACIÓ<br>CIUTADANA|20.000,00|||||
+|**22799**|||**Altres treballs realitzats per altres empreses i**<br>**professiona**||**1.043.433,74**||||
+|**227**|||**Treballs realitzats per altres empreses i professionals**|||**1.620.433,74**|||
+|**22**|||**Material, subministraments i altres**||||**2.733.573,11**||
+|23000|912|11|DIETES CARRECS ELECTES|300,00|||||
+|**23000**|||**Dels membres dels òrgans de govern**||**300,00**||||
+|23020|920|13|DIETES PERSONAL|200,00|||||
+||||Sumen els crèdits . . .|7.126.635,64|7.126.435,64|7.126.135,64|7.126.135,64|3.949.644,86|
+
+<!-- pàgina 17 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_17_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+|RESS|UPOST|DE DESP|ESES DE<br>2016||( Classificació|econòmica )||_Pàg._<br>_1_|
+|---|---|---|---|---|---|---|---|---|
+||Classific|ació||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**23020**|||**Del personal no directiu**||**200,00**||||
+|**230**|||**Dietes**|||**500,00**|||
+|23100|912|11|LOCOMOCIÓ CARRECS ELECTES|1.000,00|||||
+|**23100**|||**Dels membres dels òrgans de govern**||**1.000,00**||||
+|23120|920|13|LOCOMOCIO PERSONAL|8.000,00|||||
+|**23120**|||**Del personal no directiu**||**8.000,00**||||
+|**231**|||**Locomoció**|||**9.000,00**|||
+|23300|912|13|ALTRES INDEMNITZACIONS ORGANS DE GOVERN|23.000,00|||||
+|**23300**|||**ALTRES INDEMNITZACIONS**||**23.000,00**||||
+|23321|920|12|INDEMNITZACIONS PER PROCESSOS ELECTORALS|1,00|||||
+|23321|920|13|INDEMNITZACIONS PER PROCESSOS ELECTORALS||||||
+|**23321**|||**INDEMNITZACIONS PER PROCESSOS ELECTORALS**||**1,00**||||
+|**233**|||**ALTRES INDEMITZACIONS**|||**23.001,00**|||
+|**23**|||**Indemnitzacions per raó del servei**||||**32.501,00**||
+|**2**|||**DESPESES CORRENTS EN BÉNS I SERVEIS**|||||**3.208.991,78**|
+||||Sumen els crèdits . . .|7.158.636,64|7.158.636,64|7.158.636,64|7.158.636,64|7.158.636,64|
+
+<!-- pàgina 18 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_18_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+|RESSUPOST DE DESP|ESES DE<br>2016||( Classificació|econòmica )||_Pàg._<br>_1_|
+|---|---|---|---|---|---|---|
+|Classificació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|Econ.<br>Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|31000<br>011<br>11|INTERESSOS PRESTECS DE L'INTERIOR|54.500,00|||||
+|**31000**|**INTERESSOS PRESTECS DE L'INTERIOR**||**54.500,00**||||
+|**310**|**Interessos**|||**54.500,00**|||
+|**31**|**De préstecs i altres operacions financeres en euros**||||**54.500,00**||
+|35900<br>011<br>14|COMISSIONS BANCARIES I ALTRES DESPESES<br>FINANCERES|8.000,00|||||
+|**35900**|**COMISSIONS BANCARIES I ALTRES DESPESES**<br>**FINANCERES**||**8.000,00**||||
+|**359**|**Altres despeses financeres**|||**8.000,00**|||
+|**35**|**Interessos de demora i altres despeses financeres**||||**8.000,00**||
+|**3**|**DESPESES FINANCERES**|||||**62.500,00**|
+||Sumen els crèdits . . .|7.221.136,64|7.221.136,64|7.221.136,64|7.221.136,64|7.221.136,64|
+
+<!-- pàgina 19 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_19_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|46200|326|38|CONVENI ESCOLA DE MUSICA AMB L'AJUNTAMENT DE<br>NAVARCLES|33.000,00|||||
+|**46200**|||**A AJUNTAMENT DE NAVARCLES**||**33.000,00**||||
+|**462**|||**A Ajuntaments**|||**33.000,00**|||
+|46500|920|11|CONVENI INFORMATICA CONSELL COMARCAL|2.625,00|||||
+|**46500**|||**CONVENI INFORMATICA CONSELL COMARCAL**||**2.625,00**||||
+|46501|324|32|CONVENI TRANSPORT ESCOLAR||||||
+|46501|324|38|CONVENI TRANSPORT ESCOLAR|26.000,00|||||
+|**46501**|||**CONVENI TRANSPORT ESCOLAR**||**26.000,00**||||
+|46502|4411|22|CONVENI CONSELL COMARCAL TRANSPORT PUBLIC<br>INTEGRAT|3.800,00|||||
+|**46502**|||**CONVENI CONSELL COMARCAL TRANSPORT PUBLIC**<br>**INTEGRAT**||**3.800,00**||||
+|46503|433|15|CONVENI CONSELL COMARCAL PROMOCIO ESPAIS<br>INDUSTRIALS|1.750,00|||||
+|**46503**|||**CONVENI CONSELL COMARCAL PROMOCIO ESPAIS**<br>**INDUSTRIALS**||**1.750,00**||||
+|46504|135|16|CONVENI CONSELL COMARCAL ASSISTENCIA<br>PROTECCIO CIVIL|3.250,00|||||
+|46504|135|23|CONVENI CONSELL COMARCAL ASSISTENCIA<br>PROTECCIO CIVIL||||||
+|**46504**|||**CONVENI CONSELL COMARCAL ASSISTENCIA**<br>**PROTECCIO CIVIL**||**3.250,00**||||
+|46507|165|24|CONVENI CONSELL COMARCAL: AGENCIA COMARCAL<br>ENERGIA DEL BAGES|5.161,58|||||
+|46507|334|15|CONVENI CONSELL COMARCAL BAGES TURISME|2.484,24|||||
+|**46507**|||**CONVENI CONSELL COMARCAL AGENCIA DE**<br>**L'ENERGIA**||**7.645,82**||||
+|**465**|||**A Comarques**|||**45.070,82**|||
+|46600|920|11|A ENTITATS QUE AGRUPIN MUNICIPIS:ACM I FMC|3.200,00|||||
+||||Sumen els crèdits . . .|7.302.407,46|7.299.207,46|7.299.207,46|7.221.136,64|7.221.136,64|
+
+<!-- pàgina 20 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_20_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+|RESS|UPOST|DE DESP|ESES DE<br>2016||( Classificació|econòmica )||_Pàg._<br>_2_|
+|---|---|---|---|---|---|---|---|---|
+||Classific|ació||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**46600**|||**A ENTITATS QUE AGRUPIN MUNICIPIS**||**3.200,00**||||
+|**466**|||**A altres entitats que agrupin municipis**|||**3.200,00**|||
+|46702|491|17|CONSORCI LOCALRET|960,00|||||
+|**46702**|||**CONSORCI LOCALRET**||**960,00**||||
+|46703|151|11|CONSORCI URBANISTIC DE L'AGULLA|8.351,00|||||
+|**46703**|||**CONSORCI URBANISTIC DE L'AGULLA**||**8.351,00**||||
+|**467**|||**A Consorcis**|||**9.311,00**|||
+|**46**|||**A Entitats Locals**||||**90.581,82**||
+|47900|231|13|COMPENSACIÓ SALARIAL CONVENI TREBALLADORES<br>RESIDENCIA D'AVIS|25.000,00|||||
+|**47900**|||**ALTRES SUBVENCIONS A EMPRESES PRIVADES.**||**25.000,00**||||
+|47901|231|13|COMPENSACIO TARIFES USUARIS RESIDENCIA AVIS|75.000,00|||||
+|**47901**|||**COMPENSACIO TARIFES USUARIS RESIDENCIA AVIS**||**75.000,00**||||
+|**479**|||**Altres subvencions a empreses privades**|||**100.000,00**|||
+|**47**|||**A Empreses privades**||||**100.000,00**||
+|48000|231|33|AJUTS SOCIALS A FAMILIES I PERSONES|30.000,00|||||
+|**48000**|||**AJUTS SOCIALS A FAMILIES I PERSONES**||**30.000,00**||||
+|48001|341|36|AJUTS INDIVIDUALITZATS BEQUES ESPORTIVES|1.500,00|||||
+|**48001**|||**AJUTS INDIVIDUALITZATS BEQUES ESPORTIVES**||**1.500,00**||||
+|48002|231|33|AJUTS INDIVIDUALITZATS RESIDENCIA D'AVIS|40.000,00|||||
+|**48002**|||**AJUTS INDIVIDUALITZATS RESIDENCIA D'AVIS**||**40.000,00**||||
+|48003|341|33|PROGRAMA D'ACTIVITATS PER A LA GENT GRAN A<br>BARRIS-TORROELLA|15.000,00|||||
+|**48003**|||**PROGRAMA D'ACTIVITATS PER A LA GENT GRAN A**<br>**BARRIS-TORROELLA**||**15.000,00**||||
+|48004|231|38|PROG AJUDA SERVEI MENJADOR ESC ALUM<br>BARRIADES ESC PUBLIQUES|21.000,00|||||
+||||Sumen els crèdits . . .|7.519.218,46|7.498.218,46|7.411.718,46|7.411.718,46|7.221.136,64|
+
+<!-- pàgina 21 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_21_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**48004**|||**A famílies i institucions sense ànim de lucre**||**21.000,00**||||
+|48009|326|33|BEQUES ESPORTIVES PER PREVENCIO DEL RISC<br>D'EXCLUSIO SOCIAL|3.500,00|||||
+|**48009**|||**BEQUES ESPORTIVES PER PREVENCIO DEL RISC**<br>**D'EXCLUSIO SOCIAL**||**3.500,00**||||
+|48010|323|38|BEQUES ESCOLARITZACIO LLAR INFANTS I MATERIAL<br>ESCOLAR|6.000,00|||||
+|**48010**|||**AJUTS A FAMILIES PERSONES I INSTITUCIONS SENSE**<br>**ANIM DE LUCRE**||**6.000,00**||||
+|48011|323|38|SUBV. SUPORT SERVEI MENJADOR ESCOLA BRESSOL<br>MUNICIPAL|3.835,00|||||
+|**48011**|||**SUBV. SUPORT SERVEI MENJADOR ESCOLA BRESSOL**<br>**MUNICIPAL**<br>||**3.835,00**||||
+|48012|326|13|CONVENI AMB LA FUNDACIÓ LACETANIA|860,00|||||
+|**48012**|||**AJUTS A FAMILIES PERSONES I INSTITUCIONS SENSE**<br>**ANIM DE LUCRE**||**860,00**||||
+|48013|323|24|CONVENI 50/50 ESCOLA MONSENYOR GIBERT|2.000,00|||||
+|**48013**|||**CONVENI 50/50 ESCOLA MONSENYOR GIBERT**||**2.000,00**||||
+|**480**|||**A famílies i institucions sense ànim de lucre**|||**123.695,00**|||
+|48900|341|31|SUBVENCIONS ENTITATS ESPORTIVES||||||
+|48900|341|36|SUBVENCIONS ENTITATS ESPORTIVES|32.750,00|||||
+|**48900**|||**SUBVENCIONS ENTITATS ESPORTIVES**||**32.750,00**||||
+|48901|324|32|SUBVENCIONS ASSOCIACIONS VEÏNALS||||||
+|48901|324|38|SUBVENCIONS AMB CONVOCATORIA<br>D'ENSENYAMENT|4.000,00|||||
+|48901|341|36|SUBVENCIÓ NOMINATIVA MARXA PEL TERME|1.895,00|||||
+|**48901**|||**SUBVENCIONS ASSOCIACIONS VEÏNALS**||**5.895,00**||||
+|48902|334|32|SUBVENCIO NOMINATIVA ASSOCIACIO ESPECTACLE<br>INFANTIL XARXA|3.500,00|||||
+|**48902**|||**CONVENI XARXA**||**3.500,00**||||
+||||Sumen els crèdits . . .|7.577.558,46|7.577.558,46|7.535.413,46|7.411.718,46|7.221.136,64|
+
+<!-- pàgina 22 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_22_ 
+
+( Classificació econòmica ) 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|48903|334|32|SUBVENCIO NOMINATIVA ASSOCIACIO MEMORIAL<br>EDUARD CASAJOANA|11.000,00|||||
+|**48903**|||**CONVENI MUSICA CLASSICA**||**11.000,00**||||
+|48904|330|35|SUBVENCIONS AMB CONVOCATORIA JOVENTUT|500,00|||||
+|**48904**|||**SUBVENCIONS AMB CONVOCATORIA JOVENTUT**||**500,00**||||
+|48905|334|11|SUBVENCIO NOMINATIVA FUNDACIO PRIVADA ABADIA<br>DE MONTSERRAT|1.500,00|||||
+|**48905**|||**CONVENI AMB EL MONESTIR DE MONTSERRAT**||**1.500,00**||||
+|48907|4314|15|CONVENI COL.LABORACIO ASS.COMERCIANTS|1.500,00|||||
+|**48907**|||**CONVENI COL.LABORACIO ASS.COMERCIANTS**||**1.500,00**||||
+|48908|338|32|SUBVENCIO NOMINATIVA COLLA GEGANTERS I<br>GRALLERS|1.800,00|||||
+|**48908**|||**CONVENI GEGANTERS**||**1.800,00**||||
+|48909|341|36|SUBVENCIO AMB ENTITAT ASFE|35.500,00|||||
+|**48909**|||**SUBVENCIO ASFE PERSONAL**||**35.500,00**||||
+|48910|338|32|CONVENI AMB ENTITAT - PRO CAVALCADA DE REIS|2.500,00|||||
+|**48910**|||**CONVENI REIS**||**2.500,00**||||
+|48911|334|32|SUBVENCIO NOMINATIVA AGRUPACIO CORAL|1.200,00|||||
+|**48911**|||**CONVENI AGRUPACIO CORAL**||**1.200,00**||||
+|48914|433|15|SUBVENCIÓ NOMINIATIVA ASSOCIACIÓ EMPRESARIS<br>APAES|1.500,00|||||
+|**48914**|||**CONVENI AMB L'ASSOCIACIO D'EMPRESARIS ST**<br>**FRUITOS (APAES)**||**1.500,00**||||
+|48915|231|33|<br>COOPERACIO AMB EL TERCER MON|600,00|||||
+|**48915**|||**COOPERACIO AMB EL TERCER MON**||**600,00**||||
+|48917|231|33|SUBVENCIO NOMINATIVA ASSOCIACIO GENT GRAN<br>SANT FRUITOS BAGES|4.000,00|||||
+|**48917**|||**SUBVENCIO NOMINATIVA ASSOCIACIO GENT GRAN**||**4.000,00**||||
+||||Sumen els crèdits . . .|7.639.158,46|7.639.158,46|7.535.413,46|7.411.718,46|7.221.136,64|
+
+<!-- pàgina 23 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_23_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|48918|231|33|SUBVENCIO NOMINATIVA CARITAS SANT FRUITOS|1.500,00|||||
+|**48918**|||**SUBVENCIO CARITAS**||**1.500,00**||||
+|48919|241|13|CONVENI CONSELL COMARCAL PER GESTIO PPOO|1,00|||||
+|**48919**|||**CONVENI CONSELL COMARCAL PER GESTIO PPOO**||**1,00**||||
+|48920|334|32|CONVENI PER LA COMPRA CAPÇALERA "SETMANARI<br>MONTPEITÀ"|3.000,00|||||
+|**48920**|||**CONVENI MONTPEITÀ**||**3.000,00**||||
+|48922|334|32|SUBVENCIO NOMINATIVA COLECTIU RECERCA<br>HISTÒRICA|2.000,00|||||
+|**48922**|||**CONVENI RECERCA HISTÒRICA**||**2.000,00**||||
+|48924|1721|16|SUBVENCIO ADF PLA DE BAGES|2.500,00|||||
+|**48924**|||**SUBVENCIO ADF PLA DE BAGES**||**2.500,00**||||
+|48925|334|32|SUBVENCIONS ASSOCIACIONS CULTURALS, VEINALS<br>I SOCIALS|11.000,00|||||
+|48925|334|33|SUBVENCIONS ASSOCIACIONS CULTURALS, VEINALS<br>I SOCIALS||||||
+|**48925**|||**SUBVENCIONS ASSOCIACIONS CULTURALS, VEINALS I**<br>**SOCIALS**||**11.000,00**||||
+|48926|231|33|CONVENI AMB ASSOCIACIO ACOMPANYAMENT AMB<br>EL DOL||||||
+|**48926**|||**CONVENI AMB ASSOCIACIO ACOMPANYAMENT AMB**<br>**EL DOL**||||||
+|48928|912|13|TRANSFERENCIES GRUPS POLITICS DE L'ENTITAT<br>LOCAL|23.909,20|||||
+|**48928**|||**ASSIGNACIONS A GRUPS POLITICS**||**23.909,20**||||
+|48931|334|15|SUBVENCIO NOMINATIVA ASSOCIACIO BROCANTERS I<br>COLECCIONISTES|1.000,00|||||
+|**48931**|||**SUBVENCIO NOMINATIVA ASSOCIACIO BROCANTERS I**<br>**COLECCIONISTES**||**1.000,00**||||
+|48932|334|32|SUBVENCIO NOMINATIVA UNIO MUSICAL DEL BAGES|2.200,00|||||
+||||Sumen els crèdits . . .|7.686.268,66|7.684.068,66|7.535.413,46|7.411.718,46|7.221.136,64|
+
+<!-- pàgina 24 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_24_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+|RESS|UPOST D|E DESP|ESES DE<br>2016||( Classificació|econòmica )||_Pàg._<br>_2_|
+|---|---|---|---|---|---|---|---|---|
+||Classifica|ció|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**48932**|||**SUBVENCIO NOMINATIVA UNIO MUSICAL DEL BAGES**||**2.200,00**||||
+|48933|231|34|SUBVENCIO NOMINATIVA PRES. ASSOC. VEINS<br>TORRE DE ST. MARTI|3.600,00|||||
+|**48933**|||**SUBVENCIO NOMINATIVA PRES. ASSOC. VEINS TORRE**<br>**DE ST. MARTI**||**3.600,00**||||
+|**489**|||**A famílies i institucions sense ànim de lucre**|||**154.455,20**|||
+|**48**|||**A famílies i institucions sense ànim de lucre**||||**278.150,20**||
+|49000|334|33|SUBVENCIÓ NOMINATIVA HORTS-FUNDACIÓ<br>CATALUNYA LA PEDRERA|500,00|||||
+|**49000**|||**SUBVENCIÓ NOMINATIVA HORTS-FUNDACIÓ**<br>**CATALUNYA LA PEDRERA**||**500,00**||||
+|49001|338|32|SUBVENCIO NOMINATIVA FESTIVAL ELLES|1.000,00|||||
+|**49001**|||**SUBVENCIO NOMINATIVA FESTIVAL ELLES**||**1.000,00**||||
+|**490**|||**A l'exterior**|||**1.500,00**|||
+|**49**|||**A l'exterior**||||**1.500,00**||
+|**4**|||**TRANSFERÈNCIES CORRENTS**|||||**470.232,02**|
+||||Sumen els crèdits . . .|7.691.368,66|7.691.368,66|7.691.368,66|7.691.368,66|7.691.368,66|
+
+<!-- pàgina 25 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_25_ 
+
+( Classificació econòmica ) _Pàg._ 
+
+|PRESSUPOST DE DESP<br>Classificació|ESES DE<br>2016<br>DENOMINACIÓ DE LES APLICACIONS||( Classificació|econòmica )<br>Crèdits inicials||_Pàg._<br>_2_|
+|---|---|---|---|---|---|---|
+|Econ.<br>Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|50000<br>929<br>14<br>**50000**|FONS DE CONTINGENCIA<br>**FONS DE CONTINGENCIA**|100.000,00|**100.000,00**||||
+|**500**<br>**50**<br>**5**|**Fons de contingència**<br>**Fons de contingència**<br>**FONS DE CONTINGÈNCIA**<br>Sumen els crèdits . . .|7.791.368,66|7.791.368,66|**100.000,00**<br>7.791.368,66|**100.000,00**<br>7.791.368,66|**100.000,00**<br>7.791.368,66|
+
+<!-- pàgina 26 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_26_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|60000|1531|21|GIR A L'ESQ DES DE LA ROTONDA DE LA N141 ACCES<br>A TORRUELLA||||||
+|**60000**|||**GIR A L'ESQ DES DE LA ROTONDA DE LA N141 ACCES**<br>**A TORRUELLA**||||||
+|**600**|||**Inversions en terrenys**||||||
+|60902|151|21|PROJECTE URB PLAÇA DE LA VILA||||||
+|**60902**|||**PROJECTE URB PLAÇA DE LA VILA**||||||
+|60905|151|21|PROJECTE D'URBANITZACIO DE LA UA-16A LA<br>SERRETA||||||
+|**60905**|||**PROJECTE D'URBANITZACIO DE LA UA-16A LA**<br>**SERRETA**||||||
+|60906|151|21|PROJECTE OBRES ORDINARIES POLIGON INDUSTRIAL<br>LA SERRETA||||||
+|**60906**|||**PROJECTE OBRES ORDINARIES POLIGON INDUSTRIAL**<br>**LA SERRETA**<br>||||||
+|60907|151|21|PROJECTE REVISIÓ POUM|140.000,00|||||
+|**60907**|||**PROJECTE REVISIÓ POUM**||**140.000,00**||||
+|60908|151|21|OBRES AVANÇADES D'URBANITZACIO UA-5 JARDI DE<br>LA SAGRERA||||||
+|**60908**|||**OBRES AVANÇADES D'URBANITZACIO UA-5 JARDI DE**<br>**LA SAGRERA**||||||
+|60909|151|21|PROJECTE EXECUTIU PER FER MUSEU CAL XAMAL|36.300,00|||||
+|**60909**|||**OBRES AVANÇADES D'URBANITZACIO C/**<br>**BARCELONA(CANT DR FLEMING)**||**36.300,00**||||
+|60910|151|15|DESPLEGAMENT FIBRA OPTICA POLIGONS|1,00|||||
+|60910|1522|21|PROJECTE EXEC. TRANSF ANTIC AJUNTAMENT EN<br>CASAL I JUTJAT PAU|22.000,00|||||
+|**60910**|||**DESPLEGAMENT FIBRA OPTICA**||**22.001,00**||||
+|60911|1522|21|PROJECTE EXECUTIU RECONV. EDIFICI ANTIGA<br>BIBLIOTECA EN CAP|22.000,00|||||
+|**60911**|||**URBANITZACIO CARRER DE LES ESCOLES**||**22.000,00**||||
+||||Sumen els crèdits . . .|8.011.669,66|8.011.669,66|7.791.368,66|7.791.368,66|7.791.368,66|
+
+<!-- pàgina 27 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_27_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|60912|151|21|PROJECTE EXECUTIU NOU ESPLA D'AVIS FABRICA<br>BERNARD I SERRA|22.000,00|||||
+|**60912**|||**PROJECTE EXECUTIU NOU ESPLA D'AVIS FABRICA**<br>**BERNARD I SERRA**||**22.000,00**||||
+|60913|151|22|OBRES D'URBANITZACIÓ CARRER PADRÓ PRIMER<br>TRAM|530.000,00|||||
+|**60913**|||**OBRES D'URBANITZACIÓ CARRER PADRÓ PRIMER**<br>**TRAM**||**530.000,00**||||
+|60914|151|22|ENDERROC CASA C/PADRÓ 12|28.912,65|||||
+|**60914**|||**ENDERROC CASA C/PADRÓ 12**||**28.912,65**||||
+|60915|151|11|CENTRE ROTONDA C-16C|8.000,00|||||
+|**60915**|||**CENTRE ROTONDA C-16C**||**8.000,00**||||
+|60916|151|22|ZONA ESPORTIVA TORROELLA DASE 1|13.000,00|||||
+|**60916**|||**ZONA ESPORTIVA TORROELLA DASE 1**||**13.000,00**||||
+|60917|151|22|ARRANJAMENT PISTA DEL BOSQUET PRIMERA FASE|10.000,00|||||
+|**60917**|||**ARRANJAMENT PISTA DEL BOSQUET PRIMERA FASE**||**10.000,00**||||
+|60918|151|22|OBRES ORDINARIES  URBANITZAR ENTORN  COBERT<br>MÀQUINA BATRE|191.000,00|||||
+|**60918**|||**OBRES ORDINARIES  URBANITZAR ENTORN  COBERT**<br>**MÀQUINA BATRE**||**191.000,00**||||
+|60919|920|31|COMPRA DE DEA'S|11.035,20|||||
+|**60919**|||**URBANITZACIO AVINGUDA SANT JOAN**||**11.035,20**||||
+|60920|1532|22|PAS DE VIANANTS ELEVAT I PASSOS DE SERVEI - LA<br>ROSALEDA|8.000,00|||||
+|60920|459|22|CONSTRUCCIÓ DE ZONA "PIPICAN" AL PARC TORRE<br>SANTMARTÍ|6.000,00|||||
+|**60920**|||**REDUCTORS DE VELOCITAT**||**14.000,00**||||
+|60921|151|21|PROJECTA PASSERA SOBRE C16|8.000,00|||||
+|**60921**|||**PROJECTA PASSERA SOBRE C16**||**8.000,00**||||
+||||Sumen els crèdits . . .|8.847.617,51|8.847.617,51|7.791.368,66|7.791.368,66|7.791.368,66|
+
+<!-- pàgina 28 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_28_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|60944|171|22|CAUTXU CONTINU ZONA DE JOCS INFANTILS|3.000,00|||||
+|**60944**|||**ESCORCELLS PAVIMENT URBA**||**3.000,00**||||
+|**609**|||**Altres inversions noves en infraestructures i béns**<br>**destin**|||**1.059.248,85**|||
+|**60**|||**Inversió nova en infraestructures i béns destinats a**<br>**l'ús**||||**1.059.248,85**||
+|61901|150|22|SENYALITZACIO HORITZONTAL I VERTICAL|5.000,00|||||
+|61901|150|23|SENYALITZACIO HORITZONTAL I VERTICAL||||||
+|**61901**|||**SENYALITZACIO HORITZONTAL I VERTICAL**||**5.000,00**||||
+|61902|165|22|INVERSIONS EN ENLLUMENAT|30.000,00|||||
+|**61902**|||**INVERSIONS EN ENLLUMENAT**||**30.000,00**||||
+|61910|151|21|PROJECTE D'OBRES ANTICIPADES DEL CAMI DEL<br>CEMENTIRI||||||
+|**61910**|||**PROJECTE D'OBRES ANTICIPADES DEL CAMI DEL**<br>**CEMENTIRI**||||||
+|61911|342|22|CONDICIONAMENT ZONA ESPORTIVA LA ROSALEDA<br>FASE 4|10.000,00|||||
+|**61911**|||**ACCESSOS ZAONA ESPORTIVA LA ROSALEDA**||**10.000,00**||||
+|61913|1532|22|ADEQUACIO DE CARRERS I REASFALTAMENT DE<br>VIALS|32.000,00|||||
+|61913|454|22|ADEQUACIO DE CAMINS I REASFALTAMENT DE VIALS|10.000,00|||||
+|**61913**|||**ADEQUACIO DE CARRERS I REASFALTAMENT DE**<br>**VIALS**||**42.000,00**||||
+|61921|459|24|PROJ I INSTAL.L PUNTS CÀRREGA PÚBLICS PER<br>VEHICLE ELÈCTRICS|14.113,44|||||
+|**61921**|||**PROJ I INSTAL.L PUNTS CÀRREGA PÚBLICS PER**<br>**VEHICLE ELÈCTRICS**||**14.113,44**||||
+|**619**|||**Altres inversions de reposició en infraestructures i**<br>**béns**|||**101.113,44**|||
+|**61**|||**Inversions de reposició en infraestructures i béns**<br>**destinats**||||**101.113,44**||
+||||Sumen els crèdits . . .|8.951.730,95|8.951.730,95|8.951.730,95|8.951.730,95|7.791.368,66|
+
+<!-- pàgina 29 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_29_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|62204|342|36|RETOL A LA VISERA GRADERIA CAMP DE FUTBOL|2.000,00|||||
+|**62204**|||**VISERA GRADERIA CAMP DE FUTBOL**||**2.000,00**||||
+|62223|920|24|SUBSTITUCIO LLUMINARIES PER LEDS|13.659,24|||||
+|**62223**|||**SUBSTITUCIO LUMINARIES PER LEDS**||**13.659,24**||||
+|**622**|||**Edificis i altres construccions**|||**15.659,24**|||
+|62301|342|15|RENOVACIÓ DELS FOCUS D'IL·LUMINACIÓ DE LA<br>PISTA DEL PAVELLO|25.000,00|||||
+|**62301**|||**RENOVACIÓ DELS FOCUS D'IL·LUMINACIÓ DE LA**<br>**PISTA DEL PAVELLO**||**25.000,00**||||
+|62302|425|22|ADEQUACIÓ ARMARIS ELÈCTRICS PER ACTES A LA<br>VIA PÚBLICA|5.000,00|||||
+|**62302**|||**ADEQUACIÓ ARMARIS ELÈCTRICS PER ACTES A LA**<br>**VIA PÚBLICA**||**5.000,00**||||
+|62303|425|22|TERMOSTATS ELECTROVÀL REGUL INST CALEF ZONA<br>ANTIGA LLAR INF|5.500,00|||||
+|**62303**|||**TERMOSTATS ELECTROVÀL REGUL INST CALEF ZONA**<br>**ANTIGA LLAR INF**||**5.500,00**||||
+|62304|342|24|INSTAL·LACIO SISTEMA TERMIC DE BIOMASSA AL<br>PAVELLO (PEE)||||||
+|62304|459|36|REFORMA FOCUS I COLUMNES IL·LUMINACIÓ CAMP<br>DE FUTBOL|4.500,00|||||
+|**62304**|||**INSTAL·LACIO SISTEMA TERMIC DE BIOMASSA AL**<br>**PAVELLO (PEE)**||**4.500,00**||||
+|**623**|||**Maquinària, instal·lacions tècniques i utillatge**|||**40.000,00**|||
+|62501|342|22|REPARACIÓ COBERTA I LATERALS PAVELLÓ|10.000,00|||||
+|62501|925|17|PLAFONS I MAPES D'INFORMACIO MUNICIPAL AL<br>NUCLI URBA|2.000,00|||||
+|**62501**|||**MOBILIARI CENTRE CIVIC**||**12.000,00**||||
+|62502|342|36|MAQUINARIA INSTALACIONS UTILLATGE I ESTRIS<br>DIVERSOS ESPORTS|3.250,00|||||
+|**62502**|||**MAQUINARIA INSTALACIONS UTILLATGE I ESTRIS**<br>**DIVERSOS ESPORTS**||**3.250,00**||||
+||||Sumen els crèdits . . .|9.022.640,19|9.022.640,19|9.007.390,19|8.951.730,95|7.791.368,66|
+
+<!-- pàgina 30 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_30_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|62503|920|11|MAQUETA DE SANT BENET|1.970,89|||||
+|**62503**|||**MAQUETA DE SANT BENET**||**1.970,89**||||
+|**625**|||**Mobiliari**|||**17.220,89**|||
+|62600|920|13|COMPRA D'EQUIPS I MATERIAL INFORMATIC||||||
+|62600|920|14|COMPRA D'EQUIPS I MATERIAL INFORMATIC|28.200,00|||||
+|**62600**|||**COMPRA D'EQUIPS I MATERIAL INFORMATIC**||**28.200,00**||||
+|**626**|||**Equips per a processos d'informació**|||**28.200,00**|||
+|62701|1721|24|GESTIÓ ENERG MILLORES ESTALVI ENERG EDIF<br>BIBLIO,NEXE,AJ LLAR|5.000,00|||||
+|**62701**|||**GESTIÓ ENERG MILLORES ESTALVI ENERG EDIF**<br>**BIBLIO,NEXE,AJ LLAR**||**5.000,00**||||
+|**627**|||**Projectes complexos**|||**5.000,00**|||
+|62900|338|15|COMPRA CARPES COBERTES I ACCESSORIS<br>DIFERENTS ACTIVITATS|1.200,00|||||
+|**62900**|||**ALTRES INVERSIONS ASSOCIADES AL FUNCIONAMENT**<br>**DELS SERVEIS**||**1.200,00**||||
+|**629**|||**Altres inversions noves associades al funcionament**<br>**operatiu**|||**1.200,00**|||
+|**62**|||**Inversió nova associada al funcionament operatiu**<br>**dels**||||**107.280,13**||
+|63200|336|21|EDIFICIS I ALTRES CONSTRUC REPARACIO COBERT<br>MAQUINA DE BATRE||||||
+|63200|336|22|EDIFICIS I ALTRES CONSTRUC REPARACIÓ COBERT<br>MAQUINA BATRE|323.000,00|||||
+|63200|920|22|MILLORES I ADEQUACIO EDIFICIS MUNICIPALS|20.000,00|||||
+|**63200**|||**EDIFICIS I ALTRES CONSTRUC REPARACIO COBERT**<br>**MAQUINA DE BATRE**||**343.000,00**||||
+|63201|151|22|PROJ I EXECUC TREBALLS PINTURA I SENYALITZ<br>POLIGON I PINEDA|47.000,00|||||
+|**63201**|||**PROJ I EXECUC TREBALLS PINTURA I SENYALITZ**<br>**POLIGON I PINEDA**||**47.000,00**||||
+||||Sumen els crèdits . . .|9.449.011,08|9.449.011,08|9.059.011,08|9.059.011,08|7.791.368,66|
+
+<!-- pàgina 31 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_31_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|63202|337|22|INVERSIONS EN PARCS INFANTILS PÚBLICS|7.000,00|||||
+|**63202**|||**INVERSIONS EN PARCS INFANTILS PÚBLICS**||**7.000,00**||||
+|63203|1532|22|VORERES ESPAIS PÚBLICS|33.000,00|||||
+|**63203**|||**VORERES ESPAIS PÚBLICS**||**33.000,00**||||
+|63204|1531|22|ADEQUACIÓ VIALITAT TRAM BERTRAND I SERRA|6.000,00|||||
+|**63204**|||**ADEQUACIÓ VIALITAT TRAM BERTRAND I SERRA**||**6.000,00**||||
+|**632**|||**Edificis i altres construccions**|||**436.000,00**|||
+|63300|920|14|MAQUINARIA, INSTAL.LACIONS I ESTRIS DIVERSOS<br>AJUNTAMENT|8.990,00|||||
+|**63300**|||**MAQUINARIA, INSTAL.LACIONS I ESTRIS**||**8.990,00**||||
+|63301|150|22|MAQUINARIA, INSTAL·LACIONS I ESTRIS DIVERSOS<br>BRIGADA|5.500,00|||||
+|**63301**|||**MAQUINARIA, INSTAL·LACIONS I ESTRIS DIVERSOS**<br>**BRIGADA**||**5.500,00**||||
+|63302|132|16|ESTRIS DIVERSOS POLICIA|8.000,00|||||
+|**63302**|||**ESTRIS DIVERSOS POLICIA**||**8.000,00**||||
+|63303|323|22|ACTUACIO SALA DE CALDERES LLAR D'INFANTS|11.463,89|||||
+|**63303**|||**ACTUACIO SALA DE CALDERES LLAR D'INFANTS**||**11.463,89**||||
+|**633**|||**Maquinària, instal·lacions tècniques i utillatge**|||**33.953,89**|||
+|63501|150|22|MOBILIARI URBA|2.500,00|||||
+|63501|150|24|MOBILIARI URBA||||||
+|63501|151|22|MOBILIARI URBA|8.500,00|||||
+|**63501**|||**MOBILIARI URBA**||**11.000,00**||||
+|63502|920|12|MOBILIARI||||||
+|63502|920|14|MOBILIARI DIVERS AJUNTAMENT|6.000,00|||||
+|**63502**|||**MOBILIARI**||**6.000,00**||||
+||||Sumen els crèdits . . .|9.545.964,97|9.545.964,97|9.528.964,97|9.059.011,08|7.791.368,66|
+
+<!-- pàgina 32 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_32_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**635**|||**Mobiliari**|||**17.000,00**|||
+|63900|342|36|CORTINES SEPARADORES PAVELLO|2.400,00|||||
+|**63900**|||**COMPRA D'ESCENARI O ENTARIMAT PER ACTUACIONS**<br>**I ESPECTACLES**||**2.400,00**||||
+|**639**|||**Altres inversions de reposició associades al**<br>**funcionament**|||**2.400,00**|||
+|**63**|||**Inversió de reposició associada al funcionament**<br>**operatiu**||||**489.353,89**||
+|64102|920|14|DESPESES EN APLICACIONS INFORMÀTIQUES.|11.600,00|||||
+|**64102**|||**DESPESES EN APLICACIONS INFORMÀTIQUES.**||**11.600,00**||||
+|**641**|||**Despeses en aplicacions informàtiques**|||**11.600,00**|||
+|**64**|||**Despeses en inversions de caràcter immaterial**||||**11.600,00**||
+|65000|453|21|ROTONDA C-16C (PK 2+900)||||||
+|**65000**|||**ROTONDA C-16C (PK 2+900)**||||||
+|**650**|||**Despeses en inversions gestionades per a altres ens**<br>**públics**||||||
+|**65**|||**Inversions gestionades per a altres ens públics**||||||
+|**6**|||**INVERSIONS REALS**|||||**1.768.596,31**|
+||||Sumen els crèdits . . .|9.559.964,97|9.559.964,97|9.559.964,97|9.559.964,97|9.559.964,97|
+
+<!-- pàgina 33 -->
+
+_05/05/2016_ 
+
+
+**Ajuntament de Sant Fruitós de Bages** 
+
+_33_ 
+
+# PRESSUPOST DE DESPESES DE 2016 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classificació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|
+|Econ.|Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|91100|011<br>12|AMORTITZ. PRESTECS A MIG I LLARG D'ENS DEL S.P.|80.000,00|||||
+|**91100**||**AMORTITZ. PRESTECS A MIG I LLARG D'ENS DEL S.P.**||**80.000,00**||||
+|**911**<br>91300|011<br>12|**Amortització de préstecs a llarg termini d'ens del**<br>**sector**<br>AMORTITZ. PRESTECS A MIG I LLARG FORA S.P.|430.000,00||**80.000,00**|||
+|**91300**||**AMORTITZ. PRESTECS A MIG I LLARG FORA S.P.**||**430.000,00**||||
+|**913**<br>**91**||**Amortització de préstecs a llarg termini d'ens de fora**<br>**de**<br>**Amortització de préstecs i de**|||**430.000,00**|**510.000,00**||
+|**9**||**PASSIUS FINANCERS**|||||**510.000,00**|
+|||Sumen els crèdits . . .|10.069.964,97|10.069.964,97|10.069.964,97|10.069.964,97|10.069.964,97|
+

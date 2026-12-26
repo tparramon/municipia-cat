@@ -1,0 +1,136 @@
+{
+ "municipi": {
+  "ine": "43018",
+  "nom": "Arnes",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://arnes.altanet.org",
+  "slug_portal": "arnes"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://arnes.altanet.org/urbanisme"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://arnes.altanet.org/contractacio-destands"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 5,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 5,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 3,
+  "paraules": 2356,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 10
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5cd379",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43018",
+   "titol": "Aprovació Inicial Modificació Puntual del POUM",
+   "url": "http://www.arnes.altanet.org/media/upload//arxius/modificacio%20puntual%20POUM.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://arnes.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.arnes.altanet.org/media/upload//arxius/modificacio%20puntual%20POUM.pdf (http://www.arnes.altanet.org/media/upload//arxius/modificacio%20puntual%20POUM.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2494f8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43018",
+   "titol": "Aprovació Inicial Modificació Puntual nº1 del POUM (maig 2015)",
+   "url": "http://www.arnes.altanet.org/media/upload//arxius/edicte%20maig%202014.pdf",
+   "data": "2015",
+   "pdf": null,
+   "dins_de": "https://arnes.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.arnes.altanet.org/media/upload//arxius/edicte%20maig%202014.pdf (http://www.arnes.altanet.org/media/upload//arxius/edicte%20maig%202014.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d06cc5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43018",
+   "titol": "provació Inicial Modificació Puntual nº2 del POUM",
+   "url": "http://www.arnes.altanet.org/media/upload//arxius/20150618112812.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://arnes.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.arnes.altanet.org/media/upload//arxius/20150618112812.pdf (http://www.arnes.altanet.org/media/upload//arxius/20150618112812.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--4c59e6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43018",
+   "titol": "Instància 21a Festa de la Mel",
+   "url": "https://arnes.altanet.org/sites/arnes/files/recursos/estands_202026.pdf",
+   "data": null,
+   "pdf": "https://arnes.altanet.org/sites/arnes/files/recursos/estands_202026.pdf",
+   "dins_de": "https://arnes.altanet.org/contractacio-destands",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 445,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "20ff76dc19d8f0a22d4c0a5cdef7834cad83b29ac25d25725027f63c6c844b27",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--4c59e6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f9159a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43018",
+   "titol": "Aprovació Inicial Modificació Puntual del Poum nº05",
+   "url": "https://arnes.altanet.org/sites/arnes/files/recursos/modificaciopuntual_5.pdf",
+   "data": null,
+   "pdf": "https://arnes.altanet.org/sites/arnes/files/recursos/modificaciopuntual_5.pdf",
+   "dins_de": "https://arnes.altanet.org/urbanisme",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1911,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "3cd8e587e50fe9331868c9f8dd35a13cb274ac1f00f61a55b657e5d956aafd37",
+   "format": "pdf",
+   "avisos": "3 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f9159a.md"
+  }
+ ],
+ "pendents": 0
+}

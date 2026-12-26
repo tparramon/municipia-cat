@@ -1,0 +1,58 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8abc5e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08208"
+titol: "Reglament de segona activitat — Anunci de referència (DOGC 8064)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=868044&type=01&language=ca_ES"
+data: "2020-02-14"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=868044&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/normativa_local/9330734"
+pagines: 1
+paraules: 166
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8064 - 14.2.2020 
+
+CVE-DOGC-A-20038007-2020 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE SANT ESTEVE SESROVIRES** 
+
+### **EDICTE sobre aprovació definitiva del Reglament de segona activitat.** 
+
+Per mitjà d'aquest Edicte es fa avinent que en el Butlletí Oficial de la Província de Barcelona de data 6 de febrer de 2020, ha sortit publicat Edicte en el qual s'anuncia l'aprovació definitiva del “Reglament de Segona Activitat” de l'Ajuntament de Sant Esteve Sesrovires. 
+
+Es fa públic per a general coneixement, en compliment de l'article 66.1, del Decret 179/1995, de 13 de juny, pel qual s'aprova el Reglament d'Obres, Activitats i Serveis dels Ens Locals. 
+
+Sant Esteve Sesrovires, 6 de febrer de 2020 
+
+Ricard Rosich i Palet 
+
+Secretari 
+
+Vist i plau, 
+
+Joan Galceran Margarit 
+
+Tinent d'alcalde delegat 
+
+(20.038.007) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+

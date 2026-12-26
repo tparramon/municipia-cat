@@ -4,7 +4,7 @@
   "nom": "Arenys de Munt",
   "comarca": "Maresme",
   "provincia": "Barcelona",
-  "web": "http://www.arenysdemunt.cat",
+  "web": "https://www.arenysdemunt.cat",
   "slug_portal": "arenysdemunt"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/arenysdemunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 18,
-  "amb_text": 17,
-  "sense_document": 1,
+  "amb_text": 18,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 21,
-  "ocr": 0
+  "pagines": 22,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2025-9101e2",
@@ -88,19 +90,19 @@
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Nomenament de funcionaris habilitats per efectuar les funcions d'expedició de còpies autèntiques i d'assistència als interessats en l'ús de mitjans electrònics (BOPB 0)",
    "data": "2024-03-01",
    "url": "http://bop.diba.cat/anuncio/3592263",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3592263",
+   "fitxer": "documents/CT-2024-3edd63.md",
+   "pagines": 1,
+   "paraules": 226,
+   "sha256": "b300f3177ab69922",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/15699080"
   },
   {
    "id": "CT-2023-8fbb8d",

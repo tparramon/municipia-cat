@@ -1,0 +1,70 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--a3e810"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17202"
+titol: "estat execució a 31-12-2018"
+url: "https://tossademar.eadministracio.cat/preview-document/9222ec26-e910-44b0-8bdd-b77fd9a85d40"
+pdf: "https://tossademar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqQv4V3Vy2UMTLDQvlvq3BX9T9FPD2J8gMY2TTpBQFTJYIWjmOmkCrPiqBRaJEM9tWxBcahb6P1Bdm4H3A-xDMylErBQBX_axZdQ0gCxB8zUBS7AK2-ikTNPRilBBRRAcUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 615
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 25/02/2019_ 
+
+_9:25:30_ 
+
+# **AJUNTAMENT DE TOSSA DE MAR** 
+
+# PRESSUPOST D´INGRESSOS 
+
+2018 
+
+# **ESTAT D´EXECUCIÓ DES DE** 
+
+# **1/1/2018** 
+
+# **FINS A** 
+
+**31/12/2018** 
+
+_Pàg._ 
+
+_1_ 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES|5.926.400,00||5.926.400,00|6.070.022,58|5.706.367,97|67.688,03|5.638.679,94|431.342,64|143.622,58|
+|2|IMPOSTOS INDIRECTES|60.000,00||60.000,00|277.358,05|365.514,80|88.156,75|277.358,05||217.358,05|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS|2.684.200,00|208.648,38|2.892.848,38|3.168.480,76|2.925.812,21|20.977,47|2.904.834,74|263.646,02|275.632,38|
+|4|TRANSFERÈNCIES CORRENTS|1.865.100,00||1.865.100,00|2.021.084,31|1.990.391,40|51.491,88|1.938.899,52|82.184,79|155.984,31|
+|5|INGRESSOS PATRIMONIALS|714.300,00||714.300,00|732.791,51|647.311,96|202,00|647.109,96|85.681,55|18.491,51|
+|7|TRANSFERÈNCIES DE CAPITAL||72.991,90|72.991,90|151.115,00|66.115,00||66.115,00|85.000,00|78.123,10|
+|8|ACTIUS FINANCERS||5.407.676,85|5.407.676,85||||||-5.407.676,85|
+|9|PASSIUS FINANCERS||973.000,00|973.000,00|973.000,00|973.000,00||973.000,00|||
+||Suma total ingressos|11.250.000,00|6.662.317,13|17.912.317,13|13.393.852,21|12.674.513,34|228.516,13|12.445.997,21|947.855,00|-4.518.464,92|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2018 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL|4.622.000,00|-191.702,17|4.430.297,83|4.331.621,61|4.330.989,49||4.330.989,49|632,12|98.676,22|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS|5.138.200,00|266.731,26|5.404.931,26|5.077.284,14|4.857.794,52|876,01|4.856.918,51|220.365,63|327.647,12|
+|3|DESPESES FINANCERES|84.000,00|-41.800,00|42.200,00|41.507,36|40.864,06||40.864,06|643,30|692,64|
+|4|TRANSFERÈNCIES CORRENTS|185.000,00|4.987,75|189.987,75|176.799,29|166.020,48||166.020,48|10.778,81|13.188,46|
+|6|INVERSIONS REALS|378.700,00|6.025.914,05|6.404.614,05|2.859.375,98|2.692.327,67||2.692.327,67|167.048,31|3.545.238,07|
+|7|TRANSFERÈNCIES DE CAPITAL||53.386,24|53.386,24|52.065,95|52.065,95||52.065,95||1.320,29|
+|9|PASSIUS FINANCERS|842.100,00|544.800,00|1.386.900,00|1.386.606,36|1.371.174,77||1.371.174,77|15.431,59|293,64|
+||**Suma total despeses**|11.250.000,00|6.662.317,13|17.912.317,13|13.925.260,69|13.511.236,94|876,01|13.510.360,93|414.899,76|3.987.056,44|
+
+
+|**Diferència. . .**<br>-531.408,48<br>-836.723,60|227.640,12|-1.064.363,72|532.955,24<br>-531.408,48|
+|---|---|---|---|
+

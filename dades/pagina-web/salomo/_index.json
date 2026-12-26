@@ -1,0 +1,83 @@
+{
+ "municipi": {
+  "ine": "43135",
+  "nom": "Salomó",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://salomo.cat",
+  "slug_portal": "salomo"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "http://salomo.cat/junta-de-govern/"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 2360,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 9
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fa12aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43135",
+   "titol": "Delegació de funcionsI_20230717_2023_05988",
+   "url": "https://salomo.cat/wp-content/uploads/2025/03/Delegacio-de-funcionsI_20230717_2023_05988.pdf",
+   "data": "2025",
+   "pdf": "https://salomo.cat/wp-content/uploads/2025/03/Delegacio-de-funcionsI_20230717_2023_05988.pdf",
+   "dins_de": "http://salomo.cat/junta-de-govern/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 193,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "95ec845c6e8f3dbd44b1ccf20ff6adcf817f896b669acec52b2083852a982091",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fa12aa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--06c270",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43135",
+   "titol": "Acord Codi de conducta",
+   "url": "https://salomo.cat/wp-content/uploads/2025/03/Acord-Codi-de-conducta.pdf",
+   "data": "2025-03-03",
+   "pdf": "https://salomo.cat/wp-content/uploads/2025/03/Acord-Codi-de-conducta.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2167,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "546ca16aeab2104b96091028f5ba1b9884ab323a445c0ddcc2dd77434b595823",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--06c270.md"
+  }
+ ],
+ "pendents": 0
+}

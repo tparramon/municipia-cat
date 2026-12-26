@@ -1,0 +1,1024 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--359988"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "25039"
+titol: "Descarrega 042018"
+url: "https://baixpallars.ddl.net/documents/1578882/9256454/042018.pdf/0718c3a5-92b7-4bcb-86fd-2145dae3eb78"
+pdf: "https://baixpallars.ddl.net/documents/1578882/9256454/042018.pdf/0718c3a5-92b7-4bcb-86fd-2145dae3eb78"
+pagines: 14
+paraules: 3768
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Aiuntament de Baix Pallars
+
+DECRET D'ALCALDIA 04/2018
+Davant meu, la Secretària, l'Alcalde ha dictat, en el dia d'avui, el seguent:
+Identificació de l'expedient:
+
+Aprovació de factures de despeses — relació de despeses núm. 14/2017 i núm.
+15/2017.
+
+Antecedents:
+Vista la relació de factures de despeses núm. 14/2017 per import total de
+28.901,52 euros, que d'adjunta a la present.
+Vista la relació de factures de despeses núm. 15/2017 per import total de 580,55
+euros.
+a Atès que existeix consignació pressupostària suficient i adequada en el pressupost
+a) . Es . - LA
+si vigent de l'exercici 2017 per donar cobertura al reconeixement d'obligació que
+2 l'aprovació de factures comporta.
+co
+2
+Es Fonaments de Dret:
+Ri Atès el que preveu l'article 53.1.g del Decret Legislatiu 2/2003, de 28 d'abril, pel
+qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya.
+5 Atès el que preveu l'article 185 del Reial Decret Legislatiu 2/2004, de 5 de març,
+1 1 H : :
+£ pel qual s'aprova el Text refós de la Llei reguladora de les Hisendes Locals.
+q 3 DECRETO:
+EllE
+D 4 Primer.- Aprovar i donar conformitat a la relació de factures de despeses, relació
+7) , :
+- de despeses núm. 14/2017, per import total de 28.901,52 euros.
+sj
+- Segon.- Aprovar i donar conformitat a la relació de factures de despeses, relació
+5 de despeses núm. 15/2017, per import total de 580,55 euros.
+È
+Es Tercer.- Ordenar el pagament de les factures abans esmentades.
+5
+L Aquest decret s'ha d'inscriure al llibre registre obert a tal efecte i se n'ha de donar
+El compte al Plenari de la Corporació en propera sessió que faci pel seu coneixement.
+co
+: Així ho mano i signo.
+a
+Mal
+Gerri de la Sal, 18 de gener de 2018.
+vs C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
+als ajuntamentGbaixpallars.ddi.net
+LI)
+he o Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efecios de gestión operativa
+El El Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrilo a la dirección arriba referenciada.
+ElE:
+IE
+23
+912)
+Per d regar una cópia d'aquest document pot consultar la seguent uri:
+
+Codi Segur de Validació
+
+5827efb7a2eb4b29af62bf40C6902CC7001
+
+Uri de validació
+
+htips://simplifica diputaciolleida es/validador/verificadorfirma, asp2NodeAbsisini-186
+
+<!-- pàgina 2 -->
+
+122/01/2018 Í ALCALDE
+
+Josep Maria Semino Laguia
+
+Signatura 2 de 2
+
+I 22/01/2018 I SECRETARI-INTERVENTOR
+
+(Nuria Agulló Salvà
+
+(Signatura 1de2
+
+Aiuntament de Baix Pallars
+
+Davant meu
+L'Alcalde La Secretària
+
+Josep M. Semino i Laguia Núria Agulló i Salvà
+
+Document signat electrònicament
+
+C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal Tel. 973662040 Fax. 973662183
+aiuntamentGbaixpallars. ddil.net
+
+Los datos personales que nos ha proporcionado forman parte de nuestros ficheras utilizàndolos a efectos de gestión operativa.
+Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
+
+Per descarregar una còpia d'
+
+t document pot consultar la seguent url:
+
+Codi Segur de Validació
+
+5827efb7a2eb4b29a2f62Df40C6902CC7001
+
+Url de validació
+
+https://simplifica.diputaciolleida.es/validador/verificadorfirma asp2NodeAbsisini-186
+
+<!-- pàgina 3 -->
+
+98LHUISISQVepONEdSE EuLyIopeoyusmIopepijesysa epiajrorvemdip eoyijdursy/-sdyuy
+
+OIDEPIJEA EP UN
+
+L00264L82V0891/10)60V68V0PG99L€2€990
+
+QI9EPIJEA 8P 1nB2S IpoOJ
+
+un quendes ej 4ejjinsuo09 3od quevun90p 3senl
+
+E,P PId09 Eun JEbeuseosap d8d
+
+86'6 8LO0Z/C0/0L LLOcicL/yO Se9Pp VUNLOVS "es 'VIouSNa vssanz —L/089p6L8V N3VS SHTODSS DINLDATA LNauvuaSININans dLLOC/CLICL Z486L00Z4L0Z 6€4000
+vosaug
+65'6£ 8L0Z/C0/0L LLOc/cL/vO v46 vanLova "es 'vIosaNa vssaps —LL08V618V VN9IV VEHOS DINLDSTA iNamais Li tans dLlodiclIcL 986004102 8B€E4000
+€8'065 8L02/20/9€ ZlOG/cL/ PL Sec VENLOVA "ves 'vIouaNa vszana —L/08p6L8V INNSMIVVINS D1M493T3 inamis Namens dlOc/cl/ec S86L004102 L84000
+Zy'05 8l02/C0/6L LlOcicl/Le SIHLTV "1'S 'OuNYo 1xod. OO LO9GyESCa SSTAILSNSNOD vuau0o LLOG/GLILC v86L00410Z 9ÇZ000
+08'Z9 8gLO02/20/0€ ZLOgiclice 04:4 VUNLOVA VuguNYO SVNOL SoTuvo — IN4/6h/4084 IV8OLO313 VS3N SaygNSN SaLaIa sassassa dLLlOdlcL/cc C86L004L02 SEZ/000
+LE'8pE'€ 8BLO0G/CO/8L LLOG/LL/8L vZ VUNLOVA OH SNVINOM SNOI 861282521 In4saVa Vn9IV aIsoa1a Olovevesu LLOc/Cl/Oc L86L00Z410Z veEL000
+LL'LVS 8L06/C0/6L LlLOGiCL/6L SS0 vanLOYa vo LNanveLSINIManS LLOQG/CL/LC 086L004L0€ €ec/4000
+6S'vLL 81. Bl0c/20/0€ LlOGiclIcc 9y V VUNLOVA "qo 6808Z5ZA TVS VI 3d vSvo vano LLOC/Cl/ ce 626004102 CeL000
+' VOTLVROLNY VaNY sa
+Vi L9 LLOC/CL/8O LLOG/CL/ LO LNLOLIALS - vorNouzosTs venzova 3 Sc89yv8c8€ INOLINSNOO DINLO3TA iNSQVuLSINInans LLOC/CL/PO 666L004L0€ LL4000
+H VOIIRNOLOY LNANVELNNC
+SL 81 dLOGICL/9SO LLOGICL/LO-OINLT-82 - vorNosmosTa vinIova ScLec68LV UIHOH DINOASTAL LNaNVHLSINIMans LLOCICL/LO 466L004L0€ 60/000
+9'002 BLOZ/LO/LO LLOGICL/LO02CG09LSV.L - o mon aa "es 'VNVdS3 So VOINOSaI3, —VLVSLOCSVy INSRVENNCX  DINOASTAL INSRVULSININanS LLOG/GL/LO 866L004L02 Z04000
+Cc'9L LLOGIC LV L LLOG/CL/ LO LNLOZINTS — voroua: Lara ae T'S 'IXX VI9UANS VSAQNA cGeg9vgcga LNSNVLNCCY D1V10313 INSNVULSININGnS LLOC/2L/60 E00C004L0Z 90/000
+€l'6cL LLOGICLILL LLOGICL/VO LNLOZINES — QOIROSI cana ea TS X VI9YANZ VSSQNS 9GC89h9C8GEH Navas IVNSANTINS D1N19313 INSNVULSINIMgnS LLOGC/CL/90 LO0Z00LL0Z 6S0/000
+vv'8pL LLOG/C IV. LLOCICULOLNTOZINLS — voroniesia vino MS figs Viouana vegana —8289pBZ8E ds vi sa nason omuodts snvausiaImens LLOS/TI/SO CO0CO0LLOZ — PO/000
+' VOILVROLNY 7
+L8've LLOCICU/SO LLOCICUILOC-DINLT-RE — vocioniasió Dec atuston — 8216268LV iison omossss aameastanos LLOB/EMLO 98BLODLL0E — ZOL000
+' VO TLVNOLAY
+l02c dLOGICL/8O LLOGICLILOLNLOLINLES - vorNoszosia vanzovs "I'S 'IXX XIOuaNa VSsaNs —9C89V8288 VULSEN VSVO 9THL9913 UD ao dlOcicL/vo 0002004L0Z 10/4000
+nodiuj "QUSA/O O(9EJ EJEQ 'DE3 LUNN eamjoej Sndiy Jesseusjuiy 9p (ElIo0os 0Ey.:— IOP LUNN orduosag 'boyejeg 'edO UnN 'bey UmN
+SV T1Vd
+XIVa 3Q LNAINV.LNNCV, 1 3Q INON V SLNAN94S SLHOdINI l'A LdADONOO Ad S3UNLOVA 1Q Ol9VIAN LNANDAS V1 OIMNXHOUNOO
+epeouei
+LlOG/vL OI9V 148 LVLINXO4NOSO - 21000
+3q1VO1V :eigesuodsegy
+VIQIVIIV 110213 6P 38iUN
+JEJIULIOJUOS 9p SsU019CJ934
+LL02 :elge,duuoo 1919Jex3
+8l0€/L0/41 eq
+l :guibed
+
+SHV TIVd XIVA 1Q LNAMNVLNNCV
+
+ OUIUUSS
+euejy desor
+
+3Q1VI IV l 8L0c/10/22
+
+Ll 9p L eunjeubis
+
+<!-- pàgina 4 -->
+
+981 /UISISgyepoNEdse euuiyopeoyues/opepijenyse 'eprajrorerndip eoyyduusy/:sdjy
+
+QI9EPIJEA 8P UN
+
+L008611870921132360168V0p499L020990
+
+OIJEpIJEA ep 1nB2S Ipo5
+
+qunquendas ej JEjjnsu02 jod queu:mo9op 3seni
+
+bE,p Eid02 pun JEB9.4E959p J8d
+
+o 2 5
+ÇE B
+EA
+25'L06'82 :QI9V13Y 1VLOL s LE
+LL'vy 8L0C/L0/0€ ZLOG/CLILO HgINASAQ SIULIV NVS 'VNVdSA LI38I0 SVLIUNOSS INSNVINNCY VRUVIV LlOc quaNaSsa vionò LLOc/CL/ LO BSOCO0LLOC S9/000 N
+PL'Lp 8L02/L0/0€ ZLOC/CL/LO Han aS3a SSULTV NvS 'VN€dSA LDSUIQ SVLIUNISS NESNH VHEXIV Llo2 guanassa vionò LLOC/CL/LO ZE0c00LL0c Y9/000 S
+Z0'0€ SLOC/COIZ LLORITLIOC 89/ vimzova "vis frovans vsaama —L/089618V lotaica orsmana smemtiuemans LLOS/CUES ZEOLODLLOZ — E9/000 Es
+da 8102/20/94 LLOZ/ZU/SL del amos Ms fixa Viouans vsaona — SCBSySCSA — aomunmna omzonta mamessiumons LLOS/CUSL OEOCO0LLOZ — Z9L000 5
+6L'p9 8106/20/9L, LLOG/GLISL est VUNLOVA '1:S 'IXX VI9uanNa vegana —9089p8288 INNSRNTINS 21812313 inmoniaS Inma dLLOcicL/8L 6c0oc0o04L0c 19/4000 0
+LS'ZS 8l0Z/C0/SL LlOG/GMSL eES9 VUNLOVA VI9Y3NS vssuN3 —9G89pRCSS nasn IVNSNNTINS OTMLORTS INaNvuuSININSnS LLOCicL/LL B2OCo0LL02 09/000 Ç
+ve'lE BLOCICO/EL LLO2ICL/LO 696 VuNIova viousNa Vssoua — G289pSZSRS — vnoiv vanoa ansosta maomasinmns LLOS/CUSL SEOCO0LLOZ — 694000
+ZL'92L 8LOZ/CO/LL LlOC/CULL v€9 vunzova hrs ferouaNa vegana JJ08p6LEY —— vnoiv vinos orsoaia mammusinimans LLOG/CL/SL vEOCOOLLOC — 89/000
+Le'84 BLOZ/ZOISL LlOCIC6L 8OSLZLL viniova 1 VOtatt 30 Vutoraoa cenatsis — 9LVCOLSCE iogvIaoDo10s iNsNINzaNyA LLOC/CL/OC EZOCOOLLOZ — 29/000
+Ov'1c BLOC/CO/LL LLOGICUSL LSS VaNIova als MiMasa Jo vomo3aTaL — pLvSLOCSV —— movinsioo omno2an3m mamusinmans LLOC/GUSL OCOZO0LLOZ — 994000
+98'0h SLOZ/ZOILL LLOGICL/6L Z8S vaniova APS fvivasa da vomosata, — PLVSLOCSV — morinsuoo ommosamss samansmmans LLOC/EUGL GLOZODLLOZ — 882000
+Oy'12 8BLOZ/CO/LL L102/L0/61 0ss viniova ES fiuvasa aa vomossta, — PIPpOLOZOV —— monimsnoo oroaanss manistaimans LLOC/CUSL BLOZODLLOZ — VSZ000
+00'Z6L 8L02/20/6L, LLOG/cLILC STUVA SNOID93T3 VSaN SaNgMaN vesassa LLOcicl/LS SLOCO0LLOC ES/4000
+8L'L9/'€ 8L0Z/L0/0€ LLOG/ZL/LO Ll02 MUISOS SUVVIVE 130 INDUVNOD l0L0005/0d (103 SivIoos simmuas LLOZ/CL/LO PLOZODLLOZ —O ZS/000
+Ov'bEL 8L02/20/CL LLOG/CL/vL AHSNLDO SAULTV — VUISOS SUVIIVE T3Q IVDUVNOS TIZSNOS —10L0006/0d Lloc 3Hana4D0 dvs SuNaNvovIassa LL00/CL/vL LLOCO0LL0Z LS4000
+09'68 8LOZ/CO/ZL LLOGICLIVUIAINS LAS SaMV— MUISOS SUVTIVE 130 IVoNVNO2 Trasxo2 I0L0005/0d Lloc Guanalas 1vs sunanvòvidsaa LLOG/EL/pL OLOCO0LLOZ — 084000
+08'96L gBLOC/20/CL LLOocicL/vL VIT8OS SUVIIVa 130 TvOuvAOD TTrasSNoD: — J0L0005Z0d LLOC 4S09V IVS SINaNYOvTassa LLOCS L/yL 6002004L0Z 6y/000
+VC'ES 8BLOZ/C0/€EL LLOc/L/OL VUNLOVE sNan3rs —98/0P4L8V sOdIANaS ONTLNGN LLOG/CL/SL 8002004L02 8y/000
+00:82 8LOZ/CO/0L LlOGICLISO vepraS peces cel iNoNaS Du08 VOVO Simina Vs LLOGIZL/EL LO0C00LL0C — ZPZ000
+L9'9q 8LOZ/Z0/CL LLOC/CL/vL SauuIy "8 fona ixoa —LO9CbESCa aisIuSasnoo veanoo: LLOZ/ZU PL 900Z00L10Z — 9v/000
+LL'SLL 810Z/Z0/20 LLOCICLILO — LPpELL MiIOva SuOSSasSV veano — Z060Z292E NoGyI LLOGICLIVO Z66L00L102 — Pp/000
+Le'el 8102/20/90 LLOc/CL/80 9pLegOLL VUNLOVA IS VANNTVAYO 30 SATVLIDIa SvnaLSIS —Q9Gp2/298 NH NHOQVIAODOLOA . LLOCICL/80 L66L00ZL02 €Eb/000
+06'80L BLOZ/C0/80 LLOZ/ZL/SO y99p VUNLOYA svgruva ans AZPGSELODOM vioavIgosoLoA ONTaNaH dLLOcCICL/ LO 066L00Z4L02 GVZ2000
+Sc'0€ 8L02/20/0L ZlOc/cL/y0 09 VHNLOVA "13S 'IgGVe lxgTv vrxossassx —6/96Zy6ZE TyNOgvI LNaNvHossgssv LLOC/CL/eL 686L00Z4L02 Lv/4000
+Lv'LE 8L0G/C0/0L ZLOc/cL/LO ecg VENLOVA "cs 'vIougN3 vemaus —/408P6L9V vaneusa Salo95a 21819813 1NaNvumsINInans LLOGICL/Cl 886L004102€ 0PZ000
+JEJIULIOJUOS 9p SUu019CJj94
+Zl02 :Olgelduuoo i9j9J8X3
+8LOZ/L0/LL— tEjEQ
+z 'eulbed
+
+S8V T1Vd XIVA 4Q LNANVLNNCV
+
+<!-- pàgina 5 -->
+
+98 LHIUISISQYoPONC dSe EULJOPeoyUS///0PepIjenyS 8 epiejoreindip eoytiduuisy/:sdquy QIDEPIJLA P UN
+L0006218V269L130360p68V0y099L€20900 QIDEPIJEA 9P 1n02S Ipo9
+iun juenbes ej dejjnsuo9 j3od queuunoop 3senbe,p eidoo eun Jebesseosop 1eq
+
+einbE7 OUIL19S
+Ley desor
+L 8p L eunjeubis
+
+sanvoTy) aioznorzl
+
+301V51V.1
+
+'QIDVIAN 1VLOL
+
+JEju0Ju09 9p SU0198J94
+
+ZL02 :elgeyduuoo 1919J8X3
+
+8102/10/4L.— :ElEq
+£ :eulbed SV TIVd XIVAS 1Q LNAINVINNCV
+
+<!-- pàgina 7 -->
+
+981 SIUISISQVopONEdSE EULIUOPEyUD/JOPEPIENS 9 'eprajjoreyndip eoyydursy/:sduy
+
+QIEPUEA 8P UN
+
+L009€€80061p00E063625S8VPPCEGLECESEPS
+
+OIDEPIEA 9p Jn625 IpOJ
+
+un juenbas ej 2ejjnsu09 jJod queuinoop 3senbe,p eidQo eun ueba/ueosop J9d
+
+dnoxo sveIxYa aNg TvAuv —64PE/SL8V
+
+VOvorèS SIOIHAA ONILNAU LLOGC/CL/LO E66L00Z4L0€ Sv24000
+
+VI'S 'IXX VIDUANS vSsaNa — 92C89p8288 'IVS VI 3a NaSNN DIULORTA INaNYaLSINIRAnS LLOZ/LL/80 CLSLODLLOC eS9000
+
+Aq1VOT1V,T
+Ss'088 'QI9V 13 1VLOL
+82 Spp 8L06/L0/0€ LLOGICL/L0C0999/L02 unLOVS
+Le seL LLOZILMEL LLOGILLI9OLNLOLINTS - voromomia atra
+poduu "'QUOA/Q O'DEjEJjEQ 'JEj UIN eunjoe4 sndij
+
+jessevejuij ep ie1908 Qey. —l90p "UNN
+
+Qloduoseg 'boy Ejeg '2dO 'UunN 'Doy 'LunN
+
+XIVA 3Q LNAINV.LNN CV. 1Q NON V SLNAN93S SLHOdINE i A LdAONOS TAd S3HNLOVA 1a QIDV AH LNANDAS V1 OINHO4NOO
+
+sgvTIVd
+epeouel 35353
+dlOcISL OI9V138 LV.LIINXYO4NOS - 81000 :919€J04
+aq1VD1V :ejgesuodsey
+vIa1V91V 10491) 0P JeuunN
+
+JEJJULOJUOJ 2p SUO19CJ94
+
+8LOZ/L0/4L— Sec
+L ieub8d
+
+ZLL02 :elgegduuoo i919Jex3
+
+SHV TIVd XIVa 3Q LNAINVLNNCV
+
+einbP7 oulLu8sS
+elueygy desor
+L 9p L EunjeuBiS
+
+sanvoTv) 8l0c/10/2c
+
+<!-- pàgina 9 -->
+
+981 S/UISISQVopONEdSe euy/0peoyusmIopepterysa eplagore,ndip eoyiidursyy:sdyuy
+
+9I9EPIEA 8P UN
+
+L00853209008408P9L69PvvEPPEZ LE PJESg
+
+OIDEPUEA 9P 11685 IP0J
+
+Un juenboas ej aejnsuo9 jod queuun5op jseni
+
+be,p P1d09 eun Je59.Je959P J9d
+
+L 8p L EsnjEuBiIS
+
+LI
+Es
+3e
+5T
+Sos
+En
+5
+FE)
+VIQIVDTV LL'LPS LL'LES T9 coTZE 026 0 Ll0€ LIOZ/ET/GT ss0 IVENIVN Svo SVO INSHVULSINIMENS —T00 LTOZ/El/I€ OO LIOC/CT/TE 0B6100LT0€ EEL000 N
+El
+VIGIVOTV 6S'bLT'8T SS'PLT BI 10 00€ 29 EE£ 0 LLDE LIOE/ET/TC 9p-X "I:S IASIVC (68082528 TES VI 30 VSVO Vigo — 100 Lloc/el/ede OO LIOC/ZT/CC 6L6T00LTOZ CELOOO S
+2
+VaNvU3a 09
+I8OLINSNOS 91819313
+VIQIVDTV PL'L9 vL'L9 T0 0012: EEE 0 LIO€ LlOC/2E/ EQ OVSOLNIOLNTIS "q'S 'LXX VIOHSNA VSaaNA —S489y828H INSNVALS ININENS — 100 LTOC/EL/ PO LIOE/CT/VO 666100LT0€ (11990 v
+r
+. 9)
+INSRVANNCY Ed
+II8ON DINO3HTAL rr
+VIQIVO TV ST'8T s1'81 To 00222 0€6 0 LIOC LlOG/21/E86807-0NLT-82 HVLSIAON SGlEC68LY LNANVALSINIRSNS Ò 100 LTOZ/CL/10 LIOC/CT/IO L66100LTOC 604009 S
+LNSAVINNCY
+"os DINOJATSL
+VIQIVDTV 29'00€ €9'00€ To d0Zcc DC6 0 LlOE LLlOE/ZT/TO LESCCSOSLSVL 'VyYesS 3d VOINOARTSL pLygI0Z8v LNANVILSINIRENS — 190 LTOE/EI/I0 LTOC/CT/TO 8661004102 L0L000
+INSNVINNCY 9IULOATS
+VIQTVOTY CC '9L Ec'9L T0 00TZE 0:6 0 LLO€ LlOC/CI/ HG TSOTINTOLNIS '1'S 'IXX VIDUSNA VSSQNA S299p8ZB8 INSRVULSINIRANS ÒT00 LTOC/CI/00 LIO2/21/60 EQOCQOLIOZ 904000
+N3VE
+IVNSNNTINA DIU LOATE
+VIQIVOTY ET'62T €El'6Z1 T0 00TZ€ S31 0 LLOC LIOZ/IT/ MPSGGOINIOLNIS "TS 'IXX QIONENA VS3aN: Sz89v8c84 INSNVHLSININENS Ò0T00 LT02/Z1/9Q LI02/21/90 T00C00LT0Z G04000
+TVS
+I 3Q NMESON 91819413
+VIQ'IVO'TE Pb'QPI br'apt 10 00TZE EEE 0 LLOZ LIOC/CI/UGSSOTINIOLNIS 'q's VSSOUN3 SC89p8ZBH INENVULSININSNS ÒT00 LTOC/Z1/00 —LT02/C1/60 CO0COOLIOC VOLODO
+LNSNVINNCY
+1I8SON DINOAST3L
+VIQIVOTE L8'bE L8'bC TQ 00227 0€6 0 LI02 LIOC/CT/ RE C8SE-ONLI-SE UVISIAON SElECOBLV INSNVALSINIRENS —T00 LIOE/CI/TO —O LIOC/ET/IÓ 966L00LTDC €0L000
+vanviga
+VELSSN VSVO D14L98T3
+VIQTEDTV TO'ZE T0'zZ IQ 00182 EEE 0 LLOC LIOE/ZT/ RROVGOINIOLNIS 'T'S 'IXX VIOUANS VSZONZ S789y8488 NENS LSININBOS Ò 100 LTOE/Z1/P0 OO LTOE/CT/ VO 000CODLTOZ T0L000
+jueueuedeg pinbij uoduuy podun 'VAUySeg-284 — egIafoud'ds — 09379. —lUn4'9 '610'9 '18xa "984 B3eQ "2B4 "UnN JESSB.gui "AN qxel 'o —edo Bjeg'g 'Box"a —ledo 'unN '688'N
+sany :p140982,P SndiL
+.
+eueqg0 36353
+S8VTIVd XIVE 14Q LNAINV.LNNACV. 1 4Q INON V SLNAND1S SLHOdIAI l'ALdASNOO TAd SANUNLDVA 1Q QIDV TAN LNANOAS VI OZLIHOLNY
+LlOcivL OI9V 14Y OIOVAONUdV - 1000 :9019€J98
+OI9SVAOYdV.1 V SNOI9V14U
+LLOC :elgeiduuoo 1919J8X3
+8L06/L0/4L :'qeq
+L ubed
+
+StV TIVd XIVA 34Q LN3INV.LNNCV
+
+<!-- pàgina 10 -->
+
+981 -/UISISqvepONEdse euuyopeoyuam1opepijeyysa epiajomemdip eoidursy/:sduuy
+
+OISEPIEA 9P UN
+
+L00€53Z49:
+
+8qe8P9L69PvvEPPCZ LEPJESS
+
+QISEPIJEA 2P 1n58S Ipo9
+
+un juanbos Ej d8jinsuo95 3od queuin90p 3sanbe,p eldQ9 gun 14eb284/e959p 184
+
+VIQIVDIV
+
+VIG'IVOTE
+
+VId'IVD'TE
+
+VIC'IVOTV
+
+VIQIVIIY
+
+VICd'IVO'NY
+
+VIG'IVOTV
+
+VId'IVD'IE
+
+VIQ'IVDTIV
+
+VIGIVDTV
+
+VId'IVO'IV
+
+VIC'IVOTY
+
+19/95
+
+TL'SII
+
+LE'ET
+
+06 '80T
+
+SE '0€
+
+TP'TE
+
+65 '6E
+
+E8'065
+
+Lu'OG
+
+OS '£9
+
+TE'BPE'E
+
+19'96
+
+TL'STI
+
+LE'ET
+
+06 'B0T
+
+TL'CE
+
+E8 065
+
+LV'OS
+
+0S'L9
+
+TT 185 VAL
+
+OZ 'L9L"
+
+po9cc
+
+Q0€E0€2
+
+vo9cc
+
+0012
+
+00TZC
+
+CO£E9
+
+ú
+
+o
+
+an
+o
+
+o
+
+LLOC
+
+LLOC
+
+Lloc
+
+Ll0c
+
+Ll0C
+
+LLQC
+
+LLOC
+
+Lloc
+
+LLOC
+
+LIQC
+
+LIOC/CT/VI
+
+LIO0C/CI/TO
+
+LL0E/2T/80
+
+LI0Z/2T/S0
+
+0C/ZT/b0
+
+L10€/21/50
+
+c/cl/ P0
+
+C/CI/vI
+
+LIQE/CT/TC
+
+LIOE/CT/CC
+
+L10C/TI/8T
+
+r
+Li
+a
+
+m
+
+in
+
+'T'S 'OLNVYO LHOd
+
+SUOSSaASSY VS3LLO
+
+'I'S 'VANNTXLVO
+
+3a S3TVLIDIQ SVNALSIS
+
+SvgIuvYad dNQ
+
+gr
+
+a
+
+'VI9UAN3 VSAQNS
+
+'V'S 'VIONGNS VS3ONS
+
+"US 'VION
+
+VS3aN3
+
+"T'S 'OLNYO LHOd
+
+VHSUNVO SVNOL SOTUVO
+
+"d'O '"TT38S0OH
+
+GNVLNON SNOI95NYLSNOD
+
+s3T0D
+LNANVYE LS INIXANS
+
+FIHILSNANOS VHdNOD
+
+108
+LNANVYUOSSAS SV
+
+NaSnNR vVuOaVIdOJQLOA
+
+LNANI NA LNYN
+
+HOOVId050404
+ONILNSX
+
+iVdOHVI
+LNSNVUOSSAS
+
+vanvigd
+0583 21UL93T3
+VE LS INIRANS
+
+S3TE1ILSN8NOD vudNOD
+
+IVNOLOATA
+VSAN SAHUBRAN
+
+s3131Q SJsadsaa
+
+INLS3TVA VNDIX
+
+LISOdId OlDvuvdau
+
+LIOZ/CT/LO 066T00LT0
+
+LIOC/CT/CT 686100LT0€ TPLQ
+
+LI0C/ET/ET LBGI0OLTOC 6E LO
+
+LIOC/C1/0€
+
+LIOC/CT/VT 900Z00LI0Z 981000
+
+LTOZ/CT/PO C66100LT0C PPLO0O
+
+L10Z/€1/80 T60100LT02 EPL000
+
+LTOC/Cl/Cl B86100LTOE OhL000
+
+LIOC/CT/ET 986L00LT0C BELOQO
+
+LTO0C/CT/8€ S86T00LT0€ LELO00
+
+LTOC/ET/TE P86T00LT0C 9ÇL000
+
+LIOC/cl/EC CBGIUOLIOC SELQOO
+
+:pJ098,p SndiL
+
+CrLo00
+
+186100LI0€ VEL000
+
+dLOCIVL OI9V TAN OIDSVAOSdV - VL000 919€/98
+
+QIDSVAOYdV, 1 V SNOID9V 133
+
+8L02/L0/4L
+
+'geq
+:'euifed
+
+:oJge)duuo9 1919J8x3
+
+S8V l1IVd XIVA 4Q LNJINV.LNNC V
+
+es le
+a
+EE
+538
+OC
+Cas jg
+é Ala
+Ec" Jo
+CI i
+-
+MR
+S
+S
+S
+o
+3
+co
+L—I
+x
+i
+o
+Y
+mi
+I
+m
+
+<!-- pàgina 11 -->
+
+98LIUISISQYopONc dE 'EuLyJOpESyjuom/opepijeryse eptejjoresndip eoyyduuisy/:sdpy
+
+QIDEPIEA 9P UN
+
+LO0ES36q9
+
+8qE8P9L169PppEPPCZ LE PJESS
+
+OIDEPIEA 9P 4nB25 Ipo5
+
+un juendas ej 4EJinsu09 jod qusuun90pP jsent
+
+DE, P EPIdQ95 EUn 1059.J0988P 184
+
+VIGIVOTY EL '9El 66/12 VAI
+Torna
+VNOIV VSROB DIULOATS
+EL'POT To 00TZZ T31 0 LLUZ LlQZ/ET/II vE9 "VOS 'VIONANS VSSONA —/408y618Y LNSNULSINIRANS —200 LIOZ/CI/6l OO LIOC/EI/6I PEOCODLIOZ 8SL00Q
+"IS 'VNOOVUUVL I VQISTI VHOCV1d05040A
+VIQAIVDIV TE '8L TE '8L 10 00022 026 0 LlOC LIOC/21/6T BOSTZLT 30 VNIDI30,Q SAN3LSIS 91PZ0LSZE INSNINSLNYN — T00 LlOZ/C1/0€ —OLIOC/CT/0€ EZOCVOLTOZ LSL000
+vanvisad
+"vos IHOLINSNOD 9INOJATAL
+VIQTVOTY Op'LE Oy'LE 10 443 0 LIOE L102/21/61T 'VNYaSa SG VOINO3ATZL p4y81028V LNSQVALSININENS ÒT00 LTOZ/Z1/6T OO LTOE/CI/6T 0S0CQOLTOZ 96000
+14439
+es IHOLTNSNOO 91NO33134
+VIC TVOTV 96'0h 00222 CIE 0 LIOC LlOZ/CI/61 TSS 'VNVaS3 3Q VOINOSSTSL —pLpBIoCBV NVdLSININANS ÒTQ0 LIOC/CI/0T LIOC/CT/6T 6L0C00LTOC SSL000
+SELYODLNOR
+"ets IHOLTOSNOO DINOASTSL
+VIGIVDTV OR'LE Op'LC CIE LIOZ /10/61 0SS 'VNVaSS 8d VOINOSSTAL pLpOIQCav INSAVULSININSNS ÒT00 LI0E/CI/61 LI0C/CT/6T BLOCO0LTOZ PSLO0O
+VICTVD1V 00'L61 00461 66972 26 0 LIOC LIOE/ZT/TE SINVA 100 LIOC/ET/ TE — LTOC/ET/TE G10200LTOE ESLO0O
+VHISOS SUVTIVA
+VIQIVITV BT'T9L'E 8T'T9L'E T0 c:6 0 LI 180 'IVOMVNOO TT3SNOD 1 )SL0d SIVIDOS 100 LTOZ/CI/LO LIDE/CT/TO VLOCODLIOE CSLO00
+VAIgOS SUVTIVA LTOZ AUHNLDO
+VIQIVOTV OP'VEI OP'PET 0 T0697 c26 0 LIOE LLOC/CT/pI 3HSNLDO 13€ TNOHUVNOS TTSSNOD 1I0T0006408 VS SLNSRVOVId I00 LTOC/CI/PL LIOC/CT/VI z TSL000
+VIISOS SUVIIVd Lt02
+VIGIVDTV 09/68 09/68 T0 10597 C36 0 LlOC LlOC/EI/pI SUANA LAS TVOUVNOSO TTASNOO I010006L0d VS SINSNVÒVIdSSA — 199 LI02/ZT/91 LTOE/ET/PT OLOCODLTOZ 0SL000
+VIIgOS SHVTIVa LIDE LSO9Y
+VIOIVOTV 08/9561 08961 To 1059p c26 0 LLOC LlOC/ET/PI 18€ 'IVOBVNOI TTESNOD 101000540a LVS SUNANVOVIdSSa — 100 LTOC/ZI/VI LLOC/CT/ PI 600C00LTOZ 6VL000
+VIQTVOTV pE'ES v:'ES T0 00902 026 0 LLOC Ll02/21/0T SNSN3IS 98L0bY18Y UOGIAYAS ONTLNSH — T00 LIQC/EL/SL OO LIOC/ET/ST BODCDOLTOC BPLO0O
+TAN
+QID9V I 'OIOVINSRI TV
+ENLINDIUDV, Q HVIONAS OHOd
+VIGIVDIY 00'SC 00 sc 10 10057 126 0 LlOC LI0Z/2T/S0 LNSNV vaga VOVO SINBRd VAL T00 LlOZ/CI/CT LIOZ/CT/2T LODCOOLIOZ LVLO0O
+sou Y :p209€,p SndiL
+dLlOcIvL OI9V T4H OIDVAOUNdV - vL000 9198194
+OISVAOUdV, 1 V SNOI9V 143
+LLOC :ejgeaduuoo 1919J8X3
+8L0Z/L0/LL el
+€ 'euiBed
+
+SuVTIVd XIVA 4Q LNANV.LNNCY
+
+(sl
+285
+so/3
+OzIE
+pa 8
+EI
+la
+CS o
+
+—
+
+MN
+S
+o
+—
+R
+Le
+o
+3
+Qo
+P
+Ll
+o
+P4
+um
+2
+m
+
+<!-- pàgina 12 -->
+
+981 HUISISQVOPONE dSE 'EULIUOPEOyUS//JODEPIE/ySD EpIejjorERndip Loytiduris//:sdqy
+
+QISEPIEA 8P UN
+
+LO0ES3cu9E8gqESP9L 69 PrvEPPEGLEPJESg
+
+OIDEPILA 9P 11585 IpO5
+
+un juandes ej 4BjInsu02 Jod quauimoop 3sanbe,p eidoo pun JeB9/1€2539P 18
+
+Z9'L06'8Z
+
+29'V06'9Z
+
+VIQIVOIV LL'PP
+
+VIQIVOTV PTT
+
+VIC IVOTY LO'0E
+
+VICIVOTX CE
+
+cb
+
+VIQIVOTY 6T'p9
+
+VIQIVOTV TS'LS
+
+VIGIVOTV bE'TE
+
+6c'919 'QIOVIAU 'V'A'lIVLOL
+
+00'0 Q19V 138 S30/938 1V1O1L
+
+El'982:82
+
+6c'99 'QQV 'V'A'lIVLOL
+
+00'0 "0QY S30/934 1VLOL
+
+el'98c'8Z
+
+LL'bb T0 00T€Z
+
+PT'Tp To 00TEZ
+d'OE To 00TCc
+
+cl'av to 00T€2
+
+61/99 to 00T2Z
+
+TS'LS 10 00TEC
+
+zp'G VAL
+
+T8'Sc 10 00Tzc
+
+CTE
+
+LlOc
+
+LLOC
+
+LlOC
+
+LI0C
+
+Lloc
+
+tl0c
+
+Lloc
+
+301V591V.1
+
+LI0C/CT/T0
+
+Ll0G/C1/T0
+
+LIO0C/2T/0€
+
+LlOC/CT/ST
+
+LIOE/CT/ST
+
+LlOC/CI/ST
+
+LLOC/ET/LO
+
+Eli eteiciel
+
+sugnassa l'VNVdS
+
+ns
+'VNXdSA DDANIa SvLIUNDAS
+
+nys
+LO3UIQ SVLIUNIAS
+
+89L 'VOS 'VIONGNA VSSONS
+
+LT IS 'LAX VIDHSNS VSS3ONS
+
+"IXX VI9dANS VSSQNA
+
+ES9 '1'S 'IXX VIONANA VSAQNA
+
+696 T1'S 'IXZ VI9NANA VSSONA
+
+LLOBVS LB
+
+Sc89v8c8n
+
+9 c89v8c80
+
+Sc89v89680
+
+Sc89v808H
+
+INSNVLNOCY VRHVIV
+LT0€ GHENAS3Q VLONÒ
+
+NASNN VNUV IV
+LlOc UHSRASAU VLONÒ
+
+SALUODLNON
+1914103 914094'13
+LNANVYU LS ININYOS
+
+VOSsaHg
+JVNANNTINS DIU LDA'IA
+JLNSNVU LS ININAOS
+
+nasNa
+JVNSNNTINS OIULDA'1A
+LNANVU LS ININENS
+
+nasn
+GVNSNOTINA OIULOS'IA
+LNGNVU LS ININENS
+
+S3.LXODLNOR
+VNOIV VBNOU OlULIATA
+LNSNVA LS LN INE NS
+
+100
+
+T00
+
+LIOC/ET/10
+
+LIOC/CI/10
+
+LIDE/CL/EC
+
+LT0c/E1/8L
+
+LIQC/CI/81T
+
+Ll0C/el/LL
+
+LTOC/CI/SI
+
+seny
+
+Q19V 138 1V1OL
+
+"OQV IVLOL
+
+LTOC/CT/T0 BEOCUQLTOC S9L000
+
+LTOC/ET/T0 LEQCOOLTOC V9L000
+
+LIOC/CT/EC CEOCQOLTOC E9SLO0QO
+
+LTOC/CT/81
+
+LIOC/CT/8T 6COZOOLTOC 195000
+
+LTOC/CT/LI BEOCOOLTOZ 091000
+
+LITOC/ET/ST GSCOCOOLTOC 654000
+:pl09€,p sndi,L
+
+dlOcIVL OI9V13N OIDOVAOèNdV - Y000
+
+:0198/94
+
+QISVAONdV, 1 V SNOID9VI3X
+
+8L0Z/L0/LL
+
+Ld
+
+:geg
+'euifed
+
+LL02
+
+:elgeiduuoo 1919J8x3
+
+SuVTIVd XIVA 4Q LN3INVLNNCV
+
+nel
+EE
+de FJ
+so /J3
+Ozlc
+pa 8
+ada ("P
+Ec 3
+mu LJ
+-
+Lord
+3
+o
+pd
+S
+o
+-—
+co
+P
+-
+Q
+Y
+-
+I
+m
+
+<!-- pàgina 13 -->
+
+98 LLIUISISQVOPONE dSE 'ELLIUOPEOJUS/VJOPEPIE/ySD EpIajjOIEJNdIp Loyiiduuisyy:sduy
+
+OIEPIEA 8P UN
+
+LODLE0SE6LS80y0DE009Qp 23830 L9CÇ IE
+
+OIDEPIEA 5p 1528 109
+
+un juenDes Ej JEUINSU 02 jod quevunoop 3sen
+
+be,p eidO9 eun JEbolJeosap Jad
+
+A01V91V.1
+
+tn in
+El) a
+de 2
+50/39
+Oslc
+Fa ja
+CEE
+cle
+B LI
+-
+MR
+NS
+o
+—
+DS
+o
+—
+co
+4
+i
+o
+Y
+i
+Le)
+m
+
+019V138 1VLOL
+
+ss'088 ss'085
+99'099 ss'08S :'OQV 1VLO1
+VUVOIS
+VIQTVDIY 8Z'GpF 8c'SPh To 00p0C 026 0 Ll LlOZ/CI/T0 —8C0999LT02 dnojD Svgruva dNS TNAUVY 6LVELST8Y A TDIHJA ONILNAU — 00 ETOE/21/10 LI02/ET/10 E66100LI0Z GvLO0O
+TVS
+VI 3a NESNN DIULD4'T3
+VIQIVOTY LE'SET LE'SET T0 00IZE 333 0 LOE LlOC/TI/SG POCOTNIOLNIS "q'S 'LaA VIOuaNS VS3aNa se89y8:88 INSNVBLSIMINANS —TO0 LIOC/TL/80 — LT0C/TT/80 ET8LOQLTOZ ES9009
+oaV
+juetueuedeg pinbij podun poduu 'A'/S8Q-283 sjoalold'dS. — l'093'5 "UnY'9 'BIQ'9 '1eX3 "984 EjEQ "9E4 'UNN JESSsaJBjUI jEl IOS QUy "dIN qxej 9 "edQ EJEd 'Q 'Bey'a —edo'tunN 'Dey'N
+sany :p4098,p SsndiL
+eu2qO 36353
+SUVT1Vd XIVA AQ LNAINVLNNCV. 1 AG INON V SLNAN91S SLHOdIAI i 4Ld39NOD 14d S3HNLDV3 14Q QIOV AH LNAN OUS VI OZLIHOLNY
+LVOCISL OI9V TAN OI9SVAOSUdV - SL000 019898
+OIDSVAOUdV, 1 V SNOID9V13H
+LLOC :ejge,duuco 1919J8X3
+8L02/L0/4L eg
+i u98d SuV11Vd XIVS 30 LNAINV.LNNCV
+
