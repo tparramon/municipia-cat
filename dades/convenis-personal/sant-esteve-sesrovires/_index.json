@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "08208",
+  "nom": "Sant Esteve Sesrovires",
+  "comarca": "Baix Llobregat",
+  "provincia": "Barcelona",
+  "web": "https://www.sesrovires.cat",
+  "slug_portal": "santestevesesrovires"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2006-5d90c8",
+   "titol": "Ajuntament de Sant Esteve Sesrovires, personal laboral",
+   "data": "2006-11-15",
+   "url": "https://cido.diba.cat/convenis_collectius/7448",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/7448 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/1996/07/19960726/DOGC_19960726_000_000.pdf&02a18cd2b5f45141f6cb740595f78bccd249699647ef482df2fb9d86c0ee951f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2002-3ba556",
+   "titol": "Patronat Municipal de Sant Esteve Sesrovires, personal laboral",
+   "data": "2002-09-05",
+   "url": "https://cido.diba.cat/convenis_collectius/8443",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/8443 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/09/20020905/DOGC_20020905_020_022.pdf&9763d844dc298e11e31f34f238a4fd426eba16276cfe94c9103f2c138f467f89: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2002-ca5b62",
+   "titol": "Ajuntament de Sant Esteve Sesrovires, personal funcionari",
+   "data": "2002-01-18",
+   "url": "https://cido.diba.cat/convenis_collectius/7692",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/7692 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020118/DOGC_20020118_024_026.pdf&6ed8741295f1a0a6d43b4e3f8c5e6883e424150e171c9affd32914eca7f742f5: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

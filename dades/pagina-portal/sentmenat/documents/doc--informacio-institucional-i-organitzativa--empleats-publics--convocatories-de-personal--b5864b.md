@@ -1,0 +1,696 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b5864b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08267"
+titol: "1 plaça d'Educador social — Bases específiques. Convocatòria. Temari (DOGC 8558)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=915663&type=01&language=ca_ES"
+data: "2021-12-07"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=915663&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/oposicions/8419452"
+pagines: 15
+paraules: 8025
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/15 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8558 - 7.12.2021 
+
+CVE-DOGC-A-21334009-2021 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE SENTMENAT** 
+
+**ANUNCI pel qual es fan públiques les bases i la convocatòria del procés de selecció d’una plaça de tècnic/a mitjà/ana d’educador/a social, personal laboral fix (exp. 3143/2021).** 
+
+Anunci sobre bases i convocatòria del procés de selecció d'una plaça de Tècnic/a Mig d'Educador/a Social, personal laboral fixe (Exp. 3143/2021) atès el decret d'Alcaldia núm. 2021-1524 amb data 24/11/2021. 
+
+BASES ESPECÍFIQUES QUE HAN DE REGIR LA CONVOCATÒRIA DEL PROCÉS SELECTIU D'UNA PLAÇA DE TÈCNIC/A MIG D'EDUCADOR/A SOCIAL LABORAL FIXE, EN EL MARC DEL PROCÉS D'ESTABILITZACIÓ D'OCUPACIÓ TEMPORAL DE L'AJUNTAMENT DE SENTMENAT. 
+
+#### PRIMERA. OBJECTE DE LA CONVOCATÒRIA 
+
+És objecte de la present convocatòria el procés de selecció d'una plaça de Tècnic/a Mig d'Educador/a Social, personal laboral fixe, pertanyents al grup A, subgrup A2, vacant en la plantilla de personal de l'Ajuntament de Sentmenat mitjançant el procediment de concurs-oposició per torn lliure i per a la constitució d'una borsa per a substitucions transitòries de titulars, per a l'execució de programes de caràcter temporal o per excés o acumulació de tasques per un termini màxim de 9 mesos dins d'un període de 18 mesos. 
+
+Es farà en execució, per una sola vegada, del procés extraordinari d'estabilització d'ocupació temporal prevista en l'Oferta d'Ocupació Pública de l'Ajuntament de Sentmenat de l'any 2018, de conformitat amb el que es disposa en la Disposició Transitòria Quarta del Reial decret legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text Refós de la Llei de l'Estatut Bàsic de l'Empleat públic (TREBEP) i en la Llei 6/2018, de 3 de juliol, de Pressupostos Generals de l'Estat per a l'any 2018 i el Reial Decret-llei 14/2021, de 6 de juliol, de mesures urgents per la reducció de la temporalitat en l'ocupació pública. 
+
+#### SEGONA. NORMATIVA APLICABLE 
+
+En el procés selectiu que s'estableix és d'aplicació específica la Llei 39/2015, del procediment administratiu comú de les administracions públiques; la Llei 7/1985, de 2 d'abril, reguladora de les Bases de Règim Local; el Real Decret 896/1991, de 7 de juny, pel qual s'estableixen les regles bàsiques dels programes mínims als quals cal que s'ajusti el procediment de selecció dels funcionaris de l'Administració local; el Real Decret Legislatiu 5/2015, de 30 de octubre, d'aprovació del text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic; Reial Decret legislatiu 2/2015, 23 d'octubre, d'aprovació del text refós de la Llei de l'Estatut dels Treballadors; el Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya; el Decret Legislatiu 1/1997, de 31 d'octubre, pel qual s'aprova la refosa en un Text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció publica, el Decret 214/1990, de 30 de juliol, pel qual s'aprova el Reglament del personal al servei de les Entitats Locals i el Reial Decret-llei 14/2021, de 6 de juliol, de mesures urgents per la reducció de la temporalitat en l'ocupació pública. 
+
+#### TERCERA. FUNCIONS I CARACTERÍSTIQUES DEL LLOC 
+
+3.1 Funcions del lloc de treball són les següents: realitzar les funcions per a les que l'habilita la seva titulació, entre d'altres: 
+
+- Assessorar, orientar i informar als usuaris sobre els serveis d'acció social que presta la institució. 
+
+- Detectar, preveure i valorar situacions de risc social o exclusió que afectin persones, famílies i grups socials. 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
+<!-- pàgina 2 -->
+
+2/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+- Realitzar el diagnòstic o pronòstic de la situació i del risc social; realitzar entrevistes i visites domiciliàries per a la detecció i avaluació de les necessitats i de la situació familiar general. 
+
+- Analitzar i avaluar els casos a través de la informació recollida i provinent dels diversos serveis. 
+
+- Establir el projecte socioeducatiu de la persona o família i les mesures a adoptar, els plans de treball i d'intervenció adients. 
+
+- Realitzar el seguiment dels casos i derivar-los al servei especialitzat en cas necessari. 
+
+- Aplicar protocols específics pels col·lectius més vulnerables en cas d'urgència; fer tasques d'acompanyament, contenció i suport emocional a les persones; atendre als usuaris presencial o telefònicament. 
+
+- Preparar informes i tramitar expedients en relació als usuaris que utilitzen el servei, redactar memòries d'activitats, estadístiques, documents i informes tècnics relatius al seu àmbit competencial, gestionar i tramitar ajuts amb altres Institucions. 
+
+- Registrar dades, així com aquelles altres tasques de caràcter similar que li siguin assignades pels seus superiors. 
+
+3.2 Característiques del lloc de treball: 
+
+- Grup Classificació: A2 
+
+- Procés de selecció: concurs-oposició, torn lliure 
+
+- Categoria: Complement de destí 20 
+
+- Ubicació: Àrea de Serveis a les Persones 
+
+- La retribució econòmica serà la que correspongui a la plaça a ocupar, segons l'establert en l'annex de personal del Pressupost Municipal. 
+
+- Jornada a temps complet 
+
+#### QUARTA. REQUISITS DELS ASPIRANTS 
+
+4.1 Per a poder ser admès/a a participar en el procés selectiu, les persones aspirants hauran de reunir, en el darrer dia del termini per a la presentació de les sol·licituds, els requisits següents: 
+
+a) Haver complert 16 anys i no excedir, en el seu cas, de l'edat màxima de jubilació forçosa. 
+
+b) Tenir la nacionalitat espanyola o la nacionalitat d'altres estats membres de la Unió Europea, també descendents (menors de 21 anys o majors que visquessin al seu càrrec), cònjuge (no separats de dret) i descendents del cònjuge (menors de 21 anys o majors que visquin al seu càrrec). O tenir la nacionalitat d'estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors (Islàndia, Liechtenstein, Noruega i Suïssa). 
+
+c) Estar en possessió de la titulació exigida per a l'ingrés en els cossos o escales del subgrup A2, títol de Grau o diplomatura en Educació Social o habilitat per a l'exercici de la professió per qualsevol col·legi professional d'educadores i educadors socials d'àmbit estatal. 
+
+d) Tenir capacitat funcional per a l'exercici de les funcions. 
+
+e) No haver estat separat mitjançant expedient disciplinari del servei de l'Administració Pública, ni trobar-se inhabilitat/ada per a l'exercici de funcions públiques. 
+
+f) Acreditar coneixements de suficiència de la llengua catalana (nivell C1) o superació de prova de nivell. 
+
+g) Els aspirants hauran d'acreditar la inexistència d'antecedents penals per delictes contra la llibertat i indemnitat sexual atesa la Llei Orgànica de Protecció Jurídica del Menor, modificada per la Llei 26/2015 de 28 de juliol, on s'estableix que serà requisit per a l'accés i exercici a les professionals, oficis i activitats que impliquin contacte habitual amb menors en el moment que se'ls avisi per a cobrir el lloc de treball. L'aspirant podrà donar el consentiment a l'Ajuntament per verificar-ho en el registre central de delinqüents sexuals. 
+
+h) Acreditar el pagament de la taxa per processos de selecció.
+
+<!-- pàgina 3 -->
+
+3/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+#### CINQUENA. PUBLICITAT 
+
+5.1 La publicitat de la convocatòria consisteix en la seva publicació al Butlletí Oficial de la Província de Barcelona, al Diari Oficial de la Generalitat de Catalunya i a l'E-Tauler de l'Ajuntament de Sentmenat. 
+
+5.2 La publicitat de totes les resolucions de l'òrgan seleccionador es durà a terme a l'E-Tauler de l'Ajuntament de Sentmenat. 
+
+#### SISENA. PRESENTACIÓ DE SOL·LICITUDS. 
+
+6.1 La sol·licitud per prendre part en el procés de selecció s'ha de tramitar en el termini de 20 dies hàbils a comptar des de l'endemà de la publicació d'aquesta convocatòria al Diari Oficial de la Generalitat de Catalunya. 
+
+Aquest tràmit es podrà formalitzar electrònicament a través de la pàgina Tràmits de la Seu electrònica de l'Ajuntament de Sentmenat. 
+
+També es podrà presentar presencialment sol·licitant cita prèvia al Registre General de 
+
+l'Ajuntament de Sentmenat el corresponent formulari degudament emplenat i signat al 
+
+Registre General de l'Ajuntament de Sentmenat al Registre General de l'Ajuntament 
+
+de Sentmenat (Telèfon 937153030 o sentmenat@sentmenat.cat). 
+
+La sol·licitud i els documents adjunts, també es podran presentar d'acord amb el que determina l'article 16 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques. En cas de presentar-se a través d'una oficina de correus o al registre presencial d'una altra administració pública, cal tenir en compte que s'ha de fer com a correu administratiu, és a dir, s'haurà de presentar la documentació en un sobre obert i la instància haurà de ser registrada amb el dia i hora en què s'ha de fet la presentació. Per assegurar la gestió de sol·licituds per aquesta via, es recomana enviar un correu electrònic a l'adreça de Recursos Humans (smnt.personal@sentmenat.cat) adjuntant la sol·licitud degudament registrada. 
+
+Amb la sol·licitud, les persones aspirants donen el consentiment al tractament de les seves dades de caràcter personal necessàries per prendre part en la convocatòria i per a la resta de la tramitació del procés de selecció, d'acord amb la normativa vigent, així com perquè l'òrgan convocant i el Tribunal Qualificador facin les comprovacions i les acreditacions d'ofici. Així mateix, amb la sol·licitud, les persones aspirants declaren responsablement que no estan incloses en cap dels supòsits d'incompatibilitat que determina la legislació vigent. 
+
+Les persones aspirants també declaren responsablement amb la sol·licitud que tenen la capacitat funcional per acomplir les tasques del cos convocat, i que no estan separades del servei de cap Administració pública ni inhabilitades per ocupar càrrecs i desenvolupar funcions públiques. 
+
+A les sol·licituds s'hi haurà d'adjuntar: 
+
+- Fotocòpia del DNI. 
+
+- Fotocòpia de la titulació exigida. 
+
+- Currículum vitae degudament actualitzat. 
+
+- Relació nominal indexada dels mèrits al·legats. 
+
+- Fotocòpia de tota la documentació acreditativa dels mèrits que s'al·leguin per la seva valoració en la fase de concurs, el tribunal qualificador no podrà tenir en compte altres mèrits que els que es presentin i justifiquin en aquest tràmit. 
+
+- “Informe de Vida Laboral" expedit per la Tresoreria de la Seguretat Social i certificats de serveis prestats en cas de tenir experiència en Administració Pública, juntament amb un contracte i/o nomenament. 
+
+- Fotocòpia del certificat de coneixements de nivell de suficiència de llengua catalana (C1). 
+
+- Resguard de pagament dels drets d'examen. De conformitat amb l'article 6 de l'Ordenança Fiscal número 34, reguladora de la taxa per processos de selecció, el preu de la taxa per a la participació en processos selectius ascendeix a 30,00 euros. Les persones que es trobin en situació d'atur i que no percebin cap tipus de prestació contributiva (de forma acumulativa) estaran exempts del pagament d'aquesta taxa. Per justificar l'exempció al pagament de la taxa per drets d'examen, caldrà aportar el certificat emès per l'Institut Nacional d'Ocupació o del Servei d'Ocupació de Catalunya conforme es troba en situació d'atur i certificat emès per la Tresoreria
+
+<!-- pàgina 4 -->
+
+4/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+General de la Seguretat Social o altres organismes públics conforme no rep cap prestació econòmica. 
+
+Les taxes es pagaran fent ingrés al següent núm. de compte bancari: ES04 2100 0403 4602 0005 1271 indicant nom i cognoms de l'aspirant i Exp. 3143/2021 
+
+Aquesta taxa per processos de selecció només serà retornada en el supòsit de que l'administració desisteixi de realitzar el mencionat procés. La manca de pagament de la taxa o la no acreditació del seu abonament determinarà l'exclusió de l'aspirant. 
+
+- Acreditació d'inexistència d'antecedents penals per delictes contra la llibertat i indemnitat sexual atesa la Llei Orgànica de Protecció Jurídica del Menor, modificada per la Llei 26/2015 de 28 de juliol, o el consentiment exprés a l'Ajuntament per verificar-ho en el registre central de delinqüents sexuals. 
+
+6.2 Tota la documentació haurà de ser presentada com a màxim fins al moment de finalització del termini de presentació d'instàncies amb l'excepció de la documentació relativa a l'acreditació de la llengua catalana i/o castellana que podrà acreditar-se fins al dia de les corresponents proves de llengua catalana i castellana. 
+
+6.3 En relació a l'acreditació dels cursos de formació caldrà que en els mateixos consti la denominació del curs i la seva durada expressada en hores lectives i si és possible el programa formatiu. 
+
+6.4 Tota la documentació que es presenti en llengua estrangera haurà d'anar acompanyada de la corresponent traducció jurada. 
+
+6.5 Les persones amb discapacitat han de fer constar en la seva sol·licitud aquesta condició, així com les adaptacions o adequacions del temps i mitjans materials per a la realització de les proves d'aquest procés. En l'acceptació de dites adaptacions o adequacions cal atenir-se al que disposa l'article 6 del Decret 66/1999, de 9 de març, sobre l'accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessional (DOGC núm. 2852, de 22.03.1999). 
+
+Igualment, les persones que tinguin reconeguda la condició legal de discapacitat però que no ho manifestin inicialment, seran admeses a la realització dels exercicis sense necessitat d'acreditar la seva aptitud abans del seu començament, sens perjudici que superat el procés selectiu hagin d'acreditar la seva capacitat per exercir les funcions per a l'exercici professional de la categoria corresponent. A aquests efectes, els candidats amb discapacitat hauran de presentar el corresponent dictamen dels equips multiprofessionals a que es refereix l'article 4.3 del Decret 66/1999, de 9 de març de la Generalitat de Catalunya, sobre l'accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessionals. 
+
+6.6 No serà necessari compulsar la documentació presentada mitjançant fotocòpia. Aquesta documentació es compulsarà un cop finalitzat el procés selectiu i només de les persones que hagin superat el procés selectiu. En el supòsit de que la documentació presentada no coincideixi amb l'original, la persona aspirant quedarà exclosa del procés selectiu. 
+
+6.7 La resta de requisits establerts a la Base quarta s'hauran d'acreditar documentalment al final del procés selectiu i només per part de les persones que l'hagin superat. 
+
+6.8 Per la mera concurrència al procés selectiu s'entén que la persona aspirant accepta íntegrament aquestes bases, tret que, prèviament, hagi exercit el seu dret a impugnar-les. 
+
+SETENA. RELACIÓ DE PERSONES ADMESES I EXCLOSES 
+
+7.1 Finalitzat el termini de presentació de sol·licituds, el president de la corporació, o autoritat delegada, aprovarà, mitjançant resolució, la llista provisional de persones admeses i excloses. La resolució, amb les llistes completes i certificades amb el nom i cognoms de les persones aspirants, es publicarà a la pàgina web municipal. 
+
+7.2 Les persones aspirants disposaran d'un termini de deu dies hàbils, comptats a partir de l'endemà de la publicació de la resolució esmentada, per presentar possibles reclamacions adreçades a esmenar els defectes que pugui contenir la llista provisional de persones aspirants admeses i excloses. Si no es produeix la presentació de l'esmena dels defectes imputats, la sol·licitud s'arxivarà sense cap altre tràmit. 
+
+7.3 Transcorregut un termini no superior a un mes des de la finalització del termini anterior, la presidència de la corporació, o autoritat delegada, farà publica la resolució amb les llistes definitives de persones aspirants admeses i excloses, que serà objecte de publicació a la pàgina web municipal en les mateixes condicions que les llistes provisionals. Si el termini conclou sense que s'hagi dictat resolució, les al·legacions s'entendran desestimades. 
+
+7.4 Una vegada iniciat el procés selectiu, els anuncis de la realització de les proves restants es publicaran a la
+
+<!-- pàgina 5 -->
+
+5/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+pàgina web municipal, amb el nom i cognoms de les persones aspirants. 
+
+7.5 Els errors materials, de fet i aritmètics en la publicació de les resolucions i anuncis es poden esmenar en qualsevol moment del procés al Diari Oficial de la Generalitat de Catalunya. 
+
+7.6 Advertir al personal participant en el present procés que, de conformitat amb l'article 9.1.e) de la Llei 19/2014 de 29 de desembre, de transparència, accés a la informació pública i bon govern, seran objecte de publicitat noms i cognoms del personal aspirant que superi les proves, en tractar-se de procediments de concurrència competitiva. La sol·licitud de participació del personal aspirant en aquest procés selectiu implica que coneix, accepta i assumeix el tractament i publicitat de les dades personals esmentades. 
+
+#### VUITENA. TRIBUNAL QUALIFICADOR 
+
+8.1 El tribunal qualificador estarà integrat per un nombre senar de persones designades per la corporació formades per un president i vocals, amb la següent distribució: 
+
+a) Un terç ha de ser integrat per empleats públics de al Corporació, preferentment entre funcionaris de carrera i/o personal laboral fix. 
+
+b) Un altre terç ha de ser integrat per personal tècnic funcionari de carrera i/o personal laboral fix, especialitzat en la matèria 
+
+c) El terç restant ha de ser proposat preferentment per l'Escola d'Administració Pública, funcionari de carrera i/o personal laboral fix. 
+
+8.2 Les funcions de Secretaria del tribunal, seran desenvolupades per un empleat públic de la Corporació, funcionaris de carrera i/o personal laboral fix , que actuarà sense veu ni vot. 
+
+8.3 La designació dels/de les membres del tribunal qualificador inclourà la dels/de les suplents respectius/ves. 
+
+8.4 La designació nominal dels membres dels tribunals i dels/les respectius/ves suplents es farà mitjançant la resolució que aprovi la llista d' admesos/es i exclosos/es, i tindran els mateixos mecanismes de publicitat. 
+
+8.5 L'abstenció i la recusació dels membres del tribunal qualificador s'han d'ajustar al que preveuen els articles 23 i 24 de la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic (LRJSP). 
+
+Quan concorrin les circumstàncies que preveu l'article 23 de la llei 40/2015, de 1 d'octubre de règim jurídic del sector públic els/les membres del tribunal qualificador no podran intervenir i els/les aspirants podran formular recusació contra els mateixos. 
+
+8.6 El tribunal qualificador podrà comptar amb assessors especialistes per a la celebració de totes o alguna de les proves. Aquests col·laboraran amb l'òrgan de selecció exclusivament en l'exercici de les seves especialitats tècniques i no tindran la condició de membres del tribunal. 
+
+8.7 En el cas que les persones aspirants no hagin acreditat prèviament el nivell de coneixements de català exigit i a l'efecte del que preveu el Decret 161/2002, d'11 de juny, sobre l'acreditació del coneixement del català i aranès en els processos de selecció de personal, el tribunal qualificador pot sol·licitar l'assessorament de persones expertes en matèria de normalització lingüística. 
+
+8.8 En qualsevol moment, el tribunal podrà requerir a les persones aspirants l'acreditació de la seva personalitat mitjançant la presentació de l'original del seu document nacional d'identitat. 
+
+8.9 El Tribunal qualificador podrà demanar, als efectes procedents, l'acreditació dels aspectes necessaris quan cregui que hi ha inexactituds o falsedats en les quals hagin pogut incórrer les persones aspirants, ja que podran ser excloses motivadament de la convocatòria en qualsevol moment si no compleixen els requisits exigits. 
+
+8.10 El tribunal qualificador no es podrà constituir ni actuar si no hi són presents més de la meitat dels seus membres, titulars o suplents indistintament. L'assistència del president i del secretari serà necessària sempre. Les decisions s'adoptaran per majoria, disposant el president del tribunal del vot de qualitat per tal de dirimir els empats. 
+
+8.11 El tribunal està facultat per resoldre els dubtes o les discrepàncies que s'originin durant el desenvolupament del procés. 
+
+NOVENA. PROCÉS DE SELECCIÓ
+
+<!-- pàgina 6 -->
+
+6/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+9.1 El procediment de selecció constarà de dues fases, la fase de coneixements i competències i la fase de valoració de mèrits. 
+
+9.2 Els/les aspirants seran convocats/des per a cada exercici en única crida per ordre alfabètic de cognoms i s'identificaran amb el document d'identitat corresponent. La no presentació d'un opositor/a a qualsevol de les proves en el moment de ser cridat/ada determinarà automàticament la pèrdua del dret a participar en aquell exercici i en els successius i, consegüentment, quedarà exclòs/osa del procediment selectiu. 
+
+DESENA. FASE D'OPOSICIÓ (màxim 60 punts) 
+
+1) PROVA DE CONEIXEMENTS DE LLENGUA 
+
+#### 1.1 Coneixement de la llengua catalana. 
+
+Consisteix en la realització d'una prova de coneixements de llengua catalana, en funció de la plaça convocada i del nivell exigit. 
+
+Estaran exempts de la realització de la prova de català els/les aspirants que hagin acreditat documentalment tenir el nivell exigit de conformitat amb l'establert a la base quarta de les presents. 
+
+El tribunal podrà comptar amb l'assessorament d'una o més persones expertes en matèria lingüística per assessorar al tribunal en la valoració de la prova de coneixements de la llengua catalana. 
+
+La qualificació d'aquest exercici serà d'APTE/A o NO APTE/A i serà necessària la qualificació d'apte/a per aprovar. Abans del començament de la prova s'informarà de les puntuacions mínimes que s'exigiran per a obtenir la qualificació d'apte/a. Els no aptes seran automàticament eliminats del procés selectiu. 
+
+#### 1.2. Coneixement de la llengua castellana. 
+
+Només pels/per les aspirants que no tinguin la nacionalitat espanyola. 
+
+Estaran exempts de la realització de la prova de castellà els/les aspirants que hagin acreditat documentalment tenir el nivell exigit de conformitat amb l'establert a la base quarta de les presents bases. També estaran exempts aquells estranger/eres originari/àries de països en què el castellà és llengua oficial. 
+
+Consisteix en la realització d'una prova de coneixements de llengua castellana que consistirà en una redacció d'un text de 200 paraules, com a mínim, en el termini màxim de 20 minuts i a mantenir una conversa amb membres del tribunal durant el termini màxim de 10 minuts. 
+
+La qualificació d'aquest exercici serà d'APTE/A o NO APTE/A i serà necessària la qualificació d'apte/a per aprovar. Abans del començament de la prova s'informarà de les puntuacions mínimes que s'exigiran per a obtenir la qualificació d'apte/a. Els no aptes seran automàticament eliminats del procés selectiu. 
+
+#### 2) PROVA TEÒRICA (20 punts) 
+
+Tindrà per objecte valorar els coneixements teòrics relacionats amb les matèries que figuren al temari de l'Annex I. Aquesta prova consistirà en un test de 40 preguntes amb quatre respostes possibles i només una resposta serà la correcta. El tribunal podrà acordar d'inclusió de preguntes de reserva. La prova tindrà una durada màxima de 60 minuts. 
+
+El tribunal qualificarà aquest exercici de 0 a 20 punts. Per a la puntuació d'aquesta prova s'utilitzarà la següent fórmula: ((NCx20)/NP); essent NC el nombre de respostes correctes i NP el nombre de preguntes. Les respostes incorrectes no descomptaran. 
+
+Per superar la prova serà necessari obtenir un mínim de 10 punts. 
+
+#### 3) PROVA PRÀCTICA (40 punts) 
+
+Tindrà per objecte valorar l'aplicació pràctica dels coneixements teòrics de les persones aspirants mitjançant la resolució d'un o diversos supòsits pràctics vinculat a les funcions pròpies de la plaça a proveir, relacionats amb les matèries que figuren al temari de l'Annex I. El temps d'aquesta prova, que no podrà ser superior a 120 minuts, el determinarà el Tribunal. 
+
+L'exercici es qualificarà de 0 a 40 punts, essent necessari obtenir com a mínim 20 punts per a superar-la. 
+
+En aquest exercici es valorarà fonamentalment: 
+
+a) Competència escrita: la capacitat de redacció dels/de les aspirants (que sigui ordenada, clara i professional).
+
+<!-- pàgina 7 -->
+
+7/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+b) Competències tècniques: la sistemàtica en el plantejament, formulació de conclusions i el coneixement i adequada aplicació dels continguts teòrics i la normativa aplicable. 
+
+En cap cas es podrà fer ús, durant la realització de les proves, de dispositius mòbils o electrònics, amb connexió a Internet. 
+
+ONZENA. FASE DE CONCURS (màxim 40 punts) 
+
+11.1 La fase de concurs no tindrà caràcter eliminatori. La seva valoració es realitzarà un cop finalitzada la fase d'oposició i només s'aplicarà a les persones aspirants que hagin superat la mateixa. 
+
+11.2 No es valoraran els mèrits al·legats si no s'acrediten amb els documents relacionats en els paràgrafs posteriors. 
+
+Tota documentació que es presenti en llengua estrangera haurà d'anar acompanyada de la corresponent traducció jurada efectuada per traductor jurat u organisme degudament autoritzat. 
+
+11.3 La valoració dels mèrits es realitzarà en base al barem següent: 
+
+El barem per a la seva puntuació serà el següent: 
+
+A) Experiència professional: fins a un màxim de 26 punts. 
+
+- Per serveis efectius prestats en lloc de treball corresponent al subgrup A2 amb funcions intrínsecament relacionades amb les del lloc de treball dintre d'una administració pública local amb una població inferior als 10.000 habitants. Es puntuarà amb 0,4 punts per mes treballat. 
+
+- Per serveis efectius prestats en lloc de treball corresponent al subgrup A2 amb funcions intrínsecament relacionades amb les del lloc de treball dintre d'una administració pública. Es puntuarà amb 0,2 punts per mes treballat, amb un màxim de 15 punts. 
+
+- Per serveis prestats en exercici de la lliure professió o en l'àmbit de l'empresa privada, amb tasques similars a les del lloc de treball de la convocatòria. Es puntuarà amb 0,1 punts per mes treballat amb un màxim de 10 punts. 
+
+Per acreditar els serveis prestats, s'ha de presentar certificació de l'administració o de l'empresa privada que indiqui els serveis prestats, la categoria professional i les funcions, període de temps, i l'informe de vida laboral emès per la Tresoreria General de la Seguretat Social. Cas de serveis prestats en l'exercici lliure de la professió, la documentació que ho acrediti. 
+
+B) Formació: fins a un màxim de 10 punts. 
+
+B.1) L'assistència a cursos, jornades i seminaris han d'estar directament relacionats amb les tasques pròpies del lloc de treball a cobrir, i realitzats en centres dependents o associats amb ens de les Administracions Públiques (Generalitat, Diputacions, Estat), o en centres públics o privats de reconeguda solvència a judici del tribunal. 
+
+La valoració de cada curs es farà segons la durada en hores d'aquests i d'acord amb l'escala següent, fins a un màxim de 5 punts: 
+
+|**Durada**|**Punts**|
+|---|---|
+|Jornades, seminaris i cursos inferiors a 10 hores|0,10 punts|
+|Cursos entre 10 i 24 hores|0,20 punts|
+|Cursos de durada igual o major a 25 hores|0,30 punts|
+|Cursos de durada igual o major a 50 hores|0,50 punts|
+|Cursos de durada igual o major a 100 hores|1,00 punts|
+
+<!-- pàgina 8 -->
+
+8/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+Els títols o certificats en els que no consti la durada de formació en hores seran valorats amb la puntuació mínima d'aquest barem. 
+
+B.2) Es valoraran els cursos realitzats que tinguin per objecte l'adquisició de competències transversals en normativa local, noves tecnologies, idiomes, protecció de dades, transparència, etc. fins a un màxim de 3 punts: 
+
+|**Durada**|**Punts**|
+|---|---|
+|Jornades, seminaris i cursos inferiors a 10 hores|0,10 punts|
+|Cursos entre 10 i 24 hores|0,20 punts|
+|Cursos de durada igual o major a 25 hores|0,30 punts|
+|Cursos de durada igual o major a 50 hores|0,50 punts|
+|Cursos de durada igual o major a 100 hores|1,00 punts|
+
+
+B.3) Es valoraran altres títols acadèmics superiors a la titulació exigida per al lloc de treball en 2 punts, que serà també la puntuació màxima a obtenir. 
+
+#### DOTZENA. ENTREVISTA PERSONAL 
+
+Darrera d'aquestes dues fases i dintre de la fase de concurs, es realitzarà una entrevista personal als aspirants que consistirà en una sèrie de preguntes que seran idèntiques a tots els aspirants. 
+
+L'entrevista versarà sobre qüestions vinculades a les funcions pròpies de la plaça i relacionades amb la formació, els coneixements i la trajectòria laboral i l'adequació de l'aspirant al perfil de competències professionals requerits per proveir la plaça. 
+
+Aquesta entrevista no serà eliminatòria i serà valorada de 0 a 4 punts. La nota assignada formarà part de la fase de concurs. 
+
+#### TRETZENA. PUNTUACIÓ DEFINITIVA 
+
+13.1 La puntuació definitiva del concurs-oposició serà el resultat de sumar les puntuacions obtingudes en les fases d'oposició i de concurs. 
+
+13.2 En cas d'empat l'ordre s'establirà atenent, en primer lloc, a favor de l'aspirant que hagi obtingut major puntuació en la fase d'oposició. De persistir aquest, l'ordre s'establirà atenent a les fases del concurs. 
+
+#### CATORZENA. LLISTA D'APROVATS 
+
+14.1 Un cop finalitzada la qualificació dels / de les aspirants, el Tribunal remetrà l'acta de la sessió a l'Alcaldia i procedirà a la publicació a la seu electrònica de l'Ajuntament la relació d'aprovats per ordre de puntuació descendent. Els/les aspirants que hagin superat el concurs-oposició passaran a formar part d'una borsa de treball per cobrir temporalment les possibles vacants que es produeixin seguint l'ordre de puntuació obtinguda. 
+
+14.2 Les persones aspirants que hagin estat aprovades hauran de presentar els originals de la documentació que van adjuntar amb la sol·licitud de participació en aquesta convocatòria en el termini màxim de 10 dies naturals a comptar des del dia següent a la publicació de la llista d'aprovats i sense requeriment previ. 
+
+14.3 Si la documentació presentada no coincideix amb l'original o no es presenta dins de termini, la persona quedarà exclosa del procés selectiu. 
+
+14.4 Aportada la documentació requerida per part de les persones aprovades, el tribunal qualificador elevarà a l'Alcaldia la proposta amb la llista de les persones que han aprovat el procés selectiu, en una relació ordenada
+
+<!-- pàgina 9 -->
+
+9/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+segons la puntuació total obtinguda, per tal que l'Alcalde, mitjançant resolució, aprovi la llista de persones que per estricte ordre de puntuació, podran cobrir les places vacants, les substitucions de places o acumulacions de tasques a l'Ajuntament de Sentmenat, i que integraran la corresponent borsa de treball. 
+
+Aquesta resolució es publicarà al tauler d'edictes electrònic de l'Ajuntament de Sentmenat i a la seva seu electrònica, als efectes de considerar-se notificada a totes les persones interessades. 
+
+14.5 Pel cas que cap dels/de les aspirants superés el procés selectiu el tribunal declararà deserta la convocatòria. 
+
+#### QUINZENA. CONTRACTACIÓ I PERÍODE DE PROVA 
+
+15.1 Exhaurit el termini de presentació de documents, l'alcalde contractarà en període de prova l'aspirant proposat pel tribunal. No obstant això, serà contractada sense període de prova l' aspirant que acrediti haver prestat serveis a la corporació dins dels dos anys immediatament anterior a la corresponent convocatòria, sempre que ho hagi estat en la mateixa categoria, hi hagi obtingut una valoració adequada i ho hagi fet durant un període igual o superior al previst al període de prova. Si els serveis haguessin estat prestats per un període inferior, el període de prova serà pel temps necessari per completar amb aquell el període establert. 
+
+15.2 L'aspirant contractat haurà d'incorporar-se al servei de la corporació en el moment en què hi siguin requerits. 
+
+15.3 L'aspirant que injustificadament no s'incorpori al servei de la corporació perdrà tots els drets derivats del procés de selecció i de contractació com a personal laboral fix. 
+
+15.4 El període de prova és de sis mesos. Durant aquest període el personal contractat ha d'assistir als cursos de formació que la corporació pugui organitzar. 
+
+15.5 El personal laboral en període de prova gaudeix de la totalitat de les retribucions que corresponguin per la seva categoria i lloc de treball. 
+
+15.6 El període de prova és supervisat per la Direcció dels Serveis de Recursos Humans i pel cap del servei on sigui destinat el funcionari en pràctiques. El personal contractat ha d'haver complert com a mínim el 80% del període de prova establert. En tot cas, el període de prova serà prorrogat mitjançant resolució d'alcaldia, fins a completar el mínim abans indicat del 80%, si l'aspirant, per motius justificats, no l'ha pogut complir en el termini previst, de sis mesos a partir de la data de la contractació com a personal laboral fix. 
+
+15.7 El personal que no assoleixi el nivell suficient d'integració i eficiència en el lloc de treball objecte del procés selectiu serà declarat no apte per resolució motivada de l'alcalde del consistori, amb tràmit d'audiència previ, i perdrà en conseqüència tots els drets com a personal laboral fix. 
+
+#### SETZENA. FUNCIONAMENT DE LA BORSA DE TREBALL 
+
+16.1 En el moment que hi hagi la necessitat de cobrir interinament una plaça vacant o cobrir una substitució o acumulació de tasques o per l'execució de programes de caràcter temporal, les persones seleccionades es cridaran d'acord amb l'ordre de puntuació. 
+
+El termini de vigència de la borsa de treball serà de dos anys a comptar des de la data de l'aprovació de la mateixa per Resolució. No obstant l'Alcaldia podrà, per motius justificats, ampliar l'esmentat termini una vegada dissolt el tribunal qualificador. 
+
+16.2 En el moment que hi hagi la necessitat de cobrir interinament una plaça vacant o cobrir una substitució o acumulació de tasques, les persones seleccionades es cridaran d'acord amb l'ordre de puntuació, sempre que existeixi consignació pressupostària suficient i adequada, i seran contractades amb un període de prova per un període màxim de 2 mesos, a valorar, en cada cas, atenent a la durada del nomenament. 
+
+16.3 Si no es supera el període de prova es produirà la finalització del contracte de l'empleat laboral i deixarà de formar part de la llista. 
+
+16.4 Si la persona renunciés a la contractació laboral temporal o nomenament interí com a funcionari/ària durant la seva durada, passarà automàticament a ocupar el darrer lloc de la llista i podrà ser nomenada la persona que ocupi el lloc immediatament següent de la llista, i així successivament. 
+
+16.5 Els/les aspirants seran convocats/des telemàticament i telefònicament, per ordre de classificació, mitjançant el correu electrònic indicat a la sol·licitud de participació en la convocatòria. En el cas que la
+
+<!-- pàgina 10 -->
+
+10/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+primera persona classificada no accepti l'oferta, o bé no comparegui o contesti en el termini de 24 hores després de ser convocada per correu electrònic, no mantindrà cap dret preferent i es cridarà al següent candidat de la llista. El fet de no acceptar l'oferta comportarà perdre el número d'ordre i l'assignació de l'últim lloc de la llista. 
+
+#### DISETENA. IMPUGNACIONS I RECURSOS 
+
+17.1 Mentre estigui constituït, el tribunal qualificador està facultat per resoldre els dubtes que sorgeixin en l'aplicació d'aquestes bases i podrà adoptar els acords que correspongui en tots els supòsits no previstos en elles per tal de facilitar el desenvolupament normal del procés selectiu. 
+
+17.2 Contra les resolucions definitives i els actes de tràmit qualificats de l'alcaldia, si aquests decideixen directament o indirectament en el fons de l'assumpte, determinen la impossibilitat de continuar el procés selectiu o produeixen indefensió o perjudici irreparable a drets i interessos legítims, les persones interessades podran interposar, potestativament, recurs de reposició en el termini d'un mes a comptar a partir de l'endemà de la seva publicació o notificació, davant de l'alcaldia, o bé recurs contenciós administratiu en el termini de dos mesos a comptar a partir de l'endemà de la seva publicació o notificació, davant els Jutjats Contenciosos Administratius de la província de Barcelona. 
+
+17.3 Contra les resolucions definitives i actes de tràmit del tribunal qualificador les persones interessades poden interposar en el termini d' un mes a comptar a partir de l'endemà de la seva publicació o notificació, recurs d'alçada davant de l'alcaldia. 
+
+Sentmenat, 24 de novembre de 2021 
+
+Marc Verneda Urbano 
+
+Alcalde 
+
+Annex I. TEMARI GENERAL I ESPECÍFIC 
+
+#### Temari general 
+
+1. La Constitució Espanyola de 1978. Estructura i contingut. Drets fonamentals i llibertats públiques. El tribunal Constitucional. 
+
+2. Les institucions estatals. La Corona. Les Corts Generals: el Congrés i el Senat. El Govern. 
+
+3. La Unió Europea. La configuració de la Unió Europea: els tractats originaris i de modificació. Les institucions de la Unió Europea: el Parlament, el Consell Europeu, la Comissió. El dret comunitari. 
+
+4. Les comunitats autònomes. L'Estatut d'Autonomia de Catalunya: estructura i principis. 
+
+5. Les competències de la Generalitat de Catalunya. El Síndic de Greuges. La Sindicatura de Comptes. 
+
+6. L'administració local. El municipi. La província. La comarca. Els ens supramunicipals. El règim jurídic de l'administració local 
+
+7. L'ordenament jurídic. Les fonts de l'ordenament jurídic. La llei. El reglament. Les ordenances municipals. 
+
+8. L'organització municipal. L'Alcaldia. El Ple. La Junta de Govern Local. Les competències municipals: conceptes i classes. El Reglament Orgànic Municipal (ROM): concepte i estructura. 
+
+9. L'activitat de l'administració pública. Potestats de l'administració. L'activitat de policia. L'autorització administrativa. Les subvencions. Els serveis públics i les formes de gestió. 
+
+10. La contractació del sector públic. Tipologia de contractes. Els procediments de contractació. El contracte menor. La selecció del contractista i l'adjudicació del contracte. Els plecs de clàusules.
+
+<!-- pàgina 11 -->
+
+11/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+11. Els béns de les entitats locals. Classes. Els béns de domini públic i el ser règim jurídic. La concessió demanial. L'adquisició i alienació dels béns patrimonials. 
+
+12. Els recursos de les hisendes locals. Classificació dels ingressos i despeses. Les ordenances fiscals. Les taxes. Els preus públics. Els impostos municipals. 
+
+13. El pressupost general de les entitats locals. Principis, integració i documentació. Aprovació, execució i liquidació del pressupost. 
+
+14. L'acte administratiu. Concepte elements i classes. Motivació i forma. La notificació dels actes administratius. La invalidesa dels actes administratius. La conservació, conversió i convalidació de l'acte administratiu. 
+
+15. La revisió dels actes administratius. Classes. Els recursos administratius: concepte i classes. Les reclamacions econòmic-administratives. La reclamació per responsabilitat patrimonial. El recurs contenciós administratiu. 
+
+16. El procediment administratiu. Concepte i principis. Fases. Terminis. El desistiment i la renúncia. La terminació convencional. Els mitjans d'execució forçosa. 
+
+17. La transparència en l'activitat pública. Disposicions generals i obligacions de transparència. El dret d'accés a la informació pública: principis generals i límits. Codis de conducta dels alts càrrec: principis d'actuació. 
+
+18. Estructura i ordenació de l'ocupació pública. Classes. La plantilla de personal i la relació de llocs de treball. Drets i deures dels empleats públics. Situacions administratives. Règim disciplinari. 
+
+19. El règim jurídic de l'administració electrònica. L'accés electrònic dels ciutadans als serveis públics. Els documents i arxius electrònics. De la gestió electrònica dels procediments. Les comunicacions i notificacions electròniques. 
+
+#### Temari específic 
+
+20. Normativa legal vigent reguladora dels serveis socials a Catalunya. El Sistema de serveis socials, finalitat i objectius de les polítiques de serveis socials. Definició i estructura del sistema públic de serveis socials. 
+
+21. Llei 12/2007, d'11 d'octubre, de serveis socials. Principis rectors del sistema públic dels serveis socials, el dret d'accés a serveis socials, dret a la informació en l'àmbit dels serveis socials. 
+
+22. Llei 12/2007, d'11 d'octubre, de serveis socials. Titulars de dret a accedir als serveis socials, destinataris amb necessitat d'atenció especial. 
+
+23. Llei 12/2007, d'11 d'octubre, de serveis socials. Organització territorial dels serveis socials, principis d'organització. Àrees bàsiques de serveis socials i àmbits territorials de prestació dels serveis especialitzats. 
+
+24. Llei 12/2007, d'11 d'octubre, de serveis socials. Els serveis socials bàsics, definició, organització i funcions. 
+
+25. Llei 12/2007, d'11 d'octubre, de serveis socials. Els serveis socials especialitzats. Definició, organització i funcions. La participació cívica en els serveis socials. 
+
+26. Llei 12/2007, d'11 d'octubre, de serveis socials. Competències de les diferents administracions públiques. 
+
+27. Política social de la Unió Europea. Fons Social Europeu. Programes de reducció de la pobresa i l'exclusió social. 
+
+28. Normativa vigent de la Renda garantida de la ciutadania. Persones destinatàries, requisits d'accés i pla d'intervenció. 
+
+29. La Direcció General d'Atenció a la Infància i l'Adolescència. Funcions, aplicactiu per a professionals i Equips funcionals d' infància. 
+
+30. La Llei 14/2010, 27 de maig dels drets i oportunitats de la infància i l'adolescència: principis rectors i drets dels infants i adolescents. Principis rectors. Situacions de risc. Definició i conceptes. 
+
+31. La Llei 14/2010, 27 de maig dels drets i oportunitats de la infància i l'adolescència: la intervenció dels serveis socials davant les situacions de risc. 
+
+32. La Llei 14/2010, 27 de maig dels drets i oportunitats de la infància i l'adolescència: la protecció dels infants i adolescents en situació de desemparament.
+
+<!-- pàgina 12 -->
+
+12/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+33. Les mesures de protecció d'infants i adolescents desemparats. Circuits per atendre les diferents situacions. 
+
+34. Els infants i adolescents estrangers no acompanyats. 
+
+35. Els EAIA, Equips d'atenció a la Infància i Adolescència. Objectius, Organització i funcions. Finalitat i marc legal. 
+
+36. El servei d'intervenció socioeducativa no residencial. Equip, condicions funcionals i estructurals del servei. 
+
+37. Pacte per a la infància a Catalunya. 
+
+38. Observatori dels drets de la Infància. Marc normatiu i funcions. 
+
+39. La xarxa de salut mental infantil: descripció dels serveis. Canals d'accés, professionals que intervenen i destinataris. 
+
+40. Els indicadors de risc en els menors. El maltractament infantil. 
+
+41. Les necessitats bàsiques dels infants. Desenvolupament de les competències parentals. Promoció de les competències parentals. Factors de protecció i factors de risc. 
+
+42. El vincle, tipus de vincle entre pares/mares i fills i conseqüències en el desenvolupament dels infants i adolescents. 
+
+43. L'abús sexual a infants i adolescents. Conductes constitutives d'abús sexual. Diagnòstic i intervenció precoç. Prevenció. 
+
+44. La problemàtica de l'habitatge a Catalunya. Normativa vigent. Competències de les diferents administracions. Recursos i prestacions. 
+
+45. L'habitatge d'emergència social. Les meses de valoració de l'adjudicació d'habitatges d'emergència social. Reglaments. Criteris d'accés. Procediments. 
+
+46. Llei 24/2015, del 29 de juliol, de mesures urgents per a afrontar l'emergència en l'àmbit de l'habitatge i la pobresa energètica. 
+
+47. La pobresa energètica. Concepte. Normativa vigent. Mesures i recursos per combatre-la. Paper dels serveis socials. 
+
+48. Situació de la pobresa alimentària a Catalunya. Conceptualització. Causes. Mesures per a fer-hi front. Models d'actuació. El paper dels serveis socials bàsics. 
+
+49. La pobresa i l'exclusió social a Catalunya. Conceptualització. Causes. Indicadors de població en risc de pobresa o d'exclusió social. Mesures i recursos per abordar-la. 
+
+50. Llei 5/2008, de 24 d'abril, del dret de les dones a eradicar la violència masclista. 
+
+51. Indicadors de risc en les dones. La violència de gènere. Aspectes conceptuals i tipologies. Intervenció dels serveis socials. 
+
+52. Gestió de situacions de risc des dels serveis socials bàsics. Els serveis socials i l'atenció a les urgències socials en el context de l'atenció social bàsica. Concepte. Criteris d'actuació. Dispositius per abordar-la. Recursos. 
+
+53. La detecció de necessitats. Elements de priorització de necessitats i respostes. L'elaboració de propostes. Aspectes bàsics de la coordinació amb la resta de professionals. 
+
+54. Funcions del/de la educador/a social en l'equip de serveis socials bàsics. Subjectes d'intervenció. Coneixement de l'entorn. Treball en xarxa. 
+
+55. Tècniques d'educació social. El pla de treball, l'entrevista, l'informe social. Bases conceptuals. Documentació pròpia del/de l'educador/a social. 
+
+56. L'educació social amb famílies. Fonaments teòrics. Objectius de l'educació social familiar. Metodologia de treball. Funció del/de del/de l'educador/a social. 
+
+57. El treball en equip. Metodologia. Requisits. La negociació i l'establiment d'acords. 
+
+58. La Llei 17/2015, del 21 de juliol, d'igualtat efectiva de dones i homes. Conceptes bàsics. 
+
+59. Llei 13/2006, de 27 de juliol, de prestacions socials de caràcter econòmic.
+
+<!-- pàgina 13 -->
+
+13/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+60. L'ètica en els serveis socials. Codis d'ètica en el/la educador/a, en relació a l'usuari, a les institucions i altres professionals. La confidencialitat. 
+
+Annex II. SOL·LICITUD PER PARTICIPAR EN EL PROCÉS SELECTIU PER UNA PLAÇA D’EDUCADOR/A SOCIAL LABORAL FIXE, EN EL MARC DEL PROCÉS D'ESTABILITZACIÓ D'OCUPACIÓ TEMPORAL DE L'AJUNTAMENT DE SENTMENAT 
+
+(Vegeu la imatge al final del document) 
+
+Anunci DOGC Annex II bases estabilitzacio Educador social.pdf 
+
+(21.334.009)
+
+<!-- pàgina 14 -->
+
+14/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+**Expedient núm.:** 3143/2021 
+
+**Procediment:** Estabilització Educador/a Social 
+
+**<mark>Annex II. SOL·LICITUD PER PARTICIPAR EN EL PROCÉS SELECTIU PER UNA PLAÇA D’EDUCADOR/A SOCIAL LABORAL FIXE, EN EL MARC DEL PROCÉS D'ESTABILITZACIÓ D'OCUPACIÓ TEMPORAL DE L'AJUNTAMENT DE SENTMENAT</mark>** 
+
+#### **1) Dades del sol·licitant** 
+
+|Nom i Cognoms|NIF/CIF|
+|---|---|
+|Adreça|Telèfons|
+|Municipi|Codi Postal|
+|Adreça de correu electrònic(a efectes de notificació)||
+
+
+   - **2)  SOL·LICITO** ser admès/esa a al procés de selecció d’una plaça d’educador/a social laboral fixe i, **DECLARO** que són certes totes les dades que hi consigno i que compleixo les condicions exigides per treballar a l’Administració pública i les assenyalades especialment a la base sisena de la convocatòria de selecció  3143/2021 
+
+   - **3)  MANIFESTO** que adjunto la documentació següent: 
+
+- ☐ Fotocòpia del DNI 
+
+- ☐ Documentació acreditativa del compliment del requisit de nacionalitat (només per a aspirants que no tinguin la nacionalitat espanyola) 
+
+- ☐ Fotocòpia de la titulació exigida 
+
+- ☐ Currículum personal o professional 
+
+- ☐ Informe de Vida laboral expedit per la Tresoreria de la Seguretat Social i certificats de serveis prestats en cas de tenir experiència en Administració Pública, juntament amb un contracte/nomenament. 
+
+- ☐ Fotocòpia del certificat de coneixements de nivell de suficiència de llengua català (C1). 
+
+- ☐ Fotocòpia de tota la documentació acreditativa dels mèrits que s'al·leguin per la seva valoració en la fase de concurs (el tribunal qualificador no podrà tenir en compte altres mèrits que els que es presentin i justifiquin en aquest tràmit). 
+
+- ☐ Relació de mèrits al·legats 
+
+- ☐ Certificat d’inexistència d’antecedents penals per delictes contra la llibertat i indemnitat sexual atesa la Llei Orgànica de Protecció Jurídica del Menor, modificada per la Llei 26/2015 de 28 de juliol. 
+
+- ☐ Resguard de pagament dels drets d’examen, de conformitat amb l’Ordenança fiscal número 34. 
+
+   - **4) AUTORITZO** a l’Ajuntament de Sentmenat per tal em pugui enviar notificacions electròniques quan així sigui necessari pel desenvolupament del procés selectiu. 
+
+   - ☐ Sí
+
+<!-- pàgina 15 -->
+
+15/15 
+
+
+CVE-DOGC-A-21334009-2021 
+
+**Expedient núm.:** 3143/2021 
+
+**Procediment:** Estabilització Educador/a Social 
+
+- ☐ No 
+
+**5) AUTORITZO** a l’Ajuntament de Sentmenat per tal de verificar la inexistència d’antecedents penals per delictes contra la llibertat i indemnitat sexual atesa la Llei Orgànica de Protecció Jurídica del Menor, modificada per la Llei 26/2015 de 28 de juliol, 
+
+☐ Sí 
+
+☐ No _(en cas de marcar aquesta opció s’haurà de presentar el corresponent certificat)_ 
+
+Signatura 
+
+Sentmenat, a ______ de ____________ de 2021
+
