@@ -4,7 +4,8 @@
   "nom": "Setcases",
   "comarca": "Ripollès",
   "provincia": "Girona",
-  "web": "http://www.setcases.cat"
+  "web": "http://www.setcases.cat",
+  "slug_portal": "setcases"
  },
  "font": {
   "datasets": [
@@ -13,16 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 38,
   "amb_text": 38,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 253,
-  "ocr": 16
+  "ocr": 16,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2024-68046d",
@@ -40,7 +44,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2024-ef0aca",
@@ -58,7 +63,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2024-971adb",
@@ -76,7 +82,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2024-88143f",
@@ -94,7 +101,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2024-fec7e7",
@@ -112,7 +120,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2023-502db3",
@@ -130,7 +139,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-78256c",
@@ -148,7 +158,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-f1f037",
@@ -166,7 +177,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-279dca",
@@ -184,7 +196,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-b3cc8b",
@@ -202,7 +215,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-4202a2",
@@ -220,7 +234,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-187541",
@@ -238,7 +253,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-e29ffc",
@@ -256,7 +272,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-5121a2",
@@ -274,7 +291,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-3e0ba0",
@@ -292,7 +310,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-25c008",
@@ -310,7 +329,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-bd2003",
@@ -328,7 +348,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-a9114b",
@@ -346,7 +367,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-0b3061",
@@ -364,7 +386,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-c288e1",
@@ -382,7 +405,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-7a8cf7",
@@ -400,7 +424,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-5f651c",
@@ -418,7 +443,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-8d4894",
@@ -436,7 +462,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-7de2ca",
@@ -454,7 +481,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-524839",
@@ -472,7 +500,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-fe19a0",
@@ -490,7 +519,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-3269b3",
@@ -508,7 +538,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-3d3594",
@@ -526,7 +557,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-d8ddf5",
@@ -544,7 +576,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-7402aa",
@@ -562,7 +595,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-0a6baa",
@@ -580,7 +614,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-ce76d0",
@@ -598,7 +633,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2017-f9d8b8",
@@ -616,7 +652,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2017-e85d2b",
@@ -634,7 +671,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2017-715930",
@@ -652,7 +690,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2017-fd6669",
@@ -670,7 +709,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2014-797cd7",
@@ -688,7 +728,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2008-ac0bab",
@@ -706,7 +747,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

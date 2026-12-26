@@ -4,7 +4,7 @@
   "nom": "Sant Julià de Cerdanyola",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "https://www.santjuliadecerdanyola.cat/",
+  "web": "https://www.santjuliadecerdanyola.cat",
   "slug_portal": "santjuliadecerdanyola"
  },
  "font": {
@@ -73,7 +73,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 101,
@@ -113,25 +113,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f56eca.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--429722",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08903",
-   "titol": "Anunci BOP",
-   "url": "https://santjuliadecerdanyola.eadministracio.cat/preview-document/3166a5ca-a380-409e-87fa-6126abfed59f",
-   "data": null,
-   "dins_de": "https://santjuliadecerdanyola.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 163,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "fd321b4381fb21503602ca64f070ca90fbcd5bca400caa38055e775de0e8962d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--429722.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--58fb38",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -151,24 +132,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--58fb38.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--82acef",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--429722",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08903",
-   "titol": "ANUNCI CARTIPÀS 19 MODIFICAT OCT",
-   "url": "https://santjuliadecerdanyola.eadministracio.cat/preview-document/73110607-b843-4e73-a15c-e14da4e66772",
+   "titol": "Anunci BOP",
+   "url": "https://santjuliadecerdanyola.eadministracio.cat/preview-document/3166a5ca-a380-409e-87fa-6126abfed59f",
    "data": null,
-   "dins_de": "https://santjuliadecerdanyola.eadministracio.cat/transparency/9d827d35-e0f6-4d07-9283-cc381db4c35e/",
+   "dins_de": "https://santjuliadecerdanyola.eadministracio.cat/transparency/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 293,
-   "pagines": 2,
-   "extraccio": "mixt",
-   "sha256": "9a05afb859dcf2ce782af847cc373a04af3ba062f4289c5908b9c0cf66cf6192",
+   "paraules": 163,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fd321b4381fb21503602ca64f070ca90fbcd5bca400caa38055e775de0e8962d",
    "format": "pdf",
-   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--82acef.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--429722.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5ec90d",
@@ -1501,6 +1481,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2049ef.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--82acef",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08903",
+   "titol": "ANUNCI CARTIPÀS 19 MODIFICAT OCT",
+   "url": "https://santjuliadecerdanyola.eadministracio.cat/preview-document/73110607-b843-4e73-a15c-e14da4e66772",
+   "data": null,
+   "dins_de": "https://santjuliadecerdanyola.eadministracio.cat/transparency/9d827d35-e0f6-4d07-9283-cc381db4c35e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 293,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "9a05afb859dcf2ce782af847cc373a04af3ba062f4289c5908b9c0cf66cf6192",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--82acef.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--561086",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1537,25 +1537,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0048c6.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--28cba4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "08903",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://santjuliadecerdanyola.eadministracio.cat/preview-document/71d71c97-2236-4a2e-84f4-e3e303c70b6a",
-   "data": null,
-   "dins_de": "https://santjuliadecerdanyola.eadministracio.cat/transparency/5ce6f2c0-9194-47e3-be42-ab42d197e39b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 169,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ee5d52244725571d7bcd376dd1845637e2b6a15ffb0ff1cac5a9613c90d12fdf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--28cba4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0b940d",
@@ -1634,23 +1615,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a0adba.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3a5fed",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--28cba4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "08903",
    "titol": "Anunci de la convocatòria",
-   "url": "https://santjuliadecerdanyola.eadministracio.cat/preview-document/e267350b-e7ae-463d-a682-38453e0ad368",
+   "url": "https://santjuliadecerdanyola.eadministracio.cat/preview-document/71d71c97-2236-4a2e-84f4-e3e303c70b6a",
    "data": null,
    "dins_de": "https://santjuliadecerdanyola.eadministracio.cat/transparency/5ce6f2c0-9194-47e3-be42-ab42d197e39b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 128,
+   "paraules": 169,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "aa09e07f483e66ab105848165ec2d97668c5e47e0b980af059818e426b73ad0a",
+   "sha256": "ee5d52244725571d7bcd376dd1845637e2b6a15ffb0ff1cac5a9613c90d12fdf",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3a5fed.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--28cba4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e801c6",
@@ -2088,6 +2069,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--880eea.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3a5fed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08903",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://santjuliadecerdanyola.eadministracio.cat/preview-document/e267350b-e7ae-463d-a682-38453e0ad368",
+   "data": null,
+   "dins_de": "https://santjuliadecerdanyola.eadministracio.cat/transparency/5ce6f2c0-9194-47e3-be42-ab42d197e39b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 128,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "aa09e07f483e66ab105848165ec2d97668c5e47e0b980af059818e426b73ad0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3a5fed.md"
   }
  ],
  "pendents": 0

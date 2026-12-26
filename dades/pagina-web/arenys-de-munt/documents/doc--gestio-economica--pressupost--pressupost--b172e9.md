@@ -1,0 +1,63 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--b172e9"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08007"
+titol: "Despeses per capítol i article"
+url: "https://www.arenysdemunt.cat/media/repository/ajuntament/pressupostos_i_plantilles/2018/21._despeses_2018___resum_per_capitol_i_article.pdf"
+data: "2018"
+pdf: "https://www.arenysdemunt.cat/media/repository/ajuntament/pressupostos_i_plantilles/2018/21._despeses_2018___resum_per_capitol_i_article.pdf"
+pagines: 1
+paraules: 413
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 26/01/2018 9:04:56AM_ 
+
+**Ajuntament d´Arenys de Munt** 
+
+_Pàg. 1_ 
+
+**PRESSUPOST DE DESPESES DE 2018** (AVANTPROJECTE) **RESUM PER CAPÍTOL I ARTICLE** 
+
+|Classif|icació||Crèdits in|icials|
+|---|---|---|---|---|
+|CAPÍTOL|ARTICLE|DENOMINACIÓ DE LES APLICACIONS|ARTICLE|CAPÍTOL|
+||10|ÒRGANS DE GOVERN I PERSONAL DIRECTIU.|82.203,52||
+||12|PERSONAL FUNCIONARI.|1.501.580,49||
+||13|PERSONAL LABORAL.|574.647,17||
+||15|INCENTIUS AL RENDIMENT.|59.000,00||
+||16|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL<br>EMPLEADOR.|703.761,46||
+|**1**||**DESPESES DE PERSONAL.**<br>**1**<br>**TOTAL CAPÍTOL**||**2.921.192,64**|
+||20|ARRENDAMENTS I CÀNONS.|57.920,00||
+||21|REPARACIONS, MANTENIMENT I CONSERVACIÓ.|545.690,84||
+||22|MATERIAL, SUBMINISTRAMENTS I ALTRES.|2.004.855,65||
+||23|INDEMNITZACIONS PER RAÓ DEL SERVEI.|89.000,00||
+|**2**||**DESPESES CORRENTS EN BÉNS I SERVEIS.**<br>**2**<br>**TOTAL CAPÍTOL**||**2.697.466,49**|
+||31|DE PRÉSTECS I ALTRES OPERACIONS FINANCERES EN EUROS.|27.202,45||
+||35|INTERESSOS DE DEMORA I ALTRES DESPESES FINANCERES.|15.500,00||
+|**3**||**DESPESES FINANCERES.**<br>**3**<br>**TOTAL CAPÍTOL**||**42.702,45**|
+||44|A ENS PÚBLICS I SOCIED MERCANTILS DE L'ENTITAT LOCAL.|618.301,81||
+||46|A ENTITATS LOCALS.|23.422,11||
+||47|A EMPRESES PRIVADES.|90.931,08||
+||48|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.|236.450,00||
+|**4**||**TRANSFERÈNCIES CORRENTS.**<br>**4**<br>**TOTAL CAPÍTOL**||**969.105,00**|
+||50|FONS DE CONTINGENCIA|45.000,00||
+|**5**||**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**<br>**5**<br>**TOTAL CAPÍTOL**||**45.000,00**|
+||60|INVERS NOVA EN INFRAESTRUCTURES I BÉNS DEST A L'ÚS GRAL|394.500,00||
+||61|INVERS DE REPOSICIÓ DE INFRAES I BÉNS DEST A L'ÚS GRAL|287.000,00||
+||62|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.|254.300,00||
+||63|INV DE REPOS ASSOCIADA AL FUNCIONAMENT OPERAT DELS<br>SERV|685.500,00||
+||64|DESPESES EN INVERSIONS DE CARÀCTER IMMATERIAL.|40.268,67||
+|**6**||**INVERSIONS REALS.**<br>**6**<br>**TOTAL CAPÍTOL**||**1.661.568,67**|
+||74|A ENS PÚBLIC I SOC MERCANTILS DE L'ENTITAT LOCAL.|93.913,09||
+||77|A EMPRESES PRIVADES.|15.100,00||
+||78|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.|5.000,00||
+|**7**||**TRANSFERÈNCIES DE CAPITAL.**<br>**7**<br>**TOTAL CAPÍTOL**||**114.013,09**|
+||91|AMORTITZACIÓ DE PRÉSTECS I D'OPERACIONS EN EUROS.|518.992,49||
+|**9**||**PASSIUS FINANCERS.**<br>**9**<br>**TOTAL CAPÍTOL**||**518.992,49**|
+|||**Sumen els crèdits . . .**|**8.970.040,83**|**8.970.040,83**|
+

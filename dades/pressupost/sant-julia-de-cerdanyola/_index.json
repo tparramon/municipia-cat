@@ -4,7 +4,7 @@
   "nom": "Sant Julià de Cerdanyola",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "https://www.santjuliadecerdanyola.cat/",
+  "web": "https://www.santjuliadecerdanyola.cat",
   "slug_portal": "santjuliadecerdanyola"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/santjuliadecerdanyola/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 98,
-  "amb_text": 97,
-  "sense_document": 1,
+  "amb_text": 98,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 126,
-  "ocr": 31
+  "pagines": 128,
+  "ocr": 31,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-cf42db",
@@ -468,19 +470,19 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 2/22 (BOPB 0)",
    "data": "2022-05-11",
    "url": "http://bop.diba.cat/anuncio/3236759",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3236759",
+   "fitxer": "documents/PR-2022-9e6d21.md",
+   "pagines": 2,
+   "paraules": 411,
+   "sha256": "acd0ca0d6f5bc3a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12743016"
   },
   {
    "id": "PR-2022-ddf2f6",

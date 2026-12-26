@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 236,
-  "amb_text": 91,
+  "total": 237,
+  "amb_text": 92,
   "sense_document": 30,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 110,
-  "pagines": 293,
+  "pagines": 294,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-ba6cbe",
@@ -4503,6 +4503,25 @@
    "pagines": 1,
    "paraules": 348,
    "sha256": "5a8cd9ef111a2a97",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/1682844"
+  },
+  {
+   "id": "CP-2014-f7e953",
+   "titol": "1 plaça de Tècnic auxiliar de dinamització de la gent gran — Convocatòria (BOPB 0)",
+   "data": "2014-12-24",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034772.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034772.pdf&1",
+   "fitxer": "documents/CP-2014-f7e953.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "8fa4ddb6e4ceed5e",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

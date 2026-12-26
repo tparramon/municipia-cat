@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/figolsialinya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 14,
   "amb_text": 11,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 63,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-ad470e",
@@ -236,10 +238,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1660772"
   },
   {
-   "id": "OR-2007-c8c244",
+   "id": "OR-2007-b15491",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2007-02-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/02/20070217/BOPL_20070217_058_060.pdf&a82427fa94b65b38b984fee36fc1cc65a8c70a994fb4456706ea57ba562bd319",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/02/20070217/BOPL_20070217_058_060.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -247,7 +249,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/02/20070217/BOPL_20070217_058_060.pdf&a82427fa94b65b38b984fee36fc1cc65a8c70a994fb4456706ea57ba562bd319 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/02/20070217/BOPL_20070217_058_060.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/02/20070217/BOPL_20070217_058_060.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -255,10 +257,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2003-aaa712",
+   "id": "OR-2003-1a19a5",
    "titol": "Reglament d'ús del Centre d'Accés Públic a Internet",
    "data": "2003-02-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/02/20030227/BOPL_20030227_014_014.pdf&2e126b2207b87d00881b297fc620318419d96603c85edd4ed009a151fe94e50d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/02/20030227/BOPL_20030227_014_014.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -266,7 +268,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/02/20030227/BOPL_20030227_014_014.pdf&2e126b2207b87d00881b297fc620318419d96603c85edd4ed009a151fe94e50d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/02/20030227/BOPL_20030227_014_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/02/20030227/BOPL_20030227_014_014.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -274,10 +276,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2001-a1e1c0",
+   "id": "OR-2001-0dcf9c",
    "titol": "Ordenança reguladora de les distàncies ramaderes",
    "data": "2001-06-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/06/20010621/BOPL_20010621_017_019.pdf&35832ae67c5485f03b76b0a2f386433fc22b59fe811fc0055bc2c32f9113df1c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/06/20010621/BOPL_20010621_017_019.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -285,7 +287,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/06/20010621/BOPL_20010621_017_019.pdf&35832ae67c5485f03b76b0a2f386433fc22b59fe811fc0055bc2c32f9113df1c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/06/20010621/BOPL_20010621_017_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/06/20010621/BOPL_20010621_017_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

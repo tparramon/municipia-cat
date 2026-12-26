@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tram
 data: "2024-11-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 474
+paraules: 462
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Lliurament de Factures electròniques
 
@@ -61,18 +61,11 @@ En aquest punt diferenciaríem entre vàries situacions:
 
 Els codis DIR3 de l'Ajuntament de Rubió són:
 
-| Òrgan gestor |
- | Unitat tramitadora |
- | Oficina comptable |
-| L01081859 |
- | L01081859 |
- | L01081859 |
+|  |  |  |
+| --- | --- | --- |
+| Òrgan gestor | Unitat tramitadora | Oficina comptable |
+| L01081859 | L01081859 | L01081859 |
 
 ... i un cop tinc una factura electrònica?
 
 Només us cal dipositar-la a la bustia de recepció de factures electròniques: [cliqueu aquí](https://efact.eacat.cat/bustia/?emisorId=251)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)
-
-| Òrgan gestor | Unitat tramitadora | Oficina comptable |
-| L01081859 | L01081859 | L01081859 |

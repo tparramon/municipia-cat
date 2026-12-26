@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 49,
   "amb_text": 48,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3335,
-  "ocr": 11
+  "ocr": 11,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-dfe8ae",
@@ -920,10 +922,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/53610"
   },
   {
-   "id": "CF-2002-90875c",
+   "id": "CF-2002-a6a40d",
    "titol": "Calendari i padrons fiscals per a l'any 2002",
    "data": "2002-08-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/08/20020805/BOPB_20020805_004_004.pdf&36c775333395834c9d29d5f811b52cf937fdaa55ba042063e2c30fc36a238dc0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/08/20020805/BOPB_20020805_004_004.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -931,7 +933,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/08/20020805/BOPB_20020805_004_004.pdf&36c775333395834c9d29d5f811b52cf937fdaa55ba042063e2c30fc36a238dc0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/08/20020805/BOPB_20020805_004_004.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/08/20020805/BOPB_20020805_004_004.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/argencola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 37,
   "amb_text": 28,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 8,
   "pagines": 111,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-1837b1",
@@ -597,10 +599,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/412278"
   },
   {
-   "id": "OR-2008-06977e",
+   "id": "OR-2008-e7e9ad",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2008-12-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081230/B902_20081230_003_003.pdf&6cd637cb1107b2bec12d8a181586f102ff0c9d63cfc067fc04607a4645cad0e0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081230/B902_20081230_003_003.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -608,7 +610,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081230/B902_20081230_003_003.pdf&6cd637cb1107b2bec12d8a181586f102ff0c9d63cfc067fc04607a4645cad0e0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081230/B902_20081230_003_003.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081230/B902_20081230_003_003.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -616,10 +618,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2004-db1841",
+   "id": "OR-2004-b60c82",
    "titol": "Ordenança sobre la tinença d'animals — Aprovació inicial (BOPB 167)",
    "data": "2004-07-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040713/BOPB_20040713_022_024.pdf&b499437def6ca6649ce84be05c11c799da01e461b8126fe257e58023ad65751b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040713/BOPB_20040713_022_024.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -627,7 +629,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040713/BOPB_20040713_022_024.pdf&b499437def6ca6649ce84be05c11c799da01e461b8126fe257e58023ad65751b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040713/BOPB_20040713_022_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040713/BOPB_20040713_022_024.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -635,10 +637,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2003-da7fd6",
+   "id": "OR-2003-cf5068",
    "titol": "Plecs de clàusules administratives generals aplicables als tipus de contractes d'obres i instal·lacions; de consultoria i assistència, de serveis i de subministraments, d'altres contractes administratius i dels privats",
    "data": "2003-01-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/01/20030120/DOGC_20030120_012_012.pdf&3a8e1dd2d9989023139dce193640b6416f288d82b59baaacebf988c9cfb950e8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/01/20030120/DOGC_20030120_012_012.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -646,7 +648,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/01/20030120/DOGC_20030120_012_012.pdf&3a8e1dd2d9989023139dce193640b6416f288d82b59baaacebf988c9cfb950e8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/01/20030120/DOGC_20030120_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/01/20030120/DOGC_20030120_012_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -654,10 +656,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-948009",
+   "id": "OR-2002-5b9162",
    "titol": "Plecs de clàusules administratives generals aplicables als tipus de contractes d'obres i instal·lacions; de consultoria i assistència, de serveis i de subministraments, d'altres contractes administratius i dels privats — Aprovació inicial (BOPB 311)",
    "data": "2002-12-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021228/BOPB_20021228_017_017.pdf&e8bd696dbc1b214a76c47fee643045b7152b2a50548f1e22d6004a2a519d50a3",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021228/BOPB_20021228_017_017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -665,7 +667,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021228/BOPB_20021228_017_017.pdf&e8bd696dbc1b214a76c47fee643045b7152b2a50548f1e22d6004a2a519d50a3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021228/BOPB_20021228_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021228/BOPB_20021228_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -673,10 +675,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-bd0a19",
+   "id": "OR-2002-106ba5",
    "titol": "Registre municipal de parelles de fet",
    "data": "2002-07-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/07/20020726/BOPB_20020726_019_020.pdf&cbba9e24edd6f190abcc0f7c37ae329a914b7b7f8636ea8152de04d8d14c0e03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/07/20020726/BOPB_20020726_019_020.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -684,7 +686,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/07/20020726/BOPB_20020726_019_020.pdf&cbba9e24edd6f190abcc0f7c37ae329a914b7b7f8636ea8152de04d8d14c0e03 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/07/20020726/BOPB_20020726_019_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/07/20020726/BOPB_20020726_019_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -692,10 +694,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2000-ec2048",
+   "id": "OR-2000-02d720",
    "titol": "Plec de clàusules administratives generals aplicables a la contractació d'obres i instal·lacions",
    "data": "2000-01-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000106/BOPB_20000106_017_017.pdf&0fc21af28660ff1b91da56e75c6292f9752215c79fd14754b6c56e0f506ee9a0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000106/BOPB_20000106_017_017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -703,7 +705,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000106/BOPB_20000106_017_017.pdf&0fc21af28660ff1b91da56e75c6292f9752215c79fd14754b6c56e0f506ee9a0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000106/BOPB_20000106_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000106/BOPB_20000106_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -711,10 +713,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1997-b8f7ab",
+   "id": "OR-1997-a47297",
    "titol": "Ordenança sobre l'ús de la xarxa viària de caràcter rural",
    "data": "1997-11-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/11/19971120/BOPB_19971120_020_021.pdf&8da7f57a0d1585b02cb3486aaf7e0222fc9dff6508d8f92d6c409c8cd8600a2d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/11/19971120/BOPB_19971120_020_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -722,7 +724,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/11/19971120/BOPB_19971120_020_021.pdf&8da7f57a0d1585b02cb3486aaf7e0222fc9dff6508d8f92d6c409c8cd8600a2d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/11/19971120/BOPB_19971120_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/11/19971120/BOPB_19971120_020_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

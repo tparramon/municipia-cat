@@ -4,24 +4,24 @@
   "nom": "Sant Julià de Cerdanyola",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "https://www.santjuliadecerdanyola.cat/",
+  "web": "https://www.santjuliadecerdanyola.cat",
   "slug_portal": "santjuliadecerdanyola"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 145,
   "pagines": 135,
   "pagines_text": 14,
   "documents": 10,
-  "documents_text": 8,
-  "sense_text": 121,
-  "errors": 2,
-  "paraules": 27758,
+  "documents_text": 9,
+  "sense_text": 122,
+  "errors": 0,
+  "paraules": 27806,
   "actualitzat": "2026-05-25",
   "seccions_amb_data": 13,
   "seccions_antigues": 1,
@@ -2303,6 +2303,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e2a277.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio--29dcaf",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
+   "ine": "08903",
+   "titol": "Llista de personal inscrit a formacions 2024 (Diputació de Barcelona)",
+   "url": "https://www.seu-e.cat/documents/4926176/19707415/Resum+formacions+executades+2024.xlsx/0ce9244c-641c-4d61-ab2e-e7853ea0f78f",
+   "data": "2024",
+   "pdf": "https://www.seu-e.cat/documents/4926176/19707415/Resum+formacions+executades+2024.xlsx/0ce9244c-641c-4d61-ab2e-e7853ea0f78f",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
+   "paraules": 0,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "b33b1bbd268bc727c4fe54e058014d03e7284db58108e2e2c1a18b93cac63991",
+   "format": "xlsx",
+   "avisos": "El document no te text llegible.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7c14ec",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
@@ -2322,20 +2341,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7c14ec.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio--29dcaf",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
-   "ine": "08903",
-   "titol": "Llista de personal inscrit a formacions 2024 (Diputació de Barcelona)",
-   "url": "https://www.seu-e.cat/documents/4926176/19707415/Resum+formacions+executades+2024.xlsx/0ce9244c-641c-4d61-ab2e-e7853ea0f78f",
-   "data": "2024",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--llistes-de-personal-per-cada-proces-de-formacio-i-o-promocio",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/4926176/19707415/Resum+formacions+executades+2024.xlsx/0ce9244c-641c-4d61-ab2e-e7853ea0f78f (https://www.seu-e.cat/documents/4926176/19707415/Resum+formacions+executades+2024.xlsx/0ce9244c-641c-4d61-ab2e-e7853ea0f78f: ZIP que no sabem llegir a https://www.seu-e.cat/documents/4926176/19707415/Resum+formacions+executades+2024.xlsx/0ce9244)"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--d20843",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
@@ -2343,11 +2348,15 @@
    "titol": "Relació de contractes temporals i d'interinatge - Any 2025",
    "url": "https://www.seu-e.cat/documents/4926176/19707318/contractes+temporals+2025.xlsx/d493d271-1d1b-42fa-9276-2df85a509b4a",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.seu-e.cat/documents/4926176/19707318/contractes+temporals+2025.xlsx/d493d271-1d1b-42fa-9276-2df85a509b4a",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/4926176/19707318/contractes+temporals+2025.xlsx/d493d271-1d1b-42fa-9276-2df85a509b4a (https://www.seu-e.cat/documents/4926176/19707318/contractes+temporals+2025.xlsx/d493d271-1d1b-42fa-9276-2df85a509b4a: ZIP que no sabem llegir a https://www.seu-e.cat/documents/4926176/19707318/contractes+temporals+2025.xlsx/d493d271-1d1b-)"
+   "paraules": 48,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0f0659800fd36dd094e871c63b2119e06da8bdcbac13207681daac620ddb220e",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--d20843.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--458c21",
@@ -2369,5 +2378,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--458c21.md"
   }
  ],
- "pendents": 2
+ "pendents": 0
 }
