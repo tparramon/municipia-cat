@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 144,
-  "amb_text": 129,
+  "total": 146,
+  "amb_text": 131,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 11,
-  "pagines": 645,
+  "pagines": 655,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-32fbe0",
@@ -2761,6 +2761,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8399168"
+  },
+  {
+   "id": "RP-2019-3181f3",
+   "titol": "2 places de Porter/taquiller a les piscines municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2019-02-22",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=193630&idens=814960009",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e06b88b0-e168-485a-86af-d83d9f2af5b0/info?ens=814960009",
+   "fitxer": "documents/RP-2019-3181f3.md",
+   "pagines": 3,
+   "paraules": 1040,
+   "sha256": "3e6f10b6f2821050",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8399168"
+  },
+  {
+   "id": "RP-2019-35b98d",
+   "titol": "2 places de Porter/taquiller a les piscines municipals — Bases específiques. Convocatòria (TA 0)",
+   "data": "2019-01-09",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=187479&idens=814960009",
+   "pdf": "https://tauler.seu-e.cat/api/documents/100d8153-12f6-4b73-8adf-1241d0fc76f3/info?ens=814960009",
+   "fitxer": "documents/RP-2019-35b98d.md",
+   "pagines": 7,
+   "paraules": 2949,
+   "sha256": "35eec836db47dc59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/8399168"
   }
