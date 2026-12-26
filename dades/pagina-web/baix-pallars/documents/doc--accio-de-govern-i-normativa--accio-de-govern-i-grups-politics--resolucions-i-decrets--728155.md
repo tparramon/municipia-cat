@@ -1,0 +1,223 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--728155"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "25039"
+titol: "Descarrega 802018"
+url: "https://baixpallars.ddl.net/documents/1578882/9256454/802018.pdf/dfa593c3-d355-4811-a5a0-6a08061e660b"
+pdf: "https://baixpallars.ddl.net/documents/1578882/9256454/802018.pdf/dfa593c3-d355-4811-a5a0-6a08061e660b"
+pagines: 4
+paraules: 1273
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+-
+
+los/o7/2048 l ALCALDE
+
+l Josep Maria Semino Laguia
+
+Signatura 1de1
+
+Ajuntament de Baix Pallars
+
+DECRET D'ALCALDIA 80/2018
+
+Identificació de l'expedient:
+Sol-licitud de llicència urbanística. Expedient O1 11 003 018 2016.
+
+Antecedents:
+
+Vista la sol-licitud de llicència urbanística presentada per la Sra.
+
+en data 30 de novembre de 2016, per la reparació d'edifici per garantir-ne la salubritat
+pública i la conservació de la construcció al carrer Major, núm. Y, del nucli de IMD, al
+terme municipal de Baix Pallars.
+
+Vista la documentació presentada que consta a l'expedient: instància, Projecte executiu
+visat de reparació d'edifici per garantir-ne la salubritat pública i la conservació de la
+construcció i Assumeix de direcció d'obra visat núm. 2016500688.
+
+Vist l'informe número 1022016 dels serveis tècnics municipals, de data 14 de desembre
+de 2016, amb requeriments.
+
+Vista la documentació aportada, en data 23 de gener de 2017, que consta a l'expedient:
+documentació justificativa del requeriment efectuat.
+
+Vista la documentació aportada, en data 25 de gener de 2017 i 6 de febrer de 2017, que
+consta a l'expedient: Assumeix d'arquitecte tècnic i designació de coordinador/a de
+seguretat visat número 201700084.
+
+Vist l'informe favorable número 062017 dels serveis tècnics municipals, de data 8 de
+febrer de 2017, el qual estableix que:
+
+"Conclusions:
+
+S'informa favorablement la llicència d'obres, amb les seguents condicions: l'edifici s'ha
+d'ajustar a l'ocupació inicial marcada als plànols d'estat actual i les instal-lacions
+d'autosuficiència compliran amb la reglamentació sectorial que els pertoqui.
+
+Abans de resoldre administrativament l'expedient cal que l'arquitecte signi la
+documentació del Projecte executiu i l'arquitecte tècnic signi l'assumeix de direcció
+d'execució.
+
+Pressupost de les obres 89.253, 70 €.
+
+Pressupost de la gestió de residus 279,95 €.
+
+Segons l'art. 37.3 del Decret 64/2014, de 13 de maig, pel qual s'aprova el Reglament
+sobre protecció de la legalitat urbanística:
+
+37.3 La persona titular d'una llicència urbanística per a l'execució d'obres ha de lliurar a
+l'administració atorgant una còpia de l'acta d'inici d'obres estesa per la direcció
+facultativa de les obres i, posteriorment, una còpia del certificat final d'obres expedit per
+aquesta mateixa direcció. Si les obres autoritzades no requereixen direcció facultativa
+per executar-les, les còpies de l'acta i del certificat esmentats han de ser substituides
+
+C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
+ajuntamentabaixpallars.ddi.net
+
+Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
+Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndalo por escrito a ta dirección arriba referenciada.
+
+Per descarregar una còpia d'aquest document pot consultar la seguent url:
+
+Codi Segur de Validació
+
+c26625709282402f868272ef039880a2C2001
+
+Url de validació
+
+htlps://simplifica. diputaciolleida.es/validador/verificadorfirma, asp2NodeAbsisini-186
+
+<!-- pàgina 2 -->
+
+(05/07/2048 l ALCALDE
+
+ignatura 1 de 1
+
+H
+
+Josep Maria Semino Laguia
+
+Ajuntament de Baix Pallars
+
+per la declaració responsable corresponent de la persona titular de la llicència
+urbanística".
+
+Vist l'informe de secretària de data 5 de juliol de 2018.
+
+Fonaments de Dret:
+
+Vist que la competència per a l'atorgament de llicències correspon a l'Alcalde de la
+corporació d'acord amb el que preveu l'article 53.1.r) del Decret Legislatiu 2/2003, de
+28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de
+Catalunya.
+
+D'acord amb el que s'estableix en l'article 187 del Decret Legislatiu 1/2010, de 3
+d'agost, pel qual s'aprova el text refós de la Llei d'Urbanisme de Catalunya, modificada
+per la Llei 3/2012, de 22 de febrer, i les Normes de Planejament Urbanístic. Municipis de
+l'Alt Pirineu (DOGC núm. 6855, de 21 d'abril de 2015).
+
+DECRETO:
+
+Primer.- Concedir llicència urbanística a la Sra. Ms per la reparació
+d'edifici per garantir-ne la salubritat pública i la conservació de la construcció al carrer
+
+Major, núm. Mi, del nucli de MMNEEED, segons expedient 01 11 003 018 2016, amb els
+seguents condicionants, establerts en l'informe dels serveis tècnics municipals:
+
+- S'ha de dipositar una fiança de residus per import de 279,95 euros.
+
+- L'edifici s'ha d'ajustar a l'ocupació inicial marcada als plànols d'estat actual i les
+instal-lacions d'autosuficiència compliran amb la reglamentació sectorial que els
+pertoqui.
+
+- S'ha de lliurar una còpia de l'acta d'inici d'obres estesa per la direcció facultativa de les
+obres i, posteriorment, una còpia del certificat final d'obres expedit per aquesta mateixa
+direcció.
+
+Segon.- Estimar el pressupost provisional de les obres en 89.253,70 euros i aprovar les
+quantitats seguents en concepte dels diferents tributs locals, en aplicació de les
+ordenances fiscals vigents:
+
+1.- Impost sobre construccions, instal-lacions i obres per import de 2.677,61 euros.
+(Tarifa 3,00 24 sobre la base imposable).
+2.- Taxa per expedició de llicències d'obres majors per import de 120,00 euros.
+
+Tercer.- Assabentar el sol-licitant que la present llicència s'atorga salvant els drets de
+propietat existents i sense perjudici dels de tercers, per la qual cosa no pot ser invocada
+per a excloure o disminuir la responsabilitat civil o penal en què es pugui incórrer en
+l'exercici de l'activitat autoritzada.
+
+C/ Sant Sebastià, 1 — 25590 - Gerri de la Sal. Tel. 973662040 Fax. 973662183
+ajuntamentúbaixpallars.ddl.net
+
+Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
+Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición, comunicàndolo por escrito a la dirección arriba referenciada.
+
+Per descarregar una còpia d'aquest document pot consultar la segiient url:
+
+Codi Segur de Validació
+
+C26625709282402f868270ef039880a2C2001
+
+Uri de validació
+
+https://simplifica.diputaciolleida.es/validador/verificadorirma asp2NodeAbsisini-186
+
+<!-- pàgina 3 -->
+
+-
+
+(05/07/2048 lALCALDE
+
+Josep Maria Semino Laguia
+
+Signatura 1 de 1
+
+Ajuntament de Baix Pallars
+
+Així mateix cal procedir a la reparació de qualsevol element de la infraestructura viària
+que pugui quedar deteriorat per l'execució de les obres. Unicament es permet realitzar
+les obres sol-licitades.
+
+Quart.- Informar el sol-licitant que d'acord amb l'article 189 del Decret Legislatiu
+1/2010, de 3 d'agost, pel qual s'aprova el text refós de la Llei d'Urbanisme de
+Catalunya, modificada per la Llei 3/2012, de 22 de febrer, el termini per començar les
+obres és d'un any i el termini per acabar-les, és de tres, sens perjudici de la petició de
+pròrrogues.
+
+Cinquè.- Notificar la present resolució al sol-licitant, trametre'l-hi l'informe tècnic
+esmentat als efectes oportuns, i donant-li els recursos pertinents.
+
+Aquest decret s'ha d'inscriure al llibre registre obert a tal efecte i se n'ha de donar
+compte al Plenari de la Corporació en propera sessió que faci pel seu coneixement.
+
+Així ho mano i signo.
+Gerri de la Sal, 5 de juliol de 2018.
+
+L'Alcalde
+Josep M. Semino i Laguia
+
+Document signat electrònicament
+
+C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
+ajuntamentaibaixpallars.ddl.net
+
+Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizandolos a efectos de gestión operativa.
+Puede ejercer sus derechos de acceso, rectificación, cancelación y aposición, comunicàndolo por escrito a la dirección arriba referenciada.
+
+Per descarregar una còpia d'aquest document pot consultar la segilent url:
+
+Codi Segur de Valid
+
+C2662572e9282402f86827ef039880acCe001
+
+Url de validació
+
+https://simplifica. diputaciolleida. es/validador/verificadorfirma.asp 2NodeAbsisini-186
+

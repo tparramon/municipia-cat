@@ -14,21 +14,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 236,
+  "total": 237,
   "pagines": 135,
   "pagines_text": 40,
-  "documents": 101,
-  "documents_text": 99,
+  "documents": 102,
+  "documents_text": 100,
   "sense_text": 95,
   "errors": 0,
-  "paraules": 1900712,
+  "paraules": 1935949,
   "actualitzat": "2026-12-26",
   "seccions_amb_data": 35,
   "seccions_antigues": 8,
   "actualitzat_propi": "2019-10-29",
   "seccions_propies_amb_data": 10,
   "actualitzat_extern": "2026-12-26",
-  "pagines_pdf": 4592
+  "pagines_pdf": 4673
  },
  "documents": [
   {
@@ -4026,8 +4026,27 @@
    "avisos": "1 de 41 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--401cd4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--44cb85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08213",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/821350006/2013/786dd199-0be3-4b14-8cd5-a0b5a72fa7f0/20131220%20%201A%20%20ACTA%20JGL%2023-12-13%20-%20signat%20x%20ADM.pdf",
+   "data": "2023-12-13",
+   "pdf": "https://media.seu-e.cat/acteca/821350006/2013/786dd199-0be3-4b14-8cd5-a0b5a72fa7f0/20131220%20%201A%20%20ACTA%20JGL%2023-12-13%20-%20signat%20x%20ADM.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 35237,
+   "pagines": 81,
+   "extraccio": "mixt",
+   "sha256": "d221e8825eae1b2a634b172bfd27f4a7eccd4d3958e06f22532b8d634f3f9fac",
+   "format": "pdf",
+   "avisos": "11 de 81 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--44cb85.md"
   }
  ],
- "pendents": 2158,
+ "pendents": 2157,
  "en_curs": true
 }
