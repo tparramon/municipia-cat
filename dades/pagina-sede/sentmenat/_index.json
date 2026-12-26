@@ -136,21 +136,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 133,
+  "total": 158,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 133,
-  "documents_text": 120,
+  "documents": 158,
+  "documents_text": 144,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 3674633,
+  "paraules": 3835991,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 6839
+  "pagines_pdf": 7227
  },
  "documents": [
   {
@@ -3194,9 +3194,754 @@
      ]
     }
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a7fe3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 18 - TXA PER APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL, A FAVOR D EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENTS D INTERÈS GENERAL",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/01bb8dd1-a9df-4b5e-9ba2-83bcf5af3979",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2224,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7a59ffe056597da64a6e48053fabd5472d4c6d1ac83228986552373626d35c26",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a7fe3.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--381c68",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 19 - TAXA RETIRADA VEHICLES",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/7f9af7e8-e273-4475-94fb-751e9264c8dd",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 727,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1856ea560e759b160a7282e0b63a7d95834b644d543e83d118d26133bcbcfbef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--381c68.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--714c2b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 20 - PREUS PÚBLICS PER LA REALITZACIÓ DELS PROGRAMES DEL CENTRE D&#039;ENSENYAMENTS MUSICALS, ACTIVITATS ESPORTIVES I ALTRES ACTIVITATS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/a7378897-b6c2-4bf0-96c5-e5fdd5887302",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1182,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3617124a546b506b1cd9c76f2de7cca501684df113b3b42e1a9bb591007c92ab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--714c2b.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "20"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0552fc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 24 - TAXA PER LA PRESTACIÓ DE SERVEIS D AJUT A LA LLAR",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/4826e96d-e4cf-482c-a0d8-420b4cc87cbc",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1324,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "59579a430d62dbbcfcc94a3460e67d331f05672f4eb61eed6656927bb5c60fcc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0552fc.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "24"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68071e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 23 - TAXA PER LA PRESTACIÓ DEL SERVEI DE GESTIÓ DE RESIDUS MUNICIPALS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/eba3c06d-abf8-4716-9e5b-7952b666afbc",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5715,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "3de5df08e26935a31f9d64e95d752fca4654e7907e780a0005a083bc6ba4bf3e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68071e.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "23"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89d5c1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "ORDEN_Ordenances fiscals 2019",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/6b59bbdf-8e9e-4e1e-b757-0b5fd8dd907e",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ba0b2b39-bea6-4f88-939e-a02c8339e6fe/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 23503,
+   "pagines": 52,
+   "extraccio": "mixt",
+   "sha256": "7c3efbbb46c695f5b406fff1a4a430095d3f5322b3bc9c3cbad90da9292315ea",
+   "format": "pdf",
+   "avisos": "2 de 52 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89d5c1.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "ICIO",
+     "IIVTNU",
+     "TX-EQUIPAMENTS",
+     "PP-ESCOLA-BRESSOL",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "14"
+     ],
+     "PP-ESPORTS": [
+      "20"
+     ],
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2019,
+    "detall": "ORDEN_Ordenances fiscals 2019"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--378f91",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "ORDEN_Ordenances fiscals 2018",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/1101a017-8ef0-4204-a435-3f75ac4b9a95",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/3e898865-336b-47ed-aaab-ec749a7d2296/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 34023,
+   "pagines": 80,
+   "extraccio": "mixt",
+   "sha256": "f5ae0b2e3b46345f2039535d6bf95b2b2b383f0a95803bb0432aba864a1fb7b7",
+   "format": "pdf",
+   "avisos": "1 de 80 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--378f91.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-EQUIPAMENTS",
+     "PP-ESCOLA-BRESSOL",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "23"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "26"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "14"
+     ],
+     "PP-ESPORTS": [
+      "20"
+     ],
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2018,
+    "detall": "ORDEN_Ordenances fiscals 2018"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3a02bb",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "RESOL_Resolució aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/58b411a9-d22a-44b4-a85a-ed4179b97be5",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/57eea604-b67d-4f15-bc78-9eb04e7dd2ce/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 831,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "78e634d6033d87c72aacfaeeb2b9b6eecec9034e231f98759f85546b49e0be2a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3a02bb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dec2e5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "ORDEN_Ordenances fiscals 2017",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/a06aa2d2-d20b-490d-a2e9-ccdcb53af258",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/a67789e7-69cd-46fe-b452-bba0d8ad85b4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 78146,
+   "pagines": 186,
+   "extraccio": "mixt",
+   "sha256": "11ac10f39a69f9771327518392037540eabe86f9d4205b17d5b34f8744c39415",
+   "format": "pdf",
+   "avisos": "1 de 186 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dec2e5.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES",
+     "PP-ESCOLA-BRESSOL",
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "17"
+     ],
+     "TX-RESIDUS": [
+      "9",
+      "23"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10",
+      "29"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "26"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "18",
+      "27",
+      "28"
+     ],
+     "TX-GRUA": [
+      "19"
+     ],
+     "TX-AUTOTAXI": [
+      "11"
+     ],
+     "TX-ANIMALS": [
+      "33"
+     ],
+     "TX-EQUIPAMENTS": [
+      "15",
+      "27"
+     ],
+     "TX-ESPECTACLES": [
+      "31"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "14"
+     ],
+     "PP-ESPORTS": [
+      "20"
+     ],
+     "PP-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "ORDEN_Ordenances fiscals 2017"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--436494",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "INF_Informe tecnic Memòria valorada dels treballs Parada autobusos Can Vilar",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/87c6b1fd-af7c-4476-9058-94a4d9e04c02",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/57eea604-b67d-4f15-bc78-9eb04e7dd2ce/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1898,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9be2bf4b7ccce436f1f75f259f1f14022c8833aef8d87c8c02dfe4a2c73c9fe8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--436494.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--990e42",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci de publicació aprovació inicial BOPB",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/92c8900d-6ad0-4d52-a75c-1ccfba5959bf",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/57eea604-b67d-4f15-bc78-9eb04e7dd2ce/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 292,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d8b34a18e8b5606da5d8c1e6ae65336cc97ef2126cb0e8a168ae408204272fc3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--990e42.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--39af9f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci de publicació aprovació inicial DOGC",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/4feb88ae-2ee5-4a45-84e8-bfd6b91daa5c",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/57eea604-b67d-4f15-bc78-9eb04e7dd2ce/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 331,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "084f6638bd735f24704e3b16ee2ffa6d006fe1db62fa1109dfc34a2f4abb4ef5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--39af9f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f4a5cc",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci de publicació aprovació definitiva",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/548bc85e-dd60-4f55-b916-b2462f68b3e6",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/57eea604-b67d-4f15-bc78-9eb04e7dd2ce/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 363,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "56759cf8af3e4624ab1fa04ce7e538164e143d573b335fcceeb3df4e664726ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f4a5cc.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f868a3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci de publicació aprovació definitiva BOPB",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/3b200207-0d4f-4652-a5f0-43173d1a28f7",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/57eea604-b67d-4f15-bc78-9eb04e7dd2ce/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 363,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "edcb8d1b59aa3235bb6936fc97db0e41876878b2d07ec0a7811727a72ab37bbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f868a3.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d8c36",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ACORD_JGJ_Resolució aprovació inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/0dd8d68e-e2f4-408f-95d8-8f979800f7de",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ea7a388b-6a2b-44e2-a84f-6c9cb846d4ad/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 585,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "941eb15b2c30123f0c97e4258fb8903e0b68d934fef510289ccd63dd007445ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5d8c36.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ad3d51",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "MEM_Addenda Memòria valorada dels treballs complementaris parada d’autobús Can Vilar (Inicial)",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/9ab4b935-dfff-46f9-861f-d9b33569bc23",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ea7a388b-6a2b-44e2-a84f-6c9cb846d4ad/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3086,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "4f4eed4fa6dd7bbc6af901ed0d8a87c8bdfbce4229034971224a133a66e48cf7",
+   "format": "pdf",
+   "avisos": "2 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ad3d51.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d5fa89",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci aprovacio inicial",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/1211fdf3-882f-40e1-bc7e-8593e613c0ca",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ea7a388b-6a2b-44e2-a84f-6c9cb846d4ad/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 265,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "965db62560aa0a6459f9a986890dad076882c03d4f7a0026259be797c66d4042",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d5fa89.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--535c56",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci aprovació inicial DOGC",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/b55e8923-98a8-4ae3-8b65-5bbbb1427ae8",
+   "data": null,
+   "dins_de": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--39af9f",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 331,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "084f6638bd735f24704e3b16ee2ffa6d006fe1db62fa1109dfc34a2f4abb4ef5",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--39af9f)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a92e93",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "MEM_Addenda Memòria valorada dels treballs Parada autobusos Can Vilar (Definitiva)",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/694aff25-b30b-469f-9042-27b111b471a3",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ea7a388b-6a2b-44e2-a84f-6c9cb846d4ad/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2708,
+   "pagines": 9,
+   "extraccio": "mixt",
+   "sha256": "814fd0359a3773aa89278cfdda4533373de0874c090dee6e5a78cc43da0eb4ba",
+   "format": "pdf",
+   "avisos": "1 de 9 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a92e93.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b6355a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci aprovació definitiva",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/5b1e4507-d751-4cbc-9694-6867b7e1fe09",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ea7a388b-6a2b-44e2-a84f-6c9cb846d4ad/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 112,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "aa7982956dd950bab8c0dea4feefdc0a2a39b95096eb5594f96064601787cb73",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b6355a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--156d50",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci de publicació aprovació definitiva BOPB",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/6c2bd17d-5f40-44a5-b054-c531b752796b",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ea7a388b-6a2b-44e2-a84f-6c9cb846d4ad/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 112,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "11283f6e20c8d3e209b58a41499c3b5ac1b0af615a8719107aa853cc4623722e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--156d50.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f76c61",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ANUNCI_Anunci de publicació aprovació definitiva DOGC",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/5a5be62b-0c09-4e54-959a-51b83322dc2c",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ea7a388b-6a2b-44e2-a84f-6c9cb846d4ad/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 197,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8585fb0acf3087f3501dbf0eab8fe5fa16eff90631cfd3588b4beb98f00d9e23",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f76c61.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d39efa",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "ACORD_PLE_Certificat acord Suspensió llicències",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/f40f7580-d4ee-4222-bdb5-21e9afdce997",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/bdc1ea7a-2362-4e30-9294-387e9f1f154c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2328,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "4661f23c06fe143917defaecd9e41c8f1e749e1de9aa03128e895ee304a3199c",
+   "format": "pdf",
+   "avisos": "2 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d39efa.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--027d2a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PLANOL_Plànol suspensió N1.01",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/90e1ac3d-43e2-4a83-8055-7031267e4b02",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/bdc1ea7a-2362-4e30-9294-387e9f1f154c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 371,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "cbb8801342be7792f6363882ba48fbaa79d22c29a9cee76b1db71874ff91f646",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--027d2a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4de36a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08267",
+   "titol": "PLANOL_Plànol suspensió N1.02",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/4529a8b0-d5ed-476f-9cd5-8aa6a0389644",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/bdc1ea7a-2362-4e30-9294-387e9f1f154c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 341,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "2d12e38ea39c5dd6acd8af3f449d2ebe45f8acf5da1e9f15c501708681c5b7e4",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4de36a.md"
   }
  ],
- "pendents": 74,
+ "pendents": 49,
  "avisos": [
   "sentmenat: 27 dels 87 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
