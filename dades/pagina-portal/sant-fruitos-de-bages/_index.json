@@ -14,21 +14,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 235,
+  "total": 236,
   "pagines": 135,
   "pagines_text": 40,
-  "documents": 100,
-  "documents_text": 98,
+  "documents": 101,
+  "documents_text": 99,
   "sense_text": 95,
   "errors": 0,
-  "paraules": 1884951,
+  "paraules": 1900712,
   "actualitzat": "2026-12-26",
   "seccions_amb_data": 35,
   "seccions_antigues": 8,
   "actualitzat_propi": "2019-10-29",
   "seccions_propies_amb_data": 10,
   "actualitzat_extern": "2026-12-26",
-  "pagines_pdf": 4551
+  "pagines_pdf": 4592
  },
  "documents": [
   {
@@ -4007,8 +4007,27 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1b19a0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--401cd4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08213",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/821350006/2014/f0e180ca-7056-4db1-907c-e98517bcbfce/20140115%20%20ACTA%20DEF%20ple%20ordinari%2015-1-14%20x%20ADM%20-%20signat.pdf",
+   "data": "2015-01-14",
+   "pdf": "https://media.seu-e.cat/acteca/821350006/2014/f0e180ca-7056-4db1-907c-e98517bcbfce/20140115%20%20ACTA%20DEF%20ple%20ordinari%2015-1-14%20x%20ADM%20-%20signat.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 15761,
+   "pagines": 41,
+   "extraccio": "mixt",
+   "sha256": "e057e6cf28b0764fd81468af949bf17b9f5249495781ca381cd5097ace3620c0",
+   "format": "pdf",
+   "avisos": "1 de 41 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--401cd4.md"
   }
  ],
- "pendents": 2159,
+ "pendents": 2158,
  "en_curs": true
 }

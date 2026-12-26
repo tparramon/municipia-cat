@@ -1,0 +1,55 @@
+---
+id: "OR-2019-bab2bd"
+tipus: "ordenances-reguladores"
+municipi: "08115"
+titol: "Reglament del Consell d'Infants"
+data: "2019-02-14"
+font:
+  url: "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=841463&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=841463&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "ae65a465d26aec46"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/8291180"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 7810 - 14.2.2019 
+
+CVE-DOGC-A-19036059-2019 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE MARTORELLES** 
+
+### **ANUNCI sobre aprovació definitiva del Reglament del Consell d'infants.** 
+
+De conformitat amb els articles 65.1 i 66.1 del Decret 179/1995, de 13 de juny, pel qual s'aprova el reglament d'obres, activitats i serveis dels ens locals, es fa públic que el Ple de l'Ajuntament de Martorelles, en sessió de data 19 de novembre de 2018, va aprovar inicialment el Reglament del Consell d'Infants, i donat que no s'han presentat al·legacions queda aprovat definitivament. 
+
+El que es fa públic per a general coneixement i efectes, significant que contra aquesta norma es pot interposar, en el termini de dos mesos a comptar del des dia següent de la seva publicació, recurs contenciós administratiu davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya. No obstant això, es pot interposar-ne qualsevol altre si es considera convenient. 
+
+El text íntegre del Reglament s'insereix íntegrament en el Butlletí Oficial de la Província de Barcelona de data 1 de febrer de 2019. 
+
+Martorelles, 5 de febrer de 2019 
+
+Marc Candela Callado 
+
+Alcalde 
+
+(19.036.059) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+http://www.gencat.cat/dogc

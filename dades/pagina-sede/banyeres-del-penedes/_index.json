@@ -1144,21 +1144,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 986,
+  "total": 987,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 986,
-  "documents_text": 899,
+  "documents": 987,
+  "documents_text": 900,
   "sense_text": 3,
   "errors": 3,
-  "paraules": 8032485,
+  "paraules": 8094194,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 20955
+  "pagines_pdf": 21108
  },
  "documents": [
   {
@@ -20295,9 +20295,29 @@
    "avisos": "3 de 79 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--936966.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9efeb9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43020",
+   "titol": "AC-JGL-O-20220630(JGL-2022-15)",
+   "url": "https://banyeresdelpenedes.eadministracio.cat/preview-document/e8bc6b24-6c63-4ffd-ad85-6e925a88fa47",
+   "data": null,
+   "dins_de": "https://banyeresdelpenedes.eadministracio.cat/transparency/2bb2735b-4a3b-4d0f-96f3-4dc8e6747ef4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 61709,
+   "pagines": 153,
+   "extraccio": "mixt",
+   "sha256": "f8036db5196eafedcb4c8c9c426be95d1fe9e40b15e8082d8755ac24d7b0ed68",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 18 pagines i 6 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9efeb9.md"
   }
  ],
- "pendents": 1548,
+ "pendents": 562,
  "avisos": [
   "banyeres-del-penedes: 509 dels 569 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
