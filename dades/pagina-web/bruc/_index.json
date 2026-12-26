@@ -141,21 +141,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 219,
+  "total": 246,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 219,
-  "documents_text": 214,
+  "documents": 246,
+  "documents_text": 241,
   "sense_text": 1,
   "errors": 2,
-  "paraules": 2030810,
+  "paraules": 2114014,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 5662
+  "pagines_pdf": 5879
  },
  "documents": [
   {
@@ -4601,8 +4601,939 @@
     },
     "detall": "OF núm. 02 Impost sobre Activitats Econòmiques"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aeb74e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 03 Impost sobre vehicles de Tracció Mecànica",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_3_IVTM_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_3_IVTM_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-03-impost-sobre-vehicles-de-traccio-mecanica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3091,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "9517b4abbb6fb9fdf6a14a5a4f6a2dc21335882c173208578c4c649a7b08d0c0",
+   "format": "pdf",
+   "avisos": "6 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aeb74e.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "OF núm. 03 Impost sobre vehicles de Tracció Mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4c696",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal núm. 4",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_4_IIVTNU_2024_PUBLICAT_BOPB22122023.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_4_IIVTNU_2024_PUBLICAT_BOPB22122023.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-04-impost-sobre-lincrement-de-valor-dels-terrenys-de-naturalesa-urbana.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8505,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "ea53502135f499080b49667534e8d8d8c95e6146f63b1216537e9de24c40fb4a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4c696.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 4"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f54fe6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 05 Impost sobre construccions, instal·lacions i obres",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_5_ICIO_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_5_ICIO_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-05-impost-sobre-construccions-installacions-i-obres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5055,
+   "pagines": 10,
+   "extraccio": "ocr",
+   "sha256": "adac0a84211cbe445a7cfd9938a246fb52bd96f98642739178584407d73ea015",
+   "format": "pdf",
+   "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f54fe6.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "OF núm. 05 Impost sobre construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f27b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 06 Taxa per ocupacions del subsòl, el sòl i la volada de la via pública",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_6_OCUPACIO_VIA_PuBLICA_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_6_OCUPACIO_VIA_PuBLICA_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-06-taxa-per-ocupacions-del-subsol-el-sol-i-la-volada-de-la-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3769,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "aa3eb97fa795ccf848e1ecba881ed67d8ef9c8c3f12afa070ece5d5fac753beb",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f27b2.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "detall": "OF núm. 06 Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c13ba2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº7",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_7_TAXA_APROFITAMENT_ESPECIAL_DE_DOMINI_PuBLIC.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_7_TAXA_APROFITAMENT_ESPECIAL_DE_DOMINI_PuBLIC.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-07-taxa-per-aprofitament-especial-del-domini-public-local.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2378,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "104722e75df29b0a64befa6807236012a9a4faa95925e6d61b5c2692e6a856af",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c13ba2.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº7"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d72bbb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº8",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_8_TAXA_PRESTACIo_SERVEIS_SOCIO-EDUCATIUS_I_CULTURALS.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_8_TAXA_PRESTACIo_SERVEIS_SOCIO-EDUCATIUS_I_CULTURALS.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-08-taxa-per-a-la-prestacio-de-serveis-socio-educatius-i-culturals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 588,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1771e55b5e60bb107f95c6236eda757f329bcae09affcf2273974835a62e015c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d72bbb.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº8"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6effc8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08025",
+   "titol": "Estudi previ per a la reforma i ampliació de l'Escola El Bruc",
+   "url": "https://www.bruc.cat/media/repository/ajuntament/urbanisme/ED-2017_1245_Escola_El_Bruc_estudi_previ.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/ajuntament/urbanisme/ED-2017_1245_Escola_El_Bruc_estudi_previ.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/urbanisme/reforma-i-ampliacio-de-lescola-el-bruc",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18907,
+   "pagines": 62,
+   "extraccio": "text-natiu",
+   "sha256": "9abba79a347471a6078486fd6d08a25c9ae1644c13083aafe51af78661121fad",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 32 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6effc8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19cbc4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 9: Taxa per ocupacions de mercaderies de materials de construcció, runes, tanques, puntals estintols, bastides i altres anàlogues",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_9_OCUPACIO_TERRENYS_US_PUBLIC_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_9_OCUPACIO_TERRENYS_US_PUBLIC_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-09-taxa-per-locupacio-terrenys-dus-public-amb-mercaderies-material-de-construccio.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2411,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "7706d9e2dfc3192a46cf77c2bd1c67a4bce26f780b1aca6de34d101db99414a7",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19cbc4.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
+    "detall": "OF núm. 9: Taxa per ocupacions de mercaderies de materials de construcció, runes, tanques, puntals estintols, bastides i altres anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9f202",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº11",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2025/PUBLICAT_APROV_DEF_OF11_EQUIPAMENTS.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2025/PUBLICAT_APROV_DEF_OF11_EQUIPAMENTS.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-11-taxa-per-la-utilitzacio-despais-en-edificis-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1485,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "874a794df449c9a4bdbabe33c8540a33b8e35ec85700aa8be494268c59cc35e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9f202.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "11"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº11"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03fa2e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº12",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_12_TAXA_QUIOSCOS_2024_PUBLICAT_BOPB22122023.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_12_TAXA_QUIOSCOS_2024_PUBLICAT_BOPB22122023.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-12-taxa-per-la-installacio-de-quioscos-en-la-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2330,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e69b02691ee8b6f9826e9712fb9fdeb18f19897b282a443753b0aa1ce3a370f9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03fa2e.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "12"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº12"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e356e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº13",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APTOV_DEF_OOFF_13_TAXA_PARADES_2024_PUBLICAT_BOPB22122023.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APTOV_DEF_OOFF_13_TAXA_PARADES_2024_PUBLICAT_BOPB22122023.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-13-taxa-per-parades-barraques-casetes-de-venda.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2301,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "44c90d483ddc0e1c4f94f7566a32d070d64e4c21ac720db7829f7524d1ffa65e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e356e.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº13"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a62354",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 10 Taxa per les entrades de vehicles a través de les voreres",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_ANUNCI_APROV_DEF_OOFF_10_ENTRADA_DE_VEHICLES_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_ANUNCI_APROV_DEF_OOFF_10_ENTRADA_DE_VEHICLES_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-10-taxa-per-les-entrades-de-vehicles-a-traves-de-les-voreres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2469,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "a1553c8383cbda6ae3c3335c038553ac4fb905e133d88269e38598926aae8fef",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a62354.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ]
+    },
+    "detall": "OF núm. 10 Taxa per les entrades de vehicles a través de les voreres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12b37d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº18",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/ooff_18_autotaxi.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/ooff_18_autotaxi.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-18-taxa-per-la-llicencia-dautotaxi.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 879,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "72cfbc215b1477d10d1754db5d61e134f24e5162d0e721c1ba73656b45602957",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12b37d.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "18"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº18"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e7dc0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 16 Taxa per expedició de documents administratius",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_16_EXPED_DOC_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_16_EXPED_DOC_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-16-taxa-per-expedicio-de-documents-administratius.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2022,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "40e8ba5fccfe84d475e7dd067215e5aac4d0393a84e573ed4b777a3c2f522565",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e7dc0.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
+    "detall": "OF núm. 16 Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3eab15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº21",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_21_TAXA_ACTIVITAT_2024_PUBLICAT_BOPB22122023.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_21_TAXA_ACTIVITAT_2024_PUBLICAT_BOPB22122023.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-21-taxa-per-la-prestacio-dels-serveis-dintervencio-administrativa-en-lactivitat-dels-ciutadans-i-empreses.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2700,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "caee33d6539ade4d695a091cd23baacdbd80033fbfcdad889a755553371e2770",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3eab15.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº21"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02e0af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº25",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_25_PRESTACIo_SERVEIS_ESCOLA_BRESSOL.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_25_PRESTACIo_SERVEIS_ESCOLA_BRESSOL.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-25-taxa-per-la-prestacio-del-servei-descola-bressol.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2097,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "21397641bce2449ead37f1ea20b39c8b7de67d8ef07d6c6e0652fbd8666384f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02e0af.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "25"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº25"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37fa0c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº26",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_26_PISCINA_MUNICIPAL.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_26_PISCINA_MUNICIPAL.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-26-taxa-per-la-prestacio-de-serveis-en-la-piscina-municipal.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 994,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "99d020c1b91c4f4f88fe997ac9421de6726c053b508a177b74fc10f7f5537d3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37fa0c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "26"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº26"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ed66c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº27",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_27_TAXA_CEMENTIRI_2024_PUBLICAT_BOPT22122023.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_27_TAXA_CEMENTIRI_2024_PUBLICAT_BOPT22122023.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-27-taxa-per-prestacio-de-serveis-en-cementiris-locals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1948,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "16d503f0088e960c9beb525e4e8b8dbf6be957420f13d156aab102d83ad762f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6ed66c.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "27"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº27"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17c58d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 20 Taxa per llicències o comprovació d'activitats comunicades en matèria urbanística",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_20_COM_URBANISME_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_20_COM_URBANISME_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-20-taxa-per-llicencies-o-comprovacio-dactivitats-comunicades-en-materia-urbanistica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2938,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "8aca484ef9ed462f49bb11516dd7a7fde00348724fb3313f4f87ae89a614648e",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17c58d.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
+    "detall": "OF núm. 20 Taxa per llicències o comprovació d'activitats comunicades en matèria urbanística"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db6e38",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 28 Taxa pel servei de clavegueram",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_28_CLAVEGUERAM_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_28_CLAVEGUERAM_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-28-taxa-pel-servei-de-clavegueram.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2054,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "2085f039b76b3aa919cefc93d6d420f5e6f2520f2638076e4434c82d396fb8f8",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db6e38.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "28"
+     ]
+    },
+    "detall": "OF núm. 28 Taxa pel servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6d554",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº30",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_30__TAXA_AIGUA_2024_PUBLICAT_BOPB22122023.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_30__TAXA_AIGUA_2024_PUBLICAT_BOPB22122023.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-30-taxa-pel-subministrament-daigua.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2649,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "11b4756a567263f0c3bfbd2ff0086f2c67f70d5d7a0c986dbebdf68fe332db7a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6d554.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "30"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº30"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d806b8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº33",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_33_TAXA_RETIRADA_VEHICLES_2024_PUBLICAT_BOPB22122023.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2024/ANUNCI_APROV_DEF_OOFF_33_TAXA_RETIRADA_VEHICLES_2024_PUBLICAT_BOPB22122023.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-33-taxa-per-retirada-de-vehicles-o-estacionats-defectuosament-o-abusivament-a-la-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1191,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d88c6b3888b096e2028991390b197297e06a7eec293f4aee2938a5c913efd1f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d806b8.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GRUA": [
+      "33"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº33"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e16b71",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal núm. 36",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2023/APROV_DEF_OF_36_CCEE.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2023/APROV_DEF_OF_36_CCEE.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-36-contribucions-especials.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4497,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "fcbb526f2b9dc76dd0d854202f95490cb813f9c900929c53032fc6c0d2eb0d8b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e16b71.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "CE": [
+      "36"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 36"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4bb9d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº37",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/ooff_37_animals_abandonats.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/ooff_37_animals_abandonats.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-37-taxa-per-a-la-recollida-danimals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 384,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7362d831753f9a2a58e0c7938d67f45d610ac2a5bc3466636f58c1ecaa8e20a1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4bb9d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "37"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº37"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--947d33",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº38",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/ooff_38_musicalbruc.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/ooff_38_musicalbruc.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-38-preu-public-pels-espectacles-musicalbruc.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 489,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f3a9a967eb8dcff58e5ccc561ee1e05b23999a0c0e805a3bbe335d0419364cfb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--947d33.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "38"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº38"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b69b85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal nº39",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/ooff_39_2018.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/ooff_39_2018.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-39preu-public-per-la-prestacio-del-servei-de-recollida-de-residus-desporga.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1182,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9689f8664e98d32eb83a34f5a4328f90ee6b5ac863f006e6aa710edfe1f49c32",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b69b85.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Ordenança Fiscal nº39"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--64978d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 29 Taxes per la prestació del servei de gestió de residus municipals",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_29_RESIDUS_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_29_RESIDUS_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-29-taxes-per-la-prestacio-del-servei-de-gestio-de-residus-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3891,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "91076ea8ed940592c0d3dba530701846ae491327b8ffe84d61bf48277a3fef6d",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--64978d.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "29"
+     ]
+    },
+    "detall": "OF núm. 29 Taxes per la prestació del servei de gestió de residus municipals"
+   }
   }
  ],
- "pendents": 265,
+ "pendents": 238,
  "en_curs": true
 }
