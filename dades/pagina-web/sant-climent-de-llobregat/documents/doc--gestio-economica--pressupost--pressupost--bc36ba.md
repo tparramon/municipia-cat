@@ -1,0 +1,65 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--bc36ba"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08204"
+titol: "ACTA D'ARQUEIG 2016"
+url: "https://www.santclimentdellobregat.cat/media/repository/compte_general/2016/acta_arqueig_signada.pdf"
+data: "2016"
+pdf: "https://www.santclimentdellobregat.cat/media/repository/compte_general/2016/acta_arqueig_signada.pdf"
+pagines: 1
+paraules: 474
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+jeBolgori 8p 184
+
+———
+
+EU0J09J28'1202
+
+uti) JueS 9P
+
+augunÍy
+
+i
+'SSP/SIEJUSLUSS SO1/sJOAUSS lo efeuuy 'ejoy essonbe U9)S8,5 'JSUOC5 IU Enbed j
+
+OZ OL8'pLg'Z 89'81€'008'y E8 OLy ZE6'h SO 8L/'1/9'Z 1OL
+00'0 42 8Lc 9L 428129, 00'0 VIBVISINYO LL66666666-96-S3-66666 VO OI9VZLUIVIAYO4 L06
+00 000'00Z/L 00'0 00'0 00 000'/00Z/L 8C90 0086 6€€b 9290 8S0€ PESS-XXXVES Al DD INZ'L LISOdIQ 3Q A.LdINO9O HVINYTVO L4:14
+00'0 OL'S8g€ OL 88€ 00'0 S089 COL0 008€ C69L L800 ISSA'XXXgssJavsal sLoc TIHqVayS a ONY8 LIQ3H9 3Q VSSIOd 8Lc
+00'0 08/60885 00'0 08/608/85L 484l CSLO L08h S£09 Z8L0 PCSA'XXXUNINS3VAga SLISOdIQ 4.LdINO9 -VAgg ele
+0€'29c 68'C9L'O£ L8'GLE OE CE SOL LC8€ CSL0 COZp SE09 810 9SESA'XXXINNSAVAgg I9VdN9O SNV1d OIONSASNS -VAgS 0174
+OL'S9c'Zyh vL'0C0'80Z'£ LL'ec0'9/€'€ El'E9c'p/Z E64L 0810 C0Cb GE09 Z8L0 ECSI-XXXNINSAVASS VA ga 80c
+E9'p9E'£ ve'665'99Z 80'OcE'v9Z 68'Ep9'S SC00 00Z€ /C8y 9230 890€ GLSA-XXXVESAIN DD (SZ0000Z€Z2) IN3HNOJ dLdINOO UVINYI VO Z0c
+96 OS Op/'p9 S6 48y Z CL'SLS'EL €L'60/'ES V060 LOLO 00S€ C69L 1800 8SPSA'XXXHSSI8VSg (SLISOdIC) XS TIAQVAVS 3a ONV8S 902
+S0'90/'EL 85'4/8/9 9c cvg' 8, NTZNS 9862 C9L0 COS 6809 2810 OZSA'XXXUINSIVASga VAga El4
+62 SSL'JÇ Ll'Z0€£ EL'8cS'OL EL'EL6'9c L98€ 0000 c288 ££8y 0012 CCS A'XXXASSIXIVO VS MNVAVXIVO v0c
+95'/c 66'E09'SyZ LS'ELG'hbL SE'Sps'8LL Sl 'CE0'CLZ S080 LOL0 009€ Z69L L800 OPSA-XXXHSS18VS8g VS TIHQVAVS ONVA eo0c
+SL 0S/'6L ce'e6g'sp 09'Ss€'8c 88 L82 J£ LC8L 8000 COLb SE09 810 9ZSA-XXXUNSAVASS VASA BINV LVNOISNA 198 404
+0€ 08y/98Z 80/86806 SC 6E8'886 E1'988'90Z 4LLO 0000 LOSb SE09 Z8L0 6OS3-XXXINNSAVAga VAga 2014
+00 OZL 00'0 00'0 00'OZL —ISIVI9IOd S3I9NAQNAdI0: INSAVINA CV VXIVO co0
+68'L9€'L Lc 995'0L 8L EvL'LL c6'veL 00046-L L-- OI9VHOdHOD VXIVO L00
+919E1l9U09 Sso19U935IX3 apoluad 'Hed epojed SOSSsauGu/ epoled jep I2191U1 P19U93SIX3 3U8.409 839/EXIL9 Qlodiuoseg ILUIPJO
+9p Salou94941q I J L 191Uy el I I 19d1 J
+
+'SEJEIN OPJed OUU3 JoAuss je i "jepooy e10)U91193U
+
+" Xenfes enb eseueu1 ej 9p i seuuo0ju09 juejjnso.
+
+NAE SqUe)sixe SUOJ Siep Bienble, 48j e UeXxI8pa90.d '/2)09Y 1810584,
+
+lLU839.988 'ZSUDUPS OJ9AE9 UBGULES gjy CJOAU9S el'8pIEo)y 'ASN4 Eu8ls D1p1sj ejloAuas eyjje Suuna. ' Auní ap g 'ejeg
+
+910 8p 81quesap 9P L€ JE JuaUodseLI09 HeuIpIo DI3NOHV
+
+9102 3a 3SHEMAS3a 3Q LE 3Q DlaNnDXV,a VLO9y
+
+L119J0S9J/4.
+
+EA,
+

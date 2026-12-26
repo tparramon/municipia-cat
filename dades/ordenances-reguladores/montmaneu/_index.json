@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 22,
   "amb_text": 19,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 169,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-fc6e16",
@@ -388,10 +390,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/387222"
   },
   {
-   "id": "OR-2011-b59ae9",
+   "id": "OR-2011-33def2",
    "titol": "Reglament de creació i funcionament de la seu electrònica — Aprovació inicial (DOGC 5930)",
    "data": "2011-07-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110728/11203078.pdf&ec4ae64bd8e44e6a08840abdcd665bdc769a5299d40feeec899f435cf833a33e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110728/11203078.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -399,7 +401,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110728/11203078.pdf&ec4ae64bd8e44e6a08840abdcd665bdc769a5299d40feeec899f435cf833a33e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110728/11203078.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/07/20110728/11203078.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -407,10 +409,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-d799d3",
+   "id": "OR-2008-fe87fd",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2008-11-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081106/BOPB_20081106_042_042.pdf&baa81d38693323292c7e8e068310deb22cf7148cfbc9f9a457055af0590e5581",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081106/BOPB_20081106_042_042.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -418,7 +420,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081106/BOPB_20081106_042_042.pdf&baa81d38693323292c7e8e068310deb22cf7148cfbc9f9a457055af0590e5581 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081106/BOPB_20081106_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081106/BOPB_20081106_042_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -426,10 +428,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-eb1ea3",
+   "id": "OR-2008-cb5bed",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPB 172)",
    "data": "2008-07-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080718/BOPB_20080718_055_056.pdf&625b35348c152924d315446ef04a17d86df42aa68442f10e18dc701268fd5bfb",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080718/BOPB_20080718_055_056.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -437,7 +439,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080718/BOPB_20080718_055_056.pdf&625b35348c152924d315446ef04a17d86df42aa68442f10e18dc701268fd5bfb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080718/BOPB_20080718_055_056.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080718/BOPB_20080718_055_056.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 160,
-  "amb_text": 144,
+  "total": 162,
+  "amb_text": 145,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 16,
+  "pendent_ocr": 17,
   "errors": 0,
-  "pagines": 3675,
+  "pagines": 3755,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-e52b0f",
@@ -3065,6 +3065,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-934dee",
+   "titol": "Acta del Ple extraordinària del 27 de octubre de 2010",
+   "data": "2010-10-27",
+   "url": "https://media.seu-e.cat/acteca/814020002/2010/abf3dd6e-a342-496d-aaa7-e43fe46688bc/PLE%2020101027.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/814020002/2010/abf3dd6e-a342-496d-aaa7-e43fe46688bc/PLE%2020101027.pdf",
+   "fitxer": null,
+   "pagines": 15,
+   "paraules": 6355,
+   "sha256": "30ffe9e1a43bcade",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-ef02a8",
+   "titol": "Acta del Ple ordinària del 29 de setembre de 2010",
+   "data": "2010-09-29",
+   "url": "https://media.seu-e.cat/acteca/814020002/2010/666ad1d2-a06a-49d8-99c6-47825c94305f/PLE%2020100929.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/814020002/2010/666ad1d2-a06a-49d8-99c6-47825c94305f/PLE%2020100929.pdf",
+   "fitxer": "documents/AP-2010-ef02a8.md",
+   "pagines": 65,
+   "paraules": 27505,
+   "sha256": "cd14e8787462d80e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 65,
    "motor": "3",
    "fitxa": null
   }

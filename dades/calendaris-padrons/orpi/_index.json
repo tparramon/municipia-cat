@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 61,
   "amb_text": 60,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3355,
-  "ocr": 14
+  "ocr": 14,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6f45b4",
@@ -1015,10 +1017,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/203456"
   },
   {
-   "id": "CF-2005-d84dab",
+   "id": "CF-2005-c2f1cf",
    "titol": "Calendari i padrons fiscals per a l'any 2005",
    "data": "2005-10-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/10/20051014/BOPB_20051014_015_015.pdf&46b56a7c308992040fa0db3418bb09a9e03bc552b5d0e506af6692efd4aefc87",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/10/20051014/BOPB_20051014_015_015.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1026,7 +1028,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/10/20051014/BOPB_20051014_015_015.pdf&46b56a7c308992040fa0db3418bb09a9e03bc552b5d0e506af6692efd4aefc87 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/10/20051014/BOPB_20051014_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/10/20051014/BOPB_20051014_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
