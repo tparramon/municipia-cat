@@ -1,0 +1,405 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b7adaa"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "25039"
+titol: "Descarrega 1332019"
+url: "https://baixpallars.ddl.net/documents/1578882/9341889/1332019.pdf/d921433b-cb16-47fc-8fa2-0f56cb67add3"
+pdf: "https://baixpallars.ddl.net/documents/1578882/9341889/1332019.pdf/d921433b-cb16-47fc-8fa2-0f56cb67add3"
+pagines: 6
+paraules: 2686
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+(27/12/2019 lALCALDIA
+
+Anna Sentinella Amengual
+
+Signatura 1 de 1
+
+Ajuntament de Baix Pallars
+
+DECRET D'ALCALDIA 133/2019
+
+Identificació de l'expedient:
+Inici d'ordre d'execució a Bretui. Exp.- 118 — 01 11 001 043 2019.
+
+Antecedents:
+Vist que aquesta Alcaldia ha tingut coneixement que en l'edifici situat a ME, núm.
+del nucli de Bretui, d'aquest municipi, amb referència cadastral número
+
+assis s'ha produit un ensorrament d'un antic paller en mal estat de
+
+conservació.
+
+Vist que es va demanar l'informe procedent amb l'objecte de comprovar la situació de
+l'esmentat immoble.
+
+Vist que de la inspecció dels serveis tècnics municipals es desprèn que l'ensorrament de
+l'antic paller en mal estat de conservació ha caigut sobre la via pública, deixant-hi molt
+material de runa, bàsicament pedra, fusta i teula, i arrossegant el cablejat de llum
+municipal, el de subministrament elèctric i el de telefonia. L'edificació ha quedat en un
+estat molt precari.
+
+Vist l'informe dels serveis tècnics municipals, de data 20 de desembre de 2019, on es
+conclou l'incompliment del deure de conservació de l'immoble:
+
+"Conclusions:
+
+Es tracta d'un fet que caldrà tractar segons el capítol 3. Odre d'execució i supòsits de
+ruina del Decret 64/2014, de 13 de maig, pel qual s'aprova el Reglament sobre protecció
+de la legalitat urbanística:
+
+Mesures molt urgents:
+
+- En primer lloc cal senyalitzar i tancar la zona per evitar el pas, això ja ho ha fet
+l'Ajuntament el mateix dia de l'ensorrament i s'ha de mantenir fins a l'enderroc de
+l'edificació.
+
+- Cal revisar la instal-lació d'enllumenat i de les altres instal-lacions per veure que no hi
+ha cap perill. També ho ha realitzat l'Ajuntament, abans de l'enderroc caldrà verificar
+que s'ha tallat la llum del cablejat afectat per part de Fecsa.
+
+- S'ha de procedir a l'enderroc de l'edificació de forma molt urgent per assegurar la zona
+i poder obrir carrers. Abans de l'enderroc es requereix aportar Assumeix de direcció
+d'obres d'enderroc i Memòria tècnica reduida amb descripció del procediment
+d'enderroc, aquesta documentació estarà realitzada per tècnic competent. El termini de
+lliurament i d'execució és d'immediat però com a molt donades les dates nadalenques en
+que ens trobem es dona un termini màxim de dos setmanes. -
+
+Vist que en data 27 de desembre de 2019, la Secretaria Intervenció emet informe sobre
+el procediment legal a seguir per ordenar a la propietària de l'edifici l'execució de les
+
+mesures que resultin adients per tal de garantir la seguretat, la salubritat i l'ornament
+
+públics i el compliment dels deures d'ús, conservació i rehabilitació.
+
+C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
+ajuntamentdbaixpallars.ddi.net
+
+Los datos personales que nos ha praporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
+Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndola por escrito a la dirección arriba referenciada
+
+Per descarregar una còpia d'aquest document pot consultar la segient urt:
+
+Codi Segur de Validació
+
+Sefc1bdd40a941168b9f39227048be0b001
+
+Uri de validació
+
+hitos://simplifica.dioutaciolleida. es/validador/verificadorfirma. aso2NodeAbsisini-186
+
+Metadades
+
+Origen: Origen administració Estat d'elaboració: Original
+
+<!-- pàgina 2 -->
+
+1272/2019 lALCALDIA
+
+Ura 1 de 1
+
+nati
+
+Anna Sentinella Amengual
+
+Ajuntament de Baix Pallars
+
+Fonaments de Dret:
+
+1. La legislació aplicable és la seguent:
+
+a) Reial Decret Legislatiu 7/2015, de 30 d'octubre, pel qual s'aprova el Text Refós de la
+Llei del sòl i rehabilitació urbana (TRLSRU).
+
+b) Decret legislatiu 1/2010, de 3 d'agost, pel qual s'aprova el Text refós de la Llei
+d'Urbanisme (TRLU)
+
+c) Decret 305/2006, de 18 de juliol, pel qual s'aprova el Reglament de la Llei
+d'Urbanisme (RLU).
+
+d) Decret 64/2014, de 13 de maig, pel qual s'aprova el Reglament de protecció de la
+legalitat urbanística.
+
+2. Els articles 15 TRLSRU, 197 TRLU i 29 del RLU, estableixen l'obligació dels propietaris
+de tota classe de terrenys, construccions, instal-lacions i edificacions de conservar-los en
+les condicions legals de seguretat, salubritat, accessibilitat, habitabilitat i ornament, així
+com de complir altres deures d'ús, conservació i rehabilitació que puguin estar establerts
+en la legislació sectorial o en les ordenances locals.
+
+3. L'ordre d'execució es configura com el principal instrument del que disposa
+l'Administració municipal per a imposar el compliment del deure de conservació als
+propietaris.
+
+L'article 197.3 del TRLU estableix la possibilitat que els ajuntaments imposin, d'ofici o a
+instància de qualsevol persona interessada, Ordres per a l'execució de les obres i
+actuacions necessàries. Aquestes ordres d'execució s'han d'ajustar a la normativa de
+règim local, amb observança sempre del principi de proporcionalitat administrativa i amb
+l'audiència prèvia de les persones interessades.
+
+4. L'article 83 del Decret 64/2014, de 13 de maig, pel qual s'aprova el Reglament sobre
+protecció de la legalitat urbanística (RPLU), preveu que l'expedient es pot iniciar d'ofici
+per acord o resolució de l'òrgan competent, per iniciativa pròpia o com a consegquència
+d'una ordre superior, a petició raonada d'altres òrgans o per denúncia, o bé a sol-licitud
+d'una o vàries persones interessades o en exercici de l'acció pública.
+
+De conformitat amb l'article 87 del RPLU, instruit el procediment i immediatament abans
+de redactar la proposta de resolució corresponent, s'ha de donar audiència del
+procediment a les persones interessades perquè puguin al-legar i presentar els
+documents que considerin procedents en un termini no inferior a 10 dies ni superior a
+15.
+
+En el cas que s'hagi obert un període d'informació prèvia a la iniciació d'ofici del
+procediment, els serveis tècnics i jurídics del municipi competent per a dictar l'ordre
+d'execució de que es tracti o, si no en disposa, els serveis corresponents de
+l'Administració focal que presti l'assistència i la cooperació tècnica i jurídica en aquest
+municipi, amb les inspeccions prèvies pertinents, han d'informar sobre les actuacions
+
+C/ Sant Sebastià, 1 - 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
+aiuntamentdbaixpaliars.ddi.net
+
+Los datos personales que nos ha proporcianado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
+Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada
+
+Per descarregar una còpia d'aquest document pot consultar la seguent url:
+
+Codi Segur de Validació
+
+lBefc1bdd4029411 6859f39227048he0b001
+
+Uri de validació
+
+https://simplifica.diputaciolleida.es/validador/verificadorfirna. asp2NodeAbsisini-186
+
+Ú Metadades
+
+<!-- pàgina 3 -->
+
+(27/12/2049 ( ALCALDIA
+
+Signatura 1 de 1
+
+Anna Sentinella Amengual
+
+el
+
+Ajuntament de Baix Pallars
+
+corresponents. Aquests informes, conjuntament amb les altres actuacions prèvies que
+s'hagin practicat, s'han d'incorporar al procediment quan s'acordi o es resolgui la seva
+iniciació d'ofici.
+
+Quan no s'hagin practicat actuacions prèvies, les inspeccions i els informes a què fa
+referència el paràgraf anterior s'han d'efectuar i emetre desprès que s'hagi iniciat el
+procediment d'ofici o a sol-licitud d'una o diverses persones interessades. Aquestes
+inspeccions i informes es poden reiterar a criteri dels tècnics informants o a petició de la
+persona instructora, en particular quan, atesa la dinàmica de les deficiències analitzades,
+puguin repercutir en la salut de les persones o en la seguretat de les persones o de les
+Coses.
+
+D'acord amb l'article 90 del RPLU, l'ordre d'execució ha de detallar amb claredat i
+precisió els actes que les persones obligades han d'executar i establir el termini per
+executar-los voluntàriament en proporció a la seva entitat i complexitat.
+
+5. El termini màxim per dictar i notificar la resolució expressa que posi fi al procediment
+per dictar una ordre d'execució és de sis mesos des de l'acord o la resolució de la seva
+iniciació d'ofici o, si es va iniciar a sol-licitud d'una o diverses persones interessades, des
+de la recepció de la sol-licitud en el registre de l'òrgan competent per la seva tramitació.
+
+6. Les ordres d'execució han de detallar amb claredat i precisió els actes que les
+persones obligades han d'executar i establir el termini per executar-los voluntàriament
+en proporció a la seva entitat i complexitat.
+
+S'advertirà, en la mateixa, que el seu incompliment habilita l'administració per:
+a) Executar forçosament l'ordre incomplerta pels mitjans establerts legalment.
+b) Si escau, incloure l'immoble en el registre municipal de solars sense edificar.
+
+Quan els actes ordenats requereixin un projecte tècnic d'obres per a la seva execució, la
+resolució que els ordeni pot adjuntar-lo a la mateixa resolució. Si no ho fa, la persona
+obligada ha de sol-licitar i obtenir la llicència urbanística corresponent prèviament a
+l'execució dels actes ordenats. En tot cas, l'elaboració del projecte tècnic d'obres és a
+càrrec de la persona obligada.
+
+7. Les ordres d'execució obliguen les persones físiques o jurídiques propietàries del sòl i
+les obres afectades.
+
+D'acord amb la legislació en matèria de sòl, la transmissió de finques no modifica la
+situació de la persona titular respecte dels deures de la persona propietària establerts a
+la legislació urbanística o exigibles pels seus actes d'execució. En consequència, en
+relació amb les ordres d'execució que calgui adoptar o hagin estat adoptades, la nova
+persona propietària resta subrogada en l'obligació de la persona propietària anterior. En
+el cas que l'ordre d'execució s'hagi adreçat a la persona propietària anterior, correspon
+
+C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
+ajuntamentdnbaixpallars.ddl.net
+
+Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
+Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a la dirección arriba referenciada.
+
+Per descarregar una còpia d'aquest document pot consultar la seguent url:
+
+Codi Segur de Validació
+
+Sofc10dd402941168D9f39227048be0h001
+
+Url de validació
+
+hitps://simplifica.diputaciolleida. es/validador/verificadorfirma.asp PNodeAbsisini-186
+
+Metadades
+
+<!-- pàgina 4 -->
+
+l'E
+
+Ajuntament de Baix Pallars
+
+complir-la a la persona que sigui propietària en el moment d'executar-la, que ha de
+disposar del període d'execució voluntària corresponent.
+
+8. Les ordres d'execució són executives des que es dicten. Efectuada l'advertència prèvia
+i transcorregut el termini d'execució voluntària, l'òrgan competent en pot ordenar
+l'execució forçosa, respectant el principi de proporcionalitat
+
+9. D'acord amb els articles 197.4 i 225.2 del TRLU, 93 del RPLU, 101 del Decret
+179/1995, de 13 de juny, pel qual s'aprova el Reglament d'obres, activitats i serveis dels
+ens locals de Catalunya, i 98 i 99 de la Llei 30/1992, de 26 de novembre, de Règim
+jurídic de les Administracions Públiques i del Procediment administratiu comú, aquestes
+ordres són susceptibles d'execució forçosa, en cas d'incompliment injustificat, pets
+mitjans seguents:
+
+a) Execució subsidiària a càrrec de la persona obligada. En aquest cas, cal tenir en
+compte l'article 93.2 del RPLU, i també, que s'ha de seguir el procediment de recaptació
+en via executiva per al cobrament de les despeses, els danys i els perjudicis produits
+(Reial Decret 939/2005, de 29 de juliol, que aprova el Reglament General de
+Recaptació).
+
+b) La imposició de multes coercitives, d'acord amb el que estableix l'article 225.2 TRLU,
+que es pot reiterar fins que es compleixi l'obligació de conservació, i l'article 93.3 del
+RPLU, segons el qual es poden imposar multes coercitives per una quantia de 300 a
+3.000 euros, per lapses de temps que siguin suficients per complir el que ha estat
+ordenat.
+
+La imposició de les multes coercitives és independent de les sancions que, si s'escau,
+sigui procedent aplicar d'acord amb els articles 213 i 214 del TRLU.
+
+10. De conformitat amb l'article 94 del RPLU, les ordres d'execució dictades no
+
+eximeixen la persona propietària de l'immoble afectat de les responsabilitats penals,
+civils o administratives que es puguin deduir per l'incompliment eventual del deure legal
+de conservació i rehabilitació de sòl i les obres.
+11. La competència per dictar l'ordre d'execució correspon a l'administració municipal
+Es d'acord amb l'article 77 del RPLU. Són òrgans competents per incoar i resoldre el
+a 5 Li : : La AE
+2 procediment corresponent els que determinin de conformitat amb la legislació de règim
+2 local, de conformitat amb l'art. 21.3 de la Llei 7/85, d'2 abril, reguladora de Bases del
+mm Règim local.
+5
+N
+N "- x I: , R .
+£ 12. En exercici de la facultat de suplència per l'absència del regidor delegat per
+HN yi . r . :
+— Resolució d'Alcaldia núm. 71/2019, de data 4 de juliol de 2019.
+El
+nZ
+CG
+c
+g
+E
+d
+2 s C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
+clE ajuntamentabaixpallars.ddl.net
+g c
+3 ó Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa
+I El El Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicàndolo por escrito a ta dirección arriba referenciada,
+Di
+IE
+
+Per descarregar una còpia d'aquest document pot consultar la segient url:
+
+Codi Segur de Validació Scfc1bdd40294116809f39227048be05001
+
+Uri de validació httos://simplifica. diputaciolleida es/validador/verificadorfirma. asp 2NodeAbsisini- 186
+Metadades Origen: Origen administració Estat d'elaboració: Original
+
+<!-- pàgina 5 -->
+
+—
+
+(27/12/2049 Í ALCALDIA
+
+Anna Sentinella Amengual
+
+Signatura 1 de 1
+
+His
+
+Ajuntament de Baix Pallars
+
+DECRETO:
+
+Primer.- incoar l'expedient per exigir a la Sra. MA propietària de
+l'immoble situat a DES, núm. EM, del nucli de Bretui, d'aquest municipi, amb
+
+referència cadastral número (ED, ci compliment de les obres de
+
+conservació seguents:
+
+- Enderrocar l'edificació de forma molt urgent per assegurar la zona i poder obrir
+carrers, mitjançant la presentació d'assumeix de direcció d'obres i memòria tècnica
+reduida amb descripció del procediment d'enderroc, redactada per tècnic competent.
+
+El termini de lliurament de la documentació i d'execució és de dos setmanes.
+
+L'adopció d'aquesta proposta d'ordre d'execució d'obres de conservació i de rehabilitació
+es justifica pel fet que s'agreugen les condicions d'inestabilitat de l'edificació i existeixen
+elements amb perill de caiguda a la via pública.
+
+Segon.- L'adopció de les seguents mesures cautelars de conformitat amb l'informe
+tècnic:
+
+- Senyalitzar i tancar tota la zona per evitar el pas fins a l'enderroc de l'edificació.
+
+- Verificar que s'ha tallat la llum del cablejat afectat per part de Fecsa.
+
+Tercer.- Notificar aquesta proposta d'ordre d'execució a la Sra. ME,
+propietària de l'edifici, perquè en el termini de deu dies naturals, a comptar de l'endemà
+de la notificació d'aquesta Resolució, pugui examinar l'expedient i al-legar el que cregui
+convenient a la defensa dels seus drets i interessos.
+
+Quart.- Fer constar que contra aquesta Resolució, per tractar-se d'un acte administratiu
+de tràmit no qualificat, no procedeix ta interposició de cap tipus de recurs.
+
+Aquest decret s'ha d'inscriure al llibre registre obert a tal efecte i se n'ha de donar
+compte al Plenari de la Corporació en propera sessió que faci pel seu coneixement.
+
+Així ho mano i signo.
+Gerri de la Sal, 27 de desembre de 2019.
+
+L'Alcaldessa
+Anna Sentinella Amengual
+
+Document signat electrònicament
+
+C/ Sant Sebastià, 1 — 25590 — Gerri de la Sal. Tel. 973662040 Fax. 973662183
+ajuntamentGibaixpallars.ddi.net
+
+Los datos personales que nos ha proporcionado forman parte de nuestros ficheros utilizàndolos a efectos de gestión operativa.
+Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición, comunicèndolo por escrito a la dirección arriba referenciada
+
+Per descarregar una còpia d'aquest document pot consultar la seguent url:
+
+Codi Segur de Validació
+
+Scfc10dd402941168b9f39227048b20h001
+
+Uri de validació
+
+hitps:i/simplifica. diputaciolleida.es/validador/verificadorfirma. asp 2NodeAbsisini- 186
+
+Metadades
+
