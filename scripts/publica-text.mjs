@@ -556,16 +556,24 @@ await writeFile(resolve(PUBLIC, 'sitemap-index.xml'), indexSitemap, 'utf8')
 await writeFile(resolve(PUBLIC, 'sitemap.xml'), indexSitemap, 'utf8')
 // Robots amb els rastrejadors i cercadors d'IA nomenats un a un (decisio 75):
 // ja cauen dins de `*`, pero explicitar-los fa clar que hi són benvinguts.
+// Cercadors i assistents d'IA que citen la font: benvinguts. Els que només
+// entrenen models: fora (2026-12-26). El corpus continua sent obert, però no és
+// matèria primera gratuïta i il·limitada: a Cloudflare hi ha a més el bloqueig
+// d'aquests mateixos rastrejadors (bot_management.ai_training = block) i un
+// topall de 60 peticions per 10 s i IP a /text/ i /dades/.
 const AGENTS_IA = [
-  'GPTBot',
   'OAI-SearchBot',
   'ChatGPT-User',
-  'ClaudeBot',
   'Claude-SearchBot',
   'Claude-User',
-  'anthropic-ai',
   'PerplexityBot',
   'Perplexity-User',
+  'DuckAssistBot',
+]
+const RASTREJADORS_ENTRENAMENT = [
+  'GPTBot',
+  'ClaudeBot',
+  'anthropic-ai',
   'Google-Extended',
   'Applebot-Extended',
   'CCBot',
@@ -573,16 +581,24 @@ const AGENTS_IA = [
   'Amazonbot',
   'cohere-ai',
   'MistralAI-User',
-  'DuckAssistBot',
+  'Bytespider',
+  'ImagesiftBot',
+  'Omgilibot',
+  'Diffbot',
 ]
 const robots = [
-  '# MunicipIA: text public, sense autenticació. Els agents hi són benvinguts.',
+  '# MunicipIA: text public, sense autenticació. Els cercadors i els assistents',
+  '# que citen la font hi són benvinguts; els que només entrenen models, no.',
   'User-agent: *',
   'Allow: /',
   '',
-  '# Rastrejadors i cercadors d\'IA: el corpus és obert i es pot citar.',
+  '# Cercadors i assistents d\'IA: benvinguts, poden citar la font.',
   ...AGENTS_IA.map((agent) => `User-agent: ${agent}`),
   'Allow: /',
+  '',
+  '# Rastrejadors d\'entrenament de models: fora.',
+  ...RASTREJADORS_ENTRENAMENT.map((agent) => `User-agent: ${agent}`),
+  'Disallow: /',
   '',
   `Sitemap: ${SITE}/sitemap-index.xml`,
   '',
@@ -613,6 +629,8 @@ const manifestAgents = {
     url: `${SITE}/robots.txt`,
     agents_benvinguts: true,
     usuaris: ['*', ...AGENTS_IA],
+    entrenament: 'no',
+    rastrejadors_entrenament: RASTREJADORS_ENTRENAMENT,
   },
   corpus: {
     municipis: resumMunicipis.length,

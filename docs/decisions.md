@@ -1888,3 +1888,28 @@ robots i manifest), `npm run build`, `npm test`, `wrangler pages dev` i
 que el bot management no bloqueja res: `fight_mode: false`, `ai_bots_protection:
 disabled`, `ai_training: disabled`, WAF apagat i `robots.txt` no gestionat per
 Cloudflare, o sigui que mana el nostre.
+
+## 76. Rastrejadors d'IA: cerca sí, entrenament no
+
+La 75 va obrir la porta a tots els rastrejadors d'IA per igual. El 2026-12-26
+es parteix en dos: els que **cerquen i citen** (benvinguts) i els que **només
+entrenen models** (fora). El corpus continua sent obert i gratuït per llegir-lo
+i citar-lo, però no és matèria primera il·limitada.
+
+- **`robots.txt`** (`publica-text`): el grup `*` permet tot; `OAI-SearchBot`,
+  `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`,
+  `Perplexity-User` i `DuckAssistBot` tenen grup propi amb `Allow: /`;
+  `GPTBot`, `ClaudeBot`, `anthropic-ai`, `Google-Extended`, `Applebot-Extended`,
+  `CCBot`, `meta-externalagent`, `Amazonbot`, `cohere-ai`, `MistralAI-User`,
+  `Bytespider`, `ImagesiftBot`, `Omgilibot` i `Diffbot` tenen `Disallow: /`.
+- **Cloudflare** (zona `municipia.cat`, pla gratuït):
+  `bot_management.ai_training = block` (els mateixos rastrejadors reben 403
+  sense passar pel robots.txt), `crawler_protection = enabled` (laberint de
+  pàgines enllaçades falses per als scrapers d'IA) i una regla de *rate
+  limiting* a `/text/*` i `/dades/*` de 60 peticions per 10 s i IP (una regla,
+  la del pla gratuït; `mitigation_timeout` ha de ser 10).
+- **Canvia** un punt de la 75: el manifest `.well-known/municipia.json` ja no
+  diu que tots els agents d'IA són benvinguts; nomena els de cerca i hi afegeix
+  `entrenament: "no"` amb la llista.
+- **S'hi podrà afegir** quan arribi la monetització: API amb clau i quotes,
+  comptes d'usuari i plans per àmbit territorial (issue #85).
