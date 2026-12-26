@@ -4,7 +4,7 @@
   "nom": "Lloar",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.lloar.altanet.org",
+  "web": "https://lloar.altanet.org",
   "slug_portal": "ellloar"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/ellloar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 13,
   "amb_text": 7,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 6,
   "pagines": 41,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-f8ee93",
@@ -160,10 +162,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/13856805"
   },
   {
-   "id": "OR-2008-68933a",
+   "id": "OR-2008-2145f1",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció",
    "data": "2008-12-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081202/BOPT_20081202_052_052.pdf&c25e5459f88cd24c6bb1781a7d431922a5261687ba5046910f1d82c43edee101",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081202/BOPT_20081202_052_052.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -171,7 +173,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081202/BOPT_20081202_052_052.pdf&c25e5459f88cd24c6bb1781a7d431922a5261687ba5046910f1d82c43edee101 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081202/BOPT_20081202_052_052.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081202/BOPT_20081202_052_052.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -179,10 +181,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-785c7e",
+   "id": "OR-2008-6b1c77",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció — Aprovació inicial (BOPT 176)",
    "data": "2008-07-29",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080729/BOPT_20080729_017_017.pdf&039bd33495abdfceebdf92ffcd41b459e4508e9398de487e46b44a8de9f7db27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080729/BOPT_20080729_017_017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -190,7 +192,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080729/BOPT_20080729_017_017.pdf&039bd33495abdfceebdf92ffcd41b459e4508e9398de487e46b44a8de9f7db27 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080729/BOPT_20080729_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080729/BOPT_20080729_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -198,10 +200,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-3401ba",
+   "id": "OR-2002-41f70e",
    "titol": "Ordenança municipal de circulació de vianants i vehicles",
    "data": "2002-09-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_018.pdf&e1501805c88e74500cbd66e86f1f26710c4509ddf90a68b5f83e7259a426e4cd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_018.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -209,7 +211,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_018.pdf&e1501805c88e74500cbd66e86f1f26710c4509ddf90a68b5f83e7259a426e4cd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020925/BOPT_20020925_013_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -217,10 +219,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-d33356",
+   "id": "OR-2002-59a379",
    "titol": "Ordenança municipal de circulació de vianants i vehicles — Aprovació inicial (BOPT 137)",
    "data": "2002-06-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_007_007.pdf&e16e92e687f568c03c1a6e5cb9e2b56d5283e2e65a116f3a06a0cfff2e1da7d4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_007_007.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -228,7 +230,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_007_007.pdf&e16e92e687f568c03c1a6e5cb9e2b56d5283e2e65a116f3a06a0cfff2e1da7d4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_007_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_007_007.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -236,10 +238,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-7fc1f1",
+   "id": "OR-2002-75e339",
    "titol": "Ordenança municipal de circulació de vianants i vehicles — Aprovació inicial (BOPT 133)",
    "data": "2002-06-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020608/BOPT_20020608_012_012.pdf&47911030fb817a0879590c1ea5d87ff4afb4ed08605bc0ee77ed6e746f8d4403",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020608/BOPT_20020608_012_012.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -247,7 +249,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020608/BOPT_20020608_012_012.pdf&47911030fb817a0879590c1ea5d87ff4afb4ed08605bc0ee77ed6e746f8d4403 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020608/BOPT_20020608_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020608/BOPT_20020608_012_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -255,10 +257,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2001-c240fc",
+   "id": "OR-2001-713e5a",
    "titol": "Ordenança municipal sobre la tinença d'animals domèstics de companyia",
    "data": "2001-01-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/01/20010102/BOPT_20010102_012_016.pdf&1cf1965df9b448be8bf3ef07b0329e26bce0e35b58a8d91c1bdfc001ebb73daf",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/01/20010102/BOPT_20010102_012_016.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -266,7 +268,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/01/20010102/BOPT_20010102_012_016.pdf&1cf1965df9b448be8bf3ef07b0329e26bce0e35b58a8d91c1bdfc001ebb73daf (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/01/20010102/BOPT_20010102_012_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/01/20010102/BOPT_20010102_012_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

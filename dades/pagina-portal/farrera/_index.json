@@ -4,14 +4,14 @@
   "nom": "Farrera",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "https://www.ajuntamentfarrera.cat",
+  "web": "https://ajuntamentfarrera.cat",
   "slug_portal": "farrera"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 144,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0743ab",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25089",
-   "titol": "04-2022",
-   "url": "https://seu-e.cat/documents/2342767/0/04-2022/b08a26ea-fadf-410e-9424-46d2f9834ecb",
-   "data": "2022-04-29",
-   "pdf": "https://seu-e.cat/documents/2342767/0/04-2022/b08a26ea-fadf-410e-9424-46d2f9834ecb",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4976,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "fef54dbfc95aefc9699908fec536899b5ff4ae8dbef2bd1b35282af99b456736",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0743ab.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--79f904",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2246,23 +2228,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5ba1f6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4ad7a5",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0743ab",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25089",
-   "titol": "Acta 01-2022",
-   "url": "https://seu-e.cat/documents/2342767/0/Acta+01-2022/df8006a8-0065-4504-92bc-ed04b027a558",
-   "data": "2022-01-28",
-   "pdf": "https://seu-e.cat/documents/2342767/0/Acta+01-2022/df8006a8-0065-4504-92bc-ed04b027a558",
+   "titol": "04-2022",
+   "url": "https://seu-e.cat/documents/2342767/0/04-2022/b08a26ea-fadf-410e-9424-46d2f9834ecb",
+   "data": "2022-04-29",
+   "pdf": "https://seu-e.cat/documents/2342767/0/04-2022/b08a26ea-fadf-410e-9424-46d2f9834ecb",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4241,
-   "pagines": 13,
-   "extraccio": "mixt",
-   "sha256": "eb61e0676d5b7e524648d46fa3d485c29a69b8a261cf0f61fc6a9083f4f460b6",
+   "paraules": 4976,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "fef54dbfc95aefc9699908fec536899b5ff4ae8dbef2bd1b35282af99b456736",
    "format": "pdf",
-   "avisos": "1 de 13 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4ad7a5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0743ab.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--219f06",
@@ -2301,22 +2282,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39c7ed.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b6a18d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4ad7a5",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25089",
-   "titol": "Convocatòria Ple extraordinari sorteig mesa electoral 2 de novembre",
-   "url": "https://seu-e.cat/documents/2342767/0/Convocat%C3%B2ria+Ple+extraordinari+sorteig+mesa+electoral+2+de+novembre/d41c5978-e56b-46e5-9790-aab72b246eea",
-   "data": "2026-11-02",
-   "pdf": "https://seu-e.cat/documents/2342767/0/Convocat%C3%B2ria+Ple+extraordinari+sorteig+mesa+electoral+2+de+novembre/d41c5978-e56b-46e5-9790-aab72b246eea",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 97,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f74200a5486eeef8914864275ea934aa8847a11f02cf5890659d5b865606def7",
+   "titol": "Acta 01-2022",
+   "url": "https://seu-e.cat/documents/2342767/0/Acta+01-2022/df8006a8-0065-4504-92bc-ed04b027a558",
+   "data": "2022-01-28",
+   "pdf": "https://seu-e.cat/documents/2342767/0/Acta+01-2022/df8006a8-0065-4504-92bc-ed04b027a558",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 4241,
+   "pagines": 13,
+   "extraccio": "mixt",
+   "sha256": "eb61e0676d5b7e524648d46fa3d485c29a69b8a261cf0f61fc6a9083f4f460b6",
    "format": "pdf",
+   "avisos": "1 de 13 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b6a18d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4ad7a5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8527fb",
@@ -2335,6 +2317,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8527fb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b6a18d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25089",
+   "titol": "Convocatòria Ple extraordinari sorteig mesa electoral 2 de novembre",
+   "url": "https://seu-e.cat/documents/2342767/0/Convocat%C3%B2ria+Ple+extraordinari+sorteig+mesa+electoral+2+de+novembre/d41c5978-e56b-46e5-9790-aab72b246eea",
+   "data": "2026-11-02",
+   "pdf": "https://seu-e.cat/documents/2342767/0/Convocat%C3%B2ria+Ple+extraordinari+sorteig+mesa+electoral+2+de+novembre/d41c5978-e56b-46e5-9790-aab72b246eea",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 97,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f74200a5486eeef8914864275ea934aa8847a11f02cf5890659d5b865606def7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b6a18d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f4b1ce",

@@ -4,31 +4,31 @@
   "nom": "Vilella Alta",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.vilellaalta.altanet.org",
+  "web": "https://vilellaalta.altanet.org",
   "slug_portal": "lavilellaalta"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 377,
   "pagines": 135,
   "pagines_text": 33,
   "documents": 242,
-  "documents_text": 218,
+  "documents_text": 233,
   "sense_text": 102,
-  "errors": 17,
-  "paraules": 1084329,
+  "errors": 2,
+  "paraules": 1100019,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 29,
   "seccions_antigues": 3,
   "actualitzat_propi": "2016-08-04",
   "seccions_propies_amb_data": 1,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 1761
+  "pagines_pdf": 1811
  },
  "documents": [
   {
@@ -2228,24 +2228,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5bbfba.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7310c7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43173",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4317320002/2026/94e619c9-bbde-4e8b-8529-1a279e993cb0/Acta_Ple_25-08-2026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/4317320002/2026/94e619c9-bbde-4e8b-8529-1a279e993cb0/Acta_Ple_25-08-2026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 229,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "246ff9a1fcd7d582596c2c93804519ff5310b8137f90bafff2fa8e1a80d8b485",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7310c7.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d50fb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2262,6 +2244,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d50fb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7310c7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43173",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4317320002/2026/94e619c9-bbde-4e8b-8529-1a279e993cb0/Acta_Ple_25-08-2026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/4317320002/2026/94e619c9-bbde-4e8b-8529-1a279e993cb0/Acta_Ple_25-08-2026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 229,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "246ff9a1fcd7d582596c2c93804519ff5310b8137f90bafff2fa8e1a80d8b485",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7310c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fac6c3",
@@ -2334,24 +2334,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b6bb77.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--856737",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43173",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4317320002/2025/956cd1a5-4c75-4ae1-b440-70ddad95b927/04extra29-05-25.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/4317320002/2025/956cd1a5-4c75-4ae1-b440-70ddad95b927/04extra29-05-25.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2764,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "5de0d71682c1739458acc0e1cd89ebe042b3e2008a32ad7fa6a635eb16c6470e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--856737.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4d8cbc",
@@ -2444,6 +2426,24 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b6bb77)."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--856737",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43173",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4317320002/2025/956cd1a5-4c75-4ae1-b440-70ddad95b927/04extra29-05-25.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/4317320002/2025/956cd1a5-4c75-4ae1-b440-70ddad95b927/04extra29-05-25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2764,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "5de0d71682c1739458acc0e1cd89ebe042b3e2008a32ad7fa6a635eb16c6470e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--856737.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c4415",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2462,24 +2462,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c4415.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--360aff",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43173",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4317320002/2025/577ed1d1-19ed-4f0c-a88c-294fbf0af13a/03ordi26-06-25.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/4317320002/2025/577ed1d1-19ed-4f0c-a88c-294fbf0af13a/03ordi26-06-25.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 13387,
-   "pagines": 29,
-   "extraccio": "text-natiu",
-   "sha256": "806b5d0cff9c5b55458e7780479f1d67b4a08f87563c1389710dd506bfdedd13",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--360aff.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3ba597",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2496,6 +2478,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--856737)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--360aff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43173",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4317320002/2025/577ed1d1-19ed-4f0c-a88c-294fbf0af13a/03ordi26-06-25.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/4317320002/2025/577ed1d1-19ed-4f0c-a88c-294fbf0af13a/03ordi26-06-25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 13387,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "806b5d0cff9c5b55458e7780479f1d67b4a08f87563c1389710dd506bfdedd13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--360aff.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d4c16a",
@@ -3154,20 +3154,6 @@
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6f9089.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--50fee8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43173",
-   "titol": "Convocatòria Ple ordinari",
-   "url": "https://seu-e.cat/documents/956522/0/Convocat%C3%B2ria+Ple+ordinari/c399a393-8f8b-4f41-bcce-df1a74b2cde6",
-   "data": "2025-06-26",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/956522/0/Convocat%C3%B2ria+Ple+ordinari/c399a393-8f8b-4f41-bcce-df1a74b2cde6"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d13496",
@@ -6474,23 +6460,18 @@
    ]
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fb37fc",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--50fee8",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "43173",
-   "titol": "Borsa de treball de places de Vigilant municipal — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=635340",
-   "data": "2026-06-22",
+   "titol": "Convocatòria Ple ordinari",
+   "url": "https://seu-e.cat/documents/956522/0/Convocat%C3%B2ria+Ple+ordinari/c399a393-8f8b-4f41-bcce-df1a74b2cde6",
+   "data": "2025-06-26",
    "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/21758236",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=635340"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/956522/0/Convocat%C3%B2ria+Ple+ordinari/c399a393-8f8b-4f41-bcce-df1a74b2cde6"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--273176",
@@ -6585,23 +6566,23 @@
    ]
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b11f87",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fb37fc",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43173",
-   "titol": "1 plaça d'Agutzil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=610214",
-   "data": "2026-02-02",
+   "titol": "Borsa de treball de places de Vigilant municipal — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=635340",
+   "data": "2026-06-22",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/16615978",
+   "fitxa": "https://cido.diba.cat/oposicions/21758236",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=610214"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=635340"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--120306",
@@ -6627,6 +6608,29 @@
    ]
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b11f87",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43173",
+   "titol": "1 plaça d'Agutzil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=610214",
+   "data": "2026-02-02",
+   "pdf": "https://tauler.seu-e.cat/api/documents/5d006460-44c1-4c7a-844d-d6989a322b10/info?ens=4317320002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/16615978",
+   "paraules": 831,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7b512f8d963361b127af4cb4c1010af23d19ec65529a2f311ac53622e3095f5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b11f87.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--95748f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6634,35 +6638,20 @@
    "titol": "1 plaça d'Agutzil — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=612278",
    "data": "2026-02-13",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/0c73f3ab-a677-4453-9cf0-4241c9b1556f/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16615978",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=612278"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8518b8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43173",
-   "titol": "1 plaça d'Agutzil — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=614940",
-   "data": "2026-03-02",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/16615978",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=614940"
+   "paraules": 653,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7d813727dd25e608e0dcc258fd60a6826ad942ed161bcfacbe98c219f80bfb71",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--95748f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c330c4",
@@ -6787,16 +6776,20 @@
    "titol": "1 plaça d'Administratiu — Resolució de la convocatòria (TA 0)",
    "url": "http://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=568569",
    "data": "2025-05-30",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/a3131ddb-d519-493e-aac7-c3e36f0c9182/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16615971",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=568569"
+   "paraules": 186,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3831e49ea8f48dd62ae53d550e4593214065d2bf7724bafb9201a99579255336",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ea1c02.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7a4a02",
@@ -6868,23 +6861,27 @@
    ]
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9df883",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8518b8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43173",
-   "titol": "Borsa de treball de places d'Agutzil — Deserta (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=544210&idens=4317320002",
-   "data": "2025-01-21",
-   "pdf": null,
+   "titol": "1 plaça d'Agutzil — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=4317320002&idEdicte=614940",
+   "data": "2026-03-02",
+   "pdf": "https://tauler.seu-e.cat/api/documents/8b0d1345-f1d4-427f-9314-583c3d59a45c/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/18570761",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=544210&idens=4317320002"
+   "fitxa": "https://cido.diba.cat/oposicions/16615978",
+   "paraules": 369,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8808dcb2bb48ec548a2b395c89ad1a798123d54e7c72b2b36d0083eaeb077d36",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8518b8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4260c3",
@@ -7025,6 +7022,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d8189b.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9df883",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43173",
+   "titol": "Borsa de treball de places d'Agutzil — Deserta (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=544210&idens=4317320002",
+   "data": "2025-01-21",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e6b8b858-153d-45de-b367-15d4d416caf1/info?ens=4317320002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/18570761",
+   "paraules": 839,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f066cd57c1ab313054a1d4df0fd464569aec17c73a6813b234c2475de32d5989",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9df883.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9ac66d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -7032,16 +7052,20 @@
    "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=331551&idens=4317320002",
    "data": "2021-11-24",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/23054f43-407d-4019-b0c8-a9bf3644ba34/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11892204",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=331551&idens=4317320002"
+   "paraules": 578,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b5513a67cc884a2d1fcacc02328d64109916c45c1534f9d6c09a75c19cb2abc9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9ac66d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--07b7a4",
@@ -7051,16 +7075,20 @@
    "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=336845&idens=4317320002",
    "data": "2021-12-23",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/9c9b984b-b1b5-4e12-8d7e-8ef0d5b731ed/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11892204",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=336845&idens=4317320002"
+   "paraules": 935,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f634c4e671a459ad234752ba34a14a01b4db3728eefd21a5180cb064044ae505",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--07b7a4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83638e",
@@ -7070,35 +7098,20 @@
    "titol": "Borsa de treball de places d'Administratiu — Modificació — Error (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=338523&idens=4317320002",
    "data": "2022-01-07",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/b0a2faaa-a972-4427-a9a8-dcb836841c16/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11892204",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=338523&idens=4317320002"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2a3550",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43173",
-   "titol": "Borsa de treball de places d'Administratiu — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=339437&idens=4317320002",
-   "data": "2022-01-14",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/11892204",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=339437&idens=4317320002"
+   "paraules": 156,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c9a2086a4cf6290821a8e9402f9c95159172675aab52737aed87063d2ad88259",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83638e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6fba66",
@@ -7131,16 +7144,43 @@
    "titol": "Borsa de treball de places d'Agutzil — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=325753&idens=4317320002",
    "data": "2021-10-21",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/d07f0a41-af6b-4698-95b3-2b74f99957f2/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11997779",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=325753&idens=4317320002"
+   "paraules": 593,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b7359246f968a5c55ab4b409034f5b206376a5591d1f24dd9adabf899d7f9391",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f49fe1.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2a3550",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43173",
+   "titol": "Borsa de treball de places d'Administratiu — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=339437&idens=4317320002",
+   "data": "2022-01-14",
+   "pdf": "https://tauler.seu-e.cat/api/documents/036b5f33-04bf-4d82-8016-54efa5cab696/info?ens=4317320002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11892204",
+   "paraules": 768,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "73baf8b370534e6886a5d5c3e2c3173e0bf581f475449aa4474d375885244736",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2a3550.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c9c33d",
@@ -7150,35 +7190,20 @@
    "titol": "Borsa de treball de places d'Agutzil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=330876&idens=4317320002",
    "data": "2021-11-20",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/2612c6c9-b9a4-414e-8593-f068aabbc237/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11997779",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=330876&idens=4317320002"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cc2fc3",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43173",
-   "titol": "Borsa de treball de places d'Agutzil — Resolució de la convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=332291&idens=4317320002",
-   "data": "2021-11-29",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/11997779",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=332291&idens=4317320002"
+   "paraules": 881,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "055dec8c820e23d8d77d9190114c2e23dc18ce5c63c54c02472d15cc766930a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c9c33d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ca8734",
@@ -7204,6 +7229,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ca8734.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cc2fc3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43173",
+   "titol": "Borsa de treball de places d'Agutzil — Resolució de la convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=332291&idens=4317320002",
+   "data": "2021-11-29",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4e8c8ffd-e399-457d-ad97-951a233616df/info?ens=4317320002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11997779",
+   "paraules": 587,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c6dd13f6faf9c5671f093a2f1e0f629e988044c48173e1f70b68de24928d700f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cc2fc3.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b382ac",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -7211,16 +7259,20 @@
    "titol": "Borsa de treball de places de Peó de serveis — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=259630&idens=4317320002",
    "data": "2020-08-05",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/6783c943-84aa-4879-8dc1-35cb78f3bd4a/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/10337968",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=259630&idens=4317320002"
+   "paraules": 1049,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "54ca0c9c1cf8098c54744c83de073f1ee65e18bc14d638af9ef3da20b1c2ab3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b382ac.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3de84a",
@@ -7230,35 +7282,20 @@
    "titol": "Borsa de treball de places de Peó de serveis — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=261010&idens=4317320002",
    "data": "2020-08-24",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/3ec42098-9ebb-4daa-bd2d-65625a26cab5/info?ens=4317320002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/10337968",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=261010&idens=4317320002"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6ba89d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43173",
-   "titol": "Borsa de treball de places de Peó de serveis — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=240370&idens=4317320002",
-   "data": "2020-02-20",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/9802251",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=240370&idens=4317320002"
+   "paraules": 596,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6869541ba86dbdc5b179464e45d7b9915b0f5285cc21756a35fc88a5f6ab0fe7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3de84a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b539b1",
@@ -7449,7 +7486,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--16d76e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6ba89d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43173",
+   "titol": "Borsa de treball de places de Peó de serveis — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=240370&idens=4317320002",
+   "data": "2020-02-20",
+   "pdf": "https://tauler.seu-e.cat/api/documents/0a36f346-571e-4ee8-af8c-b4b042dfe638/info?ens=4317320002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/9802251",
+   "paraules": 6669,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "5e2d90cfabd16d3c7677dc1cea4ee569cc2bf55bc143bba88f00a19768e78c65",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6ba89d.md"
   }
  ],
- "pendents": 17
+ "pendents": 2
 }

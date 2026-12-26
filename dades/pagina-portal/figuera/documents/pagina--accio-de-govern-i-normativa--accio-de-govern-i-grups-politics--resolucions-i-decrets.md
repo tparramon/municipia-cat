@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 104
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega 1ER SEMESTRE 2022 DECRETS I ACORDS](https://seu-e.cat/documents/1521845/0/1ER+SEMESTRE+2022+DECRETS+I+ACORDS/713a1344-a32a-4e4b-9432-5407154ccdc0)
 

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En l'actualitat a l'Ajuntament no hi ha cap contracte temporal, en relació al contracte d'interinatge actualment hi ha un en el nivell C1 administratiu i el lloc de secretari interventor també està ocupat de manera interina.

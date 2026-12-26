@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lafiguera/govern-obert-i-transparencia/informacio
 data: "2026-04-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 250
+paraules: 260
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El municipi de la Figuera és un ens local de l'organització territorial de Catalunya. El govern i l'administració municipals corresponen a l'ajuntament, format per l'alcalde o alcaldessa i els regidors.
 
@@ -24,6 +24,8 @@ a) Urbanisme: planejament, gestió, execució, i disciplina urbanística, Protec
 b) Medi ambient urbà: en particular, parcs i jardins públics, gestió dels residus sòlids urbans, i protecció contra la contaminació acústica, lumínica i atmosfèrica.
 
 c) Proveïment d'aigua potable a domicili i evaciació i tractament d'aigües residuals.
+
+d) Infraestructura viària i altres equipaments de la seva titularitat.
 
 e) Informació de l'activitat turística d'interès i àmbit local.
 

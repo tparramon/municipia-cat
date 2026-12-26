@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/vilanovadeprades/govern-obert-i-transparencia/ges
 data: "2024-03-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 113
+paraules: 110
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 D’acord amb el que preveuen l’article 44 de la Llei 18/2010, de la Sindicatura de Comptes, i l’Acord del Ple de la Sindicatura de Comptes del 24 de maig del 2011, i d'acord amb la disposició addicional sisena de la Llei 26/2009, de 23 de desembre, de mesures fiscals, financeres i administratives, se'n fa publicitat d'aquests informes, a la seu electrònica corporativa.
 
@@ -22,5 +22,3 @@ D’acord amb el que preveuen l’article 44 de la Llei 18/2010, de la Sindicatu
 - [Descarrega l'informe relatiu al compte general de les corporacions locals 2020](https://seu-e.cat/documents/1658702/14630631/l%27informe+relatiu+al+compte+general+de+les+corporacions+locals+2020/bafdaea2-95a6-4276-8aab-7d999199419a)
 
 - [Descarrega l'informe relatiu al compte general de les corporacions locals 2019](https://seu-e.cat/documents/1658702/14630631/l%27informe+relatiu+al+compte+general+de+les+corporacions+locals+2019/d511a0dc-c584-4ee9-a3a4-2d5af93d3747)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vilanovadeprades/indicadors-de-transparencia)

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/vilanovadeprades/govern-obert-i-transparencia/ges
 data: "2021-08-31"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 177
+paraules: 174
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Bases execució del pressupost 2016](https://seu-e.cat/documents/1658702/5038440/Bases+execuci%C3%B3+del+pressupost+2016/5b7cd5c5-eedc-451e-b935-7606f590f805)
 
@@ -76,5 +76,3 @@ motor: "3"
 - [Descarrega 2021 Pressupost despeses](https://seu-e.cat/documents/1658702/5038440/2021+Pressupost+despeses/3fbe8773-01e4-410f-9d29-e04c13ab0bdc)
 
 - [Descarrega 2021 Pressupost ingressos](https://seu-e.cat/documents/1658702/5038440/2021+Pressupost+ingressos/a2a4d19e-1fc5-4aae-a0cd-33f2c2f918d1)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vilanovadeprades/indicadors-de-transparencia)

@@ -8,12 +8,12 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/lafiguera/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2026-04-27"
 pagines: 1
-paraules: 62
+paraules: 76
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | PALA TRACTOR |  |  |  |  |  |  |
 | REMOLC | DELFIN |  |  |  |  |  |
 | Tractor | KUBOTA | ATX200 E AR |  |  |  |  |

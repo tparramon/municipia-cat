@@ -1,0 +1,89 @@
+---
+id: "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--57dcd8"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio"
+municipi: "43060"
+titol: "2026_comellarets_08_14_07_clorats_i_altres"
+url: "https://www.flix.cat/wp-content/uploads/2026_comellarets_08_14_07_clorats_i_altres.pdf"
+data: "2026-08-03"
+pdf: "https://www.flix.cat/wp-content/uploads/2026_comellarets_08_14_07_clorats_i_altres.pdf"
+pagines: 2
+paraules: 681
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+C\ Ivars d'Urgell, 12 Edifici Neoparc 2, 4ª planta - 25190 Lleida Tel. 973 19 45 10 ilersap@ilersap.com **www.il** **<mark>e</mark> r** **<mark>s</mark> ap.com** 
+
+
+Els assajos i/o activitats marcats amb(*) no estan emparats per l'acreditació d'ENAC 
+
+|**Informe analític/Mostra: 20260009727**|
+|---|
+|**Data presa de mostra:**<br>08/07/2026|
+|**Data recepció:**<br>08/07/2026|
+|09/07/2026<br>**Data registre mostra:**|
+|**Data inici i final anàlisi:**<br>09/07/2026 - 14/07/2026|
+
+
+**Dades client: Ajuntament de Flix** C/ Major, 18 43750  - Flix TARRAGONA 
+
+|**Referència client:**<br>PM - C|omellarets (Fl|ix)|||
+|---|---|---|---|---|
+|Aigües<br>**Descripció mostra:**|de consum||||
+|Tècnic ilersa<br>**Recollida per:**<br>**Informació aportada a la pres**|p (JAQ_T3) (*<br>**a de mostra:**(|)<br>**Procedi**<br>*)|IT-MO-0<br>**ment:**|ilersap<br>**Transport:**<br>04(*)|
+|25,4<br>**_Temperatura aigua(ºC):_**<br>10:46<br>**_Hora:_**|**_Clor_**<br>**_Refe_**|**_lliure (mg/l):_**<br>**_rència:_**|0,30<br>170890|<0,1<br>**_Clor combinat (mg/l):_**|
+|**Paràmetres realitzats**|**Resultat**|**U**<br>**(k=2)**|**Unitats**|**Mètode**<br>**Límits**|
+|Paràmetres microbiològics|||||
+|Recompte de Coliforms|0||ufc/100ml|M. alternatiu CCA<br>(MºSanidad)<br>0|
+|Recompte d'Escherichia coli|0||ufc/100ml|M. alternatiu CCA<br>(MºSanidad)<br>0|
+|Recompte d'Enterococs<br>intestinals|0||ufc/100ml|UNE-EN ISO<br>7899-2:2001<br>0|
+|Recompte de Clostridium<br>perfringens (incloses espores)(*)|0||ufc/100ml|UNE-EN ISO<br>14189:2017<br>0|
+|Recompte de microorganismes<br>cultivables a 22ºC|<4||ufc/ml|UNE-EN ISO<br>6222:1999<br>100|
+|Conductivitat elèctrica (20ºC)|939|±47|µS/cm|PNT-AC-FQ014<br>2500|
+|pH|8,2|±0,2|Unitats pH|PNT-AC-FQ014<br>6,5 - 9,5|
+|Terbolesa|**# 2,5**|±0,3|**UNF**|PNT-AC-FQ032<br>0,8|
+|Color|<5,0||mg/l|PNT-AC-FQ001<br>15|
+|Olor(*)|1||Índex dilució|PNT-AC-FQ034<br>3|
+|Sabor(*)|1||Índex dilució|PNT-AC-FQ034<br>3|
+|Clorats(*)|**# 1,08**||**mg/l**|PNT-AC-FQ002<br>0,7|
+
+
+## **Legislació i/o límits establerts** 
+
+### RD 3/2023. 
+
+El present informe només és representatiu de la mostra analitzada i en les condicions en que es va rebre. No es pot reproduir l'informe sense l'aprovació per escrit del propi laboratori. Quan la recollida és realitzada per personal aliè a ilersap, la data de presa de mostra, referència client i informació aportada a la presa de mostra és aportada per qui realitza la recollida i el laboratori no seʼn fa responsable. Conseqüentment, tota aquesta informació no està emparada per lʼabast dʼacreditació dʼENAC. Totes les mostres en que es sol·liciten anàlisis fisicoquímics es guardaran al laboratori durant un període de 15 dies a partir de lʼentrega de resultats. Es requereix petició escrita per part del client per tal dʼampliar aquest període. 
+
+*Quan el resultat i les unitats sʼindiquin en vermell i símbol (#) indica que supera el valor establert a la columna límits de lʼinforme. El laboratori té a disposició del client les incerteses i els límits de detecció associats als mètodes analítics. 
+
+Pàgina 1 de 2 
+
+Hidràulica amb nº dʼexpedient EC193/1.
+
+<!-- pàgina 2 -->
+
+C\ Ivars d'Urgell, 12 Edifici Neoparc 2, 4ª planta - 25190 Lleida Tel. 973 19 45 10 ilersap@ilersap.com 
+
+**www.il** **<mark>e</mark> r** **<mark>s</mark> ap.com** 
+
+
+Els assajos i/o activitats marcats amb(*) no estan emparats per l'acreditació d'ENAC 
+
+# **Informe analític/Mostra: 20260009727** 
+
+## **Lleida, 14 de juliol de 2026** 
+
+Informe signat digitalment per: 
+
+Vanessa Riu Coll 
+
+
+Direcció Llicenciada en Químiques Nº de col·legiada 4136 
+
+Pàgina 2 de 2 
+
+Laboratori dʼanàlisis fisicoquímics i microbiològics de mostres mediambientals i agroalimentàries. (aigües, alimentació humana, alimentació animal, ambientals, superfícies, fangs, sòls, fulles, fruita, fertilitzants, cosmètics i altres productes agroalimentaris).Laboratori inscrit amb el nº295 com a Reconegut i nº650 com a Acreditat pel DARP. Laboratori inscrit amb el codi LSAA-191-04 al Registre de Laboratoris de Salut Ambiental i Alimentària. Laboratori habilitat com a Entitat Col·laboradora de la Administración Hidràulica amb nº dʼexpedient EC193/1.
+

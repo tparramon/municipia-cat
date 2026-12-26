@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 68
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega FACTURES 1T, 2T I 3T 2025](https://seu-e.cat/documents/1521845/21126674/FACTURES+1T%2C+2T+I+3T+2025/933cd771-a8bd-4e1c-a317-cebed5cddf07)
 

@@ -4,7 +4,7 @@
   "nom": "Margalef",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.margalef.altanet.org",
+  "web": "https://margalef.altanet.org",
   "slug_portal": "margalef"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -368,6 +368,9 @@
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
      "TX-AIGUA": [
       "15"
      ]
@@ -412,6 +415,9 @@
     "numeros": {
      "TX-RESIDUS": [
       "14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
      ]
     },
     "exercici": 2027,
@@ -452,6 +458,9 @@
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
+     "TX-CLAVEGUERAM": [
+      "15"
+     ],
      "TX-AIGUA": [
       "15"
      ]
@@ -495,6 +504,9 @@
     "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-OVP-MATERIALS": [
       "14"
      ]
     },
