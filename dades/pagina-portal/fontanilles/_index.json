@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 330,
@@ -2162,21 +2162,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b466aa",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17070",
-   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 24)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf",
-   "data": "2024-02-02",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/17619985",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b4a46",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2207,19 +2192,34 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1df72a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b466aa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17070",
-   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 24)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf",
-   "data": "2022-02-04",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 24)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf",
+   "data": "2024-02-02",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/12868927",
+   "fitxa": "https://cido.diba.cat/normativa_local/17619985",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--efe0a4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17070",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 16)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf",
+   "data": "2023-01-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/14805992",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0343ac",
@@ -2327,19 +2327,38 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230748.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230748.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--efe0a4",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1df72a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17070",
-   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 16)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf",
-   "data": "2023-01-24",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 24)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf",
+   "data": "2022-02-04",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/14805992",
+   "fitxa": "https://cido.diba.cat/normativa_local/12868927",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160293.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/24/2022240592.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--917be8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17070",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 41)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070227/BOPG_20070227_015_017.pdf&88010fffdfdf0a1494a1385e0c5796e8aa4d9634d3ffc3f66c6db79acb17880d",
+   "data": "2007-02-27",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2007_02_20070227_BOPG_20070227_015_017.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/249856",
+   "paraules": 3487,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c9119a7e05015e19213c14885a775354181fa0c74fb129955e1db51609ab3da7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--917be8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f2ffd2",
@@ -2359,25 +2378,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f2ffd2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fa6db",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17070",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 49)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050311/BOPG_20050311_010_013.pdf&f695bec90a5c9e929f7bda667219a38aa9fa3b89fc97f8aa94c02c50b8d745ee",
-   "data": "2005-03-11",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050311_BOPG_20050311_010_013.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/152813",
-   "paraules": 3190,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "c3ba1b87ebe29381c5a142bf0745016487bbff1c1a1a8587028717c19c07295d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fa6db.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a8d9ee",
@@ -6138,23 +6138,23 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--917be8",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fa6db",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17070",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 41)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/02/20070227/BOPG_20070227_015_017.pdf&88010fffdfdf0a1494a1385e0c5796e8aa4d9634d3ffc3f66c6db79acb17880d",
-   "data": "2007-02-27",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2007_02_20070227_BOPG_20070227_015_017.pdf",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 49)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050311/BOPG_20050311_010_013.pdf&f695bec90a5c9e929f7bda667219a38aa9fa3b89fc97f8aa94c02c50b8d745ee",
+   "data": "2005-03-11",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050311_BOPG_20050311_010_013.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/249856",
-   "paraules": 3487,
-   "pagines": 3,
+   "fitxa": "https://cido.diba.cat/normativa_local/152813",
+   "paraules": 3190,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "c9119a7e05015e19213c14885a775354181fa0c74fb129955e1db51609ab3da7",
+   "sha256": "c3ba1b87ebe29381c5a142bf0745016487bbff1c1a1a8587028717c19c07295d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--917be8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fa6db.md"
   }
  ],
  "pendents": 143

@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 1013,
   "pagines": 135,
   "pagines_text": 43,
   "documents": 878,
-  "documents_text": 774,
+  "documents_text": 775,
   "sense_text": 96,
-  "errors": 16,
-  "paraules": 4672768,
+  "errors": 15,
+  "paraules": 4673187,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 38,
   "seccions_antigues": 6,
   "actualitzat_propi": "2026-09-22",
   "seccions_propies_amb_data": 10,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 9135
+  "pagines_pdf": 9137
  },
  "documents": [
   {
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c5e919",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08246",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/824600000/2026/123d695a-c9b6-4d51-ad12-e0cfadb6e9fd/ACTA_PLE_2026_3_EXTRAORDINARI_27052026.PDF",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/824600000/2026/123d695a-c9b6-4d51-ad12-e0cfadb6e9fd/ACTA_PLE_2026_3_EXTRAORDINARI_27052026.PDF",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 12733,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "252230c398dffd92ffd32bcea5ce136b9625f76aa980161034c234180f4d33f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c5e919.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--714f4c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2226,24 +2244,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--58550c.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c5e919",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08246",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/824600000/2026/123d695a-c9b6-4d51-ad12-e0cfadb6e9fd/ACTA_PLE_2026_3_EXTRAORDINARI_27052026.PDF",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/824600000/2026/123d695a-c9b6-4d51-ad12-e0cfadb6e9fd/ACTA_PLE_2026_3_EXTRAORDINARI_27052026.PDF",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 12733,
-   "pagines": 42,
-   "extraccio": "text-natiu",
-   "sha256": "252230c398dffd92ffd32bcea5ce136b9625f76aa980161034c234180f4d33f0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c5e919.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9985dd",
@@ -5022,23 +5022,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d9171.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e78876",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e2f17",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08246",
-   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Matrícula de quotes nacionals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3614895",
-   "data": "2024-05-02",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3614895",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/16515188",
-   "paraules": 822,
-   "pagines": 4,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/824600000/2025/d033184c-4159-470a-8873-e98e3779d99b/ACTA_PLE_2025_9_ORDINARI%2022%20DESEMBRE%202025%20.PDF",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/824600000/2025/d033184c-4159-470a-8873-e98e3779d99b/ACTA_PLE_2025_9_ORDINARI%2022%20DESEMBRE%202025%20.PDF",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 15391,
+   "pagines": 44,
    "extraccio": "text-natiu",
-   "sha256": "629871cb0fba8570b03eb9170869d4d56a4aa724f267650b7cf45d570e692663",
+   "sha256": "6a406329c98bbe69b4c438f54f4ccd8719587f443b3a95445890d77d4afa4612",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e78876.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e2f17.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe5762",
@@ -10732,23 +10731,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c26081.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e29682",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e78876",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08246",
-   "titol": "Any 2018 - Primer trimestre",
-   "url": "https://seu-e.cat/documents/1040639/8088529/Any+2018+-+Primer+trimestre/bd31c0f3-a725-4bf7-b90a-54b663d405dd",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/1040639/8088529/Any+2018+-+Primer+trimestre/bd31c0f3-a725-4bf7-b90a-54b663d405dd",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 451,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "febb628593b1def88cd3e9c90cea99226dfd694bde953ac6856e8e449b76b1d5",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Matrícula de quotes nacionals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3614895",
+   "data": "2024-05-02",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3614895",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/16515188",
+   "paraules": 822,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "629871cb0fba8570b03eb9170869d4d56a4aa724f267650b7cf45d570e692663",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e29682.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e78876.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--146daf",
@@ -10770,23 +10769,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--146daf.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5a7e21",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e29682",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08246",
-   "titol": "Any 2018 - Tercer trimestre",
-   "url": "https://seu-e.cat/documents/1040639/8088529/Any+2018+-+Tercer+trimestre/1a8f8838-c9fe-4d7f-85e1-36b153cc702e",
+   "titol": "Any 2018 - Primer trimestre",
+   "url": "https://seu-e.cat/documents/1040639/8088529/Any+2018+-+Primer+trimestre/bd31c0f3-a725-4bf7-b90a-54b663d405dd",
    "data": "2018",
-   "pdf": "https://seu-e.cat/documents/1040639/8088529/Any+2018+-+Tercer+trimestre/1a8f8838-c9fe-4d7f-85e1-36b153cc702e",
+   "pdf": "https://seu-e.cat/documents/1040639/8088529/Any+2018+-+Primer+trimestre/bd31c0f3-a725-4bf7-b90a-54b663d405dd",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 472,
+   "paraules": 451,
    "pagines": 1,
    "extraccio": "ocr",
-   "sha256": "bbd3869b848477f757f38c2c0cd219782029970c8a0cb98a511dbb48930ea3d3",
+   "sha256": "febb628593b1def88cd3e9c90cea99226dfd694bde953ac6856e8e449b76b1d5",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5a7e21.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e29682.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--226f0c",
@@ -12677,28 +12676,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--187d50.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--72c077",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5a7e21",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08246",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Informació pública del compte general (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3655029",
-   "data": "2024-07-18",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3655029",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/14530732",
-   "paraules": 247,
+   "titol": "Any 2018 - Tercer trimestre",
+   "url": "https://seu-e.cat/documents/1040639/8088529/Any+2018+-+Tercer+trimestre/1a8f8838-c9fe-4d7f-85e1-36b153cc702e",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/1040639/8088529/Any+2018+-+Tercer+trimestre/1a8f8838-c9fe-4d7f-85e1-36b153cc702e",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 472,
    "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "863d9727d429afac3948df6feeb0c57fcf3b2ba683a0a952cd7bc51fcbc3390b",
+   "extraccio": "ocr",
+   "sha256": "bbd3869b848477f757f38c2c0cd219782029970c8a0cb98a511dbb48930ea3d3",
    "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--72c077.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5a7e21.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--22c84f",
@@ -12948,7 +12942,7 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària (BOPB 0)",
    "url": "http://bop.diba.cat/anuncio/3246019",
    "data": "2022-06-01",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3246019",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12956,9 +12950,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12705549",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 419,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d09d7e18c8259590ce2223f0010a9f7b012db41f92b89822dd70424bdd93c21e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b49b1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--18e58f",
@@ -15645,7 +15643,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/346863",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100405/BOPB_20100405_062_062.pdf&53b22ffdb6f8305f1b5ea6d672d4871be1e62629f0be0b486a32a210bcbb0aa7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100405/BOPB_20100405_062_062.pdf&53b22ffdb6f8305f1b5ea6d672d4871be1e62629f0be0b486a32a210bcbb0aa7: dibaaps.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100405/BOPB_20100405_062_062.pdf&53b22ffdb6f8305f1b5ea6d672d4871be1e62629f0be0b486a32a210bcbb0aa7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100405/BOPB_20100405_062_062.pdf&53b22ffdb6f8305f1b5ea6d672d4871be1e62629f0be0b486a32a210bcbb0aa7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--15f4d1",
@@ -16587,29 +16585,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b875c7.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d10907",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--72c077",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08246",
-   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de modificació pressupostària — 2/06 (BOPB 115)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060515/BOPB_20060515_095_096.pdf&1745958870adf70afa09555e790fb78262e328e8e6826de359cda828dc4bbe3c",
-   "data": "2006-05-15",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_05_20060515_BOPB_20060515_095_096.pdf",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Informació pública del compte general (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3655029",
+   "data": "2024-07-18",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3655029",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/257750",
-   "paraules": 2253,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "f8a7d2e5cb80f9bd55c540a2ec8aec31d3d99edcf73343f3b7ce817939d78c9d",
+   "fitxa": "https://cido.diba.cat/normativa_local/14530732",
+   "paraules": 247,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "863d9727d429afac3948df6feeb0c57fcf3b2ba683a0a952cd7bc51fcbc3390b",
    "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d10907.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--72c077.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e412f4",
@@ -20237,7 +20234,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9250508",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/BASES.pdf (https://www.santaeugeniadeberga.cat/documents/BASES.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/BASES.pdf (https://www.santaeugeniadeberga.cat/documents/BASES.pdf: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1035)>)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c76ec3",
@@ -20256,7 +20253,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9250508",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI12345678.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI12345678.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI12345678.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI12345678.pdf: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1035)>)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c63136",
@@ -20275,7 +20272,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9250508",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI123456789.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI123456789.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI123456789.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI123456789.pdf: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1035)>)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dc04ce",
@@ -20294,7 +20291,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9250508",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI_1.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI_1.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI_1.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI_1.pdf: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1035)>)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2b7d3e",
@@ -20336,7 +20333,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/8895034",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI123.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI123.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI123.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI123.pdf: santaeugeniadeberga.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d09205",
@@ -20355,7 +20352,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/8895034",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI1234.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI1234.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI1234.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI1234.pdf: santaeugeniadeberga.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--056b76",
@@ -20489,7 +20486,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/7725726",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI_ADMESOS_I_TRIBUNAL_BORSA_BRIGADA.pdf_signat.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI_ADMESOS_I_TRIBUNAL_BORSA_BRIGADA.pdf_signat.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/ANUNCI_ADMESOS_I_TRIBUNAL_BORSA_BRIGADA.pdf_signat.pdf (https://www.santaeugeniadeberga.cat/documents/ANUNCI_ADMESOS_I_TRIBUNAL_BORSA_BRIGADA.pdf_signat.pdf: santaeugeniadeberga.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--536b95",
@@ -20508,7 +20505,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/7002908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/Anunci_d_aprovacio_de_les_bases_i_la_convocatoria_per_a_la_contractacio_temporal_de_dos_llocs_de_treball.pdf (https://www.santaeugeniadeberga.cat/documents/Anunci_d_aprovacio_de_les_bases_i_la_convocatoria_per_a_la_contractacio_temporal_de_dos_llocs_de_treball.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/Anunci_d_aprovacio_de_les_bases_i_la_convocatoria_per_a_la_contractacio_temporal_de_dos_llocs_de_treball.pdf (https://www.santaeugeniadeberga.cat/documents/Anunci_d_aprovacio_de_les_bases_i_la_convocatoria_per_a_la_contractacio_temporal_de_dos_llocs_de_treball.pdf: santaeugeniadeberga.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b1962b",
@@ -20527,7 +20524,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/7002908",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/08_Anunci_Pla_Ocupacio_admesos_i_exclosos.pdf (https://www.santaeugeniadeberga.cat/documents/08_Anunci_Pla_Ocupacio_admesos_i_exclosos.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/08_Anunci_Pla_Ocupacio_admesos_i_exclosos.pdf (https://www.santaeugeniadeberga.cat/documents/08_Anunci_Pla_Ocupacio_admesos_i_exclosos.pdf: santaeugeniadeberga.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--345de6",
@@ -20546,7 +20543,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/6478275",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/Anunci1234567891011.pdf (https://www.santaeugeniadeberga.cat/documents/Anunci1234567891011.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/Anunci1234567891011.pdf (https://www.santaeugeniadeberga.cat/documents/Anunci1234567891011.pdf: santaeugeniadeberga.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bbe8e4",
@@ -20565,7 +20562,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/6478275",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/20160722121155042.pdf (https://www.santaeugeniadeberga.cat/documents/20160722121155042.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/20160722121155042.pdf (https://www.santaeugeniadeberga.cat/documents/20160722121155042.pdf: santaeugeniadeberga.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f85ea7",
@@ -20584,7 +20581,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/6371692",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/Anunci_convocatoria.pdf (https://www.santaeugeniadeberga.cat/documents/Anunci_convocatoria.pdf: santaeugeniadeberga.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.santaeugeniadeberga.cat/documents/Anunci_convocatoria.pdf (https://www.santaeugeniadeberga.cat/documents/Anunci_convocatoria.pdf: santaeugeniadeberga.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--6cc8ae",
@@ -21206,23 +21203,30 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a8ab64.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e2f17",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d10907",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08246",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/824600000/2025/d033184c-4159-470a-8873-e98e3779d99b/ACTA_PLE_2025_9_ORDINARI%2022%20DESEMBRE%202025%20.PDF",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/824600000/2025/d033184c-4159-470a-8873-e98e3779d99b/ACTA_PLE_2025_9_ORDINARI%2022%20DESEMBRE%202025%20.PDF",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 15391,
-   "pagines": 44,
-   "extraccio": "text-natiu",
-   "sha256": "6a406329c98bbe69b4c438f54f4ccd8719587f443b3a95445890d77d4afa4612",
+   "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de modificació pressupostària — 2/06 (BOPB 115)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060515/BOPB_20060515_095_096.pdf&1745958870adf70afa09555e790fb78262e328e8e6826de359cda828dc4bbe3c",
+   "data": "2006-05-15",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_05_20060515_BOPB_20060515_095_096.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/257750",
+   "paraules": 2253,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "f8a7d2e5cb80f9bd55c540a2ec8aec31d3d99edcf73343f3b7ce817939d78c9d",
    "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6e2f17.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d10907.md"
   }
  ],
- "pendents": 16
+ "pendents": 15
 }
