@@ -1,0 +1,67 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0c409c"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "17233"
+titol: "ANUNCI_PLE_11_JULIOL_2024"
+url: "http://vilobidonyar.cat/wp-content/uploads/2024/07/ANUNCI_PLE_11_JULIOL_2024.pdf"
+data: "2024-07-08"
+pdf: "http://vilobidonyar.cat/wp-content/uploads/2024/07/ANUNCI_PLE_11_JULIOL_2024.pdf"
+pagines: 2
+paraules: 465
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **A N U N C I** 
+
+D’acord amb el que disposa l’article 229.1 del Reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat pel Reial decret 2568/1986, de 28 de novembre, es fa públic que s’ha convocat **Sessió Ordinària del Ple de la Corporació, que es farà a la Sala dels Baixos de Can Roscada, el proper dia 11 DE JULIOL DE 2024 a les 20:00 hores,** amb el següent **ORDRE DEL DIA :** 
+
+- 1.- LECTURA I APROVACIÓ DE LES ACTES ANTERIORS (SESSIÓ ORDINÀRIA DEL 25 D'ABRIL DE 2024 I SESSIONS EXTRAORDINÀRIES DELS DIES 14 DE MAIG DE 2024 I 28 DE MAIG DE 2024) 
+
+- 2.- SUPERVISIÓ D’ÒRGANS DE GOVERN: 
+
+- 2.1.- DONAR CONEIXEMENT DE LES JUNTES DE GOVERN LOCAL 
+
+- 2.2.- DONAR CONEIXEMENT DELS DECRETS DE L’ALCALDIA 
+
+- 2.3.- DONAR COMPTE DE L'ACORD DE LA JUNTA DE GOVERN LOCAL DE DATA 25/06/2024 D'APROVACIÓ DE LES CERTIFICACIONS NÚMS. 8 I 9 I LIQUIDACIÓ DE LES OBRES DE REFORMA DE LA PLAÇA MAJOR DE SALITJA 
+
+- 2.4.- DONAR COMPTE DE L'EXECUCIÓ PRESSUPOSTÀRIA I DELS INFORMES DE TRESORERIA, LLEI DE LA MOROSITAT I PERÍODE MITJÀ DE PAGAMENT DEL PRIMER TRIMESTRE DE 2024 
+
+- 3.- PROPOSTES D'ACORD: 
+
+- 3.1.- APROVACIÓ DEFINITIVA DEL DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL (DUPROCIM) DE VILOBÍ D'ONYAR 
+
+- 3.2.- PROPOSTA D'APROVACIÓ DE LES DUES FESTES LOCALS DE VILOBÍ D'ONYAR PER L'ANY 2025 
+
+- 3.3.- PROPOSTA DE NOMENAMENT DE VILOBINENCA IL·LUSTRE 2024 
+
+- 3.4.- APROVACIÓ CONVENI DE DELEGACIÓ DE COMPETÈNCIES DELS AJUNTAMENTS DE VILOBÍ D'ONYAR I RIUDELLOTS DE LA SELVA AL CONSELL COMARCAL DE LA SELVA PER LA GESTIÓ ADMINISTRATIVA, TÈCNICA I URBANÍSTICA DEL SECTOR URBANÍSTIC CIM LA SELVA 
+
+- 3.5.DESESTIMAR AL·LEGACIONS I APROVAR DEFINITIVAMENT LA MODIFICACIÓ DE LA RELACIÓ DE PROPIETARIS, BÉNS I DRETS AFECTATS PER L'EXPROPIACIÓ MOTIVADA PER L'EXECUCIÓ DE LA VIA VERDA QUE CONNECTA LA ZONA DE L'EMPALME FINS A CAN TERRER 
+
+- 3.6.- APROVACIÓ DE RESOLUCIÓ DE CONVENI DE CESSIÓ ANTICIPADA DE TERRENYS, DESISTIMENT DE LA MPNSP I RECONEIXEMENT DEL DRET DE REVERSIÓ DE BENS CEDITS ANTICIPADAMENT AL SECTOR ADJACENT A LA ZONA ESPORTIVA MUNICIPAL 
+
+- 3.7.- APROVACIÓ COMPTE GENERAL EXERCICI 2023
+
+<!-- pàgina 2 -->
+
+- 3.8.MODIFICACIÓ ORDENANCES FISCALS NÚM. 14 TAXA PER A L'ASSISTÈNCIA I ESTADA A LA LLAR D'INFANTS I NÚM. 19 REGLAMENTACIÓ GENERAL DELS PREUS PÚBLICS 
+
+- 4.- ASSUMPTES URGENTS 
+
+- 5.- INFORMACIÓ SOBRE TEMES I GESTIONS MUNICIPALS 
+
+- 6.- TORN DE PRECS I PREGUNTES 
+
+De conformitat amb el que estableix l’article 70.1 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, la sessió serà pública. 
+
+Vilobí d’Onyar, a data de la signatura electrònica. 
+
+Lluís Salvi Camps, 
+
+Alcalde-president.
+
