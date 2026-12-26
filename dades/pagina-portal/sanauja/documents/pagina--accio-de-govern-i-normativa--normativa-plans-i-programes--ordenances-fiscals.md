@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25191"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/sanauja/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 66
+paraules: 112
 extraccio: "html"
 motor: "6"
 ---
@@ -36,3 +36,8 @@ Ordenances fiscals vigents.
 [10_OF núm.10_Taxa pel servei de piscina municipal](https://seu-e.cat/documents/3539823/18313910/OF+n%C3%BAm.10_Taxa+pel+servei+de+piscina+municipal.pdf/f63703a7-98bb-4dea-a6ae-ee7fad1c1be9)
 
 [11_OF núm.11_De guals i entrades de vehicles](https://seu-e.cat/documents/3539823/18313910/OF+n%C3%BAm.11_+Taxa+de+guals+i+entrades+de+vehicles.pdf/ab30c9f1-cf71-4127-8a59-4628a8d38658)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2025 | 2025-01-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18232677) | True |
+| Ordenances fiscals per a l'any 2024 | 2024-02-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16230101) | True |

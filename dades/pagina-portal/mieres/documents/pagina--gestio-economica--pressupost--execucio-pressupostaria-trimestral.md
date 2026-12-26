@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 186
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 “D’acord amb el que estableix l’article 11 de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern, les obligacions de publicitat activa han de ser proporcionals a la dimensió i capacitat de gestió de les administracions públiques. Així mateix, l’article 23 de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, preveu que l’execució pressupostària s’ha de sotmetre a control intern, però no obliga a la seva publicació periòdica en municipis de menys de 5.000 habitants.
 

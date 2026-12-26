@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43134"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/elrourell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-15"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 2041
+paraules: 2165
 extraccio: "html"
 motor: "6"
 ---
@@ -137,3 +137,12 @@ Cristina Andreu Domingo
 | Plaça d'auxiliar administrativa | 1 | 14-04-2023 | 15-05-2023 | 4313460009-2022-0000279 | [anunci.pdf](https://seu-e.cat/documents/3195647/0/anunci.pdf/bb2690aa-6f9c-4dd0-9162-d53892cffac0) | Concurs | Funcionari | C2 |  |  |  |  |  |  |  |
 | Contractació personal laboral temporal | 1 | 10-09-2020 | 04-10-2020 | 4313460009-2020-0000145 | [Decret contractació personal laboral temporal](https://seu-e.cat/documents/3195647/0/Decret+contractaci%C3%B3+personal+laboral+temporal/c452012e-7327-4e5d-ab12-4bf5f37f4faf) | Concurs | Laboral temporal |  |  |  |  |  |  |  |  |
 | PEÓ DE SERVEIS MÚLTIPLES | 1 |  |  |  | [Decret i Bases](https://seu-e.cat/documents/3195647/9762622/Decret+i+Bases/e8ccd8db-a774-4406-b360-ad0d00dcd5d9) | CONCURS DE VALORACIÓ DE MÈRITS | Laboral |  |  |  |  |  |  |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places d'Auxiliar administratiu | 2025-07-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19348588) | 2025-07-15T00:00:00 | 2025-05-21T00:00:00 |
+| Borsa de treball de places de Peó de Serveis múltiples | 2025-05-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18946819) | 2025-05-13T00:00:00 | 2025-03-04T00:00:00 |
+| 1 plaça de Peó de serveis múltiples | 2024-12-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16625585) | 2024-12-19T00:00:00 | 2024-11-13T00:00:00 |
+| 1 plaça de Peó de serveis múltiples | 2023-04-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12481670) | 2023-04-20T00:00:00 | 2023-01-18T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2023-04-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12481666) | 2023-04-14T00:00:00 | 2023-01-18T00:00:00 |
+| 1 plaça de Peó de serveis múltiples | 2018-07-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/133648) | 2018-07-03T00:00:00 | 2013-05-20T00:00:00 |
