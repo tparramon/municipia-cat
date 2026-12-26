@@ -1,0 +1,272 @@
+{
+ "municipi": {
+  "ine": "08182",
+  "nom": "Pont de Vilomara i Rocafort",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.elpont.cat",
+  "slug_portal": "elpontdevilomarairocafort"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.elpont.cat/ajuntament/participacio-ciutadana/pressupostos-participatius-2025-2026"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.elpont.cat/ajuntament/ordenances--normativa--protocols/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.elpont.cat/ajuntament/ple-municipal/ple-de-17-de-novembre-de-2026-ordinari.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.elpont.cat/ajuntament/ple-municipal/ple-de-21-de-desembre-de-2026-extraordinari.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.elpont.cat/ajuntament/ple-municipal"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.elpont.cat/ajuntament/resolucions-i-decrets"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.elpont.cat/ajuntament/ordenances--normativa--protocols"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 7,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 7,
+  "documents_text": 7,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 37403,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 109
+ },
+ "documents": [
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--652a78",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08182",
+   "titol": "Formulari per presentar les vostres propostes (fins al 15 d'octubre de 2025)",
+   "url": "https://www.elpont.cat/media/repository/noticies/2025/PV_Diptic_Recull_Pressupostos.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpont.cat/media/repository/noticies/2025/PV_Diptic_Recull_Pressupostos.pdf",
+   "dins_de": "https://www.elpont.cat/ajuntament/participacio-ciutadana/pressupostos-participatius-2025-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 220,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "216ddc43284405d3d0a22314bcc13bb0ef074b79f92418c0e695328c96ddf04d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--652a78.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--eec296",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08182",
+   "titol": "Relació de propostes acceptades i butlleta de votació (fins al 15 de desembre de 2025)",
+   "url": "https://www.elpont.cat/media/repository/noticies/2025/Propostes___Butlleta_votacio_.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpont.cat/media/repository/noticies/2025/Propostes___Butlleta_votacio_.pdf",
+   "dins_de": "https://www.elpont.cat/ajuntament/participacio-ciutadana/pressupostos-participatius-2025-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 354,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e4de44f5e42e14b369e0843727783115620c1115028127dc3b464940f362abcb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--eec296.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--8dabb7",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08182",
+   "titol": "Anunci de la present convocàtoria",
+   "url": "https://www.elpont.cat/media/repository/noticies/2025/PRESSUPOSTOS_PARTICIPATIUS_2025__convocatoria_.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpont.cat/media/repository/noticies/2025/PRESSUPOSTOS_PARTICIPATIUS_2025__convocatoria_.pdf",
+   "dins_de": "https://www.elpont.cat/ajuntament/participacio-ciutadana/pressupostos-participatius-2025-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2847,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "11c080d92fe84fd5ba5b9777105eb4a677ff5f1db962680ccd1a15bc4d16812e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8dabb7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6a939",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08182",
+   "titol": "00. Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipals_2026",
+   "url": "https://www.elpont.cat/media/repository/ordenances_fiscals/2026/00_2026_-_ORDENANcA_GENERAL_DE_GESTIo__LIQUIDACIo__INSPECCIo_I_RECAPTACIo_DELS_INGRESSOS_DE_DRET_PuBLIC_MUNICIPALS.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpont.cat/media/repository/ordenances_fiscals/2026/00_2026_-_ORDENANcA_GENERAL_DE_GESTIo__LIQUIDACIo__INSPECCIo_I_RECAPTACIo_DELS_INGRESSOS_DE_DRET_PuBLIC_MUNICIPALS.pdf",
+   "dins_de": "https://www.elpont.cat/ajuntament/ordenances--normativa--protocols/ordenances-fiscals/00-ordenanca-general-de-gestio-liquidacio-inspeccio-i-recaptacio-dels-ingressos-de-dret-public-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18770,
+   "pagines": 51,
+   "extraccio": "text-natiu",
+   "sha256": "2e5cb4463e376c23ca7cca8132d50563256fecbafbb009d72d71798e902a4d68",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f6a939.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "0"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "00. Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipals_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c8d6d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08182",
+   "titol": "01. Impost sobre Béns Immobles (IBI)_2026",
+   "url": "https://www.elpont.cat/media/repository/ordenances_fiscals/2026/01_2026_-_IMPOST_SOBRE_BeNS_IMMOBLES.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpont.cat/media/repository/ordenances_fiscals/2026/01_2026_-_IMPOST_SOBRE_BeNS_IMMOBLES.pdf",
+   "dins_de": "https://www.elpont.cat/ajuntament/ordenances--normativa--protocols/ordenances-fiscals/01-impost-sobre-bens-immobles-ibi.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7856,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "4d838230d8b455370b2b426fbc5ebbf458bd8f1374b4f043ce18647e89c9de89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c8d6d.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "01. Impost sobre Béns Immobles (IBI)_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f87dd4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08182",
+   "titol": "02. Impost d'Activitats Econòmiques (IAE)_2026",
+   "url": "https://www.elpont.cat/media/repository/ordenances_fiscals/2026/02_2026_-_IMPOST_D_ACTIVITATS_ECONoMIQUES.pdf",
+   "data": "2026",
+   "pdf": "https://www.elpont.cat/media/repository/ordenances_fiscals/2026/02_2026_-_IMPOST_D_ACTIVITATS_ECONoMIQUES.pdf",
+   "dins_de": "https://www.elpont.cat/ajuntament/ordenances--normativa--protocols/ordenances-fiscals/02-impost-dactivitats-economiques-iae.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3675,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "8e28c84e93057ab2a64b81ab7445c02a6a61219309a6b1cd84d917f892b98ea1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f87dd4.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "02. Impost d'Activitats Econòmiques (IAE)_2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7e812",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08182",
+   "titol": "03. Impost sobre Vehicles de Tracció Mecànica (IVTM)_2025",
+   "url": "https://www.elpont.cat/media/repository/ordenances_fiscals/2025/03_2025_-_IMPOST_SOBRE_VEHICLES_DE_TRACCIo_MECaNICA.pdf",
+   "data": "2025",
+   "pdf": "https://www.elpont.cat/media/repository/ordenances_fiscals/2025/03_2025_-_IMPOST_SOBRE_VEHICLES_DE_TRACCIo_MECaNICA.pdf",
+   "dins_de": "https://www.elpont.cat/ajuntament/ordenances--normativa--protocols/ordenances-fiscals/03-impost-sobre-vehicles-de-traccio-mecanica-ivtm.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3681,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "1e047aa65681d087b9dd9086e51dafaa6f0346234701ea0811f6b299c0dca82b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7e812.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "03. Impost sobre Vehicles de Tracció Mecànica (IVTM)_2025"
+   }
+  }
+ ],
+ "pendents": 75,
+ "en_curs": true
+}

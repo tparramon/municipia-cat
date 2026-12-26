@@ -1,0 +1,39 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6fbeec"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43109"
+titol: "NOTA INFORMATIVA COBRO REBUTS 2018 BASE"
+url: "https://www.poblamafumet.cat/wp-content/uploads/NOTA-INFORMATIVA-COBRO-REBUTS-2018-BASE.pdf"
+data: "2018-02-14"
+pdf: "https://www.poblamafumet.cat/wp-content/uploads/NOTA-INFORMATIVA-COBRO-REBUTS-2018-BASE.pdf"
+pagines: 1
+paraules: 231
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>NOTA INFORMATIVA:</u>** 
+
+**US COMUNIQUEM QUE A PARTIR DE GENER DE 2018,  LA GESTIÓ DE COBRAMENT DE REBUTS DE L’O.A. LLAR D’INFANTS L’ESQUIROL, LA FARÀ BASE-GESTIÓ D’INGRESSOS. ELS PERÍODES DE PAGAMENT SERAN ELS SEGÜENTS:** 
+
+|**PERÍODE**|**PERÍODE VOLUNTÀRIA**|**DATA CÀRREC BANC**|
+|---|---|---|
+|GENER|29/01/2018 AL 29/03/2018|15/02/2018|
+|FEBRER|28/02/2018 AL 30/04/2018|15/03/2018|
+|MARÇ|29/03/2018 AL 31/05/2018|16/04/2018|
+|ABRIL|27/04/2018 AL 29/06/2018|15/05/2018|
+|MAIG|31/05/2018 AL 31/07/2018|15/06/2018|
+|JUNY|29/06/2018 AL 31/08/2018|16/07/2018|
+|JULIOL|27/07/2018 AL 28/09/2018|16/08/2018|
+|AGOST|31/08/2018 AL 31/10/2018|14/09/2018|
+|SETEMBRE|28/09/2018 AL 30/11/2018|15/10/2018|
+|OCTUBRE|31/10/2018 AL 31/12/2018|15/11/2018|
+|NOVEMBRE|30/11/2018 AL 31/01/2019|14/12/2018|
+|DESEMBRE|28/12/2018 AL 28/02/2019|15/01/2019|
+
+
+**US INFORMEM  QUE SI PER ALGUN MOTIU NO ES CARREGA EL REBUT EN LA DATA ESTABLERTA A LA TAULA, PODEU FER L’INGRÉS DINS DEL PERÍODE DE VOLUNTÀRIA, DEMANANT CARTA D'ABONAMENT A QUALSEVOL OFICINA DE BASE GESTIÓ** **<u>D'INGRESSSOS O BÉ TRUCANT AL TEL. 977 253 411.</u>**
+
