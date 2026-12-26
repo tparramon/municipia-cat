@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 520,
+  "total": 555,
   "pagines": 135,
-  "pagines_text": 49,
-  "documents": 385,
-  "documents_text": 236,
-  "sense_text": 86,
+  "pagines_text": 50,
+  "documents": 420,
+  "documents_text": 271,
+  "sense_text": 85,
   "errors": 147,
-  "paraules": 611996,
-  "actualitzat": "2026-12-18",
-  "seccions_amb_data": 48,
+  "paraules": 1243648,
+  "actualitzat": "2026-12-26",
+  "seccions_amb_data": 49,
   "seccions_antigues": 2,
   "actualitzat_propi": "2022-11-25",
   "seccions_propies_amb_data": 14,
-  "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 1034
+  "actualitzat_extern": "2026-12-26",
+  "pagines_pdf": 2465
  },
  "documents": [
   {
@@ -65,6 +65,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "titol": "Actes de Ple",
+   "data": "2026-12-26",
+   "font_ens": "https://presidencia.gencat.cat",
+   "paraules": 1275,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa",
@@ -78,6 +94,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "titol": "Convocatòries de sessions del Ple",
+   "data": "2026-12-26",
+   "font_ens": null,
+   "paraules": 1592,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
   },
   {
    "classe": "pagina",
@@ -142,6 +174,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "titol": "Resolucions i decrets",
+   "data": "2022-03-07",
+   "font_ens": "Propi ens",
+   "paraules": 287,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
   },
   {
    "classe": "pagina",
@@ -321,6 +369,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "titol": "Ordenances reguladores i reglaments",
+   "data": "2026-12-25",
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 280,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -334,6 +398,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
+   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals",
+   "titol": "Plecs de clàusules generals",
+   "data": "2021-12-28",
+   "font_ens": "Propi ens",
+   "paraules": 46,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals.md"
   },
   {
    "classe": "pagina",
@@ -433,6 +513,38 @@
   },
   {
    "classe": "pagina",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "titol": "Ajuts atorgats",
+   "data": "2021-10-26",
+   "font_ens": "Propi ens",
+   "paraules": 94,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats.md"
+  },
+  {
+   "classe": "pagina",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "titol": "Convenis de col·laboració",
+   "data": "2020-01-07",
+   "font_ens": "Propi ens",
+   "paraules": 146,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-urbanistics",
@@ -494,6 +606,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
+   "titol": "Subvencions atorgades",
+   "data": "2019-12-02",
+   "font_ens": null,
+   "paraules": 279,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades.md"
   },
   {
    "classe": "pagina",
@@ -593,6 +721,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors",
+   "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-de-licitadors",
+   "titol": "Registre de licitadors",
+   "data": "2021-10-25",
+   "font_ens": "Propi ens",
+   "paraules": 0,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
+  },
+  {
+   "classe": "pagina",
    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/resolucions-de-recursos-actes-de-desistiment-renuncia-i-resolucio-de-contractes",
@@ -625,6 +769,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
+   "titol": "Licitacions en tràmit (perfil de contractant)",
+   "data": "2026-10-18",
+   "font_ens": "https://contractaciopublica.gencat.cat",
+   "paraules": 7100,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/modificacions-de-contractes",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/modificacions-de-contractes",
@@ -638,6 +798,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "titol": "Registre de factures",
+   "data": "2020-01-15",
+   "font_ens": "Propi ens",
+   "paraules": 256,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures.md"
   },
   {
    "classe": "pagina",
@@ -801,6 +977,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+   "id": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
+   "titol": "Inventari de vehicles oficials",
+   "data": "2022-03-07",
+   "font_ens": null,
+   "paraules": 48,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni",
@@ -846,6 +1038,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "id": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "titol": "Execució pressupostària trimestral",
+   "data": "2022-04-08",
+   "font_ens": "Propi ens",
+   "paraules": 45,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral.md"
   },
   {
    "classe": "pagina",
@@ -942,6 +1150,22 @@
    "extraccio": "html",
    "estat": "extret",
    "fitxer": "documents/pagina--gestio-economica--pressupost--modificacio-de-pressupostos.md"
+  },
+  {
+   "classe": "pagina",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost",
+   "id": "pagina--gestio-economica--pressupost--pressupost",
+   "titol": "Pressupost",
+   "data": "2019-12-03",
+   "font_ens": "Propi ens",
+   "paraules": 0,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "sense-text",
+   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
    "classe": "pagina",
@@ -1054,6 +1278,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "titol": "Convocatòries de personal",
+   "data": "2026-12-24",
+   "font_ens": "https://cido.diba.cat/",
+   "paraules": 281,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal.md"
   },
   {
    "classe": "pagina",
@@ -1230,6 +1470,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
+   "titol": "Competències i funcions",
+   "data": "2020-01-17",
+   "font_ens": "Propi ens",
+   "paraules": 353,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
   },
   {
    "classe": "pagina",
@@ -1425,6 +1681,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+   "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals",
+   "titol": "Grups polítics/municipals",
+   "data": "2020-01-17",
+   "font_ens": "Propi ens",
+   "paraules": 87,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
@@ -1454,6 +1726,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
+   "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades",
+   "titol": "Delegat/da de Protecció de Dades",
+   "data": "2022-11-25",
+   "font_ens": "Propi ens",
+   "paraules": 586,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
   },
   {
    "classe": "pagina",
@@ -1697,6 +1985,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana",
+   "id": "pagina--serveis-i-tramits--serveis--atencio-ciutadana",
+   "titol": "Atenció ciutadana",
+   "data": "2026-12-23",
+   "font_ens": "https://municat.gencat.cat",
+   "paraules": 447,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--serveis--atencio-ciutadana.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "serveis-i-tramits/serveis/calendari-dies-inhabils",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/serveis/calendari-dies-inhabils",
@@ -1729,6 +2033,22 @@
   },
   {
    "classe": "pagina",
+   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals",
+   "id": "pagina--serveis-i-tramits--serveis--equipaments-municipals",
+   "titol": "Equipaments municipals",
+   "data": "2020-01-17",
+   "font_ens": "Propi ens",
+   "paraules": 104,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--serveis--equipaments-municipals.md"
+  },
+  {
+   "classe": "pagina",
    "seccio": "serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments",
    "ine": "17055",
    "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments",
@@ -1758,6 +2078,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "serveis-i-tramits/tramits/factures-electroniques",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques",
+   "id": "pagina--serveis-i-tramits--tramits--factures-electroniques",
+   "titol": "Factures electròniques",
+   "data": "2016-09-27",
+   "font_ens": "Propi ens",
+   "paraules": 34,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--factures-electroniques.md"
   },
   {
    "classe": "pagina",
@@ -1822,6 +2158,22 @@
    "extraccio": "html",
    "estat": "sense-text",
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
+  },
+  {
+   "classe": "pagina",
+   "seccio": "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
+   "ine": "17055",
+   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
+   "id": "pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica",
+   "titol": "Sol·licitud d'accés a la informació pública",
+   "data": "2022-11-24",
+   "font_ens": "Propi ens",
+   "paraules": 48,
+   "pagines": 1,
+   "format": "html",
+   "extraccio": "html",
+   "estat": "extret",
+   "fitxer": "documents/pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica.md"
   },
   {
    "classe": "pagina",
@@ -5911,358 +6263,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes--1ea733.md"
   },
   {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "titol": "Actes de Ple",
-   "data": "2026-12-13",
-   "font_ens": "https://presidencia.gencat.cat",
-   "paraules": 69,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "titol": "Convocatòries de sessions del Ple",
-   "data": "2026-12-13",
-   "font_ens": null,
-   "paraules": 286,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "id": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "titol": "Resolucions i decrets",
-   "data": "2022-03-07",
-   "font_ens": "Propi ens",
-   "paraules": 287,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "titol": "Ordenances reguladores i reglaments",
-   "data": "2026-12-11",
-   "font_ens": "https://cido.diba.cat/",
-   "paraules": 79,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
-   "id": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals",
-   "titol": "Plecs de clàusules generals",
-   "data": "2021-12-28",
-   "font_ens": "Propi ens",
-   "paraules": 46,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
-   "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
-   "titol": "Ajuts atorgats",
-   "data": "2021-10-26",
-   "font_ens": "Propi ens",
-   "paraules": 80,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "titol": "Convenis de col·laboració",
-   "data": "2020-01-07",
-   "font_ens": "Propi ens",
-   "paraules": 146,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "id": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "titol": "Subvencions atorgades",
-   "data": "2019-12-02",
-   "font_ens": null,
-   "paraules": 250,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/registre-de-licitadors",
-   "id": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--registre-de-licitadors",
-   "titol": "Registre de licitadors",
-   "data": "2021-10-25",
-   "font_ens": "Propi ens",
-   "paraules": 0,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
-  },
-  {
-   "classe": "pagina",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-   "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant",
-   "titol": "Licitacions en tràmit (perfil de contractant)",
-   "data": "2026-10-18",
-   "font_ens": "https://contractaciopublica.gencat.cat",
-   "paraules": 0,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
-  },
-  {
-   "classe": "pagina",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "id": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "titol": "Registre de factures",
-   "data": "2020-01-15",
-   "font_ens": "Propi ens",
-   "paraules": 256,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials",
-   "id": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "titol": "Inventari de vehicles oficials",
-   "data": "2022-03-07",
-   "font_ens": null,
-   "paraules": 34,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "id": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "titol": "Execució pressupostària trimestral",
-   "data": "2022-04-08",
-   "font_ens": "Propi ens",
-   "paraules": 45,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost",
-   "id": "pagina--gestio-economica--pressupost--pressupost",
-   "titol": "Pressupost",
-   "data": "2019-12-03",
-   "font_ens": "Propi ens",
-   "paraules": 0,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "sense-text",
-   "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "id": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "titol": "Convocatòries de personal",
-   "data": "2026-12-12",
-   "font_ens": "https://cido.diba.cat/",
-   "paraules": 171,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "id": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
-   "titol": "Competències i funcions",
-   "data": "2020-01-17",
-   "font_ens": "Propi ens",
-   "paraules": 131,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
-   "id": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals",
-   "titol": "Grups polítics/municipals",
-   "data": "2020-01-17",
-   "font_ens": "Propi ens",
-   "paraules": 27,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades",
-   "id": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades",
-   "titol": "Delegat/da de Protecció de Dades",
-   "data": "2022-11-25",
-   "font_ens": "Propi ens",
-   "paraules": 455,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana",
-   "id": "pagina--serveis-i-tramits--serveis--atencio-ciutadana",
-   "titol": "Atenció ciutadana",
-   "data": "2026-12-13",
-   "font_ens": "https://municat.gencat.cat",
-   "paraules": 35,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--atencio-ciutadana.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/serveis/equipaments-municipals",
-   "id": "pagina--serveis-i-tramits--serveis--equipaments-municipals",
-   "titol": "Equipaments municipals",
-   "data": "2020-01-17",
-   "font_ens": "Propi ens",
-   "paraules": 87,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--serveis--equipaments-municipals.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "serveis-i-tramits/tramits/factures-electroniques",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/tramits/factures-electroniques",
-   "id": "pagina--serveis-i-tramits--tramits--factures-electroniques",
-   "titol": "Factures electròniques",
-   "data": "2016-09-27",
-   "font_ens": "Propi ens",
-   "paraules": 34,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--factures-electroniques.md"
-  },
-  {
-   "classe": "pagina",
-   "seccio": "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
-   "ine": "17055",
-   "url": "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
-   "id": "pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica",
-   "titol": "Sol·licitud d'accés a la informació pública",
-   "data": "2022-11-24",
-   "font_ens": "Propi ens",
-   "paraules": 45,
-   "pagines": 1,
-   "format": "html",
-   "extraccio": "html",
-   "estat": "extret",
-   "fitxer": "documents/pagina--serveis-i-tramits--tramits--sol-licitud-d-acces-a-la-informacio-publica.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8ddf0b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -7828,7 +7828,11 @@
    "sha256": "044b07a209705826f91c4880be3741acf9676688b7bf21af8f814995f0a21411",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5a8678.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5a8678.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8ed583",
@@ -7846,7 +7850,11 @@
    "sha256": "e4495bd43184381fffdb66c23cd315e568186398827f3ad054196f02b6b14b3e",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8ed583.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8ed583.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e89b4c",
@@ -7864,7 +7872,11 @@
    "sha256": "373960b0822e5b3883681061372d538a90f7f39800d125b09a72f9b510f032fe",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e89b4c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e89b4c.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6facf9",
@@ -7882,7 +7894,11 @@
    "sha256": "f72f9f922eccd78bc793ca91f6738b4e0d5bade7d465ed99066e7c22d628932e",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6facf9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6facf9.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--58b0ca",
@@ -7900,7 +7916,11 @@
    "sha256": "17996a693245a9e77fc69f33cc36e3c203ac889e65ed1361b688e8cba35c78c4",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--58b0ca.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--58b0ca.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d13d90",
@@ -7918,7 +7938,11 @@
    "sha256": "2d81d79cd1eba37d691d8ae5b3008758f07e4642a10ed89d518d5031fb781d2c",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d13d90.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d13d90.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c7cfd1",
@@ -7936,7 +7960,11 @@
    "sha256": "d112f649f8b73a0e95a1d3bb25d3ee9120dde56c8e6eae031db42792361c00ae",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c7cfd1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c7cfd1.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0c12b3",
@@ -7954,7 +7982,11 @@
    "sha256": "ecdb2dc845752752ac1a97ddd7dafdc239bb1028d193d5dd2306c3d05d898def",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0c12b3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0c12b3.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4442f2",
@@ -7972,7 +8004,11 @@
    "sha256": "3f93b43d0dac82b3be93ad84c986a7da113fc0e47a2c482d000e31d779ad3506",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4442f2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4442f2.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--04dcff",
@@ -7990,7 +8026,11 @@
    "sha256": "c04c5ca46ebad386b0614d3bf6c3f3db8db78af0c54792f586ddfb5d2b575e78",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--04dcff.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--04dcff.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3c3493",
@@ -8008,7 +8048,11 @@
    "sha256": "6cf442da1bdd6d1c8eb638dab62c50a093f8610005bfe8950c7394c9ec5221d7",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3c3493.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3c3493.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d40a57",
@@ -8026,7 +8070,11 @@
    "sha256": "2e48ebbd69530906b3a9e92d3ebae00c414cbe39748f17e2726337d12525023d",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d40a57.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d40a57.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6283ac",
@@ -8044,7 +8092,11 @@
    "sha256": "1a0e4522793a7e96a28ca0fd260c946dcacb8759ef10b78449f7fd836d7bf1c7",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6283ac.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6283ac.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d63a75",
@@ -8062,7 +8114,11 @@
    "sha256": "4b6a56cf58b02b81d9cd2c59333b9ed54cdce86cf5aebcaeeba3a54ea0b56f8a",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d63a75.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d63a75.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3769a4",
@@ -8080,7 +8136,11 @@
    "sha256": "a9b1f9650c8d41d35414dd5868af53997c640167bde42173ba36ccee98164453",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3769a4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3769a4.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--81cd52",
@@ -8112,7 +8172,11 @@
    "sha256": "d7a2d3db0e9b075c7caac0b8a6895a65929428c08fdd580b6c11f44b70ff3a4e",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b26093.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b26093.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d964df",
@@ -8130,7 +8194,11 @@
    "sha256": "b1567b7111898e579b98256948120e172d73c0437de30c6de95b15cf1ba5fc53",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d964df.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d964df.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8b0591",
@@ -8148,7 +8216,11 @@
    "sha256": "36e86608c97837161906d1b1804de51d6e98b8793151992cd027a443db69119a",
    "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8b0591.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8b0591.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--dab90b",
@@ -8166,7 +8238,11 @@
    "sha256": "cc73d701524ef75546e4ae01e2e8ad3d243744cb4602eb62817df6ce617aa532",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--dab90b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--dab90b.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6b84b6",
@@ -8184,7 +8260,11 @@
    "sha256": "0133fb5a3d5982a24104aa409db0ca995307ccc3b494ac1d28fe4f21e1326c08",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6b84b6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6b84b6.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a46697",
@@ -8202,7 +8282,11 @@
    "sha256": "b28939017a1976ccab520245882ad26e2ce98a0ca84908d582eb8d5d441b4778",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a46697.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a46697.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e5264f",
@@ -8220,7 +8304,11 @@
    "sha256": "69da9c1fb98557cb835c9eac0c2ed3630ba2a67b24b459dff2522d9b58b2114b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e5264f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e5264f.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--55b572",
@@ -8238,7 +8326,11 @@
    "sha256": "ffcf809ab82dabe58a8130a71c173d4d114bc0fc45fa2ee975f32bc1b8d6a6d1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--55b572.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--55b572.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--009374",
@@ -8256,7 +8348,11 @@
    "sha256": "51329baa3324f673974a48b3c6718c39260d6dc05c8858b99225132fe42bf120",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--009374.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--009374.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f3c242",
@@ -8274,7 +8370,11 @@
    "sha256": "69ad0ad9074e18f48df8c775326e524e1e166fb1f6f42ce5dd7dd0fd63509b23",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f3c242.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f3c242.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c7730e",
@@ -8292,7 +8392,11 @@
    "sha256": "b1e1bbe3b871b53e2d86fc0adc1d6616d25c062cf88c5824c6faed2e32c2f54a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c7730e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c7730e.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--75a880",
@@ -8310,7 +8414,11 @@
    "sha256": "d31c590fe756a67484bdc708dcdc886672db456717fb62984ad636975fe2c536",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--75a880.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--75a880.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0fdfdc",
@@ -8328,7 +8436,11 @@
    "sha256": "160c5b0f1720ad2d252cae6d77c8db613e72620d3bc4cebef40b04d32b07a39e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0fdfdc.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0fdfdc.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--034ec3",
@@ -8346,7 +8458,11 @@
    "sha256": "ef7fea567be78f88d3cc4e064b0dcaf96f86fee7990d3902b4804fe6883c0a9e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--034ec3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--034ec3.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5318d4",
@@ -8364,7 +8480,11 @@
    "sha256": "3ceed07205bbc372797df8cec0df60c4a8bc854eb848efc2e694e51548ea54eb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5318d4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5318d4.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ca1718",
@@ -8382,7 +8502,11 @@
    "sha256": "9f7dd71be7dd98f7d26d38a46202df02507e2b222f53fe244c2535924c3ad5e3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ca1718.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ca1718.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7a558e",
@@ -8400,7 +8524,11 @@
    "sha256": "464e17b9f353370f0c912117ca043ae9f8d10552edd79b7e1aed7b3091a8d4cd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7a558e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7a558e.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--105e4e",
@@ -8418,7 +8546,11 @@
    "sha256": "05c07660c237c6bef9a2f0a46ecfebc9a06e5de17a818fa1801f21e6efa566ee",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--105e4e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--105e4e.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2fc110",
@@ -8436,7 +8568,11 @@
    "sha256": "d243b2d097053772d1c204d46a449b636bf31de242399bfa6e37cbc493d8ab46",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2fc110.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2fc110.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f524b4",
@@ -8454,7 +8590,11 @@
    "sha256": "9b313e43947aa6df06b312bd69cff13bf894e0433b66e5356d36006ed6654a3c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f524b4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f524b4.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b8e4a6",
@@ -8472,7 +8612,11 @@
    "sha256": "3c8b59ba94d34097aea7439549028c8cb234d5e8438738dafb6148be6421ec4d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b8e4a6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b8e4a6.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3ce2ad",
@@ -8490,7 +8634,11 @@
    "sha256": "7cdde3c30eaf29fc8530353d9f106e120c6e2726da5126728d5a38d43189aab1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3ce2ad.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3ce2ad.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9b59ab",
@@ -8508,7 +8656,11 @@
    "sha256": "eec26ac8d5aab2a0ba3c014b3274dd3215e5e1fd0932e5a8e01482422a5a951b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9b59ab.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9b59ab.md",
+   "seccions": [
+    "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+   ]
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--345e78",
@@ -9628,7 +9780,641 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades--a15af1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e13732",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2026/94470db1-d00b-4309-a57d-d9741709a935/Acta%20Ple%20Extraordinari%2003-11-26.pdf",
+   "data": "2003-11-26",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2026/94470db1-d00b-4309-a57d-d9741709a935/Acta%20Ple%20Extraordinari%2003-11-26.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 586,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "325c087107c391f7109e5328ce65cba56d5b98a11f737d1bc9d52e020b7dfc83",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e13732.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--889ce2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2026/3c636779-bb68-4fda-9a5e-c88c0218827a/Acta%20Ple%20Ordinari%2003-11-26.pdf",
+   "data": "2003-11-26",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2026/3c636779-bb68-4fda-9a5e-c88c0218827a/Acta%20Ple%20Ordinari%2003-11-26.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 28842,
+   "pagines": 72,
+   "extraccio": "text-natiu",
+   "sha256": "73c3380dddc503d568b79f443b93d82771bf0860fbd00597a21768757c9c22eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--889ce2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--711dba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2026/7e98e106-01ed-43fd-9835-a14b04ba74e7/Acta%20Ple%20Ordinari%2023-07-26.pdf",
+   "data": "2023-07-26",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2026/7e98e106-01ed-43fd-9835-a14b04ba74e7/Acta%20Ple%20Ordinari%2023-07-26.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 32369,
+   "pagines": 81,
+   "extraccio": "text-natiu",
+   "sha256": "9192754fc284fa269fa085561da6b2435a7c476c20099643e40c5df491036a81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--711dba.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ba0b53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2026/0b6ac3ff-acaa-4942-89b4-5857e5a232a0/Acta%20Ple%20Extraordinari%2021.04.26.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2026/0b6ac3ff-acaa-4942-89b4-5857e5a232a0/Acta%20Ple%20Extraordinari%2021.04.26.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 7848,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "b1391d931777d887393e4d7b1ae18b059782829d37cb0ac2d6533ebb7aedd90e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ba0b53.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1b3888",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2026/7292e365-9042-4df4-a7c2-71dbc7e5cff0/Acta%20Ple%20Ordinari%2007.05.26.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2026/7292e365-9042-4df4-a7c2-71dbc7e5cff0/Acta%20Ple%20Ordinari%2007.05.26.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 21938,
+   "pagines": 53,
+   "extraccio": "text-natiu",
+   "sha256": "bac386a082c9c5f966d7e096b240ab43b72ba8ab41eebc86549bac7962b5ee5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1b3888.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--06d3d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2026/0cf3ced3-239f-4a10-b4bd-17e22d72cf68/Acta%20Ple%20Ordinari%2026.02.26.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2026/0cf3ced3-239f-4a10-b4bd-17e22d72cf68/Acta%20Ple%20Ordinari%2026.02.26.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 16970,
+   "pagines": 46,
+   "extraccio": "text-natiu",
+   "sha256": "2dde72cf38adee3332d45d2728e4bbedc599e465f711ab1d32f3aa45537371fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--06d3d7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6500be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2025/80190595-e965-4de2-8fce-4964ff3676eb/Acta%20Ple%20Ordinari%2018.12.25.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2025/80190595-e965-4de2-8fce-4964ff3676eb/Acta%20Ple%20Ordinari%2018.12.25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 13902,
+   "pagines": 37,
+   "extraccio": "text-natiu",
+   "sha256": "6f4f9657fb0040f0226909bd868ca9e2f28ecb8eedfe2c4f77515b80941fbeb9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6500be.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--abf9e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2025/9ced1c29-f507-4d32-91b3-38d6fdb4a98d/Ple.23.10.25.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2025/9ced1c29-f507-4d32-91b3-38d6fdb4a98d/Ple.23.10.25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 27333,
+   "pagines": 71,
+   "extraccio": "text-natiu",
+   "sha256": "7b60dafba02b13e16aa0bcad93730193f3ad3f36126db850f2e22385f7b54b6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--abf9e3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc0249",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2025/b794184e-087c-40f5-a81e-ad7454b64f5b/Acta%20Ple%20Ordinari%2024-07-25.pdf",
+   "data": "2024-07-25",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2025/b794184e-087c-40f5-a81e-ad7454b64f5b/Acta%20Ple%20Ordinari%2024-07-25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 21692,
+   "pagines": 53,
+   "extraccio": "mixt",
+   "sha256": "43141fa8962d4870e4ea9b496f5d79f21095f2bdcdce269247a4235ed161d757",
+   "format": "pdf",
+   "avisos": "1 de 53 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc0249.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bf980d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2025/b6850953-8922-4e13-8201-2a30c0451395/PLE_Extraord.24.04.25.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2025/b6850953-8922-4e13-8201-2a30c0451395/PLE_Extraord.24.04.25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 10570,
+   "pagines": 31,
+   "extraccio": "text-natiu",
+   "sha256": "161ce9c891c1a731d3a61308603ea3bc114cfd1bdb4c79071c39276cadbe6444",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bf980d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--080e28",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2025/51cdd649-3a66-4ef4-a5ec-b0d2b0625402/Ple%2022.05.25.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2025/51cdd649-3a66-4ef4-a5ec-b0d2b0625402/Ple%2022.05.25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 26095,
+   "pagines": 62,
+   "extraccio": "text-natiu",
+   "sha256": "3ebb80be2d6fef2eb90110a0d240a56201eb2ffcf73dad0eb000061733c08b28",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--080e28.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--308352",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2024/5d2a58f2-1446-41b6-b898-ecb83389a0e9/Ple.19.12.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2024/5d2a58f2-1446-41b6-b898-ecb83389a0e9/Ple.19.12.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 17010,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "26feba82a2c235934e89e810f5ce0b8b9a75a18f53f474c9738f6b1084a4bf96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--308352.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e23113",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2025/5bbbf78b-dc80-4c5e-ada2-59634c6cb82e/Ple%2020.02.25.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2025/5bbbf78b-dc80-4c5e-ada2-59634c6cb82e/Ple%2020.02.25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 31463,
+   "pagines": 82,
+   "extraccio": "text-natiu",
+   "sha256": "cc220e3c6115c1cd727e9a22423a46d8eece991b3113c876ce906a8ae5215a31",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e23113.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8c9b02",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2024/606c46d6-4112-4df0-b134-90a9b7cf20ef/Ple%2025.07.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2024/606c46d6-4112-4df0-b134-90a9b7cf20ef/Ple%2025.07.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 28890,
+   "pagines": 58,
+   "extraccio": "text-natiu",
+   "sha256": "a0837cad3958e52cc6e091e5e018d1250d5488cd7b6ff6a83afde6fe414fe18d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8c9b02.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f8430c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2024/92862a52-89f0-492e-bf57-771cdd272ee8/Ple.17.10.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2024/92862a52-89f0-492e-bf57-771cdd272ee8/Ple.17.10.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 39077,
+   "pagines": 85,
+   "extraccio": "mixt",
+   "sha256": "a7cfc1e10b000511284d7445610b1d3c96a05139368867a8b441f72446937af9",
+   "format": "pdf",
+   "avisos": "6 de 85 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f8430c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ebd34b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2024/36428740-ce33-4684-9462-233fbf73fc26/Ple%2023.05.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2024/36428740-ce33-4684-9462-233fbf73fc26/Ple%2023.05.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 42092,
+   "pagines": 89,
+   "extraccio": "text-natiu",
+   "sha256": "472e7e0cd6e7307963740f964b31e09989e664c57b84277dbaaa6727a16aa7ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ebd34b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e4a67f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2024/fe535770-0a17-4dfb-af98-d908684c1523/PLE%20Extraord.Eleccions%2011.05.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2024/fe535770-0a17-4dfb-af98-d908684c1523/PLE%20Extraord.Eleccions%2011.05.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 335,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8fdb7716a4fba532798293dc0536f4c28d1e13fdfed3093610aabfe5c4ecc5aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e4a67f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6439f5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2024/53f4e27a-60da-41e7-808d-f7da19b07c94/PLE%20Extraord.Elec%2016.04.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2024/53f4e27a-60da-41e7-808d-f7da19b07c94/PLE%20Extraord.Elec%2016.04.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 340,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a334d9b43e32847cc5ba651901922290e3c97204ef8452e8155227fae9335a9f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6439f5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d517c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2024/0b486d47-969c-4838-b59d-31cb59bf9556/PLE%20Extraord.18.04.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2024/0b486d47-969c-4838-b59d-31cb59bf9556/PLE%20Extraord.18.04.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3952,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "812de53c397418e96bd023747e65cd8adca093ae16d59a00ee3c91e8f411c172",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d517c4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--70e690",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/ff5792f2-5375-4619-860f-0a91dcb9f551/Ple.21.12.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/ff5792f2-5375-4619-860f-0a91dcb9f551/Ple.21.12.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 22915,
+   "pagines": 51,
+   "extraccio": "text-natiu",
+   "sha256": "b65cec2cd9fb661ec22d4cd7c910be875ba9b5399d7a86a781eb2ad674b62301",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--70e690.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c1abd3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/26bd7c1c-2940-486c-9e7f-0b5f4af0941d/PLE%20Extraord.23.11.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/26bd7c1c-2940-486c-9e7f-0b5f4af0941d/PLE%20Extraord.23.11.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 629,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4736682c09d590fec9cb579932fa603d3e9b7ab4f9e9a616052c0fb3f9f25824",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c1abd3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--945f29",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2024/8c4b6a6d-4ffc-4c65-b7e1-56ffec7b2635/Ple%2015.02.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2024/8c4b6a6d-4ffc-4c65-b7e1-56ffec7b2635/Ple%2015.02.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 30120,
+   "pagines": 67,
+   "extraccio": "text-natiu",
+   "sha256": "9fa71b5e48b291e15f2ad291d0f39019fe4f8ed7b28f79854dceda06c16044e4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--945f29.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--43c66e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/f29fc8a5-02fb-41c9-959c-b90e58e0a4a5/Ple.19.10.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/f29fc8a5-02fb-41c9-959c-b90e58e0a4a5/Ple.19.10.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 27973,
+   "pagines": 55,
+   "extraccio": "text-natiu",
+   "sha256": "51414a3fd802426c9168f5837544844fb2829aa16476e39bb25bacfc1bc518b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--43c66e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f79ef4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/04db8bd2-3a56-4378-8b13-b2291fecce54/Ple%20Organitzaci%f3%20i%20Funcionament%20Ajuntament%2006.07.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/04db8bd2-3a56-4378-8b13-b2291fecce54/Ple%20Organitzaci%f3%20i%20Funcionament%20Ajuntament%2006.07.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1932,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "752b354407ab4af5eaf6abd3812d93e983b91388c8cfa6e921f655e6c71a7e8c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f79ef4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--901a2e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/03d64543-0b60-4d24-8bb0-9dc83f472f97/Ple.27.07.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/03d64543-0b60-4d24-8bb0-9dc83f472f97/Ple.27.07.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 27316,
+   "pagines": 58,
+   "extraccio": "text-natiu",
+   "sha256": "3490976b71fb2bbc582c97e66714f18b7e83ce0cb9232f207d3210ce46f30c2c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--901a2e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d16e15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/4a02277d-fb17-4a1c-a383-afe1f6cf2cfd/PLE%20Extraord.Elec%2027.06.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/4a02277d-fb17-4a1c-a383-afe1f6cf2cfd/PLE%20Extraord.Elec%2027.06.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 343,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "5e19824e2947572129d9211282ad93229daa7aef35cf858f0b44f2551d75855a",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d16e15.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--baa682",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/28a3d2e7-cf09-48c3-aa37-bfd61f42fa75/Ple%20Constitucio%20Ajuntament%2017.06.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/28a3d2e7-cf09-48c3-aa37-bfd61f42fa75/Ple%20Constitucio%20Ajuntament%2017.06.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1300,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ecbeea12b4fc00ad2ac536c9c677de5cdcaac326097679ede5ac3efe658fc8c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--baa682.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--355f7a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/07dd0353-3882-42b2-b91f-a212cb02f9f7/PLE%20Extraord.Elec%2029.04.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/07dd0353-3882-42b2-b91f-a212cb02f9f7/PLE%20Extraord.Elec%2029.04.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 368,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "470478f291cdcafe6c7ed59f8786869b84526ee835a0559125f3b3a5cc9d741a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--355f7a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b61d37",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/ec79db9e-9d79-4fdc-9b95-be18f2b43858/PLE%20Extraord.13.04.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/ec79db9e-9d79-4fdc-9b95-be18f2b43858/PLE%20Extraord.13.04.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3939,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "23269f91b630cec6f682834962ceb177d4d0910aef48aee7d3ba3ee3735802b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b61d37.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2891aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/a5736461-b32d-4d7d-8480-a11704ccc767/Ple.25.05.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/a5736461-b32d-4d7d-8480-a11704ccc767/Ple.25.05.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 15911,
+   "pagines": 35,
+   "extraccio": "text-natiu",
+   "sha256": "4212b08ba72d981712c64e4583ba91d15b2fb4caa24e6a7475f78ad966e7c382",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2891aa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e58651",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2023/cf2a8360-e567-40bc-afbf-ea2e04fcd05a/Ple.23.02.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2023/cf2a8360-e567-40bc-afbf-ea2e04fcd05a/Ple.23.02.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 21846,
+   "pagines": 51,
+   "extraccio": "text-natiu",
+   "sha256": "4583ab0b70bc9e99674100b2b3751b0ddba496c15b72dc7b4b9abda1514c260e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e58651.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8b904",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2022/31336588-1751-4bc6-a1ad-e464282eea92/Ple%2015.12.22.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2022/31336588-1751-4bc6-a1ad-e464282eea92/Ple%2015.12.22.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 24934,
+   "pagines": 49,
+   "extraccio": "text-natiu",
+   "sha256": "dc9f80b286f8cdf44b0a68c1627b424a0c15dde67f4550516d90157db2cefc81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8b904.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d5d79",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2022/54f045eb-c352-41ab-9f16-7fbeda4177f3/Ple%2021.07.22.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2022/54f045eb-c352-41ab-9f16-7fbeda4177f3/Ple%2021.07.22.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 24821,
+   "pagines": 47,
+   "extraccio": "text-natiu",
+   "sha256": "83d0866254ba66b1433cdb07e2849efa305f11160924cec2366b38858f8b9598",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d5d79.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6b35d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2022/822650d5-e9a6-4387-8abe-2c054e414831/Ple%2020.10.22.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2022/822650d5-e9a6-4387-8abe-2c054e414831/Ple%2020.10.22.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 33276,
+   "pagines": 66,
+   "extraccio": "text-natiu",
+   "sha256": "cf0d9f16fde99630492f925e524e7b2f98b3ab227caf7de04be9836a7834d283",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6b35d2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21ac84",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17055",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1705580001/2022/26635084-5e4b-473a-b4c2-44809924372b/PLE%20Extraord.07.04.22.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/1705580001/2022/26635084-5e4b-473a-b4c2-44809924372b/PLE%20Extraord.07.04.22.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 11900,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "4a6c416c6a338978ac92557e7dc5787d8474a6d79b4535b3952eb2da54013ef2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21ac84.md"
   }
  ],
- "pendents": 146
+ "pendents": 266,
+ "en_curs": true
 }

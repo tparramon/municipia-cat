@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/bassella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 13,
-  "amb_text": 12,
-  "sense_document": 1,
+  "amb_text": 13,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 51,
-  "ocr": 1
+  "pagines": 54,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2023-a48c75",
@@ -202,19 +204,19 @@
    "titol": "1 plaça d'Oficial 1a de la brigada de manteniment — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "data": "2021-07-19",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=312736&idens=2504470005",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/f105f3be-6ffc-464b-8794-3d156f2526c2/info?ens=2504470005",
+   "fitxer": "documents/CP-2021-fa6a4d.md",
+   "pagines": 3,
+   "paraules": 988,
+   "sha256": "e9c58d6c33f16853",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/11677104"
   },
   {
    "id": "CP-2021-9ac1c2",

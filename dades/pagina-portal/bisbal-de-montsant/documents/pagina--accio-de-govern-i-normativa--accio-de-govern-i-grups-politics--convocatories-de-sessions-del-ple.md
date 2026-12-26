@@ -9,18 +9,16 @@ url: "https://seu-e.cat/ca/web/labisbaldemontsant/govern-obert-i-transparencia/a
 data: "2018-06-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1254
+paraules: 1268
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Convocatòria Ple Extraordinari
 
 - [Descarrega decret ple extraordinari.pdf](https://seu-e.cat/documents/1044357/0/decret+ple+extraordinari.pdf/c1829768-3a6f-4a0e-88ba-2d5f417504b4)
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/labisbaldemontsant/indicadors-de-transparencia)
-
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Ple | 10/2017 | 04-12-2017 | 09:00 |  | Urgent | ACORD DE RATIFICACIÓ DE LA URGÈNCIA DE LA SESSIÓ 2. LECTURA I APROVACIÓ DE L’ESBORRANY DE ACTA DE LA SESSIÓ ORDINÀRIA DEL PLE MUNICIPAL, DUTA A TERME EL DIA 4 D’OCTUBRE DE 2017. 3. LECTURA I APROVACIÓ DE L’ESBORRANY DE ACTA DE SESSIÓ EXTRAORDINÀRIA-URGENT DEL PLE MUNICIPAL, DUTA A TERME EL DIA 25 D’OCTUBRE DE 2017 4. LECTURA I APROVACIÓ DE L’ESBORRANY DE ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE MUNICIPAL, DUTA A TERME EL DIA 22 DE NOVEMBRE DE 2017. 5. APROVACIÓ INICIAL, SI ESCAU, DEL PRESSUPOST GENERAL DE L’ENTITAT PER A L’ANY 2018. 6. DONAR COMPTE DE DECRETS I RESOLUCIONS DE L’ALCALDIA I INFORMES DESFAVORABLES DE LA SECRETARIA-INTERVENCIÓ. 7. PRECS I PREGUNTES |  |
 | Ple | 9/2017 | 22-11-2017 | 09:00 |  | Extraordinària | 1. Sorteig dels membres de les meses electorals per les “Eleccions al Parlament de Catalunya” de 21 de desembre de 2017. |  |
 | Ple | 8/2017 | 25-10-2017 | 09:00 |  | Urgent | 1er.- Ratificar la urgència 2on.- Aprovar la moció per aturar la suspensió de l’autonomia de Catalunya |  |
@@ -28,7 +26,7 @@ Convocatòria Ple Extraordinari
 | Ple | 06/2017 | 23-08-2017 | 09:30 |  | Urgent | 1.- Acord de Ratificació de la Urgència de la Sessió 2.- Acord d’aprovació de l’inici de l’Expedient de Delimitació Municipal entre els ajuntaments de La Bisbal de Falset i Flix, i de la composició de la Comissió Municipal de Delimitació de l’Ajuntament de La Bisbal de Falset. |  |
 | Ple | 05/2017 | 09-08-2017 | 112:00 |  | Urgent | 1.- Acord de Ratificació de la Urgència de la Sessió 2.- Acord d’aprovació definitiva de la proposta proteccionista que considera com a zones E1 tot el terme municipal del municipi de La Bisbal de Falset |  |
 | Ple | 04/2017 | 19-07-2017 | 12:30 |  | Ordinària | 1.- LECTURA I APROVACIÓ DE L’ESBORRANY DE ACTA DE LA SESSIÓ ORDINÀRIA DEL PLE MUNICIPAL, DUTA A TERME EL DIA 31 DE MARÇ DE 2017. 2.- LECTURA I APROVACIÓ DE L’ESBORRANY DE ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE MUNICIPAL, DUTA A TERME EL DIA 19 D’ABRIL DE 2017. 3.- ACORD D’APROVACIÓ DE LA MODIFICACIÓ DE CRÈDIT 4/2017 MITJANÇANT TRANSFERÈNCIES 4.- ACORD D’APROVACIÓ DE LA MODIFICACIÓ DE CRÈDIT 5/2017 MITJANÇANT CRÈDIT EXTRAORDINARI 5.- ACORD D'APROVACIÓ DE LA XIFRA DE POBLACIÓ DE LA BISBAL DE FALSET A DATA 1 DE GENER DE 2017 6.- ACORD D’APROVACIÓ DE L’ELECCIÓ DEL JUTJE DE PAU SUBSTITUT DE LA BISBAL DE FALSET. 7.- ACORD D’APROVACIÓ DE LA PROPOSTA DE LES FESTES LOCALS PER A L’ANY 2018 8.- DONAR COMPTE DE DECRETS I RESOLUCIONS DE L’ALCALDIA I INFORMES DESFAVORABLES DE LA SECRETARIA-INTERVENCIÓ. 9.- PRECS I PREGUNTES |  |
-| Ple | 03/2017 | 19-04-2017 | 13:00 |  | Ordinària | 1.- ACORD DE PARTICIPAR EN LA CONVOCATÒRIA DE CONCESSIÓ DE COMPENSACIONS ECONÒMIQUES A FAVOR DELS AJUNTAMENTS PERQUÈ ABONIN RETRIBUCIONS A DETERMINATS CÀRRECS ELECTES LOCALS PER A L'ANY 2017 |  |
+| Ple | 03/2017 | 19-04-2017 | 13:00 |  | Ordinària | 1 .- ACORD DE PARTICIPAR EN LA CONVOCATÒRIA DE CONCESSIÓ DE COMPENSACIONS ECONÒMIQUES A FAVOR DELS AJUNTAMENTS PERQUÈ ABONIN RETRIBUCIONS A DETERMINATS CÀRRECS ELECTES LOCALS PER A L'ANY 2017 |  |
 | Ple | 02/2017 | 31-03-2017 | 12:00 |  | Ordinària | 1.- LECTURA I APROVACIÓ DE L’ESBORRANY DE ACTA DE LA SESSIÓ ORDINÀRIA DEL PLE MUNICIPAL, DUTA A TERME EL DIA 28 DE NOVEMBRE DE 2016. 2.- LECTURA I APROVACIÓ DE L’ESBORRANY DE ACTA DE LA SESSIÓ EXTRAORDINÀRIA-URGENT DEL PLE MUNICIPAL, DUTA A TERME EL DIA 3 DE FEBRER DE 2017. 3.- APROVACIÓ INICIAL DE L’AGRUPACIÓ DELS MUNICIPIS DE LA BISBAL DE FALSET I MARGALEF PER AL SOSTENIMENT EN COMÚ DEL LLOC DE SECRETARI – INTERVENTOR, I L’APROVACIÓ INICIAL DELS ESTATUTS QUE EL REGULEN 4.- APROVACIÓ SI ESCAU DE LA ASSIGNACIÓ D’ATRIBUCIONS AL LLOC DE TREBALL, DEL LLOC DE SECRETARIA INTERVENCIÓ DE L’AGRUPACIÓ DE MUNICIPIS QUE PRETENEN CONSTITUIR ELS AJUNTAMENTS DE LA BISBAL DE FALSET I MARGALEF PEL SOSTENIMENT EN COMÚ D’AQUEST LLOC. 5.- ACORD DE PLE D'APROVACIÓ INICIAL DE LA MODIFICACIÓ DE LA PLANTILLA DE PERSONAL 6.- EXPEDIENT D’APROVACIO DE MODIFICACIÓ DE CRÈDIT 2/2017 DE CRÈDIT EXTRAORDINARI 7.- APROVAR INICIALMENT LA PROPOSTA PROTECCIONISTA QUE CONSIDERA COM A ZONES E1 TOT EL TERME MUNICIPAL DEL MUNICIPI DE LA BISBAL DE FALSET 8.- PROPOSTA DE MOCIÓ D’UNIÓ DE PAGESOS DE CATALUNYA DAVANT LA NECESSITAT DE RENOVAR EL CONTRACTE DE LA SOCIETAT AMB LA PAGESIA 9.- DONAR COMPTE DE DECRETS I RESOLUCIONS DE L’ALCALDIA I INFORMES DESFAVORABLES DE LA SECRETARIA-INTERVENCIÓ. 10.- PRECS I PREGUNTES |  |
 | Ple | 01/2107 | 03-02-2017 | 11:45 |  | Urgent | 1.- Acord de Ratificació de la Urgència de la Sessió 2.- Acord d’Aprovació de l’expedient de suplement de crèdit número 1/2017 3.- Compromís de l’Ajuntament de La Bisbal de Falset de finançament de les obres d’enderroc de l’estructura de l’hotel situat al Carrer Metge Curcó s/n amb la subvenció del PAM 2017. |  |
 | Ple | 02-2016 | 08-03-2016 | 13:00 |  | Extraordinària | ORDRE DEL DIA 1.- Pronunciament del Ple sobre la urgència de la Sessió. 2.- Acord d'Aprovació de la sol·licitut als Serveis Territorials d'Ensenyament de la Generalitat de Catalunya per tal d'iniciar el Pla Experimental per incloure el primer cicle d'educació infantil a l'Escola Montsant pel curs 2016-2017. |  |

@@ -8,12 +8,10 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/labisbaldemontsant/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2016-02-17"
 pagines: 1
-paraules: 37
+paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/labisbaldemontsant/indicadors-de-transparencia)
-
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Serveis Generals | Renault | Fructus 140 DTS | Tractor | 2001 | 1 |  |
