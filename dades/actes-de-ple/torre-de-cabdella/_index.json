@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 160,
-  "amb_text": 144,
+  "total": 162,
+  "amb_text": 146,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 16,
   "errors": 0,
-  "pagines": 3313,
+  "pagines": 3364,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2025-41234f",
@@ -3065,6 +3065,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-42a4c9",
+   "titol": "Acta del Ple extraordinària del 2 de novembre de 2010",
+   "data": "2010-11-02",
+   "url": "https://media.seu-e.cat/acteca/2522710007/2010/62bc153f-fc3f-4b23-818e-349a805236b9/ACTA111002%20mesa%20eleccions%20parlam%20catalunya.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2522710007/2010/62bc153f-fc3f-4b23-818e-349a805236b9/ACTA111002%20mesa%20eleccions%20parlam%20catalunya.pdf",
+   "fitxer": "documents/AP-2010-42a4c9.md",
+   "pagines": 3,
+   "paraules": 550,
+   "sha256": "73e7ef18c7fe8149",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-1f8f5a",
+   "titol": "Acta del Ple ordinària del 22 de octubre de 2010",
+   "data": "2010-10-22",
+   "url": "https://media.seu-e.cat/acteca/2522710007/2010/9a524c14-b994-4795-9784-7e7bd518d247/ACTA101022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2522710007/2010/9a524c14-b994-4795-9784-7e7bd518d247/ACTA101022.pdf",
+   "fitxer": "documents/AP-2010-1f8f5a.md",
+   "pagines": 48,
+   "paraules": 18917,
+   "sha256": "0097e676dd958b83",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 48,
    "motor": "3",
    "fitxa": null
   }

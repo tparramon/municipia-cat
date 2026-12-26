@@ -136,21 +136,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 120,
+  "total": 133,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 120,
-  "documents_text": 107,
+  "documents": 133,
+  "documents_text": 120,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 3634252,
+  "paraules": 3674633,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 6740
+  "pagines_pdf": 6839
  },
  "documents": [
   {
@@ -2761,10 +2761,443 @@
      ]
     }
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--beeded",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 3 - IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/50e295b3-126e-47f2-883d-cf60580195d1",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3560,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "2d1287cac0ba6007f51273f1698dbc73eb0c82bf70b52fc6713c9c26921d6ade",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--beeded.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad0420",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 2 - IMPOST SOBRE ACTIVITATS ECONOMIQUES",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/2465fd76-3d5d-402e-b6f0-08c080e6fdb7",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7129,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "fa42bfa32a78193ab8291dd50be526b182e90b91ea4411e3c4151b07f792f0e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad0420.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18aab9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 4 - IMPOST SOBRE L&#039;INCREMENT DE VALOR DELS TERRENYS DE NATURALESA URBANA",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/d6f28543-5ebc-4612-9774-fd353e376b91",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6975,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "143c28deb473fe0989ec1da837c12748404e8a1f783d8605ee8cd157536f24d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18aab9.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12fab8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 6 - TAXA PER SERVEIS GENERALS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/eab3db5a-be44-4c49-bafc-d003cbe6745f",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1287,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "5e5386b06dacbe392336bc07279dd5d43122c7f95c6bca4cc0e324333ff6fbab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12fab8.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "6"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53cb4d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 5 - IMPOST SOBRE CONSTRUCCIONS INSTALLACIONS I OBRES",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/81df7434-b709-4f23-9d68-905db9515bac",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4267,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "05de5842e5fd1234665596a53bfdcf02a5a0a00a41944e2840c72b782e9c6754",
+   "format": "pdf",
+   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53cb4d.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ddb767",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 7 - TAXA PER SERVEIS URBANÍSTICS, LLICÈNCIES O COMPROVACIÓ D&#039;ACTIVITATATS EN MATÈRIA D&#039;URBANISME",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/1b64220a-e4f6-405f-95df-5a06722e3dae",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3076,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "796d46dc39fc4426a71d216016900107d25657b9b368dbac409ddae0578a17fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ddb767.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c876e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 8 - TAXA PER LA PRESTACIÓ DELS SERVEIS DEL CEMENTIRI MUNICIPAL",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/75e4f1d8-4d20-4f9e-9fb7-b095c1858f1b",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1174,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "46820ae8d79f6dc2a939cd479210e5e6d9263109de1b65a1d6406a0ef6f9e0f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c876e9.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--531351",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 11 - TAXA PER LA LLICÈNCIA D AUTOTAXIS I ALTRES VEHICLES DE LLOGUER",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/cd7ae5f3-47e2-4911-81e3-d3add4641728",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 854,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f84ed9868f8b4de6111ee129c6bac52e80622b45777b410352be4a7e879c4dbb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--531351.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--639d79",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 12 - ORDENANÇA GENERAL REGULADORA DELS PREUS PÚBLICS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/8322ec0c-6fd3-46cb-93c1-643f546d4da1",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2430,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5d92cbcb7ab1accc101bdfaefa12d2103cf8fca77bf2dc8287817cbcec0a6cdc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--639d79.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "12"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1c0c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 13 - TAXA PER L OCUPACIÓ I APROFITAMENT DE LA VIA PÚBLICA",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/c161129e-cd40-4872-88ae-f2b3a4a38fe8",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2393,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "1a561944561df49ada2fce822e72b6c017f26ff65b9af3190d5f22c9038b7b48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a1c0c4.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aadbc1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 14 - PREU PÚBLIC ESCOLA BRESSOL",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/77ddb44f-c514-408f-b155-cffa9c978b25",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2098,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "1099eba071748d1d319284043420e0861b71e5d57383c1b99f0dcaa50359c3e4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aadbc1.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESCOLA-BRESSOL": [
+      "14"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--859008",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 15 - TAXES PER LA UTILITZACIÓ DELS SERVEIS I INSTAL·LACIONS MUNICIPALS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/a02b3fb6-f392-410e-9734-bcef6c9488ba",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1493,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "fac33aaaac2a715b18aa51790c7811aec95786a17867260fe76168cb39a513b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--859008.md",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "15"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e66717",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08267",
+   "titol": "Ordenança Fiscal 17 - CONTRIBUCIONS ESPECIALS",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/523032a5-64b9-4c17-a514-4f62d1b8c1a5",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/ae7fe491-d3cc-41f3-a14a-2b425d2c0906/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3645,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "74dc4d987cd2abd53011edf8d3b879fedd633fcd765b61d903255506fcb73b2c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e66717.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "17"
+     ]
+    }
+   }
   }
  ],
- "pendents": 87,
+ "pendents": 74,
  "avisos": [
-  "sentmenat: 87 dels 147 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "sentmenat: 27 dels 87 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

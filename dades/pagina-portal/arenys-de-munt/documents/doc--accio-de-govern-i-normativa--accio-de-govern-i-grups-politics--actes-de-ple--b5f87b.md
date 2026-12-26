@@ -1,0 +1,217 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b5f87b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08007"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/800760009/2012/af94c968-6e92-41ca-b03e-262996a27651/12.%20Ple%20291012%20DNI.pdf"
+data: "2012"
+pdf: "https://media.seu-e.cat/acteca/800760009/2012/af94c968-6e92-41ca-b03e-262996a27651/12.%20Ple%20291012%20DNI.pdf"
+pagines: 7
+paraules: 2619
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+A J U N T A M E N T 
+
+d’ARENYS DE MUNT 
+
+ACTA NÚMERO 12/12 
+
+A la vila d’Arenys de Munt, essent les divuit hores del dia vint-i-nou d’octubre de dos mil dotze, es reuneixen a la Casa Consistorial, per tal de celebrar sessió pública extraordinària de l’Ajuntament, el senyor alcalde president En Josep Manel Jiménez i Gil, els tinents d’alcalde N’Alfons Molons i Antius, Na Sílvia Vázquez i Marquès, Na Montserrat Carreras i Cort i En Fèlix Galceran i Aliberch i els regidors Na Jèssica Flores i Travesa, N’Elena Navarro i Sanchís, En Josep Sánchez i Camps, N’Àngels Castillo i Campos i En Ramon Planas i Freixas, assistits pel secretari de la corporació, Na M. Carmen Gómez i Muñoz-Torrero. 
+
+Excusen la seva assistència els regidors En Joan Rabasseda i Ferrer, N’Antònia Vila i Paituví i Na Marta de la Iglesia i Formatger. 
+
+A continuació es procedeix a tractar el següent ordre del dia: 
+
+SORTEIG DELS MEMBRES QUE HAURAN DE FORMAR PART DE LES MESES PER A LES ELECCIONS AL PARLAMENT DE CATALUNYA 2012. 
+
+Es procedeix a celebrar el sorteig dels membres que constituiran les Meses per a les eleccions al Parlament de Catalunya 2012, que es celebraran el proper 25 de novembre de 2012, a Arenys de Munt. 
+
+Els membres de les Meses, escollits mitjançant el sorteig, són els següents: 
+
+|DISTRICTE|01|||
+|---|---|---|---|
+|SECCIÓN / SECCIÓ|001|MESA / MESA|A|
+|PRESIDENTE/A: D/Dª.<br>_PRESIDENT/A: El Sr./La Sra._|MARIA MERCE CARBONELL MADERN|D.N.I.<br>_DNI_|38866463M|
+|1.<sup>er</sup>VOCAL: D/Dª.<br>_1r VOCAL: El Sr./La Sra._|ENCARNACION CABANILLAS DURAN|D.N.I.<br>_DNI_|46685437Z|
+|2° VOCAL: D/Dª.<br>_2n VOCAL: El Sr./La Sra._|MARGARITA ALMANCHEL GARCIA|D.N.I.<br>_DNI_|75619654R|
+|SUPLENTES/_SUPLENTS_||||
+|DE PRESIDENTE/A: D/Dª.<br>_DE PRESIDENT/A: El Sr./La Sra._|<sup>MARIA DEL CARMEN CID ANDUJAR</sup>|D.N.I.<br>_DNI_|43688125Q|
+|DE PRESIDENTE/A:_D/Dª._<br>_DE PRESIDENT/A: El Sr./La Sra._|<sup>EVA MARIA CABANILLAS DURAN</sup>|D.N.I.<br>_DNI_|46714117J|
+|DE 1.<sup>er</sup>VOCAL: D/Dª.<br>_DE 1r VOCAL: El Sr./La Sra._|INMACULADA BENEDICO MARTINEZ|D.N.I.<br>_DNI_|44003747D|
+|DE 1.<sup>er</sup>VOCAL: D/Dª.<br>_DE 1r VOCAL: El Sr./La Sra._|VICTOR FERNANDEZ SANCHEZ|D.N.I.<br>_DNI_|46749312H|
+|DE 2.º VOCAL: D/Dª.<br>_DE 2n VOCAL: El Sr./La Sra._|MARTA BENET PERICAS|D.N.I.<br>_DNI_|38794747A|
+
+
+_____
+
+<!-- pàgina 2 -->
+
+|DE_2°_VOCAL: D/Dª.<br>_DE 2n VOCAL: El Sr./La Sra._|SANDRA BALLESTER GIMENEZ|D.N.I.<br>_DNI_|38110143V|
+|---|---|---|---|
+|SECCIÓN / SECCIÓ|001|MESA / MESA|B|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|LETICIA SANCHEZ ROMERO|D.N.I.<br>DNI|47715479R|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|RAQUEL VALDES FERNANDEZ|D.N.I.<br>DNI|46746283W|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|M. TERESA VILLAR CASARES|D.N.I.<br>DNI|37643095F|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|JOSEP MORERA CODINA|D.N.I.<br>DNI|37691783G|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|DAVID SANCHEZ GUZMAN|D.N.I.<br>DNI|38840369Q|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|JORDI ROCA SERRET|D.N.I.<br>DNI|776125572S|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|ESTEBAN VILA SOLER|D.N.I.<br>DNI|37783360H|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|ENRIQUE MIR LOPEZ|D.N.I.<br>DNI|46308856N|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|MONTSERRAT MARQUES ARTIGAS|D.N.I.<br>DNI|77530850N|
+|SECCIÓN / SECCIÓ|002|MESA / MESA|A|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|MARTA CASANOVAS MARBA|D.N.I.<br>DNI|43423911A|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|JORDI ALCACER MICALO|D.N.I.<br>DNI|40333123R|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|CARMEN BIGORRA BOADAS|D.N.I.<br>DNI|38752338Y|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|GEMMA ARTIGAS TORRENT|D.N.I.<br>DNI|77612538G|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|DAVID CUESTA GARCIA|D.N.I.<br>DNI|40975534E|
+
+
+_____
+
+<!-- pàgina 3 -->
+
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|FERNANDO COLOMER CAMPMAJO|D.N.I.<br>DNI|38700569X|
+|---|---|---|---|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|LUIS CAMPS SANCHEZ|D.N.I.<br>DNI|33914248Z|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|ANTONIO CABALLERO MENASSANCH|D.N.I.<br>DNI|460006004R|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|JOSE MARIA CAMPOY BUENDIA|D.N.I.<br>DNI|38817347V|
+|SECCIÓN / SECCIÓ|002|MESA / MESA|B|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|DANIEL ESTRADA NEBLEZA|D.N.I.<br>DNI|38824683Q|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|CARMEN GIL PEREZ|D.N.I.<br>DNI|46515168Z|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|SERGI GARCIA FERNANDEZ|D.N.I.<br>DNI|77617678S|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|ROSA MARIA DE FRUTOS CUEVAS|D.N.I.<br>DNI|40982667W|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|JAVIER ISARN DAUMAL|D.N.I.<br>DNI|77613939W|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|MARIA DEL CARMEN GARCIA ROSSELL|D.N.I.<br>DNI|77613265H|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|NURIA FARRES FERRERES|D.N.I.<br>DNI|77605983G|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|ANTONIO MIGUEL FRANCO OLLER|D.N.I.<br>DNI|77613967F|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|MARTA ROSER DE LA IGLESIA<br>FORMATGER|D.N.I.<br>DNI|46223504J|
+|SECCIÓN / SECCIÓ|002|MESA / MESA|C|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|CLARA NAVARRA FONTBONA|D.N.I.<br>DNI|38867968S|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|MARTA MOLLFULLEDA SILVA|D.N.I.<br>DNI|38848326S|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|MARIANO PRATS ANTIUS|D.N.I.<br>DNI|38816385K|
+
+
+_____
+
+<!-- pàgina 4 -->
+
+|SUPLENTES/SUPLENTS||||
+|---|---|---|---|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|MONTSERRAT MARTINEZ GARCIA|D.N.I.<br>DNI|38828535G|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|VICTOR LOPEZ PEREZ|D.N.I.<br>DNI|77606491Y|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|FRANCESC XAVIER OLLER ARTIGAS|D.N.I.<br>DNI|38752999T|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|JOSE FRANCISCO MEJIAS MARTIN|D.N.I.<br>DNI|40942347R|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|MONTSERRAT PULIDO DURBAU|D.N.I.<br>DNI|47650423N|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|LLUIS MUNS TERRATS|D.N.I.<br>DNI|38786734V|
+|SECCIÓN / SECCIÓ|002|MESA / MESA|D|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|JORDI VALLVERDU SEGURA|D.N.I.<br>DNI|466348869Q|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|CARME ROSALES MAS|D.N.I.<br>DNI|38851806E|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|JAIME VIVES COROMINAS|D.N.I.<br>DNI|38704778X|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|SILVIA RODRIGUEZ FERNANDEZ|D.N.I.<br>DNI|77617374X|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|CRISTINA ROSELLO MOZAS|D.N.I.<br>DNI|77622040F|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|SONIA VELA TERUEL|D.N.I.<br>DNI|53073974W|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|MONTSERRAT ROURA DALMAU|D.N.I.<br>DNI|38820388E|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|MIQUEL VIUDEZ CALDERER|D.N.I.<br>DNI|38824989T|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|LLUIS VIVES COMPANYS|D.N.I.<br>DNI|77292550S|
+|DISTRICTE|02|||
+|SECCIÓN / SECCIÓ|001|MESA / MESA|A|
+
+
+_____
+
+<!-- pàgina 5 -->
+
+|TITULARES/TITULARS||||
+|---|---|---|---|
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|DAVID CALVO GARCIA|D.N.I.<br>DNI|46541875H|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|LAURA ARTIGAS ARANDA|D.N.I.<br>DNI|77619703Q|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|JORDI BARRI GONZALEZ|D.N.I.<br>DNI|46226504T|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|CONCEPCION ALBERDI MARTIN|D.N.I.<br>DNI|46219656Y|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|JOAN COLOMER VALLICROSA|D.N.I.<br>DNI|38792909M|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|CARLES ANFRONS GARCES|D.N.I.<br>DNI|38881078S|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|NURIA CANUT MARTINEZ|D.N.I.<br>DNI|77292652K|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|CARMEN HERRERO NAVARRO|D.N.I.<br>DNI|45788281L|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|M. JESSICA CLOPES GONZALEZ|D.N.I.<br>DNI|77606101F|
+|SECCIÓN / SECCIÓ|001|MESA / MESA|B|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|JOSE ROSQUELLAS CANTALLOPS|D.N.I.<br>DNI|77606025T|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|MARIA ROCA BIGORRA|D.N.I.<br>DNI|77617688W|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|XAVIER LLOVERAS CANTALLOPS|D.N.I.<br>DNI|77612722G|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|JAIME SALES DANGLA|D.N.I.<br>DNI|38806984G|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|JOSEP VERDURA BUCH|D.N.I.<br>DNI|77292563M|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|MANUEL RODRIGUEZ AGUILAR|D.N.I.<br>DNI|77603147C|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|JAVIER MIR JIMENZ|D.N.I.<br>DNI|38800975K|
+
+
+_____
+
+<!-- pàgina 6 -->
+
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|JOSE SEGURA BARGALLO|D.N.I.<br>DNI|39623233Y|
+|---|---|---|---|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|SALVADOR RUCAROLS GENIS|D.N.I.<br>DNI|38754438J|
+|SECCIÓN / SECCIÓ|002|MESA / MESA|A|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|ANTONIO FLORES RONCERO|D.N.I.<br>DNI|38829606V|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|VICENTE CLUA HERRERA|D.N.I.<br>DNI|38543787L|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|JOAQUINA LUISA FERRER QUIRICO|D.N.I.<br>DNI|77527889H|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|NURIA FUSET RIERA|D.N.I.<br>DNI|47642213J|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|ALEXANDRE ALSINA KEITH|D.N.I.<br>DNI|46218188X|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|JUAN JOSE BIARNES JAVIERRE|D.N.I.<br>DNI|38085107M|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|M. GLORIA ANTON TEJEDOR|D.N.I.<br>DNI|77531116W|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|ADIL AMISNAOU BENKTIB|D.N.I.<br>DNI|39411984N|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|OLIVER CASTILLO ESPINO|D.N.I.<br>DNI|46794000V|
+|SECCIÓN / SECCIÓ|002|MESA / MESA|B|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|GEMMA JODAR JONES|D.N.I.<br>DNI|46144100M|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|FRANCISCO INGLES HERRERO|D.N.I.<br>DNI|38110386F|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|IVAN GONZALEZ VIVES|D.N.I.<br>DNI|38879634C|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|NURIA MARCER CLEMENTE|D.N.I.<br>DNI|43423851N|
+
+
+_____
+
+<!-- pàgina 7 -->
+
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|JORGE LOPEZ BRUGUERA|D.N.I.<br>DNI|46569555Y|
+|---|---|---|---|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|TERESA LAVADO SANCHEZ|D.N.I.<br>DNI|38805035X|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|TERESA MORA ROSSELL|D.N.I.<br>DNI|38764379H|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|ALBA GIFRE ROSALES|D.N.I.<br>DNI|77617371F|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|BEGOÑA GALLEGO GARCIA|D.N.I.<br>DNI|46045692Z|
+|SECCIÓN / SECCIÓ|002|MESA / MESA|C|
+|TITULARES/TITULARS||||
+|PRESIDENTE/A: D/Dª.<br>PRESIDENT/A: El Sr./La Sra.|AITOR SAMPERE GONZALEZ|D.N.I.<br>DNI|38862555F|
+|1.er VOCAL: D/Dª.<br>1r VOCAL: El Sr./La Sra.|JAUME SOLER MESEGUER|D.N.I.<br>DNI|38871631K|
+|2° VOCAL: D/Dª.<br>2n VOCAL: El Sr./La Sra.|PATRICIA ROCA ANDREU|D.N.I.<br>DNI|43552364R|
+|SUPLENTES/SUPLENTS||||
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|ELISABET SALINAS ANO|D.N.I.<br>DNI|38843081Z|
+|DE PRESIDENTE/A: D/Dª.<br>DE PRESIDENT/A: El Sr./La<br>Sra.|MONTSERRAT SALA BELLSOLELL<br>TORRES|D.N.I.<br>DNI|46305782C|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|EMMA PIÑAS MARTINEZ|D.N.I.<br>DNI|77606135H|
+|DE 1.er VOCAL: D/Dª.<br>DE 1r VOCAL: El Sr./La Sra.|CARLES TORRAS MONS|D.N.I.<br>DNI|77606353Y|
+|DE 2.º VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|ENRIQUE VISENS TORCAL|D.N.I.<br>DNI|46565718X|
+|DE 2° VOCAL: D/Dª.<br>DE 2n VOCAL: El Sr./La Sra.|JONATAN TABENI PICAS|D.N.I.<br>DNI|46730092A|
+
+
+I no havent-hi més assumptes que tractar, la Presidència aixeca la sessió donant per acabada la mateixa, essent les divuit hores i quinze minuts, de la qual cosa, jo, el secretari, CERTIFICO. 
+
+_____
+
