@@ -1960,21 +1960,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 175,
+  "total": 177,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 175,
-  "documents_text": 172,
+  "documents": 177,
+  "documents_text": 174,
   "sense_text": 1,
   "errors": 1,
-  "paraules": 1133559,
+  "paraules": 1277697,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 4034
+  "pagines_pdf": 4450
  },
  "documents": [
   {
@@ -5344,10 +5344,49 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--705792.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--04f572",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "JA049-2022 Aprovació projecte mesures eficiencia energética Complex aquatic - Exp 865-2022 v2",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/f9ca3a26-44ee-489c-b4d2-388bff8d848d",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/511d60fb-6053-4d7f-b987-e0cd9904edbb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4877,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "166a639b23d1fff43bb0f38c1739fe25163a33a51964f35861bb98e3cf7928ea",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--04f572.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d00cf9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "20220518_Projecte Modernització Complex esportiu i aquàtic municipal (censurat)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/995158f0-c366-4c8c-88af-b27eff2bc629",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/511d60fb-6053-4d7f-b987-e0cd9904edbb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 139261,
+   "pagines": 402,
+   "extraccio": "text-natiu",
+   "sha256": "4211bb21c191493b3e70e916fadb74d4220539aa8f825177df01abe4c05a45e5",
+   "format": "pdf",
+   "avisos": "Document gran (402 pàgines, plànols o imatges): 146 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d00cf9.md"
   }
  ],
- "pendents": 3082,
+ "pendents": 3080,
  "avisos": [
-  "sant-esteve-sesrovires: 3079 dels 3139 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "sant-esteve-sesrovires: 3024 dels 3084 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

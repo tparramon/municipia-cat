@@ -1,0 +1,720 @@
+{
+ "municipi": {
+  "ine": "17090",
+  "nom": "Llambilles",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "https://www.llambilles.cat",
+  "slug_portal": "llambilles"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/reglaments/altres-reglaments-ordenances-i-plans"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-no-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+    "url": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/normativa-urbanistica-2"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.llambilles.cat/pressupostos"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.llambilles.cat/pressupostos?start=20"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/reglaments/us-d-equipaments"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "url": "https://www.llambilles.cat/l-ajuntament/organitzacio/cartipas-municipal"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 13,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 13,
+  "documents_text": 13,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 203844,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 387
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7ff5a7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenances fiscals",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2020.pdf",
+   "data": "2020",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2020.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 43146,
+   "pagines": 65,
+   "extraccio": "text-natiu",
+   "sha256": "594b3da668febe3be41a3300aa36000fe1fecf7b332ec0670160c4e6c422094a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7ff5a7.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "10"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "12"
+     ]
+    },
+    "detall": "Ordenances fiscals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f5ac2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenances fiscals",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2018.pdf",
+   "data": "2018",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2018.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 45443,
+   "pagines": 97,
+   "extraccio": "mixt",
+   "sha256": "81cae952128a97752feaf0d7be259547ed78180d75763f876f49ded34261eadb",
+   "format": "pdf",
+   "avisos": "1 de 97 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f5ac2.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "10"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "12"
+     ]
+    },
+    "detall": "Ordenances fiscals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cf8aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenances fiscals",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2017.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 44734,
+   "pagines": 96,
+   "extraccio": "mixt",
+   "sha256": "84dc53ca89f17310424a0746e1b1f2ecbf094d80e75a311cfb2b815af7449cd1",
+   "format": "pdf",
+   "avisos": "2 de 96 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cf8aa.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "10"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "12"
+     ]
+    },
+    "detall": "Ordenances fiscals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5a5b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 11 – Preus públics municipals – modificació parcial 2015",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2015-1.pdf",
+   "data": "2015",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2015-1.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1352,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "0c8ed05364c6c8f6ac831cd65eddcf8ca33adbc657630701ef658ec5021a75e3",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5a5b3.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL",
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "9"
+     ],
+     "PP-GENERAL": [
+      "11"
+     ]
+    },
+    "exercici": 2015,
+    "fase": "modificacio",
+    "modificacio": true
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--670814",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenances fiscals",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2016.pdf",
+   "data": "2016",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2016.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 42093,
+   "pagines": 89,
+   "extraccio": "mixt",
+   "sha256": "ddc1c5eabd4ff1b11ee66072712e9b7f3eed0825f33940979b417ec83b069c26",
+   "format": "pdf",
+   "avisos": "1 de 89 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--670814.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "10"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "8"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "12"
+     ]
+    },
+    "detall": "Ordenances fiscals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83486c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 12 – Aprofitament domini públic – text vigent 2015",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2015-2.pdf",
+   "data": "2015",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2015-2.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3967,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "678b1dc809a37e869080145e9285f37c270b385817d6c3f011e5965118d8f292",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83486c.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "12"
+     ]
+    },
+    "exercici": 2015
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd8e78",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 1 – IBI – – text refós any 2014",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-1.pdf",
+   "data": "2014",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-1.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4809,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "4d5d897777c70df75a70f123ab1743b506b1656a023197f819e57be5ac93222b",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd8e78.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2014
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19e0ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 2 – IAE – text refós any 2014",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-2.pdf",
+   "data": "2014",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-2.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4191,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "9e4fe3700bf02e721ff15c0645995e48ed3cb9962bf04135613a96991d8aef1d",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19e0ff.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2014
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb8948",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 3 -IVTM – Vehicles – – text refós any 2014",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-3.pdf",
+   "data": "2014",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-3.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3843,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "bce18288d77d3bfe8a51406d91f15280ad500e12789babe6513a37568aa2cc1c",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb8948.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2014
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6c341",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 3 -IVTM – Vehicles – modificació parcial 2015",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-4.pdf",
+   "data": "2015",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-4.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 550,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "98354901422b567e7beb336d40ebcfe4bfd25bd3993af60d1a3f97122f9118b2",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6c341.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "exercici": 2015,
+    "fase": "modificacio",
+    "modificacio": true
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a5ffd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 5 – ICIO – obres – text refós any 2014",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-6.pdf",
+   "data": "2014",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-6.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2343,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "5f7844fb1c74b6d1d6b8e833be0398b63b8f249254518b5fc48c529ba2f5716b",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a5ffd.md",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2014
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9dbb47",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 4 – IVTNU – pluvalues – – text refós any 2014",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-5.pdf",
+   "data": "2014",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-5.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4290,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "6a2b4802e08251e6ce3e07494f7414a1170fbb05ab4d9cee135b1183ff60d913",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9dbb47.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2014
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f16dc4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17090",
+   "titol": "Ordenança fiscal núm 6 – Taxa recollida escombraries – text refós any 2014",
+   "url": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-7.pdf",
+   "data": "2014",
+   "pdf": "https://www.llambilles.cat/images/pdf/ordenances-fiscals-2014-7.pdf",
+   "dins_de": "https://www.llambilles.cat/l-ajuntament/reglaments-i-normatives/ordenances/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3083,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "b6f17ff147da770415706795bc5c2438dd0dbadb505b7b2d8d30eb272f088e6c",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f16dc4.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "exercici": 2014
+   }
+  }
+ ],
+ "pendents": 43,
+ "en_curs": true
+}
