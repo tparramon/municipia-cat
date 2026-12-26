@@ -229,8 +229,8 @@ function enllacPagina(doc, fragment) {
 <template>
   <div class="marc">
     <header class="cap">
-      <p class="eyebrow">Cerca</p>
-      <h1 class="titular">Cerca dins del text dels portals</h1>
+      <p class="eyebrow">Cerca dins del text</p>
+      <h1 class="titular">Què diuen els documents dels ajuntaments</h1>
       <p class="entrada">
         Busca dins del text transcrit dels portals de transparència. Si escrius
         més d'una paraula, primer es busca l'expressió sencera —«josep maria»
@@ -263,7 +263,7 @@ function enllacPagina(doc, fragment) {
       </label>
     </div>
 
-    <p id="ajuda-cerca" class="ajuda mono">
+    <p id="ajuda-cerca" class="ajuda">
       Sense accents ni majúscules · el plural i el singular es troben · les
       cometes («josep maria») obliguen l'expressió exacta · Enter obre el primer
       resultat
@@ -277,7 +277,7 @@ function enllacPagina(doc, fragment) {
         moment o cerca dins d'un municipi concret.
       </p>
 
-      <p v-if="!errorIndex" class="recompte mono" aria-live="polite">
+      <p v-if="!errorIndex" class="recompte" aria-live="polite">
         {{ formataNombre(resultats.length) }}
         {{ resultats.length === 1 ? 'document' : 'documents' }}
         <template v-if="mode === 'frase'"> amb l'expressió «{{ fraseDeLaConsulta }}» </template>
@@ -443,14 +443,6 @@ function enllacPagina(doc, fragment) {
   margin: 0 0 var(--e-5);
   padding: var(--e-6) 0 0;
 }
-.eyebrow {
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-  margin: 0 0 0.4rem;
-}
 .entrada {
   max-width: var(--mesura);
   color: var(--ink-soft);
@@ -526,9 +518,8 @@ select:focus-visible {
   color: var(--accent);
 }
 .resultat-municipi {
-  font-size: 0.7rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--t-2xs);
+  font-weight: 600;
   color: var(--ink-faint);
   text-decoration: none;
   border-bottom: 1px solid var(--rule);

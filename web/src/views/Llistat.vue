@@ -64,19 +64,25 @@ function resumDe(ine) {
 // (de més a menys). La URL es manté al dia sense recarregar ni moure la pàgina.
 
 const RETOLS = {
-  codi: 'codi',
   nom: 'municipi',
   comarca: 'comarca',
   poblacio: 'població',
   documents: 'documents',
-  cob: 'cobertura',
-  fres: 'frescor',
-  lect: 'lectura',
 }
 
+// Les quatre columnes del directori. Les mateixes claus que `RETOLS`.
+const COLUMNES = [
+  { clau: 'nom', retol: 'Municipi' },
+  { clau: 'comarca', retol: 'Comarca' },
+  { clau: 'poblacio', retol: 'Població', dreta: true },
+  { clau: 'documents', retol: 'Documents', dreta: true },
+]
+
+// Un enllaç vell pot portar `?ordre=codi` o `?ordre=cob`: es llegeix com a
+// ordre desconegut i es queda el del directori, no pas com un error.
 function llegeixOrdre(valor) {
   const text = String((Array.isArray(valor) ? valor[0] : valor) ?? '')
-  const trobat = /^(codi|nom|comarca|poblacio|documents|cob|fres|lect)(-desc)?$/.exec(text)
+  const trobat = /^(nom|comarca|poblacio|documents)(-desc)?$/.exec(text)
   if (!trobat) return null
   return { clau: trobat[1], sentit: trobat[2] ? 'desc' : 'asc' }
 }
@@ -176,7 +182,6 @@ function comparaXifra(a, b, factor) {
 }
 
 function compara(clau, a, b, factor) {
-  if (clau === 'codi') return factor * (Number(a.ine) - Number(b.ine))
   if (clau === 'nom') return factor * String(a.nom).localeCompare(String(b.nom), 'ca')
   if (clau === 'comarca') {
     return comparaText(a.comarca, b.comarca, factor) || comparaText(a.nom, b.nom, 1)
@@ -193,9 +198,6 @@ const files = computed(() => {
       resum,
       poblacioOrdenable: numero(municipi.poblacio),
       documents: resum ? numero(resum.documents) : null,
-      cob: resum ? numero(resum.cob) : null,
-      fres: resum ? numero(resum.fres) : null,
-      lect: resum ? numero(resum.lect) : null,
     }
   })
   const actual = ordre.value
@@ -214,7 +216,7 @@ const totalMunicipis = computed(() =>
 
 // Mentre `xifres.json` no arriba, la reixeta ja ocupa el seu lloc amb les
 // mateixes etiquetes: així, quan arriben els números, no empenyen les accions
-// ni els exemples cap avall (CLS, issue #69).
+// cap avall (CLS, issue #69).
 const heroiBuit = [
   { valor: '—', etiqueta: 'municipis de Catalunya' },
   { valor: '—', etiqueta: 'amb documents', nota: '\u00a0' },
@@ -254,25 +256,19 @@ function enllacNovetat(n) {
   return { to: null, externa: n.url ?? null }
 }
 
-// ---- On començar ----
+// ---- La cerca de la portada ----
 
-const exemples = [
-  {
-    consulta: 'acta de ple',
-    titol: 'L’acta de l’últim ple',
-    text: 'Les sessions plenàries, amb els acords i els vots.',
-  },
-  {
-    consulta: 'pressupost',
-    titol: 'El pressupost municipal',
-    text: 'El que aprova cada ajuntament, any a any, en xifres.',
-  },
-  {
-    consulta: "pla d'igualtat",
-    titol: 'El pla d’igualtat',
-    text: 'Els documents que no surten a les notícies i sí als portals.',
-  },
-]
+// El cercador de dalt de tot busca dins del text de tots els documents (la
+// vista `/cerca`). El filtre del directori busca noms de municipi. Són dues
+// coses diferents i cadascuna diu què fa.
+const consultaGlobal = ref('')
+
+const cerquesFrequents = ['acta de ple', 'pressupost', "pla d'igualtat"]
+
+function cercaGlobal() {
+  const q = consultaGlobal.value.trim()
+  router.push({ path: '/cerca', query: q ? { q } : {} })
+}
 
 function atzar() {
   const tots = municipisDirectori.value
@@ -349,20 +345,43 @@ onMounted(async () => {
 
 <template>
   <div class="marc">
-    <section class="presentacio">
-      <p class="eyebrow">Directori · dades obertes</p>
+    <section class="portada">
+      <p class="eyebrow">Informació pública dels ajuntaments</p>
       <h1 class="titular">Els {{ totalMunicipis }} municipis de Catalunya, en un sol lloc</h1>
-      <p class="entradeta">
-        La documentació que publica cada ajuntament, en text: es pot llegir,
-        cercar i citar. Cada document enllaça la seva font oficial.
+
+      <div class="portada-cos">
+        <p class="entradeta">
+          La documentació que publica cada ajuntament, en text: es pot llegir,
+          cercar i citar. Cada document enllaça la seva font oficial.
+        </p>
+
+        <form class="cerca-portada" role="search" @submit.prevent="cercaGlobal">
+          <label class="sr-only" for="q-portada">
+            Cerca dins del text dels documents de tots els ajuntaments
+          </label>
+          <input
+            id="q-portada"
+            v-model="consultaGlobal"
+            type="search"
+            name="q"
+            placeholder="actes de ple, pressupostos, ordenances…"
+            autocomplete="off"
+          />
+          <button type="submit" class="boto-fort">Cerca</button>
+        </form>
+      </div>
+
+      <p class="suggeriments">
+        Prova també
+        <template v-for="(f, i) in cerquesFrequents" :key="f">
+          <template v-if="i > 0">{{ i === cerquesFrequents.length - 1 ? ' o ' : ', ' }}</template>
+          <RouterLink :to="`/cerca?q=${encodeURIComponent(f)}`">{{ f }}</RouterLink>
+        </template>.
       </p>
 
       <Xifres :items="heroi" class="xifres-portada" />
 
       <p class="accions-portada">
-        <RouterLink class="boto-fort" to="/cerca">
-          Cerca dins del text de tots els portals
-        </RouterLink>
         <RouterLink class="boto-pla" to="/dades">Com està el corpus</RouterLink>
         <button type="button" class="boto-pla" @click="atzar">
           Un municipi a l’atzar
@@ -371,23 +390,10 @@ onMounted(async () => {
 
       <!-- Sempre ocupa el lloc de la nota perquè, quan arriba la xifra, no
            mogui el que hi ha a sota. -->
-      <p class="peu-portada mono" :class="{ invisible: !xifres }">
+      <p class="peu-portada" :class="{ invisible: !xifres }">
         {{ formataNombre(senseDocuments) }} municipis encara no tenen cap document
         transcrit. La resta ja es pot llegir i cercar aquí.
       </p>
-    </section>
-
-    <section class="exemples" aria-labelledby="exemples-titol">
-      <h2 id="exemples-titol" class="sr-only">Què hi pots trobar</h2>
-      <ul class="exemples-llista">
-        <li v-for="exemple in exemples" :key="exemple.consulta">
-          <RouterLink class="exemple" :to="`/cerca?q=${encodeURIComponent(exemple.consulta)}`">
-            <span class="exemple-consulta mono">«{{ exemple.consulta }}»</span>
-            <span class="exemple-titol">{{ exemple.titol }}</span>
-            <span class="exemple-text">{{ exemple.text }}</span>
-          </RouterLink>
-        </li>
-      </ul>
     </section>
 
     <!-- Aquesta setmana: què ha canviat (issue #73) -->
@@ -395,16 +401,16 @@ onMounted(async () => {
       <div class="cap-seccio">
         <h2 id="setmana-titol" class="subtitular">Aquesta setmana</h2>
         <p class="nota-dades">
-          <strong class="mono">{{ formataNombre(setmana.documents) }}</strong>
+          <strong>{{ formataNombre(setmana.documents) }}</strong>
           documents nous a
-          <strong class="mono">{{ formataNombre(setmana.municipis) }}</strong>
+          <strong>{{ formataNombre(setmana.municipis) }}</strong>
           municipis, del {{ formataData(setmana.desde) }} al {{ formataData(setmana.fins) }}.
           Sortint dels que han publicat coses noves.
         </p>
       </div>
       <ol class="setmana-llista">
         <li v-for="n in novetatsRecents" :key="`${n.ine}-${n.id}`">
-          <span class="setmana-data mono">{{ formataData(n.data) }}</span>
+          <span class="setmana-data">{{ formataData(n.data) }}</span>
           <span class="setmana-cos">
             <RouterLink
               v-if="enllacNovetat(n).to"
@@ -421,7 +427,7 @@ onMounted(async () => {
               {{ n.titol }}
             </EnllacExtern>
             <span v-else class="setmana-titol">{{ n.titol }}</span>
-            <span class="setmana-meta mono">
+            <span class="setmana-meta">
               <RouterLink :to="`/municipi/${n.ine}`">{{ n.nom }}</RouterLink>
               · {{ nomTipus(n.tipus) }}
             </span>
@@ -436,47 +442,10 @@ onMounted(async () => {
         <li v-for="municipi in recents" :key="municipi.ine">
           <RouterLink class="recents-enllac" :to="`/municipi/${municipi.ine}`">
             {{ municipi.nom }}
-            <span v-if="municipi.documents" class="recents-xifra mono">
+            <span v-if="municipi.documents" class="recents-xifra">
               {{ formataNombre(municipi.documents) }}
             </span>
           </RouterLink>
-        </li>
-      </ul>
-    </section>
-
-    <!-- Les quatre dimensions, cadascuna explicable (issue #66) -->
-    <section v-if="xifres?.dimensions" class="dimensions" aria-labelledby="dimensions-titol">
-      <div class="cap-seccio">
-        <h2 id="dimensions-titol" class="subtitular">Què mesura cada fitxa</h2>
-        <p class="nota-dades">
-          Cada municipi té quatre xifres separades, sense cap nota global:
-          quantes seccions del portal tenen documents (cobertura), si l’últim
-          document és dins del termini (frescor), quants documents n’hem pogut
-          llegir (lectura) i quantes fonts oficials l’alimenten (fonts). Els
-          rànquings per dimensió són a
-          <RouterLink to="/dades">Com està el corpus</RouterLink>.
-        </p>
-      </div>
-      <ul class="dimensions-llista">
-        <li>
-          <span class="etiqueta">Cobertura</span>
-          <span class="dimensions-xifra mono">{{ xifres.dimensions.cob }}%</span>
-          <span class="dimensions-text">mitjana d’apartats del portal amb documents</span>
-        </li>
-        <li>
-          <span class="etiqueta">Frescor</span>
-          <span class="dimensions-xifra mono">{{ xifres.dimensions.fres }}%</span>
-          <span class="dimensions-text">mitjana d’apartats amb l’últim document dins del termini</span>
-        </li>
-        <li>
-          <span class="etiqueta">Lectura</span>
-          <span class="dimensions-xifra mono">{{ xifres.dimensions.lect }}%</span>
-          <span class="dimensions-text">mitjana de documents enllaçats que n’hem pogut llegir</span>
-        </li>
-        <li>
-          <span class="etiqueta">Fonts</span>
-          <span class="dimensions-xifra mono">{{ xifres.dimensions.fonts }}</span>
-          <span class="dimensions-text">mitjana de fonts oficials amb documents per municipi</span>
         </li>
       </ul>
     </section>
@@ -513,7 +482,7 @@ onMounted(async () => {
 
       <div class="eines">
         <label class="camp cerca">
-          <span class="etiqueta">Cercar</span>
+          <span class="etiqueta">Filtra el directori</span>
           <input
             v-model="consulta"
             type="search"
@@ -543,18 +512,11 @@ onMounted(async () => {
             <option value="poblacio-desc">Població (de més a menys)</option>
             <option value="documents">Documents (de menys a més)</option>
             <option value="documents-desc">Documents (de més a menys)</option>
-            <option value="cob">Cobertura (de menys a més)</option>
-            <option value="cob-desc">Cobertura (de més a menys)</option>
-            <option value="fres">Frescor (de menys a més)</option>
-            <option value="fres-desc">Frescor (de més a menys)</option>
-            <option value="lect">Lectura (de menys a més)</option>
-            <option value="lect-desc">Lectura (de més a menys)</option>
             <option value="comarca">Comarca (A–Z)</option>
-            <option value="codi">Codi INE</option>
           </select>
         </label>
 
-        <p class="recompte mono" aria-live="polite">
+        <p class="recompte" aria-live="polite">
           {{ formataNombre(files.length) }} de
           {{ resums ? formataNombre(municipisDirectori.length) : '—' }}
         </p>
@@ -562,116 +524,24 @@ onMounted(async () => {
 
       <p v-if="!resums" class="buit" role="status">Carregant el directori…</p>
       <div v-else class="registre" role="region" aria-label="Llistat de municipis">
-        <div class="capçalera-registre mono" role="row">
-          <span class="cela" role="columnheader" :aria-sort="ariaSort('codi')">
-            <button
-              type="button"
-              class="orden"
-              :class="{ actiu: esActiva('codi') }"
-              :aria-label="etiquetaOrdre('codi')"
-              @click="ordena('codi')"
-            >
-              <span>Codi</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('codi') }}</span>
-            </button>
-          </span>
-          <span class="cela" role="columnheader" :aria-sort="ariaSort('nom')">
-            <button
-              type="button"
-              class="orden"
-              :class="{ actiu: esActiva('nom') }"
-              :aria-label="etiquetaOrdre('nom')"
-              @click="ordena('nom')"
-            >
-              <span>Municipi</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('nom') }}</span>
-            </button>
-          </span>
-          <span class="cela" role="columnheader" :aria-sort="ariaSort('comarca')">
-            <button
-              type="button"
-              class="orden"
-              :class="{ actiu: esActiva('comarca') }"
-              :aria-label="etiquetaOrdre('comarca')"
-              @click="ordena('comarca')"
-            >
-              <span>Comarca</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('comarca') }}</span>
-            </button>
-          </span>
-          <span class="cela dreta" role="columnheader" :aria-sort="ariaSort('poblacio')">
-            <button
-              type="button"
-              class="orden"
-              :class="{ actiu: esActiva('poblacio') }"
-              :aria-label="etiquetaOrdre('poblacio')"
-              @click="ordena('poblacio')"
-            >
-              <span>Població</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('poblacio') }}</span>
-            </button>
-          </span>
-          <span class="cela dreta" role="columnheader" :aria-sort="ariaSort('documents')">
-            <button
-              type="button"
-              class="orden"
-              :class="{ actiu: esActiva('documents') }"
-              :aria-label="etiquetaOrdre('documents')"
-              @click="ordena('documents')"
-            >
-              <span>Documents</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('documents') }}</span>
-            </button>
-          </span>
+        <div class="capçalera-registre" role="row">
           <span
-            class="cela dreta dim"
+            v-for="c in COLUMNES"
+            :key="c.clau"
+            class="cela"
+            :class="{ dreta: c.dreta }"
             role="columnheader"
-            :aria-sort="ariaSort('cob')"
-            title="Cobertura: percentatge d’apartats del portal amb documents"
+            :aria-sort="ariaSort(c.clau)"
           >
             <button
               type="button"
               class="orden"
-              :class="{ actiu: esActiva('cob') }"
-              :aria-label="etiquetaOrdre('cob')"
-              @click="ordena('cob')"
+              :class="{ actiu: esActiva(c.clau) }"
+              :aria-label="etiquetaOrdre(c.clau)"
+              @click="ordena(c.clau)"
             >
-              <span>Cob.</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('cob') }}</span>
-            </button>
-          </span>
-          <span
-            class="cela dreta dim"
-            role="columnheader"
-            :aria-sort="ariaSort('fres')"
-            title="Frescor: apartats amb l’últim document dins del termini"
-          >
-            <button
-              type="button"
-              class="orden"
-              :class="{ actiu: esActiva('fres') }"
-              :aria-label="etiquetaOrdre('fres')"
-              @click="ordena('fres')"
-            >
-              <span>Fres.</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('fres') }}</span>
-            </button>
-          </span>
-          <span
-            class="cela dreta dim"
-            role="columnheader"
-            :aria-sort="ariaSort('lect')"
-            title="Lectura: documents enllaçats que n’hem pogut llegir"
-          >
-            <button
-              type="button"
-              class="orden"
-              :class="{ actiu: esActiva('lect') }"
-              :aria-label="etiquetaOrdre('lect')"
-              @click="ordena('lect')"
-            >
-              <span>Lect.</span>
-              <span class="fletxa" aria-hidden="true">{{ fletxa('lect') }}</span>
+              <span>{{ c.retol }}</span>
+              <span class="fletxa" aria-hidden="true">{{ fletxa(c.clau) }}</span>
             </button>
           </span>
         </div>
@@ -679,20 +549,16 @@ onMounted(async () => {
         <ol class="llistat">
           <li v-for="municipi in files" :key="municipi.ine">
             <RouterLink class="fila" :to="`/municipi/${municipi.ine}`">
-              <span class="codi mono">{{ municipi.ine }}</span>
               <span class="nom">{{ municipi.nom }}</span>
               <span class="comarca">{{ municipi.comarca }}</span>
-              <span class="poblacio mono">{{ formataNombre(municipi.poblacio) }}</span>
-              <span class="documents mono">{{ formataNombre(municipi.documents) }}</span>
-              <span class="dim-valor mono">{{ municipi.cob === null ? '—' : `${municipi.cob}%` }}</span>
-              <span class="dim-valor mono">{{ municipi.fres === null ? '—' : `${municipi.fres}%` }}</span>
-              <span class="dim-valor mono">{{ municipi.lect === null ? '—' : `${municipi.lect}%` }}</span>
+              <span class="poblacio">{{ formataNombre(municipi.poblacio) }}</span>
+              <span class="documents">{{ formataNombre(municipi.documents) }}</span>
             </RouterLink>
           </li>
         </ol>
 
         <div v-if="files.length === 0" class="buit">
-          <p>Cap municipi coincideix amb aquesta cerca.</p>
+          <p>Cap municipi coincideix amb aquest filtre.</p>
           <button type="button" class="boto" @click="neteja">Neteja els filtres</button>
         </div>
       </div>
@@ -703,41 +569,88 @@ onMounted(async () => {
         </button>
       </p>
     </section>
-
-    <p class="enllac-dades">
-      <RouterLink to="/dades">
-        Com està el corpus: cobertura, frescor, lectura, manteniment i planejament →
-      </RouterLink>
-    </p>
   </div>
 </template>
 
 <style scoped>
-.presentacio {
-  padding: 3.5rem 0 2.5rem;
+/* ---- Portada ---------------------------------------------------------- */
+
+.portada {
+  padding: var(--e-7) 0 var(--e-5);
   border-bottom: 2px solid var(--ink);
-  position: relative;
 }
 
-.presentacio::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -5px;
-  height: 1px;
-  background: var(--ink);
+.portada .titular {
+  max-width: 30ch;
+}
+
+/* El text de presentació i el cercador comparteixen fila: qui arriba ja sap
+   què és la web i l'acció principal és a mà. Per sota de 900 px s'apila. */
+.portada-cos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+  gap: var(--e-3) var(--e-6);
+  align-items: end;
+  margin-top: var(--e-4);
+}
+
+.portada-cos .entradeta {
+  margin: 0;
+}
+
+.cerca-portada {
+  display: flex;
+  align-items: stretch;
+}
+
+.cerca-portada input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 3.25rem;
+  font: inherit;
+  font-size: var(--t-m);
+  color: var(--ink);
+  background: var(--paper-alt);
+  border: 1px solid var(--ink);
+  border-right: 0;
+  padding: 0 var(--e-4);
+}
+
+.cerca-portada input::placeholder {
+  color: var(--ink-faint);
+}
+
+.cerca-portada input:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.cerca-portada .boto-fort {
+  min-height: 3.25rem;
+  padding: 0 var(--e-5);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.suggeriments {
+  margin: var(--e-3) 0 0;
+  font-size: var(--t-s);
+  color: var(--ink-soft);
+}
+
+.suggeriments a {
+  color: var(--ink);
 }
 
 .xifres-portada {
-  margin-top: 2rem;
+  margin-top: var(--e-6);
 }
 
 .accions-portada {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
-  margin: 1.5rem 0 0;
+  gap: var(--e-3);
+  margin: var(--e-4) 0 0;
 }
 
 .peu-portada {
@@ -751,7 +664,7 @@ onMounted(async () => {
 /* ---- Aquesta setmana ---- */
 
 .setmana {
-  margin: 2rem 0 0;
+  margin: var(--e-6) 0 0;
 }
 
 .setmana-llista {
@@ -763,7 +676,7 @@ onMounted(async () => {
 
 .setmana-llista li {
   display: grid;
-  grid-template-columns: 6.5rem minmax(0, 1fr);
+  grid-template-columns: 10rem minmax(0, 1fr);
   gap: var(--e-3);
   padding: var(--e-2) 0;
   border-bottom: var(--vora);
@@ -772,7 +685,7 @@ onMounted(async () => {
 .setmana-data {
   font-size: var(--t-2xs);
   color: var(--ink-faint);
-  padding-top: 0.15rem;
+  white-space: nowrap;
 }
 
 .setmana-cos {
@@ -783,7 +696,7 @@ onMounted(async () => {
 }
 
 .setmana-titol {
-  font-size: var(--t-s);
+  font-size: var(--t-m);
   line-height: 1.35;
 }
 
@@ -792,65 +705,14 @@ onMounted(async () => {
   color: var(--ink-faint);
 }
 
-/* ---- Portes d'entrada ---- */
-
-.exemples {
-  margin: 2rem 0 0;
-}
-
-.exemples-llista {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-  gap: 1px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  background: var(--rule);
-  border: 1px solid var(--rule);
-}
-
-.exemple {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-  height: 100%;
-  padding: 1.1rem 1.2rem;
-  background: var(--paper);
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.exemple:hover {
-  background: var(--paper-alt);
-  color: var(--ink);
-}
-
-.exemple-consulta {
-  font-size: var(--t-xs);
-  color: var(--accent);
-}
-
-.exemple-titol {
-  font-family: var(--display);
-  font-size: 1.02rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-.exemple-text {
-  font-size: var(--t-s);
-  line-height: 1.45;
-  color: var(--ink-soft);
-}
-
 /* ---- Torna-hi ---- */
 
 .recents {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.5rem 1rem;
-  margin: 1.5rem 0 0;
+  gap: var(--e-2) var(--e-4);
+  margin: var(--e-5) 0 0;
 }
 
 .recents h2 {
@@ -860,7 +722,7 @@ onMounted(async () => {
 .recents-llista {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: var(--e-2);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -871,7 +733,7 @@ onMounted(async () => {
   align-items: baseline;
   gap: 0.4rem;
   min-height: 44px;
-  padding: 0.2rem 0.55rem;
+  padding: 0.3rem 0.65rem;
   font-size: var(--t-s);
   text-decoration: none;
   border: 1px solid var(--rule-strong);
@@ -888,53 +750,14 @@ onMounted(async () => {
   color: var(--ink-faint);
 }
 
-/* ---- Les quatre dimensions ---- */
-
-.dimensions {
-  margin: 2.5rem 0 0;
-}
-
-.dimensions-llista {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border: 1px solid var(--ink);
-}
-
-.dimensions-llista li {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  padding: 0.9rem 1rem 1rem;
-}
-
-.dimensions-llista li + li {
-  border-left: 1px solid var(--ink);
-}
-
-.dimensions-xifra {
-  font-size: 1.7rem;
-  font-weight: 700;
-  line-height: 1.1;
-}
-
-.dimensions-text {
-  font-size: var(--t-xs);
-  line-height: 1.4;
-  color: var(--ink-soft);
-}
-
 /* ---- Comarques ---- */
 
 .comarques {
-  margin: 2.5rem 0 0;
+  margin: var(--e-7) 0 0;
 }
 
 .comarques :deep(.barres.llargues .barra-fila) {
-  grid-template-columns: 1.5rem minmax(0, 12rem) minmax(0, 1fr) 4rem;
+  grid-template-columns: 1.5rem minmax(0, 14rem) minmax(0, 1fr) 4rem;
 }
 
 @media (max-width: 640px) {
@@ -946,26 +769,26 @@ onMounted(async () => {
 /* ---- Directori ---- */
 
 .directori {
-  margin: 2.5rem 0 0;
+  margin: var(--e-7) 0 0;
 }
 
 .ordena-camp {
   display: none;
 }
 
-/* ---- Registre ---- */
+/* ---- Registre: quatre columnes ---- */
 
 .capçalera-registre,
 .fila {
   display: grid;
-  grid-template-columns: 4.75rem minmax(0, 1fr) 9rem 5rem 4.5rem 3.25rem 3.25rem 3.25rem;
+  grid-template-columns: minmax(0, 26rem) minmax(0, 1fr) 7rem 7rem;
   align-items: baseline;
-  gap: 0.6rem;
+  gap: var(--e-3);
 }
 
 .capçalera-registre {
-  padding: 0.6rem 0.5rem;
-  font-size: var(--t-2xs);
+  padding: var(--e-2) var(--e-2);
+  font-size: var(--t-xs);
   color: var(--ink-faint);
   border-bottom: var(--vora);
 }
@@ -1026,10 +849,6 @@ onMounted(async () => {
   color: var(--ink);
 }
 
-.dreta {
-  text-align: right;
-}
-
 .llistat {
   list-style: none;
   margin: 0;
@@ -1038,7 +857,7 @@ onMounted(async () => {
 
 .fila {
   min-height: 44px;
-  padding: 0.5rem 0.5rem;
+  padding: 0.55rem var(--e-2);
   color: var(--ink);
   text-decoration: none;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 65%, transparent);
@@ -1051,18 +870,9 @@ onMounted(async () => {
   color: var(--ink);
 }
 
-.fila:hover .codi {
-  color: var(--accent);
-}
-
-.codi {
-  font-size: var(--t-xs);
-  color: var(--ink-faint);
-}
-
 .nom {
   font-family: var(--display);
-  font-size: 1rem;
+  font-size: var(--t-m);
   font-weight: 600;
   letter-spacing: -0.01em;
   line-height: 1.3;
@@ -1073,68 +883,32 @@ onMounted(async () => {
   color: var(--ink-soft);
 }
 
-.poblacio {
+.poblacio,
+.documents {
   text-align: right;
-  font-size: var(--t-xs);
+  font-size: var(--t-s);
   color: var(--ink-soft);
-}
-
-.documents,
-.dim-valor {
-  text-align: right;
-  font-size: var(--t-xs);
-  color: var(--ink-soft);
-}
-
-.dim-valor {
-  font-size: var(--t-2xs);
+  font-variant-numeric: tabular-nums;
 }
 
 .nota {
-  margin-top: 1.25rem;
-  font-size: var(--t-s);
-}
-
-.enllac-dades {
-  margin: 2.5rem 0 0;
-  padding-top: 1rem;
-  border-top: var(--vora);
+  margin-top: var(--e-5);
   font-size: var(--t-s);
 }
 
 @media (max-width: 900px) {
-  .dimensions-llista {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .dimensions-llista li:nth-child(3) {
-    border-left: 0;
-    border-top: 1px solid var(--ink);
-  }
-
-  .dimensions-llista li:nth-child(4) {
-    border-top: 1px solid var(--ink);
-  }
-
-  .capçalera-registre,
-  .fila {
-    grid-template-columns: minmax(0, 1fr) 7.5rem 5rem 4.5rem 3.25rem 3.25rem 3.25rem;
-  }
-
-  .capçalera-registre > .cela:first-child,
-  .fila > .codi {
-    display: none;
+  .portada-cos {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media (max-width: 720px) {
-  .dim {
-    display: none;
+  .ordena-camp {
+    display: flex;
   }
 
-  .capçalera-registre,
-  .fila {
-    grid-template-columns: minmax(0, 1fr) 6.5rem 4.5rem 4rem;
+  .recompte {
+    margin-left: 0;
   }
 
   .setmana-llista li {
@@ -1144,8 +918,8 @@ onMounted(async () => {
 }
 
 @media (max-width: 640px) {
-  .presentacio {
-    padding-top: 2.5rem;
+  .portada {
+    padding-top: var(--e-6);
   }
 
   .capçalera-registre {
@@ -1153,41 +927,31 @@ onMounted(async () => {
   }
 
   .fila {
-    grid-template-columns: 4.25rem minmax(0, 1fr) 4.75rem;
-    gap: 0.25rem 0.75rem;
-    padding: 0.7rem 0.25rem;
-  }
-
-  .fila > .codi {
-    display: block;
-    grid-area: 1 / 1;
+    grid-template-columns: minmax(0, 1fr) 4.5rem;
+    grid-template-rows: auto auto;
+    gap: 0.1rem var(--e-3);
+    padding: 0.65rem var(--e-1);
   }
 
   .nom {
-    grid-area: 1 / 2 / 2 / 4;
-  }
-
-  .comarca {
-    grid-area: 2 / 2;
-    font-size: var(--t-xs);
-  }
-
-  .poblacio {
-    display: block;
-    grid-area: 2 / 3;
-    font-size: var(--t-xs);
+    grid-column: 1;
+    grid-row: 1;
   }
 
   .documents {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .comarca {
+    grid-column: 1 / 3;
+    grid-row: 2;
+    font-size: var(--t-xs);
+    color: var(--ink-faint);
+  }
+
+  .poblacio {
     display: none;
-  }
-
-  .ordena-camp {
-    display: flex;
-  }
-
-  .recompte {
-    margin-left: 0;
   }
 }
 </style>

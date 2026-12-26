@@ -203,6 +203,27 @@ export function metadadesRuta(ruta) {
           'Qui té publicada cada ordenança fiscal (IBI, IAE, IVTM, ICIO, taxes i preus públics) als portals de transparència.',
         noindex: false,
       }
+    case 'contacte':
+      return {
+        title: `Contacte · ${MARCA}`,
+        description:
+          'Com escriure a MunicipIA: errors de transcripció, documents que cal retirar, col·laboració i dubtes sobre la reutilització de les dades obertes.',
+        noindex: false,
+      }
+    case 'avis-legal':
+      return {
+        title: `Avís legal · ${MARCA}`,
+        description:
+          'MunicipIA és un agregador de la informació que publiquen els ajuntaments: la responsabilitat del tractament de les dades és de cada ajuntament, i cada document enllaça la seva font oficial.',
+        noindex: false,
+      }
+    case 'privacitat':
+      return {
+        title: `Privacitat · ${MARCA}`,
+        description:
+          'Quines dades tracta MunicipIA, què fem amb els correus que rebem i com demanar que s’esborri una dada d’un document publicat.',
+        noindex: false,
+      }
     case 'municipi':
     case 'seccio':
     case 'document':

@@ -188,7 +188,7 @@ function teOrdre(sessio) {
     </p>
 
     <header class="cap">
-      <p class="eyebrow">Sessions · codi INE {{ ine }}</p>
+      <p class="eyebrow">Sessions del ple (INE {{ ine }})</p>
       <h1 class="titular">Plens i sessions {{ nom ? `de ${nom}` : '' }}</h1>
       <p v-if="dades?.resum" class="entradeta">
         {{ formataNombre(dades.resum.sessions) }} sessions
@@ -197,7 +197,7 @@ function teOrdre(sessio) {
         <span class="mono">·</span>
         {{ formataNombre(dades.resum.amb_ordre_del_dia) }} amb l'ordre del dia
         <template v-if="anyos.length">
-          <span class="mono">·</span> {{ anyos[anyos.length - 1] }}–{{ anyos[0] }}
+          <span class="mono">·</span> {{ anyos[0] }}–{{ anyos[anyos.length - 1] }}
         </template>
       </p>
       <p v-if="ultimaSessioPle" class="minim">
@@ -483,11 +483,9 @@ function teOrdre(sessio) {
 }
 
 .any-capitol {
-  font-size: 0.8rem;
-  font-family: var(--mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
+  font-size: var(--t-m);
+  font-weight: 700;
+  color: var(--ink);
   border-bottom: 1px solid var(--rule);
   padding-bottom: 0.4rem;
   margin: 0 0 0.75rem;
@@ -540,10 +538,8 @@ function teOrdre(sessio) {
 }
 
 .tipus {
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-size: var(--t-2xs);
+  font-weight: 600;
   border: 1px solid var(--rule-strong);
   padding: 0.05rem 0.4rem;
   color: var(--ink-soft);
@@ -585,10 +581,9 @@ function teOrdre(sessio) {
 }
 
 .boto-doc .text {
-  font-size: 0.65rem;
+  font-size: var(--t-2xs);
+  font-weight: 600;
   color: var(--ink-faint);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
 }
 
 .obre-ordre {

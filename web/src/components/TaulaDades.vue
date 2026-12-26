@@ -480,12 +480,9 @@ function indentacio(fila) {
 .fitxa th {
   text-align: left;
   vertical-align: top;
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-  font-weight: 400;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  color: var(--ink-soft);
   padding: 0.45rem 1rem 0.45rem 0;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 55%, transparent);
   width: 14rem;
@@ -576,12 +573,9 @@ function indentacio(fila) {
 
 .taula th {
   text-align: left;
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-  font-weight: 400;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  color: var(--ink-soft);
   padding: 0.5rem 0.6rem;
   border-bottom: var(--vora);
   white-space: nowrap;

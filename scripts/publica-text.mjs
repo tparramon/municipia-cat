@@ -618,7 +618,8 @@ const manifestAgents = {
   generat: AVUI,
   autenticacio: null,
   cors: '*',
-  contacte: 'https://github.com/tparramon/municipia-cat',
+  contacte: 'https://municipia.cat/contacte',
+  codi: 'https://github.com/tparramon/municipia-cat',
   llicencia: {
     dades: 'CC-BY-4.0',
     url: 'https://creativecommons.org/licenses/by/4.0/',

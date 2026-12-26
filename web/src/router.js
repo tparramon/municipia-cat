@@ -54,6 +54,21 @@ export const router = createRouter({
     // l'adreça perquè hi ha enllaços fora (i al llms.txt dels desplegaments
     // vells) que hi apunten.
     { path: '/mcp', redirect: '/agents' },
+    {
+      path: '/contacte',
+      name: 'contacte',
+      component: () => import('./views/Contacte.vue'),
+    },
+    {
+      path: '/avis-legal',
+      name: 'avis-legal',
+      component: () => import('./views/AvisLegal.vue'),
+    },
+    {
+      path: '/privacitat',
+      name: 'privacitat',
+      component: () => import('./views/Privacitat.vue'),
+    },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior(to, from, saved) {
