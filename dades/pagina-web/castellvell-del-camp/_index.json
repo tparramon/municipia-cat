@@ -29,23 +29,58 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 386,
+  "total": 400,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 386,
-  "documents_text": 327,
+  "documents": 400,
+  "documents_text": 340,
   "sense_text": 10,
   "errors": 0,
-  "paraules": 1389251,
+  "paraules": 1410552,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3361
+  "pagines_pdf": 3406
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf4176",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Impost sobre béns immobles (IBI)",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/08/01.-ORDENANCA-FISCAL-NUMERO-1_2025.pdf",
+   "data": "2025",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/08/01.-ORDENANCA-FISCAL-NUMERO-1_2025.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6924,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "22a87d7fc836947df32edf0cedad40bb483dd83f35cd1a9929a83addd14805c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf4176.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Impost sobre béns immobles (IBI)"
+   }
+  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79abd5",
    "classe": "document",
@@ -191,41 +226,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf4176",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Impost sobre béns immobles (IBI)",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/08/01.-ORDENANCA-FISCAL-NUMERO-1_2025.pdf",
-   "data": "2025",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/08/01.-ORDENANCA-FISCAL-NUMERO-1_2025.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 6924,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "22a87d7fc836947df32edf0cedad40bb483dd83f35cd1a9929a83addd14805c5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf4176.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "detall": "Impost sobre béns immobles (IBI)"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab2aaf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -296,41 +296,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--152e95",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana (IIVTNU)",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/OF-no-5.pdf",
-   "data": "2025",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/OF-no-5.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 6003,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "ed6c558d563fe423b5227501ad12d3b1cb18b4718cefb03c1a86bc4b55a8271a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--152e95.md",
-   "classificacio": {
-    "codis": [
-     "IIVTNU"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IIVTNU": [
-      "5"
-     ]
-    },
-    "detall": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana (IIVTNU)"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce2257",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -366,38 +331,38 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443ab0",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--152e95",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Impost sobre vehicles de tracció mecànica (IVTM)",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/03.-ORDENANCA-FISCAL-NUMERO-3_IVTM_PROPOSTA.pdf",
+   "titol": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana (IIVTNU)",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/OF-no-5.pdf",
    "data": "2025",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/03.-ORDENANCA-FISCAL-NUMERO-3_IVTM_PROPOSTA.pdf",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/OF-no-5.pdf",
    "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3447,
-   "pagines": 8,
+   "paraules": 6003,
+   "pagines": 15,
    "extraccio": "text-natiu",
-   "sha256": "088b74acea7ab463f51f4c285359e137e7c0f105777e31cd7bceab11633043fc",
+   "sha256": "ed6c558d563fe423b5227501ad12d3b1cb18b4718cefb03c1a86bc4b55a8271a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443ab0.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--152e95.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IIVTNU"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IVTM": [
-      "3"
+     "IIVTNU": [
+      "5"
      ]
     },
-    "detall": "Impost sobre vehicles de tracció mecànica (IVTM)"
+    "detall": "Impost sobre l'increment del valor dels terrenys de naturalesa urbana (IIVTNU)"
    }
   },
   {
@@ -468,6 +433,41 @@
      ]
     },
     "detall": "Impost sobre construccions, instal·lacions i obres (ICIO)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443ab0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Impost sobre vehicles de tracció mecànica (IVTM)",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/03.-ORDENANCA-FISCAL-NUMERO-3_IVTM_PROPOSTA.pdf",
+   "data": "2025",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/03.-ORDENANCA-FISCAL-NUMERO-3_IVTM_PROPOSTA.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3447,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "088b74acea7ab463f51f4c285359e137e7c0f105777e31cd7bceab11633043fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--443ab0.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Impost sobre vehicles de tracció mecànica (IVTM)"
    }
   },
   {
@@ -576,41 +576,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29b29b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Taxa per la prestació del servei de gestió de residus",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/01/10.-Publicacio-BOPT-aprovacio-definitiva.pdf",
-   "data": "2026",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/01/10.-Publicacio-BOPT-aprovacio-definitiva.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 3896,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "6b8e95d662a7b3012f0d488711cdd52602e2fe8eef0af0227673f77f9b18b272",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29b29b.md",
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-RESIDUS": [
-      "10"
-     ]
-    },
-    "detall": "Taxa per la prestació del servei de gestió de residus"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39bb6d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -678,6 +643,41 @@
      ]
     },
     "detall": "Taxa per ocupació de terrenys d'ús públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29b29b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Taxa per la prestació del servei de gestió de residus",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/01/10.-Publicacio-BOPT-aprovacio-definitiva.pdf",
+   "data": "2026",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/01/10.-Publicacio-BOPT-aprovacio-definitiva.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3896,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "6b8e95d662a7b3012f0d488711cdd52602e2fe8eef0af0227673f77f9b18b272",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29b29b.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "detall": "Taxa per la prestació del servei de gestió de residus"
    }
   },
   {
@@ -821,41 +821,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--937ca4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Taxa per la prestació del servei de menjador escolar i monitoratge",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/19.-OOFF.19.pdf",
-   "data": "2021",
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/19.-OOFF.19.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 128,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7c94e27bab6b480df49a2037581a0597b721a83a42b869cd5ca686f296a3747d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--937ca4.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "19"
-     ]
-    },
-    "detall": "Taxa per la prestació del servei de menjador escolar i monitoratge"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f14736",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -891,6 +856,41 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--937ca4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Taxa per la prestació del servei de menjador escolar i monitoratge",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/19.-OOFF.19.pdf",
+   "data": "2021",
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/19.-OOFF.19.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 128,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7c94e27bab6b480df49a2037581a0597b721a83a42b869cd5ca686f296a3747d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--937ca4.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
+    "detall": "Taxa per la prestació del servei de menjador escolar i monitoratge"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0bb8d5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -923,41 +923,6 @@
      ]
     },
     "detall": "Taxa per l'ocupació de terrenys d'ús públic per mercaderies i construcció"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a849a9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Taxa aprofitament especial de via pública i terrenys amb finalitat lucrativa",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/ordenan_23.pdf",
-   "data": "2021",
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/ordenan_23.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1304,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "f75f297af982c7015854060655a90d9a56463820d33fd4475aaf28f4a420359c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a849a9.md",
-   "classificacio": {
-    "codis": [
-     "TX-OVP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-OVP-GENERAL": [
-      "23"
-     ]
-    },
-    "detall": "Taxa aprofitament especial de via pública i terrenys amb finalitat lucrativa"
    }
   },
   {
@@ -1000,33 +965,38 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a96deb",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a849a9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Preu públic per la celebració de bodes civils a Castellvell del Camp",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/24.-OOFF.24.pdf",
+   "titol": "Taxa aprofitament especial de via pública i terrenys amb finalitat lucrativa",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/ordenan_23.pdf",
    "data": "2021",
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/24.-OOFF.24.pdf",
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/ordenan_23.pdf",
    "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 649,
-   "pagines": 2,
+   "paraules": 1304,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "cfe4151a304a5691c5985096af7063e29c4567286e7bb647d8acca20837aeaa3",
+   "sha256": "f75f297af982c7015854060655a90d9a56463820d33fd4475aaf28f4a420359c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a96deb.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a849a9.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-OVP-GENERAL"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
-    "detall": "Preu públic per la celebració de bodes civils a Castellvell del Camp"
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "23"
+     ]
+    },
+    "detall": "Taxa aprofitament especial de via pública i terrenys amb finalitat lucrativa"
    }
   },
   {
@@ -1090,6 +1060,36 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a96deb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Preu públic per la celebració de bodes civils a Castellvell del Camp",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/24.-OOFF.24.pdf",
+   "data": "2021",
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/24.-OOFF.24.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 649,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "cfe4151a304a5691c5985096af7063e29c4567286e7bb647d8acca20837aeaa3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a96deb.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "Preu públic per la celebració de bodes civils a Castellvell del Camp"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--17ab73",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1117,36 +1117,6 @@
     "confianca": 1.0,
     "contingut": "base",
     "detall": "Preu públic per a la prestació dels serveis funeraris"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--724297",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Preu públic del servei de publicitat mitjançant el llibret de la festa major",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/27.-OOFF.27.pdf",
-   "data": "2021",
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/27.-OOFF.27.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 504,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "1325e7473b1719587a79a2c96a47af0429dfff5be59a18eea7fa98c4e8a487b8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--724297.md",
-   "classificacio": {
-    "codis": [
-     "TX-PUBLICITAT"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "Preu públic del servei de publicitat mitjançant el llibret de la festa major"
    }
   },
   {
@@ -1180,33 +1150,33 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--410606",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--724297",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Preu públic per espectacles i actuacions",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/2022/Preu%20p%C3%BAblic%20espectacles.pdf",
-   "data": "2022",
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2022/Preu%20p%C3%BAblic%20espectacles.pdf",
+   "titol": "Preu públic del servei de publicitat mitjançant el llibret de la festa major",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/27.-OOFF.27.pdf",
+   "data": "2021",
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/27.-OOFF.27.pdf",
    "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1051,
-   "pagines": 3,
+   "paraules": 504,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "a06b5990adf0dcfce4c719877fd44e87c2d1290c76623f7eff96f68ed421892a",
+   "sha256": "1325e7473b1719587a79a2c96a47af0429dfff5be59a18eea7fa98c4e8a487b8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--410606.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--724297.md",
    "classificacio": {
     "codis": [
-     "PP-ACTIVITATS"
+     "TX-PUBLICITAT"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
-    "detall": "Preu públic per espectacles i actuacions"
+    "detall": "Preu públic del servei de publicitat mitjançant el llibret de la festa major"
    }
   },
   {
@@ -1270,6 +1240,36 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--410606",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Preu públic per espectacles i actuacions",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/2022/Preu%20p%C3%BAblic%20espectacles.pdf",
+   "data": "2022",
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2022/Preu%20p%C3%BAblic%20espectacles.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1051,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a06b5990adf0dcfce4c719877fd44e87c2d1290c76623f7eff96f68ed421892a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--410606.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Preu públic per espectacles i actuacions"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b8a87",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1297,6 +1297,41 @@
     "confianca": 1.0,
     "contingut": "base",
     "detall": "Preu públic per l’ús dels punts de recàrrega elèctrica de vehicles de Castellvell del Camp"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa1f48",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Reguladora de la venda no sedentària en mercats marxants",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/11.-OOFF.11.pdf",
+   "data": "2021",
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/11.-OOFF.11.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8199,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "1c965bce1db6a219d3669c2de28674cb24804061898482f46c86370f65dae0b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa1f48.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "11"
+     ]
+    },
+    "detall": "Reguladora de la venda no sedentària en mercats marxants"
    }
   },
   {
@@ -1365,6 +1400,36 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdd6fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Lloguer de la pista poliesportiva",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/autoliquidacions/AUTOLIQUIDACIO_PISTA_POLIESPORTIVA.pdf",
+   "data": null,
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/autoliquidacions/AUTOLIQUIDACIO_PISTA_POLIESPORTIVA.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 242,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "941440207e5368425bafc738e914430bd92959164b9f3cb8d2fb1b67d975b2f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdd6fd.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Lloguer de la pista poliesportiva"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec3fc2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1393,36 +1458,6 @@
     "contingut": "base",
     "exercici": 2025,
     "detall": "Preus prestació del servei de Llar d'Infants 2025-26"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdd6fd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Lloguer de la pista poliesportiva",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/autoliquidacions/AUTOLIQUIDACIO_PISTA_POLIESPORTIVA.pdf",
-   "data": null,
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/autoliquidacions/AUTOLIQUIDACIO_PISTA_POLIESPORTIVA.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 242,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "941440207e5368425bafc738e914430bd92959164b9f3cb8d2fb1b67d975b2f0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdd6fd.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "Lloguer de la pista poliesportiva"
    }
   },
   {
@@ -1456,34 +1491,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f122d9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Lloguer de mobiliari",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/autoliquidacions/AUTOLIQUIDACO_MOBILIARI.pdf",
-   "data": null,
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/autoliquidacions/AUTOLIQUIDACO_MOBILIARI.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 249,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6de46e56d133ad09bbd9bdb9e791c15dff71d707c35b41bfe1725b450636e6ab",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f122d9.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "Lloguer de mobiliari"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b72694",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1514,38 +1521,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa1f48",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f122d9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Reguladora de la venda no sedentària en mercats marxants",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/2021/11.-OOFF.11.pdf",
-   "data": "2021",
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2021/11.-OOFF.11.pdf",
+   "titol": "Lloguer de mobiliari",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/autoliquidacions/AUTOLIQUIDACO_MOBILIARI.pdf",
+   "data": null,
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/autoliquidacions/AUTOLIQUIDACO_MOBILIARI.pdf",
    "dins_de": "https://castellvelldelcamp.cat/ordenances-fiscals/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 8199,
-   "pagines": 22,
+   "paraules": 249,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "1c965bce1db6a219d3669c2de28674cb24804061898482f46c86370f65dae0b9",
+   "sha256": "6de46e56d133ad09bbd9bdb9e791c15dff71d707c35b41bfe1725b450636e6ab",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa1f48.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f122d9.md",
    "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-titol",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-PARADES": [
-      "11"
-     ]
-    },
-    "detall": "Reguladora de la venda no sedentària en mercats marxants"
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Lloguer de mobiliari"
    }
   },
   {
@@ -1577,6 +1577,26 @@
     "contingut": "base",
     "detall": "Ocupació de sòl públic amb ànim de lucre"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eef6ee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43042",
+   "titol": "NormativaMunicipal",
+   "url": "https://castellvelldelcamp.cat/documents/NormativaMunicipal.pdf",
+   "data": null,
+   "pdf": "https://castellvelldelcamp.cat/documents/NormativaMunicipal.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 27778,
+   "pagines": 86,
+   "extraccio": "text-natiu",
+   "sha256": "a9310aa0053b1a088281a9f80b4c63ce06d261060084de485c5e64b3b4bffece",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eef6ee.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c8aa38",
@@ -1619,26 +1639,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0af471.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--89f8aa",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43042",
-   "titol": "17. Ordenança ús via pública i espais públics",
-   "url": "https://castellvelldelcamp.cat/documents/17.-%20Ordenan%C3%A7a%20%C3%BAs%20via%20p%C3%BAblica%20i%20espais%20p%C3%BAblics.pdf",
-   "data": null,
-   "pdf": "https://castellvelldelcamp.cat/documents/17.-%20Ordenan%C3%A7a%20%C3%BAs%20via%20p%C3%BAblica%20i%20espais%20p%C3%BAblics.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 12434,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "5d6927f7af979f7ad156515e9ac16e050da840bc25f91270f1647a7f07050ed1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--89f8aa.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d4f63",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1657,6 +1657,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d4f63.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--89f8aa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43042",
+   "titol": "17. Ordenança ús via pública i espais públics",
+   "url": "https://castellvelldelcamp.cat/documents/17.-%20Ordenan%C3%A7a%20%C3%BAs%20via%20p%C3%BAblica%20i%20espais%20p%C3%BAblics.pdf",
+   "data": null,
+   "pdf": "https://castellvelldelcamp.cat/documents/17.-%20Ordenan%C3%A7a%20%C3%BAs%20via%20p%C3%BAblica%20i%20espais%20p%C3%BAblics.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12434,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "5d6927f7af979f7ad156515e9ac16e050da840bc25f91270f1647a7f07050ed1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--89f8aa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--248377",
@@ -1679,26 +1699,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--248377.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c98df2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43042",
-   "titol": "Reglament Casa de les Entitats",
-   "url": "https://castellvelldelcamp.cat/documents/Reglament%20Casa%20de%20les%20Entitats.pdf",
-   "data": null,
-   "pdf": "https://castellvelldelcamp.cat/documents/Reglament%20Casa%20de%20les%20Entitats.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2676,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "97fe8b7cae4409f04595e8d00644ff31334a8629d7f8ac4a172d1d3fab3e6479",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c98df2.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b01f9a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1717,6 +1717,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b01f9a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c98df2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43042",
+   "titol": "Reglament Casa de les Entitats",
+   "url": "https://castellvelldelcamp.cat/documents/Reglament%20Casa%20de%20les%20Entitats.pdf",
+   "data": null,
+   "pdf": "https://castellvelldelcamp.cat/documents/Reglament%20Casa%20de%20les%20Entitats.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2676,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "97fe8b7cae4409f04595e8d00644ff31334a8629d7f8ac4a172d1d3fab3e6479",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c98df2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e6961e",
@@ -1739,24 +1759,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e6961e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eef6ee",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--29c8ac",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43042",
-   "titol": "NormativaMunicipal",
-   "url": "https://castellvelldelcamp.cat/documents/NormativaMunicipal.pdf",
-   "data": null,
-   "pdf": "https://castellvelldelcamp.cat/documents/NormativaMunicipal.pdf",
+   "titol": "Reglament d'ús Piscina Municipal",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/2023/Reglament%20d%27%C3%BAs%20Piscina%20Municipal.pdf",
+   "data": "2023",
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2023/Reglament%20d%27%C3%BAs%20Piscina%20Municipal.pdf",
    "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 27778,
-   "pagines": 86,
+   "paraules": 4692,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "a9310aa0053b1a088281a9f80b4c63ce06d261060084de485c5e64b3b4bffece",
+   "sha256": "55b0f5d251b3a1ec66c4c6f4039fbcbc54a9f3f55536c681c6820eba456e11c8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eef6ee.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--29c8ac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--17f9ff",
@@ -1779,46 +1799,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--17f9ff.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--29c8ac",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43042",
-   "titol": "Reglament d'ús Piscina Municipal",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/2023/Reglament%20d%27%C3%BAs%20Piscina%20Municipal.pdf",
-   "data": "2023",
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2023/Reglament%20d%27%C3%BAs%20Piscina%20Municipal.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 4692,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "55b0f5d251b3a1ec66c4c6f4039fbcbc54a9f3f55536c681c6820eba456e11c8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--29c8ac.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f281c5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43042",
-   "titol": "19. Ordenança reguladora servei municipal taxi",
-   "url": "https://castellvelldelcamp.cat/documents/ordenances/2024/19.-%20Ordenan%C3%A7a%20reguladora%20servei%20municipal%20taxi.pdf",
-   "data": "2024",
-   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2024/19.-%20Ordenan%C3%A7a%20reguladora%20servei%20municipal%20taxi.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2092,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "2d4d88228dcf17cb01a244e1f2e9ae382fd4c2da3bfbcb0936ca08f4d26746a4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f281c5.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0fb1a0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1837,26 +1817,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0fb1a0.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a2d200",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43042",
-   "titol": "Reglament recarrega vehicles",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/10/Reglament-recarrega-vehicles.pdf",
-   "data": "2024",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/10/Reglament-recarrega-vehicles.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2559,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "d2b7f5d8462a633a9bfb98faa15cc7332a6459fc6e74010aaf58be1fdc7929cd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a2d200.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08bdbb",
@@ -1879,24 +1839,44 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08bdbb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8d722",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f281c5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43042",
-   "titol": "Reglament usos equipaments municipals inicial",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/12/Reglament-usos-equipaments-municipals-inicial.pdf",
+   "titol": "19. Ordenança reguladora servei municipal taxi",
+   "url": "https://castellvelldelcamp.cat/documents/ordenances/2024/19.-%20Ordenan%C3%A7a%20reguladora%20servei%20municipal%20taxi.pdf",
    "data": "2024",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/12/Reglament-usos-equipaments-municipals-inicial.pdf",
+   "pdf": "https://castellvelldelcamp.cat/documents/ordenances/2024/19.-%20Ordenan%C3%A7a%20reguladora%20servei%20municipal%20taxi.pdf",
    "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 4764,
-   "pagines": 13,
+   "paraules": 2092,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "4d2e3fe915e0c6fba08bc0cfc1dbd0188e292ea09949957a197974bc5352a07d",
+   "sha256": "2d4d88228dcf17cb01a244e1f2e9ae382fd4c2da3bfbcb0936ca08f4d26746a4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8d722.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f281c5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a2d200",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43042",
+   "titol": "Reglament recarrega vehicles",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/10/Reglament-recarrega-vehicles.pdf",
+   "data": "2024",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/10/Reglament-recarrega-vehicles.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2559,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "d2b7f5d8462a633a9bfb98faa15cc7332a6459fc6e74010aaf58be1fdc7929cd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a2d200.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1fdcb0",
@@ -1919,24 +1899,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1fdcb0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc12f2",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8d722",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43042",
-   "titol": "27. Reglament regulador us deixalleria",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/27.-Reglament-regulador-us-deixalleria.pdf",
-   "data": "2025",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/27.-Reglament-regulador-us-deixalleria.pdf",
+   "titol": "Reglament usos equipaments municipals inicial",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/12/Reglament-usos-equipaments-municipals-inicial.pdf",
+   "data": "2024",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/12/Reglament-usos-equipaments-municipals-inicial.pdf",
    "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1797,
-   "pagines": 7,
+   "paraules": 4764,
+   "pagines": 13,
    "extraccio": "text-natiu",
-   "sha256": "c1653a84f8ee81b38d39d9b540ff51359c8f9fbc65c3d65025bcbbb8192e2a30",
+   "sha256": "4d2e3fe915e0c6fba08bc0cfc1dbd0188e292ea09949957a197974bc5352a07d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc12f2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8d722.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7a5a8b",
@@ -1979,24 +1959,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c3d2d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8dd0ed",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc12f2",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "43042",
-   "titol": "DESCARREGAR CALENDARI",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/04/CALENDARI-FISCAL.pdf",
-   "data": "2026",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/04/CALENDARI-FISCAL.pdf",
-   "dins_de": "https://castellvelldelcamp.cat/calendari-fiscal/",
+   "titol": "27. Reglament regulador us deixalleria",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/27.-Reglament-regulador-us-deixalleria.pdf",
+   "data": "2025",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/27.-Reglament-regulador-us-deixalleria.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/plans-i-protocols-2/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 138,
-   "pagines": 1,
+   "paraules": 1797,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "12512aed035942af2782616051e8d42358602c5a5ba137560540c06337f3b4d7",
+   "sha256": "c1653a84f8ee81b38d39d9b540ff51359c8f9fbc65c3d65025bcbbb8192e2a30",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8dd0ed.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc12f2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dda673",
@@ -2049,32 +2029,24 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9898b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8dd0ed",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "43042",
-   "titol": "NOTA INFORMATIVA",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/10/NOTA-INFORMATIVA.pdf",
-   "data": "2026-10-30",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/10/NOTA-INFORMATIVA.pdf",
-   "dins_de": "wp-media",
+   "titol": "DESCARREGAR CALENDARI",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/04/CALENDARI-FISCAL.pdf",
+   "data": "2026",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/04/CALENDARI-FISCAL.pdf",
+   "dins_de": "https://castellvelldelcamp.cat/calendari-fiscal/",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 531,
-   "pagines": 2,
+   "paraules": 138,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "af4d19f1be15d2c0cc8584e2ef7259418ac393e4cbf478faccbd8678445ed3a0",
+   "sha256": "12512aed035942af2782616051e8d42358602c5a5ba137560540c06337f3b4d7",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9898b.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "NOTA INFORMATIVA"
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8dd0ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7bab5e",
@@ -2107,34 +2079,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6822ea",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "26-27 Parades i horaris R18 INS (2B)",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/08/26-27-Parades-i-horaris-R18-INS-2B.pdf",
-   "data": "2026-08-04",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/08/26-27-Parades-i-horaris-R18-INS-2B.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 496,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "294d3c8c5c765c7863393c6388911ecdfcb2c1a7881a4f0516e9a9590cefe574",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6822ea.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "26-27 Parades i horaris R18 INS (2B)"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3c888d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2164,6 +2108,62 @@
     "confianca": 0.85,
     "contingut": "base",
     "detall": "Projecte de reforma de l’envolupant de la Pista Poliesportiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9898b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "NOTA INFORMATIVA",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/10/NOTA-INFORMATIVA.pdf",
+   "data": "2026-10-30",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/10/NOTA-INFORMATIVA.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 531,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "af4d19f1be15d2c0cc8584e2ef7259418ac393e4cbf478faccbd8678445ed3a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9898b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "NOTA INFORMATIVA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6822ea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "26-27 Parades i horaris R18 INS (2B)",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/08/26-27-Parades-i-horaris-R18-INS-2B.pdf",
+   "data": "2026-08-04",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/08/26-27-Parades-i-horaris-R18-INS-2B.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 496,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "294d3c8c5c765c7863393c6388911ecdfcb2c1a7881a4f0516e9a9590cefe574",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6822ea.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "26-27 Parades i horaris R18 INS (2B)"
    }
   },
   {
@@ -2225,32 +2225,33 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f506b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e85ca",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "LLISTES BAREM DEFINITIU",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/LLISTES-BAREM-DEFINITIU.pdf",
-   "data": "2026-06-16",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/LLISTES-BAREM-DEFINITIU.pdf",
+   "titol": "programa SANTA ANNA 2026",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/07/programa-SANTA-ANNA-2026.pdf",
+   "data": "2026-07-09",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/07/programa-SANTA-ANNA-2026.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 768,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "041877d516a007d6749108959181ce36cfd78296c6b4187f96f1f6528258a48c",
+   "paraules": 2594,
+   "pagines": 24,
+   "extraccio": "mixt",
+   "sha256": "270123b6046ef88df76b64f5c09c7aa9d7e24d8434fa8bfa5864d6384409e2d7",
    "format": "pdf",
+   "avisos": "10 de 24 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f506b.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e85ca.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "fase": "definitiva",
-    "detall": "LLISTES BAREM DEFINITIU"
+    "exercici": 2026,
+    "detall": "programa SANTA ANNA 2026"
    }
   },
   {
@@ -2282,6 +2283,35 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f506b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "LLISTES BAREM DEFINITIU",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/LLISTES-BAREM-DEFINITIU.pdf",
+   "data": "2026-06-16",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/LLISTES-BAREM-DEFINITIU.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 768,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "041877d516a007d6749108959181ce36cfd78296c6b4187f96f1f6528258a48c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f506b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "fase": "definitiva",
+    "detall": "LLISTES BAREM DEFINITIU"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39f0d3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2307,34 +2337,6 @@
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "4. Full SEPA"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90c512",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "3. Accés Dinantia",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/3.-Acces-Dinantia.pdf",
-   "data": "2026-06-10",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/3.-Acces-Dinantia.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 174,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "179891a74343da03876fb4e780f16864f0257637f11b1267c63c101349e4c4d9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90c512.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "3. Accés Dinantia"
    }
   },
   {
@@ -2366,6 +2368,34 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90c512",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "3. Accés Dinantia",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/3.-Acces-Dinantia.pdf",
+   "data": "2026-06-10",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/3.-Acces-Dinantia.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 174,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "179891a74343da03876fb4e780f16864f0257637f11b1267c63c101349e4c4d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90c512.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "3. Accés Dinantia"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f2928",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2394,33 +2424,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e85ca",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--457065",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "programa SANTA ANNA 2026",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/07/programa-SANTA-ANNA-2026.pdf",
-   "data": "2026-07-09",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/07/programa-SANTA-ANNA-2026.pdf",
+   "titol": "Informació matriculació",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Informacio-matriculacio.pdf",
+   "data": "2026-06-10",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Informacio-matriculacio.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 2594,
-   "pagines": 24,
-   "extraccio": "mixt",
-   "sha256": "270123b6046ef88df76b64f5c09c7aa9d7e24d8434fa8bfa5864d6384409e2d7",
+   "paraules": 379,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "297a964f8b6c6560350b63308be2774241411b51135cbf456fecafacd2290845",
    "format": "pdf",
-   "avisos": "10 de 24 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2e85ca.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--457065.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "exercici": 2026,
-    "detall": "programa SANTA ANNA 2026"
+    "detall": "Informació matriculació"
    }
   },
   {
@@ -2455,31 +2483,61 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--457065",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bb04d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Informació matriculació",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Informacio-matriculacio.pdf",
+   "titol": "Acta signada",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Acta-signada.pdf",
    "data": "2026-06-10",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Informacio-matriculacio.pdf",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Acta-signada.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 379,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "297a964f8b6c6560350b63308be2774241411b51135cbf456fecafacd2290845",
+   "paraules": 794,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "f32c643839c8f50369668e0d7a42d40fa3fb0d4106e4f46620b8e73c3778c0b5",
    "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--457065.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bb04d.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "Informació matriculació"
+    "detall": "Acta signada"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a61d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Transcripci___1_4304240003_2026_0000929",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Transcripci___1_4304240003_2026_0000929.pdf",
+   "data": "2026-06-02",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Transcripci___1_4304240003_2026_0000929.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8021,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "5e05e8b7467c5d97abb09bee0e347a8b610745adc6f3d589373941b37a4910ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a61d3.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2026,
+    "detall": "Transcripci___1_4304240003_2026_0000929"
    }
   },
   {
@@ -2512,35 +2570,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bb04d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Acta signada",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Acta-signada.pdf",
-   "data": "2026-06-10",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Acta-signada.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 794,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "f32c643839c8f50369668e0d7a42d40fa3fb0d4106e4f46620b8e73c3778c0b5",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bb04d.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "Acta signada"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd0578",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2570,32 +2599,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a61d3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f791b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Transcripci___1_4304240003_2026_0000929",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Transcripci___1_4304240003_2026_0000929.pdf",
-   "data": "2026-06-02",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/06/Transcripci___1_4304240003_2026_0000929.pdf",
+   "titol": "03.- Text convocatòria",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/03.-Text-convocatoria.pdf",
+   "data": "2026-05-18",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/03.-Text-convocatoria.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 8021,
-   "pagines": 25,
+   "paraules": 3919,
+   "pagines": 12,
    "extraccio": "text-natiu",
-   "sha256": "5e05e8b7467c5d97abb09bee0e347a8b610745adc6f3d589373941b37a4910ba",
+   "sha256": "c2779451fbfdb1090ae5ed5a17bb03f2f3d127c4f2b46ec6f9dfc245fd0b227c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a61d3.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f791b.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "exercici": 2026,
-    "detall": "Transcripci___1_4304240003_2026_0000929"
+    "detall": "03.- Text convocatòria"
    }
   },
   {
@@ -2657,6 +2685,34 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33d716",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "YODEYMA KIDS_TMAS0001_TMAS0001_3E85180E-D02C-4BB9-8C13-90C4B5C1BA06",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/YODEYMA-KIDS_TMAS0001_TMAS0001_3E85180E-D02C-4BB9-8C13-90C4B5C1BA06.pdf",
+   "data": "2026-05-04",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/YODEYMA-KIDS_TMAS0001_TMAS0001_3E85180E-D02C-4BB9-8C13-90C4B5C1BA06.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 560,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ae2e9882914cefdd6c7931bc9f666a35ed2a1544ab3870a1c596b8cdfc242890",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33d716.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "YODEYMA KIDS_TMAS0001_TMAS0001_3E85180E-D02C-4BB9-8C13-90C4B5C1BA06"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ddf5ac",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2683,34 +2739,6 @@
     "contingut": "fora",
     "exercici": 2026,
     "detall": "Sol.licitud preinscripció 2026-27"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33d716",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "YODEYMA KIDS_TMAS0001_TMAS0001_3E85180E-D02C-4BB9-8C13-90C4B5C1BA06",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/YODEYMA-KIDS_TMAS0001_TMAS0001_3E85180E-D02C-4BB9-8C13-90C4B5C1BA06.pdf",
-   "data": "2026-05-04",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/YODEYMA-KIDS_TMAS0001_TMAS0001_3E85180E-D02C-4BB9-8C13-90C4B5C1BA06.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 560,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "ae2e9882914cefdd6c7931bc9f666a35ed2a1544ab3870a1c596b8cdfc242890",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33d716.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "YODEYMA KIDS_TMAS0001_TMAS0001_3E85180E-D02C-4BB9-8C13-90C4B5C1BA06"
    }
   },
   {
@@ -2742,34 +2770,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8624bb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "AGRADO_TMAS0001_TMAS0001_9DAFF66F-072B-4B66-9A11-3AE1C6EC7EE0",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/AGRADO_TMAS0001_TMAS0001_9DAFF66F-072B-4B66-9A11-3AE1C6EC7EE0.pdf",
-   "data": "2026-05-04",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/AGRADO_TMAS0001_TMAS0001_9DAFF66F-072B-4B66-9A11-3AE1C6EC7EE0.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 551,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "bc955eca7474212b82b9abd83e1c614c1232074193ce5848c904103d6b7dd902",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8624bb.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "AGRADO_TMAS0001_TMAS0001_9DAFF66F-072B-4B66-9A11-3AE1C6EC7EE0"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f53bc2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2798,59 +2798,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f791b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8624bb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "03.- Text convocatòria",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/03.-Text-convocatoria.pdf",
-   "data": "2026-05-18",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/03.-Text-convocatoria.pdf",
+   "titol": "AGRADO_TMAS0001_TMAS0001_9DAFF66F-072B-4B66-9A11-3AE1C6EC7EE0",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/AGRADO_TMAS0001_TMAS0001_9DAFF66F-072B-4B66-9A11-3AE1C6EC7EE0.pdf",
+   "data": "2026-05-04",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/05/AGRADO_TMAS0001_TMAS0001_9DAFF66F-072B-4B66-9A11-3AE1C6EC7EE0.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3919,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "c2779451fbfdb1090ae5ed5a17bb03f2f3d127c4f2b46ec6f9dfc245fd0b227c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f791b.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "03.- Text convocatòria"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd28d7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "RINGANA FRESH BABY SUNSCREEN",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/03/RINGANA-FRESH-BABY-SUNSCREEN.pdf",
-   "data": "2026-03-27",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/03/RINGANA-FRESH-BABY-SUNSCREEN.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 545,
+   "paraules": 551,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "5e146c772ae0e03abbebd378e2b715b9c79c57808cced48ce779ac4a502548d5",
+   "sha256": "bc955eca7474212b82b9abd83e1c614c1232074193ce5848c904103d6b7dd902",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd28d7.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8624bb.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "RINGANA FRESH BABY SUNSCREEN"
+    "detall": "AGRADO_TMAS0001_TMAS0001_9DAFF66F-072B-4B66-9A11-3AE1C6EC7EE0"
    }
   },
   {
@@ -2911,6 +2883,34 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd28d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "RINGANA FRESH BABY SUNSCREEN",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/03/RINGANA-FRESH-BABY-SUNSCREEN.pdf",
+   "data": "2026-03-27",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/03/RINGANA-FRESH-BABY-SUNSCREEN.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 545,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5e146c772ae0e03abbebd378e2b715b9c79c57808cced48ce779ac4a502548d5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd28d7.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "RINGANA FRESH BABY SUNSCREEN"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--11ee7f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2939,32 +2939,32 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b65a3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fc83e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "11.- Decret llista provisional admesos i exclosos",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/02/11.-Decret-llista-provisional-admesos-i-exclosos.pdf",
-   "data": "2026-02-26",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/02/11.-Decret-llista-provisional-admesos-i-exclosos.pdf",
+   "titol": "PROJECTE PLA PARCIAL (PARC + URB)",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/03/PROJECTE-PLA-PARCIAL-PARC-URB.pdf",
+   "data": "2026-03-10",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/03/PROJECTE-PLA-PARCIAL-PARC-URB.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 954,
-   "pagines": 4,
+   "paraules": 110870,
+   "pagines": 275,
    "extraccio": "text-natiu",
-   "sha256": "8d320b14b1d2bbf7c76163de2e1145198a5be96d7bdced21db5188848789dd31",
+   "sha256": "94c1f06a7397d994a72e667cfd09a1b2821cea9b1cac5421ad8e95e3dc511881",
    "format": "pdf",
+   "avisos": "Document gran (275 pàgines, plànols o imatges): 16 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b65a3.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fc83e.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "fase": "inicial",
-    "detall": "11.- Decret llista provisional admesos i exclosos"
+    "detall": "PROJECTE PLA PARCIAL (PARC + URB)"
    }
   },
   {
@@ -2994,6 +2994,35 @@
     "contingut": "fora",
     "exercici": 2026,
     "detall": "2026_Bases_concurs_punt_de_llibre"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b65a3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "11.- Decret llista provisional admesos i exclosos",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/02/11.-Decret-llista-provisional-admesos-i-exclosos.pdf",
+   "data": "2026-02-26",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/02/11.-Decret-llista-provisional-admesos-i-exclosos.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 954,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8d320b14b1d2bbf7c76163de2e1145198a5be96d7bdced21db5188848789dd31",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b65a3.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "fase": "inicial",
+    "detall": "11.- Decret llista provisional admesos i exclosos"
    }
   },
   {
@@ -3027,6 +3056,36 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--503623",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "TRÍPTIC TAXA JUSTA",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/TRIPTIC-TAXA-JUSTA.pdf",
+   "data": "2025-12-30",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/TRIPTIC-TAXA-JUSTA.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 589,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ae3b551efdbcf476eb509a6e37a19b0c9c991068cf7669c7e51d7c65619d0b0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--503623.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "TRÍPTIC TAXA JUSTA"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52b466",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3053,35 +3112,6 @@
     "contingut": "fora",
     "fase": "inicial",
     "detall": "11.- Decret llista provisional admesos i exclosos"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fc83e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "PROJECTE PLA PARCIAL (PARC + URB)",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2026/03/PROJECTE-PLA-PARCIAL-PARC-URB.pdf",
-   "data": "2026-03-10",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2026/03/PROJECTE-PLA-PARCIAL-PARC-URB.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 110870,
-   "pagines": 275,
-   "extraccio": "text-natiu",
-   "sha256": "94c1f06a7397d994a72e667cfd09a1b2821cea9b1cac5421ad8e95e3dc511881",
-   "format": "pdf",
-   "avisos": "Document gran (275 pàgines, plànols o imatges): 16 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fc83e.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "PROJECTE PLA PARCIAL (PARC + URB)"
    }
   },
   {
@@ -3113,64 +3143,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--018b74",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "IMATGE BASE (002)",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/IMATGE-BASE-002.pdf",
-   "data": "2025-12-17",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/IMATGE-BASE-002.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 107,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "fd97f61f4402713fa3d0dad82bf7fda5ec415188011be1e6b2ea80030c4dd98b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--018b74.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "IMATGE BASE (002)"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--503623",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "TRÍPTIC TAXA JUSTA",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/TRIPTIC-TAXA-JUSTA.pdf",
-   "data": "2025-12-30",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/TRIPTIC-TAXA-JUSTA.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 589,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "ae3b551efdbcf476eb509a6e37a19b0c9c991068cf7669c7e51d7c65619d0b0a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--503623.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "detall": "TRÍPTIC TAXA JUSTA"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f376af",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3197,6 +3169,34 @@
     "contingut": "fora",
     "exercici": 2025,
     "detall": "Programa de Nadal Castellvell 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--018b74",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "IMATGE BASE (002)",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/IMATGE-BASE-002.pdf",
+   "data": "2025-12-17",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/12/IMATGE-BASE-002.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 107,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fd97f61f4402713fa3d0dad82bf7fda5ec415188011be1e6b2ea80030c4dd98b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--018b74.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "IMATGE BASE (002)"
    }
   },
   {
@@ -3343,6 +3343,34 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2def3b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Pla local de joventut de Castellvell del Camp",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/Pla-local-de-joventut-de-Castellvell-del-Camp.pdf",
+   "data": "2025-09-17",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/Pla-local-de-joventut-de-Castellvell-del-Camp.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8397,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "796cb64229d6a14d52afa31ea354aa8c7cd627849e753e93da749ea5aa48722f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2def3b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Pla local de joventut de Castellvell del Camp"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--756f9b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3368,34 +3396,6 @@
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "20250903_Alerta+Kneipp+Gel+de+Ducha+Litsea"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c0edf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Bactiscrub antiseptico",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/Bactiscrub-antiseptico.pdf",
-   "data": "2025-09-04",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/Bactiscrub-antiseptico.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 640,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "c1c09ae3c5970b2067e1c989460ff252111706a4320651f2d209be94cd85bc98",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c0edf.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "Bactiscrub antiseptico"
    }
   },
   {
@@ -3427,31 +3427,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2def3b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c0edf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Pla local de joventut de Castellvell del Camp",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/Pla-local-de-joventut-de-Castellvell-del-Camp.pdf",
-   "data": "2025-09-17",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/Pla-local-de-joventut-de-Castellvell-del-Camp.pdf",
+   "titol": "Bactiscrub antiseptico",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/Bactiscrub-antiseptico.pdf",
+   "data": "2025-09-04",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/09/Bactiscrub-antiseptico.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 8397,
-   "pagines": 34,
+   "paraules": 640,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "796cb64229d6a14d52afa31ea354aa8c7cd627849e753e93da749ea5aa48722f",
+   "sha256": "c1c09ae3c5970b2067e1c989460ff252111706a4320651f2d209be94cd85bc98",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2def3b.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c0edf.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "Pla local de joventut de Castellvell del Camp"
+    "detall": "Bactiscrub antiseptico"
    }
   },
   {
@@ -3547,32 +3547,34 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d446c3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfb83f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "LLISTES BAREM DEFINITIU",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/LLISTES-BAREM-DEFINITIU.pdf",
-   "data": "2025-06-16",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/LLISTES-BAREM-DEFINITIU.pdf",
+   "titol": "PROGRAMA DEFINITIU FM CASTELLVELL DEL CAMP 2025",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/07/PROGRAMA-DEFINITIU-FM-CASTELLVELL-DEL-CAMP-2025.pdf",
+   "data": "2025-07-07",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/07/PROGRAMA-DEFINITIU-FM-CASTELLVELL-DEL-CAMP-2025.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 602,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "a57a92b2d3bd14178d02c213c1405aaf69a21c1eb0a7e6996d6edf0d644b1f4c",
+   "paraules": 2808,
+   "pagines": 24,
+   "extraccio": "mixt",
+   "sha256": "dd5c5c7e1c94f2b44aee7932bf271b19b1b1376f9ae4edaf6fcac09e94dfd29b",
    "format": "pdf",
+   "avisos": "10 de 24 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d446c3.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfb83f.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
+    "exercici": 2025,
     "fase": "definitiva",
-    "detall": "LLISTES BAREM DEFINITIU"
+    "detall": "PROGRAMA DEFINITIU FM CASTELLVELL DEL CAMP 2025"
    }
   },
   {
@@ -3632,31 +3634,32 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--008df4",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d446c3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "3. Sol·licitud de dades bynapp",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/3.-Sollicitud-de-dades-bynapp.pdf",
-   "data": "2025-06-13",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/3.-Sollicitud-de-dades-bynapp.pdf",
+   "titol": "LLISTES BAREM DEFINITIU",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/LLISTES-BAREM-DEFINITIU.pdf",
+   "data": "2025-06-16",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/LLISTES-BAREM-DEFINITIU.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 174,
-   "pagines": 2,
+   "paraules": 602,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "6510f613958f29dee371916a054a11be3d2093c6a79bd165c8edb88dd3943b36",
+   "sha256": "a57a92b2d3bd14178d02c213c1405aaf69a21c1eb0a7e6996d6edf0d644b1f4c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--008df4.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d446c3.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "3. Sol·licitud de dades bynapp"
+    "fase": "definitiva",
+    "detall": "LLISTES BAREM DEFINITIU"
    }
   },
   {
@@ -3773,31 +3776,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5952d8",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--008df4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Informació matriculació",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/Informacio-matriculacio.pdf",
-   "data": "2025-06-11",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/Informacio-matriculacio.pdf",
+   "titol": "3. Sol·licitud de dades bynapp",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/3.-Sollicitud-de-dades-bynapp.pdf",
+   "data": "2025-06-13",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/3.-Sollicitud-de-dades-bynapp.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 367,
+   "paraules": 174,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "b5a5c0a8555de10fdf9069095a1f2871947d88b256706babed2c6a89f4ef2b1e",
+   "sha256": "6510f613958f29dee371916a054a11be3d2093c6a79bd165c8edb88dd3943b36",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5952d8.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--008df4.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "Informació matriculació"
+    "detall": "3. Sol·licitud de dades bynapp"
    }
   },
   {
@@ -3860,6 +3863,34 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5952d8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Informació matriculació",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/Informacio-matriculacio.pdf",
+   "data": "2025-06-11",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/06/Informacio-matriculacio.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 367,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b5a5c0a8555de10fdf9069095a1f2871947d88b256706babed2c6a89f4ef2b1e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5952d8.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Informació matriculació"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c48e80",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -3886,37 +3917,6 @@
     "contingut": "fora",
     "fase": "inicial",
     "detall": "LLISTES BAREM PROVISIONAL Actualitzada"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfb83f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "PROGRAMA DEFINITIU FM CASTELLVELL DEL CAMP 2025",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/07/PROGRAMA-DEFINITIU-FM-CASTELLVELL-DEL-CAMP-2025.pdf",
-   "data": "2025-07-07",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/07/PROGRAMA-DEFINITIU-FM-CASTELLVELL-DEL-CAMP-2025.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2808,
-   "pagines": 24,
-   "extraccio": "mixt",
-   "sha256": "dd5c5c7e1c94f2b44aee7932bf271b19b1b1376f9ae4edaf6fcac09e94dfd29b",
-   "format": "pdf",
-   "avisos": "10 de 24 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bfb83f.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "detall": "PROGRAMA DEFINITIU FM CASTELLVELL DEL CAMP 2025"
    }
   },
   {
@@ -3980,35 +3980,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70270b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "01.- Esborrany Ordenança reguladora de la construcció de piscines_definitiu",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/05/01.-Esborrany-Ordenanca-reguladora-de-la-construccio-de-piscines_definitiu.pdf",
-   "data": "2025-05-19",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/05/01.-Esborrany-Ordenanca-reguladora-de-la-construccio-de-piscines_definitiu.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 3925,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "f4946db5431ca2a9cffaec6cc46289068408ff7eed872d63fc8c5551a5f30b04",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70270b.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "fase": "definitiva",
-    "detall": "01.- Esborrany Ordenança reguladora de la construcció de piscines_definitiu"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b95185",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4040,6 +4011,66 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7b4d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "PAESC_pla_comunicacio_participacio",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/05/PAESC_pla_comunicacio_participacio.pdf",
+   "data": "2025-05-15",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/05/PAESC_pla_comunicacio_participacio.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4555,
+   "pagines": 37,
+   "extraccio": "text-natiu",
+   "sha256": "8f0046885d72eee174a740b619287c727d3187fe50d93d77b04b4705d8c4a038",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7b4d6.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "PAESC_pla_comunicacio_participacio"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70270b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "01.- Esborrany Ordenança reguladora de la construcció de piscines_definitiu",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/05/01.-Esborrany-Ordenanca-reguladora-de-la-construccio-de-piscines_definitiu.pdf",
+   "data": "2025-05-19",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/05/01.-Esborrany-Ordenanca-reguladora-de-la-construccio-de-piscines_definitiu.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3925,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "f4946db5431ca2a9cffaec6cc46289068408ff7eed872d63fc8c5551a5f30b04",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70270b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "fase": "definitiva",
+    "detall": "01.- Esborrany Ordenança reguladora de la construcció de piscines_definitiu"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20491f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4065,6 +4096,34 @@
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "Sol.licitud preinscripció"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53f396",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Informació preinscripció",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/Informacio-preinscripcio.pdf",
+   "data": "2025-04-24",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/Informacio-preinscripcio.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1721,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c54ef774971f2ddc012bbbff5c976d62c9e1d56a5ec6b612f1229022b269b1fb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53f396.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Informació preinscripció"
    }
   },
   {
@@ -4097,34 +4156,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53f396",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Informació preinscripció",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/Informacio-preinscripcio.pdf",
-   "data": "2025-04-24",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/Informacio-preinscripcio.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1721,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "c54ef774971f2ddc012bbbff5c976d62c9e1d56a5ec6b612f1229022b269b1fb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53f396.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "Informació preinscripció"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e64233",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4150,6 +4181,35 @@
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "6. BASES DE LA CONVOCATÒRIA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--128133",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "PMP 1T 2025",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/PMP-1T-2025.pdf",
+   "data": "2025-04-07",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/PMP-1T-2025.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 44,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "aef468fdecac1efe277f9a5e5ec32930afc527cd7c155cd8095359cfbeeba14e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--128133.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2025,
+    "detall": "PMP 1T 2025"
    }
   },
   {
@@ -4188,35 +4248,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--128133",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "PMP 1T 2025",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/PMP-1T-2025.pdf",
-   "data": "2025-04-07",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/04/PMP-1T-2025.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 44,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "aef468fdecac1efe277f9a5e5ec32930afc527cd7c155cd8095359cfbeeba14e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--128133.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "exercici": 2025,
-    "detall": "PMP 1T 2025"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f014b3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4245,62 +4276,32 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7b4d6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c7e318",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "PAESC_pla_comunicacio_participacio",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/05/PAESC_pla_comunicacio_participacio.pdf",
-   "data": "2025-05-15",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/05/PAESC_pla_comunicacio_participacio.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 4555,
-   "pagines": 37,
-   "extraccio": "text-natiu",
-   "sha256": "8f0046885d72eee174a740b619287c727d3187fe50d93d77b04b4705d8c4a038",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7b4d6.md",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA",
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "detall": "PAESC_pla_comunicacio_participacio"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6acb5c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "10. ANNEX CONNEXIÓ ROTONDA",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/10.-ANNEX-CONNEXIO-ROTONDA.pdf",
+   "titol": "2. PROJECTE",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/2.-PROJECTE.pdf",
    "data": "2025-03-26",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/10.-ANNEX-CONNEXIO-ROTONDA.pdf",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/2.-PROJECTE.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 2963,
-   "pagines": 19,
+   "paraules": 61388,
+   "pagines": 234,
    "extraccio": "text-natiu",
-   "sha256": "53262e284614f0072733bdbb5d1ff7fde47aa5427bd53fac22c56f6ffb606a9a",
+   "sha256": "9512a5efed26fbfed4a978b5823714153bdff0a01f2c11fb19773c88ddc0c105",
    "format": "pdf",
+   "avisos": "Document gran (234 pàgines, plànols o imatges): 13 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6acb5c.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c7e318.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "10. ANNEX CONNEXIÓ ROTONDA"
+    "detall": "2. PROJECTE"
    }
   },
   {
@@ -4329,6 +4330,34 @@
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "22. EDICTE"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6acb5c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "10. ANNEX CONNEXIÓ ROTONDA",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/10.-ANNEX-CONNEXIO-ROTONDA.pdf",
+   "data": "2025-03-26",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/10.-ANNEX-CONNEXIO-ROTONDA.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2963,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "53262e284614f0072733bdbb5d1ff7fde47aa5427bd53fac22c56f6ffb606a9a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6acb5c.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "10. ANNEX CONNEXIÓ ROTONDA"
    }
   },
   {
@@ -4388,60 +4417,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c7e318",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8eee65",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "2. PROJECTE",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/2.-PROJECTE.pdf",
-   "data": "2025-03-26",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/2.-PROJECTE.pdf",
+   "titol": "01.- BASES SUBVENCIONS CASTELLVELL DEL CAMP",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/01.-BASES-SUBVENCIONS-CASTELLVELL-DEL-CAMP.pdf",
+   "data": "2025-03-07",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/01.-BASES-SUBVENCIONS-CASTELLVELL-DEL-CAMP.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 61388,
-   "pagines": 234,
+   "paraules": 5564,
+   "pagines": 18,
    "extraccio": "text-natiu",
-   "sha256": "9512a5efed26fbfed4a978b5823714153bdff0a01f2c11fb19773c88ddc0c105",
+   "sha256": "0e2b2813c2a7f77d2a6b55dc2f3d84a2fd8075bfb081e12d7a8d2863ecefdc23",
    "format": "pdf",
-   "avisos": "Document gran (234 pàgines, plànols o imatges): 13 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c7e318.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8eee65.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "2. PROJECTE"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37ed35",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "L&#8217;OREAL+Studio+Line+Fix&amp;Style+Gel",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/02/LOREALStudioLineFixStyleGel.pdf",
-   "data": "2025-02-28",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/02/LOREALStudioLineFixStyleGel.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 593,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "a30ad8132495c03e2ca031b265d2d02764bfa8771ead6ec4f5974c7f66966fc7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37ed35.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "L’OREAL+Studio+Line+Fix&Style+Gel"
+    "detall": "01.- BASES SUBVENCIONS CASTELLVELL DEL CAMP"
    }
   },
   {
@@ -4474,31 +4474,38 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8eee65",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e87552",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "01.- BASES SUBVENCIONS CASTELLVELL DEL CAMP",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/01.-BASES-SUBVENCIONS-CASTELLVELL-DEL-CAMP.pdf",
-   "data": "2025-03-07",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/03/01.-BASES-SUBVENCIONS-CASTELLVELL-DEL-CAMP.pdf",
+   "titol": "01.-ORDENANÇA FISCAL NÚMERO 1",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/02/01.-ORDENANCA-FISCAL-NUMERO-1.pdf",
+   "data": "2025-02-13",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/02/01.-ORDENANCA-FISCAL-NUMERO-1.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 5564,
-   "pagines": 18,
+   "paraules": 6875,
+   "pagines": 19,
    "extraccio": "text-natiu",
-   "sha256": "0e2b2813c2a7f77d2a6b55dc2f3d84a2fd8075bfb081e12d7a8d2863ecefdc23",
+   "sha256": "15660358ac3be00c68878f1ce95e246e93333b6c93a8e8a668dc42ea86dffe75",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8eee65.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e87552.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "01.- BASES SUBVENCIONS CASTELLVELL DEL CAMP"
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "01.-ORDENANÇA FISCAL NÚMERO 1"
    }
   },
   {
@@ -4589,38 +4596,34 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e87552",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c44bf3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "01.-ORDENANÇA FISCAL NÚMERO 1",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/02/01.-ORDENANCA-FISCAL-NUMERO-1.pdf",
-   "data": "2025-02-13",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/02/01.-ORDENANCA-FISCAL-NUMERO-1.pdf",
+   "titol": "Programa de Nadal de Castellvell del Camp 2024_DEFINITIU",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/12/Programa-de-Nadal-de-Castellvell-del-Camp-2024_DEFINITIU.pdf",
+   "data": "2024-12-13",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/12/Programa-de-Nadal-de-Castellvell-del-Camp-2024_DEFINITIU.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 6875,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "15660358ac3be00c68878f1ce95e246e93333b6c93a8e8a668dc42ea86dffe75",
+   "paraules": 729,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "d642d19ecd1eccc1e92227db6f261fd4c7045c5f6af9008da7a870ea77b44351",
    "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e87552.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c44bf3.md",
    "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "detall": "01.-ORDENANÇA FISCAL NÚMERO 1"
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Programa de Nadal de Castellvell del Camp 2024_DEFINITIU"
    }
   },
   {
@@ -4793,34 +4796,34 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c44bf3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dcb053",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Programa de Nadal de Castellvell del Camp 2024_DEFINITIU",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/12/Programa-de-Nadal-de-Castellvell-del-Camp-2024_DEFINITIU.pdf",
-   "data": "2024-12-13",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/12/Programa-de-Nadal-de-Castellvell-del-Camp-2024_DEFINITIU.pdf",
+   "titol": "Pla Polítiques Igualtat Génere",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/10/Pla-Politiques-Igualtat-Genere.pdf",
+   "data": "2024-10-10",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/10/Pla-Politiques-Igualtat-Genere.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 729,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "d642d19ecd1eccc1e92227db6f261fd4c7045c5f6af9008da7a870ea77b44351",
+   "paraules": 45389,
+   "pagines": 182,
+   "extraccio": "text-natiu",
+   "sha256": "5688c2ea2b42cb234865517daf4a16e5c2e7d9386678c5b93fd79e0509977457",
    "format": "pdf",
-   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "Document gran (182 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c44bf3.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dcb053.md",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "exercici": 2024,
-    "fase": "definitiva",
-    "detall": "Programa de Nadal de Castellvell del Camp 2024_DEFINITIU"
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Pla Polítiques Igualtat Génere"
    }
   },
   {
@@ -4880,37 +4883,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dcb053",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Pla Polítiques Igualtat Génere",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/10/Pla-Politiques-Igualtat-Genere.pdf",
-   "data": "2024-10-10",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/10/Pla-Politiques-Igualtat-Genere.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 45389,
-   "pagines": 182,
-   "extraccio": "text-natiu",
-   "sha256": "5688c2ea2b42cb234865517daf4a16e5c2e7d9386678c5b93fd79e0509977457",
-   "format": "pdf",
-   "avisos": "Document gran (182 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dcb053.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.7,
-    "contingut": "base",
-    "detall": "Pla Polítiques Igualtat Génere"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da0e7d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4940,34 +4912,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bb4a2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "Informació transport 24-25 alumnat postobligatòria_240704_114543",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/07/Informacio-transport-24-25-alumnat-postobligatoria_240704_114543.pdf",
-   "data": "2024-07-04",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/07/Informacio-transport-24-25-alumnat-postobligatoria_240704_114543.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 128,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "3ec332dde034a225f7b616b4e3dafb8a350e51d95108eefab182538eeea1c7f5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bb4a2.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "Informació transport 24-25 alumnat postobligatòria_240704_114543"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8c2659",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4994,6 +4938,34 @@
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "Programa FM2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bb4a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Informació transport 24-25 alumnat postobligatòria_240704_114543",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/07/Informacio-transport-24-25-alumnat-postobligatoria_240704_114543.pdf",
+   "data": "2024-07-04",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/07/Informacio-transport-24-25-alumnat-postobligatoria_240704_114543.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 128,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3ec332dde034a225f7b616b4e3dafb8a350e51d95108eefab182538eeea1c7f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4bb4a2.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Informació transport 24-25 alumnat postobligatòria_240704_114543"
    }
   },
   {
@@ -5054,6 +5026,35 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--823af7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Gemweb",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/04/Gemweb.pdf",
+   "data": "2024-06-26",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/04/Gemweb.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 306,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "2233db67966a33f1f61a08e8fb027fea4a56cfa7c4131038b3b699709e405e7e",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--823af7.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Gemweb"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02d137",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -5111,32 +5112,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--823af7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b63fd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Gemweb",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/04/Gemweb.pdf",
-   "data": "2024-06-26",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/04/Gemweb.pdf",
+   "titol": "poster-recomanacions-mascotes",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/poster-recomanacions-mascotes.pdf",
+   "data": "2024-06-14",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/poster-recomanacions-mascotes.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 306,
+   "paraules": 419,
    "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "2233db67966a33f1f61a08e8fb027fea4a56cfa7c4131038b3b699709e405e7e",
+   "extraccio": "text-natiu",
+   "sha256": "837d7417408cf761e7abcb7c595f8fd8d383fa29751bcc84416a7eb89ed54237",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--823af7.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b63fd.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "Gemweb"
+    "detall": "poster-recomanacions-mascotes"
    }
   },
   {
@@ -5196,31 +5196,32 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b63fd",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0cc47",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "poster-recomanacions-mascotes",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/poster-recomanacions-mascotes.pdf",
+   "titol": "flyer-prevenir-com-sempre-vertical",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/flyer-prevenir-com-sempre-vertical.pdf",
    "data": "2024-06-14",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/poster-recomanacions-mascotes.pdf",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/flyer-prevenir-com-sempre-vertical.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 419,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "837d7417408cf761e7abcb7c595f8fd8d383fa29751bcc84416a7eb89ed54237",
+   "paraules": 239,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "7cb3e51dde60346e456235bf8b4e3c72b688d40543311f78db897d4b5dff1640",
    "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b63fd.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0cc47.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "poster-recomanacions-mascotes"
+    "detall": "flyer-prevenir-com-sempre-vertical"
    }
   },
   {
@@ -5336,35 +5337,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0cc47",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "flyer-prevenir-com-sempre-vertical",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/flyer-prevenir-com-sempre-vertical.pdf",
-   "data": "2024-06-14",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/flyer-prevenir-com-sempre-vertical.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 239,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "7cb3e51dde60346e456235bf8b4e3c72b688d40543311f78db897d4b5dff1640",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0cc47.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "flyer-prevenir-com-sempre-vertical"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb5d31",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -5383,6 +5355,34 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb5d31.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "1. Fitxa inscripcio EEBB 1"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e52330",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "1. Fitxa inscripcio EEBB 1",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/1.-Fitxa-inscripcio-EEBB-1-1.pdf",
+   "data": "2024-06-12",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/1.-Fitxa-inscripcio-EEBB-1-1.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb5d31",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3229,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "eed500b053820b4546378a1adb5f6b6ce9c7ab61583e3494ec324a7ef6b073d1",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb5d31).",
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -5477,34 +5477,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e52330",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "1. Fitxa inscripcio EEBB 1",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/1.-Fitxa-inscripcio-EEBB-1-1.pdf",
-   "data": "2024-06-12",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/1.-Fitxa-inscripcio-EEBB-1-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb5d31",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 3229,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "eed500b053820b4546378a1adb5f6b6ce9c7ab61583e3494ec324a7ef6b073d1",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb5d31).",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "1. Fitxa inscripcio EEBB 1"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbbd30",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -5561,6 +5533,34 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--383269",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Informació matriculació",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/Informacio-matriculacio.pdf",
+   "data": "2024-06-12",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/Informacio-matriculacio.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 369,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fba68fa452b1b2940594ed19e4f712d9b42469799b521fec8796fbbd4cce8a9b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--383269.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Informació matriculació"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f62e5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -5589,31 +5589,31 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--383269",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ecc68",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Informació matriculació",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/Informacio-matriculacio.pdf",
-   "data": "2024-06-12",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/Informacio-matriculacio.pdf",
+   "titol": "Bases pressupostos participatius",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/Bases-pressupostos-participatius.pdf",
+   "data": "2024-06-06",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/Bases-pressupostos-participatius.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 369,
-   "pagines": 2,
+   "paraules": 3064,
+   "pagines": 11,
    "extraccio": "text-natiu",
-   "sha256": "fba68fa452b1b2940594ed19e4f712d9b42469799b521fec8796fbbd4cce8a9b",
+   "sha256": "4663186bd43304eb28f5cbd0e211e6a7e7c848cd7229bde0f8e5807f22ffa4d3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--383269.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ecc68.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "Informació matriculació"
+    "detall": "Bases pressupostos participatius"
    }
   },
   {
@@ -5730,31 +5730,32 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ecc68",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc3735",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "43042",
-   "titol": "Bases pressupostos participatius",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/Bases-pressupostos-participatius.pdf",
-   "data": "2024-06-06",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/06/Bases-pressupostos-participatius.pdf",
+   "titol": "2024-05-27 Nota final campanya Castellvell",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/05/2024-05-27-Nota-final-campanya-Castellvell.pdf",
+   "data": "2024-05-28",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/05/2024-05-27-Nota-final-campanya-Castellvell.pdf",
    "dins_de": "wp-media",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3064,
-   "pagines": 11,
+   "paraules": 505,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "4663186bd43304eb28f5cbd0e211e6a7e7c848cd7229bde0f8e5807f22ffa4d3",
+   "sha256": "67120deb0d29d91efb896ff17f5e0e620fde422779754cb81ac8d3c3faaf0f7b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ecc68.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc3735.md",
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
     "contingut": "fora",
-    "detall": "Bases pressupostos participatius"
+    "exercici": 2024,
+    "detall": "2024-05-27 Nota final campanya Castellvell"
    }
   },
   {
@@ -5786,35 +5787,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc3735",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43042",
-   "titol": "2024-05-27 Nota final campanya Castellvell",
-   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2024/05/2024-05-27-Nota-final-campanya-Castellvell.pdf",
-   "data": "2024-05-28",
-   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2024/05/2024-05-27-Nota-final-campanya-Castellvell.pdf",
-   "dins_de": "wp-media",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 505,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "67120deb0d29d91efb896ff17f5e0e620fde422779754cb81ac8d3c3faaf0f7b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc3735.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "exercici": 2024,
-    "detall": "2024-05-27 Nota final campanya Castellvell"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--084496",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -5840,6 +5812,34 @@
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "20240522_Alerta Adidas_TMAS0001_TMAS0001_502412D8-0AB7-4C93-8073-F3BCA986194A"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37ed35",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "L&#8217;OREAL+Studio+Line+Fix&amp;Style+Gel",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2025/02/LOREALStudioLineFixStyleGel.pdf",
+   "data": "2025-02-28",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2025/02/LOREALStudioLineFixStyleGel.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 593,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a30ad8132495c03e2ca031b265d2d02764bfa8771ead6ec4f5974c7f66966fc7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--37ed35.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "L’OREAL+Studio+Line+Fix&Style+Gel"
    }
   },
   {
@@ -11173,8 +11173,403 @@
     "contingut": "fora",
     "detall": "acta_oficial_resultats"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52e1e8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Resultat_oficial",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/06/Resultat_oficial.pdf",
+   "data": "2021-06-01",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/06/Resultat_oficial.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 354,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "db04d24bc70371f0dd34c3f15f467f2590788a3c543fbc5fe0392f5bdcb9134f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--52e1e8.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Resultat_oficial"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a92961",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Resultat_peo",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/06/Resultat_peo.pdf",
+   "data": "2021-06-01",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/06/Resultat_peo.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 330,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8d1365af450c17deb7bd2e3eb950a97f76505bc6fc0878318e58b8193d47f7c4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a92961.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Resultat_peo"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1b0df9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Escrit Agència Tributària",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/06/Untitled_2021061609192175-1.pdf",
+   "data": "2021-06-16",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/06/Untitled_2021061609192175-1.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 290,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "dd86fe4ba28cf6db70c151282da1aae7a70314f80a7ca03da7fea758043ae297",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1b0df9.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Escrit Agència Tributària"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58e758",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "llistat_barem_provisional",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/06/llistat_barem_provisional.pdf",
+   "data": "2021-06-01",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/06/llistat_barem_provisional.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 259,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5fc2d200cb180f1def5a366ad0445ef17397ea1f66ecb0cde16ed7c13b6f8eb3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58e758.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "fase": "inicial",
+    "detall": "llistat_barem_provisional"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b879d1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "ANUNCI_BIBLIOTECA",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/ANUNCI_BIBLIOTECA.pdf",
+   "data": "2021-05-30",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/ANUNCI_BIBLIOTECA.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 268,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c4e1db73d329a64541d8f336ad491782fb9bdc9835dd899557853f65991833c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b879d1.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "ANUNCI_BIBLIOTECA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd7cd0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Acta_prova_catala_oficial",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/Acta_prova_catala_oficial.pdf",
+   "data": "2021-05-30",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/Acta_prova_catala_oficial.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 445,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "58faecc67964fcdc1f47900a600acc6c1094741d6eef33552eab9fc1b5a3d38f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd7cd0.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Acta_prova_catala_oficial"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a2f6be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "ACTA_PROVA_BIBLIOTECA",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/ACTA_PROVA_BIBLIOTECA.pdf",
+   "data": "2021-05-30",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/ACTA_PROVA_BIBLIOTECA.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 993,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "eac02030b44c38f4415203ffe6a403e2f085c631742f76a51a87ce65e9c60b3c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a2f6be.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "ACTA_PROVA_BIBLIOTECA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aec02a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "acta_peo_catala",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/acta_peo_catala.pdf",
+   "data": "2021-05-30",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/acta_peo_catala.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 434,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3d1cacc274cc508ac41e87f744cada4c1f825af80be75e04b1cae66b7f1371d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aec02a.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "acta_peo_catala"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a029de",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "DECRET_LLISTA_PROV",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/DECRET_LLISTA_PROV.pdf",
+   "data": "2021-05-15",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/DECRET_LLISTA_PROV.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1046,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "509f559c3fbd8e133d2d10edea9131d1fa6b6438c468a27dd347288ed64d9267",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a029de.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "DECRET_LLISTA_PROV"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fde40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "bases_interi_secretari",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/bases_interi_secretari-1.pdf",
+   "data": "2021-05-30",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/bases_interi_secretari-1.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4664,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "117cd2e8a7c2a3e0eff18ad868f7c74f05727857825c25f70ef0bc32163c8105",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fde40.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "bases_interi_secretari"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8eed1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "bases_interi_secretari",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/bases_interi_secretari.pdf",
+   "data": "2021-05-15",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/bases_interi_secretari.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fde40",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4664,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "117cd2e8a7c2a3e0eff18ad868f7c74f05727857825c25f70ef0bc32163c8105",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fde40).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "bases_interi_secretari"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9cd4b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Instància aux. biblioteca",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/INSTANCIA_AUX_BIBLIOTECA.pdf",
+   "data": "2021-05-15",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/INSTANCIA_AUX_BIBLIOTECA.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 623,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "6c35fa5988211769d3c6676a2d882594cfc9dfd2b31f91c131894180861d4db1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9cd4b3.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Instància aux. biblioteca"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b8913",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Diptic_informatiu_CO2",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/Diptic_informatiu_CO2.pdf",
+   "data": "2021-05-15",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/Diptic_informatiu_CO2.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 255,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0af822830e73707cac28fe685b0dc259cb164103b49a0b6f26a2a1cde41f76c2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b8913.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "detall": "Diptic_informatiu_CO2"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0078f9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43042",
+   "titol": "Bases aux. biblioteca",
+   "url": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/bases_aux_biblioteca.pdf",
+   "data": "2021-05-15",
+   "pdf": "https://castellvelldelcamp.cat/wp-content/uploads/2021/05/bases_aux_biblioteca.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6676,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "1e58f0772e8186d285620e7cd9e39437d008d9515388cb748e9e97c39e60a434",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0078f9.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Bases aux. biblioteca"
+   }
   }
  ],
- "pendents": 18,
- "en_curs": true
+ "pendents": 4
 }
