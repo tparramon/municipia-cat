@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/isonaiconcadella/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "resum": {
-  "total": 140,
-  "amb_text": 136,
+  "total": 142,
+  "amb_text": 138,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 2441,
+  "pagines": 2500,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2025-6a3647",
@@ -2685,6 +2685,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 25,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-1156a3",
+   "titol": "Acta del Ple extraordinària del 28 de desembre de 2010",
+   "data": "2010-12-28",
+   "url": "https://media.seu-e.cat/acteca/2511550006/2010/2c3011c3-9fcb-45a1-b379-fa07cfa4e0de/54.Acta%20Plenari%20Extraordinari%2005-2010,28-12-10.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2511550006/2010/2c3011c3-9fcb-45a1-b379-fa07cfa4e0de/54.Acta%20Plenari%20Extraordinari%2005-2010,28-12-10.pdf",
+   "fitxer": "documents/AP-2010-1156a3.md",
+   "pagines": 43,
+   "paraules": 14881,
+   "sha256": "09585bbf9ed996bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 43,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-ce0ac8",
+   "titol": "Acta del Ple ordinària del 5 de octubre de 2010",
+   "data": "2010-10-05",
+   "url": "https://media.seu-e.cat/acteca/2511550006/2010/65671c03-862e-4c5f-aaec-cf40090b308c/53.Acta%20Plenari%20Ordinari%2004-2010,05-10-10.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2511550006/2010/65671c03-862e-4c5f-aaec-cf40090b308c/53.Acta%20Plenari%20Ordinari%2004-2010,05-10-10.pdf",
+   "fitxer": "documents/AP-2010-ce0ac8.md",
+   "pagines": 16,
+   "paraules": 4202,
+   "sha256": "a2e947ef175ff107",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
    "motor": "3",
    "fitxa": null
   }
