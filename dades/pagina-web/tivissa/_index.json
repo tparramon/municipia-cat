@@ -65,21 +65,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 177,
+  "total": 178,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 177,
-  "documents_text": 177,
+  "documents": 178,
+  "documents_text": 178,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 3586222,
+  "paraules": 4520497,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 7473
+  "pagines_pdf": 8675
  },
  "documents": [
   {
@@ -3644,8 +3644,29 @@
    "avisos": "Document gran (1202 pàgines, plànols o imatges): 123 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ed0fa2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--97db86",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43150",
+   "titol": "Aprovació definitiva del Projecte d’obra modificat: Rehabilitació de l’Espai Sociocultural de Tivissa",
+   "url": "https://www.tivissa.cat/wp-content/uploads/20240116_Uns-altres_Projecte_O.ESC-PBE_signat_diligenciat_aprov_definitiva.pdf",
+   "data": null,
+   "pdf": "https://www.tivissa.cat/wp-content/uploads/20240116_Uns-altres_Projecte_O.ESC-PBE_signat_diligenciat_aprov_definitiva.pdf",
+   "dins_de": "https://www.tivissa.cat/ajuntament/informacio/urbanisme/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 934275,
+   "pagines": 1202,
+   "extraccio": "text-natiu",
+   "sha256": "f100395054626bbb7902eca80bdd61048f94bed9f16d29b34ac773bb78561f93",
+   "format": "pdf",
+   "avisos": "Document gran (1202 pàgines, plànols o imatges): 123 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--97db86.md"
   }
  ],
- "pendents": 289,
+ "pendents": 288,
  "en_curs": true
 }
