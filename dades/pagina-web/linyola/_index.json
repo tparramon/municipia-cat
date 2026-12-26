@@ -37,21 +37,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 56,
+  "total": 58,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 56,
-  "documents_text": 56,
-  "sense_text": 0,
+  "documents": 58,
+  "documents_text": 57,
+  "sense_text": 1,
   "errors": 0,
-  "paraules": 41666,
+  "paraules": 57536,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 209
+  "pagines_pdf": 270
  },
  "documents": [
   {
@@ -1400,8 +1400,49 @@
    "avisos": "9 de 16 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a08e07.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--325889",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25122",
+   "titol": "https://www.ajuntamentdelinyola.cat/docs/uploads/avanc-poum-suggeriments-i-propostes",
+   "url": "https://www.ajuntamentdelinyola.cat/docs/uploads/avanc-poum-suggeriments-i-propostes.pdf",
+   "data": null,
+   "pdf": "https://www.ajuntamentdelinyola.cat/docs/uploads/avanc-poum-suggeriments-i-propostes.pdf",
+   "dins_de": "https://www.ajuntamentdelinyola.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "198ff41ef4dd33323dace85709fdd0eca7f9340d41df479a0cbf2de868f992b5",
+   "format": "pdf",
+   "avisos": "El document no te text llegible ni per OCR.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--74bbb9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25122",
+   "titol": "https://www.ajuntamentdelinyola.cat/docs/uploads/estudi-especific-del-nucli-antic",
+   "url": "https://www.ajuntamentdelinyola.cat/docs/uploads/estudi-especific-del-nucli-antic.pdf",
+   "data": null,
+   "pdf": "https://www.ajuntamentdelinyola.cat/docs/uploads/estudi-especific-del-nucli-antic.pdf",
+   "dins_de": "https://www.ajuntamentdelinyola.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 15853,
+   "pagines": 61,
+   "extraccio": "mixt",
+   "sha256": "50be9bb9b43c2615b4e1373607b5e17d0c8efcd37b6fe9fd604c0a132a42303c",
+   "format": "pdf",
+   "avisos": "16 de 61 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--74bbb9.md"
   }
  ],
- "pendents": 2,
- "en_curs": true
+ "pendents": 0
 }
