@@ -9,31 +9,12 @@ url: "https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia/
 data: "2026-10-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 106
+paraules: 59
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-| ALCALDE PRESIDENT |
- | ERC-AM |
- | EDUARD MONTSENY MASIP |
-| 1r TINENT D'ALCALDE |
- | ERC-AM |
- | JORDI MAÑÉ GRAU |
-| REGIDOR |
- | ERC-AM |
- | JOAN BENET PALLÀS |
-| REGIDORA |
- | ERC-AM |
- | BERTA PLA BENET |
-| REGIDOR |
- |
-
-CxVM-CP
-
-JORDI AYATS BADIA
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vallbonadelesmonges/indicadors-de-transparencia)
-
+|  |  |  |
+| --- | --- | --- |
 | ALCALDE PRESIDENT | ERC-AM | EDUARD MONTSENY MASIP |
 | 1r TINENT D'ALCALDE | ERC-AM | JORDI MAÑÉ GRAU |
 | REGIDOR | ERC-AM | JOAN BENET PALLÀS |

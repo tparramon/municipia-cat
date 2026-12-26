@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia/
 data: "2017-01-31"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 269
+paraules: 266
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els orígens de Vallbona es remunten vers l'any 1150, quan Ramon de Vallbona i un grup mixt d'eremites hi aixecaren un nucli habitat i una capella dedicada a Santa Maria de Vallbona.
 
@@ -26,5 +26,3 @@ A aquests els oferí habitatge i terres per conrear. En un principi, la instal·
 El municipi de Vallbona de les Monges ha anat modificant el seu àmbit territorial i de gestió al llarg dels anys, durant els quals ha incorporat en diversos períodes el nucli agregat de Rocallaura.
 
 Rocallaura va estar adscrita a Vallbona de l'any 1920 al 1930 i d'aquesta última data al 1970 es va independitzar. A partir del 1970 va tornar a formar part de Vallbona essent un agregat juntament amb Montblanquet i el terme de Montesquiu. El 2003 es va constituir la EMD de Rocallaura, una Entitat Municipal Descentralitzada.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vallbonadelesmonges/indicadors-de-transparencia)

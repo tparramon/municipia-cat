@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia/
 data: "2026-10-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 130
+paraules: 127
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Directori — Ajuntament de Vallbona de les Monges](https://www.vallbonadelesmonges.cat/guia/directori)
 
@@ -66,5 +66,3 @@ motor: "3"
 #### [ZONA ESPORTIVA (ÀREA D'ACTIVITAT ESPORTIVA I PISTA POLIESPORTIVA)](https://www.vallbonadelesmonges.cat/guia/directori/zona-esportiva-area-dactivitat-esportiva-i-pista-poliesportiva)
 
 [Passeig Montesquiu, s/n](https://www.vallbonadelesmonges.cat/guia/directori/zona-esportiva-area-dactivitat-esportiva-i-pista-poliesportiva)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vallbonadelesmonges/indicadors-de-transparencia)

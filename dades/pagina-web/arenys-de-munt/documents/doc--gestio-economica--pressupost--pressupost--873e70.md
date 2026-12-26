@@ -1,0 +1,360 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--873e70"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08007"
+titol: "Ingressos per capítol i article"
+url: "https://www.arenysdemunt.cat/media/repository/transparencia/Economia/Pressupost/2021/despeses_2021_-_per_area_i_article.pdf"
+data: "2021"
+pdf: "https://www.arenysdemunt.cat/media/repository/transparencia/Economia/Pressupost/2021/despeses_2021_-_per_area_i_article.pdf"
+pagines: 10
+paraules: 2062
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament d´Arenys de Munt** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_Data obtenció_ 
+
+_18/01/2021 1:01:35PM Pàg. 1_ 
+
+**PRESSUPOST 2021** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>0<br>DEUTE PÚBLIC.|||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE|Denominació dels conceptes|||TOTA|LS<br>|
+||||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES FINANCERES.<br>_3_<br>_CAPÍTOL_|||||
+|**0**|**31**|DE PRÉSTECS I ALTRES OPERACIONS FINANCERES EN EUROS.|||2.430,00||
+|**0**|**35**|INTERESSOS DE DEMORA I ALTRES DESPESES FINANCERES.|||12.300,00||
+|||TOTAL CAPÍTOL<br>3<br>DEL ÀREA DE DESPESA|0|||14.730,00|
+|||PASSIUS FINANCERS.<br>_9_<br>_CAPÍTOL_|||||
+|**0**|**91**|AMORTITZACIÓ DE PRÉSTECS I D'OPERACIONS EN EUROS.|||108.831,00||
+|||TOTAL CAPÍTOL<br>9<br>DEL ÀREA DE DESPESA|0|||108.831,00|
+|||**0**<br>**TOTAL DEL ÀREA DE DESPESA**||**123.561,00**|||
+||||||**Total General. . . .**|**123.561,00**|
+
+<!-- pàgina 2 -->
+
+_18/01/2021_ 
+
+_1:01:35PM_ 
+
+**Ajuntament d´Arenys de Munt** 
+
+_Pàg._ 
+
+_2_ 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+**PRESSUPOST 2021** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>1<br>SERVEIS PÚBLICS BÀSICS.||||
+|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Denominació dels conceptes||TOTA|LS|
+|DESPESA||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_||||
+|**1**|**10**|ÒRGANS DE GOVERN I PERSONAL DIRECTIU.||35.963,38||
+|**1**|**12**|PERSONAL FUNCIONARI.||806.539,24||
+|**1**|**13**|PERSONAL LABORAL.||473.364,26||
+|**1**|**15**|INCENTIUS AL RENDIMENT.||61.133,76||
+|**1**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||387.157,70||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|1||1.764.158,34|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_||||
+|**1**|**20**|ARRENDAMENTS I CÀNONS.||12.000,00||
+|**1**|**21**|REPARACIONS, MANTENIMENT I CONSERVACIÓ.||447.000,00||
+|**1**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.||1.054.212,00||
+|**1**|**23**|INDEMNITZACIONS PER RAÓ DEL SERVEI.||825,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|1||1.514.037,00|
+|||DESPESES FINANCERES.<br>_3_<br>_CAPÍTOL_||||
+|**1**|**35**|INTERESSOS DE DEMORA I ALTRES DESPESES FINANCERES.||1.351,00||
+|||TOTAL CAPÍTOL<br>3<br>DEL ÀREA DE DESPESA|1||1.351,00|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_||||
+|**1**|**44**|A ENS PÚBLICS I SOCIED MERCANTILS DE L'ENTITAT LOCAL.||216.175,69||
+|**1**|**46**|A ENTITATS LOCALS.||765,00||
+|**1**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.||23.000,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|1||239.940,69|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_||||
+|**1**|**60**|INVERS NOVA EN INFRAESTRUCTURES I BÉNS DEST A L'ÚS GRAL||1.980.204,50||
+|**1**|**61**|INVERS DE REPOSICIÓ DE INFRAES I BÉNS DEST A L'ÚS GRAL||75.000,00||
+
+<!-- pàgina 3 -->
+
+**Ajuntament d´Arenys de Munt** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+
+_18/01/2021 1:01:35PM Pàg. 3_ 
+
+**PRESSUPOST 2021** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>1<br>SERVEIS PÚBLICS BÀSICS.||||
+|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE|Denominació dels conceptes||TOTA<br>|LS<br>|
+|||||PER ARTICLE|PER CAPÍTOL|
+|**1**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.||859.201,00||
+|**1**|**63**|INV DE REPOS ASSOCIADA AL FUNCIONAMENT OPERAT DELS SERV||527.753,93||
+|**1**|**64**|DESPESES EN INVERSIONS DE CARÀCTER IMMATERIAL.||145.421,50||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|1||3.587.580,93|
+|||TRANSFERÈNCIES DE CAPITAL.<br>_7_<br>_CAPÍTOL_||||
+|**1**|**77**|A EMPRESES PRIVADES.||13.249,48||
+|||TOTAL CAPÍTOL<br>7<br>DEL ÀREA DE DESPESA|1||13.249,48|
+|||**1**<br>**TOTAL DEL ÀREA DE DESPESA**|**7.120.317,44**|||
+|||||**Total General. . . .**|**7.243.878,44**|
+
+<!-- pàgina 4 -->
+
+_18/01/2021_ 
+
+**Ajuntament d´Arenys de Munt** 
+
+_Pàg._ 
+
+_4_ 
+
+_1:01:35PM_ 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+**PRESSUPOST 2021** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>2<br>ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.|||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE|Denominació dels conceptes|||TOTA|LS<br>|
+||||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_|||||
+|**2**|**12**|PERSONAL FUNCIONARI.|||84.143,50||
+|**2**|**13**|PERSONAL LABORAL.|||114.942,72||
+|**2**|**15**|INCENTIUS AL RENDIMENT.|||430,40||
+|**2**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.|||97.291,06||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|2|||296.807,68|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_|||||
+|**2**|**21**|REPARACIONS, MANTENIMENT I CONSERVACIÓ.|||3.000,00||
+|**2**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.|||194.312,83||
+|**2**|**23**|INDEMNITZACIONS PER RAÓ DEL SERVEI.|||300,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|2|||197.612,83|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_|||||
+|**2**|**47**|A EMPRESES PRIVADES.|||7.500,00||
+|**2**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.|||104.500,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|2|||112.000,00|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_|||||
+|**2**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.|||75.000,00||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|2|||75.000,00|
+|||**2**<br>**TOTAL DEL ÀREA DE DESPESA**||**681.420,51**|||
+||||||**Total General. . . .**|**7.925.298,95**|
+
+<!-- pàgina 5 -->
+
+_18/01/2021_ 
+
+_1:01:35PM_ 
+
+**Ajuntament d´Arenys de Munt** 
+
+_Pàg._ 
+
+_5_ 
+
+**PRESSUPOST 2021** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>3<br>PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PRE|FERENT.|||
+|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Denominació dels conceptes||TOTA|LS|
+|DESPESA||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_||||
+|**3**|**12**|PERSONAL FUNCIONARI.||198.783,06||
+|**3**|**15**|INCENTIUS AL RENDIMENT.||4.958,60||
+|**3**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||59.635,04||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|3||263.376,70|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_||||
+|**3**|**20**|ARRENDAMENTS I CÀNONS.||10.164,00||
+|**3**|**21**|REPARACIONS, MANTENIMENT I CONSERVACIÓ.||121.307,85||
+|**3**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.||367.152,83||
+|**3**|**23**|INDEMNITZACIONS PER RAÓ DEL SERVEI.||550,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|3||499.174,68|
+|||DESPESES FINANCERES.<br>_3_<br>_CAPÍTOL_||||
+|**3**|**35**|INTERESSOS DE DEMORA I ALTRES DESPESES FINANCERES.||2.211,55||
+|||TOTAL CAPÍTOL<br>3<br>DEL ÀREA DE DESPESA|3||2.211,55|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_||||
+|**3**|**44**|A ENS PÚBLICS I SOCIED MERCANTILS DE L'ENTITAT LOCAL.||363.369,04||
+|**3**|**46**|A ENTITATS LOCALS.||5.600,00||
+|**3**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.||111.100,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|3||480.069,04|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_||||
+|**3**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.||187.488,47||
+|**3**|**63**|INV DE REPOS ASSOCIADA AL FUNCIONAMENT OPERAT DELS SERV||60.000,00||
+|**3**|**64**|DESPESES EN INVERSIONS DE CARÀCTER IMMATERIAL.||23.600,00||
+|**3**|**68**|DESPESES EN INVERSIONS DE BÉNS PATRIMONIALS.||700,00||
+
+<!-- pàgina 6 -->
+
+**Ajuntament d´Arenys de Munt** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_18/01/2021 1:01:35PM Pàg. 6_ 
+
+**PRESSUPOST 2021** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA|3<br>PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PRE|FERENT.|||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE||Denominació dels conceptes||TOTA<br>|LS<br>|
+||||||PER ARTICLE|PER CAPÍTOL|
+||||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|3||271.788,47|
+|||_7_<br>_CAPÍTOL_|TRANSFERÈNCIES DE CAPITAL.||||
+|**3**|**78**|A FAMÍLIES I INSTITU|CIONS SENSE FINS DE LUCRE.||7.500,00||
+||||TOTAL CAPÍTOL<br>7<br>DEL ÀREA DE DESPESA|3||7.500,00|
+||||**3**<br>**TOTAL DEL ÀREA DE DESPESA**|**1.524.120,44**|||
+||||||**Total General. . . .**|**9.449.419,39**|
+
+<!-- pàgina 7 -->
+
+_18/01/2021_ 
+
+_1:01:35PM_ 
+
+**Ajuntament d´Arenys de Munt** 
+
+_Pàg._ 
+
+_7_ 
+
+**PRESSUPOST 2021** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>4<br>ACTUACIONS DE CARÀCTER ECONÒMIC.|||||
+|---|---|---|---|---|---|---|
+|ÀREA DE|||||TOTA|LS|
+|DESPESA|ARTICLE|Denominació dels conceptes|||||
+||||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_|||||
+|**4**|**12**|PERSONAL FUNCIONARI.|||50.599,50||
+|**4**|**13**|PERSONAL LABORAL.|||33.897,68||
+|**4**|**15**|INCENTIUS AL RENDIMENT.|||450,00||
+|**4**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.|||25.319,15||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|4|||110.266,33|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_|||||
+|**4**|**21**|REPARACIONS, MANTENIMENT I CONSERVACIÓ.|||3.000,00||
+|**4**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.|||211.960,83||
+|**4**|**23**|INDEMNITZACIONS PER RAÓ DEL SERVEI.|||225,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|4|||215.185,83|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_|||||
+|**4**|**46**|A ENTITATS LOCALS.|||18.367,01||
+|**4**|**47**|A EMPRESES PRIVADES.|||113.981,08||
+|**4**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.|||8.000,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|4|||140.348,09|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_|||||
+|**4**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.|||9.500,00||
+|**4**|**63**|INV DE REPOS ASSOCIADA AL FUNCIONAMENT OPERAT DELS SERV|||40.000,00||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|4|||49.500,00|
+|||TRANSFERÈNCIES DE CAPITAL.<br>_7_<br>_CAPÍTOL_|||||
+|**4**|**77**|A EMPRESES PRIVADES.|||20.000,00||
+|||TOTAL CAPÍTOL<br>7<br>DEL ÀREA DE DESPESA|4|||20.000,00|
+|||**4**<br>**TOTAL DEL ÀREA DE DESPESA**||**535.300,25**|||
+
+<!-- pàgina 8 -->
+
+_18/01/2021 1:01:35PM Pàg. 8_ 
+
+**Ajuntament d´Arenys de Munt** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+# **PRESSUPOST 2021** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA|4<br>ACTUACIONS DE CARÀCTER ECONÒMIC.|||
+|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE||Denominació dels conceptes|TOT<br>PER ARTICLE|ALS<br>PER CAPÍTOL|
+|||||**Total General. . . .**|**9.984.719,64**|
+
+<!-- pàgina 9 -->
+
+_18/01/2021_ 
+
+_1:01:35PM_ 
+
+**Ajuntament d´Arenys de Munt** 
+
+_Pàg._ 
+
+_9_ 
+
+**PRESSUPOST 2021** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>9<br>ACTUACIONS DE CARÀCTER GENERAL.||||
+|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Denominació dels conceptes||TOTA|LS|
+|DESPESA||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_||||
+|**9**|**10**|ÒRGANS DE GOVERN I PERSONAL DIRECTIU.||110.152,32||
+|**9**|**12**|PERSONAL FUNCIONARI.||589.856,68||
+|**9**|**13**|PERSONAL LABORAL.||34.023,14||
+|**9**|**15**|INCENTIUS AL RENDIMENT.||10.316,20||
+|**9**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||221.707,96||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|9||966.056,30|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_||||
+|**9**|**20**|ARRENDAMENTS I CÀNONS.||36.996,76||
+|**9**|**21**|REPARACIONS, MANTENIMENT I CONSERVACIÓ.||71.362,72||
+|**9**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.||513.932,65||
+|**9**|**23**|INDEMNITZACIONS PER RAÓ DEL SERVEI.||81.500,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|9||703.792,13|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_||||
+|**9**|**44**|A ENS PÚBLICS I SOCIED MERCANTILS DE L'ENTITAT LOCAL.||426.677,54||
+|**9**|**46**|A ENTITATS LOCALS.||15.912,69||
+|**9**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.||3.000,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|9||445.590,23|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_||||
+|**9**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.||45.500,00||
+|**9**|**63**|INV DE REPOS ASSOCIADA AL FUNCIONAMENT OPERAT DELS SERV||270.000,00||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|9||315.500,00|
+|||ACTIUS FINANCERS.<br>_8_<br>_CAPÍTOL_||||
+|**9**|**83**|CONCESSIÓ DE PRÉSTECS FORA DEL SECTOR PÚBLIC.||8.000,00||
+
+<!-- pàgina 10 -->
+
+**Ajuntament d´Arenys de Munt** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_Data obtenció 18/01/2021 1:01:35PM Pàg. 10_ **PRESSUPOST 2021** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA|9<br>ACTUACIONS DE CARÀCTER GENERAL.||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE||Denominació dels concetes||TOT|ALS|
+|DESPESA|||p||PER ARTICLE|PER CAPÍTOL|
+||||TOTAL CAPÍTOL<br>8<br>DEL ÀREA DE DESPESA|9||8.000,00|
+||||**9**<br>**TOTAL DEL ÀREA DE DESPESA**|**2.438.938,66**|||
+||||||**Total General. . . .**|**12.423.658,30**|
+
