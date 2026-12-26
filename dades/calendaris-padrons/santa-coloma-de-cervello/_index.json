@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 90,
+  "total": 91,
   "amb_text": 59,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 30,
+  "errors": 31,
   "pagines": 3075,
   "ocr": 1,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -1732,6 +1732,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CF-2001-883a0e",
+   "titol": "Calendari i padrons fiscals per a l'any 2002 — Exposició al públic (BOPB 260)",
+   "data": "2001-10-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/10/20011030/BOPB_20011030_042_042.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/10/20011030/BOPB_20011030_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/10/20011030/BOPB_20011030_042_042.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -141,21 +141,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 217,
+  "total": 219,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 217,
-  "documents_text": 212,
+  "documents": 219,
+  "documents_text": 214,
   "sense_text": 1,
   "errors": 2,
-  "paraules": 2018134,
+  "paraules": 2030810,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 5644
+  "pagines_pdf": 5662
  },
  "documents": [
   {
@@ -4530,8 +4530,79 @@
     },
     "detall": "Ordenança general de gestió, inspecció i recaptació d'ingressos"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4de090",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "Ordenança Fiscal núm. 1",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2025/PUBLICAT_APROV_DEF_OF01_IBI.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2025/PUBLICAT_APROV_DEF_OF01_IBI.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-01-impost-sobrebens-immobles.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8254,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "2481890c6926ecaed157c19b3f911d19d5a88e9af58d640f268247f4d9dbb2d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4de090.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Ordenança Fiscal núm. 1"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--742591",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08025",
+   "titol": "OF núm. 02 Impost sobre Activitats Econòmiques",
+   "url": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_2_IAE_2026_29122025.pdf",
+   "data": null,
+   "pdf": "https://www.bruc.cat/media/repository/normativa_documents/normativa_fiscal/OOFF_2026/PUBLICAT_BOPB_ANUNCI_APROV_DEF_OOFF_2_IAE_2026_29122025.pdf",
+   "dins_de": "https://www.bruc.cat/ajuntament/normativa-i-documentacio-oficial/ordenances-fiscals/of-num-02-impost-sobre-activitats-economiques.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4422,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "cc517a9715a79f12da502ff9681964da63058b0fc79eb0f2c2ae0f690f5e6746",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--742591.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "OF núm. 02 Impost sobre Activitats Econòmiques"
+   }
   }
  ],
- "pendents": 267,
+ "pendents": 265,
  "en_curs": true
 }
