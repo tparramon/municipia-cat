@@ -1,0 +1,63 @@
+{
+ "municipi": {
+  "ine": "43142",
+  "nom": "Sarral",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://sarral.altanet.org",
+  "slug_portal": "sarral"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "participacio/directori-d-associacions-i-entitats",
+    "url": "https://sarral.altanet.org/municipi/entitats"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 232,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 0
+ },
+ "documents": [
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--cef1c7",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "43142",
+   "titol": "Descarregar llistat entitats",
+   "url": "https://sarral.altanet.org/sites/sarral/files/recursos/Municipi/copia_de_cens_entitats.xlsx",
+   "data": null,
+   "pdf": "https://sarral.altanet.org/sites/sarral/files/recursos/Municipi/copia_de_cens_entitats.xlsx",
+   "dins_de": "https://sarral.altanet.org/municipi/entitats",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 232,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "9beaf726f6fbda68646a77ea340ca7615b4e6ef5e40c62435a61ecf932f85c4b",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--cef1c7.md"
+  }
+ ],
+ "pendents": 0
+}

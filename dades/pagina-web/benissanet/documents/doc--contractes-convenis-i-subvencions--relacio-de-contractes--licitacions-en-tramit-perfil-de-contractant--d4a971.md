@@ -1,0 +1,326 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d4a971"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+municipi: "43026"
+titol: "Planol_3.3-1000"
+url: "https://www.benissanet.cat/wp-content/uploads/planol_3.3-1000-1.pdf"
+data: "2017-10-25"
+pdf: "https://www.benissanet.cat/wp-content/uploads/planol_3.3-1000-1.pdf"
+pagines: 1
+paraules: 622
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+27,08
+26,63
+25,70
+25,84
+26,35
+26,86
+27,30
+27,23
+27,29
+27,11
+27,24
+27,23
+27,04
+26,91
+26,94
+26,89
+26,88
+25,94
+26,28
+26,91
+26,56
+26,75
+25,21
+25,78
+24,35
+24,32
+24,84
+24,64
+24,74
+24,69
+24,88
+27,61
+25,21
+26,97
+26,97
+21,14
+26,85
+26,91
+26,15
+25,14
+26,04
+24,93
+24,93
+23,95
+25,07
+25,23
+25,23
+24,73
+23,70
+23,75
+23,75
+23,88
+23,82
+23,58
+23,48
+23,41
+24,36
+24,62
+26,78
+26,22
+24,77
+24,29
+24,36
+28,33
+28,27
+28,11
+29,05
+27,59
+27,64
+26,86
+27,14
+27,55
+28,06
+28,07
+27,23
+27,93
+22,26
+23,42
+23,33
+23,30
+24,44
+24,65
+24,24
+24,81
+24,29
+22,87
+3,69
+PA8
+Z=32,15
+Ru]nes
+Ru]nes
+RAT
+RJ
+RJ
+RJ.b
+E
+E
+E
+RJ.b
+RJ.c
+V
+RAT
+V
+SUD
+SUD
+SAU
+S5
+S6
+301500
+4548000
+301000
+4547750
+26864
+301.600
+301.550
+301.850
+301.800
+301.750
+301.700
+301.650
+4.548.200
+4.548.150
+4.548.100
+4.548.050
+4.548.000
+4.548.400
+4.548.350
+4.548.300
+4.548.250
+4.547.950
+4.547.900
+4.547.850
+4.547.800
+4.547.750
+4.547.700
+4.547.650
+4.547.600
+301.950
+301.900
+302.000
+RJA.b
+RJ
+RJ.b
+RJ.b
+RJ
+RAT
+UA-16
+UA-13
+97/481-4
+UA-12
+97/481-3
+UA-11
+97/481-2
+94/193
+UA-6
+UA-10
+97/481-1
+UA-14
+97/481-5
+UA-5
+92/837
+V
+V
+UA-21
+UA-20
+UA-15
+Escala 1/1000    A-1     
+Escala 1/2000    A-3
+Ajuntament de Benissanet
+Nucli urbà
+Ordenació del sòl
+3.3
+Joan Josep Gisbert Torrents, arquitecte
+LÍMIT SÒL URBÀ
+RESIDENCIAL ANTIGA I TRADICIONAL
+RESIDENCIAL TRADICIONAL
+RESIDENCIAL ADOSSADA AMB CIUTAT JARDÍ
+RESIDENCIAL CIUTAT JARDÍ
+ESPAI LLIURE
+EQUIPAMENT  PÚBLIC
+MUSEU D'INSTRUMENTS MUSICALS 
+ESGLÈSIA
+ESTATUA DE "JAIMITO" DEL PORTAL
+C
+B
+A
+V
+RJA
+RT
+RJ
+RAT
+LÍMIT SÒL URBANITZABLE
+EQUIPAMENTS
+ZONA VERDA
+ "COL.LECCIÓ SERRA"
+SUPERFÍCIES SECTORS SÒL URBAN.
+S1
+30.832 m
+2
+S2
+23.343 m
+2
+S3
+37.387 m
+2
+S4
+48.242 m
+2
+S5
+35.325 m
+2
+S6
+13.396 m
+2
+EQUIPAMENT  PRIVAT
+E
+Epr
+LÍMIT UA
+ELEMENTS A PROTEGIR
+RESIDENCIAL ANTIGA 
+RA
+SUBZONA D`INTENSITAT 1
+SUBZONA D`INTENSITAT 2
+a
+SUBZONA D`INTENSITAT 3
+b
+c
+S7
+18.167 m
+2
+SUPERFÍCIES UNITATS D'ACTUACIÓ
+E
+RJA
+RJ.c
+RJ.b
+RJ.b
+RJ
+RAT
+UA-1
+ 1.850m
+2
+UA-2
+ 1.504 m
+2
+UA-3
+ 2.712 m
+2
+UA-4
+ 4.850 m
+2
+UA-5
+ 1.680 m
+2
+UA-6
+ 4.826 m
+2
+UA-7
+ 2.000 m
+2
+UA-8
+ 8.403 m
+2
+UA-9
+ 1.588 m
+2
+UA-10
+ 1.307 m
+2
+UA-11
+ 4.939 m
+2
+UA-12
+ 2.049 m
+2
+UA-13
+ 2.195 m
+2
+UA-14
+13.732 m
+2
+UA-16
+ 7.719 m
+2
+UA-17
+ 2.520 m
+2
+UA-18
+ 1.927 m
+2
+UA-19
+ 9.348 m
+2
+UA-20
+ Eliminada
+UA-21
+ 4.440 m
+2
+UA-15
+ 3.305 m
+2
+UA-22
+ 9.650 m
+2
+SUD
+SUD
+PLA D'ORDENACIÓ
+URBANÍSTICA MUNICIPAL
+JULIOL 2003
+
