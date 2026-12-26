@@ -30,9 +30,8 @@ const iframePdf = ref(null)
 
 let observador = null
 
-// Les adreces senceres al peu de procedència trencaven la línia a qualsevol
-// lloc (overflow-wrap: anywhere) i el text quedava fet un manyoc de trossos
-// d'URL. Es mostra l'amfitrió amb el camí escapçat a sota; l'adreça sencera va
+// Les adreces senceres al peu de procedència es partien per qualsevol lloc i
+// el text quedava fet un manyoc de trossos d'URL. Es mostra l'amfitrió amb el camí escapçat a sota; l'adreça sencera va
 // a l'enllaç i al `title`, i els lectors de pantalla la reben igual perquè
 // l'el·lipsi és només visual.
 function partsUrl(url) {
@@ -803,7 +802,6 @@ const metode = computed(() => {
   padding: 0.45rem 0.65rem;
   text-align: left;
   vertical-align: top;
-  overflow-wrap: break-word;
   min-width: 6rem;
 }
 

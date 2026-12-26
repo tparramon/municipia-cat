@@ -32,7 +32,7 @@ export async function onRequestGet({ request }) {
 
   const resposta = await fetch(desti, {
     headers: {
-      'user-agent': 'MunicipIA/0.1 (+https://github.com/tparramon/municipia-cat)',
+      'user-agent': 'MunicipIA/0.1 (+https://municipia.cat)',
       accept: 'application/pdf,*/*',
     },
     redirect: 'follow',

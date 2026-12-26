@@ -218,7 +218,6 @@ const errorsButlleti = computed(() =>
 .font-detall {
   font-size: var(--t-2xs);
   color: var(--ink-faint);
-  overflow-wrap: anywhere;
 }
 
 .font-errors {

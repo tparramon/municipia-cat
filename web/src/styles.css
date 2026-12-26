@@ -163,7 +163,6 @@ h4 {
   letter-spacing: -0.02em;
   line-height: 1.15;
   margin: 0;
-  text-wrap: balance;
 }
 
 p {
@@ -427,8 +426,25 @@ body:has(.verificador) .peu {
 /* Correu electrònic enmascarat: el component `Correu` munta l'adreça al
    navegador i no la posa mai a l'HTML, perquè cap rastrejador la llegeixi. */
 .correu {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
   font-weight: 600;
-  overflow-wrap: anywhere;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 0.22em;
+  cursor: pointer;
+  transition: color 120ms ease, text-decoration-color 120ms ease;
+}
+
+.correu:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
 }
 
 /* Pàgines de text (contacte, avís legal, privacitat) -------------------- */
@@ -467,7 +483,6 @@ body:has(.verificador) .peu {
   color: var(--ink-soft);
   margin-bottom: var(--e-3);
   max-width: var(--mesura-text);
-  text-wrap: pretty;
 }
 
 .pagina-text ul {
@@ -547,7 +562,6 @@ body:has(.verificador) .peu {
   line-height: 1.5;
   max-width: var(--mesura);
   margin: var(--e-4) 0 0;
-  text-wrap: pretty;
 }
 
 .subtitular {
@@ -640,7 +654,6 @@ details > summary:focus-visible {
   font-size: var(--t-s);
   line-height: 1.55;
   color: var(--ink-soft);
-  text-wrap: pretty;
 }
 
 .peu-dades {
@@ -649,7 +662,6 @@ details > summary:focus-visible {
   font-size: var(--t-xs);
   line-height: 1.55;
   color: var(--ink-faint);
-  text-wrap: pretty;
 }
 
 /* Xifres grans en una fila: sempre amb el nom a sota i, si cal, una nota. */

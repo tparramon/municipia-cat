@@ -385,14 +385,16 @@ function indentacio(fila) {
 
 <template>
   <div class="taula-bloc">
-    <table v-if="esFitxa" class="fitxa">
-      <tbody>
-        <tr v-for="col in columnesFitxa" :key="col">
-          <th scope="row">{{ etiquetaCol(col) }}</th>
-          <td :class="{ num: esImport(col) }">{{ celula(files[0], col) }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div v-if="esFitxa" class="fitxa-capsa">
+      <table class="fitxa">
+        <tbody>
+          <tr v-for="col in columnesFitxa" :key="col">
+            <th scope="row">{{ etiquetaCol(col) }}</th>
+            <td :class="{ num: esImport(col) }">{{ celula(files[0], col) }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
     <template v-else>
     <div class="barra-eines">
@@ -470,6 +472,12 @@ function indentacio(fila) {
 </template>
 
 <style scoped>
+/* Les fitxes porten adreces senceres (MUNICAT, visors, seu): la taula no
+   parteix paraules; si no hi cap, es desplaça dins d'aquest marc. */
+.fitxa-capsa {
+  overflow-x: auto;
+}
+
 .fitxa {
   width: 100%;
   border-collapse: collapse;
@@ -492,7 +500,6 @@ function indentacio(fila) {
 .fitxa td {
   padding: 0.45rem 0;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 55%, transparent);
-  overflow-wrap: anywhere;
 }
 
 .fitxa td.num {

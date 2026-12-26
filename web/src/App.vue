@@ -109,12 +109,7 @@ function esActual(item) {
             <li><RouterLink to="/contacte">Contacte</RouterLink></li>
             <li><RouterLink to="/avis-legal">Avís legal</RouterLink></li>
             <li><RouterLink to="/privacitat">Privacitat</RouterLink></li>
-            <li><Correu compte="general" /></li>
-            <li>
-              <EnllacExtern href="https://github.com/tparramon/municipia-cat"
-                >Codi a GitHub</EnllacExtern
-              >
-            </li>
+            <li><Correu compte="general" text="Escriu-nos un correu" /></li>
           </ul>
         </div>
       </div>

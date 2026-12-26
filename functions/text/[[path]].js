@@ -88,7 +88,7 @@ export async function onRequestHead(context) {
 // freda), es prova l'altre abans de donar error.
 async function baixa(desti, env) {
   const opcions = {
-    headers: { 'user-agent': 'MunicipIA/0.1 (+https://github.com/tparramon/municipia-cat)' },
+    headers: { 'user-agent': 'MunicipIA/0.1 (+https://municipia.cat)' },
     cf: { cacheTtl: 86400, cacheEverything: true },
   }
   let resposta = await fetch(desti, opcions)
