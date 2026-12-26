@@ -57,21 +57,21 @@
  "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 46,
+  "total": 83,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 46,
-  "documents_text": 24,
+  "documents": 83,
+  "documents_text": 61,
   "sense_text": 22,
   "errors": 0,
-  "paraules": 352053,
+  "paraules": 523144,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1198
+  "pagines_pdf": 1764
  },
  "documents": [
   {
@@ -1030,8 +1030,1090 @@
    "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ca5dcc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--803171",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Aprovació inicial modificació MpPOUM_clau5C-diligenciat",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_CLAU5c/20260127_Uns_altres_20260115_Uns_altres_MpPOUM_Clau5c_AI_Document_unic_s_diligenciat.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_CLAU5c/20260127_Uns_altres_20260115_Uns_altres_MpPOUM_Clau5c_AI_Document_unic_s_diligenciat.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/planejament-urbanistic/modificacions-del-poum/avanc-de-la-modificacio-puntual-del-poum-davia-en-els-ambits-del-sector-5c.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11684,
+   "pagines": 42,
+   "extraccio": "mixt",
+   "sha256": "be9ab140dd453cf37cb6b9d559a076e9199066a1d5570dbdb1077427c0c0ef35",
+   "format": "pdf",
+   "avisos": "8 de 42 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--803171.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8ca050",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Certificat aprovació",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/20251124_Certificat_Certificat_ple_CERTIFICAT_ACORD_PLE_APROVACIo_AVANc.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/20251124_Certificat_Certificat_ple_CERTIFICAT_ACORD_PLE_APROVACIo_AVANc.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/planejament-urbanistic/modificacions-del-poum/avanc-de-la-modificacio-puntual-del-poum-davia-en-els-ambits-del-sector-5c.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1358,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "106f9bfa1fa7b79ccda5522ff8c57f0d9d79f1197e51fd04729d17d6fa46278b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8ca050.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84161f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/OF._General.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/OF._General.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17524,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "92236356e93574044be97cb617ca66c83542dbda8e85a193ee5f1161d72e07fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84161f.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2a06d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Impost sobre béns immobles - IBI",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_1_-_IBI.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_1_-_IBI.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7620,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "9bd07dee3fc2417bd72a01f4220de276aae5fe99f060cae695deaf8aa3622731",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2a06d.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--941a8f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Impost sobre activitats econòmiques - IAE",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_2_-_IAE.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_2_-_IAE.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4432,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "8e2194fe66e0f0eacdd14e3ce137c99823fe0fd51db69784ce29481739865e21",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--941a8f.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ffc54b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Impost sobre vehicles de tracció mecànica - IVTM",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.3_IMPOST_SOBRE_VEHICLES_DE_TRACCIo_MECaNICA.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.3_IMPOST_SOBRE_VEHICLES_DE_TRACCIo_MECaNICA.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3344,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "9f321412c2f7970eb029c647c23a70eccef1459f65bb49e9a1966f3cb2090ee3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ffc54b.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7a9dfa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Avanç de la modificació puntual del POUM sector 5C",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_CLAU5c/20251110_MpPOUM_Clau5c_Av_s.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_CLAU5c/20251110_MpPOUM_Clau5c_Av_s.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/planejament-urbanistic/modificacions-del-poum/avanc-de-la-modificacio-puntual-del-poum-davia-en-els-ambits-del-sector-5c.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11398,
+   "pagines": 38,
+   "extraccio": "mixt",
+   "sha256": "27443a8743238e31ba8687490e69a7ba89f8e67430b8c2180c5005e8185af2e2",
+   "format": "pdf",
+   "avisos": "8 de 38 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7a9dfa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbeeca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Impost sobre l'increment de valor del terreny de naturalesa urbana",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_4_-_IIVTNU.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_4_-_IIVTNU.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6910,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "bde11a57f824ded7dd90c3e838431c48d0666566d864a99aff506901c5fedc36",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbeeca.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Impost sobre l'increment de valor del terreny de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--881b23",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Impost sobre construccions, instal·lacions i obres",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.5_IMPOST_SOBRE_CONSTRUCCIONS__INSTAL.LACIONS_I_OBRES.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.5_IMPOST_SOBRE_CONSTRUCCIONS__INSTAL.LACIONS_I_OBRES.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4321,
+   "pagines": 11,
+   "extraccio": "mixt",
+   "sha256": "1ba1d824c5db93b924920bb6523b9f973122728ca69c71d1080876566585f98e",
+   "format": "pdf",
+   "avisos": "1 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--881b23.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Impost sobre construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d7779",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Reguladora de contribucions especials",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_6_-_CONTRIBUCIONS_ESPECIALS.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_6_-_CONTRIBUCIONS_ESPECIALS.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3860,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "7905f966bd7fe8a953e9308bf13d780f24acf6d1332fe0a1adf112e2500a6168",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d7779.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "detall": "Reguladora de contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e9f21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per prestació servei en cementiris i altres serveis fúnebres",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_8_-_CEMENTIRI.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_8_-_CEMENTIRI.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1459,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "9f74f8a6ce25271c395176bd62da855adf592432183a34a0598cb035f1501d42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6e9f21.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "detall": "Taxa per prestació servei en cementiris i altres serveis fúnebres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--55d2b4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per llicència d'autotaxi",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_9_-_LLICeNCIA_TAXI.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_9_-_LLICeNCIA_TAXI.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 782,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "cbe60af337cfce3664c5ee88ff7563a272b0ed5a4d050a8128b979b5244bd233",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--55d2b4.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "9"
+     ]
+    },
+    "detall": "Taxa per llicència d'autotaxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f623e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per expedició de documents administratius",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.10_EXPEDICIo_DE_DOCUMENTS_ADMINISTRATIUS.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.10_EXPEDICIo_DE_DOCUMENTS_ADMINISTRATIUS.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1216,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d57853921105175a6c06172a510c8a15a437d5ee5c8b2036e2afdc2cb748369c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f623e.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "10"
+     ]
+    },
+    "detall": "Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d67d1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa aprofitament especial domini públic a favor empreses explotadores de serveis…",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_12-_EMPRESES_SUBMINISTRADORES_APROFITAMENT_ESPECIAL_DOMINI_PuBLIC.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_12-_EMPRESES_SUBMINISTRADORES_APROFITAMENT_ESPECIAL_DOMINI_PuBLIC.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2231,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a76720a8b1da71a9471be57f6e6e0c3e26368f5bba30c26c7853007b50a1ff71",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9d67d1.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "12"
+     ]
+    },
+    "detall": "Taxa aprofitament especial domini públic a favor empreses explotadores de serveis…"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78817f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Reguladora de preus públics: CD, Menjador, Act.esport., lloguer pistes, cursets, Autocarav.",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.11_PREUS_PuBLICS.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.11_PREUS_PuBLICS.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2418,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "8683cefffd6c4c69302e8e225fa4508df2e890952f4075b7671337e58aa4a8e7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--78817f.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Reguladora de preus públics: CD, Menjador, Act.esport., lloguer pistes, cursets, Autocarav."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5208de",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa ocupació terreny públic amb taules i cadires amb finalitat lucrativa",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.14_TAXA_OCUPACIo_TERRENYS_PuBLICS_AMB_TAULES_I_CADIRES_DE_FINALITAT_LUCRATIVA.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.14_TAXA_OCUPACIo_TERRENYS_PuBLICS_AMB_TAULES_I_CADIRES_DE_FINALITAT_LUCRATIVA.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1055,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "24399b399385859e5011d8abbf151d41b57c4d8abfc2b5c5f3d89286bfd07460",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5208de.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "14"
+     ]
+    },
+    "detall": "Taxa ocupació terreny públic amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--786357",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa ocupació terreny públic amb mercaderies, material construcció, runes, bastides…",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.13_TAXA_OCUPACIo_TERRENYS_PuBLICS_AMB_MERCADERIES__MATERIALS_DE_CONTRUCCIo__RUNES__TANQUES__PUNTALS__ESTiNOLS__BASTIDES_I_ALTRES_INSTAL.LACIONS_ANaLOGUES.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_FISCAL_NuM.13_TAXA_OCUPACIo_TERRENYS_PuBLICS_AMB_MERCADERIES__MATERIALS_DE_CONTRUCCIo__RUNES__TANQUES__PUNTALS__ESTiNOLS__BASTIDES_I_ALTRES_INSTAL.LACIONS_ANaLOGUES.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1279,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "36576a8e18ff7630b32adef5aff614ce014d7b07547122b647298121ac0597a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--786357.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "13"
+     ]
+    },
+    "detall": "Taxa ocupació terreny públic amb mercaderies, material construcció, runes, bastides…"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6fdff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per prestació servei escola bressol",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_17_-_ESCOLA_BRESSOL.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_17_-_ESCOLA_BRESSOL.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1113,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "295269da7644871f159ac64cc143e8248f2e3bb32f3591912a1e65d3782708e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6fdff.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ]
+    },
+    "detall": "Taxa per prestació servei escola bressol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fa0cd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa ocupació terreny públic amb parades mercat, atraccions, espectacles, rodatge…",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_15_-_PARADES__BARRAQUES__CASETES.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_15_-_PARADES__BARRAQUES__CASETES.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1397,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "41f062fc35893cbc99c185b92a2d1d688106afe45edc680256352bfb1edcf9c4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0fa0cd.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "15"
+     ]
+    },
+    "detall": "Taxa ocupació terreny públic amb parades mercat, atraccions, espectacles, rodatge…"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c37dfd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per prestació servei piscina municipal",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_18_-_PISCINA_MUNICIPAL.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_18_-_PISCINA_MUNICIPAL.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 833,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "bf2d103ad7ef4a5b8620906c5a1fcef3da39396df7946ddcf205fb2754ddec6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c37dfd.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "18"
+     ]
+    },
+    "detall": "Taxa per prestació servei piscina municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a17cd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per prestació servei teleassistència, banc d'ajuts tècnics per els Ajuntaments",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_19_-_AJUTS_TeCNICS.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_19_-_AJUTS_TeCNICS.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1518,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6cb53d344d98a56e06f1124ded25bdb894803db5e9e4276d04583cbf93b09304",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a17cd.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "19"
+     ]
+    },
+    "detall": "Taxa per prestació servei teleassistència, banc d'ajuts tècnics per els Ajuntaments"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8623cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per retirada de vehicles abandonats o estacionats defectuosament",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_21_-_RETIRADA_DE_VEHICLES_ABANDONATS.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_21_-_RETIRADA_DE_VEHICLES_ABANDONATS.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 620,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "817c31458ec891b3a1328e248de0de7dbba58e18f19b0e4e04ec8491646f9d73",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8623cb.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "21"
+     ]
+    },
+    "detall": "Taxa per retirada de vehicles abandonats o estacionats defectuosament"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac0d13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa reguladora per entrades de vehicles (guals), càrrega i descàrrega mercaderies...",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_20_-_ENTRADA_DE_VEHICLES.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_20_-_ENTRADA_DE_VEHICLES.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2489,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "e8f448b92369650d159382d93fdff1462240608c532e81f60e17bc7997f38ff1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac0d13.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "20"
+     ]
+    },
+    "detall": "Taxa reguladora per entrades de vehicles (guals), càrrega i descàrrega mercaderies..."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6c4da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per serveis d'intervenció administrativa (informes) …",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_22_-_TAXA_INTERVENCIo_ADMINISTRATIVA_ACTIVITAT_DELS_CIUTADANS.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_22_-_TAXA_INTERVENCIo_ADMINISTRATIVA_ACTIVITAT_DELS_CIUTADANS.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1673,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3362d60d8d7ffde4f5a10c4b44f959342caa3102475621ee255c02ad76d30a50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e6c4da.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "22"
+     ]
+    },
+    "detall": "Taxa per serveis d'intervenció administrativa (informes) …"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5bf516",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per llicències o comprovacions d'activitats comunicades en matèria d'urbanisme",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_24_-_COMUNICACIONS_URBANiSTIQUES.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_24_-_COMUNICACIONS_URBANiSTIQUES.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1852,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "52a7a731fb0ffb81a3398d82aed284777f3d9b7fdb116354bd0374882c3b2b3d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5bf516.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "24"
+     ]
+    },
+    "detall": "Taxa per llicències o comprovacions d'activitats comunicades en matèria d'urbanisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2fcc9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Taxa per la utilització d'instal·lacions municipals per actes lúdics, culturals i esportius",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_23_-_UTILITZACIo_INSTAL.LACIONS_MUNICIPALS.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_2024/ORDENANcA_FISCAL_23_-_UTILITZACIo_INSTAL.LACIONS_MUNICIPALS.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1681,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "ca12a8d55d078db8f4eef919d76512f4bc8d49eb37f1d9a207a906a9273803aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d2fcc9.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Taxa per la utilització d'instal·lacions municipals per actes lúdics, culturals i esportius"
+   }
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--083f03",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08011",
+   "titol": "Document Word Document justificatiu de despeses",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/COMPTES_JUSTIFICATIU_AMB_APORTACIo_DE_JUSTIFICANTS_DE_DESPESA.doc",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/COMPTES_JUSTIFICATIU_AMB_APORTACIo_DE_JUSTIFICANTS_DE_DESPESA.doc",
+   "dins_de": "https://www.avia.cat/subvencions-municipals/subvencions-entitats",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1263,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "382073b91675f01644675569ccbb9d5898a59e0732b42ad3c3d66d0c2b5efa62",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--083f03.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--52c44e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Anunci",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_MOLi_CASTELL/20240710_Uns_altres_20240710_Publicacio_Anunci_ANUNCI_4_.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_MOLi_CASTELL/20240710_Uns_altres_20240710_Publicacio_Anunci_ANUNCI_4_.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/modificacio-puntual-del-poum-a-la-zona-del-moli-del-castell.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 304,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e0dff2357dcf6c0cb90642a4c8f1d3781b4a49aa55ca7e57d72219df471a0de3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--52c44e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--75d047",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Certificat",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_MOLi_CASTELL/20240710_Uns_altres_20240705_Certificat_Certificat_ple_CERTIFICAT_ACORD_PLE_APROVACIo_INICIAL__1_.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_MOLi_CASTELL/20240710_Uns_altres_20240705_Certificat_Certificat_ple_CERTIFICAT_ACORD_PLE_APROVACIo_INICIAL__1_.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/modificacio-puntual-del-poum-a-la-zona-del-moli-del-castell.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2679,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3554c676b3587c41d74e1055b568949d62aacce40970a1be3930bbefbb149dfc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--75d047.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--242fff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Memòria",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_MOLi_CASTELL/20240710_Uns_altres_20240523_MP_POUM_Moli_del_Castell_maig_2024_F_diligenciat.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_MOLi_CASTELL/20240710_Uns_altres_20240523_MP_POUM_Moli_del_Castell_maig_2024_F_diligenciat.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/modificacio-puntual-del-poum-a-la-zona-del-moli-del-castell.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 16831,
+   "pagines": 121,
+   "extraccio": "text-natiu",
+   "sha256": "64dcccd05042ac11165474c4429d6ab8d92fe49e0adcf6cb3d7b7d3151d14b4c",
+   "format": "pdf",
+   "avisos": "Document gran (121 pàgines, plànols o imatges): 50 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--242fff.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--47ab90",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Anunci",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_POL._SANTA_MARIA/20240711_Uns_altres_20240705_Publicacio_Anunci_ANUNCI.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_POL._SANTA_MARIA/20240711_Uns_altres_20240705_Publicacio_Anunci_ANUNCI.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/modificacio-puntual-del-poum-per-incloure-us-esportiu-a-la-zona-del-poligon-de-santa-maria.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 267,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "80af8d8f4db1f4496d8219fa801fce8ad5e780e9c41fa2cb2d5dcbd63896fb77",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--47ab90.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--373415",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Memòria",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_POL._SANTA_MARIA/20240710_Uns_altres_20240408_MP_POUM_AVIa_-_us_esportiu_a_la_zona_industrial_7.4.2024_jc__diligenciat.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_POL._SANTA_MARIA/20240710_Uns_altres_20240408_MP_POUM_AVIa_-_us_esportiu_a_la_zona_industrial_7.4.2024_jc__diligenciat.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/modificacio-puntual-del-poum-per-incloure-us-esportiu-a-la-zona-del-poligon-de-santa-maria.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2673,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "b87c2f98bc0c1ca5423c3289daa7f72b81634940ae1eaa9010ecc8ce235f2bc3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--373415.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--009b90",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08011",
+   "titol": "Ordenança Fiscal 0 - Ordenança general de gestió, inspecció i recaptació d'ingressos de dret públic",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_GENERAL_DE_GESTIo__INSPECCIo_I_RECAPTACIo_DELS_INGRESSOS_DE_DRET_PuBLIC_MUNICIPALS.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANCES_FISCALS_MODIFICADES_2026/ORDENANcA_GENERAL_DE_GESTIo__INSPECCIo_I_RECAPTACIo_DELS_INGRESSOS_DE_DRET_PuBLIC_MUNICIPALS.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18223,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "978ae880247dc2d5e2bd14e88c0445d7fb45fbdf1c211b5e723530cc99b7f286",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--009b90.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d9489a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Anunci",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/20240124_Publicacio_Anunci_ANUNCI.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/20240124_Publicacio_Anunci_ANUNCI.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/modificacio-poum-en-el-sector-pmu-2a-del-nucli-historic.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 313,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "100d0bff1b54521e1dc8e5918b9c3cd16ad1eb697aa25b6ff5ddb58797195795",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d9489a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--67ddc8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Certificat acord del Ple",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_POL._SANTA_MARIA/20240710_Uns_altres_20240705_Certificat_Certificat_ple_CERTIFICAT_ACORD_PLE_APROVACIo_INICIAL.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/POUM_POL._SANTA_MARIA/20240710_Uns_altres_20240705_Certificat_Certificat_ple_CERTIFICAT_ACORD_PLE_APROVACIo_INICIAL.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/modificacio-puntual-del-poum-per-incloure-us-esportiu-a-la-zona-del-poligon-de-santa-maria.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2028,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "0100916b2ff9e40aab37e8a30786515f55684995221e20d863b781984ffbc332",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--67ddc8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d2dc60",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Memòria modificació puntual POUM C/ Montserrat",
+   "url": "https://www.avia.cat/media/repository/plans_i_campanyes/documents_campanyes/20230116_MP_POUM_c_Montserrat_AI_signat_tot.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/plans_i_campanyes/documents_campanyes/20230116_MP_POUM_c_Montserrat_AI_signat_tot.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/aprovacio-inicial-modificacio-puntual-poum-per-corregir-error-sobre-condicions-edificatories-finca-c-montserrat-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9438,
+   "pagines": 38,
+   "extraccio": "mixt",
+   "sha256": "9e38b922f49c70fbd66679edbf79d244667e7ee3696ae4589d7be47ff6823f8d",
+   "format": "pdf",
+   "avisos": "5 de 38 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d2dc60.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9571ed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08011",
+   "titol": "Projecte Modificació POUM PMU 2a",
+   "url": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/20231129_231122_MPOUM_PMU_2a_Avia_signat.pdf",
+   "data": null,
+   "pdf": "https://www.avia.cat/media/repository/documents_oficials/normativa_urbanistica/20231129_231122_MPOUM_PMU_2a_Avia_signat.pdf",
+   "dins_de": "https://www.avia.cat/ajuntament/projectes-plans-campanyes-i-programes/modificacio-poum-en-el-sector-pmu-2a-del-nucli-historic.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 21005,
+   "pagines": 80,
+   "extraccio": "mixt",
+   "sha256": "3d66f7b94646ff5ebd576958bef443c7d16bd26f465f365a3fe53c4ab44cc625",
+   "format": "pdf",
+   "avisos": "24 de 80 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9571ed.md"
   }
  ],
- "pendents": 37,
- "en_curs": true
+ "pendents": 0
 }

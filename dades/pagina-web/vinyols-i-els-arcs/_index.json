@@ -4,43 +4,101 @@
   "nom": "Vinyols i els Arcs",
   "comarca": "Baix Camp",
   "provincia": "Tarragona",
-  "web": "http://www.vinyols.altanet.org",
+  "web": "https://vinyols.altanet.org",
   "slug_portal": "vinyolsielsarcs"
  },
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-    "url": "http://www.vinyols.altanet.org/ajuts-i-subvencions"
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://vinyols.altanet.org/participacio-ciutadana/modificacio-de-les-ordenances-fiscals-numero-11-15-i-24"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "http://www.vinyols.altanet.org/contractacio-publica"
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://vinyols.altanet.org/governacio-participacio-ciutadana-i-personal/oferta-publica-de-treball"
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
-  "total": 0,
+  "total": 2,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 0,
-  "documents_text": 0,
+  "documents": 2,
+  "documents_text": 2,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 0,
+  "paraules": 3246,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 0
+  "pagines_pdf": 20
  },
- "documents": [],
+ "documents": [
+  {
+   "id": "doc--participacio--processos-participatius-en-tramit--d0056d",
+   "classe": "document",
+   "seccio": "participacio/processos-participatius-en-tramit",
+   "ine": "43178",
+   "titol": "edicte_borsa_tecnic_grau_mig",
+   "url": "https://vinyols.altanet.org/sites/vinyols/files/recursos/edicte_borsa_tecnic_grau_mig.pdf",
+   "data": null,
+   "pdf": "https://vinyols.altanet.org/sites/vinyols/files/recursos/edicte_borsa_tecnic_grau_mig.pdf",
+   "dins_de": "https://vinyols.altanet.org/governacio-participacio-ciutadana-i-personal/oferta-publica-de-treball",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 142,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "24df6c3ee7190134d6e083405bdf02d68b31dac9770f17fb4fa05070db15728b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--d0056d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--062535",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43178",
+   "titol": "modificacio_ordenances_11_15_24",
+   "url": "https://vinyols.altanet.org/sites/vinyols/files/recursos/modificacio_ordenances_11_15_24.pdf",
+   "data": null,
+   "pdf": "https://vinyols.altanet.org/sites/vinyols/files/recursos/modificacio_ordenances_11_15_24.pdf",
+   "dins_de": "https://vinyols.altanet.org/participacio-ciutadana/modificacio-de-les-ordenances-fiscals-numero-11-15-i-24",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3104,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "90cb44a8a5ec5abb0babc5299a16a0a077ddc88bf44c056e29ebbb69e65dc061",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--062535.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "11"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "modificacio_ordenances_11_15_24"
+   }
+  }
+ ],
  "pendents": 0
 }

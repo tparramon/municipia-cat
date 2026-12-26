@@ -1,0 +1,976 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--22a9dc"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08274"
+titol: "Pressupost 2026- 2. Despeses per capítols, articles, conceptes"
+url: "https://suria.eadministracio.cat/preview-document/2295c22b-751a-4f89-8063-7a7df2f5bb71"
+pdf: "https://suria.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiIVMEouiUZtNwBJs2gOie3A3sCLGN-2GADZNRoo7rgIEHzriFVB6l4QYcryycNzi2xBcahb6P1Bdm4H3A-xDMyKhdrXOy6CQsKUs-nlRXmI4f46H-WBgmCE21yji8YWRoySOwSGAX2fzTd2-aCZBl0.pdf"
+pagines: 26
+paraules: 6811
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 12/12/2025 1:53:35PM_ 
+
+0 
+
+**Ajuntament de Súria** 
+
+_Pàg. 1_ 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**10000**|**9120**|**111**|RETRIBUCIONS BÀSIQUES. ÒRGANS DE GOVERN|70.662,27|||||
+|**10000**|||**RETRIBUCIONS BÀSIQUES.**||**70.662,27**||||
+|**100**|||**RETRIB. BÀSIQUES I ALTRES REMUN. DE MEMBRES**<br>**D'ÒRGANS GOV.**|||**70.662,27**|||
+|**10**|||**ÒRGANS DE GOVERN I PERSONAL DIRECTIU.**||||**70.662,27**||
+|**11000**|**9200**|**111**|RET BÀS. PERS. EVENTUAL. OFICINA<br>COMUNICACIÓ|26.593,80|||||
+|**11000**|||**RETRIBUCIONS BÀSIQUES.**||**26.593,80**||||
+|**110**|||**RETRIB. BÀSIQUES I ALTRES REMUNERACIONS DE**<br>**PERSONAL VENTUAL.**|||**26.593,80**|||
+|**11**|||**PERSONAL EVENTUAL.**||||**26.593,80**||
+|**12000**|**1510**|**111**|SOUS DEL GRUP A1. URBANISME|42.348,61|||||
+|**12000**|**9200**|**111**|SOUS DEL GRUP A1.ADM GRAL. SECRET-INTERV|91.794,68|||||
+|**12000**|||**SOUS DEL GRUP A1.**||**134.143,29**||||
+|**12001**|**1510**|**111**|SOUS DEL GRUP A2. URBANISME|32.287,83|||||
+|**12001**|**2310**|**111**|SOUS DEL GRUP A2. SERVEIS SOCIALS|16.143,92|||||
+|**12001**|**2410**|**111**|SOUS DEL GRUP A2. PROMOCIÓ ECONÒMICA|32.287,83|||||
+|**12001**|**3300**|**111**|SOUS DEL GRUP A2. ADM GRAL CULTURA|16.143,92|||||
+|**12001**|**9200**|**111**|SOUS DEL GRUP A2. ADM GRAL.<br>SECRET-INTERVEN|48.431,75|||||
+|**12001**|||**SOUS DEL GRUP A2.**||**145.295,25**||||
+|**12003**|**1320**|**111**|SOUS DEL GRUP C1. POLICIA|136.008,62|||||
+|**12003**|**1510**|**111**|SOUS DEL GRUP C1. URBANISME|12.364,42|||||
+|**12003**|**3321**|**111**|SOUS DEL GRUP C1.|24.728,84|||||
+|**12003**|**9200**|**111**|SOUS DEL GRUP C1. ADM GRAL. SECRET-INTERV|49.457,68|||||
+|**12003**|**9250**|**111**|SOUS DEL GRUP C1. OAC|12.364,42|||||
+|**12003**|||**SOUS DEL GRUP C1.**||**234.923,98**||||
+|**12004**|**1300**|**111**|SOUS DEL GRUP C2. ADMIN GRAL DE LA<br>SEGURETAT|10.480,46|||||
+||||Sumen els crèdits . . .|622.099,05|611.618,59|97.256,07|97.256,07||
+
+<!-- pàgina 2 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_2_ 
+
+|**PRESSU**|**POST D**|**E DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassifica|ció||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**12004**|**1510**|**111**|SOUS DEL GRUP C2. URBANISME|10.480,46|||||
+|**12004**|**2310**|**111**|SOUS DEL GRUP C2. SERVEIS SOCIALS|10.480,46|||||
+|**12004**|**9250**|**111**|SOUS DEL GRUP C2. OAC I JUTJAT|20.960,91|||||
+|**12004**|||**SOUS DEL GRUP C2.**||**52.402,29**||||
+|**12006**|**1300**|**111**|TRIENNIS.ADM GRAL DE LA SEGURETA|2.195,86|||||
+|**12006**|**1320**|**111**|TRIENNIS. POLICIA|15.354,44|||||
+|**12006**|**1510**|**111**|TRIENNIS. URBANISME|11.943,85|||||
+|**12006**|**2310**|**111**|TRIENNIS. SERVEIS SOCIALS|5.711,62|||||
+|**12006**|**2410**|**111**|TRIENNIS.PROMOCIÓ ECONÒMICA|5.273,64|||||
+|**12006**|**3300**|**111**|TRIENNIS. ADMINISTRACIÓ DE CULTURA|7.438,43|||||
+|**12006**|**9200**|**111**|TRIENNIS. ADM GRAL. SECRET-INTERV|25.547,85|||||
+|**12006**|**9250**|**111**|TRIENNIS. OAC I JUTJAT|4.664,97|||||
+|**12006**|||**TRIENNIS.**||**78.130,66**||||
+|**120**|||**RETRIBUCIONS BÀSIQUES.**|||**644.895,47**|||
+|**12100**|**1300**|**111**|COMPLEMENT DE DESTINACIÓ. ADM GRAL<br>SEGURETAT|5.734,26|||||
+|**12100**|**1320**|**111**|COMPLEMENT DE DESTINACIÓ. POLICIA|67.795,56|||||
+|**12100**|**1510**|**111**|COMPLEMENT DE DESTINACIÓ. URBANISME|64.131,46|||||
+|**12100**|**2310**|**111**|COMPLEMENT DE DESTINACIÓ. SERVEIS SOCIALS|13.041,42|||||
+|**12100**|**2410**|**111**|COMPLEMENT DE DESTINACIÓ. PROMOCIÓ<br>ECONÒMICA|16.876,03|||||
+|**12100**|**3300**|**111**|COMPLEMENT DE DESTINACIÓ.ADM GRAL<br>CULTURA|10.848,05|||||
+|**12100**|**3321**|**111**|COMPLEMENT DE DESTINACIÓ.|13.827,96|||||
+|**12100**|**9200**|**111**|COMPLEMENT DE DESTINACIÓ. ADM GRAL.<br>SECRET-INTERV|124.348,05|||||
+|**12100**|**9250**|**111**|COMPLEMENT DE DESTINACIÓ. OAC I JUTJAT|18.382,50|||||
+|**12100**|||**COMPLEMENT DE DESTINACIÓ.**||**334.985,29**||||
+||||Sumen els crèdits . . .|1.077.136,83|1.077.136,83|742.151,54|||
+
+
+# **PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes**
+
+<!-- pàgina 3 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_3_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST D**|**E DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassifica|ció||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**12101**|**1300**|**111**|COMPLEMENT ESPECÍFIC.ADM GRAL SEGURETAT|6.839,11|||||
+|**12101**|**1320**|**111**|COMPLEMENT ESPECÍFIC. POLICIA|156.649,03|||||
+|**12101**|**1510**|**111**|COMPLEMENT ESPECÍFIC. URBANISME|103.244,62|||||
+|**12101**|**2310**|**111**|COMPLEMENT ESPECÍFIC. SERVEIS SOCIALS|15.587,85|||||
+|**12101**|**2410**|**111**|COMPLEMENT ESPECÍFIC. PROMOCIÓ<br>ECONÒMICA|17.170,60|||||
+|**12101**|**3300**|**111**|COMPLEMENT ESPECÍFIC. ADM GRAL CULTURA|13.416,63|||||
+|**12101**|**3321**|**111**|COMPLEMENT ESPECÍFIC.|17.065,44|||||
+|**12101**|**9200**|**111**|COMPLEMENT ESPECÍFIC. ADM GRAL.<br>SECRET-INTERV|224.477,93|||||
+|**12101**|**9250**|**111**|COMPLEMENT ESPECÍFIC. OAC I JUTJAT|22.210,95|||||
+|**12101**|||**COMPLEMENT ESPECÍFIC.**||**576.662,16**||||
+|**12103**|**9290**|**111**|ALTRES COMPLEMENTS. PERSONAL FUNCIONARI|107,18|||||
+|**12103**|||**ALTRES COMPLEMENTS.**||**107,18**||||
+|**121**|||**RETRIBUCIONS COMPLEMENTÀRIES.**|||**911.754,63**|||
+|**12**|||**PERSONAL FUNCIONARI.**||||**1.556.650,10**||
+|**13000**|**1532**|**111**|RETRIBUCIONS BÀSIQUES. BRIGADA|289.445,58|||||
+|**13000**|**2310**|**111**|RETRIBUCIONS BÀSIQUES. SERVEIS SOCIALS|75.917,88|||||
+|**13000**|**3260**|**111**|RETRIBUCIONS BÀSIQUES. ESCOLA DE MÚSICA|175.340,83|||||
+|**13000**|**3261**|**111**|RETRIBUCIONS BÀSIQUES. ESCOLA ADULTS|63.940,50|||||
+|**13000**|**3370**|**111**|RETRIBUCIONS BÀSIQUES. JOVENTUT|33.321,75|||||
+|**13000**|**3410**|**111**|RETRIBUCIONS BÀSIQUES.ESPORTS|24.604,39|||||
+|**13000**|**9200**|**111**|RETRIBUCIONS BÀSIQUES. NETEJA<br>DEPENDENCIES MUNICIPALS|149.725,94|||||
+|**13000**|**9250**|**111**|RETRIBUCIONS BÀSIQUES. OAC|23.367,52|||||
+|**13000**|||**RETRIBUCIONS BÀSIQUES.**||**835.664,39**||||
+|**13001**|**1532**|**111**|HORES EXTRAORDINÀRIES. BRIGADA|3.500,00|||||
+||||Sumen els crèdits . . .|2.493.070,56|2.489.570,56|1.653.906,17|1.653.906,17||
+
+
+# **PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes**
+
+<!-- pàgina 4 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_4_ 
+
+|**PRESSU**|**POST DE**|**DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**13001**|**9200**|**111**|HORES EXTRAORDINÀRIES. PERSONAL NETEJA|452,06|||||
+|**13001**|||**HORES EXTRAORDINÀRIES**||**3.952,06**||||
+|**13002**|**9290**|**111**|ALTRES REMUNERACIONS. PERSONAL LABORAL|107,18|||||
+|**13002**|||**ALTRES REMUNERACIONS.**||**107,18**||||
+|**130**|||**LABORAL FIX.**|||**839.723,63**|||
+|**13101**|**9200**|**111**|ALTRE PERSONAL TEMPORAL||||||
+|**13101**|||**ALTRE PERSONAL TEMPORAL**||||||
+|**131**|||**LABORAL TEMPORAL.**||||||
+|**13**|||**PERSONAL LABORAL.**||||**839.723,63**||
+|**15000**|**9200**|**111**|PRODUCTIVITAT.|40.000,00|||||
+|**15000**|||**PRODUCTIVITAT.**||**40.000,00**||||
+|**150**|||**PRODUCTIVITAT.**|||**40.000,00**|||
+|**15100**|**1320**|**111**|GRATIFICACIONS POLICIA|41.390,00|||||
+|**15100**|**9200**|**111**|GRATIFICACIONS|2.305,63|||||
+|**15100**|||**GRATIFICACIONS**||**43.695,63**||||
+|**151**|||**GRATIFICACIONS.**|||**43.695,63**|||
+|**15300**|**1320**|**111**|COMPLEMENT DE DEDICACIÓ ESPECIAL. POLICIA|24.519,14|||||
+|**15300**|**1532**|**111**|COMPLEMENT DE DEDICACIÓ ESPECIAL. BRIGADA|4.726,54|||||
+|**15300**|**3300**|**111**|COMPLEMENT DE DEDICACIÓ ESPECIAL.ADM<br>GRAL CULTURA|4.815,56|||||
+|**15300**|**9200**|**111**|COMPLEMENT DE DEDICACIÓ ESPECIAL. ADM<br>GRAL SECRET-INTER|12.959,29|||||
+|**15300**|||**COMPLEMENT DE DEDICACIÓ ESPECIAL.**||**47.020,53**||||
+|**153**|||**COMPLEMENT DE DEDICACIÓ ESPECIAL.**|||**47.020,53**|||
+|**15**|||**INCENTIUS AL RENDIMENT.**||||**130.716,16**||
+|**16000**|**1300**|**111**|SEGURETAT SOCIAL. ADM GRAL SEGURETAT|6.857,39|||||
+|**16000**|**1320**|**111**|SEGURETAT SOCIAL. POLICIA|162.675,21|||||
+|**16000**|**1510**|**111**|SEGURETAT SOCIAL. URBANISME|88.595,78|||||
+||||Sumen els crèdits . . .|2.882.474,34|2.624.345,96|2.624.345,96|2.624.345,96||
+
+<!-- pàgina 5 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._<br>_5_|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificaci|ó||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**16000**|**1532**|**111**|SEGURETAT SOCIAL. BRIGADA|112.548,93|||||
+|**16000**|**2310**|**111**|SEGURETAT SOCIAL. SERVEIS SOCIALS|41.606,62|||||
+|**16000**|**2410**|**111**|SEGURETAT SOCIAL.PROMOCIÓ ECONOMICA|21.111,71|||||
+|**16000**|**3260**|**111**|SEGURETAT SOCIAL. ESC MÚSICA|57.854,59|||||
+|**16000**|**3261**|**111**|SEGURETAT SOCIAL. ESCOLA ADULTS|21.097,49|||||
+|**16000**|**3300**|**111**|SEGURETAT SOCIAL. ADM GRAL CULTURA|13.601,18|||||
+|**16000**|**3321**|**111**|SEGURETAT SOCIAL.|18.238,91|||||
+|**16000**|**3370**|**111**|SEGURETAT SOCIAL. JOVENTUT|10.994,68|||||
+|**16000**|**3410**|**111**|SEGURETAT SOCIAL. ESPORTS|8.118,34|||||
+|**16000**|**9120**|**111**|SEGURETAT SOCIAL. ÒRGANS DE GOVERN|26.357,23|||||
+|**16000**|**9200**|**111**|SEGURETAT SOCIAL. SECRETARIA, INTERVENCIÓ<br>I NETEJA|209.350,54|||||
+|**16000**|**9250**|**111**|SEGURETAT SOCIAL. OAC, JUTJAT|30.381,72|||||
+|**16000**|||**SEGURETAT SOCIAL.**||**829.390,32**||||
+|**16001**|**9200**|**111**|SEGURETAT SOCIAL. PERSONAL EVENTUAL|8.887,65|||||
+|**16001**|||**QUOTES SOCIALS.**||**8.887,65**||||
+|**16005**|**9200**|**111**|QUOTES SOCIALS. ALTRE PERSONAL TEMPORAL||||||
+|**16005**|||**QUOTES SOCIALS. ALTRE PERSONAL TEMPORAL**||||||
+|**160**|||**QUOTES SOCIALS.**|||**838.277,97**|||
+|**16200**|**9200**|**111**|FORMACIÓ I PERFECCIONAMENT DEL PERSONAL.|3.164,73|||||
+|**16200**|||**FORMACIÓ I PERFECCIONAMENT DEL PERSONAL.**||**3.164,73**||||
+|**16209**|**9200**|**111**|ALTRES DESPESES SOCIALS.|13.775,65|||||
+|**16209**|||**ALTRES DESPESES SOCIALS.**||**13.775,65**||||
+|**162**|||**DESPESES SOCIALS DEL PERSONAL.**|||**16.940,38**|||
+|**16**|||**QUOTES, PRESTACIONS I DESPESES SOC. A**<br>**CÀRREC DEL EMPLEADOR.**||||**855.218,35**||
+|**1**|||**DESPESES DE PERSONAL.**|||||**3.479.564,31**|
+||||Sumen els crèdits . . .|3.479.564,31|3.479.564,31|3.479.564,31|3.479.564,31|3.479.564,31|
+
+<!-- pàgina 6 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_6_ 
+
+|**PRESSU**|**POST DE**|**DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificaci|ó||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**20200**|**1530**|**183**|LLOGUERS D'EDIFICIS|10.164,00|||||
+|**20200**|**3321**|**141**|LLOGUERS D'EDIFICIS I ALTRES CONSTR. (<br>BIBLIOTECA )|3.613,44|||||
+|**20200**|||**LLOGUERS D'EDIFICIS I ALTRES CONSTR.**||**13.777,44**||||
+|**202**|||**ARRENDAMENTS D'EDIFICIS I ALTRES**<br>**CONSTRUCCIONS.**|||**13.777,44**|||
+|**20300**|**9200**|**121**|ARRENDAMENTS D'EQUIPS MULTIFUNCIÓ|6.100,00|||||
+|**20300**|||**ARRENDAMENTS D'EQUIPS MULTIFUNCIÓ**||**6.100,00**||||
+|**203**|||**ARRENDAMENTS DE MAQUINÀRIA,**<br>**INSTAL·LACIONS I UTILLATGE.**|||**6.100,00**|||
+|**20400**|**1320**|**181**|LLOGUER VEHICLE POLICIA LOCAL|15.365,00|||||
+|**20400**|||**LLOGUERS DE MATERIAL DE TRANSPORT**||**15.365,00**||||
+|**204**|||**ARRENDAMENTS DE MATERIAL DE TRANSPORT.**|||**15.365,00**|||
+|**20**|||**ARRENDAMENTS I CÀNONS.**||||**35.242,44**||
+|**21000**|**1531**|**183**|MANTENIMENT ACCÉS NUCLI POBLACIÓ|4.000,00|||||
+|**21000**|**1532**|**183**|MANTENIMENT VIES PÚBLIQUES|70.000,00|||||
+|**21000**|**1600**|**183**|MANTENIMENT CLAVEGUERAM|3.000,00|||||
+|**21000**|||**REPARACIONS, MANT. I CONSERVACIÓ INFRAES I B**||**77.000,00**||||
+|**21001**|**1360**|**183**|CONSERVACÓ CAMINS I PUNTS AIGUA PLA<br>PREVENCIO INCENDIS (PPI)|15.500,00|||||
+|**21001**|**1531**|**183**|MANTENIMENT TALUSOS MUNICIPALS||||||
+|**21001**|**1720**|**151**|CONSERVACIÓ, MATENIMENT I NETEJA RIU<br>(LLERES)|20.671,30|||||
+|**21001**|||**REPARACIONS, MANT. I CONSERVACIÓ INFRAES I B**||**36.171,30**||||
+|**21002**|**1360**|**183**|<br>MANTENIMENT I CONSERVACIÓ FRANJA<br>PERIMETRAL|25.000,00|||||
+|**21002**|||**REPARACIONS, MANT. I CONSERVACIÓ INFRAES I B**||**25.000,00**||||
+|**210**|||**INFRAESTRUCTURES I BÉNS NATURALS.**|||**138.171,30**|||
+|**21200**|**3230**|**142**|REPARACIONS, MANT. I CONSERVACIÓ ESCOLES|17.000,00|||||
+||||Sumen els crèdits . .|3.669.978,05<br>.|3.652.978,05|3.652.978,05|3.514.806,75||
+
+
+# **PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes**
+
+<!-- pàgina 7 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_7_ 
+
+|**PRESSU**|**POST DE**|**DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**21200**|**3260**|**142**|REPARACIONS, MANT. I CONSERVACIÓ LLAR<br>D'INFANTS|2.000,00|||||
+|**21200**|**3300**|**141**|REPARACIONS, MANT. I CONSERVACIÓ EDIFICIS I<br>ALTRES CONSTRUC.|1.500,00|||||
+|**21200**|**3360**|**141**|MANTENIMENT I CONSERVACIÓ PATRIMONI<br>CULTURAL|10.000,00|||||
+|**21200**|**3370**|**161**|REPARACIONS, MANT. I CONSERVACIÓ CASAL DE<br>JOVES|2.500,00|||||
+|**21200**|**3420**|**162**|MANTENIMENT I CONSERVACIÓ ALTRES ZONES<br>ESPORTIVES|9.000,00|||||
+|**21200**|**9200**|**183**|REPARACIONS, MANT. I CONSERVACIÓ EDIFICIS<br>GENERALS|29.000,00|||||
+|**21200**|||**REPARACIONS, MANT. I CONSERVACIÓ EDIFICIS I A**||**71.000,00**||||
+|**21201**|**3420**|**162**|MANTENIMENT I CONSERVACIÓ PAVELLÓ I<br>PISCINES|8.000,00|||||
+|**21201**|**9200**|**183**|REPARACIONS, MANTENIMENT PISOS PARC<br>SOCIAL|1.000,00|||||
+|**21201**|||**REPARACIONS, MANT. I CONSERVACIÓ EDIFICIS I A**||**9.000,00**||||
+|**21202**|**3420**|**162**|MANTENIMENT I CONSERVACIÓ CAMP DE FUTBOL|18.000,00|||||
+|**21202**|||**REPARACIONS I CONSERVACREPARACIONS, MANT**||**18.000,00**||||
+|**21203**|**9200**|**183**|REPARACIONS, MANT. I CONSERVACIÓ PISOS<br>PARC SOCIAL||||||
+|**21203**|||**REPARACIONS, MANT. I CONSERVACIÓ PISOS PAR**||||||
+|**212**|||**EDIFICIS I ALTRES CONSTRUCCIONS.**|||**98.000,00**|||
+|**21300**|**9200**|**183**|MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I<br>UTILLATGE.|15.000,00|||||
+|**21300**|||**MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I UTI**||**15.000,00**||||
+|**213**|||**MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I**<br>**UTILLATGE.**|||**15.000,00**|||
+|**21400**|**1320**|**181**|MANTENIMENT VEHÍCLE POLICIA|3.500,00|||||
+|**21400**|**1532**|**183**|MANTENIMENT VEHICLES.|11.000,00|||||
+|**21400**|||**ELEMENTS DE TRANSPORT.**||**14.500,00**||||
+|**214**|||**ELEMENTS DE TRANSPORT.**|||**14.500,00**|||
+||||Sumen els crèdits . . .|3.780.478,05|3.780.478,05|3.780.478,05|||
+
+<!-- pàgina 8 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_8_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**21500**|**3321**|**141**|MOBILIARI.|6.000,00|||||
+|**21500**|||**MOBILIARI.**||**6.000,00**||||
+|**215**|||**MOBILIARI.**|||**6.000,00**|||
+|**21**|||**REPARACIONS, MANTENIMENT I CONSERVACIÓ.**||||**271.671,30**||
+|**22000**|**1510**|**112**|ORDINARI NO INVENTARIABLE.|1.000,00|||||
+|**22000**|**1532**|**183**|MATERIALS VIES PÚBLIQUES|40.000,00|||||
+|**22000**|**2310**|**134**|MATERIAL NO INVENTARIABLE|2.000,00|||||
+|**22000**|**9200**|**121**|MATERIAL OFICINES|6.500,00|||||
+|**22000**|||**ORDINARI NO INVENTARIABLE.**||**49.500,00**||||
+|**22001**|**9240**|**121**|PREMSA, REVISTES, LLIBRES I ALTRES<br>PUBLICACIONS.|1.000,00|||||
+|**22001**|||**PREMSA, REVISTES, LLIBRES I ALTRES PUBLICACI**||**1.000,00**||||
+|**22002**|**1320**|**181**|LLICENCIES INFORMÀTIQUES|5.400,00|||||
+|**22002**|**1532**|**183**|LLICENCIES INFORMATIQUES|2.300,00|||||
+|**22002**|**9200**|**121**|LLICÈNCIES INFORMÀTIQUES|47.000,00|||||
+|**22002**|||**MATERIAL INFORMÀTIC NO INVENTARIABLE.**||**54.700,00**||||
+|**220**|||**MATERIAL D'OFICINA.**|||**105.200,00**|||
+|**22100**|**1330**|**183**|ENERGIA ELÈCTRICA SEMAFORS|400,00|||||
+|**22100**|**1610**|**151**|ENERGIA ELÈCTRICA.|3.000,00|||||
+|**22100**|**1650**|**183**|ENERGIA ELÈCTRICA VIA PUBLICA|57.000,00|||||
+|**22100**|**3230**|**142**|ENERGIA ELÈCTRICA ESCOLES|9.000,00|||||
+|**22100**|**3260**|**142**|ENERGIA ELÈCTRICA LLAR D'INFANTS|6.000,00|||||
+|**22100**|**3330**|**141**|ENERGIA ELÈCTRICA.|10.000,00|||||
+|**22100**|**3420**|**162**|ENERGIA ELÈCTRICA.|27.000,00|||||
+|**22100**|**9200**|**121**|ENERGIA ELÈCTRICA.|33.000,00|||||
+|**22100**|||**ENERGIA ELÈCTRICA.**||**145.400,00**||||
+|**22101**|**1610**|**151**|CONSUMS MUNICIPALS D'AIGUA|15.000,00|||||
+||||Sumen els crèdits . . .|4.052.078,05|4.037.078,05|3.891.678,05|3.786.478,05||
+
+<!-- pàgina 9 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_9_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**22101**|||**AIGUA.**||**15.000,00**||||
+|**22102**|**3230**|**142**|GAS ESCOLES|30.000,00|||||
+|**22102**|**3260**|**142**|GAS LLAR D'INFANTS|20.000,00|||||
+|**22102**|**3330**|**141**|GAS.|600,00|||||
+|**22102**|**3420**|**162**|GAS.|22.000,00|||||
+|**22102**|||**GAS.**||**72.600,00**||||
+|**22103**|**1320**|**181**|COMBUSTIBLES I CARBURANTS|5.000,00|||||
+|**22103**|**1532**|**183**|COMBUSTIBLES I CARBURANTS|6.000,00|||||
+|**22103**|**3321**|**141**|COMBUSTIBLES I CARBURANTS.|1.500,00|||||
+|**22103**|**3370**|**161**|COMBUSTIBLES I CARBURANTS.|1.000,00|||||
+|**22103**|||**COMBUSTIBLES I CARBURANTS.**||**13.500,00**||||
+|**22104**|**1320**|**181**|VESTUARI|7.000,00|||||
+|**22104**|**1532**|**183**|VESTUARI|3.000,00|||||
+|**22104**|**2310**|**134**|VESTUARI|1.500,00|||||
+|**22104**|||**VESTUARI.**||**11.500,00**||||
+|**22110**|**9200**|**183**|PRODUCTES DE NETEJA I CONDICIONAMENT<br>SERVEIS GENERALS|8.000,00|||||
+|**22110**|||**PRODUCTES DE NETEJA I LAVABO.**||**8.000,00**||||
+|**221**|||**SUBMINISTRAMENTS.**|||**266.000,00**|||
+|**22200**|**9200**|**121**|TELÈFON SERVEIS GENERALS|24.000,00|||||
+|**22200**|||**SERVEIS DE TELECOMUNICACIONS.**||**24.000,00**||||
+|**22201**|**9200**|**121**|CORREUS I MISSATGERIA|7.000,00|||||
+|**22201**|||**POSTALS.**||**7.000,00**||||
+|**222**|||**COMUNICACIONS.**|||**31.000,00**|||
+|**22400**|**9200**|**121**|PRIMES D'ASSEGURANCES|52.500,00|||||
+|**22400**|||**PRIMES D'ASSEGURANCES**||**52.500,00**||||
+|**224**|||**PRIMES D'ASSEGURANCES.**|||**52.500,00**|||
+||||Sumen els crèdits . . .|4.241.178,05|4.241.178,05|4.241.178,05|||
+
+<!-- pàgina 10 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_10_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**22601**|**9120**|**111**|ATENCIONS PROTOCOL·LÀRIES I<br>REPRESENTATIVES|14.000,00|||||
+|**22601**|||**ATENCIONS PROTOCOL·LÀRIES I REPRESENTATIV**||**14.000,00**||||
+|**22602**|**9200**|**121**|PUBLICITAT I PROPAGANDA.|1.000,00|||||
+|**22602**|**9240**|**111**|COMUNICACIÓ MUNICIPAL|9.000,00|||||
+|**22602**|||**PUBLICITAT I PROPAGANDA.**||**10.000,00**||||
+|**22603**|**9200**|**121**|PUBLICACIÓ EN DIARIS OFICIALS.|5.000,00|||||
+|**22603**|||**PUBLICACIÓ EN DIARIS OFICIALS.**||**5.000,00**||||
+|**22604**|**9200**|**111**|JURÍDICS. CONTENCIOSOS. SANCIONS|12.000,00|||||
+|**22604**|||**JURÍDICS, CONTENCIOSOS.**||**12.000,00**||||
+|**22609**|**3340**|**141**|EXPOSICIONS I ACTIVITATS CULTURALS|28.800,00|||||
+|**22609**|**3420**|**162**|ACTIVITATS ESPORTIVES|7.000,00|||||
+|**22609**|||**ACTIVITATS CULTURALS I ESPORTIVES**||**35.800,00**||||
+|**22610**|**1510**|**112**|EXECUCIO SUBSIDIARIA C.SANT CRISTOFOL||||||
+|**22610**|||**EXECUCIO SUBSIDIARIA C.SANT CRISTOFOL**||||||
+|**22619**|**3380**|**163**|11 DE SETEMBRE|6.500,00|||||
+|**22619**|||**DESPESES DIVERSES.**||**6.500,00**||||
+|**22629**|**3380**|**163**|SANT JOAN|2.450,00|||||
+|**22629**|||**DESPESES DIVERSES.**||**2.450,00**||||
+|**22631**|**2310**|**134**|PROGRAMES SERVEIS SOCIALS|28.000,00|||||
+|**22631**|||**DESPESES DIVERSES.**||**28.000,00**||||
+|**22632**|**2310**|**134**|CENTRE OBERT SÚRIA|85.000,00|||||
+|**22632**|||**DESPESES DIVERSES.**||**85.000,00**||||
+|**22639**|**3380**|**163**|SANT SEBASTIA|13.000,00|||||
+|**22639**|||**DESPESES DIVERSES.**||**13.000,00**||||
+|**22640**|**3260**|**142**|ACTIVITATS ESCOLA D'ADULTS|22.000,00|||||
+|**22640**|||**DESPESA DIVERSA**||**22.000,00**||||
+||||Sumen els crèdits . . .|4.474.928,05|4.474.928,05||||
+
+<!-- pàgina 11 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_11_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST D**|**E DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació**|**econòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassifica|ció||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**22641**|**2330**|**134**|SERVEI D'ATENCIÓ DOMICILI (SAD)|135.215,22|||||
+|**22641**|**3230**|**142**|ACTIVITATS ENSENYAMENT|8.000,00|||||
+|**22641**|||**DESPESA DIVERSA**||**143.215,22**||||
+|**22642**|**3260**|**142**|ACTIVITATS ESCOLA DE MÚSICA|6.000,00|||||
+|**22642**|||**DESPESA DIVERSA**||**6.000,00**||||
+|**22649**|**3380**|**163**|CARAMELLES|74.000,00|||||
+|**22649**|||**DESPESES DIVERSES.**||**74.000,00**||||
+|**22659**|**3380**|**163**|FESTA MAJOR|84.000,00|||||
+|**22659**|||**DESPESES DIVERSES.**||**84.000,00**||||
+|**22669**|**3380**|**163**|CAVALCADA REIS|16.000,00|||||
+|**22669**|||**DESPESES DIVERSES.**||**16.000,00**||||
+|**22679**|**3380**|**163**|CARNESTOLTES|9.000,00|||||
+|**22679**|||**DESPESES DIVERSES.**||**9.000,00**||||
+|**22689**|**3380**|**163**|FESTES DE NADAL|14.400,00|||||
+|**22689**|||**DESPESES DIVERSES.**||**14.400,00**||||
+|**22698**|**1720**|**151**|ACTUACIONS MEDI AMBIENT|13.000,00|||||
+|**22698**|**2311**|**143**|CAMPANYES LLUITA CONTRA VIOLÈNCIA DE<br>GÈNERE|1.000,00|||||
+|**22698**|||**DESPESES DIVERSES.**||**14.000,00**||||
+|**22699**|**1320**|**181**|DESPESA DIVERSA|4.500,00|||||
+|**22699**|**1340**|**183**|DESPESA DIVERSA. ADF|500,00|||||
+|**22699**|**1720**|**151**|CONSELL MEDI AMBIENT|6.000,00|||||
+|**22699**|**2311**|**143**|CAMPANYES IGUALTAT DE GÈNERE|4.250,00|||||
+|**22699**|**3321**|**141**|ACTIVITATS BIBLIOTECA|12.000,00|||||
+|**22699**|**3370**|**161**|ACTIVITATS JOVENTUT|11.500,00|||||
+|**22699**|**3380**|**141**|ESPECTACLE : ART EN CICLE|9.000,00|||||
+|**22699**|**3380**|**161**|FESTA MAJOR JOVE I CAP D'ANY|20.000,00|||||
+||||Sumen els crèdits|4.903.293,27<br>. . .|4.835.543,27||||
+
+
+# **PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes**
+
+<!-- pàgina 12 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_12_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**22699**|**4300**|**154**|ACTIVITATS DESENVOLUPAMENT LOCAL|15.000,00|||||
+|**22699**|**4320**|**152**|TURISME|8.000,00|||||
+|**22699**|**4910**|**111**|ACTIVITATS RADIO SURIA|5.000,00|||||
+|**22699**|**4910**|**154**|NOVES TECNOLOGIES|1.000,00|||||
+|**22699**|||**DESPESA DIVERSA**||**96.750,00**||||
+|**226**|||**DESPESES DIVERSES.**|||**691.115,22**|||
+|**22700**|**3420**|**162**|SERVEI NETEJA EQUIPAMENTS ESPORTIUS|48.000,00|||||
+|**22700**|**9200**|**183**|NETEJA I CONDICIONAMENT|18.000,00|||||
+|**22700**|||**NETEJA I LAVABO.**||**66.000,00**||||
+|**22701**|**1340**|**181**|MANTENIMENT CAMERES DE VIDEOVIGILANCIA|20.000,00|||||
+|**22701**|**9200**|**111**|SEGURETAT, RISCOS LABORALS I<br>AUTOPROTECCIÓ|11.000,00|||||
+|**22701**|||**SEGURETAT.**||**31.000,00**||||
+|**22705**|**9200**|**111**|PROCESSOS ELECTORALS.|3.000,00|||||
+|**22705**|||**PROCESSOS ELECTORALS.**||**3.000,00**||||
+|**22706**|**1510**|**111**|ESTUDIS I TREBALLS TÈCNICS._ PLA DE LLEI DE<br>BARRIS|18.150,00|||||
+|**22706**|**1510**|**112**|ESTUDIS I TREBALLS TÈCNICS|60.000,00|||||
+|**22706**|**1550**|**183**|ESTUDIS I TREBALLS TÈCNICS.||||||
+|**22706**|||**ESTUDIS I TREBALLS TÈCNICS.**||**78.150,00**||||
+|**22707**|**9200**|**121**|MANTENIMENT INFORMÀTIC|30.000,00|||||
+|**22707**|||**PRESTACIO SERVEIS TECNICS MUNICIPALS**||**30.000,00**||||
+|**22708**|**9320**|**121**|SERVEIS DE RECAPTACIÓ A FAVOR DE L'ENTITAT.|95.000,00|||||
+|**22708**|||**SERVEIS DE RECAPTACIÓ A FAVOR DE L'ENTITAT.**||**95.000,00**||||
+|**22798**|**1710**|**183**|CONTRACTE MANTENIMENT PARCS INFANTILS|9.500,00|||||
+|**22798**|**3110**|**151**|GESTIÓ ANIMALS|25.000,00|||||
+|**22798**|**3260**|**142**|CONCESSIO LLAR D'INFANTS - GRATUÏTAT I2|59.200,00|||||
+|**22798**|||**TREBALLS REALITZATS PER ALTRES EMPRESES I P**||**93.700,00**||||
+||||Sumen els crèdits . .|5.329.143,27<br>.|5.329.143,27|4.932.293,27|||
+
+
+# **PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes**
+
+<!-- pàgina 13 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_13_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**22799**|**1601**|**151**|MANTENIMENT DEPURADORA LA POBLA NORD||||||
+|**22799**|**1610**|**151**|CONCESSIÓ SUBMINISTRAMENT D'AIGUA|534.611,28|||||
+|**22799**|**1640**|**183**|CONCESSIÓ CEMENTIRI MUNICIPAL|10.000,00|||||
+|**22799**|**1650**|**183**|CONTRACTE MANTENIMENT ENLLUMENAT|123.584,33|||||
+|**22799**|**1700**|**151**|TREBALLS REALITZATS PER ALTRES EMPRESES I<br>PROFESSIONALS.|22.945,75|||||
+|**22799**|**1710**|**183**|CONTRACTE REFORÇ JARDINERIA|18.100,00|||||
+|**22799**|**3110**|**132**|TREBALLS REALITZATS PER ALTRES EMPRESES I<br>PROFESSIONALS.|23.000,00|||||
+|**22799**|**3110**|**151**|CONTRACTE LEGIONEL.LOSI|30.250,00|||||
+|**22799**|**3120**|**163**|SERVEI PREVENTIU SANITARI FESTES I<br>ESDEVENIMENTS|15.000,00|||||
+|**22799**|**3200**|**142**|MUNICIPI LECTOR|4.000,00|||||
+|**22799**|**3260**|**142**|CONCESSIO LLAR D'INFANTS|144.473,58|||||
+|**22799**|**3340**|**141**|TREBALLS REALITZATS PER ALTRES EMPRESES I<br>PROFESSIONALS.||||||
+|**22799**|**3360**|**141**|TREBALLS REALITZATS PER ALTRES EMPRESES I<br>PROFESSIONALS.||||||
+|**22799**|**3380**|**163**|MODULS SANITARIS FESTES I ESDEVENIMENTS|5.000,00|||||
+|**22799**|**3420**|**162**|MANTENIMENT I CONTROL AIGUA PISCINES|16.000,00|||||
+|**22799**|**4311**|**152**|FIRA MEDIEVAL D'OFICIS|48.000,00|||||
+|**22799**|**4320**|**152**|GESTIÓ OFICINA TURISME POBLE VELL|96.175,00|||||
+|**22799**|**4411**|**111**|TRANSPORT PÚBLIC|100,00|||||
+|**22799**|**9200**|**111**|TREBALLS ASSESSORAMENT MATÈRIA<br>RECURSOS HUMANS|22.000,00|||||
+|**22799**|**9200**|**121**|TREBALLS REALITZATS PER ALTRES EMPRESES I<br>PROFESSIONALS.|25.000,00|||||
+|**22799**|||**TREBALLS REALITZATS PER ALTRES EMPRESES I P**||**1.138.239,94**||||
+|**227**|||**TREBALLS REALITZATS PER ALTRES EMPRESES I**<br>**PROFESSIONALS.**|||**1.535.089,94**|||
+||||Sumen els crèdits . . .|6.467.383,21|6.467.383,21|6.467.383,21|||
+
+<!-- pàgina 14 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+|**PRESSU**|**POST DE DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._<br>_14_|
+|---|---|---|---|---|---|---|---|
+|C|lassificació||||Crèdits inicials|||
+|Econ.|Prog.<br>Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**22**||**MATERIAL, SUBMINISTRAMENTS I ALTRES.**||||**2.680.905,16**||
+|**23000**|**111**<br>**9120**|DIETES MEMBRES DELS ÒRGANS DE GOVERN|3.000,00|||||
+|**23000**||**DELS MEMBRES DELS ÒRGANS DE GOVERN.**||**3.000,00**||||
+|**23020**|**111**<br>**9200**|DIETES SERVEIS GENERALS|9.500,00|||||
+|**23020**||**DEL PERSONAL NO DIRECTIU.**||**9.500,00**||||
+|**230**||**DIETES.**|||**12.500,00**|||
+|**23300**|**112**<br>**1510**|INDEMNITZACIONS PER OCUPACIÓ DIRECTA DE<br>TERRENYS||||||
+|**23300**|**111**<br>**9120**|ALTRES INDEMNITZACIONS REGIDORS|60.000,00|||||
+|**23300**||**ALTRES INDEMNITZACIONS**||**60.000,00**||||
+|**233**||**ALTRES INDEMNITZACIONS.**|||**60.000,00**|||
+|**23**||**INDEMNITZACIONS PER RAÓ DEL SERVEI.**||||**72.500,00**||
+|**24000**|**141**<br>**3340**|DESPESES D'EDICIÓ I DISTRIBUCIÓ.|7.000,00|||||
+|**24000**||**DESPESES D'EDICIÓ I DISTRIBUCIÓ.**||**7.000,00**||||
+|**240**||**DESPESES D'EDICIÓ I DISTRIBUCIÓ.**|||**7.000,00**|||
+|**24**||**DESPESES DE PUBLICACIONS.**||||**7.000,00**||
+|**2**||**DESPESES CORRENTS EN BÉNS I SERVEIS.**|||||**3.067.318,90**|
+|||Sumen els crèdits . . .|6.546.883,21|6.546.883,21|6.546.883,21|6.546.883,21|6.546.883,21|
+
+<!-- pàgina 15 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._<br>_15_|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificaci|ó||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**30000**|**0110**|**121**|INTERESSOS OPERACIONS DE TRESORERIA|100,00|||||
+|**30000**|||**INTERESSOS OPERACIONS DE TRESORERIA**||**100,00**||||
+|**300**|||**INTERESSOS.**|||**100,00**|||
+|**30**|||**DE DEUTE PÚBLIC EN EUROS.**||||**100,00**||
+|**31000**|**0110**|**121**|INTERESSOS DE DEUTES A LLARG TERMINI|39.514,59|||||
+|**31000**|||**INTERESSOS DE DEUTES A LLARG TERMINI. INVER**||**39.514,59**||||
+|**310**|||**INTERESSOS.**|||**39.514,59**|||
+|**31100**|**0110**|**121**|DESPESES DE FORMALITZACIÓ, MODIFICACIÓ I<br>CANCEL·LACIÓ.|22.001,17|||||
+|**31100**|||**DESPESES DE FORMALITZACIÓ, MODIFICACIÓ I CA**||**22.001,17**||||
+|**311**|||**DESPESES DE FORMALITZACIÓ, MODIFICACIÓ I**<br>**CANCEL·LACIÓ.**|||**22.001,17**|||
+|**31**|||**DE PRÉSTECS I ALTRES OPERACIONS**<br>**FINANCERES EN EUROS.**||||**61.515,76**||
+|**35200**|**0110**|**121**|INTERESSOS DE DEMORA|100,00|||||
+|**35200**|||**INTERESSOS DE DEMORA**||**100,00**||||
+|**352**|||**INTERESSOS DE DEMORA.**|||**100,00**|||
+|**35900**|**9340**|**121**|ALTRES DESPESES FINANCERES|7.500,00|||||
+|**35900**|||**ALTRES DESPESES FINANCERES.**||**7.500,00**||||
+|**359**|||**ALTRES DESPESES FINANCERES.**|||**7.500,00**|||
+|**35**|||**INTERESSOS DE DEMORA I ALTRES DESPESES**<br>**FINANCERES.**||||**7.600,00**||
+|**3**|||**DESPESES FINANCERES.**|||||**69.215,76**|
+||||Sumen els crèdits . . .|6.616.098,97|6.616.098,97|6.616.098,97|6.616.098,97|6.616.098,97|
+
+<!-- pàgina 16 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_16_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**46100**|**2330**|**134**|DIPUTACIÓ DE BARCELONA. TELEASSISTENCIA|15.000,00|||||
+|**46100**|**9200**|**111**|DIPUTACIÓ DE BARCELONA|2.000,00|||||
+|**46100**|||**DIPUTACIÓ DE BARCELONA**||**17.000,00**||||
+|**461**|||**A DIPUTACIONS, CONSELLS O CABILDOS**<br>**INSULARES.**|||**17.000,00**|||
+|**46300**|**1330**|**151**|MANCO. INTERMUNICIPAL DEL CARDENER- GRUA|1.000,00|||||
+|**46300**|**1621**|**151**|MANCO. INTERMUNICIPAL DEL CARDENER -<br>NETEJA|380.209,20|||||
+|**46300**|**1630**|**151**|MANCO. INTERMUNICIPAL DEL CARDENER -<br>RECOLLIDA|593.257,61|||||
+|**46300**|**1700**|**151**|MANCOMUNITAT INTERMUNICIPAL DEL<br>CARDENER. TÈCNICA|41.094,22|||||
+|**46300**|**4320**|**152**|MANCOMUNITAT INTERMUNICIPAL DEL<br>CARDENER ECORAIL|3.000,00|||||
+|**46300**|||**MANCOMUNITAT INTERMUNICIPAL DEL CARDENER**||**1.018.561,03**||||
+|**46302**|**1700**|**151**|MANCOMUNITAT INTERMUNICIPAL DEL<br>CARDENER. DES. GENERALS|80.466,81|||||
+|**46302**|||**MAN. INTER. CARDENER. DESPESES GENERALS**||**80.466,81**||||
+|**46303**|**3110**|**151**|MAN. INTER. CARDENER. DESPESES CENS<br>ANIMALS|1.500,00|||||
+|**46303**|||**MAN. INTER. CARDENER. DESPESES CENS ANIMAL**||**1.500,00**||||
+|**46306**|**1601**|**151**|MANCO. BAGES I MOIANÈS PER<br>L'AIGUA-MANTENIMENT EDAR LA POBLA|25.000,00|||||
+|**46306**|||**MANCO. BAGES I MOIANÈS PER L'AIGUA-MANTENI**||**25.000,00**||||
+|**463**|||**A MANCOMUNITATS.**|||**1.125.527,84**|||
+|**46500**|**2310**|**134**|CONSELL COMARCAL DEL BAGES|7.590,50|||||
+|**46500**|**4320**|**152**|CONSELL COMARCAL DEL BAGES|2.065,28|||||
+|**46500**|**9200**|**111**|CONSELL COMARCAL DEL BAGES.|11.500,00|||||
+|**46500**|||**A COMARQUES.**||**21.155,78**||||
+|**465**|||**A COMARQUES.**|||**21.155,78**|||
+|**46600**|**9200**|**111**|A ALTRES ENTITATS QUE AGRUPIN MUNICIPIS|4.500,00|||||
+||||Sumen els crèdits . . .|7.784.282,59|7.779.782,59|7.779.782,59|||
+
+
+# **PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes**
+
+<!-- pàgina 17 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_17_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESP**|**ESES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**46600**|||**TRANSF. CORRENTS A ALTRES ENT. QUE AGRUPE**||**4.500,00**||||
+|**46601**|**9200**|**111**|PARC GEOLOGIC I MINER DE LA CATALUNYA<br>CENTRAL|6.000,00|||||
+|**46601**|||**PARC GEOLOGIC I MINER DE LA CATALUNYA CENT**||**6.000,00**||||
+|**46602**|**9420**|**134**|FONS CATALÀ DE COOPERACIÓ|1.000,00|||||
+|**46602**|||**FONS CATALÀ DE COOPERACIÓ**||**1.000,00**||||
+|**466**|||**A ALTRES ENTITATS QUE AGRUPIN MUNICIPIS.**|||**11.500,00**|||
+|**46700**|**9200**|**111**|CONSORCI LOCALRED|800,00|||||
+|**46700**|||**TRANSF. CORRENTS A CONSORCIS**||**800,00**||||
+|**46702**|**1622**|**151**|CONSORCI GESTIÓ RESIDUS DEL BAGES.<br>RECOLLIDA I TRACTAMENT.|231.491,22|||||
+|**46702**|||**CONSORCI GESTIÓ RESIDUS DEL BAGES. RECOLL**||**231.491,22**||||
+|**467**|||**A CONSORCIS.**|||**232.291,22**|||
+|**46**|||**A ENTITATS LOCALS.**||||**1.407.474,84**||
+|**47001**|**2410**|**154**|SUBVENCIONS PER A FOMENT DE L'OCUPACIÓ I<br>INVERSIÓ EMPRESA|8.000,00|||||
+|**47001**|||**SUBVENCIONS PER A FOMENT DE L'OCUPACIÓ.**||**8.000,00**||||
+|**470**|||**SUBVENCIONS PER A FOMENT DE L'OCUPACIÓ.**|||**8.000,00**|||
+|**47902**|**4300**|**154**|SUBVENCIONS PER OBERTURA ESTABLIMENTS<br>BARRI POBLE VELL|100,00|||||
+|**47902**|||**ALTRES SUBVENCIONS A EMPRESES PRIVADES**||**100,00**||||
+|**479**|||**ALTRES SUBVENCIONS A EMPRESES PRIVADES.**|||**100,00**|||
+|**47**|||**A EMPRESES PRIVADES.**||||**8.100,00**||
+|**48000**|**1720**|**151**|SUBVENCIONS A ENTITATS. MEDI AMBIENT|1.500,00|||||
+|**48000**|**2310**|**134**|SUBVENCIONS A ENTITATS. BENESTAR SOCIAL|4.000,00|||||
+|**48000**|**3260**|**142**|SUBVENCIONS A ENTITATS. EDUCACIO|3.456,00|||||
+|**48000**|**3340**|**141**|SUBVENCIONS A ENTITATS. CULTURA|9.000,00|||||
+|**48000**|**3370**|**161**|SUBVENCIONS A ENTITATS. JOVENTUT|500,00|||||
+|**48000**|**3380**|**163**|SUBVENCIONS A ENTITATS. FESTES|3.720,00|||||
+||||Sumen els crèdits . . .|8.053.849,81|8.031.673,81|8.031.673,81|8.031.673,81||
+
+
+# **PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes**
+
+<!-- pàgina 18 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_18_ 
+
+**PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes** (AVANTPROJECTE) **( Classificació econòmica )** 
+
+_Pàg._ 
+
+|C|lassificaci|ó||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**48000**|**3410**|**162**|SUBVENCIONS A ENTITATS. ESPORTS|14.175,00|||||
+|**48000**|**4330**|**154**|ASSOCIACIÓ EMPRESARIAL DE SÚRIA|4.000,00|||||
+|**48000**|**9200**|**111**|SUBVENCIONS A ENTITATS. ALCALDIA|4.000,00|||||
+|**48000**|||**TRANSF. CORRENTS A FAMILIES I INST. SENSE AN**||**44.351,00**||||
+|**48001**|**2310**|**134**|PRESTACIONS D'URGENCIA SOCIAL|67.500,00|||||
+|**48001**|**3340**|**141**|SOCIETAT CORAL LA LLANTERNA|1.200,00|||||
+|**48001**|||**TRANSF. CORRENTS A FAMILIES I INST. SENSE AN**||**68.700,00**||||
+|**48005**|**2310**|**134**|ASSOCIACIÓ DE GENT GRAN DE SÚRIA|4.160,00|||||
+|**48005**|||**ASSOCIACIÓ DE GENT GRAN DE SÚRIA**||**4.160,00**||||
+|**48006**|**2310**|**134**|SUBVENCIÓ ASSOCIACIÓ DE VOLUNTARIS|8.000,00|||||
+|**48006**|||**TRANSF. CORRENTS A FAMILIES I INST. SENSE AN**||**8.000,00**||||
+|**48012**|**1340**|**183**|ADF DEFENSORS DEL BOSC|3.098,00|||||
+|**48012**|||**TRANSF. CORRENTS A FAMILIES I INST. SENSE AN**||**3.098,00**||||
+|**48018**|**9200**|**111**|SUBVENCIONS A PERSONES FISIQUES|1.400,00|||||
+|**48018**|||**SUBVENCIONS ESPORTITES LOCALS**||**1.400,00**||||
+|**48021**|**2410**|**154**|UNIÓ DE BOTIGUERS DE SÚRIA (UBIC)|5.000,00|||||
+|**48021**|||**UBIC SÚRIA**||**5.000,00**||||
+|**48022**|**3230**|**142**|ESCOLA FRANCESC MACIÀ|2.200,00|||||
+|**48022**|||**ESCOLA FRANCESC MACIÀ**||**2.200,00**||||
+|**48023**|**3230**|**142**|ESCOLA SALIPOTA|2.200,00|||||
+|**48023**|||**ESCOLA SALIPOTA**||**2.200,00**||||
+|**48024**|**3230**|**142**|ESCOLA FEDAC SÚRIA|2.200,00|||||
+|**48024**|||**ESCOLA FEDAC SÚRIA**||**2.200,00**||||
+|**48026**|**2300**|**143**|AFA ESCOLSA SALIPOTA - PROGRAMA TEMPS PER<br>CURES|5.933,33|||||
+|**48026**|**3230**|**142**|AFA ESCOLSA SALIPOTA - TEMPS DE CURA||||||
+|**48026**|**3260**|**142**|AFA ESCOLSA SALIPOTA|1.152,00|||||
+||||Sumen els crèdits . . .|8.180.068,14|8.172.982,81||||
+
+<!-- pàgina 19 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_19_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._<br>_19_|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificaci|ó||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**48026**|||**AFA ESCOLSA SALIPOTA - TEMPS DE CURA**||**7.085,33**||||
+|**48027**|**2300**|**143**|AFA ESCOLA FRANCESC MACIÀ - PROGRAMA<br>TEMPS PER CURES|5.933,33|||||
+|**48027**|**3230**|**142**|AFA ESCOLA FRANCESC MACIÀ - TEMPS DE CURA||||||
+|**48027**|**3260**|**142**|AFA ESCOLA FRANCESC MACIÀ|1.152,00|||||
+|**48027**|||**AFA ESCOLA FRANCESC MACIÀ - TEMPS DE CURA**||**7.085,33**||||
+|**48028**|**2300**|**143**|FUNDACIÓ FEDAC -  PROGRAMA TEMPS PER<br>CURES|5.933,33|||||
+|**48028**|**3230**|**142**|AFA FUNDACIÓ FEDAC - TEMPS DE CURA||||||
+|**48028**|||**AFA FUNDACIÓ FEDAC - TEMPS DE CURA**||**5.933,33**||||
+|**48029**|**9200**|**111**|CREU ROJA||||||
+|**48029**|||**CREU ROJA**||||||
+|**48030**|**3380**|**163**|TRO GROS|3.380,00|||||
+|**48030**|||**TRO GROS**||**3.380,00**||||
+|**480**|||**A famílies i institucions sense ànim de lucre**|||**164.792,99**|||
+|**48100**|**9120**|**111**|APORTACIONS A GRUPS POLÍTICS MUNICIPALS|11.940,00|||||
+|**48100**|||**SUBVENCIONS GRUPS POLÍTICS**||**11.940,00**||||
+|**481**|||**SUBVENCIONS GRUPS POLÍTICS**|||**11.940,00**|||
+|**48200**|**9200**|**111**|PREMIS I BEQUES|2.000,00|||||
+|**48200**|||**PREMIS I BEQUES**||**2.000,00**||||
+|**482**|||**Premis, beques, pensions d'estudi i investigació**|||**2.000,00**|||
+|**48**|||**A FAMÍLIES I INSTITUCIONS SENSE FINS DE**<br>**LUCRE.**||||**178.732,99**||
+|**4**|||**TRANSFERÈNCIES CORRENTS.**|||||**1.594.307,83**|
+||||Sumen els crèdits . . .|8.210.406,80|8.210.406,80|8.210.406,80|8.210.406,80|8.210.406,80|
+
+<!-- pàgina 20 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_20_ 
+
+_Pàg._ 
+
+|Classificació<br>**PRESSUPOST DE DESPE**|DENOMINACIÓ DE LES APLICACIONS<br>**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**<br>Crèdits inicials|**conòmica )**|_Pàg._<br>_20_|
+|---|---|---|---|---|---|---|
+|Econ.<br>Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**50000**<br>**111**<br>**9290**<br>**50000**<br>**500**|FONS DE CONTINGÈNCIA<br>**FONS DE CONTINGÈNCIA**<br>**FONS DE CONTINGÈNCIA**|6.000,00|**6.000,00**|**6.000,00**|||
+|**50**|**FONS DE CONTINGÈNCIA**||||**6.000,00**||
+|**5**|**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**<br>Sumen els crèdits . . .|8.216.406,80|8.216.406,80|8.216.406,80|8.216.406,80|**6.000,00**<br>8.216.406,80|
+
+<!-- pàgina 21 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_21_ 
+
+_Pàg._ 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificac|ió||||Crèdits inicials|||
+||||DENOMINACIÓ DE LES APLICACIONS||||||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**60000**|**1532**|**112**|APARCAMENTS ZONA HORTS PERI 3||||||
+|**60000**|||**INVERSIONS NOVA EN TERRENYS DEST A L'ÚS GRA**||||||
+|**60009**|**9330**|**111**|ADQUISICIÓ PATRIMONI|100.000,00|||||
+|**60009**|||**ADQUISICIÓ IMMOBLE**||**100.000,00**||||
+|**600**|||**INVERSIONS NOVA EN TERRENYS DEST A L'ÚS**<br>**GRAL**|||**100.000,00**|||
+|**60913**|**1640**|**183**|MILLORES CEMENTIRI MUNICIPAL|5.000,00|||||
+|**60913**|||**MILLORES CEMENTIRI MUNICIPAL**||**5.000,00**||||
+|**609**|||**ALTRES INVERS NOVES EN INFRAEST I BÉNS DEST**<br>**A L'ÚS GRAL**|||**5.000,00**|||
+|**60**|||**INVERS NOVA EN INFRAESTRUCTURES I BÉNS**<br>**DEST A L'ÚS GRAL**||||**105.000,00**||
+|**61900**|**3420**|**162**|MILLORES PISCINES MUNICIPALS||||||
+|**61900**|||**MILLORES PISCINES MUNICIPALS**||||||
+|**61901**|**3420**|**162**|SUBM. I INSTAL·LACIÓ GESPA ARTIFICIAL CAMP<br>DE FUTBOL||||||
+|**61901**|||**ILLA ST. JAUME**||||||
+|**61903**|**1650**|**183**|INVERSIO ENLLUMENAT PÚBLIC|20.000,00|||||
+|**61903**|||**ALTRES INVER DE REPOSIC EN INFRAEST I BÉNS D**||**20.000,00**||||
+|**61908**|**9200**|**183**|INVERSIONS REPOSICIÓ EDIFICIS MUNICIPALS|15.000,00|||||
+|**61908**|||**INVERSIONS REPOSICIÓ EDIFICIS MUNICIPALS**||**15.000,00**||||
+|**61909**|**1532**|**183**|MILLORA DE CAMINS FORESTALS MUNICIPALS|35.473,20|||||
+|**61909**|||**MILLORA DE CAMINS FORESTALS MUNICIPALS**||**35.473,20**||||
+|**61924**|**9330**|**183**|ENDERROCS IMMOBLES|100,00|||||
+|**61924**|||**ENDERROCS IMMOBLES**||**100,00**||||
+|**61925**|**3420**|**162**|MILLORES EQUIPAMENTS ESPORTIUS|10.000,00|||||
+|**61925**|||**MILLORES EQUIPAMENTS ESPORTIUS**||**10.000,00**||||
+|**61930**|**1521**|**111**|REHABILITACIÓ DE L'EDIFICI DE CAL TON BATÓ||||||
+|**61930**|||**REHABILITACIÓ DE L'EDIFICI DE CAL TON BATÓ**||||||
+||||Sumen els crèdits . . .|8.401.980,00|8.401.980,00|8.321.406,80|8.321.406,80||
+
+<!-- pàgina 22 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_22_ 
+
+**PRESSUPOST DE DESPESES DE 2026 per Capítols, Articles, Conceptes** (AVANTPROJECTE) **( Classificació econòmica )** 
+
+_Pàg._ 
+
+|C|lassificaci|ó||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**61932**|**4300**|**154**|MILLORES DELS POLIGONS INSDUSTRIALS||||||
+|**61932**|||**MILLORES DELS POLIGONS INSDUSTRIALS**||||||
+|**61934**|**3360**|**141**|REHABILITACIÓ I MILLORES CASTELL DE SÚRIA||||||
+|**61934**|||**REHABILITACIÓ I MILLORES CASTELL DE SÚRIA**||||||
+|**61937**|**1700**|**151**|INSTAL·LACIÓ PLAQUES EQUIPAMENTS<br>MUNCIPALS_ ADULTS I BRESSOL||||||
+|**61937**|**3260**|**142**|INVERSIONS EN MILLORES A LES ESCOLES||||||
+|**61937**|||**INVERSIONS EN MILLORES A LES ESCOLES**||||||
+|**619**|||**ALTRES INVER DE REPOSIC EN INFRAEST I BÉNS**<br>**DEST A L'ÚS GRAL**|||**80.573,20**|||
+|**61**|||**INVERS DE REPOSICIÓ DE INFRAES I BÉNS DEST**<br>**A L'ÚS GRAL**||||**80.573,20**||
+|**62200**|**3120**|**134**|CONSTRUCCIÓ EDIFICI SAIAR SÚRIA||||||
+|**62200**|||**EDIFICIS I ALTRES CONSTRUCCIONS.**||||||
+|**62201**|**3321**|**141**|NOVA BIBLIOTECA I CENTRE CULTURAL||||||
+|**62201**|||**NOVA BIBLIOTECA I CENTRE CULTURAL**||||||
+|**62202**|**3321**|**141**|CONSTRUCCIÓ PLAÇA BIBLIOTECA||||||
+|**62202**|||**INVERSIONS NOVA EDIFICIS I ALTRES CONSTRUCCI**||||||
+|**62203**|**3321**|**141**|CONSTRUCCIÓ VORERA PIUS MACIÀ||||||
+|**62203**|||**LOCAL SOCIAL SANT JAUME - POBLE VELL**||||||
+|**622**|||**EDIFICIS I ALTRES CONSTRUCCIONS.**||||||
+|**62300**|**1532**|**183**|MAQUINARIA, INSTAL·LACIONS I UTILLATGE<br>BRIGADA|10.000,00|||||
+|**62300**|||**MAQUINARIA, INSTAL·LACIONS I UTILLATGE**||**10.000,00**||||
+|**62310**|**1700**|**151**|INSTAL·LACIÓ CARREGADOR PER VEHICLES<br>ELECTRICS||||||
+|**62310**|||**INSTAL·LACIÓ CARGADOR PER VEHICLES ELECTRI**||||||
+|**62311**|**1700**|**151**|INSTAL·LACIÓ PLAQUES SOLARS<br>FOTOVOLTAIQUES RUNAM SALÍ||||||
+|**62311**|||**MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I UTI**||||||
+||||Sumen els crèdits . . .|8.411.980,00|8.411.980,00|8.401.980,00|8.401.980,00||
+
+<!-- pàgina 23 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+|**PRESSU**|**POST DE**|**DESPE**|**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**|**conòmica )**|_Pàg._<br>_23_|
+|---|---|---|---|---|---|---|---|---|
+|C|lassificaci|ó||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**623**|||**MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I**<br>**UTILLATGE.**|||**10.000,00**|||
+|**62400**|**1320**|**181**|VEHICLE POLICIA LOCAL||||||
+|**62400**|||**VEHICLE POLICIA LOCAL**||||||
+|**624**|||**ELEMENTS DE TRANSPORT.**||||||
+|**62500**|**1532**|**183**|MOBILIARI BRIGADA|4.000,00|||||
+|**62500**|**1720**|**151**|MOBILIARI CONSELL MEDI AMBIENT|4.000,00|||||
+|**62500**|**2310**|**134**|MOBILIARI  - PISOS SOCIALS|4.000,00|||||
+|**62500**|**3321**|**141**|MOBILIARI||||||
+|**62500**|**9200**|**121**|MOBILIARI|2.000,00|||||
+|**62500**|||**MOBILIARI**||**14.000,00**||||
+|**625**|||**MOBILIARI.**|||**14.000,00**|||
+|**62600**|**9200**|**121**|EQUIPS PER PROCESSOS D'INFORMACIÓ|5.000,00|||||
+|**62600**|||**EQUIPS PER PROCESSOS D'INFORMACIÓ**||**5.000,00**||||
+|**626**|||**EQUIPS PER A PROCESSOS D'INFORMACIÓ.**|||**5.000,00**|||
+|**62700**|**9200**|**112**|POUM SÚRIA||||||
+|**62700**|||**PROJECTES COMPLEXOS.**||||||
+|**627**|||**PROJECTES COMPLEXOS.**||||||
+|**62900**|**1530**|**183**|MOBILIARI URBÀ I SENYALITZACIÓ|20.000,00|||||
+|**62900**|**1610**|**151**|REDACCIÓ PROJECTE MILLORES XARXA<br>ABASTAMENT 2024-2027||||||
+|**62900**|**1700**|**151**|OBRES MODIFICACIONS AREES DE CONTENIDORS<br>CANVI SISTEMA RECOL||||||
+|**62900**|||**ALTRES INV NOVES ASOC AL FUNCIONAM OPERAT**||**20.000,00**||||
+|**62905**|**9240**|**153**|PRESSUPOST PARTICIPATIU DELS BARRIS|90.000,00|||||
+|**62905**|||**PRESSUPOST PARTICIPATIU DELS BARRIS**||**90.000,00**||||
+|**62906**|**3300**|**141**|REDACCIÓ PROJECTE EDIFICI NOVA BIBLIOTECA||||||
+|**62906**|||**REDACCIÓ PROJECTE EDIFICI NOVA BIBLIOTECA**||||||
+||||Sumen els crèdits . . .|8.540.980,00|8.540.980,00|8.430.980,00|||
+
+<!-- pàgina 24 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_24_ 
+
+_Pàg._ 
+
+|Cl<br>**PRESSU**|assificació<br>**POST DE DESPE**|DENMINAIÓ DE LE APLIAIN<br>**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**<br>Crèdits inicials|**conòmica )**|_Pàg._<br>_24_|
+|---|---|---|---|---|---|---|---|
+|Econ.|Prog.<br>Org.|OC  S CCOS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**62908**|**134**<br>**3120**|REDACCIO MODIFICACIÓ PROJECTE SAIAR|18.000,00|||||
+|**62908**||**REDACCIO MODIFICACIÓ PROJECTE SAIAR**||**18.000,00**||||
+|**629**||**ALTRES INV NOVES ASOC AL FUNCIONAM**<br>**OPERATIU DELS SERV**|||**128.000,00**|||
+|**62**||**INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM**<br>**OPERAT DELS SERV.**||||**157.000,00**||
+|**63300**<br>**63300**|**141**<br>**3300**|ARRANJAMENT I ADEQUACIÓ ACCESSIBILITAT<br>EDIFICI CASINET<br>**MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I UTI**||||||
+|**633**||**MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I**<br>**UTILLATGE.**||||||
+|**63**<br>**6**||**INV DE REPOS ASSOCIADA AL FUNCIONAMENT**<br>**OPERAT DELS SERV**<br>**INVERSIONS REALS.**|||||**342.573,20**|
+|||Sumen els crèdits . . .|8.558.980,00|8.558.980,00|8.558.980,00|8.558.980,00|8.558.980,00|
+
+<!-- pàgina 25 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_25_ 
+
+_Pàg._ 
+
+|Classificació<br>**PRESSUPOST DE DESPE**|DENOMINACIÓ DE LES APLICACIONS<br>**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**<br>Crèdits inicials|**conòmica )**|_Pàg._<br>_25_|
+|---|---|---|---|---|---|---|
+|Econ.<br>Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**77000**<br>**154**<br>**4330**<br>**77000**<br>**770**<br>**77**|EMPRESES PRIVADES - DESENVOLUPAMENT<br>LOCAL<br>**EMPRESES PRIVADES - DESENVOLUPAMENT LOC**<br>**A Empreses privades**<br>**A EMPRESES PRIVADES.**|22.000,00|**22.000,00**|**22.000,00**|**22.000,00**||
+|**7**|**TRANSFERÈNCIES DE CAPITAL.**<br>Sumen els crèdits . . .|8.580.980,00|8.580.980,00|8.580.980,00|8.580.980,00|**22.000,00**<br>8.580.980,00|
+
+<!-- pàgina 26 -->
+
+0 
+
+**Ajuntament de Súria** 
+
+_Pàg. 26_ 
+
+|Cl<br>**PRESSU**|assificació<br>**POST DE DESPE**|Ó<br>**SES DE 2026 per Capítols, Articles, Conceptes**|(AVANT|PROJECTE)|**( Classificació e**<br>Crèdits inicials|**conòmica )**|_Pàg._<br>_26_|
+|---|---|---|---|---|---|---|---|
+|Econ.|Prog.<br>Org.|DENOMINACI DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**91100**|**121**<br>**0110**|AMORT. CAIXA DE CRÈDIT INVERSIONS.|100.000,00|||||
+|**91100**||**AMORT DE PRÉSTECS A/L P D'ENS DEL SECTOR P**||**100.000,00**||||
+|**911**||**AMORT DE PRÉSTECS A/L P D'ENS DEL SECTOR**<br>**PÚBLIC.**|||**100.000,00**|||
+|**91300**|**121**<br>**0110**|AMORT DE PRÉST A/L P D'ENS DE FORA DEL<br>SECTOR PÚBLIC.|162.270,00|||||
+|**91300**||**AMORT DE PRÉST A/L P D'ENS DE FORA DEL SEC**||**162.270,00**||||
+|**913**||**AMORT DE PRÉST A/L P D'ENS DE FORA DEL**<br>**SECTOR PÚBLIC.**|||**162.270,00**|||
+|**91**||**AMORTITZACIÓ DE PRÉSTECS I D'OPERACIONS**<br>**EN EUROS.**||||**262.270,00**||
+|**9**||**PASSIUS FINANCERS.**|||||**262.270,00**|
+|||Sumen els crèdits . . .|8.843.250,00|8.843.250,00|8.843.250,00|8.843.250,00|8.843.250,00|
+
