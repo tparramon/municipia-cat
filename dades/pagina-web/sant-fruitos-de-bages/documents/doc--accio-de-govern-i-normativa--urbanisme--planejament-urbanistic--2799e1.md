@@ -1,0 +1,35 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2799e1"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "08213"
+titol: "Anunci finalitzacio presentacio instancies segona convocatoria"
+url: "https://www.santfruitos.cat/seu-electronica/informacio-oficial/recursos-humans/convocatories-de-personal/borses-de-treball-vigents/nova-borsa-activa-dadministratius-ves/segona-convocatoria-a-partir-del-dia-26-07-2025/anunci-finalitzacio-presentacio-instancies-segona-convocatoria.pdf"
+data: "2026-02-03"
+pdf: "https://www.santfruitos.cat/seu-electronica/informacio-oficial/recursos-humans/convocatories-de-personal/borses-de-treball-vigents/nova-borsa-activa-dadministratius-ves/segona-convocatoria-a-partir-del-dia-26-07-2025/anunci-finalitzacio-presentacio-instancies-segona-convocatoria.pdf"
+pagines: 1
+paraules: 216
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+**Finalització del període de presentació d’instàncies del procés selectiu per a la creació d’una borsa de treball activa d’administratius/ves, mitjançant oposició.** 
+
+Per acord de Junta de Govern Local, en sessió celebrada en data 16.06.2025, es van aprovar la convocatòria i les bases reguladores del procés selectiu per a la creació d’una borsa activa d’administratius/ves, mitjançant oposició, amb termini permanent d’inscripció. 
+
+
+En data 26.09.2025, va iniciar-se el període de presentació d’instàncies de la segona convocatòria del procés selectiu. 
+
+D’acord a la base cinquena de les bases que regulen aquest procés selectiu, per finalitzar el període de presentació d’instàncies, s’ha de concedir un termini mínim de tres dies hàbils per presentar sol·licituds de participació al procés selectiu. D’acord amb aquesta premissa, **<u>l’últim dia de presentació d’instàncies per concórrer a la segona convocatòria de la borsa activa d’administratius/ves, serà el 04.11.2025 (inclòs).</u>** 
+
+Sant Fruitós de Bages, a data de la signatura electrònica, 
+
+Joan Carles Batanés Subirana L’alcalde 
+
+
+Plaça de la Vila, 1  08272 SANT FRUITÓS DE BAGES  N.I.F. P- 0821200 – C  Tel. 93 878 97 00  Fax 93 876 04 86 E-mail: ajuntament@santfruitos.cat
+

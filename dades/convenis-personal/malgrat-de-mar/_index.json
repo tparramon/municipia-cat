@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/13582"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13582",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2013-1ba18b",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/13571"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13571",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2013-0b84f8",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/13571"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13571",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2013-03e382",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/13571"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13571",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2012-035617",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/13582"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13582",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2012-788e15",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/13571"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13571",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2012-dad910",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/13571"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13571",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2012-f559ce",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/13582"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/13582",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2008-d8c898",
@@ -192,12 +200,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080114/07351062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080114/07351062.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080114/07351062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080114/07351062.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2008-5278b4",
@@ -211,12 +220,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080111/07351066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080111/07351066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080111/07351066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080111/07351066.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

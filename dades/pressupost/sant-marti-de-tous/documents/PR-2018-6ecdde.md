@@ -1,0 +1,36 @@
+---
+id: "PR-2018-6ecdde"
+tipus: "pressupost"
+municipi: "08226"
+titol: "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 7/18 (BOPB 0)"
+data: "2018-11-07"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018021584.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018021584.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "c0ea3719a24a5a0b"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/7615386"
+---
+
+<!-- pàgina 1 -->
+
+Plaça de la Independència, 1 - 08712 Sant Martí de Tous 
+
+
+# **EDICTE** 
+
+Per Resolució d’Alcaldia Núm. 124/18, de data 29 d’octubre de 2018, es va aprovar inicialment l’expedient de modificació de crèdits núm. 7/18 del pressupost vigent. De conformitat amb el que disposa la Secció 2ª del Títol VI del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, s’exposa al públic pel termini de 15 dies durant els quals s’admetran reclamacions i suggeriments. 
+
+En el supòsit que no sigui presentada cap reclamació l’expedient es considerarà definitivament aprovat. 
+
+Sant Martí de Tous, 30 d’octubre de 2018 
+
+L’Alcalde David Alquézar Claramunt 
+
+CPISR-1 C DAVID Signat digitalment per CPISR-1 C DAVID ALQUÉZAR I ALQUÉZAR I CLARAMUNT CLARAMUNT Data: 2018.10.30 11:16:19 +01'00' 
+
+Telèfon 938 096 002 – Fax 938 096 117 NIF. P-0822600C   -   c. electrònic: st.martitous@diba.cat  - **www.tous.cat**

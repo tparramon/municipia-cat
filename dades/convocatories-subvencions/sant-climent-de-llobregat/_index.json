@@ -17,12 +17,12 @@
  "revisat": "2026-12-27",
  "resum": {
   "total": 60,
-  "amb_text": 55,
-  "sense_document": 3,
+  "amb_text": 56,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 321,
+  "pagines": 324,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22484582"
+   "fitxa": "https://cido.diba.cat/subvencions/22484582",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-530be0",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22337552"
+   "fitxa": "https://cido.diba.cat/subvencions/22337552",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-be4f92",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22252609"
+   "fitxa": "https://cido.diba.cat/subvencions/22252609",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-231216",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21083065"
+   "fitxa": "https://cido.diba.cat/subvencions/21083065",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-5fb9aa",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21072049"
+   "fitxa": "https://cido.diba.cat/subvencions/21072049",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-54df9e",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/20358101"
+   "fitxa": "https://cido.diba.cat/subvencions/20358101",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-2521db",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19971025"
+   "fitxa": "https://cido.diba.cat/subvencions/19971025",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-c34bc6",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19561860"
+   "fitxa": "https://cido.diba.cat/subvencions/19561860",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-e2e58e",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19296310"
+   "fitxa": "https://cido.diba.cat/subvencions/19296310",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-c0e9a7",
@@ -216,26 +225,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19197335"
+   "fitxa": "https://cido.diba.cat/subvencions/19197335",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-8d37e6",
    "titol": "Concurs de disfresses del Carnaval 2025",
    "data": "2025-02-04",
    "url": "http://bop.diba.cat/anunci/3728919",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3728919",
+   "fitxer": "documents/CS-2025-8d37e6.md",
+   "pagines": 3,
+   "paraules": 921,
+   "sha256": "db63128c1d18a66f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/18860788",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-4667c2",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/18194986"
+   "fitxa": "https://cido.diba.cat/subvencions/18194986",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-869ac0",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17963019"
+   "fitxa": "https://cido.diba.cat/subvencions/17963019",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-529e62",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16797939"
+   "fitxa": "https://cido.diba.cat/subvencions/16797939",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-d459e5",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16789699"
+   "fitxa": "https://cido.diba.cat/subvencions/16789699",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-03aa63",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16541874"
+   "fitxa": "https://cido.diba.cat/subvencions/16541874",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-3c3dd7",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16276477"
+   "fitxa": "https://cido.diba.cat/subvencions/16276477",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-d26092",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16276477"
+   "fitxa": "https://cido.diba.cat/subvencions/16276477",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-b686fe",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-e66142",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15094048"
+   "fitxa": "https://cido.diba.cat/subvencions/15094048",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-f8c181",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/14414411"
+   "fitxa": "https://cido.diba.cat/subvencions/14414411",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-a0e8dc",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13950193"
+   "fitxa": "https://cido.diba.cat/subvencions/13950193",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-0175f6",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13181204"
+   "fitxa": "https://cido.diba.cat/subvencions/13181204",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-9f35b6",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13084794"
+   "fitxa": "https://cido.diba.cat/subvencions/13084794",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-4adec4",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13084834"
+   "fitxa": "https://cido.diba.cat/subvencions/13084834",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-36ee3a",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13084816"
+   "fitxa": "https://cido.diba.cat/subvencions/13084816",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-d1654c",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11801625"
+   "fitxa": "https://cido.diba.cat/subvencions/11801625",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-ab5645",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13029226"
+   "fitxa": "https://cido.diba.cat/subvencions/13029226",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-e88d4a",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/12995657"
+   "fitxa": "https://cido.diba.cat/subvencions/12995657",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-9c8797",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11801625"
+   "fitxa": "https://cido.diba.cat/subvencions/11801625",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-4a2277",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11801625"
+   "fitxa": "https://cido.diba.cat/subvencions/11801625",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-c8f31a",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/12107177"
+   "fitxa": "https://cido.diba.cat/subvencions/12107177",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-e875b3",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-aabf83",
@@ -672,7 +705,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11801625"
+   "fitxa": "https://cido.diba.cat/subvencions/11801625",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-d880bb",
@@ -691,7 +725,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11801625"
+   "fitxa": "https://cido.diba.cat/subvencions/11801625",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-3e1429",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11801625"
+   "fitxa": "https://cido.diba.cat/subvencions/11801625",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-fdd36c",
@@ -729,7 +765,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11371113"
+   "fitxa": "https://cido.diba.cat/subvencions/11371113",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-e8bc51",
@@ -748,7 +785,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11341698"
+   "fitxa": "https://cido.diba.cat/subvencions/11341698",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-e3ba9f",
@@ -767,7 +805,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11236850"
+   "fitxa": "https://cido.diba.cat/subvencions/11236850",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-884837",
@@ -786,7 +825,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10392046"
+   "fitxa": "https://cido.diba.cat/subvencions/10392046",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-cfeba1",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10999905"
+   "fitxa": "https://cido.diba.cat/subvencions/10999905",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-6ca6b7",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10999905"
+   "fitxa": "https://cido.diba.cat/subvencions/10999905",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-4ba469",
@@ -843,7 +885,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10813368"
+   "fitxa": "https://cido.diba.cat/subvencions/10813368",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-239e12",
@@ -862,7 +905,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10789129"
+   "fitxa": "https://cido.diba.cat/subvencions/10789129",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-cafb07",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10392046"
+   "fitxa": "https://cido.diba.cat/subvencions/10392046",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-22c190",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10085818"
+   "fitxa": "https://cido.diba.cat/subvencions/10085818",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-b2d374",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10085818"
+   "fitxa": "https://cido.diba.cat/subvencions/10085818",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-8f7f60",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/9515625"
+   "fitxa": "https://cido.diba.cat/subvencions/9515625",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-66f6f7",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8384782"
+   "fitxa": "https://cido.diba.cat/subvencions/8384782",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-2feef5",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8329424"
+   "fitxa": "https://cido.diba.cat/subvencions/8329424",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-040fe8",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8329424"
+   "fitxa": "https://cido.diba.cat/subvencions/8329424",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-582a07",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8384793"
+   "fitxa": "https://cido.diba.cat/subvencions/8384793",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-6f428d",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8384782"
+   "fitxa": "https://cido.diba.cat/subvencions/8384782",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-ec69f1",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8329424"
+   "fitxa": "https://cido.diba.cat/subvencions/8329424",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-635373",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/7473068"
+   "fitxa": "https://cido.diba.cat/subvencions/7473068",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2017-27ad7c",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 28,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/7148057"
+   "fitxa": "https://cido.diba.cat/subvencions/7148057",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2017-62e4a5",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2016-996701",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6716231"
+   "fitxa": "https://cido.diba.cat/subvencions/6716231",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2016-3be3ce",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2016-699b17",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6262352"
+   "fitxa": "https://cido.diba.cat/subvencions/6262352",
+   "revisat_obsolet": null
   }
  ]
 }

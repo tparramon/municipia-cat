@@ -18,10 +18,10 @@
  "resum": {
   "total": 30,
   "amb_text": 22,
-  "sense_document": 8,
+  "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 273,
   "ocr": 1,
   "pendents": 0
@@ -299,8 +299,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "banyeresdelpenedes.eadministracio.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

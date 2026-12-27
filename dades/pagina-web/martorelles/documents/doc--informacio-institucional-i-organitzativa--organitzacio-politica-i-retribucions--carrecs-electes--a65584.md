@@ -1,0 +1,98 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--a65584"
+tipus: "pagina-web"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+municipi: "08115"
+titol: "2019"
+url: "https://www.martorelles.cat/media/repository/ajuntament/regidors/RETRIBUCIONS/2019_1014_Retribucions_Carrecs_electes_graella_.xlsx"
+data: "2019"
+pdf: "https://www.martorelles.cat/media/repository/ajuntament/regidors/RETRIBUCIONS/2019_1014_Retribucions_Carrecs_electes_graella_.xlsx"
+pagines: 1
+paraules: 816
+extraccio: "xlsx"
+motor: "6"
+---
+GENER | | FEBRER | | MARÇ | | ABRIL | | MAIG | | JUNY | | JULIOL | | AGOST | | SETEMBRE | | OCTUBRE | | NOVEMBRE | | DESEMBRE | | TOTAL ANUAL 2019
+
+NOM | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL | SOU | SEG. SOCIAL
+
+BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA | BASE | EMPRESA
+
+CANDELA CALLADO MARC | 3032.3 | 1151.51 | 2931.22 | 1113.1199999999999 | 3032.3 | 1151.51 | 3032.3 | 1151.51 | 3032.3 | 1151.51 | 7480 | 1469.66 | 3032.3 | 1151.51 | 3032.3 | 1151.51 | 3032.3 | 1151.51 | 3032.3 | 1151.51 | 3032.3 | 1151.51 | 3032.3 | 1151.51 | 40734.22 | 14097.880000000003
+
+MAGRIÑA BERENGUER GERARD | 1415.07 | 460.6 | 1367.9 | 445.23 | 1367.9 | 445.25 | 1415.07 | 460.6 | 1415.07 | 460.6 | 1824.03 | 593.73 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8805.0400000000009 | 2866.0099999999998
+
+ASTIVILL CASAMAYOR, MIREA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 123.82 | 40.31 | 1238.19 | 403.04 | 1238.19 | 403.04 | 1238.19 | 403.04 | 1238.19 | 403.04 | 1238.19 | 403.04 | 1238.19 | 403.04 | 7552.9600000000009 | 2458.5500000000002
+
+DEL CAÑO GRAÑÉ, GERARD | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 176.88 | 57.58 | 1768.84 | 575.75 | 1768.84 | 575.75 | 1768.84 | 575.75 | 1768.84 | 575.75 | 1768.84 | 575.75 | 1768.84 | 575.75 | 10789.92 | 3512.08
+
+FLORES RIERA, JOAN MARC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 106.13 | 34.53 | 1061.3 | 345.46 | 1061.3 | 345.46 | 1061.3 | 345.46 | 2638.1000000000004 | 858.7 | 3032.3 | 987.01 | 3032.3 | 987.01 | 11992.73 | 3903.6300000000006
+
+GARCIA GENÉ, MONICA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 194.57 | 63.34 | 1945.72 | 633.33000000000004 | 1945.72 | 633.33000000000004 | 1945.72 | 633.33000000000004 | 1945.72 | 633.33000000000004 | 1945.72 | 633.33000000000004 | 1945.72 | 633.33000000000004 | 11868.89 | 3863.32
+
+NOGUERES VALLBONA, ANNA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 212.26 | 69.09 | 2122.61 | 690.93 | 2122.61 | 690.93 | 2122.61 | 690.93 | 2122.61 | 690.93 | 2122.61 | 690.93 | 2122.61 | 690.93 | 12947.920000000002 | 4214.67
+
+PARERA ROCA, ROGER | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 106.13 | 34.53 | 1061.3 | 345.46 | 1061.3 | 345.46 | 1061.3 | 345.46 | 1061.3 | 345.46 | 1061.3 | 345.46 | 1061.3 | 345.46 | 6473.93 | 2107.29
+
+TOTALS | 4447.37 | 1612.1100000000001 | 4299.12 | 1558.35 | 4400.2000000000007 | 1596.76 | 4447.37 | 1612.1100000000001 | 4447.37 | 1612.1100000000001 | 10223.819999999998 | 2362.7700000000009 | 12230.26 | 4145.4799999999996 | 12230.26 | 4145.4799999999996 | 12230.26 | 4145.4799999999996 | 13807.06 | 4658.72 | 14201.26 | 4787.0300000000007 | 14201.26 | 4787.0300000000007 | 111165.60999999999 | 37023.430000000008
+
+NOM | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL | TOTAL
+
+GENER | FEBRER | MARÇ | ABRIL | MAIG | JUNY | JULIOL | AGOST | SETEMBRE | OCTUBRE | NOVEMBRE | DESEMBRE | ANUAL 2019
+
+ANNA NOGUERES VALLBONA | 0 | 0 | 0 | 0 | 0 | 1440 | 0 | 0 | 0 | 0 | 0 | | 1440
+
+ASSUMPTA PASTOR TORRES | 2350 | 1780 | 1730 | 2070 | 2030 | 920 | 350 | 0 | 250 | 350 | 500 | | 12330
+
+GERARD DEL CAÑO GRAÑÉ | 0 | 0 | 0 | 0 | 0 | 1340 | 0 | 0 | 0 | 0 | 0 | | 1340
+
+JOAN F. GARCIA CABA | 2450 | 1680 | 1310 | 2070 | 1930 | 1020 | 350 | 0 | 400 | 350 | 700 | | 12260
+
+JOAN MARC FLORES RIERA | 2350 | 1260 | 1730 | 2070 | 2030 | 1760 | 0 | 0 | 0 | 0 | 0 | | 11200
+
+MARC CANDELA CALLADO | 0 | 0 | 0 | 0 | 0 | 1190 | 0 | 0 | 0 | 0 | 0 | | 1190
+
+MARGARITA CASANOVAS CEJUELA | 350 | 0 | 0 | 250 | 350 | 600 | 250 | 0 | 300 | 350 | 700 | | 3150
+
+MIREIA ASTIVILL CASAMAYOR | 0 | 0 | | 0 | 0 | 1340 | 0 | 0 | 0 | 0 | 0 | | 1340
+
+MÒNICA GARCIA GENÉ | 0 | 0 | 0 | 0 | 0 | 1340 | 0 | 0 | 0 | 0 | 0 | | 1340
+
+OCTAVI MILL PÉREZ | 2450 | 1780 | 1730 | 2070 | 2030 | 1020 | 250 | 0 | 400 | 250 | 700 | | 12680
+
+ROGER PARERA ROCA | 0 | 0 | 0 | 0 | 0 | 1340 | 0 | 0 | 0 | 0 | 0 | | 1340
+
+ANNA GARRIGA PONCE | 250 | 0 | 0 | 250 | 250 | 0 | 0 | 0 | 0 | 0 | 0 | | 750
+
+JOSEP MARIA DEFAUS MILÀ | 350 | 100 | 50 | 390 | 350 | 0 | 0 | 0 | 0 | 0 | 0 | | 1240
+
+OLIVER AGUILERA SORIANO | 250 | 100 | 50 | 390 | 250 | 0 | 0 | 0 | 0 | 0 | 0 | | 1040
+
+TOTAL | 10800 | 6700 | 6600 | 9560 | 9220 | 13310 | 1200 | 0 | 1350 | 1300 | 2600 | | 62640
+
+DE GENER A MAIG
+
+* Plens: 250 €
+
+* ComissiÓ Especial de Comptes: 50 €
+
+* Juntes de Portaveus: 100 €
+
+* Juntes Govern: 420 € (nomès 1 Junta per dia)
+
+* Comissions d'Estudi: 40 €
+
+*Plens extraordinaris, NO
+
+A PARTIR DE JUNY
+
+* Plens - Plens Extraordinaris: 250 €
+
+* ComissiÓ Especial de Comptes: 50 €
+
+* Juntes de Portaveus: 100 €
+
+* Juntes Govern: 420 € (nomès 1 Junta per dia)
+
+* Comissions d'Estudi: 50 €

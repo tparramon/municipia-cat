@@ -18,10 +18,10 @@
  "resum": {
   "total": 56,
   "amb_text": 39,
-  "sense_document": 17,
+  "sense_document": 16,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 484,
   "ocr": 0,
   "pendents": 0
@@ -219,8 +219,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "santestevesesrovires.eadministracio.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

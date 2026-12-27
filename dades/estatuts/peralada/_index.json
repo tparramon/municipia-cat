@@ -17,12 +17,12 @@
  "revisat": "2026-12-27",
  "resum": {
   "total": 9,
-  "amb_text": 5,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
-  "pagines": 7,
+  "errors": 0,
+  "pagines": 13,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,57 +33,60 @@
    "titol": "Estatuts de Serveis Recreatius, Culturals i Esportius de Peralada, SA — Aprovació definitiva de modificació — Article 2 (BOPG 33)",
    "data": "2023-02-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301281.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301281.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301281.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301281.pdf",
+   "fitxer": "documents/ET-2023-c36675.md",
+   "pagines": 2,
+   "paraules": 664,
+   "sha256": "e568bbcc98c38592",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2023-a8aa94",
    "titol": "Estatuts de Serveis Recreatius, Culturals i Esportius de Peralada, SA",
    "data": "2023-02-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301280.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301280.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301280.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/33/20233301280.pdf",
+   "fitxer": "documents/ET-2023-a8aa94.md",
+   "pagines": 1,
+   "paraules": 430,
+   "sha256": "ee5e67c01ede0ce2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2022-2d2d13",
    "titol": "Estatuts de Serveis Recreatius, Culturals i Esportius de Peralada, SA — Aprovació definitiva de modificació — Article 7, augment de capital (BOPG 248)",
    "data": "2022-12-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248011892.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248011892.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248011892.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/248/2022248011892.pdf",
+   "fitxer": "documents/ET-2022-2d2d13.md",
+   "pagines": 2,
+   "paraules": 795,
+   "sha256": "aac8ebdaebd4f01e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2022-abe4d3",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/360751"
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2022-e3eaa4",
@@ -121,26 +125,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/360751"
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2022-dd3223",
    "titol": "Estatuts de Serveis Recreatius, Culturals i Esportius de Peralada, SA — Aprovació inicial de modificació — Article 2 (BOPG 103)",
    "data": "2022-05-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304741.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304741.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304741.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/103/202210304741.pdf",
+   "fitxer": "documents/ET-2022-dd3223.md",
+   "pagines": 1,
+   "paraules": 320,
+   "sha256": "17e05eff3cd734b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2010-8f958c",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/360751"
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2010-1f99af",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/360751"
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2010-af5545",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/360751"
+   "fitxa": "https://cido.diba.cat/normativa_local/360751",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -17,12 +17,12 @@
  "revisat": "2026-12-27",
  "resum": {
   "total": 9,
-  "amb_text": 2,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 7,
-  "pagines": 2,
+  "errors": 5,
+  "pagines": 4,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,19 +33,20 @@
    "titol": "Plecs de clàusules administratives generals",
    "data": "2014-10-02",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014024279.pdf&1",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014024279.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014024279.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014024279.pdf&1",
+   "fitxer": "documents/PC-2014-8e7b64.md",
+   "pagines": 1,
+   "paraules": 135,
+   "sha256": "99f8139a85b4e971",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/contractacio/3496221",
+   "revisat_obsolet": null
   },
   {
    "id": "PC-2014-6f9f52",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/contractacio/3496221"
+   "fitxa": "https://cido.diba.cat/contractacio/3496221",
+   "revisat_obsolet": null
   },
   {
    "id": "PC-2014-718cf5",
@@ -83,26 +85,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/contractacio/3496221"
+   "fitxa": "https://cido.diba.cat/contractacio/3496221",
+   "revisat_obsolet": null
   },
   {
    "id": "PC-2014-738c23",
    "titol": "Plecs de clàusules administratives generals — Aprovació inicial (BOPB 0)",
    "data": "2014-04-28",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014010148.pdf&1",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014010148.pdf&1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014010148.pdf&1: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014010148.pdf&1",
+   "fitxer": "documents/PC-2014-738c23.md",
+   "pagines": 1,
+   "paraules": 117,
+   "sha256": "082cb7f11e3254ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/contractacio/3496221",
+   "revisat_obsolet": null
   },
   {
    "id": "PC-2010-b27b7c",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PC-2010-c776a2",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PC-2010-d6a0fd",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PC-2002-2ed601",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PC-2002-daee03",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

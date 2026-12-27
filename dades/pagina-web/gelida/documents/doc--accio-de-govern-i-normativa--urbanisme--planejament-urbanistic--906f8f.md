@@ -1,0 +1,3297 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--906f8f"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "08091"
+titol: "MPOUM_AGROPARC_DOC.GRaFICA-INFORMACIo_marc2023"
+url: "https://www.gelida.cat/media/repository/urbanisme/AGROPARC/Aprovacio_provisional/MPOUM_AGROPARC_DOC.GRaFICA-INFORMACIo_marc2023.pdf"
+pdf: "https://www.gelida.cat/media/repository/urbanisme/AGROPARC/Aprovacio_provisional/MPOUM_AGROPARC_DOC.GRaFICA-INFORMACIo_marc2023.pdf"
+pagines: 7
+paraules: 4785
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+M
+O
+D
+I
+F
+I
+C
+A
+C
+I
+Ó
+D E L P O U M D E G E L I D A
+E N L ' À M B I T D E L ' A G R O P A R C
+Escala
+MARÇ 2023
+Data
+Promotor
+Situació
+Can Joncoses i La Talaia
+GELIDA | ALT PENEDÉS
+Referència
+U-19.001
+A p r o v a c i o n s
+A p r o v a c i ó   I n i c i a l :
+A p r o v a c i ó   P r o v i s i o n a l :
+A p r o v a c i ó   D e f i n i t i v a :
+Ajuntament de Gelida
+12  de desembre de 2022
+marc ribes mesalles. a r q u i t e c t e
+arku3
+urban
+ARKU 3 URBAN, SLP
+Carrer de l'Olivera, 16. 25199. LLEIDA
+T. 973 982 431 - 618 303 817
+arku3@arku3.com - www.arku3.com
+DOCUMENT PER APROVACIÓ PROVISIONAL
+0
+50
+100
+Límit terme municipal
+LLEGENDA:
+T.M. Sant Llorenç
+d'Hortons
+T.M. Gelida
+Àmbit Agroparc
+INFORMACIÓ
+Situació
+I.1
+A1 1:5.000
+Gelida
+Sant Llorenç
+d'Hortons
+Línea AVE
+Barcelona - Madrid
+Autopista AP-7
+riu Anoia
+Àmbit Modificació
+ 
+2023.03.2
+3 10:21:31 
++01'00'
+
+<!-- pàgina 2 -->
+
+GELIDA
+Riu l'Anoia
+Carretera
+BV-2249
+"LES CASES
+NOVES"
+Depuradora
+de Gelida
+Línia ferrocarril
+Tarragona-Portbou
+Autopista AP-7
+Línia AVE
+Barcelona-Madrid
+Via blava de
+l'Anoia
+LA FERRERIA
+La Talaia
+Can Cartrò
+Can Batllevell
+Torrent de
+Can Joncoses
+camí de
+Can Mata
+M
+O
+D
+I
+F
+I
+C
+A
+C
+I
+Ó
+D E L P O U M D E G E L I D A
+E N L ' À M B I T D E L ' A G R O P A R C
+Escala
+MARÇ 2023
+Data
+Promotor
+Situació
+Can Joncoses i La Talaia
+GELIDA | ALT PENEDÉS
+Referència
+U-19.001
+A p r o v a c i o n s
+A p r o v a c i ó   I n i c i a l :
+A p r o v a c i ó   P r o v i s i o n a l :
+A p r o v a c i ó   D e f i n i t i v a :
+Ajuntament de Gelida
+12  de desembre de 2022
+marc ribes mesalles. a r q u i t e c t e
+arku3
+urban
+ARKU 3 URBAN, SLP
+Carrer de l'Olivera, 16. 25199. LLEIDA
+T. 973 982 431 - 618 303 817
+arku3@arku3.com - www.arku3.com
+DOCUMENT PER APROVACIÓ PROVISIONAL
+Límit terme municipal
+LLEGENDA:
+INFRAESTRUCTURES:
+Carreteres i autopistes
+Ferrocarril
+Via blava
+Xarxa hidrogràfica
+Ponts
+INFORMACIÓ
+Ortofotomapa-Infraestructures
+I.2
+Àmbit Modificació
+0
+35
+70
+A1 1:3.500
+ 
+2023.03.23 
+10:22:08 
++01'00'
+
+<!-- pàgina 3 -->
+
+125
+150
+175
+150
+175
+100
+75
+125
+125
+125
+125
+100
+75
+100
+100
+145
+135
+140
+150
+165
+160
+155
+150
+145
+150
+165
+160
+155
+130
+135
+140
+145
+150
+130
+135
+140
+145
+150
+125
+120
+120
+115
+115
+125
+130
+125
+120
+115
+135
+130
+130
+135
+140
+140
+155
+155
+145
+150
+115
+110
+125
+120
+130
+145
+135
+140
+150
+105
+115
+110
+105
+125
+120
+130
+145
+135
+140
+150
+100
+115
+110
+105
+125
+120
+130
+135
+140
+105
+90
+95
+110
+115
+100
+105
+90
+95
+110
+115
+100
+85
+125
+120
+105
+90
+95
+110
+115
+100
+85
+90
+125
+120
+105
+95
+110
+115
+100
+135
+130
+80
+85
+90
+80
+85
+90
+95
+100
+90
+120
+125
+105
+110
+115
+95
+100
+90
+125
+120
+130
+105
+110
+115
+95
+95
+100
+100
+90
+90
+135
+115
+120
+125
+105
+110
+115
+170
+165
+160
+155
+175
+170
+165
+175
+160
+155
+150
+125
+120
+130
+105
+110
+115
+100
+135
+125
+120
+130
+105
+110
+115
+100
+140
+135
+145
+150
+125
+120
+130
+115
+140
+135
+155
+145
+150
+125
+120
+130
+115
+140
+135
+155
+155
+145
+150
+155
+80
+85
+95
+90
+100
+100
+95
+90
+100
+100
+90
+85
+85
+90
+125
+120
+130
+105
+110
+115
+135
+100
+125
+120
+120
+125
+115
+115
+130
+135
+125
+110
+125
+120
+130
+115
+135
+125
+120
+130
+115
+140
+135
+110
+155
+160
+165
+150
+150
+150
+150
+155
+160
+150
+150
+150
+150
+155
+165
+170
+175
+160
+150
+150
+150
+150
+155
+155
+160
+165
+150
+155
+160
+140
+145
+145
+125
+130
+135
+140
+140
+145
+145
+140
+135
+130
+125
+125
+125
+145
+140
+150
+150
+135
+145
+145
+160
+150
+155
+145
+135
+135
+140
+145
+150
+155
+160
+150
+150
+135
+130
+125
+110
+105
+115
+105
+100
+95
+95
+95
+100
+100
+95
+80
+80
+80
+90
+85
+85
+80
+90
+90
+145
+140
+155
+155
+150
+150
+138
+132
+136
+134
+130
+128
+126
+124
+122
+140
+140
+120
+120
+164
+166
+168
+168
+168
+162
+156
+158
+160
+162
+144
+160
+158
+156
+154
+152
+150
+148
+146
+162
+142
+144
+160
+158
+156
+154
+152
+150
+148
+146
+144
+142
+152
+150
+148
+146
+154
+140
+138
+132
+136
+134
+144
+142
+152
+150
+148
+146
+130
+128
+126
+124
+124
+122
+122
+144
+140
+138
+132
+136
+134
+142
+130
+128
+140
+138
+132
+136
+134
+156
+154
+152
+150
+148
+146
+164
+166
+160
+158
+162
+156
+154
+152
+150
+168
+144
+142
+140
+148
+146
+152
+150
+132
+130
+128
+124
+128
+130
+126
+128
+128
+130
+126
+126
+130
+128
+128
+134
+132
+130
+130
+128
+128
+110
+118
+116
+128
+126
+124
+122
+120
+130
+130
+132
+128
+126
+118
+124
+122
+120
+116
+114
+112
+124
+126
+124
+124
+122
+122
+124
+140
+138
+132
+136
+134
+142
+130
+128
+144
+146
+126
+124
+122
+126
+128
+130
+132
+136
+138
+134
+140
+142
+144
+154
+152
+150
+156
+158
+160
+146
+148
+154
+152
+150
+156
+158
+142
+144
+146
+148
+150
+128
+134
+132
+130
+136
+138
+140
+142
+144
+124
+126
+128
+134
+132
+130
+136
+138
+140
+dipòsit
+cobert
+188
+184
+186
+188
+188
+190
+186
+188
+190
+190
+188
+186
+188
+186
+184
+184
+186
+186
+184
+182
+180
+182
+184
+184
+182
+180
+178
+176
+182
+182
+180
+178
+176
+180
+180
+178
+176
+180
+178
+176
+174
+178
+176
+174
+172
+172
+176
+178
+172
+174
+176
+178
+174
+168
+170
+172
+174
+176
+178
+174
+176
+178
+172
+170
+168
+174
+176
+178
+170
+168
+172
+174
+176
+178
+168
+178
+176
+174
+172
+170
+168
+170
+168
+166
+166
+158
+160
+166
+164
+162
+160
+158
+156
+166
+164
+162
+152
+154
+154
+152
+154
+156
+158
+190
+192
+184
+186
+188
+192
+190
+190
+188
+186
+184
+188
+184
+182
+186
+182
+180
+184
+182
+180
+182
+184
+186
+182
+180
+178
+178
+178
+176
+180
+162
+164
+166
+168
+170
+172
+174
+176
+176
+174
+176
+172
+170
+168
+166
+176
+172
+174
+170
+168
+166
+164
+172
+170
+168
+166
+164
+162
+160
+162
+164
+166
+164
+166
+168
+164
+162
+160
+170
+168
+170
+172
+160
+158
+156
+160
+158
+156
+154
+160
+156
+158
+154
+156
+154
+152
+150
+148
+146
+144
+142
+140
+138
+136
+134
+132
+130
+128
+126
+124
+132
+130
+130
+128
+126
+128
+126
+124
+122
+120
+2
+124
+118
+120
+122
+124
+138
+136
+134
+132
+130
+128
+126
+124
+122
+128
+126
+124
+120
+118
+165
+BASSA
+POU
+RIU ANOIA
+RIU ANOIA
+RIU ANOIA
+RIU ANOIA
+Torrent de Cal Joncoses
+Torrent de Cal Joncoses
+Torrent de Cal Joncoses
+Torrent de l'Artiga
+Torrent de l'Artiga
+Torrent de l'Artiga
+Torrent del Salt de la Suïssa
+Bosc de Can Duran
+Font del Claro
+hort
+hort
+hort
+hort
+hort
+215
+210
+220
+225
+220
+205
+210
+215
+220
+195
+200
+200
+205
+215
+200
+205
+210
+195
+190
+190
+190
+205
+200
+215
+210
+205
+195
+190
+190
+200
+195
+190
+185
+200
+195
+190
+0
+180
+175
+190
+190
+195
+185
+185
+180
+185
+180
+175
+180
+180
+180
+180
+180
+175
+175
+180
+175
+170
+175
+165
+170
+175
+185
+180
+175
+170
+165
+160
+170
+165
+160
+165
+170
+165
+160
+155
+GELIDA
+Riu l'Anoia
+Carretera
+BV-2249
+"LES CASES
+NOVES"
+Depuradora
+de Gelida
+Línia ferrocarril
+Tarragona-Portbou
+Autopista AP-7
+Línia AVE
+Barcelona-Madrid
+Via blava de
+l'Anoia
+LA FERRERIA
+La Talaia
+Can Cartrò
+Can Batllevell
+Torrent de
+Can Joncoses
+camí de
+Can Mata
+M
+O
+D
+I
+F
+I
+C
+A
+C
+I
+Ó
+D E L P O U M D E G E L I D A
+E N L ' À M B I T D E L ' A G R O P A R C
+Escala
+MARÇ 2023
+Data
+Promotor
+Situació
+Can Joncoses i La Talaia
+GELIDA | ALT PENEDÉS
+Referència
+U-19.001
+A p r o v a c i o n s
+A p r o v a c i ó   I n i c i a l :
+A p r o v a c i ó   P r o v i s i o n a l :
+A p r o v a c i ó   D e f i n i t i v a :
+Ajuntament de Gelida
+12  de desembre de 2022
+marc ribes mesalles. a r q u i t e c t e
+arku3
+urban
+ARKU 3 URBAN, SLP
+Carrer de l'Olivera, 16. 25199. LLEIDA
+T. 973 982 431 - 618 303 817
+arku3@arku3.com - www.arku3.com
+DOCUMENT PER APROVACIÓ PROVISIONAL
+Límit terme municipal
+INFORMACIÓ
+Topogràfic àmbit
+I.3
+Àmbit Modificació
+0
+35
+70
+A1 1:3.500
+LLEGENDA:
+ 
+2023.03.2
+3 10:22:49 
++01'00'
+
+<!-- pàgina 4 -->
+
+M
+O
+D
+I
+F
+I
+C
+A
+C
+I
+Ó
+D E L P O U M D E G E L I D A
+E N L ' À M B I T D E L ' A G R O P A R C
+Escala
+MARÇ 2023
+Data
+Promotor
+Situació
+Can Joncoses i La Talaia
+GELIDA | ALT PENEDÉS
+Referència
+U-19.001
+A p r o v a c i o n s
+A p r o v a c i ó   I n i c i a l :
+A p r o v a c i ó   P r o v i s i o n a l :
+A p r o v a c i ó   D e f i n i t i v a :
+Ajuntament de Gelida
+12  de desembre de 2022
+marc ribes mesalles. a r q u i t e c t e
+arku3
+urban
+ARKU 3 URBAN, SLP
+Carrer de l'Olivera, 16. 25199. LLEIDA
+T. 973 982 431 - 618 303 817
+arku3@arku3.com - www.arku3.com
+DOCUMENT PER APROVACIÓ PROVISIONAL
+LLEGENDA:
+PLA TERRITORIAL METROPOLITÀ:
+Límit terme municipal
+INFORMACIÓ
+Planejament vigent: PTMB
+I.4
+Àmbit Modificació
+0
+35
+70
+A1 1:3.500
+Ús d'equipaments
+Ús mixt
+Nuclis urbans i les seves extensions
+Ús residencial
+Ús industrial
+Ús comercial i altres terciaris
+Ús d'infraestructures
+Sòl de protecció preventiva
+Espais de protecció especial de la vinya
+Espais de protecció especial pel seu interès
+natural i agrari
+ 
+2023.03.23 
+10:23:11 
++01'00'
+
+<!-- pàgina 5 -->
+
+M
+O
+D
+I
+F
+I
+C
+A
+C
+I
+Ó
+D E L P O U M D E G E L I D A
+E N L ' À M B I T D E L ' A G R O P A R C
+Escala
+MARÇ 2023
+Data
+Promotor
+Situació
+Can Joncoses i La Talaia
+GELIDA | ALT PENEDÉS
+Referència
+U-19.001
+A p r o v a c i o n s
+A p r o v a c i ó   I n i c i a l :
+A p r o v a c i ó   P r o v i s i o n a l :
+A p r o v a c i ó   D e f i n i t i v a :
+Ajuntament de Gelida
+12  de desembre de 2022
+marc ribes mesalles. a r q u i t e c t e
+arku3
+urban
+ARKU 3 URBAN, SLP
+Carrer de l'Olivera, 16. 25199. LLEIDA
+T. 973 982 431 - 618 303 817
+arku3@arku3.com - www.arku3.com
+DOCUMENT PER APROVACIÓ PROVISIONAL
+LLEGENDA:
+Límit terme municipal
+0
+35
+70
+INFORMACIÓ
+Planejament vigent: POUM
+I.5
+A1 1:3.500
+POUM DE GELIDA:
+Àmbit Modificació
+ 
+2023.03.23 
+10:23:40 
++01'00'
+
+<!-- pàgina 6 -->
+
+125
+150
+175
+150
+175
+100
+75
+125
+125
+125
+125
+100
+75
+100
+100
+145
+135
+140
+150
+165
+160
+155
+150
+145
+150
+165
+160
+155
+130
+135
+140
+145
+150
+130
+135
+140
+145
+150
+125
+120
+120
+115
+115
+125
+130
+125
+120
+115
+135
+130
+130
+135
+140
+140
+155
+155
+145
+150
+115
+110
+125
+120
+130
+145
+135
+140
+150
+105
+115
+110
+105
+125
+120
+130
+145
+135
+140
+150
+100
+115
+110
+105
+125
+120
+130
+135
+140
+105
+90
+95
+110
+115
+100
+105
+90
+95
+110
+115
+100
+85
+125
+120
+105
+90
+95
+110
+115
+100
+85
+90
+125
+120
+105
+95
+110
+115
+100
+135
+130
+80
+85
+90
+80
+85
+90
+95
+100
+90
+120
+125
+105
+110
+115
+95
+100
+90
+125
+120
+130
+105
+110
+115
+95
+95
+100
+100
+90
+90
+135
+115
+120
+125
+105
+110
+115
+170
+165
+160
+155
+175
+170
+165
+175
+160
+155
+150
+125
+120
+130
+105
+110
+115
+100
+135
+125
+120
+130
+105
+110
+115
+100
+140
+135
+145
+150
+125
+120
+130
+115
+140
+135
+155
+145
+150
+125
+120
+130
+115
+140
+135
+155
+155
+145
+150
+155
+80
+85
+95
+90
+100
+100
+95
+90
+100
+100
+90
+85
+85
+90
+125
+120
+130
+105
+110
+115
+135
+100
+125
+120
+120
+125
+115
+115
+130
+135
+125
+110
+125
+120
+130
+115
+135
+125
+120
+130
+115
+140
+135
+110
+155
+160
+165
+150
+150
+150
+150
+155
+160
+150
+150
+150
+150
+155
+165
+170
+175
+160
+150
+150
+150
+150
+155
+155
+160
+165
+150
+155
+160
+140
+145
+145
+125
+130
+135
+140
+140
+145
+145
+140
+135
+130
+125
+125
+125
+145
+140
+150
+150
+135
+145
+145
+160
+150
+155
+145
+135
+135
+140
+145
+150
+155
+160
+150
+150
+135
+130
+125
+110
+105
+115
+105
+100
+95
+95
+95
+100
+100
+95
+80
+80
+80
+90
+85
+85
+80
+90
+90
+145
+140
+155
+155
+150
+150
+138
+132
+136
+134
+130
+128
+126
+124
+122
+140
+140
+120
+120
+164
+166
+168
+168
+168
+162
+156
+158
+160
+162
+144
+160
+158
+156
+154
+152
+150
+148
+146
+162
+142
+144
+160
+158
+156
+154
+152
+150
+148
+146
+144
+142
+152
+150
+148
+146
+154
+140
+138
+132
+136
+134
+144
+142
+152
+150
+148
+146
+130
+128
+126
+124
+124
+122
+122
+144
+140
+138
+132
+136
+134
+142
+130
+128
+140
+138
+132
+136
+134
+156
+154
+152
+150
+148
+146
+164
+166
+160
+158
+162
+156
+154
+152
+150
+168
+144
+142
+140
+148
+146
+152
+150
+132
+130
+128
+124
+128
+130
+126
+128
+128
+130
+126
+126
+130
+128
+128
+134
+132
+130
+130
+128
+128
+110
+118
+116
+128
+126
+124
+122
+120
+130
+130
+132
+128
+126
+118
+124
+122
+120
+116
+114
+112
+124
+126
+124
+124
+122
+122
+124
+140
+138
+132
+136
+134
+142
+130
+128
+144
+146
+126
+124
+122
+126
+128
+130
+132
+136
+138
+134
+140
+142
+144
+154
+152
+150
+156
+158
+160
+146
+148
+154
+152
+150
+156
+158
+142
+144
+146
+148
+150
+128
+134
+132
+130
+136
+138
+140
+142
+144
+124
+126
+128
+134
+132
+130
+136
+138
+140
+dipòsit
+cobert
+188
+184
+186
+188
+188
+190
+186
+188
+190
+190
+188
+186
+188
+186
+184
+184
+186
+186
+184
+182
+180
+182
+184
+184
+182
+180
+178
+176
+182
+182
+180
+178
+176
+180
+180
+178
+176
+180
+178
+176
+174
+178
+176
+174
+172
+172
+176
+178
+172
+174
+176
+178
+174
+168
+170
+172
+174
+176
+178
+174
+176
+178
+172
+170
+168
+174
+176
+178
+170
+168
+172
+174
+176
+178
+168
+178
+176
+174
+172
+170
+168
+170
+168
+166
+166
+158
+160
+166
+164
+162
+160
+158
+156
+166
+164
+162
+152
+154
+154
+152
+154
+156
+158
+190
+192
+184
+186
+188
+192
+190
+190
+188
+186
+184
+188
+184
+182
+186
+182
+180
+184
+182
+180
+182
+184
+186
+182
+180
+178
+178
+178
+176
+180
+162
+164
+166
+168
+170
+172
+174
+176
+176
+174
+176
+172
+170
+168
+166
+176
+172
+174
+170
+168
+166
+164
+172
+170
+168
+166
+164
+162
+160
+162
+164
+166
+164
+166
+168
+164
+162
+160
+170
+168
+170
+172
+160
+158
+156
+160
+158
+156
+154
+160
+156
+158
+154
+156
+154
+152
+150
+148
+146
+144
+142
+140
+138
+136
+134
+132
+130
+128
+126
+124
+132
+130
+130
+128
+126
+128
+126
+124
+122
+120
+2
+124
+118
+120
+122
+124
+138
+136
+134
+132
+130
+128
+126
+124
+122
+128
+126
+124
+120
+118
+165
+BASSA
+POU
+RIU ANOIA
+RIU ANOIA
+RIU ANOIA
+RIU ANOIA
+Torrent de Cal Joncoses
+Torrent de Cal Joncoses
+Torrent de Cal Joncoses
+Torrent de l'Artiga
+Torrent de l'Artiga
+Torrent de l'Artiga
+Torrent del Salt de la Suïssa
+Bosc de Can Duran
+Font del Claro
+215
+210
+220
+225
+220
+205
+210
+215
+220
+195
+200
+200
+205
+215
+200
+205
+210
+195
+190
+190
+190
+205
+200
+215
+210
+205
+195
+190
+190
+200
+195
+190
+185
+200
+195
+190
+90
+180
+175
+190
+190
+195
+185
+185
+180
+185
+180
+175
+180
+180
+180
+180
+180
+175
+175
+180
+175
+170
+175
+165
+170
+175
+185
+180
+175
+170
+165
+160
+170
+165
+160
+165
+170
+165
+160
+155
+FINCA 1
+FINCA C2
+(Camí de Sant
+ Llorenç a Gelida)
+FINCA 32
+FINCA H1
+(riera)
+FINCA 2
+FINCA 33
+FINCA C1
+(Camí )
+FINCA 3
+FINCA 4-5
+FINCA 7
+FINCA F
+(sistema
+ferroviari)
+FINCA 6
+FINCA 8
+FINCA C3
+(Camí de l'Atalaia)
+FINCA H2
+(torrent de
+l'Artiga)
+FINCA 9
+FINCA 10
+FINCA 11
+FINCA 12
+FINCA 24
+FINCA 13
+FINCA C5
+(Camí )
+FINCA 25
+FINCA 26
+FINCA 18
+FINCA C6
+(Camí )
+FINCA 19
+FINCA 21
+FINCA 20
+FINCA 22
+FINCA 14
+FINCA 15
+FINCA 16
+FINCA 17
+FINCA C7(Camí )
+FINCA 23
+FINCA 27
+FINCA 29
+FINCA 28
+FINCA C10
+(Carretera
+BV-2249 )
+FINCA C8
+(Camí )
+FINCA C4
+(Camí
+FINCA C2
+(Camí de Sant
+ Llorenç a Gelida)
+FINCA 30
+FINCA 31
+FINCA H3
+(torrent de
+Can Joncoses)
+FINCA H3
+(torrent de
+Can Joncoses)
+FINCA FC
+FINCA C3
+(Camí de l'Atalaia)
+FINCA 34
+FINCA C9
+(Camí d'Espiells)
+FINCA M1
+FINCA 35
+FINCA 36
+FINCA C10
+(Carretera
+BV-2249 )
+FINCA C11
+(Carretera
+BV-2249 )
+FINCA M2
+FINCA F
+(sistema
+ferroviari)
+FINCA F
+(sistema
+ferroviari)
+M
+O
+D
+I
+F
+I
+C
+A
+C
+I
+Ó
+D E L P O U M D E G E L I D A
+E N L ' À M B I T D E L ' A G R O P A R C
+Escala
+MARÇ 2023
+Data
+Promotor
+Situació
+Can Joncoses i La Talaia
+GELIDA | ALT PENEDÉS
+Referència
+U-19.001
+A p r o v a c i o n s
+A p r o v a c i ó   I n i c i a l :
+A p r o v a c i ó   P r o v i s i o n a l :
+A p r o v a c i ó   D e f i n i t i v a :
+Ajuntament de Gelida
+12  de desembre de 2022
+marc ribes mesalles. a r q u i t e c t e
+arku3
+urban
+ARKU 3 URBAN, SLP
+Carrer de l'Olivera, 16. 25199. LLEIDA
+T. 973 982 431 - 618 303 817
+arku3@arku3.com - www.arku3.com
+DOCUMENT PER APROVACIÓ PROVISIONAL
+INFORMACIÓ
+Estructura de la propietat
+I.6
+LLEGENDA:
+Límit terme municipal
+Àmbit Modificació
+0
+35
+70
+A1 1:3.500
+ 
+2023.03.2
+3 10:24:03 
++01'00'
+
+<!-- pàgina 7 -->
+
+125
+150
+175
+150
+175
+100
+75
+125
+125
+125
+125
+100
+75
+100
+100
+145
+135
+140
+150
+165
+160
+155
+150
+145
+150
+165
+160
+155
+130
+135
+140
+145
+150
+130
+135
+140
+145
+150
+125
+120
+120
+115
+115
+125
+130
+125
+120
+115
+135
+130
+130
+135
+140
+140
+155
+155
+145
+150
+115
+110
+125
+120
+130
+145
+135
+140
+150
+105
+115
+110
+105
+125
+120
+130
+145
+135
+140
+150
+100
+115
+110
+105
+125
+120
+130
+135
+140
+105
+90
+95
+110
+115
+100
+105
+90
+95
+110
+115
+100
+85
+125
+120
+105
+90
+95
+110
+115
+100
+85
+90
+125
+120
+105
+95
+110
+115
+100
+135
+130
+80
+85
+90
+80
+85
+90
+95
+100
+90
+120
+125
+105
+110
+115
+95
+100
+90
+125
+120
+130
+105
+110
+115
+95
+95
+100
+100
+90
+90
+135
+115
+120
+125
+105
+110
+115
+170
+165
+160
+155
+175
+170
+165
+175
+160
+155
+150
+125
+120
+130
+105
+110
+115
+100
+135
+125
+120
+130
+105
+110
+115
+100
+140
+135
+145
+150
+125
+120
+130
+115
+140
+135
+155
+145
+150
+125
+120
+130
+115
+140
+135
+155
+155
+145
+150
+155
+80
+85
+95
+90
+100
+100
+95
+90
+100
+100
+90
+85
+85
+90
+125
+120
+130
+105
+110
+115
+135
+100
+125
+120
+120
+125
+115
+115
+130
+135
+125
+110
+125
+120
+130
+115
+135
+125
+120
+130
+115
+140
+135
+110
+155
+160
+165
+150
+150
+150
+150
+155
+160
+150
+150
+150
+150
+155
+165
+170
+175
+160
+150
+150
+150
+150
+155
+155
+160
+165
+150
+155
+160
+140
+145
+145
+125
+130
+135
+140
+140
+145
+145
+140
+135
+130
+125
+125
+125
+145
+140
+150
+150
+135
+145
+145
+160
+150
+155
+145
+135
+135
+140
+145
+150
+155
+160
+150
+150
+135
+130
+125
+110
+105
+115
+105
+100
+95
+95
+95
+100
+100
+95
+80
+80
+80
+90
+85
+85
+80
+90
+90
+145
+140
+155
+155
+150
+150
+138
+132
+136
+134
+130
+128
+126
+124
+122
+140
+140
+120
+120
+164
+166
+168
+168
+168
+162
+156
+158
+160
+162
+144
+160
+158
+156
+154
+152
+150
+148
+146
+162
+142
+144
+160
+158
+156
+154
+152
+150
+148
+146
+144
+142
+152
+150
+148
+146
+154
+140
+138
+132
+136
+134
+144
+142
+152
+150
+148
+146
+130
+128
+126
+124
+124
+122
+122
+144
+140
+138
+132
+136
+134
+142
+130
+128
+140
+138
+132
+136
+134
+156
+154
+152
+150
+148
+146
+164
+166
+160
+158
+162
+156
+154
+152
+150
+168
+144
+142
+140
+148
+146
+152
+150
+132
+130
+128
+124
+128
+130
+126
+128
+128
+130
+126
+126
+130
+128
+128
+134
+132
+130
+130
+128
+128
+110
+118
+116
+128
+126
+124
+122
+120
+130
+130
+132
+128
+126
+118
+124
+122
+120
+116
+114
+112
+124
+126
+124
+124
+122
+122
+124
+140
+138
+132
+136
+134
+142
+130
+128
+144
+146
+126
+124
+122
+126
+128
+130
+132
+136
+138
+134
+140
+142
+144
+154
+152
+150
+156
+158
+160
+146
+148
+154
+152
+150
+156
+158
+142
+144
+146
+148
+150
+128
+134
+132
+130
+136
+138
+140
+142
+144
+124
+126
+128
+134
+132
+130
+136
+138
+140
+dipòsit
+cobert
+188
+184
+186
+188
+188
+190
+186
+188
+190
+190
+188
+186
+188
+186
+184
+184
+186
+186
+184
+182
+180
+182
+184
+184
+182
+180
+178
+176
+182
+182
+180
+178
+176
+180
+180
+178
+176
+180
+178
+176
+174
+178
+176
+174
+172
+172
+176
+178
+172
+174
+176
+178
+174
+168
+170
+172
+174
+176
+178
+174
+176
+178
+172
+170
+168
+174
+176
+178
+170
+168
+172
+174
+176
+178
+168
+178
+176
+174
+172
+170
+168
+170
+168
+166
+166
+158
+160
+166
+164
+162
+160
+158
+156
+166
+164
+162
+152
+154
+154
+152
+154
+156
+158
+190
+192
+184
+186
+188
+192
+190
+190
+188
+186
+184
+188
+184
+182
+186
+182
+180
+184
+182
+180
+182
+184
+186
+182
+180
+178
+178
+178
+176
+180
+162
+164
+166
+168
+170
+172
+174
+176
+176
+174
+176
+172
+170
+168
+166
+176
+172
+174
+170
+168
+166
+164
+172
+170
+168
+166
+164
+162
+160
+162
+164
+166
+164
+166
+168
+164
+162
+160
+170
+168
+170
+172
+160
+158
+156
+160
+158
+156
+154
+160
+156
+158
+154
+156
+154
+152
+150
+148
+146
+144
+142
+140
+138
+136
+134
+132
+130
+128
+126
+124
+132
+130
+130
+128
+126
+128
+126
+124
+122
+120
+2
+124
+118
+120
+122
+124
+138
+136
+134
+132
+130
+128
+126
+124
+122
+128
+126
+124
+120
+118
+165
+BASSA
+POU
+Bosc de Can Duran
+Font del Claro
+215
+210
+220
+225
+220
+205
+210
+215
+220
+195
+200
+200
+205
+215
+200
+205
+210
+195
+190
+190
+190
+205
+200
+215
+210
+205
+195
+190
+190
+200
+195
+190
+185
+200
+195
+190
+90
+180
+175
+190
+190
+195
+185
+185
+180
+185
+180
+175
+180
+180
+180
+180
+180
+175
+175
+180
+175
+170
+175
+165
+170
+175
+185
+180
+175
+170
+165
+160
+170
+165
+160
+165
+170
+165
+160
+155
+FINCA 1
+FINCA C2
+(Camí de Sant
+ Llorenç a Gelida)
+FINCA 32
+FINCA H1
+(riera)
+FINCA 2
+FINCA 33
+FINCA C1
+(Camí )
+FINCA 3
+FINCA 4-5
+FINCA 7
+FINCA F
+(sistema
+ferroviari)
+FINCA 6
+FINCA 8
+FINCA C3
+(Camí de l'Atalaia)
+FINCA H2
+(torrent de
+l'Artiga)
+FINCA 9
+FINCA 10
+FINCA 11
+FINCA 12
+FINCA 24
+FINCA 13
+FINCA C5
+(Camí )
+FINCA 25
+FINCA 26
+FINCA 18
+FINCA C6
+(Camí )
+FINCA 19
+FINCA 21
+FINCA 20
+FINCA 22
+FINCA 14
+FINCA 15
+FINCA 16
+FINCA 17
+FINCA C7(Camí )
+FINCA 23
+FINCA 27
+FINCA 29
+FINCA 28
+FINCA C10
+(Carretera
+BV-2249 )
+FINCA C8
+(Camí )
+FINCA C4
+(Camí
+FINCA C2
+(Camí de Sant
+ Llorenç a Gelida)
+FINCA 30
+FINCA 31
+FINCA H3
+(torrent de
+Can Joncoses)
+FINCA H3
+(torrent de
+Can Joncoses)
+FINCA FC
+FINCA C3
+(Camí de l'Atalaia)
+FINCA 34
+FINCA C9
+(Camí d'Espiells)
+FINCA M1
+FINCA 35
+FINCA 36
+FINCA C10
+(Carretera
+BV-2249 )
+FINCA C11
+(Carretera
+BV-2249 )
+FINCA M2
+FINCA F
+(sistema
+ferroviari)
+FINCA F
+(sistema
+ferroviari)
+M
+O
+D
+I
+F
+I
+C
+A
+C
+I
+Ó
+D E L P O U M D E G E L I D A
+E N L ' À M B I T D E L ' A G R O P A R C
+Escala
+MARÇ 2023
+Data
+Promotor
+Situació
+Can Joncoses i La Talaia
+GELIDA | ALT PENEDÉS
+Referència
+U-19.001
+A p r o v a c i o n s
+A p r o v a c i ó   I n i c i a l :
+A p r o v a c i ó   P r o v i s i o n a l :
+A p r o v a c i ó   D e f i n i t i v a :
+Ajuntament de Gelida
+12  de desembre de 2022
+marc ribes mesalles. a r q u i t e c t e
+arku3
+urban
+ARKU 3 URBAN, SLP
+Carrer de l'Olivera, 16. 25199. LLEIDA
+T. 973 982 431 - 618 303 817
+arku3@arku3.com - www.arku3.com
+DOCUMENT PER APROVACIÓ PROVISIONAL
+INFORMACIÓ
+Suspensió de llicències
+I.7
+LLEGENDA:
+Límit terme municipal
+Àmbit Modificació
+0
+35
+70
+A1 1:3.500
+La Modificació del  POUM preveu suspendre la
+tramitació de plans urbanístics derivats concrets i
+de projectes de gestió urbanística i d'urbanització,
+com també suspendre l'atorgament de llicències
+de parcel·lació de terrenys, d'edificació, reforma,
+rehabilitació o enderrocament de construccions,
+d'instal·lacions o ampliació d'activitats o usos i
+d'altres autoritzacions municipals connexes en els
+sòls, edificacions i construccions que estiguin
+incloses dins l'àmbit i que al mateix temps siguin
+contràries 
+a 
+les 
+determinacions 
+normatives
+establertes en la modificació de planejament.
+ 
+2023.03.23 
+10:24:44 
++01'00'
+
