@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/montoliudesegarra/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 127,
-  "amb_text": 127,
+  "amb_text": 126,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 164,
-  "ocr": 0
+  "errors": 1,
+  "pagines": 163,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-5177a1",
@@ -2003,23 +2005,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/251402"
   },
   {
-   "id": "PR-2007-e9bb02",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 1/07 (BOPL 158)",
+   "id": "PR-2007-d075b7",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de suplement de crèdit — 1/07 (BOPL 158)",
    "data": "2007-11-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071106/BOPL_20071106_019_019.pdf&3b0b35eebc7323323205281cf561aac74c77ab38ea82413c43d7b88fb1771c3a",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2007_11_20071106_BOPL_20071106_019_019.pdf",
-   "fitxer": "documents/PR-2007-e9bb02.md",
-   "pagines": 1,
-   "paraules": 971,
-   "sha256": "2541cd7cef1057d0",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071106/BOPL_20071106_019_019.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071106/BOPL_20071106_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071106/BOPL_20071106_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/251402"
+   "fitxa": null
   },
   {
    "id": "PR-2007-dbf5da",

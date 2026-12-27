@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/castellfollitderiubregos/govern-obert-i-transpare
 data: "2025-04-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 76
+paraules: 73
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Aquesta instància us permet presentar una sol·licitud a l'ajuntament de Castellfollit de Riubregós o bé fer arribar un recurs contra alguna actuació o decisió comarcal.
 
@@ -22,5 +22,3 @@ Per a realitzar tràmits amb l'administració pública, cal que us identifiqueu 
 Si no en teniu cap, trobareu més informació a: [IDCAT, Identitat Digital](https://www.idcat.cat/)
 
 [Comenceu aquí ](https://seu-e.cat/ca/web/castellfollitderiubregos/tramits-i-gestions/-/tramits/tramit/13912093?p_auth=WxGrI4cz)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/castellfollitderiubregos/indicadors-de-transparencia)

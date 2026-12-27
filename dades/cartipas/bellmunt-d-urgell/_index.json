@@ -4,7 +4,7 @@
   "nom": "Bellmunt d'Urgell",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://bellmunt.ddl.net",
+  "web": "https://bellmunt.ddl.net",
   "slug_portal": "bellmuntdurgell"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/bellmuntdurgell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 12,
   "amb_text": 12,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 16,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2025-8d5405",
@@ -84,15 +86,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15714439"
   },
   {
-   "id": "CT-2023-2bb7a3",
+   "id": "CT-2023-20773b",
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPL 130)",
    "data": "2023-07-05",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5771",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5771",
-   "fitxer": "documents/CT-2023-2bb7a3.md",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5800",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5800",
+   "fitxer": "documents/CT-2023-20773b.md",
    "pagines": 1,
-   "paraules": 424,
-   "sha256": "ba494866bcd5eb70",
+   "paraules": 393,
+   "sha256": "13beb7d2ced57c1e",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -103,15 +105,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15714439"
   },
   {
-   "id": "CT-2023-20773b",
+   "id": "CT-2023-2bb7a3",
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPL 130)",
    "data": "2023-07-05",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5800",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5800",
-   "fitxer": "documents/CT-2023-20773b.md",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5771",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_130_5771",
+   "fitxer": "documents/CT-2023-2bb7a3.md",
    "pagines": 1,
-   "paraules": 393,
-   "sha256": "13beb7d2ced57c1e",
+   "paraules": 424,
+   "sha256": "ba494866bcd5eb70",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

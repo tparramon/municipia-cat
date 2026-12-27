@@ -11,8 +11,8 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Santa Maria de Miralles no disposa actualment de cap acte administratiu amb incidència al domini públic i als serveis públics.
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariademiralles/indicadors-de-transparencia)
+Disculpeu les molèsties.

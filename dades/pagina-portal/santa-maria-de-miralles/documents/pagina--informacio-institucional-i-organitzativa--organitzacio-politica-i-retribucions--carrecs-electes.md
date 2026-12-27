@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariademiralles/govern-obert-i-transparencia
 data: "2026-12-05"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 181
+paraules: 329
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Retribucions càrrecs electes
 
@@ -21,4 +21,10 @@ L’article 75 bis 1 i 75 ter 1.a) de la Llei 7/1985, de 2 d’abril, reguladora
 
 Yolanda Ruiz Baena. Alcaldessa. Dedicació parcial del 75%. Retribució bruta de 18.450,00 euros anuals, a abonar en dotze mensualitats. Retribució aprovada pel Ple del dia 17/03/2025.
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariademiralles/indicadors-de-transparencia)
+| CARREC | NOM_REGIDOR | PARTIT | AREA | MUNICIPI_REPRESENTA | DATA_NOMENAMENT | E_MAIL | SEXE | ORDRE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Regidora | ROSA CORTÉS CASELLAS (Ind.) | CM |  |  | 17/06/2023 |  | D | 5 |
+| 1r Tinent d'Alcalde | JUAN CARLOS SANTANO JIMENEZ | CM | Esports, Hisenda i Protecció Civil |  | 17/06/2023 |  | H | 2 |
+| 2n Tinent d'Alcalde | ANSELMO NISA GARCIA | FEM-AM | Urbanisme, infraestructures i Acció Clim |  | 17/06/2023 |  | H | 3 |
+| Alcaldessa Presidenta | YOLANDA RUIZ BAENA | FEM-AM | Govern Obert, Transparència i Gestió Interna |  | 17/06/2023 |  | D | 1 |
+| Regidora | NÚRIA COLOMER PALMA | FEM-AM |  |  | 17/06/2023 |  | D | 4 |
