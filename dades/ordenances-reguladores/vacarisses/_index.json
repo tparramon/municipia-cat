@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 240,
+  "total": 248,
   "amb_text": 148,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 4,
-  "errors": 85,
+  "errors": 93,
   "pagines": 628,
   "ocr": 0,
-  "pendents": 8
+  "pendents": 0
  },
- "pendents": 8,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-4edbe2",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11417215"
+   "fitxa": "https://cido.diba.cat/normativa_local/11417215",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-aa3d1e",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21388963"
+   "fitxa": "https://cido.diba.cat/normativa_local/21388963",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9c651e",
@@ -83,7 +85,8 @@
    "finestra": "1–11, 16–17, 22–32, 35–39, 43–56",
    "pagines_text": 43,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21388963"
+   "fitxa": "https://cido.diba.cat/normativa_local/21388963",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-a9e37b",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21228806"
+   "fitxa": "https://cido.diba.cat/normativa_local/21228806",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e9437f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 28,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22548055"
+   "fitxa": "https://cido.diba.cat/normativa_local/22548055",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-0941ab",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21060416"
+   "fitxa": "https://cido.diba.cat/normativa_local/21060416",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-300db0",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21060416"
+   "fitxa": "https://cido.diba.cat/normativa_local/21060416",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-25e416",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21388963"
+   "fitxa": "https://cido.diba.cat/normativa_local/21388963",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-0b2aa6",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21388963"
+   "fitxa": "https://cido.diba.cat/normativa_local/21388963",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-54cf69",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21228806"
+   "fitxa": "https://cido.diba.cat/normativa_local/21228806",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-12b6a5",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20869726"
+   "fitxa": "https://cido.diba.cat/normativa_local/20869726",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-436986",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b33536",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21060416"
+   "fitxa": "https://cido.diba.cat/normativa_local/21060416",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-18a90b",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-549c9a",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-605fc0",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20608392"
+   "fitxa": "https://cido.diba.cat/normativa_local/20608392",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-22f051",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-6b37da",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-66c318",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20869726"
+   "fitxa": "https://cido.diba.cat/normativa_local/20869726",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-019550",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-1ce5f6",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-af9ce8",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-56cbea",
@@ -463,7 +485,8 @@
    "finestra": "1–2, 6–7",
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-8c88fb",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20736030"
+   "fitxa": "https://cido.diba.cat/normativa_local/20736030",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-89cdfa",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-99a927",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20608392"
+   "fitxa": "https://cido.diba.cat/normativa_local/20608392",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-35df06",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-970134",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-aa2f5e",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-0a0572",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19907068"
+   "fitxa": "https://cido.diba.cat/normativa_local/19907068",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-ece75c",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19296586"
+   "fitxa": "https://cido.diba.cat/normativa_local/19296586",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-fd26db",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-3a9969",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19245652"
+   "fitxa": "https://cido.diba.cat/normativa_local/19245652",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-67c6f6",
@@ -672,7 +705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19252507"
+   "fitxa": "https://cido.diba.cat/normativa_local/19252507",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-fca8f2",
@@ -691,7 +725,8 @@
    "finestra": "1–5, 8–10, 14–20",
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19245652"
+   "fitxa": "https://cido.diba.cat/normativa_local/19245652",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-d53945",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19252507"
+   "fitxa": "https://cido.diba.cat/normativa_local/19252507",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-97c74d",
@@ -729,7 +765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-204fff",
@@ -748,7 +785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426530"
+   "fitxa": "https://cido.diba.cat/normativa_local/426530",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-e335b0",
@@ -767,7 +805,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-cec44e",
@@ -786,7 +825,8 @@
    "finestra": "1–35",
    "pagines_text": 35,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426530"
+   "fitxa": "https://cido.diba.cat/normativa_local/426530",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-57eb10",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19245652"
+   "fitxa": "https://cido.diba.cat/normativa_local/19245652",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-594d97",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19252507"
+   "fitxa": "https://cido.diba.cat/normativa_local/19252507",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-6aacbb",
@@ -843,7 +885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19245652"
+   "fitxa": "https://cido.diba.cat/normativa_local/19245652",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-c5ab3f",
@@ -862,7 +905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19252507"
+   "fitxa": "https://cido.diba.cat/normativa_local/19252507",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-5ec4ec",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-039a65",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18639434"
+   "fitxa": "https://cido.diba.cat/normativa_local/18639434",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-d4cc01",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18639434"
+   "fitxa": "https://cido.diba.cat/normativa_local/18639434",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-546b4e",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19029436"
+   "fitxa": "https://cido.diba.cat/normativa_local/19029436",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-5f0ade",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-959eb9",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426530"
+   "fitxa": "https://cido.diba.cat/normativa_local/426530",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-ad5980",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-1f6fdf",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73182"
+   "fitxa": "https://cido.diba.cat/normativa_local/73182",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-cfe0c1",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-fa9f61",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-370aff",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18639434"
+   "fitxa": "https://cido.diba.cat/normativa_local/18639434",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-96b6ac",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18639434"
+   "fitxa": "https://cido.diba.cat/normativa_local/18639434",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-59fa5a",
@@ -1109,7 +1165,8 @@
    "finestra": "1–3, 6–8, 33–34, 47–50, 56–57, 62–63",
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73182"
+   "fitxa": "https://cido.diba.cat/normativa_local/73182",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-e6850d",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17996931"
+   "fitxa": "https://cido.diba.cat/normativa_local/17996931",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-13579a",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73182"
+   "fitxa": "https://cido.diba.cat/normativa_local/73182",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-fffdcd",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17996931"
+   "fitxa": "https://cido.diba.cat/normativa_local/17996931",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-11e90b",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73182"
+   "fitxa": "https://cido.diba.cat/normativa_local/73182",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-6e7232",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17996931"
+   "fitxa": "https://cido.diba.cat/normativa_local/17996931",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-6aaa9f",
@@ -1223,7 +1285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17996931"
+   "fitxa": "https://cido.diba.cat/normativa_local/17996931",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-14e9cf",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17386408"
+   "fitxa": "https://cido.diba.cat/normativa_local/17386408",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-71ee60",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17386408"
+   "fitxa": "https://cido.diba.cat/normativa_local/17386408",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-103051",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-a0bbdf",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17386408"
+   "fitxa": "https://cido.diba.cat/normativa_local/17386408",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-7e695b",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17386408"
+   "fitxa": "https://cido.diba.cat/normativa_local/17386408",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-3ddc86",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-788a23",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-8dd178",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-2ab53e",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2533"
+   "fitxa": "https://cido.diba.cat/normativa_local/2533",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-0f011c",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2533"
+   "fitxa": "https://cido.diba.cat/normativa_local/2533",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-00188f",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-c35022",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15040326"
+   "fitxa": "https://cido.diba.cat/normativa_local/15040326",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-6c1772",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-a27142",
@@ -1489,7 +1565,8 @@
    "finestra": "1–7, 19–22, 31–32",
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15040326"
+   "fitxa": "https://cido.diba.cat/normativa_local/15040326",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-9560b6",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2533"
+   "fitxa": "https://cido.diba.cat/normativa_local/2533",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-803535",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2533"
+   "fitxa": "https://cido.diba.cat/normativa_local/2533",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-ad4bd7",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-0370a8",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-0aafbf",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15040326"
+   "fitxa": "https://cido.diba.cat/normativa_local/15040326",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-9b54a8",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15040326"
+   "fitxa": "https://cido.diba.cat/normativa_local/15040326",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-d38158",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13853451"
+   "fitxa": "https://cido.diba.cat/normativa_local/13853451",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-ca84d0",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13287062"
+   "fitxa": "https://cido.diba.cat/normativa_local/13287062",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-0b273e",
@@ -1660,7 +1745,8 @@
    "finestra": "1–3, 6–7, 9–14, 20–24, 26–27, 35–37",
    "pagines_text": 21,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13287062"
+   "fitxa": "https://cido.diba.cat/normativa_local/13287062",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-197eae",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-d40053",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13287062"
+   "fitxa": "https://cido.diba.cat/normativa_local/13287062",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-1154b1",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13287062"
+   "fitxa": "https://cido.diba.cat/normativa_local/13287062",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-4e1751",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-6d3f7e",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-530c3c",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11417215"
+   "fitxa": "https://cido.diba.cat/normativa_local/11417215",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-5b82d1",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11417215"
+   "fitxa": "https://cido.diba.cat/normativa_local/11417215",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-e4eba6",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-15718c",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11417215"
+   "fitxa": "https://cido.diba.cat/normativa_local/11417215",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-2deab1",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11417215"
+   "fitxa": "https://cido.diba.cat/normativa_local/11417215",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-c1dc80",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-d6956f",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-6afebc",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10363947"
+   "fitxa": "https://cido.diba.cat/normativa_local/10363947",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-769339",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10363947"
+   "fitxa": "https://cido.diba.cat/normativa_local/10363947",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-8eded4",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10363947"
+   "fitxa": "https://cido.diba.cat/normativa_local/10363947",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-1989c8",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10363947"
+   "fitxa": "https://cido.diba.cat/normativa_local/10363947",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-e12b24",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-271f07",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-2c4f49",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-010edd",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-19c96b",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7956295"
+   "fitxa": "https://cido.diba.cat/normativa_local/7956295",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-280924",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-36b4bc",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7956295"
+   "fitxa": "https://cido.diba.cat/normativa_local/7956295",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-669ba2",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-90ea45",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8146623"
+   "fitxa": "https://cido.diba.cat/normativa_local/8146623",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-7b9105",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7956295"
+   "fitxa": "https://cido.diba.cat/normativa_local/7956295",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-bc8879",
@@ -2173,7 +2285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7956295"
+   "fitxa": "https://cido.diba.cat/normativa_local/7956295",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-b3357a",
@@ -2192,7 +2305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7640514"
+   "fitxa": "https://cido.diba.cat/normativa_local/7640514",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-f072c9",
@@ -2211,7 +2325,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7640514"
+   "fitxa": "https://cido.diba.cat/normativa_local/7640514",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-b971ca",
@@ -2230,7 +2345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7640514"
+   "fitxa": "https://cido.diba.cat/normativa_local/7640514",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-09920f",
@@ -2249,7 +2365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6958375"
+   "fitxa": "https://cido.diba.cat/normativa_local/6958375",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-a7b7d5",
@@ -2268,7 +2385,8 @@
    "finestra": null,
    "pagines_text": 29,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6958375"
+   "fitxa": "https://cido.diba.cat/normativa_local/6958375",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-e88ec0",
@@ -2287,7 +2405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7019683"
+   "fitxa": "https://cido.diba.cat/normativa_local/7019683",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-26d5ef",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413566"
+   "fitxa": "https://cido.diba.cat/normativa_local/413566",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-642c4c",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7019683"
+   "fitxa": "https://cido.diba.cat/normativa_local/7019683",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-5d74a2",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413566"
+   "fitxa": "https://cido.diba.cat/normativa_local/413566",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-d287ab",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-c99d11",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-fa812c",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7019683"
+   "fitxa": "https://cido.diba.cat/normativa_local/7019683",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-599d65",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413566"
+   "fitxa": "https://cido.diba.cat/normativa_local/413566",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-18b79f",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7019683"
+   "fitxa": "https://cido.diba.cat/normativa_local/7019683",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-89724f",
@@ -2458,7 +2585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413566"
+   "fitxa": "https://cido.diba.cat/normativa_local/413566",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-1dcdc1",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6958375"
+   "fitxa": "https://cido.diba.cat/normativa_local/6958375",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-91e852",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6958375"
+   "fitxa": "https://cido.diba.cat/normativa_local/6958375",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-fb4f7d",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-3d585d",
@@ -2534,7 +2665,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-787a96",
@@ -2553,7 +2685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-0585c4",
@@ -2572,7 +2705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6430532"
+   "fitxa": "https://cido.diba.cat/normativa_local/6430532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-274095",
@@ -2591,7 +2725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6291608"
+   "fitxa": "https://cido.diba.cat/normativa_local/6291608",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-7b001d",
@@ -2610,7 +2745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6291608"
+   "fitxa": "https://cido.diba.cat/normativa_local/6291608",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-7f98c4",
@@ -2629,7 +2765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6291608"
+   "fitxa": "https://cido.diba.cat/normativa_local/6291608",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-077379",
@@ -2648,7 +2785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6291608"
+   "fitxa": "https://cido.diba.cat/normativa_local/6291608",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-54f1e7",
@@ -2667,7 +2805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-cede43",
@@ -2686,7 +2825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1479991"
+   "fitxa": "https://cido.diba.cat/normativa_local/1479991",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-6fcf19",
@@ -2705,7 +2845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/140203"
+   "fitxa": "https://cido.diba.cat/normativa_local/140203",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-f343de",
@@ -2724,7 +2865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1479991"
+   "fitxa": "https://cido.diba.cat/normativa_local/1479991",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-554081",
@@ -2743,7 +2885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/140203"
+   "fitxa": "https://cido.diba.cat/normativa_local/140203",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-4eaba2",
@@ -2762,7 +2905,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1479991"
+   "fitxa": "https://cido.diba.cat/normativa_local/1479991",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-9751bb",
@@ -2781,7 +2925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/140203"
+   "fitxa": "https://cido.diba.cat/normativa_local/140203",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-b5905c",
@@ -2800,7 +2945,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1479991"
+   "fitxa": "https://cido.diba.cat/normativa_local/1479991",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-188b96",
@@ -2819,7 +2965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/140203"
+   "fitxa": "https://cido.diba.cat/normativa_local/140203",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-40d6d6",
@@ -2838,7 +2985,8 @@
    "finestra": null,
    "pagines_text": 28,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426530"
+   "fitxa": "https://cido.diba.cat/normativa_local/426530",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-643e87",
@@ -2857,7 +3005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-3ea6ef",
@@ -2876,7 +3025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2533"
+   "fitxa": "https://cido.diba.cat/normativa_local/2533",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-f24653",
@@ -2895,7 +3045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426530"
+   "fitxa": "https://cido.diba.cat/normativa_local/426530",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-32dd7e",
@@ -2914,7 +3065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426530"
+   "fitxa": "https://cido.diba.cat/normativa_local/426530",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-1a7469",
@@ -2933,7 +3085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-05e720",
@@ -2952,7 +3105,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2533"
+   "fitxa": "https://cido.diba.cat/normativa_local/2533",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-6962f7",
@@ -2971,7 +3125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-be0f93",
@@ -2990,7 +3145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2533"
+   "fitxa": "https://cido.diba.cat/normativa_local/2533",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-f8552a",
@@ -3009,7 +3165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/420988"
+   "fitxa": "https://cido.diba.cat/normativa_local/420988",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-aa1037",
@@ -3028,7 +3185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2533"
+   "fitxa": "https://cido.diba.cat/normativa_local/2533",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-208735",
@@ -3047,7 +3205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413564"
+   "fitxa": "https://cido.diba.cat/normativa_local/413564",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-ab3ca6",
@@ -3066,7 +3225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413566"
+   "fitxa": "https://cido.diba.cat/normativa_local/413566",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-c2654f",
@@ -3085,7 +3245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413564"
+   "fitxa": "https://cido.diba.cat/normativa_local/413564",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-c083c7",
@@ -3104,7 +3265,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413566"
+   "fitxa": "https://cido.diba.cat/normativa_local/413566",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-cddab6",
@@ -3123,7 +3285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413564"
+   "fitxa": "https://cido.diba.cat/normativa_local/413564",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-176a83",
@@ -3142,7 +3305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413566"
+   "fitxa": "https://cido.diba.cat/normativa_local/413566",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-131f2f",
@@ -3161,7 +3325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413564"
+   "fitxa": "https://cido.diba.cat/normativa_local/413564",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-121713",
@@ -3180,7 +3345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/413566"
+   "fitxa": "https://cido.diba.cat/normativa_local/413566",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-18635b",
@@ -3199,7 +3365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-60ab00",
@@ -3218,7 +3385,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/390464"
+   "fitxa": "https://cido.diba.cat/normativa_local/390464",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-79668c",
@@ -3237,7 +3405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/390464"
+   "fitxa": "https://cido.diba.cat/normativa_local/390464",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-7df80c",
@@ -3256,7 +3425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-2ecdf4",
@@ -3275,7 +3445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-79913a",
@@ -3294,7 +3465,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/368192"
+   "fitxa": "https://cido.diba.cat/normativa_local/368192",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-7d7e13",
@@ -3313,7 +3485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/368192"
+   "fitxa": "https://cido.diba.cat/normativa_local/368192",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-173aaf",
@@ -3332,7 +3505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-5335db",
@@ -3351,7 +3525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-a92546",
@@ -3370,7 +3545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/296169"
+   "fitxa": "https://cido.diba.cat/normativa_local/296169",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-beb01e",
@@ -3389,7 +3565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/296169"
+   "fitxa": "https://cido.diba.cat/normativa_local/296169",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-46de87",
@@ -3408,7 +3585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-7da138",
@@ -3427,7 +3605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-3e7afc",
@@ -3446,7 +3625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-79641e",
@@ -3465,7 +3645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-0caf78",
@@ -3484,7 +3665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-ea0463",
@@ -3503,7 +3685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-222381",
@@ -3522,7 +3705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-1ab2fc",
@@ -3541,7 +3725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-5bc5ed",
@@ -3560,7 +3745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-e7ac14",
@@ -3579,7 +3765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-5024fe",
@@ -3598,7 +3785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-cb0d9e",
@@ -3617,7 +3805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-57763c",
@@ -3636,7 +3825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-068a03",
@@ -3655,7 +3845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-00f216",
@@ -3674,7 +3865,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-12b37c",
@@ -3693,7 +3885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-fad06b",
@@ -3712,7 +3905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-4df0f6",
@@ -3731,7 +3925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-bcfc71",
@@ -3750,7 +3945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-d1a720",
@@ -3769,7 +3965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-15462a",
@@ -3788,7 +3985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-669f28",
@@ -3807,7 +4005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-9fc3ef",
@@ -3826,7 +4025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-b0de0a",
@@ -3845,7 +4045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-73ea2d",
@@ -3864,7 +4065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-526eaa",
@@ -3883,7 +4085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-fa343d",
@@ -3902,7 +4105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-d9b806",
@@ -3921,7 +4125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-0f1f34",
@@ -3940,7 +4145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-558efb",
@@ -3959,7 +4165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-77e539",
@@ -3978,7 +4185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-c2feb4",
@@ -3997,7 +4205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-8739f5",
@@ -4016,7 +4225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-fb1663",
@@ -4035,7 +4245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-c39da8",
@@ -4054,7 +4265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-579f4b",
@@ -4073,7 +4285,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2007-4768bf",
@@ -4092,7 +4305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-73390c",
@@ -4111,7 +4325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-129b7a",
@@ -4130,7 +4345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-3f848f",
@@ -4149,7 +4365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-ce8c60",
@@ -4168,7 +4385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-978602",
@@ -4187,7 +4405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2006-596391",
@@ -4206,7 +4425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-f764f9",
@@ -4225,7 +4445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-be0dbb",
@@ -4244,7 +4465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-a2d089",
@@ -4263,7 +4485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-6993be",
@@ -4282,7 +4505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-cd4228",
@@ -4301,7 +4525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-0950f5",
@@ -4320,7 +4545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-11cd52",
@@ -4339,7 +4565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-208934",
@@ -4358,7 +4585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-8ef991",
@@ -4377,7 +4605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-f73385",
@@ -4396,7 +4625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2004-d9a399",
@@ -4415,7 +4645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-f0a8ae",
@@ -4434,7 +4665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-57d853",
@@ -4453,7 +4685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-ccaece",
@@ -4472,7 +4705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-5bee59",
@@ -4491,7 +4725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2001-0b8ad5",
@@ -4510,7 +4745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2001-a56665",
@@ -4529,7 +4765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2001-75bbfb",
@@ -4548,7 +4785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2000-139d25",
@@ -4567,7 +4805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2000-331c8a",
@@ -4586,7 +4825,168 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1999-54a9c3",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial d'adhesió (BOPB 307)",
+   "data": "1999-12-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/12/19991224/BOPB_19991224_111_111.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/12/19991224/BOPB_19991224_111_111.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/12/19991224/BOPB_19991224_111_111.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1999-422d28",
+   "titol": "Reglament de funcionament del servei de menjadors escolars dels centres públics — Aprovació definitiva de modificació (BOPB 278)",
+   "data": "1999-11-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991120/BOPB_19991120_051_051.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991120/BOPB_19991120_051_051.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991120/BOPB_19991120_051_051.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1999-5058b1",
+   "titol": "Reglament d'Ús de la Deixalleria",
+   "data": "1999-11-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991120/BOPB_19991120_051_053.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991120/BOPB_19991120_051_053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991120/BOPB_19991120_051_053.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1999-0b25fd",
+   "titol": "Reglament de funcionament del servei de menjadors escolars dels centres públics — Aprovació inicial de modificació (BOPB 236)",
+   "data": "1999-10-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/10/19991002/BOPB_19991002_042_042.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/10/19991002/BOPB_19991002_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/10/19991002/BOPB_19991002_042_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1998-8dfb68",
+   "titol": "Reglament d'ús dels espais dels centres docents escola Pau Casals de Vacarisses i Escola Bressol el Cuc",
+   "data": "1998-12-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981216/BOPB_19981216_046_047.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981216/BOPB_19981216_046_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981216/BOPB_19981216_046_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1998-786ea0",
+   "titol": "Reglament d'honors i distincions",
+   "data": "1998-11-07",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981107/BOPB_19981107_069_070.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981107/BOPB_19981107_069_070.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/11/19981107/BOPB_19981107_069_070.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1998-81746b",
+   "titol": "Reglament d'ús dels espais dels centres docents escola Pau Casals de Vacarisses i Escola Bressol el Cuc — Aprovació inicial (BOPB 252)",
+   "data": "1998-10-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/10/19981021/BOPB_19981021_077_077.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/10/19981021/BOPB_19981021_077_077.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/10/19981021/BOPB_19981021_077_077.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1997-78f4f1",
+   "titol": "Reglament de funcionament del servei de menjadors escolars dels centres públics — Aprovació definitiva (BOPB 133)",
+   "data": "1997-06-04",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/06/19970604/BOPB_19970604_051_055.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/06/19970604/BOPB_19970604_051_055.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/06/19970604/BOPB_19970604_051_055.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
