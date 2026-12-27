@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/santmartidalbars/govern-obert-i-transparencia/acc
 data: "2025-02-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 37
+paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest ajuntament no s'ha constituït Junta de Govern Local (article 35.1.d) del Reial Decret 2568/1986, de 28 de novembre, pel qual s'aprova el Reglament d'organització, funcionament i règim juríidic de les entitats locals)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmartidalbars/indicadors-de-transparencia)

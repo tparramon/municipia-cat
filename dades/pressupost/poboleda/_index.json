@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 173,
-  "amb_text": 172,
-  "sense_document": 1,
+  "amb_text": 173,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 207,
-  "ocr": 0
+  "pagines": 208,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-602bb5",
@@ -411,19 +413,19 @@
    "titol": "Pla economicofinancer — Aprovació definitiva — 2025-2026 (TA 0)",
    "data": "2025-07-03",
    "url": "http://tauler.seu-e.cat/detall?idEns=4311290004&idEdicte=575426",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/2d402a31-4a45-4e8f-80e5-ea542922f175/info?ens=4311290004",
+   "fitxer": "documents/PR-2025-7cdebf.md",
+   "pagines": 1,
+   "paraules": 154,
+   "sha256": "c49e5b9e4ec32251",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9639450"
   },
   {
    "id": "PR-2025-5012a1",

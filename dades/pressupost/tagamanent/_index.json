@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/tagamanent/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 147,
-  "amb_text": 146,
-  "sense_document": 1,
+  "amb_text": 147,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 184,
-  "ocr": 29
+  "pagines": 185,
+  "ocr": 29,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-a05f69",
@@ -240,19 +242,19 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 1/24 (BOPB 0)",
    "data": "2024-03-01",
    "url": "http://bop.diba.cat/anuncio/3594459",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3594459",
+   "fitxer": "documents/PR-2024-9d32a1.md",
+   "pagines": 1,
+   "paraules": 195,
+   "sha256": "996588f1fcebf014",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16675341"
   },
   {
    "id": "PR-2024-717695",

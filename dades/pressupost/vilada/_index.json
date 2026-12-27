@@ -4,7 +4,7 @@
   "nom": "Vilada",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.vilada.cat",
+  "web": "https://www.vilada.cat",
   "slug_portal": "vilada"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/vilada/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 73,
-  "amb_text": 72,
-  "sense_document": 1,
+  "amb_text": 73,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 89,
-  "ocr": 25
+  "pagines": 92,
+  "ocr": 25,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-30caff",
@@ -259,19 +261,19 @@
    "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva (BOPB 0)",
    "data": "2022-04-14",
    "url": "http://bop.diba.cat/anuncio/3219630",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3219630",
+   "fitxer": "documents/PR-2022-0cfbcf.md",
+   "pagines": 3,
+   "paraules": 517,
+   "sha256": "9c899eac04a928cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12974939"
   },
   {
    "id": "PR-2022-6f147b",

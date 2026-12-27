@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 67
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'[Arxiu Comarcal de l'Alt Empordà](http://xac.gencat.cat/ca/llista_arxius_comarcals/alt_emporda/) és el dipositari de gran part de la documentació de l'Ajuntament de Cantallops.
 

@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/gosol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 8,
   "amb_text": 5,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 36,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2023-31d95e",
@@ -38,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://gosol.ddl.net/documents_ajuntament/Anunciresultatsdefinitiu1-415.PDF (http://gosol.ddl.net/documents_ajuntament/Anunciresultatsdefinitiu1-415.PDF: HTTP Error 503: Service Unavailable)",
+   "error": "No s'ha pogut llegir http://gosol.ddl.net/documents_ajuntament/Anunciresultatsdefinitiu1-415.PDF (http://gosol.ddl.net/documents_ajuntament/Anunciresultatsdefinitiu1-415.PDF: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

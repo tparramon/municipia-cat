@@ -4,7 +4,7 @@
   "nom": "Forès",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.fores.cat",
+  "web": "https://fores.cat",
   "slug_portal": "fores"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/fores/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 50,
   "amb_text": 37,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 13,
   "pagines": 739,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -730,10 +732,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1700705"
   },
   {
-   "id": "CF-2007-b13a69",
+   "id": "CF-2007-54ebc0",
    "titol": "Calendari i padrons fiscals per a l'any 2007",
    "data": "2007-03-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070331/BOPT_20070331_046_047.pdf&8de16b3213bba5cf2c3cc2cf74a3d4ce7ff4fa792374778a4ff60eed7a36e0a0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070331/BOPT_20070331_046_047.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -741,7 +743,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070331/BOPT_20070331_046_047.pdf&8de16b3213bba5cf2c3cc2cf74a3d4ce7ff4fa792374778a4ff60eed7a36e0a0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070331/BOPT_20070331_046_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070331/BOPT_20070331_046_047.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -749,10 +751,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2007-5b30df",
+   "id": "CF-2007-7e3ffb",
    "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 70)",
    "data": "2007-03-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf&f7832f28cc276d99e4072fe35d28a44100ef3c4e543e0592ef655c6cef760de0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -760,7 +762,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf&f7832f28cc276d99e4072fe35d28a44100ef3c4e543e0592ef655c6cef760de0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -768,10 +770,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2006-1a60fe",
+   "id": "CF-2006-f9db1e",
    "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 65)",
    "data": "2006-03-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf&2b350d292f1711222fb11eebf90969ca3678d31aa5436458c8d02ff460abe008",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -779,7 +781,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf&2b350d292f1711222fb11eebf90969ca3678d31aa5436458c8d02ff460abe008 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -787,10 +789,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2006-082665",
+   "id": "CF-2006-d8a5de",
    "titol": "Calendari i padrons fiscals per a l'any 2006",
    "data": "2006-03-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf&c8d25b8754763db0fce1df074ecbf2d45052bb2cf402a798425c6b9bcb1d064f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -798,7 +800,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf&c8d25b8754763db0fce1df074ecbf2d45052bb2cf402a798425c6b9bcb1d064f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -806,10 +808,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2005-9d6aab",
+   "id": "CF-2005-12948a",
    "titol": "Calendari i padrons fiscals per a l'any 2005",
    "data": "2005-04-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf&7640c2a23a883c4c2bb079662b70515e9437e8c7115e42da4fec3df51b70e61d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -817,7 +819,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf&7640c2a23a883c4c2bb079662b70515e9437e8c7115e42da4fec3df51b70e61d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -825,10 +827,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2005-aa6632",
+   "id": "CF-2005-d2b0aa",
    "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 68)",
    "data": "2005-03-23",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf&8547c7ca76bbbb36231aa8d61fe797a853141f5a5393502724d1a848be5ae5bd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -836,7 +838,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf&8547c7ca76bbbb36231aa8d61fe797a853141f5a5393502724d1a848be5ae5bd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -844,10 +846,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2004-ab2592",
+   "id": "CF-2004-159233",
    "titol": "Calendari i padrons fiscals per a l'any 2004",
    "data": "2004-11-09",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041109/BOPT_20041109_006_006.pdf&d87e7ca463303bde50b7754a2f719ab8b6564f6d0e103226b23fa5b345b0b3a3",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041109/BOPT_20041109_006_006.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -855,7 +857,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041109/BOPT_20041109_006_006.pdf&d87e7ca463303bde50b7754a2f719ab8b6564f6d0e103226b23fa5b345b0b3a3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041109/BOPT_20041109_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041109/BOPT_20041109_006_006.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -863,10 +865,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2004-1501fd",
+   "id": "CF-2004-31cad4",
    "titol": "Calendari i padrons fiscals per a l'any 2004 — Correcció d'errades — Anunci emès per la Diputació de Tarragona (BOPT 111)",
    "data": "2004-05-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040514/BOPT_20040514_004_004.pdf&b9ec813e29bb3b02c0d0c365aea3ce5198f2844c27c2083bdc79d56fdb89f818",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040514/BOPT_20040514_004_004.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -874,7 +876,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040514/BOPT_20040514_004_004.pdf&b9ec813e29bb3b02c0d0c365aea3ce5198f2844c27c2083bdc79d56fdb89f818 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040514/BOPT_20040514_004_004.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040514/BOPT_20040514_004_004.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -882,10 +884,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2004-908cf6",
+   "id": "CF-2004-f5d4a0",
    "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 75)",
    "data": "2004-03-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf&162471b6070343b08d710e8933b2e6e8ce986cb7fcf447b2beedfcb9da942a7d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -893,7 +895,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf&162471b6070343b08d710e8933b2e6e8ce986cb7fcf447b2beedfcb9da942a7d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -901,10 +903,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2004-7c47c8",
+   "id": "CF-2004-45b8b9",
    "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 67)",
    "data": "2004-03-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf&cf1028afe7bada4f0ee46020a45575a1ea8b6f1022ea14928b9ac5df3bb31159",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -912,7 +914,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf&cf1028afe7bada4f0ee46020a45575a1ea8b6f1022ea14928b9ac5df3bb31159 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -920,10 +922,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2003-12b825",
+   "id": "CF-2003-9e5e0c",
    "titol": "Calendari i padrons fiscals per a l'any 2003",
    "data": "2003-09-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030901/BOPT_20030901_004_007.pdf&a359391ae0ba0b658bc9f1719d368bd0be656a41f1579c76fe53b9b055f0f5f6",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030901/BOPT_20030901_004_007.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -931,7 +933,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030901/BOPT_20030901_004_007.pdf&a359391ae0ba0b658bc9f1719d368bd0be656a41f1579c76fe53b9b055f0f5f6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030901/BOPT_20030901_004_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030901/BOPT_20030901_004_007.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -939,10 +941,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2003-2b844c",
+   "id": "CF-2003-cb54e8",
    "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 69)",
    "data": "2003-03-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf&fc62a83df6bf43a2ba62a1a58320e42897455874b4cbd4f6dd5361b524f3ebd7",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -950,7 +952,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf&fc62a83df6bf43a2ba62a1a58320e42897455874b4cbd4f6dd5361b524f3ebd7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -958,10 +960,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2002-f08f31",
+   "id": "CF-2002-1088d4",
    "titol": "Calendari i padrons fiscals per a l'any 2002",
    "data": "2002-03-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf&5b5b34757693a6229fd122229e258f4733b141a08da7ca3f18b6600cfaf141b2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -969,7 +971,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf&5b5b34757693a6229fd122229e258f4733b141a08da7ca3f18b6600cfaf141b2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020314/BOPT_20020314_002_017.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

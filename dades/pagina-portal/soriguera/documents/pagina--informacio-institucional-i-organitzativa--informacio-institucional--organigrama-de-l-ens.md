@@ -19,7 +19,7 @@ ALCALDE - REGIDOR – equip de govern
 
 Assemblea Popular de Soriguera APS-CUP
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#eb8a87888a878f828aab988499828c9e8e998ac58f8f87c5858e9f)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b9d8d5dad8d5ddd0d8f9cad6cbd0deccdccbd897ddddd597d7dccd)
 
 JOSEP RAMÓN FONDEVILA ISUS
 
@@ -29,7 +29,7 @@ regidor de proximitat de Puiforniu, Malmercat i Tornafort
 
 Esquerra Republicana de Catalunya APAM-ERC
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#167c647079787273607f7a7a775671737875776238757762)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#345e46525b5a5051425d5858557453515a5755401a575540)
 
 LAIA BATALLA CARRERA
 
@@ -39,7 +39,7 @@ regidora de proximitat de Llagunes i Soriguera
 
 Assemblea Popular de Soriguera APS-CUP
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6c000d050d1e090b0508031e0d1f031e050b19091e0d2c0b010d0500420f0301)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e589848c849780828c818a9784968a978c8290809784a58288848c89cb868a88)
 
 EDGAR ESPADA FIGUEROLA
 
@@ -49,7 +49,7 @@ regidor de proximitat de Freixa i Rubió
 
 Assemblea Popular de Soriguera APS-CUP
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#95f0f1f2f4e7e6fae7fcf2e0f0e7f4d5f2f8f4fcf9bbf6faf8)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#503534373122233f2239372535223110373d31393c7e333f3d)
 
 ALBERT VILARDELL CAPELL
 

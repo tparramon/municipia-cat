@@ -4,7 +4,7 @@
   "nom": "Llorac",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.llorac.altanet.org",
+  "web": "https://www.llorac.cat",
   "slug_portal": "llorac"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 35,
-  "amb_text": 34,
-  "sense_document": 1,
+  "amb_text": 35,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 108,
-  "ocr": 0
+  "pagines": 113,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-fbe7b5",
@@ -316,19 +318,19 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19",
    "data": "2020-03-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=243758&idens=4307330008",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/298ec451-eafb-4210-8482-1e69a7e7b50f/info?ens=4307330008",
+   "fitxer": "documents/OR-2020-29d9a1.md",
+   "pagines": 5,
+   "paraules": 1518,
+   "sha256": "745e7243fe7f10f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9973592"
   },
   {
    "id": "OR-2017-90244e",

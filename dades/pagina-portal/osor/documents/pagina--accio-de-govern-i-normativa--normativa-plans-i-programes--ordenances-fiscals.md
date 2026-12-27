@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17116"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/osor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 177
+paraules: 223
 extraccio: "html"
 motor: "6"
 ---
@@ -44,3 +44,8 @@ ORDENANCES FISCALS:
 - [Ordenança Fiscal reguladora de la Taxa per Ocupació del Sòl, Vol i Subsòl de la Via Pública](https://seu-e.cat/documents/3597580/9541667/12.-Ordenan%C3%A7a+fiscal+ocupacio+vol+sol+i+subsol.pdf/bf71deb5-a7b3-4876-adb6-999b3a2ba150)
 
 - [Ordenança Fiscal reguladora de l'establiment dels preus públics per la prestació de serveis i realització d'activitats a la piscina municipal descoberta del municipi d'Osor](https://seu-e.cat/documents/3597580/9541667/13.+Ordenan%C3%A7a+fiscal+preus+piscina.pdf/91e2c523-99d3-425a-ab7f-47c69c5956e7)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-10-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20425100) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18391615) | True |

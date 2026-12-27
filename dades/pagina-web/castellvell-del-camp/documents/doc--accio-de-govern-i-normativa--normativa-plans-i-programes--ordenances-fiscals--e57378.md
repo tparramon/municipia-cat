@@ -1,0 +1,245 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e57378"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "43042"
+titol: "Publicaci___1_4304240003_2024_0000410"
+url: "https://castellvelldelcamp.cat/wp-content/uploads/2024/03/Publicaci___1_4304240003_2024_0000410.pdf"
+data: "2024-03-19"
+pdf: "https://castellvelldelcamp.cat/wp-content/uploads/2024/03/Publicaci___1_4304240003_2024_0000410.pdf"
+pagines: 7
+paraules: 2397
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**CODI EXP.**|**NÚM. DOC**|**PAG.**|
+|---|---|---|
+|||1/7|
+
+
+# **ANUNCI DE CONSULTA PRÈVIA A L'ELABORACIÓ D'AVANTPROJECTE DE REGLAMENT O ORDENANÇA MUNICIPAL** 
+
+Mitjançant Resolució d'Alcaldia s'ha resolt sotmetre a consulta prèvia, a través del portal web de l’Ajuntament, la iniciativa normativa encaminada a regular els criteris d’ecoeficiència energètica i mesures d’estalvi i ús racional de l’aigua en els edificis del municipi de Castellvell del Camp perquè els subjectes i les organitzacions més representatives potencialment afectades per la futura norma puguin manifestar la seva opinió; durant el termini de deu dies hàbils a comptar des de la seva publicació. 
+
+S'adjunta la memòria elaborada a l'efecte per part de la unitat promotora, que justifica la present iniciativa normativa. 
+
+- Data inici consulta: 21 de març de 2024 
+
+- Data finalització consulta: 5 d’abril de 2024 
+
+- Adreça de correu electrònic per recollir les aportacions dels ciutadans: secretaria@castellvelldelcamp.cat 
+
+# **Mònica Farnós Vilanova, secretària interventora** 
+
+Signat electrònicament 
+
+_Plaça de Catalunya, 1 – 43392 Castellvell del Camp (Tarragona) – Tel. 977 855 008 – Fax 977 855 173 – NIF P4304300I ajuntament@castellvelldelcamp.cat_ 
+
+```
+SIGNAT ELECTRÒNICAMENT PER:
+Mònica Farnós Vilanova - DNI ** (TCAT) el dia 19/03/2024 a les 09:32:58
+```
+
+<!-- pàgina 2 -->
+
+|**CODI EXP.**|**NÚM. DOC**|**PAG.**|
+|---|---|---|
+|||2/7|
+
+
+**ORDENANÇA MUNICIPAL SOBRE ELS CRITERIS D’ECOEFICIÈNCIA ENERGÈTICA I MESURES D’ESTALVI I ÚS RACIONAL DE L’AIGUA EN ELS EDIFICIS DEL MUNICIPI DE CASTELLVELL DEL CAMP** 
+
+# **Preàmbul** 
+
+La Constitució Espanyola reconeix el dret de tothom a disposar d’un medi adequat, i l’obligació dels poders públics i, per tant, també dels ens locals, de defensar-lo (art. 46). 
+
+Llei estatal 7/1985, de 2 d’abril, de bases del règim local, atribueix als municipis la potestat de dictar ordenances en l’àmbit de les seves competències (art. 4.1a), entre les quals s’inclou la protecció del medi (art. 25.2.f). Així mateix es reconeix aquesta potestat en la Llei municipal i de règim local de Catalunya (Text refós aprovat pel Decret legislatiu 2/2003, de 28 d’abril, arts. 8.1 a i 66.3.f). 
+
+Dins d'aquest marc de protecció del medi ambient s'insereix la sostenibilitat, l'ecoeficiència energètica i l'estalvi d'aigua, element essencial per a la vida a la terra i per la influència en el medi ambient de la humanització del seu cicle. L'aigua és un element essencial per a la vida dels humans en els nostres pobles i ciutats. Essent com és un bé escàs, cal analitzar i regular el seu ús per tal de racionalitzar-lo i que la seva distribució segueixi criteris de justícia social, solidaritat i responsabilitat. 
+
+És la finalitat d'aquesta ordenança vetllar per la construcció sostenible, ecoeficient i per l'ús racional de l'aigua com a bé escàs que és. A tal efecte, es regulen mecanismes estalviadors d'aigua als habitatges de nova construcció amb l'objecte d’evitar el seu malbaratament. 
+
+Donar una utilització racional a l'aigua equival a estalviar, fent extensa aquesta accepció als conceptes d'aprofitament, reaprofitament i reutilització. D'aquesta manera, per a cada activitat que requereixi consum d'aigua s'ha de destinar aquella amb una qualitat i característiques que corresponguin a l'ús que se'n vol fer. Cal entendre, doncs, aquesta diferenciació de l'aigua en funció de la seva idoneïtat per al consum humà, amb el benentès que podem trobar usos que no requereixin emprar una aigua d'aquestes característiques (com la destinada al rec de parcs i jardins, a la neteja d'interiors, exteriors i eines de treball, o la pròpia per reomplir els dipòsits dels vàters, entre d'altres). 
+
+L'objectiu de la protecció i preservació ambiental no pot ocasionar un perjudici a si mateix, ni en detriment d'un altre com la protecció de la salut de les persones, ni al mateix medi ambient. Per aquest motiu, sota cap concepte s'ha de permetre que aquesta aigua no potable comporti un risc o un perill per a la salut de les persones ni una afecció negativa per al medi ambient. 
+
+La demanda creixent de l'aigua està indissolublement lligada a l'augment del nombre d'habitants, fet que implica la sobreexplotació dels recursos hídrics amb el consegüent greuge per al medi ambient. Per això, cal establir una base normativa que permeti el correcte ús i estalvi d'aquest recurs. Amb aquest objectiu, la present regulació ha d'aplicar-se sobre la base de l'evolució de la tècnica, emprant la millor tecnologia disponible amb materials innocus que afectin el mínimament al medi ambient. 
+
+_Plaça de Catalunya, 1 – 43392 Castellvell del Camp (Tarragona) – Tel. 977 855 008 – Fax 977 855 173 – NIF P4304300I ajuntament@castellvelldelcamp.cat_ 
+
+```
+```
+
+<!-- pàgina 3 -->
+
+**CODI EXP. NÚM. DOC PAG.** <u>3 / 7</u> 
+
+
+Amb la finalitat d'evitar que les pautes actuals en l'edificació comprometin la capacitat de les generacions futures per satisfer les seves pròpies necessitats, l'Ajuntament de Castellvell del Camp ha considerat oportú redactar aquesta ordenança per l'adopció de criteris de sostenibilitat, i d’estalvi d’aigua en les noves construccions d’habitatges, per tal de col·laborar en el procés de canvi social en la manera de concebre, dissenyar, construir i utilitzar els edificis, des de la perspectiva de la recerca de l’equilibri ambiental. 
+
+Atès l'augment progressiu del consum d'aigua dels edificis cal prendre mesures per racionalitzar el consum i la reutilització de l'aigua que sigui aprofitable. 
+
+La construcció i ús d'edificis al nostre entorn, genera més del 40% de les emissions de CO2 a l'atmosfera, i es constata, actualment, un creixement del consum d'energia primària provinent de fonts no renovables que pot ser reduït mitjançant la utilització d'energies renovables. 
+
+Amb la finalitat de fer front a aquesta problemàtica mediambiental, s'ha pensat incidir en els usos d'edificació més habituals fixant uns paràmetres de sostenibilitat i d’estalvi en l’àmbit de l’aigua 
+
+L'ordenança preveu que tots els projectes d’obra nova d'edificació d’habitatges unifamiliar i aparellats han d'integrar criteris, sistemes, tecnologies i mesures d’estalvi d’aigua. 
+
+# **Article 1** 
+
+_Objecte i àmbit d’aplicació_ 
+
+L’objecte d’aquest ordenança és regular la incorporació de paràmetres i la utilització de sistemes d’estalvi d’aigua, com també adequar la qualitat de l’aigua a l’ús que se’n faci en els habitatges de Castellvell del Camp i determinar en quins casos i circumstàncies serà obligatòria. 
+
+L’àmbit d’aplicació recau en tota obra nova d’edificació d’habitatges unifamiliars, aparellats, adossats i en filera. 
+
+Els habitatges unifamiliars de més de 100 m2 han d’incorporar, per a qualsevol ús posterior, exceptuant el consum humà, els següents dispositius: 
+
+- UN SISTEMA D’APROFITAMENT DE LES AIGÜES DE PLUJA 
+
+- UN SISTEMA DE REUTILITZACIÓ DE LES AIGÜES GRISES 
+
+_Plaça de Catalunya, 1 – 43392 Castellvell del Camp (Tarragona) – Tel. 977 855 008 – Fax 977 855 173 – NIF P4304300I_ 
+
+_ajuntament@castellvelldelcamp.cat_ 
+
+```
+```
+
+<!-- pàgina 4 -->
+
+|**CODI EXP.**|**NÚM. DOC**|**PAG.**|
+|---|---|---|
+|||4/7|
+
+
+# **Article 2** 
+
+_Sistema d’aprofitament  d’aigües pluvials_ 
+
+2.1 Els habitatges descrits han de disposar d'una xarxa de sanejament que separi les aigües pluvials de les residuals. Aquesta separació s'ha de mantenir, com a mínim, fins a una arqueta situada al límit de la propietat amb la via pública, el més proper possible a la xarxa general de sanejament. S'admet una única connexió a la xarxa pública en el cas que aquesta no disposi d'un sistema separatiu d'aigües. 
+
+2.2 En tots els nous habitatges que d’acord amb la normativa vigent siguin unifamiliars, aparellats, adossat o en filera, amb una superfície construïda de més de 100 m2, s'haurà de captar i emmagatzemar l'aigua de pluja. 
+
+En concret, es recolliran les aigües pluvials de teulades terrats i zones impermeabilitzades, per destinar-les al rec dels jardins, la neteja d'interiors i exteriors, recarrega de cisternes dels inodors i qualsevol altre ús exceptuant el consum humà. S'haurà de garantir la recollida efectiva de 100 litres d'aigua per cada metre quadrat construït de superfície. Amb una mida mínima de 10 m3. 
+
+# **Article 3** 
+
+_Sistema de reutilització de les aigües grises_ 
+
+3.1. Els habitatges descrits, hauran de disposar d’un sistema destinat a la reutilització de la totalitat de l’aigua procedent de dutxes i banyeres amb l’objectiu d’omplir les cisternes dels inodors. 
+
+3.2. El disseny de les instal·lacions: 
+
+a. El baixant d’aigües procedents de les dutxes i banyeres ha de conduir les aigües fins a un dipòsit amb filtratge que en garanteixi el seu ús per a reomplir les cisternes dels inodors d’acord amb la normativa vigent. 
+
+b. El dipòsit ha de tenir un sobreeixidor i unes vàlvules de buidatge connectades a la xarxa de clavegueram. Així com una entrada d’aigua de xarxa per garantir en tot moment el subministrament d’aigua a les cisternes dels inodors, i incorporar un sistema de trencament de flux per evitar contaminació de la xarxa d’aigua potable o equip de reg. 
+
+c. A l’aigua del dipòsit s’hi ha d’afegir un colorant no tòxic i biodegradable de color que serveix d’indicador de la no-potabilitat de les aigües. 
+
+d. El disseny de la instal·lació ha de garantir que l’aigua dipositada no es pugui confondre amb l’aigua potable i la impossibilitat de contaminar el seu subministrament. Cal, per tant, la instal·lació d’un sistema d’interrupció de flux per no barrejar aquesta aigua amb la potable. 
+
+_Plaça de Catalunya, 1 – 43392 Castellvell del Camp (Tarragona) – Tel. 977 855 008 – Fax 977 855 173 – NIF P4304300I ajuntament@castellvelldelcamp.cat_ 
+
+```
+```
+
+<!-- pàgina 5 -->
+
+|**CODI EXP.**|**NÚM. DOC**|**PAG.**|
+|---|---|---|
+|||5 /7|
+
+
+e. Els sistemes d’aigües grises han d’estar dimensionats de manera tal que permetin, en condicions de normalitat, el subministrament de la totalitat de la demanda diària d’aigua destinada a la descàrrega d’inodors. Es pren com a càlcul de referència, en habitatges unifamiliars amb inodors que disposen de sistemes d’estalvi d’aigua, que el consum mitjà d’aigua a les cisternes dels inodors és d’un mínim de 18-21 l/persona i dia. 
+
+f. En el cas que, per raons de seguretat de subministrament, es prevegi una entrada d’aigua potable al dipòsit d’acumulació d’aigües tractades, aquesta estarà regulada de tal manera que únicament s’activi en situacions d’excepcionals. En qualsevol cas, cal complir la normativa vigent que impossibilita qualsevol contacte entre la xarxa d’aigua potable i les xarxes de recursos no potables. 
+
+g. En qualsevol cas, les instal·lacions han d’acomplir allò que estableix el Codi Tècnic de l’Edificació. 
+
+# **Article 4** 
+
+# _Projecte_ 
+
+4.1 En el projecte, s'especificaran les disposicions adoptades per assolir els paràmetres d’estalvi d’aigua que figuren en aquesta ordenança, amb memòria justificativa del seu compliment a efectes d'autorització de llicència municipal. 
+
+4.2 La documentació justificativa del compliment dels paràmetres, així com les recomanacions adreçades a l'usuari referents a l'ús i manteniment de l'edifici i de les instal·lacions, formaran part del llibre de l'edifici. 
+
+# **Article 5** 
+
+# _Llicència d’obres_ 
+
+5.1 Les sol·licituds de llicències d’obres hauran de complir les previsions contingudes en aquesta Ordenança. 
+
+5.2 A tal efecte, les llicències hauran de ser examinades pels serveis tècnics de l’Ajuntament, els quals emetran l’informe corresponent. 
+
+# **Article 6** 
+
+_Millors tecnologies disponibles_ 
+
+L’aplicació d’aquesta Ordenança es farà, en cada cas, d’acord amb la millor tecnologia disponible. Amb aquesta finalitat, els projectes presentats en cada moment es podran adaptar als canvis tecnològics que s’hagin produït i incorporar les darreres novetats tècniques, una vegada s’hagi informat al servei d’urbanisme municipal. 
+
+_Plaça de Catalunya, 1 – 43392 Castellvell del Camp (Tarragona) – Tel. 977 855 008 – Fax 977 855 173 – NIF P4304300I ajuntament@castellvelldelcamp.cat_ 
+
+```
+```
+
+<!-- pàgina 6 -->
+
+**CODI EXP. NÚM. DOC PAG.** <u>6 / 7</u> 
+
+
+# **Article 7** 
+
+# _Control i manteniment_ 
+
+# 7.1 Control: 
+
+Els serveis tècnics municipals controlaran la correcta instal·lació i el bon funcionament de tots els sistemes plantejats per complir amb aquesta Ordenança com a condició prèvia a l’obtenció de la llicència de primera ocupació. Tanmateix, si es comprova que una instal·lació o el seu funcionament no s’ajusta a aquesta Ordenança, l’òrgan municipal competent practicarà els requeriments que siguin procedents per aconseguir l’ajustament i, arribat el cas, imposarà les sancions corresponents que procedeixin de conformitat amb la normativa urbanística d’aplicació. 
+
+# 7.2 Manteniment: 
+
+El/s titular/s o responsable/s d’edificis i construccions estarà/n obligat/s a realitzar les operacions de manteniment i reparació per mantenir els diversos sistemes en perfecte estat de funcionament, eficiència i eficàcia. Els serveis tècnics municipals podran efectuar controls i revisions per assegurar la correcta conservació dels sistemes instal·lats. 
+
+# **Article 8** 
+
+_Impacte visual_ 
+
+8.1 L'òrgan municipal competent ha de verificar l'adequació de les instal·lacions a les normes urbanístiques i valorar-ne la integració arquitectònica, tant com els possibles beneficis i perjudicis ambientals. 
+
+8.2 Totes les actuacions en els edificis necessàries per aplicar aquesta ordenança han de preveure les mesures adequades per integrar-se correctament en el conjunt, a fi d'evitar un impacte visual indesitjable. 
+
+# **Article 9** 
+
+# _Definicions_ 
+
+A efectes d'aquesta Ordenança caldrà entendre per: 
+
+- Sistemes de captació d'aigua de pluja: Tots aquells mecanismes i instal·lacions que garanteixin la recollida i emmagatzematge de l'aigua procedent de la pluja. 
+
+- Sistemes d'aigües grises: Tots aquells mecanismes i instal·lacions que garanteixin la reutilització mitjançant la reconducció de les aigües de banyeres i dutxes per a omplir les cisternes dels vàters. 
+
+_Plaça de Catalunya, 1 – 43392 Castellvell del Camp (Tarragona) – Tel. 977 855 008 – Fax 977 855 173 – NIF P4304300I ajuntament@castellvelldelcamp.cat_ 
+
+```
+```
+
+<!-- pàgina 7 -->
+
+**CODI EXP. NÚM. DOC PAG.** 7 / 7 
+
+
+# **Disposició transitòria primera** 
+
+Aquesta ordenança municipal afecta a totes les sol·licituds de llicència d'edificació realitzades des del moment de la seva entrada en vigor. Les sol·licituds de llicències sol·licitades amb anterioritat a l'entrada en vigor de la present ordenança municipal es tramitaran d'acord amb l'anterior normativa municipal. 
+
+- - - - - - - - - 
+
+_Plaça de Catalunya, 1 – 43392 Castellvell del Camp (Tarragona) – Tel. 977 855 008 – Fax 977 855 173 – NIF P4304300I ajuntament@castellvelldelcamp.cat_ 
+
+```
+```
+

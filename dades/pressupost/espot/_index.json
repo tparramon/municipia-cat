@@ -4,7 +4,7 @@
   "nom": "Espot",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://espot.ddl.net",
+  "web": "https://espot.ddl.net",
   "slug_portal": "espot"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/espot/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 151,
   "amb_text": 151,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 172,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-c6b278",

@@ -21,8 +21,8 @@ organigrama 11a legislatura.png
 
 | Nom | Funcions | Correu-e |
 | --- | --- | --- |
-| MARIA TRULLOLS ROSELLÓ MARIONA PASTÓ VIDAL | Agrupació Secretaria-intervenció Bellpuig-Preixana Secret. Acctal. | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a8dbcdcbdacddcc9dac1c9e8cacdc4c4d8ddc1cf86cbc9dc) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| MARIA TRULLOLS ROSELLÓ | Tresorer/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7506101607100114071c14351710191905001c125b161401) |
+| MARIA TRULLOLS ROSELLÓ MARIONA PASTÓ VIDAL | Agrupació Secretaria-intervenció Bellpuig-Preixana Secret. Acctal. | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#70031513021504110219113012151c1c000519175e131104) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| MARIA TRULLOLS ROSELLÓ | Tresorer/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ff8c9a9c8d9a8b9e8d969ebf9d9a93938f8a9698d19c9e8b) |
 
 Serveis Socials
 
@@ -52,5 +52,5 @@ Llar d’infants (Cicle experimental: Implantació del primer cicle de l'educaci
 
 | Nom | Funcions | Correu-e |
 | --- | --- | --- |
-| MARIA TRULLOLS ROSELLÓ MARIONA PASTÓ VIDAL | Agrupació Secretaria-intervenció Bellpuig-Preixana Secret. Acctal. | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a8dbcdcbdacddcc9dac1c9e8cacdc4c4d8ddc1cf86cbc9dc) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
-| MARIA TRULLOLS ROSELLÓ | Tresorer/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7506101607100114071c14351710191905001c125b161401) |
+| MARIA TRULLOLS ROSELLÓ MARIONA PASTÓ VIDAL | Agrupació Secretaria-intervenció Bellpuig-Preixana Secret. Acctal. | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#70031513021504110219113012151c1c000519175e131104) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+| MARIA TRULLOLS ROSELLÓ | Tresorer/a | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ff8c9a9c8d9a8b9e8d969ebf9d9a93938f8a9698d19c9e8b) |

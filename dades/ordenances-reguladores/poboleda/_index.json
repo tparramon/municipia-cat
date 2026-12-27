@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/poboleda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 32,
-  "amb_text": 31,
-  "sense_document": 1,
+  "amb_text": 32,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 71,
-  "ocr": 0
+  "pagines": 72,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-1af00f",
@@ -126,19 +128,19 @@
    "titol": "Pla d'igualtat intern",
    "data": "2025-07-18",
    "url": "http://tauler.seu-e.cat/detall?idEns=4311290004&idEdicte=578400",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/68355c43-9b1d-4c56-a108-fcdd8df40d3c/info?ens=4311290004",
+   "fitxer": "documents/OR-2025-b55d6e.md",
+   "pagines": 1,
+   "paraules": 334,
+   "sha256": "b909bcad9804c7e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/19843406"
   },
   {
    "id": "OR-2024-afc398",
@@ -179,12 +181,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16275689"
   },
   {
-   "id": "OR-2023-c8fe2e",
+   "id": "OR-2023-2f4381",
    "titol": "Pla de protecció civil",
    "data": "2023-01-02",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230102&anyp=2022&num=12377&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230102&anyp=2022&num=12377&v=i",
-   "fitxer": "documents/OR-2023-c8fe2e.md",
+   "url": "https://www.dipta.cat/bopt/web/anunci/175418/pla-de-prevencio-d-incendis-forestals-al-municipi-aprovacio-inicial-ajuntament-poboleda",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/175418",
+   "fitxer": "documents/OR-2023-2f4381.md",
    "pagines": 1,
    "paraules": 127,
    "sha256": "6c56255b49ff8d3e",
@@ -274,12 +276,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6895472"
   },
   {
-   "id": "OR-2020-82745a",
+   "id": "OR-2020-73c972",
    "titol": "Pla de protecció civil — Aprovació inicial — Document Únic de Protecció Civil Municipal (DUPROCIM) (BOPT 0)",
    "data": "2020-07-15",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200715&anyp=2020&num=04487&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200715&anyp=2020&num=04487&v=i",
-   "fitxer": "documents/OR-2020-82745a.md",
+   "url": "https://www.dipta.cat/bopt/web/anunci/61261/document-unic-de-proteccio-civil-municipal-duprocim-aprovacio-ajuntament-poboleda",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/61261",
+   "fitxer": "documents/OR-2020-73c972.md",
    "pagines": 1,
    "paraules": 177,
    "sha256": "c3662beb7832af79",

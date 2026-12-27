@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/nalec/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 41,
-  "publicacions": 13,
-  "publicacions_text": 13,
-  "amb_text": 13
+  "pagines": 46,
+  "publicacions": 14,
+  "publicacions_text": 14,
+  "amb_text": 14
  },
  "exercicis": [
   2025,
@@ -569,6 +569,55 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 212
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2a5fb2",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (6, 7 i 14) (BOPL 245)",
+   "data": "2026-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010994.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010994.pdf",
+   "fitxer": "documents/OF-2026-2a5fb2.md",
+   "pagines": 5,
+   "paraules": 1278,
+   "sha256": "630adf27a90abd61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22421804",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "6"
+     ],
+     "TX-OVP-MATERIALS": [
+      "14"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (6, 7 i 14)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
     }
    }
   }

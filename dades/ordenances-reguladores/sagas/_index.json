@@ -4,7 +4,7 @@
   "nom": "Sagàs",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.sagas.cat",
+  "web": "https://www.sagas.cat",
   "slug_portal": "sagas"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/sagas/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 21,
   "amb_text": 17,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 4,
   "pagines": 90,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-b5d0eb",
@@ -350,10 +352,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/384372"
   },
   {
-   "id": "OR-2011-6aa89d",
+   "id": "OR-2011-ac3c1a",
    "titol": "Reglament del Servei d'Arxiu Municipal — Aprovació inicial (DOGC 5888)",
    "data": "2011-05-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110527/11143117.pdf&c83fa634c4418924e674734dc3c4aa01467d4cce00e5261a3731b258d4dd0e2b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110527/11143117.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -361,7 +363,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110527/11143117.pdf&c83fa634c4418924e674734dc3c4aa01467d4cce00e5261a3731b258d4dd0e2b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110527/11143117.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110527/11143117.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -369,10 +371,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-3f7782",
+   "id": "OR-2008-2ca3a7",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2008-06-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080611/BOPB_20080611_049_049.pdf&1f201bcf097d3be4681e861e22464f459cb8b1029a1a72be0fd617cb937cb90c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080611/BOPB_20080611_049_049.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -380,7 +382,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080611/BOPB_20080611_049_049.pdf&1f201bcf097d3be4681e861e22464f459cb8b1029a1a72be0fd617cb937cb90c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080611/BOPB_20080611_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080611/BOPB_20080611_049_049.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -388,10 +390,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2004-5440e6",
+   "id": "OR-2004-a8a4e6",
    "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions; de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats",
    "data": "2004-03-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/03/20040317/DOGC_20040317_153_154.pdf&02d6f911776b6e2a8710d8192fad1265d36945d0edf68f93b5f29c1c098494ec",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/03/20040317/DOGC_20040317_153_154.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -399,7 +401,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/03/20040317/DOGC_20040317_153_154.pdf&02d6f911776b6e2a8710d8192fad1265d36945d0edf68f93b5f29c1c098494ec (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/03/20040317/DOGC_20040317_153_154.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/03/20040317/DOGC_20040317_153_154.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -407,10 +409,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2004-57c6e0",
+   "id": "OR-2004-79caca",
    "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions; de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats — Aprovació inicial d'adhesió (BOPB 64)",
    "data": "2004-03-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040315/BOPB_20040315_076_076.pdf&fbcdcbf5d9766a3ed2f745f1f8bec7bf89c900ccfd76eac67cec142305fbd3e4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040315/BOPB_20040315_076_076.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -418,7 +420,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040315/BOPB_20040315_076_076.pdf&fbcdcbf5d9766a3ed2f745f1f8bec7bf89c900ccfd76eac67cec142305fbd3e4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040315/BOPB_20040315_076_076.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040315/BOPB_20040315_076_076.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

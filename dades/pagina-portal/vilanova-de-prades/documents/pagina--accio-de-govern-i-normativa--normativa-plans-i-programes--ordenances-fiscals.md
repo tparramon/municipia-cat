@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43168"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/vilanovadeprades/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 133
+paraules: 190
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Núm. 1 Impost sobre Béns Immobles.pdf](https://seu-e.cat/documents/1658702/5038445/N%C3%BAm.+1+Impost+sobre+B%C3%A9ns+Immobles.pdf/995e3e5d-8287-4b5e-a81a-63ffeba4e3b3)
 
@@ -41,4 +41,8 @@ motor: "3"
 
 - [Descarrega Núm. 14 Taxa cementiri municipal.pdf](https://seu-e.cat/documents/1658702/5038445/N%C3%BAm.+14+Taxa+cementiri+municipal.pdf/9f389d5f-151f-4301-b26d-d30692b002d5)
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/vilanovadeprades/indicadors-de-transparencia)
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22389993) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18329714) | True |
+| Ordenances fiscals per a l'any 2024 | 2023-12-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16237208) | True |

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 65
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment, el portal de la Transparència de l'Ajuntament de Cantallops no ha estat auditat per cap ens autònom, ni oficial.
 

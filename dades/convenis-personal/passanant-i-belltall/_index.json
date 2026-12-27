@@ -4,7 +4,7 @@
   "nom": "Passanant i Belltall",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.passanantibelltall.cat",
+  "web": "https://passanantibelltall.cat",
   "slug_portal": "passanantibelltall"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/passanantibelltall/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 1,
   "amb_text": 0,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 0,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CV-2021-b45aaf",
@@ -42,7 +44,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

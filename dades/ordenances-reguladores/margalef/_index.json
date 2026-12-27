@@ -4,7 +4,7 @@
   "nom": "Margalef",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.margalef.altanet.org",
+  "web": "https://margalef.altanet.org",
   "slug_portal": "margalef"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/margalef/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 27,
   "amb_text": 25,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 122,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-e9540c",
@@ -502,10 +504,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6300840"
   },
   {
-   "id": "OR-2007-6d90cb",
+   "id": "OR-2007-b4bdb7",
    "titol": "Ordenança municipal per a la gestió de residus de la construcció",
    "data": "2007-12-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071231/BOPT_20071231_008_008.pdf&12ee8bd8e421d18985240d55d9336800d57084bdd59b51a120dd5a73d7c182d9",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071231/BOPT_20071231_008_008.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -513,7 +515,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071231/BOPT_20071231_008_008.pdf&12ee8bd8e421d18985240d55d9336800d57084bdd59b51a120dd5a73d7c182d9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071231/BOPT_20071231_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071231/BOPT_20071231_008_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -521,10 +523,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2007-b0e192",
+   "id": "OR-2007-adb54d",
    "titol": "Ordenança municipal per a la gestió de residus de la construcció — Aprovació inicial d'adhesió (BOPT 266)",
    "data": "2007-11-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071116/BOPT_20071116_020_020.pdf&05ffd6354a7e2f71080755bd09fcac44a3e25edf85dbf57cb5c4c7e5aa3a6059",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071116/BOPT_20071116_020_020.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -532,7 +534,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071116/BOPT_20071116_020_020.pdf&05ffd6354a7e2f71080755bd09fcac44a3e25edf85dbf57cb5c4c7e5aa3a6059 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071116/BOPT_20071116_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071116/BOPT_20071116_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

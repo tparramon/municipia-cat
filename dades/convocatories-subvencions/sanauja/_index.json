@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25191",
+  "nom": "Sanaüja",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://www.sanauja.cat",
+  "slug_portal": "sanauja"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/sanauja/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2023-f40073",
+   "titol": "Concurs engalanament Nadalenc",
+   "data": "2023-12-05",
+   "url": "https://cido.diba.cat/subvencions/16510461",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

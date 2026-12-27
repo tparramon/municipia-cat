@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/vilanovadeprades/govern-obert-i-transparencia/inf
 data: "2026-11-21"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 56
+paraules: 73
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Indicadors de transparència](https://seu-e.cat/ca/web/vilanovadeprades/indicadors-de-transparencia)
-
 | Nom de l'ens dependent | Tipus ens dependent | Web ens dependent | Tipus relació | Descripció tipus pare | Nom complert pare | Codi INE ens fill | Enllaç | Més informació | Prioritat |
-|---|---|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | No n'hi ha cap |  |

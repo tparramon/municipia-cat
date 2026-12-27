@@ -4,7 +4,7 @@
   "nom": "Cabacés",
   "comarca": "Priorat",
   "provincia": "Tarragona",
-  "web": "http://www.cabaces.altanet.org",
+  "web": "https://cabaces.altanet.org",
   "slug_portal": "cabaces"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/cabaces/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 14,
-  "amb_text": 12,
-  "sense_document": 2,
+  "amb_text": 14,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 38,
-  "ocr": 0
+  "pagines": 177,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-1694d1",
@@ -50,19 +52,19 @@
    "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (TA 0)",
    "data": "2025-10-31",
    "url": "https://tauler.seu-e.cat/detall?idEns=4303500000&idEdicte=594869",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/2749d1a3-598b-4a30-b3b4-c66a30267ad3/info?ens=4303500000",
+   "fitxer": "documents/OR-2025-bc0870.md",
+   "pagines": 133,
+   "paraules": 30684,
+   "sha256": "082ef86d616f320e",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "26 de 133 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 133,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/10927847"
   },
   {
    "id": "OR-2025-de317f",
@@ -126,19 +128,19 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19",
    "data": "2020-03-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=243903&idens=4303500000",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/e22a9f8e-2b53-436c-afd9-d5cbd20d2403/info?ens=4303500000",
+   "fitxer": "documents/OR-2020-5fd67e.md",
+   "pagines": 6,
+   "paraules": 1739,
+   "sha256": "b710ea2b1528b78f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9974126"
   },
   {
    "id": "OR-2019-efd8f2",

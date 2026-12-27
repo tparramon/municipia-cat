@@ -4,7 +4,7 @@
   "nom": "Llimiana",
   "comarca": "Pallars Jussà",
   "provincia": "Lleida",
-  "web": "http://llimiana.ddl.net",
+  "web": "https://www.llimiana.cat",
   "slug_portal": "llimiana"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/llimiana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 17,
   "amb_text": 15,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 162,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-9e871f",
@@ -331,10 +333,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6202855"
   },
   {
-   "id": "OR-2011-b458e6",
+   "id": "OR-2011-a37251",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2011-04-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110407/BOPL_20110407_034_034.pdf&f73dcad17d6d866112dc2357f3116caef2e0a8322d09cb69a4012b28cc0dffb4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110407/BOPL_20110407_034_034.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -342,7 +344,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110407/BOPL_20110407_034_034.pdf&f73dcad17d6d866112dc2357f3116caef2e0a8322d09cb69a4012b28cc0dffb4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110407/BOPL_20110407_034_034.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110407/BOPL_20110407_034_034.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

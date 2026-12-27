@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/lapoblademassaluca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 6,
   "amb_text": 5,
-  "sense_document": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 38,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2024-02e745",
@@ -37,8 +39,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "estat": "error",
+   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=539952&idens=4311070005",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

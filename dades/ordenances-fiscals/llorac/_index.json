@@ -4,7 +4,7 @@
   "nom": "Llorac",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.llorac.altanet.org",
+  "web": "https://www.llorac.cat",
   "slug_portal": "llorac"
  },
  "font": {
@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/llorac/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2027
   ],
-  "pagines": 9,
-  "publicacions": 7,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "pagines": 10,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2025,
@@ -274,6 +274,42 @@
     "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "Taxa de servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-01737a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa de servei de recollida d'escombraries (BOPT 0)",
+   "data": "2026-12-18",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367809",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367809",
+   "fitxer": "documents/OF-2026-01737a.md",
+   "pagines": 1,
+   "paraules": 397,
+   "sha256": "b8fa51193cfcddc9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22259528",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "Taxa de servei de recollida d'escombraries",
     "butlleti": {

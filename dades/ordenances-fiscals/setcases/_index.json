@@ -4,7 +4,8 @@
   "nom": "Setcases",
   "comarca": "Ripollès",
   "provincia": "Girona",
-  "web": "http://www.setcases.cat"
+  "web": "http://www.setcases.cat",
+  "slug_portal": "setcases"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,406 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 9,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-17d5e7",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 10, taxa pel servei de recollida i tractament de deixalles i OF núm. 13, taxes per la utilització privativa i/o l'aprofitament especial del domini públic local (BOPG 216)",
+   "data": "2023-11-10",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/216/202321609571.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/216/202321609571.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/216/202321609571.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "13"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa pel servei de recollida i tractament de deixalles i OF núm. 13, taxes per la utilització privativa i/o l'aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2024-04a0bc",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 10, taxa pel servei de recollida i tractament de deixalles (BOPG 2)",
+   "data": "2024-01-03",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242017.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242017.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/2/20242017.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa pel servei de recollida i tractament de deixalles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 2
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2c1a1f",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 12, taxa del subministrament d'aigua i OF núm. 13, taxes per la utilització privativa i/o l'aprofitament especial del domini públic local, apartats C, E i F (BOPG 15)",
+   "data": "2024-01-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150280.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150280.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/15/2024150280.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "13"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa del subministrament d'aigua i OF núm. 13, taxes per la utilització privativa i/o l'aprofitament especial del domini públic local, apartats C, E i F",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 15
+    }
+   }
+  },
+  {
+   "id": "OF-2024-fa78d3",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 13, taxes per la utilització privativa o per a l'aprofitament especial del domini públic local (BOPG 34)",
+   "data": "2024-02-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/34/20243401156.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/34/20243401156.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/34/20243401156.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "13"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, taxes per la utilització privativa o per a l'aprofitament especial del domini públic local",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 34
+    }
+   }
+  },
+  {
+   "id": "OF-2024-53aae4",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — OF núm. 12, taxa del subministrament d'aigua i OF núm. 13, taxes per la utilització privativa i/o l'aprofitament especial del domini públic local, apartats C, E i F (BOPG 60)",
+   "data": "2024-03-25",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/60/20246002234.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/60/20246002234.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/60/20246002234.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "12"
+     ],
+     "TX-EQUIPAMENTS": [
+      "13"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "OF núm. 12, taxa del subministrament d'aigua i OF núm. 13, taxes per la utilització privativa i/o l'aprofitament especial del domini públic local, apartats C, E i F",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 60
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c93909",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 13, tarifes de la taxa per l'ocupació de terrenys d'ús públic amb materials de construcció, runes, tanques, puntals, bastides i altres instal·lacions anàlogues i a la taxa per l'obertura de sondatges o rases en la via pública, així com del règim de les fiances exigibles per a la cessió de material municipal (taules, cadires, etc) (BOPG 199)",
+   "data": "2024-10-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908764.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908764.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908764.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS",
+     "TX-RASES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 13, tarifes de la taxa per l'ocupació de terrenys d'ús públic amb materials de construcció, runes, tanques, puntals, bastides i altres instal·lacions anàlogues i a la taxa per l'obertura de sondatges o rases en la via pública, així com del règim de les fiances exigibles per a la cessió de ma",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 199
+    }
+   }
+  },
+  {
+   "id": "OF-2024-207a4b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres (BOPG 199)",
+   "data": "2024-10-15",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908769.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908769.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/199/202419908769.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 199
+    }
+   }
+  },
+  {
+   "id": "OF-2024-2a2251",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3, impost sobre construccions, instal·lacions i obres (BOPG 240)",
+   "data": "2024-12-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010848.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010848.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/240/2024240010848.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6c6564",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 13, tarifes de la taxa per l'ocupació de terrenys d'ús públic amb materials de construcció, runes, tanques, puntals, bastides i altres instal·lacions anàlogues i a la taxa per l'obertura de sondatges o rases en la via pública, així com del règim de les fiances exigibles per a la cessió de material municipal (taules, cadires, etc) (BOPG 242)",
+   "data": "2024-12-18",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010978.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010978.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/242/2024242010978.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS",
+     "TX-RASES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 13, tarifes de la taxa per l'ocupació de terrenys d'ús públic amb materials de construcció, runes, tanques, puntals, bastides i altres instal·lacions anàlogues i a la taxa per l'obertura de sondatges o rases en la via pública, així com del règim de les fiances exigibles per a la cessió de ma",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 242
+    }
+   }
+  }
+ ]
 }

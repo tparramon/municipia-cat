@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 474,
   "pagines": 135,
   "pagines_text": 28,
   "documents": 339,
-  "documents_text": 284,
+  "documents_text": 285,
   "sense_text": 107,
-  "errors": 53,
-  "paraules": 573743,
+  "errors": 52,
+  "paraules": 574146,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 23,
   "seccions_antigues": 1,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 1210
+  "pagines_pdf": 1211
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5eea11",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2026/397a3667-2ec1-47ee-ad05-53e43041dcb5/ACTA%20PLE%2001_2026%2005_02_2026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2026/397a3667-2ec1-47ee-ad05-53e43041dcb5/ACTA%20PLE%2001_2026%2005_02_2026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1229,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "8ab628474afd7d56ed242fbd7be5e403c53b546a2c4f30ae8873d707e517fd20",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5eea11.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--992fea",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--992fea.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5eea11",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25001",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2026/397a3667-2ec1-47ee-ad05-53e43041dcb5/ACTA%20PLE%2001_2026%2005_02_2026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2026/397a3667-2ec1-47ee-ad05-53e43041dcb5/ACTA%20PLE%2001_2026%2005_02_2026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1229,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8ab628474afd7d56ed242fbd7be5e403c53b546a2c4f30ae8873d707e517fd20",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5eea11.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fba1d4",
@@ -2282,24 +2282,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2405ef.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09f0d7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2025/7750d990-1a42-4bcb-a06c-bc231d82449f/ACTA%20PLE%2006_2025%2020_10_2025.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2025/7750d990-1a42-4bcb-a06c-bc231d82449f/ACTA%20PLE%2006_2025%2020_10_2025.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3972,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "9610deebc64cea175750f194c6db8a3dfb1f30a4c7f9b78beeaba969dc5fc289",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09f0d7.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2186fc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2316,6 +2298,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2186fc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36de89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25001",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2025/f232fd71-b2e2-48c5-9335-8e97bc4b11d8/ACTA%20PLE%2003_2025%2029_04_2025.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2025/f232fd71-b2e2-48c5-9335-8e97bc4b11d8/ACTA%20PLE%2003_2025%2029_04_2025.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5329,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "7bbfb75fcddeae53059c9c5650ae64ca362525f30b19d3b3dbe33ff19cc18f69",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36de89.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--10ba56",
@@ -2390,24 +2390,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--140ced.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36de89",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2025/f232fd71-b2e2-48c5-9335-8e97bc4b11d8/ACTA%20PLE%2003_2025%2029_04_2025.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2025/f232fd71-b2e2-48c5-9335-8e97bc4b11d8/ACTA%20PLE%2003_2025%2029_04_2025.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5329,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "7bbfb75fcddeae53059c9c5650ae64ca362525f30b19d3b3dbe33ff19cc18f69",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36de89.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--523bbb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2424,6 +2406,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--523bbb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a631f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25001",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2024/35ac23dd-e7e7-40d3-8fd9-a5b0a0202c6c/ACTA%20PLE-09-11102024.pdf",
+   "data": "2024-10-11",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2024/35ac23dd-e7e7-40d3-8fd9-a5b0a0202c6c/ACTA%20PLE-09-11102024.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 4731,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "4839a9bf063dff7f51d4c3158ded4a6190213676e3b7eaea38eaff1d0bf698b5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a631f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4e4f71",
@@ -2519,22 +2519,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5dab58.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a631f",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7412e8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25001",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2024/35ac23dd-e7e7-40d3-8fd9-a5b0a0202c6c/ACTA%20PLE-09-11102024.pdf",
-   "data": "2024-10-11",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2024/35ac23dd-e7e7-40d3-8fd9-a5b0a0202c6c/ACTA%20PLE-09-11102024.pdf",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2024/da541023-de5b-4bd5-b7e1-099491ced614/ACTA%20PLE-03-13052024.pdf",
+   "data": "2024-05-13",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2024/da541023-de5b-4bd5-b7e1-099491ced614/ACTA%20PLE-03-13052024.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4731,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "4839a9bf063dff7f51d4c3158ded4a6190213676e3b7eaea38eaff1d0bf698b5",
+   "paraules": 2417,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "2f677fbb2f170a30d16fd83fd227a9466ad3893dcee6d25a708535b2c933d5b1",
    "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a631f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7412e8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--892679",
@@ -2756,25 +2757,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--17dfdd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7412e8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2024/da541023-de5b-4bd5-b7e1-099491ced614/ACTA%20PLE-03-13052024.pdf",
-   "data": "2024-05-13",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2024/da541023-de5b-4bd5-b7e1-099491ced614/ACTA%20PLE-03-13052024.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2417,
-   "pagines": 8,
-   "extraccio": "mixt",
-   "sha256": "2f677fbb2f170a30d16fd83fd227a9466ad3893dcee6d25a708535b2c933d5b1",
-   "format": "pdf",
-   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7412e8.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9e1943",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2791,6 +2773,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9e1943.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--017b58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25001",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2022/fcb453fc-5d6b-4788-acc2-a41b7d138c15/ACTA%20PLE-04-03112022.pdf",
+   "data": "2022-11-03",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2022/fcb453fc-5d6b-4788-acc2-a41b7d138c15/ACTA%20PLE-04-03112022.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3628,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "e76d707d79dd37479a9d3288b29145c6d0d943ea5ae2a5087581099967d2121a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--017b58.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--078d0b",
@@ -2865,22 +2865,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87a52d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--017b58",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc2a43",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25001",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2022/fcb453fc-5d6b-4788-acc2-a41b7d138c15/ACTA%20PLE-04-03112022.pdf",
-   "data": "2022-11-03",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2022/fcb453fc-5d6b-4788-acc2-a41b7d138c15/ACTA%20PLE-04-03112022.pdf",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2021/6f7ec807-cd3b-4156-9ab6-1ba18b63955c/ACTA%20PLE-05-24092021.pdf",
+   "data": "2021-09-24",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2021/6f7ec807-cd3b-4156-9ab6-1ba18b63955c/ACTA%20PLE-05-24092021.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3628,
-   "pagines": 9,
+   "paraules": 1222,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "e76d707d79dd37479a9d3288b29145c6d0d943ea5ae2a5087581099967d2121a",
+   "sha256": "54b2dcbcc3b37d883fea11e8818daea31c3fcce6c97d39af337955d1b58c56df",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--017b58.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc2a43.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0626d",
@@ -2899,24 +2899,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0626d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc2a43",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2021/6f7ec807-cd3b-4156-9ab6-1ba18b63955c/ACTA%20PLE-05-24092021.pdf",
-   "data": "2021-09-24",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2021/6f7ec807-cd3b-4156-9ab6-1ba18b63955c/ACTA%20PLE-05-24092021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1222,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "54b2dcbcc3b37d883fea11e8818daea31c3fcce6c97d39af337955d1b58c56df",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fc2a43.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--335355",
@@ -3028,24 +3010,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--03d42e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e510da",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2019/eb634982-250f-4dca-abde-8aa5204baa44/Acta%2020%20Desembre%202019.pdf",
-   "data": "2019",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2019/eb634982-250f-4dca-abde-8aa5204baa44/Acta%2020%20Desembre%202019.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e20aff",
-   "paraules": 1117,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "cc8a6660bcaa98039684a3d190f1391c0dda611c3a805344d79f6d480093a420",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e20aff)."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e20aff",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3062,6 +3026,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e20aff.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e510da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25001",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2019/eb634982-250f-4dca-abde-8aa5204baa44/Acta%2020%20Desembre%202019.pdf",
+   "data": "2019",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2019/eb634982-250f-4dca-abde-8aa5204baa44/Acta%2020%20Desembre%202019.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e20aff",
+   "paraules": 1117,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "cc8a6660bcaa98039684a3d190f1391c0dda611c3a805344d79f6d480093a420",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e20aff)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1c3332",
@@ -3082,24 +3064,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1c3332.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--405a3d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2019/6c2114ec-81bd-4ab8-add8-edfef2d07679/acta%2010%20d%27octubre%202019.pdf",
-   "data": "2019",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2019/6c2114ec-81bd-4ab8-add8-edfef2d07679/acta%2010%20d%27octubre%202019.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 423,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "43f2e0c0e170f2a65b3cbac81a6c91a6821119b9fc81b9c16417130bec3e0834",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--405a3d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a12f39",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3116,6 +3080,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a12f39.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--405a3d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25001",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2019/6c2114ec-81bd-4ab8-add8-edfef2d07679/acta%2010%20d%27octubre%202019.pdf",
+   "data": "2019",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2019/6c2114ec-81bd-4ab8-add8-edfef2d07679/acta%2010%20d%27octubre%202019.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 423,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "43f2e0c0e170f2a65b3cbac81a6c91a6821119b9fc81b9c16417130bec3e0834",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--405a3d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--258987",
@@ -3445,24 +3427,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f84687.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed48f3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2018/d81766dc-a6bc-490d-af78-4376b4ad6b42/acta%205%20de%20mar%e7.pdf",
-   "data": "2018",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2018/d81766dc-a6bc-490d-af78-4376b4ad6b42/acta%205%20de%20mar%e7.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4511,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "a5dc52903c89fd56124c3d8231d460663a1456f8cc7c61868bb0582e4c013e0f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed48f3.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9cb79a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3480,6 +3444,24 @@
    "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9cb79a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed48f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25001",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2018/d81766dc-a6bc-490d-af78-4376b4ad6b42/acta%205%20de%20mar%e7.pdf",
+   "data": "2018",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2018/d81766dc-a6bc-490d-af78-4376b4ad6b42/acta%205%20de%20mar%e7.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 4511,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "a5dc52903c89fd56124c3d8231d460663a1456f8cc7c61868bb0582e4c013e0f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed48f3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3693e7",
@@ -3861,25 +3843,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--67128c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3c817a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25001",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2015/b7ad5961-64be-4996-8045-2a33a8c6b053/acta%2020-08-2015%20abella.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2015/b7ad5961-64be-4996-8045-2a33a8c6b053/acta%2020-08-2015%20abella.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b84502",
-   "paraules": 2877,
-   "pagines": 7,
-   "extraccio": "ocr",
-   "sha256": "595175e17b18195cf97b723ce952ef525fff5589b5ecd84be91a4921f18c26fc",
-   "format": "pdf",
-   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b84502)."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b84502",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3899,23 +3862,41 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b84502.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed6b83",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3c817a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25001",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/2500190004/2015/6cb2e501-f737-478e-8669-ac58cff55c5a/acta%206-7-2015%20Abella.pdf",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2015/b7ad5961-64be-4996-8045-2a33a8c6b053/acta%2020-08-2015%20abella.pdf",
    "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/2500190004/2015/6cb2e501-f737-478e-8669-ac58cff55c5a/acta%206-7-2015%20Abella.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 680,
-   "pagines": 3,
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2015/b7ad5961-64be-4996-8045-2a33a8c6b053/acta%2020-08-2015%20abella.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b84502",
+   "paraules": 2877,
+   "pagines": 7,
    "extraccio": "ocr",
-   "sha256": "91dd91e44e90c29c71ec04f108361bf687903cad4952cc1c208e101728f0df8b",
+   "sha256": "595175e17b18195cf97b723ce952ef525fff5589b5ecd84be91a4921f18c26fc",
    "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b84502)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09f0d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25001",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2025/7750d990-1a42-4bcb-a06c-bc231d82449f/ACTA%20PLE%2006_2025%2020_10_2025.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2025/7750d990-1a42-4bcb-a06c-bc231d82449f/ACTA%20PLE%2006_2025%2020_10_2025.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3972,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "9610deebc64cea175750f194c6db8a3dfb1f30a4c7f9b78beeaba969dc5fc289",
+   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed6b83.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09f0d7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4313d5",
@@ -4754,25 +4735,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--caf321.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--423a63",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25001",
-   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari de cobrança de L'IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 39)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_39_1505",
-   "data": "2020-02-26",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_39_1505",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/9824886",
-   "paraules": 1789,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f91a034a73d3080aaf6d9853a9132a8a6f8fd83592d72a5a55b83bdda01a313e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--423a63.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cefa56",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4790,6 +4752,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cefa56.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--423a63",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25001",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari de cobrança de L'IVTM / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 39)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_39_1505",
+   "data": "2020-02-26",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_39_1505",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/9824886",
+   "paraules": 1789,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f91a034a73d3080aaf6d9853a9132a8a6f8fd83592d72a5a55b83bdda01a313e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--423a63.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--3ddef4",
@@ -5438,25 +5419,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0258dd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--76fa6d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25001",
-   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Calendari de 3a cobrança de l'impost sobre béns immobles de naturalesa rústica i de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 177)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_177_7763",
-   "data": "2015-09-15",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_177_7763",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6090580",
-   "paraules": 2933,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "23475dd329b3ecb995c0c0281f89583265b6b96fb15d943fb5c5d38589edfeec",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--76fa6d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4bdb96",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5474,6 +5436,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4bdb96.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--76fa6d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25001",
+   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Calendari de 3a cobrança de l'impost sobre béns immobles de naturalesa rústica i de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 177)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_177_7763",
+   "data": "2015-09-15",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_177_7763",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/6090580",
+   "paraules": 2933,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "23475dd329b3ecb995c0c0281f89583265b6b96fb15d943fb5c5d38589edfeec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--76fa6d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--122d24",
@@ -5742,6 +5723,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--957ecf.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--50e272",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25001",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic (BOPL 69)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/05/20070510/BOPL_20070510_039_039.pdf&41903efd8591dc1cbf06a9065eff918655a3364d853e52cd26dcf8e7802c5b49",
+   "data": "2007-05-10",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2007_05_20070510_BOPL_20070510_039_039.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/253483",
+   "paraules": 1146,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8e2d38b71ec802275f39f1b0fec0f99967022c653dea8ab4b0e801c1b3b3a4ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--50e272.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--437e92",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5942,7 +5942,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/156505",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/05/20050510/BOPL_20050510_015_016.pdf&a18ebeb2d9af19772ccef5b59305965a61044fc42c713f4734e142f4f5ca11e4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/05/20050510/BOPL_20050510_015_016.pdf&a18ebeb2d9af19772ccef5b59305965a61044fc42c713f4734e142f4f5ca11e4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/05/20050510/BOPL_20050510_015_016.pdf&a18ebeb2d9af19772ccef5b59305965a61044fc42c713f4734e142f4f5ca11e4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--34fa51",
@@ -5960,25 +5960,6 @@
    "data": "2005-06-11",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_06_20050611_BOPL_20050611_030_030.pdf",
    "fitxa": "https://cido.diba.cat/normativa_local/156505"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--50e272",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25001",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic (BOPL 69)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/05/20070510/BOPL_20070510_039_039.pdf&41903efd8591dc1cbf06a9065eff918655a3364d853e52cd26dcf8e7802c5b49",
-   "data": "2007-05-10",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2007_05_20070510_BOPL_20070510_039_039.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/253483",
-   "paraules": 1146,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8e2d38b71ec802275f39f1b0fec0f99967022c653dea8ab4b0e801c1b3b3a4ee",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--50e272.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d2bbce",
@@ -6015,21 +5996,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/156505"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0712cf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25001",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic (BOPL 52)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040426/BOPL_20040426_018_019.pdf&b4b44ffe7bae75939e6fd1603f4f24c5161b658ad4fdfcaed2c790c1ba68d7fb",
-   "data": "2004-04-26",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/110248",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040426/BOPL_20040426_018_019.pdf&b4b44ffe7bae75939e6fd1603f4f24c5161b658ad4fdfcaed2c790c1ba68d7fb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2e2b49",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -6045,6 +6011,21 @@
    "data": "2004-04-24",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2004_04_20040424_BOPL_20040424_019_019.pdf",
    "fitxa": "https://cido.diba.cat/normativa_local/110248"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0712cf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25001",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic (BOPL 52)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040426/BOPL_20040426_018_019.pdf&b4b44ffe7bae75939e6fd1603f4f24c5161b658ad4fdfcaed2c790c1ba68d7fb",
+   "data": "2004-04-26",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/110248",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040426/BOPL_20040426_018_019.pdf&b4b44ffe7bae75939e6fd1603f4f24c5161b658ad4fdfcaed2c790c1ba68d7fb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040426/BOPL_20040426_018_019.pdf&b4b44ffe7bae75939e6fd1603f4f24c5161b658ad4fdfcaed2c790c1ba68d7fb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7cd95d",
@@ -6284,51 +6265,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20711262"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81192f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25001",
-   "titol": "Dades de caràcter personal: reglamentació i fitxers — Creació (BOPL 58)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110421/BOPL_20110421_041_041.pdf&362d819ed85ccc30410480411e7a938f916c6c90d4472992cfef75cd3fb3f638",
-   "data": "2011-04-21",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/381941",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110421/BOPL_20110421_041_041.pdf&362d819ed85ccc30410480411e7a938f916c6c90d4472992cfef75cd3fb3f638 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cfeb2f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25001",
-   "titol": "Ordenança reguladora de les edificacions en sòl no urbanitzable al municipi — Aprovació inicial (BOPL 144)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011201/BOPL_20011201_016_016.pdf&57462e659abcf8c8976706b8e4a2e21c15a21fda683374035dcbbb56b81797a2",
-   "data": "2001-12-01",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/26581",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011201/BOPL_20011201_016_016.pdf&57462e659abcf8c8976706b8e4a2e21c15a21fda683374035dcbbb56b81797a2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ce9f76",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25001",
-   "titol": "Ordenança reguladora de les edificacions en sòl no urbanitzable al municipi — Aprovació definitiva (BOPL 26)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/02/20020228/BOPL_20020228_031_032.pdf&31eebc663ec13402a16b02e6c14a0c5baac060f95282b54d1ec6c4e212ff7c1d",
-   "data": "2002-02-28",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/26581",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/02/20020228/BOPL_20020228_031_032.pdf&31eebc663ec13402a16b02e6c14a0c5baac060f95282b54d1ec6c4e212ff7c1d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b7daf4",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -6344,6 +6280,51 @@
    "data": "2015-11-20",
    "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_224_9494",
    "fitxa": "https://cido.diba.cat/normativa_local/6225096"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--81192f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25001",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Creació (BOPL 58)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110421/BOPL_20110421_041_041.pdf&362d819ed85ccc30410480411e7a938f916c6c90d4472992cfef75cd3fb3f638",
+   "data": "2011-04-21",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/381941",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110421/BOPL_20110421_041_041.pdf&362d819ed85ccc30410480411e7a938f916c6c90d4472992cfef75cd3fb3f638 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/04/20110421/BOPL_20110421_041_041.pdf&362d819ed85ccc30410480411e7a938f916c6c90d4472992cfef75cd3fb3f638: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cfeb2f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25001",
+   "titol": "Ordenança reguladora de les edificacions en sòl no urbanitzable al municipi — Aprovació inicial (BOPL 144)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011201/BOPL_20011201_016_016.pdf&57462e659abcf8c8976706b8e4a2e21c15a21fda683374035dcbbb56b81797a2",
+   "data": "2001-12-01",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/26581",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011201/BOPL_20011201_016_016.pdf&57462e659abcf8c8976706b8e4a2e21c15a21fda683374035dcbbb56b81797a2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011201/BOPL_20011201_016_016.pdf&57462e659abcf8c8976706b8e4a2e21c15a21fda683374035dcbbb56b81797a2: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ce9f76",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25001",
+   "titol": "Ordenança reguladora de les edificacions en sòl no urbanitzable al municipi — Aprovació definitiva (BOPL 26)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/02/20020228/BOPL_20020228_031_032.pdf&31eebc663ec13402a16b02e6c14a0c5baac060f95282b54d1ec6c4e212ff7c1d",
+   "data": "2002-02-28",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/26581",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/02/20020228/BOPL_20020228_031_032.pdf&31eebc663ec13402a16b02e6c14a0c5baac060f95282b54d1ec6c4e212ff7c1d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/02/20020228/BOPL_20020228_031_032.pdf&31eebc663ec13402a16b02e6c14a0c5baac060f95282b54d1ec6c4e212ff7c1d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ab0dad",
@@ -6388,27 +6369,6 @@
    ]
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--edc52c",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25001",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPL 247)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010828.pdf",
-   "pagines": 1,
-   "paraules": 240,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--edc52c.md",
-   "data": "2024-12-24",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010828.pdf",
-   "fitxa": "https://cido.diba.cat/normativa_local/19201306",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
-   ]
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--45530a",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -6424,6 +6384,27 @@
    "data": "2026-03-31",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/62/20266202391.pdf",
    "fitxa": "https://cido.diba.cat/normativa_local/17976116",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+   ]
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--edc52c",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25001",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial (BOPL 247)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010828.pdf",
+   "pagines": 1,
+   "paraules": 240,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--edc52c.md",
+   "data": "2024-12-24",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/247/2024247010828.pdf",
+   "fitxa": "https://cido.diba.cat/normativa_local/19201306",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
@@ -6829,27 +6810,6 @@
    ]
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--589902",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25001",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPL 19)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_19_675",
-   "pagines": 1,
-   "paraules": 190,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--589902.md",
-   "data": "2016-01-29",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_19_675",
-   "fitxa": "https://cido.diba.cat/normativa_local/6284533",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
-   ]
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--384821",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -6865,6 +6825,27 @@
    "data": "2022-01-25",
    "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_16_537",
    "fitxa": "https://cido.diba.cat/normativa_local/9897685",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+   ]
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--589902",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25001",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPL 19)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_19_675",
+   "pagines": 1,
+   "paraules": 190,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--589902.md",
+   "data": "2016-01-29",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_19_675",
+   "fitxa": "https://cido.diba.cat/normativa_local/6284533",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
@@ -7123,6 +7104,27 @@
    ]
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e137a7",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25001",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 1/18 (BOPL 22)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_220_7867",
+   "pagines": 1,
+   "paraules": 134,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e137a7.md",
+   "data": "2019-11-14",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_220_7867",
+   "fitxa": "https://cido.diba.cat/normativa_local/7871209",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+   ]
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a56a1",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -7186,27 +7188,6 @@
    ]
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e137a7",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25001",
-   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 1/18 (BOPL 22)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_220_7867",
-   "pagines": 1,
-   "paraules": 134,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e137a7.md",
-   "data": "2019-11-14",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_220_7867",
-   "fitxa": "https://cido.diba.cat/normativa_local/7871209",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
-   ]
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a5f9d6",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -7249,6 +7230,27 @@
    ]
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--989ec3",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "25001",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Informació pública del compte general (BOPL 162)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_162_5329",
+   "pagines": 1,
+   "paraules": 128,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--989ec3.md",
+   "data": "2020-08-21",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_162_5329",
+   "fitxa": "https://cido.diba.cat/normativa_local/8530503",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+   ]
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--50d811",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -7270,21 +7272,21 @@
    ]
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--989ec3",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b60193",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "25001",
-   "titol": "Pressupost i plantilla per a l'any 2019 — Informació pública del compte general (BOPL 162)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_162_5329",
-   "pagines": 1,
-   "paraules": 128,
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPL 107)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_107_5394",
+   "pagines": 2,
+   "paraules": 358,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--989ec3.md",
-   "data": "2020-08-21",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_162_5329",
-   "fitxa": "https://cido.diba.cat/normativa_local/8530503",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b60193.md",
+   "data": "2015-06-05",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_107_5394",
+   "fitxa": "https://cido.diba.cat/normativa_local/1714034",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
@@ -7433,7 +7435,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/424658",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/01/20130112/BOPL_20130112_037_038.pdf&0ba316bd674732cdeb902c8353b8a1f5fb4f8883b2a4a30ec8bafce72d102af0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/01/20130112/BOPL_20130112_037_038.pdf&0ba316bd674732cdeb902c8353b8a1f5fb4f8883b2a4a30ec8bafce72d102af0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2013/01/20130112/BOPL_20130112_037_038.pdf&0ba316bd674732cdeb902c8353b8a1f5fb4f8883b2a4a30ec8bafce72d102af0: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1e3393",
@@ -7515,7 +7517,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/402277",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/03/20120308/BOPL_20120308_016_016.pdf&7e6c3e0373b7632b275f8b70650ace4983b25095e7d83f01ed8c4ff8b5d626f7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/03/20120308/BOPL_20120308_016_016.pdf&7e6c3e0373b7632b275f8b70650ace4983b25095e7d83f01ed8c4ff8b5d626f7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/03/20120308/BOPL_20120308_016_016.pdf&7e6c3e0373b7632b275f8b70650ace4983b25095e7d83f01ed8c4ff8b5d626f7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e39ce5",
@@ -7534,7 +7536,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/402277",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/08/20120807/BOPL_20120807_013_013.pdf&f6bb9b74e687157b25860ac79205f7fa8c08e4e1be30b53e3a257ddc84b22237 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/08/20120807/BOPL_20120807_013_013.pdf&f6bb9b74e687157b25860ac79205f7fa8c08e4e1be30b53e3a257ddc84b22237 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/08/20120807/BOPL_20120807_013_013.pdf&f6bb9b74e687157b25860ac79205f7fa8c08e4e1be30b53e3a257ddc84b22237: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4f7f4a",
@@ -7595,7 +7597,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/379114",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110312/BOPL_20110312_026_026.pdf&0c5837383519ee327ab21347d7f81c278d9d9cc1246b2892bbc3330ce8160d3b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110312/BOPL_20110312_026_026.pdf&0c5837383519ee327ab21347d7f81c278d9d9cc1246b2892bbc3330ce8160d3b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110312/BOPL_20110312_026_026.pdf&0c5837383519ee327ab21347d7f81c278d9d9cc1246b2892bbc3330ce8160d3b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5aba35",
@@ -7614,7 +7616,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/379114",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110519/BOPL_20110519_016_017.pdf&1b9e2eded2a5642f3ef20e6441409e9ac6f06ff5e02f76e4253e9493930362d1 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110519/BOPL_20110519_016_017.pdf&1b9e2eded2a5642f3ef20e6441409e9ac6f06ff5e02f76e4253e9493930362d1 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/05/20110519/BOPL_20110519_016_017.pdf&1b9e2eded2a5642f3ef20e6441409e9ac6f06ff5e02f76e4253e9493930362d1: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b0b447",
@@ -7633,7 +7635,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/379114",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/07/20110709/BOPL_20110709_024_024.pdf&1a945bd2b4fe7cf58ac173c00988e798205b35804ac57a2010195f6b2e0898e5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/07/20110709/BOPL_20110709_024_024.pdf&1a945bd2b4fe7cf58ac173c00988e798205b35804ac57a2010195f6b2e0898e5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/07/20110709/BOPL_20110709_024_024.pdf&1a945bd2b4fe7cf58ac173c00988e798205b35804ac57a2010195f6b2e0898e5: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--57e730",
@@ -7652,7 +7654,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/379114",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/09/20120915/BOPL_20120915_031_031.pdf&7d34530286c2876417642137d40f714bd08bbd7f7d12079279f99923d62d7bcf (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/09/20120915/BOPL_20120915_031_031.pdf&7d34530286c2876417642137d40f714bd08bbd7f7d12079279f99923d62d7bcf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/09/20120915/BOPL_20120915_031_031.pdf&7d34530286c2876417642137d40f714bd08bbd7f7d12079279f99923d62d7bcf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a5afc0",
@@ -7671,7 +7673,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352338",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100225/BOPL_20100225_045_046.pdf&d67c2e626c88be10f4c4286a0b718b801f180e3813a4755a3240515d379ed27f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100225/BOPL_20100225_045_046.pdf&d67c2e626c88be10f4c4286a0b718b801f180e3813a4755a3240515d379ed27f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100225/BOPL_20100225_045_046.pdf&d67c2e626c88be10f4c4286a0b718b801f180e3813a4755a3240515d379ed27f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--14b5b3",
@@ -7690,7 +7692,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352338",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100724/BOPL_20100724_028_028.pdf&f5406056eff9dc3345852f91ba6bf1c61af07ca8c420ea5069a210f7fc5f938f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100724/BOPL_20100724_028_028.pdf&f5406056eff9dc3345852f91ba6bf1c61af07ca8c420ea5069a210f7fc5f938f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100724/BOPL_20100724_028_028.pdf&f5406056eff9dc3345852f91ba6bf1c61af07ca8c420ea5069a210f7fc5f938f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac1608",
@@ -7709,7 +7711,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352338",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/09/20100911/BOPL_20100911_012_012.pdf&9c83a0aabbd75d169d0e49db5662f2916b4414743d3326e371494e7e037b0f85 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/09/20100911/BOPL_20100911_012_012.pdf&9c83a0aabbd75d169d0e49db5662f2916b4414743d3326e371494e7e037b0f85 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/09/20100911/BOPL_20100911_012_012.pdf&9c83a0aabbd75d169d0e49db5662f2916b4414743d3326e371494e7e037b0f85: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dba938",
@@ -7728,7 +7730,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352338",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111119/BOPL_20111119_037_037.pdf&3534e6cc90729e635b55e6a78dcb50bc02f02d01f34991d0980c3b5686284b80 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111119/BOPL_20111119_037_037.pdf&3534e6cc90729e635b55e6a78dcb50bc02f02d01f34991d0980c3b5686284b80 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/11/20111119/BOPL_20111119_037_037.pdf&3534e6cc90729e635b55e6a78dcb50bc02f02d01f34991d0980c3b5686284b80: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4c8df2",
@@ -7747,7 +7749,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326738",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/02/20090207/BOPL_20090207_033_033.pdf&efb132c874c3a18ece4445d4c902960e6049c060cf0ed9464ff51639d967169b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/02/20090207/BOPL_20090207_033_033.pdf&efb132c874c3a18ece4445d4c902960e6049c060cf0ed9464ff51639d967169b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/02/20090207/BOPL_20090207_033_033.pdf&efb132c874c3a18ece4445d4c902960e6049c060cf0ed9464ff51639d967169b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8804e5",
@@ -7766,7 +7768,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326738",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/05/20090507/BOPL_20090507_023_023.pdf&fdaeff0452e58f94c33c35267bf3f9812a8435443a63a71bf8ccdcfe5d9793be (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/05/20090507/BOPL_20090507_023_023.pdf&fdaeff0452e58f94c33c35267bf3f9812a8435443a63a71bf8ccdcfe5d9793be (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/05/20090507/BOPL_20090507_023_023.pdf&fdaeff0452e58f94c33c35267bf3f9812a8435443a63a71bf8ccdcfe5d9793be: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1ae7bd",
@@ -7785,7 +7787,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326738",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/08/20090815/BOPL_20090815_029_029.pdf&e28786a00aa0c29823bc96eb27c78a5ced6b3bf3ae8fbf30ed80122cac3f4a70 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/08/20090815/BOPL_20090815_029_029.pdf&e28786a00aa0c29823bc96eb27c78a5ced6b3bf3ae8fbf30ed80122cac3f4a70 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/08/20090815/BOPL_20090815_029_029.pdf&e28786a00aa0c29823bc96eb27c78a5ced6b3bf3ae8fbf30ed80122cac3f4a70: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e08bf1",
@@ -7804,7 +7806,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326738",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/10/20101012/BOPL_20101012_022_022.pdf&f108147c9d1b41d1fca0d117cf75b0adf787ff424c9cd3d4c661b692fe02c3eb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/10/20101012/BOPL_20101012_022_022.pdf&f108147c9d1b41d1fca0d117cf75b0adf787ff424c9cd3d4c661b692fe02c3eb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/10/20101012/BOPL_20101012_022_022.pdf&f108147c9d1b41d1fca0d117cf75b0adf787ff424c9cd3d4c661b692fe02c3eb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a1606b",
@@ -7823,7 +7825,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/298702",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080306/BOPL_20080306_035_035.pdf&e1fcdd04cd3fc5e825b1da1c6c169eb62f5aed855b9052ac2f1a41b156bccc5f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080306/BOPL_20080306_035_035.pdf&e1fcdd04cd3fc5e825b1da1c6c169eb62f5aed855b9052ac2f1a41b156bccc5f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080306/BOPL_20080306_035_035.pdf&e1fcdd04cd3fc5e825b1da1c6c169eb62f5aed855b9052ac2f1a41b156bccc5f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c1933",
@@ -7842,7 +7844,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/298702",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/08/20080819/BOPL_20080819_011_011.pdf&5029ea644db3046ca6d0f1710d06b3981a4b085c7b84493127e66005c487e0a9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/08/20080819/BOPL_20080819_011_011.pdf&5029ea644db3046ca6d0f1710d06b3981a4b085c7b84493127e66005c487e0a9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/08/20080819/BOPL_20080819_011_011.pdf&5029ea644db3046ca6d0f1710d06b3981a4b085c7b84493127e66005c487e0a9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ad4e1f",
@@ -7861,7 +7863,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/298702",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/08/20080826/BOPL_20080826_011_011.pdf&a75b4345aceecaf42418b09d00359c9693b4cad23644598abb72b575c62b097a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/08/20080826/BOPL_20080826_011_011.pdf&a75b4345aceecaf42418b09d00359c9693b4cad23644598abb72b575c62b097a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/08/20080826/BOPL_20080826_011_011.pdf&a75b4345aceecaf42418b09d00359c9693b4cad23644598abb72b575c62b097a: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--31cb62",
@@ -7880,7 +7882,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/298702",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100204/BOPL_20100204_053_053.pdf&eca48d0a18d9a45af3a1ea3f7c8c214ffa4e6c411e4501739b2e4f877a3a6210 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100204/BOPL_20100204_053_053.pdf&eca48d0a18d9a45af3a1ea3f7c8c214ffa4e6c411e4501739b2e4f877a3a6210 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/02/20100204/BOPL_20100204_053_053.pdf&eca48d0a18d9a45af3a1ea3f7c8c214ffa4e6c411e4501739b2e4f877a3a6210: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--611eab",
@@ -7899,7 +7901,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/259422",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070317/BOPL_20070317_037_037.pdf&29e462762391ef99d4048bc1c1c1b6cb2b2251ee31ede64fc76cea7be3fa1da6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070317/BOPL_20070317_037_037.pdf&29e462762391ef99d4048bc1c1c1b6cb2b2251ee31ede64fc76cea7be3fa1da6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/03/20070317/BOPL_20070317_037_037.pdf&29e462762391ef99d4048bc1c1c1b6cb2b2251ee31ede64fc76cea7be3fa1da6: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6f279c",
@@ -7918,7 +7920,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/259422",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/04/20070424/BOPL_20070424_023_023.pdf&01969d900d6c42ff5da7d25f9f133832e0298308ef2b279a5d2e841351832f80 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/04/20070424/BOPL_20070424_023_023.pdf&01969d900d6c42ff5da7d25f9f133832e0298308ef2b279a5d2e841351832f80 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/04/20070424/BOPL_20070424_023_023.pdf&01969d900d6c42ff5da7d25f9f133832e0298308ef2b279a5d2e841351832f80: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--16a6b5",
@@ -7937,7 +7939,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/259422",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/07/20070705/BOPL_20070705_010_010.pdf&fad8861d1e82d4abe59ede1d9a360f33bf02a6f8b5675dc33c33f3172209b8a4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/07/20070705/BOPL_20070705_010_010.pdf&fad8861d1e82d4abe59ede1d9a360f33bf02a6f8b5675dc33c33f3172209b8a4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/07/20070705/BOPL_20070705_010_010.pdf&fad8861d1e82d4abe59ede1d9a360f33bf02a6f8b5675dc33c33f3172209b8a4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d49568",
@@ -7956,7 +7958,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/259422",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/12/20081216/BOPL_20081216_047_047.pdf&08c9b580df6c42e70ecc5fc36ae2e83ee44229d20b054d856edba0540f3adabb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/12/20081216/BOPL_20081216_047_047.pdf&08c9b580df6c42e70ecc5fc36ae2e83ee44229d20b054d856edba0540f3adabb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/12/20081216/BOPL_20081216_047_047.pdf&08c9b580df6c42e70ecc5fc36ae2e83ee44229d20b054d856edba0540f3adabb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f8e54",
@@ -7975,7 +7977,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/204919",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060411/BOPL_20060411_018_018.pdf&ef52e4407deed077703f021e4d3a0e68eae91caed71264f6019577c9b1d4b5c7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060411/BOPL_20060411_018_018.pdf&ef52e4407deed077703f021e4d3a0e68eae91caed71264f6019577c9b1d4b5c7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060411/BOPL_20060411_018_018.pdf&ef52e4407deed077703f021e4d3a0e68eae91caed71264f6019577c9b1d4b5c7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--218b00",
@@ -7994,7 +7996,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/204919",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060425/BOPL_20060425_018_018.pdf&aa99f63332f3034988f790f50f734fa6d5a437e52c03f317da9c3116a58bb9fd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060425/BOPL_20060425_018_018.pdf&aa99f63332f3034988f790f50f734fa6d5a437e52c03f317da9c3116a58bb9fd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060425/BOPL_20060425_018_018.pdf&aa99f63332f3034988f790f50f734fa6d5a437e52c03f317da9c3116a58bb9fd: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--68de70",
@@ -8013,7 +8015,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/204919",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060715/BOPL_20060715_061_061.pdf&e6c8806b73be9a18699207340d2a1f8c549c93992c471d531ca705384b677471 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060715/BOPL_20060715_061_061.pdf&e6c8806b73be9a18699207340d2a1f8c549c93992c471d531ca705384b677471 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060715/BOPL_20060715_061_061.pdf&e6c8806b73be9a18699207340d2a1f8c549c93992c471d531ca705384b677471: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--23aa7f",
@@ -8032,7 +8034,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/204919",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060919/BOPL_20060919_025_025.pdf&63bdccad9eda93b3dc1a5a5de89b5c8c0e123011ed4ea686229a6bb8554ad131 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060919/BOPL_20060919_025_025.pdf&63bdccad9eda93b3dc1a5a5de89b5c8c0e123011ed4ea686229a6bb8554ad131 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060919/BOPL_20060919_025_025.pdf&63bdccad9eda93b3dc1a5a5de89b5c8c0e123011ed4ea686229a6bb8554ad131: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b844c",
@@ -8051,7 +8053,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/204919",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/04/20080405/BOPL_20080405_022_022.pdf&e0e802b2b28b5f785363c51aebc24b97a9e4dc676af806e1a8c5ca42134698ac (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/04/20080405/BOPL_20080405_022_022.pdf&e0e802b2b28b5f785363c51aebc24b97a9e4dc676af806e1a8c5ca42134698ac (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/04/20080405/BOPL_20080405_022_022.pdf&e0e802b2b28b5f785363c51aebc24b97a9e4dc676af806e1a8c5ca42134698ac: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9b9fe0",
@@ -8070,7 +8072,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/150890",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050217/BOPL_20050217_008_008.pdf&be2d1fd99a967535446c9820919b80520a01e38487b36244d10c82e4f4863653 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050217/BOPL_20050217_008_008.pdf&be2d1fd99a967535446c9820919b80520a01e38487b36244d10c82e4f4863653 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050217/BOPL_20050217_008_008.pdf&be2d1fd99a967535446c9820919b80520a01e38487b36244d10c82e4f4863653: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c7d646",
@@ -8089,7 +8091,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/150890",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050721/BOPL_20050721_032_032.pdf&8d776e6035fe4a3bce97f83e32fe3fde7a60b8070e513d3fca62768b7b0052bc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050721/BOPL_20050721_032_032.pdf&8d776e6035fe4a3bce97f83e32fe3fde7a60b8070e513d3fca62768b7b0052bc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/07/20050721/BOPL_20050721_032_032.pdf&8d776e6035fe4a3bce97f83e32fe3fde7a60b8070e513d3fca62768b7b0052bc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1deb04",
@@ -8108,7 +8110,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/150890",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/09/20050908/BOPL_20050908_014_015.pdf&ad45dc824e3ea0a93536258e7da50364b090d991c6ffbfadf5bc5886ad119f76 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/09/20050908/BOPL_20050908_014_015.pdf&ad45dc824e3ea0a93536258e7da50364b090d991c6ffbfadf5bc5886ad119f76 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/09/20050908/BOPL_20050908_014_015.pdf&ad45dc824e3ea0a93536258e7da50364b090d991c6ffbfadf5bc5886ad119f76: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7ceadb",
@@ -8127,7 +8129,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/150890",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/02/20070224/BOPL_20070224_046_046.pdf&4b488dc7fe3262414ab28e306f1513534e28efdf4a38c1f6ee67727138a605ec (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/02/20070224/BOPL_20070224_046_046.pdf&4b488dc7fe3262414ab28e306f1513534e28efdf4a38c1f6ee67727138a605ec (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/02/20070224/BOPL_20070224_046_046.pdf&4b488dc7fe3262414ab28e306f1513534e28efdf4a38c1f6ee67727138a605ec: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ae1e8b",
@@ -8146,7 +8148,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109530",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040413/BOPL_20040413_005_005.pdf&38e50a398e7d94bb7cea00c85d90ee97d0d360c34d73a978828da9716adf369b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040413/BOPL_20040413_005_005.pdf&38e50a398e7d94bb7cea00c85d90ee97d0d360c34d73a978828da9716adf369b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/04/20040413/BOPL_20040413_005_005.pdf&38e50a398e7d94bb7cea00c85d90ee97d0d360c34d73a978828da9716adf369b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fd9db7",
@@ -8165,7 +8167,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109530",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/06/20040605/BOPL_20040605_017_017.pdf&3d3df2324007d2ffeed78bd88aad7cfa8fbc7c89c50cdc020d5b2cdd2bf5b27c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/06/20040605/BOPL_20040605_017_017.pdf&3d3df2324007d2ffeed78bd88aad7cfa8fbc7c89c50cdc020d5b2cdd2bf5b27c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/06/20040605/BOPL_20040605_017_017.pdf&3d3df2324007d2ffeed78bd88aad7cfa8fbc7c89c50cdc020d5b2cdd2bf5b27c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2a66df",
@@ -8184,7 +8186,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109530",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/10/20041012/BOPL_20041012_015_015.pdf&c76217355bd469c3dfbea1c0d999b97a3de42c3e77200fe191b20f7d3f6c96d9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/10/20041012/BOPL_20041012_015_015.pdf&c76217355bd469c3dfbea1c0d999b97a3de42c3e77200fe191b20f7d3f6c96d9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/10/20041012/BOPL_20041012_015_015.pdf&c76217355bd469c3dfbea1c0d999b97a3de42c3e77200fe191b20f7d3f6c96d9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--df5ca4",
@@ -8203,7 +8205,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/109530",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/11/20051126/BOPL_20051126_054_054.pdf&c2e2c4919081bd7816e2e29089b5dd3e9731f9bf082057abaab75c7341ebecdb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/11/20051126/BOPL_20051126_054_054.pdf&c2e2c4919081bd7816e2e29089b5dd3e9731f9bf082057abaab75c7341ebecdb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/11/20051126/BOPL_20051126_054_054.pdf&c2e2c4919081bd7816e2e29089b5dd3e9731f9bf082057abaab75c7341ebecdb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8a847a",
@@ -8222,7 +8224,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64278",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/03/20030304/BOPL_20030304_041_041.pdf&d3d00e03ca43fdb50851242d94fb1ba00b21b21696120a0c6789e9f926eefa77 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/03/20030304/BOPL_20030304_041_041.pdf&d3d00e03ca43fdb50851242d94fb1ba00b21b21696120a0c6789e9f926eefa77 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/03/20030304/BOPL_20030304_041_041.pdf&d3d00e03ca43fdb50851242d94fb1ba00b21b21696120a0c6789e9f926eefa77: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ce94d7",
@@ -8241,7 +8243,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64278",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/10/20031025/BOPL_20031025_016_016.pdf&f8001dfb212d0cf0256667b3d744aecf982a38beb26fde92180785d6e2c69d36 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/10/20031025/BOPL_20031025_016_016.pdf&f8001dfb212d0cf0256667b3d744aecf982a38beb26fde92180785d6e2c69d36 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/10/20031025/BOPL_20031025_016_016.pdf&f8001dfb212d0cf0256667b3d744aecf982a38beb26fde92180785d6e2c69d36: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--24c818",
@@ -8260,7 +8262,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64278",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/11/20031115/BOPL_20031115_013_013.pdf&a6692530bbd1e5d8dfb24d64695adfce0ea5c694b94ba1582346f5952340902e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/11/20031115/BOPL_20031115_013_013.pdf&a6692530bbd1e5d8dfb24d64695adfce0ea5c694b94ba1582346f5952340902e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/11/20031115/BOPL_20031115_013_013.pdf&a6692530bbd1e5d8dfb24d64695adfce0ea5c694b94ba1582346f5952340902e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--004b04",
@@ -8279,7 +8281,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64278",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/08/20040810/BOPL_20040810_010_010.pdf&c98daf34c6738d83ac78952f0edafcc52d57246863e5b3a889ae3daf84be8e39 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/08/20040810/BOPL_20040810_010_010.pdf&c98daf34c6738d83ac78952f0edafcc52d57246863e5b3a889ae3daf84be8e39 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/08/20040810/BOPL_20040810_010_010.pdf&c98daf34c6738d83ac78952f0edafcc52d57246863e5b3a889ae3daf84be8e39: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--abec0a",
@@ -8298,7 +8300,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/64278",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/09/20040925/BOPL_20040925_013_013.pdf&be9ea9caf1ac95b7792cf931549bc9dc86d6c1fce5e4ee75641bdffa1ce5f20d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/09/20040925/BOPL_20040925_013_013.pdf&be9ea9caf1ac95b7792cf931549bc9dc86d6c1fce5e4ee75641bdffa1ce5f20d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/09/20040925/BOPL_20040925_013_013.pdf&be9ea9caf1ac95b7792cf931549bc9dc86d6c1fce5e4ee75641bdffa1ce5f20d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--411756",
@@ -8317,7 +8319,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/72129",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/04/20020404/BOPL_20020404_031_031.pdf&3d87ef79e8126e6bbdde69f2650f93a4d1f6f4f9dae83d94514e8f90b885bd50 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/04/20020404/BOPL_20020404_031_031.pdf&3d87ef79e8126e6bbdde69f2650f93a4d1f6f4f9dae83d94514e8f90b885bd50 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/04/20020404/BOPL_20020404_031_031.pdf&3d87ef79e8126e6bbdde69f2650f93a4d1f6f4f9dae83d94514e8f90b885bd50: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e9450b",
@@ -8336,7 +8338,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/72129",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020620/BOPL_20020620_008_008.pdf&503814dbd42a3e88cde54d0f41cdad60170114e6bf1fdbf7d4f44718bc084f62 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020620/BOPL_20020620_008_008.pdf&503814dbd42a3e88cde54d0f41cdad60170114e6bf1fdbf7d4f44718bc084f62 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020620/BOPL_20020620_008_008.pdf&503814dbd42a3e88cde54d0f41cdad60170114e6bf1fdbf7d4f44718bc084f62: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5a90d2",
@@ -8355,7 +8357,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/72129",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/11/20021123/BOPL_20021123_021_021.pdf&cf98836e49426975c3e4227b9e72b67be61c19c2e5080e69b74840328279fea6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/11/20021123/BOPL_20021123_021_021.pdf&cf98836e49426975c3e4227b9e72b67be61c19c2e5080e69b74840328279fea6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/11/20021123/BOPL_20021123_021_021.pdf&cf98836e49426975c3e4227b9e72b67be61c19c2e5080e69b74840328279fea6: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--920c84",
@@ -8374,7 +8376,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/72129",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/06/20030617/BOPL_20030617_018_019.pdf&15a7899d0c9c72d4f6e6439c7d96551f689c0f46cdda8535b3cba5666b5663d9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/06/20030617/BOPL_20030617_018_019.pdf&15a7899d0c9c72d4f6e6439c7d96551f689c0f46cdda8535b3cba5666b5663d9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/06/20030617/BOPL_20030617_018_019.pdf&15a7899d0c9c72d4f6e6439c7d96551f689c0f46cdda8535b3cba5666b5663d9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a601a",
@@ -8393,7 +8395,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/72129",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/09/20030904/BOPL_20030904_013_013.pdf&51d915ec83c654968866963034181925917ac9858a2525042f8d1e2242e748f0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/09/20030904/BOPL_20030904_013_013.pdf&51d915ec83c654968866963034181925917ac9858a2525042f8d1e2242e748f0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/09/20030904/BOPL_20030904_013_013.pdf&51d915ec83c654968866963034181925917ac9858a2525042f8d1e2242e748f0: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--43ea10",
@@ -8493,7 +8495,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/13630524",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=2500190004&idEdicte=547040"
+   "motiu": "ValueError: L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=2500190004&idEdicte=547040"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d9c13f",
@@ -8503,12 +8505,16 @@
    "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
    "url": "http://tauler.seu-e.cat/detall?idEns=2500190004&idEdicte=557181",
    "data": "2025-03-31",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/500e0f6d-9506-44fb-8c4f-ee5b43411254/info?ens=2500190004",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "fitxa": "https://cido.diba.cat/oposicions/13630524",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://tauler.seu-e.cat/detall?idEns=2500190004&idEdicte=557181"
+   "paraules": 403,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cdd543357873a31263617fff62c71829b9308695d2452f02f974f895d2ac51c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d9c13f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a333d5",
@@ -8528,21 +8534,23 @@
    "fitxa": "https://cido.diba.cat/oposicions/13630524"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--39acc7",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed6b83",
    "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25001",
-   "titol": "1 plaça de Personal de neteja — Anul·lació (BOPL 243)",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_243_10415",
-   "pagines": 1,
-   "paraules": 184,
-   "extraccio": "text-natiu",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/2500190004/2015/6cb2e501-f737-478e-8669-ac58cff55c5a/acta%206-7-2015%20Abella.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/2500190004/2015/6cb2e501-f737-478e-8669-ac58cff55c5a/acta%206-7-2015%20Abella.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 680,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "91dd91e44e90c29c71ec04f108361bf687903cad4952cc1c208e101728f0df8b",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--39acc7.md",
-   "data": "2022-12-21",
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_243_10415",
-   "fitxa": "https://cido.diba.cat/oposicions/13630540"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ed6b83.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f6c3da",
@@ -8560,27 +8568,6 @@
    "data": "2026-08-06",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/149/202614906713.pdf",
    "fitxa": "https://cido.diba.cat/normativa_local/22044297"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b60193",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "25001",
-   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPL 107)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_107_5394",
-   "pagines": 2,
-   "paraules": 358,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b60193.md",
-   "data": "2015-06-05",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_107_5394",
-   "fitxa": "https://cido.diba.cat/normativa_local/1714034",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
-   ]
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--fd9a7d",
@@ -8617,6 +8604,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6152431"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--da59a2",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "25001",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinència primera (BOPL 227)",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_227_7885",
+   "pagines": 1,
+   "paraules": 141,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--da59a2.md",
+   "data": "2016-11-25",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_227_7885",
+   "fitxa": "https://cido.diba.cat/normativa_local/6152431"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--7e6b01",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -8636,22 +8640,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--7e6b01.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--da59a2",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--39acc7",
    "classe": "document",
    "tipus": "pagina-portal",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "25001",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinència primera (BOPL 227)",
-   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_227_7885",
+   "titol": "1 plaça de Personal de neteja — Anul·lació (BOPL 243)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_243_10415",
    "pagines": 1,
-   "paraules": 141,
+   "paraules": 184,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--da59a2.md",
-   "data": "2016-11-25",
-   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2016_227_7885",
-   "fitxa": "https://cido.diba.cat/normativa_local/6152431"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--39acc7.md",
+   "data": "2022-12-21",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_243_10415",
+   "fitxa": "https://cido.diba.cat/oposicions/13630540"
   }
  ],
- "pendents": 53
+ "pendents": 52
 }

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/ac
 data: "2026-08-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 373
+paraules: 370
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ANY 2026
 
@@ -64,5 +64,3 @@ Ple Ordinari 3 d'abril de 2025
 - [Moció per a la millora de la mobilitat en transport públic al baix empordà](https://seu-e.cat/documents/2039753/21506241/MOCI%C3%93+PER+A+LA+MILLORA+DE+LA+MOBILITAT+EN+TRANSPORT+P%C3%9ABLIC+AL+BAIX+EMPORD%C3%80.pdf/92b17afe-8559-4ff2-b518-14833e158b19)[. ](https://seu-e.cat/documents/2039753/21506292/A-MOCIO+MILLORA+TRANSPORT+PUBLIC+AL+BAIX+EMPORDA+03042025.pdf/975dec47-7696-4a5e-bf93-e79003306329)
 
 - [Moció del món local per a una xarxa de trens de Rodalies de qualitat](https://seu-e.cat/documents/2039753/21506292/A-MOCIO+DEL+MON+LOCAL+PER+A+UNA+XARXA+DE+TRENS+DE+RODALIES+DE+QUALITAT.pdf/e1bfc30e-4022-4194-915f-331d161c21f5) - presentada per VCTMT i RU-AM.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

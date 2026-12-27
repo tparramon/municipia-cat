@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/santafedelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 80,
   "amb_text": 80,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 493,
-  "ocr": 47
+  "ocr": 47,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2023-0a2883",
@@ -882,25 +884,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2013-7981cc",
-   "titol": "Acta del Ple extraordinària del 2 de maig de 2013",
-   "data": "2013-05-02",
-   "url": "https://media.seu-e.cat/acteca/824950006/2013/2c2d2e88-f893-4186-a99a-bfa5c03a707c/02-05-13.E.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/824950006/2013/2c2d2e88-f893-4186-a99a-bfa5c03a707c/02-05-13.E.pdf",
-   "fitxer": "documents/AP-2013-7981cc.md",
-   "pagines": 5,
-   "paraules": 2533,
-   "sha256": "a8ffb8749f3dc8a7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 5,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2013-25c9a0",
    "titol": "Acta del Ple extraordinària del 2 de maig de 2013",
    "data": "2013-05-02",
@@ -916,6 +899,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2013-7981cc",
+   "titol": "Acta del Ple extraordinària del 2 de maig de 2013",
+   "data": "2013-05-02",
+   "url": "https://media.seu-e.cat/acteca/824950006/2013/2c2d2e88-f893-4186-a99a-bfa5c03a707c/02-05-13.E.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/824950006/2013/2c2d2e88-f893-4186-a99a-bfa5c03a707c/02-05-13.E.pdf",
+   "fitxer": "documents/AP-2013-7981cc.md",
+   "pagines": 5,
+   "paraules": 2533,
+   "sha256": "a8ffb8749f3dc8a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   },

@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "25901",
+  "nom": "Vall de Cardós",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "https://vallcardos.ddl.net",
+  "slug_portal": "valldecardos"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/valldecardos/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2026-4ea846",
+   "titol": "Ordenança general de subvencions",
+   "data": "2026-10-05",
+   "url": "https://cido.diba.cat/subvencions/8320032",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/152/202615206819.pdf",
+   "fitxer": "documents/CS-2026-4ea846.md",
+   "pagines": 1,
+   "paraules": 269,
+   "sha256": "ea3492f5acf46420",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2020-152294",
+   "titol": "Concurs de Jocs literaris de les valls de Cardós",
+   "data": "2020-04-20",
+   "url": "https://cido.diba.cat/subvencions/10051538",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

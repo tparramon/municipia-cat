@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/puigverdagramunt/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 63,
   "amb_text": 61,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 74,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-1a6fb9",
@@ -1053,10 +1055,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/296601"
   },
   {
-   "id": "PR-2006-f4aad4",
+   "id": "PR-2006-d9032c",
    "titol": "Pressupost i plantilla per a l'any 2005",
    "data": "2006-09-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_019_019.pdf&4db97c7d4398fde148ce9adc97ed56377c314108050b14716079da9626291f7b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_019_019.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1064,7 +1066,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_019_019.pdf&4db97c7d4398fde148ce9adc97ed56377c314108050b14716079da9626291f7b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1091,10 +1093,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/203998"
   },
   {
-   "id": "PR-2006-5e81a6",
+   "id": "PR-2006-a51e04",
    "titol": "Pressupost i plantilla per a l'any 2004",
    "data": "2006-07-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_013_013.pdf&8606ece80f856a93471f6c946769da707b42dc4ac6bad0d57c39924d4eb257b0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_013_013.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1102,7 +1104,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_013_013.pdf&8606ece80f856a93471f6c946769da707b42dc4ac6bad0d57c39924d4eb257b0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_013_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -4,7 +4,7 @@
   "nom": "Tírvia",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://tirvia.ddl.net",
+  "web": "https://tirvia.ddl.net",
   "slug_portal": "tirvia"
  },
  "font": {
@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/tirvia/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
-  "total": 87,
-  "amb_text": 87,
+  "total": 88,
+  "amb_text": 88,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 128,
-  "ocr": 1
+  "pagines": 129,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-33cf6d",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 2/26, 3/26 i 4/26 (BOPL 244)",
+   "data": "2026-12-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/244/2026244010854.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/244/2026244010854.pdf",
+   "fitxer": "documents/PR-2026-33cf6d.md",
+   "pagines": 1,
+   "paraules": 289,
+   "sha256": "80894e2a1c823a59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21367262"
+  },
   {
    "id": "PR-2026-128f7a",
    "titol": "Pressupost i plantilla per a l'any 2025",

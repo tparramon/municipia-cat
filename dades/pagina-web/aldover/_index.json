@@ -1,0 +1,2568 @@
+{
+ "municipi": {
+  "ine": "43006",
+  "nom": "Aldover",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.aldover.cat",
+  "slug_portal": "aldover"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "http://www.aldover.cat/ajuntament/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.aldover.cat/ajuntament/ordenances-fiscals"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "http://www.aldover.cat/ordenances-i-reglaments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.aldover.cat/ordenances-i-reglaments"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://www.aldover.cat/ajuntament/arees-i-regidories"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.aldover.cat/ajuntament/arees-i-regidories"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 86,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 86,
+  "documents_text": 43,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 204422,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 326
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e0b26",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "2. Ordenança fiscal reguladora de l'impost sobre vehicles de tracció mecánica (IVTM)",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/2._ordenanca_reguladora_taxa_ivtm.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/2._ordenanca_reguladora_taxa_ivtm.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3471,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "a0bf4fa0daabaa672c1610faa98a9f1eb7120ee33980f87c0237b1d10b36c74e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e0b26.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "detall": "2. Ordenança fiscal reguladora de l'impost sobre vehicles de tracció mecánica (IVTM)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9545f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "1. Ordenança reguladora de l’impost sobre béns immobles (IBI)",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/1._ordenanca_fiscal_reguladora_de_limpost_de_bens_immobles.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/1._ordenanca_fiscal_reguladora_de_limpost_de_bens_immobles.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4314,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "4a8a3efd2be7b6518f957e7fb1285314fff34bea80cac8ff78b152047b409ccc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9545f3.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "1. Ordenança reguladora de l’impost sobre béns immobles (IBI)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcbe8d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "3. Ordenança fiscal reguladora de l’impost sobre activitats econòmiques (IAE)",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/3._ordenanca_fiscal_reguladora_iae.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/3._ordenanca_fiscal_reguladora_iae.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2221,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3721d067f3e50951c665f6c05123c6736381f1b9ceed6f93dadd029e85b459db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcbe8d.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "detall": "3. Ordenança fiscal reguladora de l’impost sobre activitats econòmiques (IAE)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e373b4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "4. Ordenança reguladora de les taxes per la tramitació i l'atorgament de la llicència de les activitats sotmeses al règim d'intervenció integral de l'administració ambiental",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/4._ordenanca_tramitacio_de_la_llicencia_de_les_activitats_sotmeses_al_regim_dintervencio_integral_de_ladministracio_ambiental.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/4._ordenanca_tramitacio_de_la_llicencia_de_les_activitats_sotmeses_al_regim_dintervencio_integral_de_ladministracio_ambiental.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1552,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3071fc24748ef29e6822843cf5b3a85287264c5265bd48dc380639637108e826",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e373b4.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "4"
+     ]
+    },
+    "detall": "4. Ordenança reguladora de les taxes per la tramitació i l'atorgament de la llicència de les activitats sotmeses al règim d'intervenció integral de l'administració ambiental"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--749303",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "5. Ordenança fiscal reguladora de la taxa per expedició de documents administratius",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/5._ordenanca_taxa_per_expedicio_documents_administratius.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/5._ordenanca_taxa_per_expedicio_documents_administratius.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 771,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "77da42ade100f5849e5dc3b0a39f5b70a91a4edd186ba169ca5d0e12832da7c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--749303.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
+    "detall": "5. Ordenança fiscal reguladora de la taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ab938",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "6. Ordenança fiscal reguladora de la taxa per llicència d’auto-taxi",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/6._ordenanca_taxa_per_llicencia_dautotaxis.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/6._ordenanca_taxa_per_llicencia_dautotaxis.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 907,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3496fdd6e1fd8e1432f6517a969dcf636a3819601c7dff39b750fd0d910bd172",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ab938.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "6"
+     ]
+    },
+    "detall": "6. Ordenança fiscal reguladora de la taxa per llicència d’auto-taxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dffe7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "7. Ordenança fiscal reguladora de la taxa de cementiri municipal",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/7._ordenanca_fiscal_reguladora_taxa_de_cementeri_municipal.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/7._ordenanca_fiscal_reguladora_taxa_de_cementeri_municipal.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 727,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6b346e5c9498e353e81c74ae8076f05cdc018a9f339fc602cc693c12550f2033",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dffe7.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
+    "detall": "7. Ordenança fiscal reguladora de la taxa de cementiri municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3634b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "8. Ordenança fiscal reguladora de la taxa de clavegueram",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/8._ordenanca_fiscal_reguladora_taxa_de_clavegueram.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/8._ordenanca_fiscal_reguladora_taxa_de_clavegueram.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 899,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a7aaa5d2444855cbc261e5c08379d186709fbee977ac0861e2da91731e3e62bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3634b0.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
+    "detall": "8. Ordenança fiscal reguladora de la taxa de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a28c77",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "10. Ordenança fiscal reguladora de la taxa pel servei de piscina municipal",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/10._ordenanca_fiscal_reguladora_preus_entrades_piscines.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/10._ordenanca_fiscal_reguladora_preus_entrades_piscines.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 524,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ce8182259c91ad7474793bbfee1fddcfa67c6abb6c1d60531dc2b66ed4ece819",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a28c77.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "10. Ordenança fiscal reguladora de la taxa pel servei de piscina municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--121727",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "11. Ordenança fiscal reguladora de la taxa pel subministrament d’aigua",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_fiscal_11_-_taxa_de_subministrament_daigua.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_fiscal_11_-_taxa_de_subministrament_daigua.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1297,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "acf3c26a2d2170c76af9ad73803a9c4aa9bf6cb5607493ebbc06f9ccbe6710ff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--121727.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
+    "detall": "11. Ordenança fiscal reguladora de la taxa pel subministrament d’aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59ace0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "9. Ordenança fiscal reguladora de la taxa de recollida d’escombraries",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/of_09_2025_-_taxa_de_recollida_descombraries.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/of_09_2025_-_taxa_de_recollida_descombraries.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2274,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "688ed2c5657a7a835deb16ddb5f7c4e35e60e0d96759ee9e24670ee2a93b8305",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59ace0.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "detall": "9. Ordenança fiscal reguladora de la taxa de recollida d’escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b08d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "13. Ordenança fiscal reguladora de la taxa per ocupacions del subsolsol i volada via publica",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/13._ordenanca_reguladora_de_la_taxa_per_ocupacio_del_subsol_sol_i_volada_via_publica.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/13._ordenanca_reguladora_de_la_taxa_per_ocupacio_del_subsol_sol_i_volada_via_publica.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1509,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c0f3c0552a16ee37af5fec0cc6a344e3e88fdb53040741096a574c92afaf90e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b08d2.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "detall": "13. Ordenança fiscal reguladora de la taxa per ocupacions del subsolsol i volada via publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3adc82",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "12. Ordenança fiscal reguladora de la taxa per llicències urbanístiques i altres activitats",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/12._ordenanca_fiscal_reguladora_de_la_taxa_per_llicencies_urbanistiques_i_altres_activitats.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/12._ordenanca_fiscal_reguladora_de_la_taxa_per_llicencies_urbanistiques_i_altres_activitats.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2273,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "1d2c95563bf58a16f442f3bf6b9385f2cf0505b0174a0dd2bc02b537a6f1b265",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3adc82.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "12"
+     ]
+    },
+    "detall": "12. Ordenança fiscal reguladora de la taxa per llicències urbanístiques i altres activitats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa0a93",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "14. Ordenança municipal reguladora de la gestió dels residus de la construcció",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/14._ordenanca_gestio_dels_residus_de_la_construccio.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/14._ordenanca_gestio_dels_residus_de_la_construccio.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2193,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "4ffda29b9b3595eef740c26923c5ffa1ea38f700a9fc54b08c758067663107c7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa0a93.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "detall": "14. Ordenança municipal reguladora de la gestió dels residus de la construcció"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eff795",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "15. Ordenança reguladora de l'aplicació de fems, purins fangs de depuració i oliasses",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/15._ordenanca_reguladora_de_laplicacio_de_femspurinsfangs_de_depuracio_i_oliasses.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/15._ordenanca_reguladora_de_laplicacio_de_femspurinsfangs_de_depuracio_i_oliasses.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2360,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ec5a700aef800254fcd02918311c53906df13bac18406a1b64d5c5ec49d6d9bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eff795.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "15. Ordenança reguladora de l'aplicació de fems, purins fangs de depuració i oliasses"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09ef92",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "16. Ordenança fiscal reguladora reguladora de la taxa per l’ocupació de terrenys d’ús públic",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/16._ordenanca_fiscal_reguladora_de_la_taxa_ocupacio_de_terrenys_dus_public.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/16._ordenanca_fiscal_reguladora_de_la_taxa_ocupacio_de_terrenys_dus_public.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1277,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d7ebd8f3b78f85abe0e8a25febf55e200554e5536aa12bafb99b9347a821481c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09ef92.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "16. Ordenança fiscal reguladora reguladora de la taxa per l’ocupació de terrenys d’ús públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d54f80",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "18. Ordenança fiscal reguladora de l’assistència al casal d’estiu i campus",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/18._ordenanca_fiscal_reguladora_assistencia_al_casal_destiu_i_campus.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/18._ordenanca_fiscal_reguladora_assistencia_al_casal_destiu_i_campus.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 473,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "83f7a83386219e882b1e9e564a78c236e311f3633cecb4f268014c4fafb744af",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d54f80.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "18. Ordenança fiscal reguladora de l’assistència al casal d’estiu i campus"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4106a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "17. Ordenança fiscal reguladora de l'impost sobre construccions, instal·lacions i obres (ICIO)",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/17._ordenanca_fiscal_reguladora_de_limpost_sobre_construccions_instal.lacions_i_obres.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/17._ordenanca_fiscal_reguladora_de_limpost_sobre_construccions_instal.lacions_i_obres.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2209,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "4e5c26004ffb5a70f81e65305cf9862477b300a9c4cd83c635bcde8c1ea515c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4106a.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "17"
+     ]
+    },
+    "detall": "17. Ordenança fiscal reguladora de l'impost sobre construccions, instal·lacions i obres (ICIO)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6998c0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "20. Ordenança fiscal reguladora de la taxa per la prestació del servei de veu pública",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/20._ordenanca_reguladora_de_la_taxa_per_prestacio_veu_publica.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/20._ordenanca_reguladora_de_la_taxa_per_prestacio_veu_publica.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 536,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5de3e9d330a4472d94106312de292ef20568f685b381a254977da682272eae9f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6998c0.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "20"
+     ]
+    },
+    "detall": "20. Ordenança fiscal reguladora de la taxa per la prestació del servei de veu pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e4f07",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "21. Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial d’equipaments i béns esportius i culturals municipals",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/21._ordenanca_fiscal_reguladora_de_la_taxa_per_la_utilitzacio_dequipaments_i_bens_esportius_i_culturals_municipals.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/21._ordenanca_fiscal_reguladora_de_la_taxa_per_la_utilitzacio_dequipaments_i_bens_esportius_i_culturals_municipals.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1152,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7886e3297754480f6094eb199f7b67103454dccc38b8c6058719dad50205be87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e4f07.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "21"
+     ]
+    },
+    "detall": "21. Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial d’equipaments i béns esportius i culturals municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fed76f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "19. Ordenança fiscal reguladora de contribucions especials",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/19._ordenanca_fiscal_reguladora_de_constribucions_especials.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/19._ordenanca_fiscal_reguladora_de_constribucions_especials.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4120,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "c7d1914228d415c053b67cbc7e6c6f0b8bab1b19be08965b6225615ceed8b5d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fed76f.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "19"
+     ]
+    },
+    "detall": "19. Ordenança fiscal reguladora de contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e53bb9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "22. Ordenança fiscal reguladora dels preus públics d’entrada al Centre d’Interpretació del Riu",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/22._ordenanca_fiscal_reguladora_preus_publics_centre_interpretacio_del_riu.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/22._ordenanca_fiscal_reguladora_preus_publics_centre_interpretacio_del_riu.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 151,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bed1d495bb1e34d2958d3cb91a57ab605c012e3ad5ab2709c92571a6e9c77093",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e53bb9.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "22"
+     ]
+    },
+    "detall": "22. Ordenança fiscal reguladora dels preus públics d’entrada al Centre d’Interpretació del Riu"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88b3fa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "24. Ordenança fiscal reguladora de la taxa per atorgament de la llicència per a la tinença d’animals potencialment perillosos",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/24._ordenanca_fiscal_taxa_per_atorgament_de_la_llicencia_per_a_la_tinenca_danimals_potencialment_perillosos.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/24._ordenanca_fiscal_taxa_per_atorgament_de_la_llicencia_per_a_la_tinenca_danimals_potencialment_perillosos.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 583,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "49c5471d3255cda37ef8cae3c2b34324f02bf17746f687ebb11224e184b8cce7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88b3fa.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "24"
+     ]
+    },
+    "detall": "24. Ordenança fiscal reguladora de la taxa per atorgament de la llicència per a la tinença d’animals potencialment perillosos"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a569f6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "23.Ordenança fiscal reguladora de la tinença d’animals de companyia",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/23._ordenanca_fiscal_reguladora_de_la_tinenca_danimals_de_companyia.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/23._ordenanca_fiscal_reguladora_de_la_tinenca_danimals_de_companyia.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3409,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "d6492fb3244329f1e6a215f8eb5e29b0759d8628100e995445afa628afa30ab2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a569f6.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "23"
+     ]
+    },
+    "detall": "23.Ordenança fiscal reguladora de la tinença d’animals de companyia"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--990949",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "25. Ordenança fiscal reguladora de la tinença d’animals potencialment perillosos",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/25._ordenanca_fiscal_taxa_per_atorgament_de_la_llicencia_per_a_la_tinenca_danimals_potencialment_perillosos.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/25._ordenanca_fiscal_taxa_per_atorgament_de_la_llicencia_per_a_la_tinenca_danimals_potencialment_perillosos.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2237,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "6e8f4d70810000fde16eddec0418f5f0f333bc873478c5707ed7d6e3d6c0e641",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--990949.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "25"
+     ]
+    },
+    "detall": "25. Ordenança fiscal reguladora de la tinença d’animals potencialment perillosos"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a64391",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "27. Ordenança fiscal reguladora dels preus públics per la pretació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat de l'Ajuntament d'Aldover.",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/09.3_anunci_bopt_0.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/09.3_anunci_bopt_0.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1582,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5d00ea03379fdd1cb97d09899cee881ae7027e06526cdfe209f42a321c06f124",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a64391.md",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "27"
+     ]
+    },
+    "detall": "27. Ordenança fiscal reguladora dels preus públics per la pretació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat de l'Ajuntament d'Aldover."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd18db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "1. Ordenança reguladora de l’impost sobre béns immobles (IBI)",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/1._ordenanca_fiscal_reguladora_de_limpost_de_bens_immobles.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/1._ordenanca_fiscal_reguladora_de_limpost_de_bens_immobles.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9545f3",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4314,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "4a8a3efd2be7b6518f957e7fb1285314fff34bea80cac8ff78b152047b409ccc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9545f3).",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "1. Ordenança reguladora de l’impost sobre béns immobles (IBI)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--232044",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "2. Ordenança fiscal reguladora de l'impost sobre vehicles de tracció mecánica (IVTM)",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/2._ordenanca_reguladora_taxa_ivtm.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/2._ordenanca_reguladora_taxa_ivtm.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e0b26",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3471,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "a0bf4fa0daabaa672c1610faa98a9f1eb7120ee33980f87c0237b1d10b36c74e",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e0b26).",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "detall": "2. Ordenança fiscal reguladora de l'impost sobre vehicles de tracció mecánica (IVTM)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--899a89",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "3. Ordenança fiscal reguladora de l’impost sobre activitats econòmiques (IAE)",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/3._ordenanca_fiscal_reguladora_iae.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/3._ordenanca_fiscal_reguladora_iae.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcbe8d",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2221,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3721d067f3e50951c665f6c05123c6736381f1b9ceed6f93dadd029e85b459db",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcbe8d).",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "detall": "3. Ordenança fiscal reguladora de l’impost sobre activitats econòmiques (IAE)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63be3b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "4. Ordenança reguladora de les taxes per la tramitació i l'atorgament de la llicència de les activitats sotmeses al règim d'intervenció integral de l'administració ambiental",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/4._ordenanca_tramitacio_de_la_llicencia_de_les_activitats_sotmeses_al_regim_dintervencio_integral_de_ladministracio_ambiental.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/4._ordenanca_tramitacio_de_la_llicencia_de_les_activitats_sotmeses_al_regim_dintervencio_integral_de_ladministracio_ambiental.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e373b4",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1552,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3071fc24748ef29e6822843cf5b3a85287264c5265bd48dc380639637108e826",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e373b4).",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "4"
+     ]
+    },
+    "detall": "4. Ordenança reguladora de les taxes per la tramitació i l'atorgament de la llicència de les activitats sotmeses al règim d'intervenció integral de l'administració ambiental"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66fd2c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "26. Ordenança fiscal reguladora de taxa per l’entrada de vehicles a través de les voreres (guals) i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/26._ordenanca_fiscal_taxa_guals.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/26._ordenanca_fiscal_taxa_guals.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1456,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d1f4bc8bde76fd7083e94ae1967b553504d13861d3e366c18b3ceb9e88adecf5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66fd2c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "26"
+     ]
+    },
+    "detall": "26. Ordenança fiscal reguladora de taxa per l’entrada de vehicles a través de les voreres (guals) i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0805dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "5. Ordenança fiscal reguladora de la taxa per expedició de documents administratius",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/5._ordenanca_taxa_per_expedicio_documents_administratius.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/5._ordenanca_taxa_per_expedicio_documents_administratius.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--749303",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 771,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "77da42ade100f5849e5dc3b0a39f5b70a91a4edd186ba169ca5d0e12832da7c6",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--749303).",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
+    "detall": "5. Ordenança fiscal reguladora de la taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--adb573",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "6. Ordenança fiscal reguladora de la taxa per llicència d’auto-taxi",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/6._ordenanca_taxa_per_llicencia_dautotaxis.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/6._ordenanca_taxa_per_llicencia_dautotaxis.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ab938",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 907,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3496fdd6e1fd8e1432f6517a969dcf636a3819601c7dff39b750fd0d910bd172",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ab938).",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "6"
+     ]
+    },
+    "detall": "6. Ordenança fiscal reguladora de la taxa per llicència d’auto-taxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4755ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "7. Ordenança fiscal reguladora de la taxa de cementiri municipal",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/7._ordenanca_fiscal_reguladora_taxa_de_cementeri_municipal.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/7._ordenanca_fiscal_reguladora_taxa_de_cementeri_municipal.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dffe7",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 727,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6b346e5c9498e353e81c74ae8076f05cdc018a9f339fc602cc693c12550f2033",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0dffe7).",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
+    "detall": "7. Ordenança fiscal reguladora de la taxa de cementiri municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58ade8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "8. Ordenança fiscal reguladora de la taxa de clavegueram",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/8._ordenanca_fiscal_reguladora_taxa_de_clavegueram.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/8._ordenanca_fiscal_reguladora_taxa_de_clavegueram.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3634b0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 899,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a7aaa5d2444855cbc261e5c08379d186709fbee977ac0861e2da91731e3e62bc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3634b0).",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "8"
+     ]
+    },
+    "detall": "8. Ordenança fiscal reguladora de la taxa de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0068e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "9. Ordenança fiscal reguladora de la taxa de recollida d’escombraries",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/of_09_2025_-_taxa_de_recollida_descombraries.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/of_09_2025_-_taxa_de_recollida_descombraries.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59ace0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2274,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "688ed2c5657a7a835deb16ddb5f7c4e35e60e0d96759ee9e24670ee2a93b8305",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59ace0).",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "9"
+     ]
+    },
+    "detall": "9. Ordenança fiscal reguladora de la taxa de recollida d’escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fe0ac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "10. Ordenança fiscal reguladora de la taxa pel servei de piscina municipal",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/10._ordenanca_fiscal_reguladora_preus_entrades_piscines.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/10._ordenanca_fiscal_reguladora_preus_entrades_piscines.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a28c77",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 524,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ce8182259c91ad7474793bbfee1fddcfa67c6abb6c1d60531dc2b66ed4ece819",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a28c77).",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "detall": "10. Ordenança fiscal reguladora de la taxa pel servei de piscina municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a55f6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "11. Ordenança fiscal reguladora de la taxa pel subministrament d’aigua",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_fiscal_11_-_taxa_de_subministrament_daigua.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_fiscal_11_-_taxa_de_subministrament_daigua.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--121727",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1297,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "acf3c26a2d2170c76af9ad73803a9c4aa9bf6cb5607493ebbc06f9ccbe6710ff",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--121727).",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
+    "detall": "11. Ordenança fiscal reguladora de la taxa pel subministrament d’aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0389c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "12. Ordenança fiscal reguladora de la taxa per llicències urbanístiques i altres activitats",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/12._ordenanca_fiscal_reguladora_de_la_taxa_per_llicencies_urbanistiques_i_altres_activitats.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/12._ordenanca_fiscal_reguladora_de_la_taxa_per_llicencies_urbanistiques_i_altres_activitats.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3adc82",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2273,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "1d2c95563bf58a16f442f3bf6b9385f2cf0505b0174a0dd2bc02b537a6f1b265",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3adc82).",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "12"
+     ]
+    },
+    "detall": "12. Ordenança fiscal reguladora de la taxa per llicències urbanístiques i altres activitats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5fbbbe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "13. Ordenança fiscal reguladora de la taxa per ocupacions del subsolsol i volada via publica",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/13._ordenanca_reguladora_de_la_taxa_per_ocupacio_del_subsol_sol_i_volada_via_publica.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/13._ordenanca_reguladora_de_la_taxa_per_ocupacio_del_subsol_sol_i_volada_via_publica.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b08d2",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1509,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c0f3c0552a16ee37af5fec0cc6a344e3e88fdb53040741096a574c92afaf90e8",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b08d2).",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "detall": "13. Ordenança fiscal reguladora de la taxa per ocupacions del subsolsol i volada via publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bdc809",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "14. Ordenança municipal reguladora de la gestió dels residus de la construcció",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/14._ordenanca_gestio_dels_residus_de_la_construccio.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/14._ordenanca_gestio_dels_residus_de_la_construccio.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa0a93",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2193,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "4ffda29b9b3595eef740c26923c5ffa1ea38f700a9fc54b08c758067663107c7",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aa0a93).",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "detall": "14. Ordenança municipal reguladora de la gestió dels residus de la construcció"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6a46a5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "15. Ordenança reguladora de l'aplicació de fems, purins fangs de depuració i oliasses",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/15._ordenanca_reguladora_de_laplicacio_de_femspurinsfangs_de_depuracio_i_oliasses.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/15._ordenanca_reguladora_de_laplicacio_de_femspurinsfangs_de_depuracio_i_oliasses.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eff795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2360,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ec5a700aef800254fcd02918311c53906df13bac18406a1b64d5c5ec49d6d9bd",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eff795).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "15. Ordenança reguladora de l'aplicació de fems, purins fangs de depuració i oliasses"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef5701",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "16. Ordenança fiscal reguladora reguladora de la taxa per l’ocupació de terrenys d’ús públic",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/16._ordenanca_fiscal_reguladora_de_la_taxa_ocupacio_de_terrenys_dus_public.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/16._ordenanca_fiscal_reguladora_de_la_taxa_ocupacio_de_terrenys_dus_public.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09ef92",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1277,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d7ebd8f3b78f85abe0e8a25febf55e200554e5536aa12bafb99b9347a821481c",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--09ef92).",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "16. Ordenança fiscal reguladora reguladora de la taxa per l’ocupació de terrenys d’ús públic"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--104164",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "17. Ordenança fiscal reguladora de l'impost sobre construccions, instal·lacions i obres (ICIO)",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/17._ordenanca_fiscal_reguladora_de_limpost_sobre_construccions_instal.lacions_i_obres.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/17._ordenanca_fiscal_reguladora_de_limpost_sobre_construccions_instal.lacions_i_obres.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4106a",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2209,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "4e5c26004ffb5a70f81e65305cf9862477b300a9c4cd83c635bcde8c1ea515c5",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d4106a).",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "17"
+     ]
+    },
+    "detall": "17. Ordenança fiscal reguladora de l'impost sobre construccions, instal·lacions i obres (ICIO)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec8ee6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "18. Ordenança fiscal reguladora de l’assistència al casal d’estiu i campus",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/18._ordenanca_fiscal_reguladora_assistencia_al_casal_destiu_i_campus.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/18._ordenanca_fiscal_reguladora_assistencia_al_casal_destiu_i_campus.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d54f80",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 473,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "83f7a83386219e882b1e9e564a78c236e311f3633cecb4f268014c4fafb744af",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d54f80).",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "detall": "18. Ordenança fiscal reguladora de l’assistència al casal d’estiu i campus"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a22bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "20. Ordenança fiscal reguladora de la taxa per la prestació del servei de veu pública",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/20._ordenanca_reguladora_de_la_taxa_per_prestacio_veu_publica.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/20._ordenanca_reguladora_de_la_taxa_per_prestacio_veu_publica.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6998c0",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 536,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5de3e9d330a4472d94106312de292ef20568f685b381a254977da682272eae9f",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6998c0).",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "20"
+     ]
+    },
+    "detall": "20. Ordenança fiscal reguladora de la taxa per la prestació del servei de veu pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6055d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "19. Ordenança fiscal reguladora de contribucions especials",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/19._ordenanca_fiscal_reguladora_de_constribucions_especials.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/19._ordenanca_fiscal_reguladora_de_constribucions_especials.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fed76f",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4120,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "c7d1914228d415c053b67cbc7e6c6f0b8bab1b19be08965b6225615ceed8b5d9",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fed76f).",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "19"
+     ]
+    },
+    "detall": "19. Ordenança fiscal reguladora de contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--542fd0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "22. Ordenança fiscal reguladora dels preus públics d’entrada al Centre d’Interpretació del Riu",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/22._ordenanca_fiscal_reguladora_preus_publics_centre_interpretacio_del_riu.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/22._ordenanca_fiscal_reguladora_preus_publics_centre_interpretacio_del_riu.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e53bb9",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 151,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bed1d495bb1e34d2958d3cb91a57ab605c012e3ad5ab2709c92571a6e9c77093",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e53bb9).",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "22. Ordenança fiscal reguladora dels preus públics d’entrada al Centre d’Interpretació del Riu"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a59a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "21. Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial d’equipaments i béns esportius i culturals municipals",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/21._ordenanca_fiscal_reguladora_de_la_taxa_per_la_utilitzacio_dequipaments_i_bens_esportius_i_culturals_municipals.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/21._ordenanca_fiscal_reguladora_de_la_taxa_per_la_utilitzacio_dequipaments_i_bens_esportius_i_culturals_municipals.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e4f07",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1152,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7886e3297754480f6094eb199f7b67103454dccc38b8c6058719dad50205be87",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e4f07).",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "21"
+     ]
+    },
+    "detall": "21. Ordenança fiscal reguladora de la taxa per la utilització privativa o aprofitament especial d’equipaments i béns esportius i culturals municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e8f0e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "24. Ordenança fiscal reguladora de la taxa per atorgament de la llicència per a la tinença d’animals potencialment perillosos",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/24._ordenanca_fiscal_taxa_per_atorgament_de_la_llicencia_per_a_la_tinenca_danimals_potencialment_perillosos.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/24._ordenanca_fiscal_taxa_per_atorgament_de_la_llicencia_per_a_la_tinenca_danimals_potencialment_perillosos.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88b3fa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 583,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "49c5471d3255cda37ef8cae3c2b34324f02bf17746f687ebb11224e184b8cce7",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88b3fa).",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "24"
+     ]
+    },
+    "detall": "24. Ordenança fiscal reguladora de la taxa per atorgament de la llicència per a la tinença d’animals potencialment perillosos"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e30e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "23.Ordenança fiscal reguladora de la tinença d’animals de companyia",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/23._ordenanca_fiscal_reguladora_de_la_tinenca_danimals_de_companyia.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/23._ordenanca_fiscal_reguladora_de_la_tinenca_danimals_de_companyia.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a569f6",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3409,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "d6492fb3244329f1e6a215f8eb5e29b0759d8628100e995445afa628afa30ab2",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a569f6).",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "23"
+     ]
+    },
+    "detall": "23.Ordenança fiscal reguladora de la tinença d’animals de companyia"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647554",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "25. Ordenança fiscal reguladora de la tinença d’animals potencialment perillosos",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/25._ordenanca_fiscal_taxa_per_atorgament_de_la_llicencia_per_a_la_tinenca_danimals_potencialment_perillosos.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/25._ordenanca_fiscal_taxa_per_atorgament_de_la_llicencia_per_a_la_tinenca_danimals_potencialment_perillosos.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--990949",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2237,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "6e8f4d70810000fde16eddec0418f5f0f333bc873478c5707ed7d6e3d6c0e641",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--990949).",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "25"
+     ]
+    },
+    "detall": "25. Ordenança fiscal reguladora de la tinença d’animals potencialment perillosos"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21aa97",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "26. Ordenança fiscal reguladora de taxa per l’entrada de vehicles a través de les voreres (guals) i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/26._ordenanca_fiscal_taxa_guals.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/26._ordenanca_fiscal_taxa_guals.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66fd2c",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1456,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d1f4bc8bde76fd7083e94ae1967b553504d13861d3e366c18b3ceb9e88adecf5",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66fd2c).",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "26"
+     ]
+    },
+    "detall": "26. Ordenança fiscal reguladora de taxa per l’entrada de vehicles a través de les voreres (guals) i reserves de la via pública per aparcament exclusiu, parada de vehicles, càrrega i descàrrega de mercaderies de qualsevol mena"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fc453",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43006",
+   "titol": "27. Ordenança fiscal reguladora dels preus públics per la pretació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat de l'Ajuntament d'Aldover.",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/09.3_anunci_bopt_0.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/09.3_anunci_bopt_0.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a64391",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1582,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5d00ea03379fdd1cb97d09899cee881ae7027e06526cdfe209f42a321c06f124",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a64391).",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "27"
+     ]
+    },
+    "detall": "27. Ordenança fiscal reguladora dels preus públics per la pretació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat de l'Ajuntament d'Aldover."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--02d91d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Ordenança general de policia i bon govern",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_general_de_policia_i_bon_govern.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_general_de_policia_i_bon_govern.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1878,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "00a87582c1f3f37d716cab83af4cd843aa934f222ecec9ce3bad0f2f2d533439",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--02d91d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7792b7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Ordenança de creació de fitxers",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/27._ordenanca_municipal_de_creacio_de_fitxers.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/27._ordenanca_municipal_de_creacio_de_fitxers.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2604,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "f1867d04714e7310db5d63590ced88fac524859048bc108c70303649a543b981",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7792b7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b064e8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Ordenança municipal reguladora del bon ús de la via pública i de la convivència ciutadana",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_municipal_reguladora_del_bon_us_de_la_via_publica_i_de_la_convivencia_ciutadana.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_municipal_reguladora_del_bon_us_de_la_via_publica_i_de_la_convivencia_ciutadana.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4368,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "72858bcecb1703ed440c51f5878bcb2482af73745766f01d2914ef40d2fa66fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b064e8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--728d4e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Ordenança per a la promoció de les instal·lacions d´autoconsum amb energia fotovoltaica en el municipi d’aldover",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_per_a_la_promocio_de_les_installacions_dautoconsum.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_per_a_la_promocio_de_les_installacions_dautoconsum.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2283,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a06b6fb11c05803db9611db14398bbf2688898d72adb94cb919ca9c41872cc38",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--728d4e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c44ed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Reglament de parelles de fet",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/reglament_parelles_de_fet.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/reglament_parelles_de_fet.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 982,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "dd9b397d37dd6622e82a68a6e5a1d5177ae3ff383084ebb03f83b62df2cddf88",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c44ed.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1e37fa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Reglament de participació ciutadana",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/reglament_de_participacio_ciutadana.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/reglament_de_participacio_ciutadana.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3605,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "7e1a61d97bf7330f4f8866206fad773f5e289c78959079b80c1fc1e4eaae1419",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1e37fa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--94ea55",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Política de seguretat de la informació en relació a l'Esquema Nacional de Seguretat",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/politica_de_seguretat.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/politica_de_seguretat.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2908,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "3a4ca79e86d55c8058c1429f297ac9faf62d671c3d2a5f4b3e6a725697bdf602",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--94ea55.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3713fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi d'Aldover",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/certificat_aprovacio_definitiva_planol_delimitacio_mesures_prevencio_incendis_forestals.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/certificat_aprovacio_definitiva_planol_delimitacio_mesures_prevencio_incendis_forestals.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 721,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b83c2e77c61925404b4b545a4c2cdf43f4d21df097d29d918817e2341bc452d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3713fd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f216b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Ordenança general de policia i bon govern",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_general_de_policia_i_bon_govern.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_general_de_policia_i_bon_govern.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--02d91d",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1878,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "00a87582c1f3f37d716cab83af4cd843aa934f222ecec9ce3bad0f2f2d533439",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--02d91d)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cb07a9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Ordenança municipal reguladora del bon ús de la via pública i de la convivència ciutadana",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_municipal_reguladora_del_bon_us_de_la_via_publica_i_de_la_convivencia_ciutadana.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_municipal_reguladora_del_bon_us_de_la_via_publica_i_de_la_convivencia_ciutadana.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b064e8",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4368,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "72858bcecb1703ed440c51f5878bcb2482af73745766f01d2914ef40d2fa66fd",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b064e8)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--483b0f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Ordenança de creació de fitxers",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/27._ordenanca_municipal_de_creacio_de_fitxers.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/27._ordenanca_municipal_de_creacio_de_fitxers.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7792b7",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2604,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "f1867d04714e7310db5d63590ced88fac524859048bc108c70303649a543b981",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7792b7)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1491a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Ordenança per a la promoció de les instal·lacions d´autoconsum amb energia fotovoltaica en el municipi d’aldover",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_per_a_la_promocio_de_les_installacions_dautoconsum.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/ordenanca_per_a_la_promocio_de_les_installacions_dautoconsum.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--728d4e",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2283,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a06b6fb11c05803db9611db14398bbf2688898d72adb94cb919ca9c41872cc38",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--728d4e)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5c22b9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Reglament de participació ciutadana",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/reglament_de_participacio_ciutadana.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/reglament_de_participacio_ciutadana.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1e37fa",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3605,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "7e1a61d97bf7330f4f8866206fad773f5e289c78959079b80c1fc1e4eaae1419",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1e37fa)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6daee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Reglament de parelles de fet",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/reglament_parelles_de_fet.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/reglament_parelles_de_fet.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c44ed",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 982,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "dd9b397d37dd6622e82a68a6e5a1d5177ae3ff383084ebb03f83b62df2cddf88",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c44ed)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5b342",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Pla local de joventut d'Aldover 2021-2025",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/pla_local_de_joventut_2021._2025.pdf",
+   "data": "2021",
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/Ordenances/pla_local_de_joventut_2021._2025.pdf",
+   "dins_de": "http://www.aldover.cat/ordenances-i-reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24814,
+   "pagines": 100,
+   "extraccio": "mixt",
+   "sha256": "60e3d9300977776af1a06875c20b3a7208aa6a9c38d2da31e96133c86d5db80f",
+   "format": "pdf",
+   "avisos": "17 de 100 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5b342.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ef0725",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Política de seguretat de la informació en relació a l'Esquema Nacional de Seguretat",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/politica_de_seguretat.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/politica_de_seguretat.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--94ea55",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2908,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "3a4ca79e86d55c8058c1429f297ac9faf62d671c3d2a5f4b3e6a725697bdf602",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--94ea55)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--46d2d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Plànol de delimitació de les mesures de prevenció dels incendis forestals al municipi d'Aldover",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/certificat_aprovacio_definitiva_planol_delimitacio_mesures_prevencio_incendis_forestals.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/certificat_aprovacio_definitiva_planol_delimitacio_mesures_prevencio_incendis_forestals.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3713fd",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 721,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b83c2e77c61925404b4b545a4c2cdf43f4d21df097d29d918817e2341bc452d6",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3713fd)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--46f69d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/declaracio_bens_drets_patrimonials_i_activitats_portal_transparencia_rosalia_pegueroles_gisbert.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/declaracio_bens_drets_patrimonials_i_activitats_portal_transparencia_rosalia_pegueroles_gisbert.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/arees-i-regidories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1711,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "aecfde40c632cf412bd8fd7ea47a36111d558ddfb3f356b27cb242029f3c4a89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--46f69d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--ab416b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_cristian.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_cristian.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/arees-i-regidories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1673,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "6bcfd00af768954296831ab294b6fd2780a2ff04c9a6b75d0b029c3b9ff8cd4f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--ab416b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--78e2df",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43006",
+   "titol": "Pla local de joventut d'Aldover 2021-2025",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/pla_local_de_joventut_2021._2025.pdf",
+   "data": "2021",
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/Ordenances/pla_local_de_joventut_2021._2025.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5b342",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 24814,
+   "pagines": 100,
+   "extraccio": "mixt",
+   "sha256": "60e3d9300977776af1a06875c20b3a7208aa6a9c38d2da31e96133c86d5db80f",
+   "format": "pdf",
+   "avisos": "17 de 100 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5b342)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--298078",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_raul.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_raul.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/arees-i-regidories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1608,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "764864a29e744c8dbe6d257ff6163b770885e34a6fcfeef1ad1eb05e67d38b75",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--298078.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--d6e96c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_meritxell.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_meritxell.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/arees-i-regidories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1652,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "8e009535b24651a11862852a224457f79bf4fe848f8be2691badf2f07d76858a",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--d6e96c.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5927e5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_victor_hugo_cuellar_alzate.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_victor_hugo_cuellar_alzate.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/arees-i-regidories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1649,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "93ff226a2985671494e10790a004f1845ba3af15faee49711cee12192a33edcc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5927e5.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--4ee8b2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1._declaracio_de_bens_patrimonials_i_activitats_portal_transparencia.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1._declaracio_de_bens_patrimonials_i_activitats_portal_transparencia.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/arees-i-regidories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1680,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "524fe9c5efb75342dd7fcc2a6870f265132ad60fd457b4fa990d2401be83150d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--4ee8b2.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--f9d07d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/declaracio_bens_drets_patrimonials_i_activitats_portal_transparencia_rosalia_pegueroles_gisbert.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/declaracio_bens_drets_patrimonials_i_activitats_portal_transparencia_rosalia_pegueroles_gisbert.pdf",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--46f69d",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1711,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "aecfde40c632cf412bd8fd7ea47a36111d558ddfb3f356b27cb242029f3c4a89",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--46f69d)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--f2c071",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_cristian.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_cristian.pdf",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--ab416b",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1673,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "6bcfd00af768954296831ab294b6fd2780a2ff04c9a6b75d0b029c3b9ff8cd4f",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--ab416b)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5b7412",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacioo_portal_transparencia_veronica.pdf",
+   "data": null,
+   "pdf": "http://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacioo_portal_transparencia_veronica.pdf",
+   "dins_de": "http://www.aldover.cat/ajuntament/arees-i-regidories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1598,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "a1a4f0cd1acab904fff4b862538b5724bd7b66e5da629b3c88c40fb8751a5158",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5b7412.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--88ffff",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_raul.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_raul.pdf",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--298078",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1608,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "764864a29e744c8dbe6d257ff6163b770885e34a6fcfeef1ad1eb05e67d38b75",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--298078)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--ff46d6",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_meritxell.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_meritxell.pdf",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--d6e96c",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1652,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "8e009535b24651a11862852a224457f79bf4fe848f8be2691badf2f07d76858a",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--d6e96c)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--ddf6e9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_victor_hugo_cuellar_alzate.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacio_portal_transparencia_victor_hugo_cuellar_alzate.pdf",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5927e5",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1649,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "93ff226a2985671494e10790a004f1845ba3af15faee49711cee12192a33edcc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5927e5)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--7b3bc4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1._declaracio_de_bens_patrimonials_i_activitats_portal_transparencia.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1._declaracio_de_bens_patrimonials_i_activitats_portal_transparencia.pdf",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--4ee8b2",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1680,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "524fe9c5efb75342dd7fcc2a6870f265132ad60fd457b4fa990d2401be83150d",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--4ee8b2)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--9cc065",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "43006",
+   "titol": "Declaració de béns i serveis",
+   "url": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacioo_portal_transparencia_veronica.pdf",
+   "data": null,
+   "pdf": "https://www.aldover.cat/sites/aldover/files/recursos/OVT/1_declaracio_bens_drets_i_activitats_publicacioo_portal_transparencia_veronica.pdf",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5b7412",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1598,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "a1a4f0cd1acab904fff4b862538b5724bd7b66e5da629b3c88c40fb8751a5158",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--5b7412)."
+  }
+ ],
+ "pendents": 0
+}

@@ -1,0 +1,28 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4824f9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08007"
+titol: "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 7/19 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013027.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+data: "2019-07-19"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013027.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+fitxa: "https://cido.diba.cat/normativa_local/8375599"
+pagines: 1
+paraules: 106
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# EDICTE 
+
+El Ple de l’Ajuntament d’Arenys de Munt, en sessió ordinària de data 11/07/2019, ha aprovat inicialment l’expedient de modificació de crèdits núm. 7/2019, el qual s’exposa al públic, a la Intervenció de l’Ajuntament, de 9 a 14 hores, de dilluns a divendres, per un termini de 15 dies hàbils, durant els quals s’admetran reclamacions davant d’aquesta corporació. 
+
+En el supòsit de què no es presenti cap reclamació, l’acord inicial esdevindrà definitiu, sense necessitat de cap més acord. 
+
+La secretària, 
+
+M. Carmen Gómez Muñoz‐Torrero Arenys de Munt, 12 de juliol de 2019
+

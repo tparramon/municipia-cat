@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "25191",
+  "nom": "Sanaüja",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://www.sanauja.cat",
+  "slug_portal": "sanauja"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/sanauja/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CT-2024-413b21",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2024-07-12",
+   "url": "https://cido.diba.cat/normativa_local/16001957",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/175/202317507611.pdf",
+   "fitxer": "documents/CT-2024-413b21.md",
+   "pagines": 6,
+   "paraules": 2231,
+   "sha256": "15adc762d48e78fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CT-2019-90edfc",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-07-30",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_146_5287",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_146_5287",
+   "fitxer": "documents/CT-2019-90edfc.md",
+   "pagines": 1,
+   "paraules": 144,
+   "sha256": "db1effa7a5479b54",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9091045"
+  },
+  {
+   "id": "CT-2015-9880eb",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2015-11-12",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_218_9187",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_218_9187",
+   "fitxer": "documents/CT-2015-9880eb.md",
+   "pagines": 1,
+   "paraules": 142,
+   "sha256": "377fb802eb4e525c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6132011"
+  },
+  {
+   "id": "CT-2015-eabc57",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Tinències d'Alcaldia (BOPL 134)",
+   "data": "2015-07-15",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_134_6429",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_134_6429",
+   "fitxer": "documents/CT-2015-eabc57.md",
+   "pagines": 1,
+   "paraules": 138,
+   "sha256": "6a4f2df9ebe36951",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6132011"
+  }
+ ]
+}

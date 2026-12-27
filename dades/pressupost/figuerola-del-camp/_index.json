@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/figueroladelcamp/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 212,
-  "amb_text": 211,
+  "amb_text": 210,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 244,
-  "ocr": 1
+  "errors": 2,
+  "pagines": 243,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-416f07",
@@ -3067,10 +3069,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/250561"
   },
   {
-   "id": "PR-2007-a37e97",
+   "id": "PR-2007-89058d",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPT 55)",
    "data": "2007-03-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070307/BOPT_20070307_017_017.pdf&9ddc6eb39c1acc5926d72547b00124f254d18f6c0bf9fd4c876ea0fc550a2a83",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070307/BOPT_20070307_017_017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3078,7 +3080,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070307/BOPT_20070307_017_017.pdf&9ddc6eb39c1acc5926d72547b00124f254d18f6c0bf9fd4c876ea0fc550a2a83 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070307/BOPT_20070307_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070307/BOPT_20070307_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -3922,23 +3924,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/71669"
   },
   {
-   "id": "PR-2002-957a08",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació pressupostària — 4/02 (BOPT 255)",
+   "id": "PR-2002-bb75b8",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de modificació pressupostària — 2/02 (BOPT 255)",
    "data": "2002-11-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021106/BOPT_20021106_015_015.pdf&a5fded459c5b927125a6472c291b999148bf4910da16de2ccdbf6644ad768783",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2002_11_20021106_BOPT_20021106_015_015.pdf",
-   "fitxer": "documents/PR-2002-957a08.md",
-   "pagines": 1,
-   "paraules": 909,
-   "sha256": "0f9ec5290bc17f3f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021106/BOPT_20021106_015_015.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021106/BOPT_20021106_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021106/BOPT_20021106_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/71669"
+   "fitxa": null
   },
   {
    "id": "PR-2002-de17b3",

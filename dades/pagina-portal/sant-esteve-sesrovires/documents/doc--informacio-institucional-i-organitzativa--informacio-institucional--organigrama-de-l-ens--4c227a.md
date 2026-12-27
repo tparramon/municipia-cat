@@ -1,0 +1,92 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--4c227a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+municipi: "08208"
+titol: "Decret de Nomenament Tinents d'Alcalde i delegacions Junta de Govern Local. Mandat 2023-2027"
+url: "https://seu-e.cat/documents/29383/3515716/20230619_Resoluci%C3%B3_DECRET+2023-0825+%28Nomenament+Tinents+d%27Alcalde+i+delegacions+Junta+de+Govern+Local%29.pdf/e63ca061-b189-4d59-8a71-521a1144a00f"
+data: "2023"
+pdf: "https://seu-e.cat/documents/29383/3515716/20230619_Resoluci%C3%B3_DECRET+2023-0825+%28Nomenament+Tinents+d%27Alcalde+i+delegacions+Junta+de+Govern+Local%29.pdf/e63ca061-b189-4d59-8a71-521a1144a00f"
+pagines: 3
+paraules: 844
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# DECRET 
+
+**Expedient núm.:** 2967/2023 **Resolució amb número i data establerts al marge Procediment:** Òrgans Col·legiats (Constitució, Modificació o Supressió) 
+
+## **FETS I FONAMENTS DE DRET** 
+
+ANTECEDENTS: 
+
+Atès que a l’organigrama municipal i en les diferents legislatures ha existit la Junta de Govern Local; i essent quatre el nombre màxim de membres que el poden composar, a part de la Presidència, que equivalen al terç del nombre legal de membres de la Corporació. 
+
+Atès que correspon a aquesta Alcaldia el lliure nomenament dels Regidors/es membres de la Junta de Govern Local, d’acord amb el que disposa l’article 23.1 de la Llei 7/1985, de 2 d’ abril, Reguladora de les Bases de Règim Local. 
+
+FONAMENTS DE DRET: 
+
+Vist l’article 21.3 de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local, respecte de les delegacions de l’Alcaldia a la Junta de Govern Local. 
+
+
+Vist l’article 53.1, apartat t) del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya, on s’hi recull una competència delegable de l’Alcaldia que és: “la imposició de sancions amb relació a les competències municipals, d’acord amb les lleis i els reglaments de desenvolupament”, i que a l’articulat de la tan anomenada Llei 7/1985 no en fa esment. 
+
+I vist allò establert a l’article 53.1 a) del text refós de la Llei Municipal i de Règim Local de Catalunya, en concordança amb l’article 21.1 b) de la Llei 7/1985, de 2 d’abril, reguladora de les Bases de Règim Local. 
+
+Vista la proposta de resolució PR/2023/1215 de 19 / de juny / 2023. 
+
+## **RESOLUCIÓ** 
+
+**Primer.-** Nomenar com a Tinents d’Alcalde i com a membres de la Junta de Govern Local, amb efectes des del dia d’avui, als següents Srs./Sres. Regidors/-es: 
+
+- Sr. Joan Galceran Margarit, 1r. Tinent d’Alcalde. 
+
+- Sra. Roser Brosed Yuste, 2a. Tinenta d’Alcalde.
+
+<!-- pàgina 2 -->
+
+- Sr. Oscar Rodríguez Andreu, 3r. Tinent d’Alcalde. 
+
+- Sr. José Carlos Díaz Fernández, 4t. Tinent d’Alcalde. 
+
+**Segon.-** Delegar a la Junta de Govern Local com a òrgan desconcentrat les següents atribucions corresponents a aquesta Alcaldia: 
+
+• Dirigir, inspeccionar i impulsar els serveis i obres municipals. 
+
+- Dur a terme la gestió econòmica d’acord amb el Pressupost aprovat, autoritzar i disposar despeses dins els límits de la seva competència. 
+
+• Aprovar l’oferta d’ocupació pública d’acord amb el Pressupost i la plantilla aprovats pel Ple, aprovar les bases de les proves per seleccionar el personal i per als concursos de provisió de llocs de treball; no obstant, no es delega a la Junta de Govern Local la distribució de les retribucions complementàries que no siguin fixes i periòdiques. 
+
+- Sancionar les faltes de desobediència a l'autoritat de l'Alcaldia o per infracció de les Ordenances Municipals, llevat dels casos en que la facultat s'atribueixi a altres òrgans. 
+
+• Les aprovacions dels instruments de planejament de desenvolupament del planejament general del municipi no expressament atribuïdes al Ple, així com també l’aprovació dels instruments de gestió urbanística i dels projectes d’urbanització. 
+
+- L’aprovació dels projectes d’obres i de serveis quan sigui competent per a la seva contractació o concessió i estiguin previstos en el Pressupost. 
+
+• Ordenar la publicació i l’execució dels acords de l’Ajuntament, i fer-los complir. 
+
+• Concedir les llicències urbanístiques i les llicències d’activitats; no obstant, s’atorgaran per decret i no es deleguen a la Junta de Govern Local les llicències urbanístiques d’obres relatives a les infraestructures de serveis de subministrament d’energia, d’aigua, de sanejament, de telefonia o similars que es dugin a terme a la via pública. 
+
+• Imposar sancions amb relació a les competències municipals, d’acord amb les lleis i els reglaments de desenvolupament. Aquesta delegació no abarca les sancions amb matèria de trànsit que continuen essent competència de l’Alcaldia. 
+
+• Les altres atribucions que expressament li atribueixin les lleis, així com aquelles que la legislació de l’Estat o de la Comunitat Autònoma assignin al municipi i no atribueixin a altres òrgans municipals. 
+
+**Tercer.-** Les sessions ordinàries de la Junta de Govern Local es fixen amb periodicitat setmanal, tots els dijous a les 10:00 hores del matí; sent la primera Junta de Govern Local a realitzar el primer dijous de juliol de 2023. 
+
+**Quart.-** La present resolució es notificarà als designats, així com també es publicarà al Butlletí Oficial de la Província de Barcelona (BOPB), així com a la seu electrònica de l’
+
+<!-- pàgina 3 -->
+
+Ajuntament: <u>http://santestevesesrovires.eadministracio.cat/board// en la secció Tauler d’</u> Anuncis i es donarà compte al Ple a la primera sessió que es celebri. 
+
+També es publicarà a la seu electrònica d’aquest Ajuntament: <u>http://santestevesesrovires. eadministracio.cat/transparency/ en la carpeta INSTITUCIONAL, secció funcionament</u> òrgans de govern, cartipàs municipal 2023-2027. 
+
+Sant Esteve Sesrovires 
+
+L’alcalde,                                              El secretari, 
+
+### **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

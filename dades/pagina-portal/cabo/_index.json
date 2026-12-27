@@ -4,14 +4,14 @@
   "nom": "Cabó",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://cabo.ddl.net",
+  "web": "https://cabo.ddl.net",
   "slug_portal": "cabo"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 137,
@@ -2192,6 +2192,20 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--serveis-i-tramits--tramits--instancia-generica--4a6607",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/tramits/instancia-generica",
+   "ine": "25061",
+   "titol": "Instancia",
+   "url": "https://seu-e.cat/documents/1651663/0/Instancia/7f40551c-280f-47ec-8cf6-18148162db1e",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--serveis-i-tramits--tramits--instancia-generica",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1651663/0/Instancia/7f40551c-280f-47ec-8cf6-18148162db1e"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--de1631",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -2208,20 +2222,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--de1631.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--tramits--instancia-generica--4a6607",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/tramits/instancia-generica",
-   "ine": "25061",
-   "titol": "Instancia",
-   "url": "https://seu-e.cat/documents/1651663/0/Instancia/7f40551c-280f-47ec-8cf6-18148162db1e",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--serveis-i-tramits--tramits--instancia-generica",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1651663/0/Instancia/7f40551c-280f-47ec-8cf6-18148162db1e"
   }
  ],
  "pendents": 1

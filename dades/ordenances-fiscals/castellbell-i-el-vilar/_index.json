@@ -27,10 +27,10 @@
    2024,
    2025
   ],
-  "pagines": 156,
+  "pagines": 165,
   "publicacions": 15,
-  "publicacions_text": 8,
-  "amb_text": 8
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2024,
@@ -86,25 +86,33 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació (BOPB 0)",
    "data": "2023-12-28",
    "url": "http://bop.diba.cat/anunci/3570197",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3570197",
+   "fitxer": "documents/OF-2023-79b674.md",
+   "pagines": 78,
+   "paraules": 4350,
+   "sha256": "fddccbeda2ac0a36",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (78 pàgines). S'ha transcrit el que fa referència a Castellbell i el Vilar (pàg. 1, 49–52, 73–74, 77–78); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1, 49–52, 73–74, 77–78",
+   "pagines_text": 9,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16314924",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,

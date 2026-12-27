@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25901",
+  "nom": "Vall de Cardós",
+  "comarca": "Pallars Sobirà",
+  "provincia": "Lleida",
+  "web": "https://vallcardos.ddl.net",
+  "slug_portal": "valldecardos"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/valldecardos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CT-2023-fb62d0",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2023-07-21",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/142/202314206367.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/142/202314206367.pdf",
+   "fitxer": "documents/CT-2023-fb62d0.md",
+   "pagines": 2,
+   "paraules": 576,
+   "sha256": "5d33d8b03d4ddcb4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15815453"
+  },
+  {
+   "id": "CT-2019-cd1830",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-08-06",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_151_5532",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_151_5532",
+   "fitxer": "documents/CT-2019-cd1830.md",
+   "pagines": 1,
+   "paraules": 482,
+   "sha256": "89f789a692020472",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9133012"
+  },
+  {
+   "id": "CT-2015-aca2d4",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2015-07-10",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_131_6311",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_131_6311",
+   "fitxer": "documents/CT-2015-aca2d4.md",
+   "pagines": 1,
+   "paraules": 244,
+   "sha256": "a10d8ce4d8dd6cc7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6126804"
+  }
+ ]
+}

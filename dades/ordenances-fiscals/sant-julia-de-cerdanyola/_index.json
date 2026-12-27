@@ -4,7 +4,7 @@
   "nom": "Sant Julià de Cerdanyola",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "https://www.santjuliadecerdanyola.cat/",
+  "web": "https://www.santjuliadecerdanyola.cat",
   "slug_portal": "santjuliadecerdanyola"
  },
  "font": {
@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2025,
    2027
   ],
-  "pagines": 75,
-  "publicacions": 7,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "pagines": 80,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2024,
@@ -61,9 +61,9 @@
     "codis": [
      "TX-AIGUA"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "TX-AIGUA": [
@@ -277,9 +277,50 @@
     "codis": [
      "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 17, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-790b06",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 17, preus públics (BOPB 0)",
+   "data": "2026-12-23",
+   "url": "http://bop.diba.cat/anunci/4029504",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029504",
+   "fitxer": "documents/OF-2026-790b06.md",
+   "pagines": 5,
+   "paraules": 2436,
+   "sha256": "1952af9d59b6e410",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461983",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
      "TX-EQUIPAMENTS": [

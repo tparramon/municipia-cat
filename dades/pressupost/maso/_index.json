@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/lamaso/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
-  "total": 194,
-  "amb_text": 194,
+  "total": 195,
+  "amb_text": 195,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 209,
-  "ocr": 0
+  "pagines": 210,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-be1dd1",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 3/26 (BOPT 0)",
+   "data": "2026-12-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368021",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368021",
+   "fitxer": "documents/PR-2026-be1dd1.md",
+   "pagines": 1,
+   "paraules": 409,
+   "sha256": "cc5fd13cb1d9de0f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21130368"
+  },
   {
    "id": "PR-2026-085388",
    "titol": "Pressupost i plantilla per a l'any 2026",

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elsoleras/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 4,
   "exercicis": [
@@ -23,10 +23,10 @@
    2026,
    2027
   ],
-  "pagines": 125,
-  "publicacions": 30,
-  "publicacions_text": 30,
-  "amb_text": 30
+  "pagines": 131,
+  "publicacions": 33,
+  "publicacions_text": 33,
+  "amb_text": 33
  },
  "exercicis": [
   2024,
@@ -1119,6 +1119,110 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 237
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f72f83",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics als punts de recàrrega de titularitat municipal (DOGC 9822)",
+   "data": "2026-12-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062472&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062472&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-f72f83.md",
+   "pagines": 3,
+   "paraules": 1382,
+   "sha256": "16250f0f870948f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22361090",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preus públics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9822
+    }
+   }
+  },
+  {
+   "id": "OF-2026-033345",
+   "titol": "Ordenances fiscals per a l'any 2027 — Anunci de referència — Taxa pel servei de recollida i tractament de residus (DOGC 9822)",
+   "data": "2026-12-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062473&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062473&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-033345.md",
+   "pagines": 1,
+   "paraules": 157,
+   "sha256": "205d6d88e9610030",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22361090",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9822
+    }
+   }
+  },
+  {
+   "id": "OF-2026-9d94fe",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per la prestació del servei de cases de bany, dutxes, piscines i instal·lacions anàlogues / Article 3r (DOGC 9822)",
+   "data": "2026-12-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062502&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062502&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2026-9d94fe.md",
+   "pagines": 2,
+   "paraules": 516,
+   "sha256": "807108797743c0b3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22361090",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa per la prestació del servei de cases de bany, dutxes, piscines i instal·lacions anàlogues / Article 3r",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9822
     }
    }
   }

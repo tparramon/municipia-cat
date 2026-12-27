@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
-  "total": 83,
-  "amb_text": 83,
+  "total": 84,
+  "amb_text": 84,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 108,
-  "ocr": 11
+  "pagines": 109,
+  "ocr": 11,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-d85752",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 4/26 (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4033364",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4033364",
+   "fitxer": "documents/PR-2026-d85752.md",
+   "pagines": 1,
+   "paraules": 174,
+   "sha256": "34c73a0bdbb0254e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21715924"
+  },
   {
    "id": "PR-2026-1eb165",
    "titol": "Pressupost i plantilla per a l'any 2026",

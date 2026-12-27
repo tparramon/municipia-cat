@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/ac
 data: "2026-08-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 347
+paraules: 346
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest apartat podeu trobar totes les sentències, resolucions administratives i judicials, dictades pels organismes competents, en què la institució n’és part o si alguna d’aquestes ha afectat persones que exerceixen funcions públiques en la institució (com l’alcaldessa o els regidors/es).
 
@@ -29,6 +29,8 @@ Durant l’any 2025 no s’ha publicat cap sentència ni s’han dictat resoluci
 
 Tampoc s’han dictat resolucions judicials definitives sobre el compliment d’obligacions en matèria de transparència, accés a la informació pública i bon govern a l’Ajuntament de la Tallada d'Empordà dins l’any 2025.
 
+Any 2024
+
 Durant l’any 2024 no s’ha publicat cap sentència ni s’han dictat resolucions administratives ni judicials en què l’Ajuntament de la Tallada d'Empordà en sigui part, o que afectin a les persones que exerceixen funcions públiques en la Corporació.
 
 Tampoc s’han dictat resolucions judicials definitives sobre el compliment d’obligacions en matèria de transparència, accés a la informació pública i bon govern a l’Ajuntament de la Tallada d'Empordà dins l’any 2024.
@@ -38,5 +40,3 @@ Any 2023
 Durant l’any 2023 no s’ha publicat cap sentència ni s’han dictat resolucions administratives ni judicials en què l’Ajuntament de la Tallada d'Empordà en sigui part, o que afectin a les persones que exerceixen funcions públiques en la Corporació.
 
 Tampoc s’han dictat resolucions judicials definitives sobre el compliment d’obligacions en matèria de transparència, accés a la informació pública i bon govern a l’Ajuntament de la Tallada d'Empordà dins l’any 2023.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

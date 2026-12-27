@@ -1,0 +1,75 @@
+---
+id: "PR-2015-febda5"
+tipus: "pressupost"
+municipi: "25149"
+titol: "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva de modificació pressupostària — 83/15 (BOPL 97)"
+data: "2015-05-22"
+font:
+  url: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_97_4957"
+  pdf: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_97_4957"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "2454f327d7267b37"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/1698584"
+---
+
+<!-- pàgina 1 -->
+
+Número 97 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Divendres, 22 de maig de 2015 
+
+
+## Número de registre 4982 
+
+# **AJUNTAMENT D’OLIANA** 
+
+_Aprovació definitiva d’una modificació de pressupost 2015. Crèdit extraordinari (exp. 83/2015)_ 
+
+## EDICTE 
+
+En compliment de l’article 169.1, per remissió del 177.2 del Reial Decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei reguladora de les hisendes locals, com que no s’han presentat al·legacions durant el termini d’exposició al públic, queda automàticament elevat a definitiu l’acord plenari de data 27 d’abril de 2015, sobre l’expedient número 83/2015, de modificació de crèdits del pressupost vigent, en la modalitat de crèdit extraordinari, que es fa públic resumit per capítols: 
+
+## PRESSUPOST DE DESPESES 
+
+|**CAP.**|**DESCRIPCIÓ**|**C. INICIAL**|**MODIFICACIÓ**|**C. DEFINITIU**|
+|---|---|---|---|---|
+|1|Despeses de personal|706.457,57|0|706.457,57|
+|2|Despeses en béns corrents i serveis|419.400,00|0|419.400,00|
+|3|Despeses financeres|35.800,00|0|35.800,00|
+|4|Transferències corrents|20.100,00|0|20.100,00|
+|6|Inversions reals|847.107,77|19.059,53|866.167,30|
+|7|Transferències de capital|0,00|0|0,00|
+|9|Passius financers|149.732,00|0|149.732,00|
+||Total|2.178.597,34|19.059,53|2.197.656,87|
+
+
+## PRESSUPOST D’INGRESSOS 
+
+|**CAP.**|**DESCRIPCIÓ**|**C. INICIAL**|**MODIFICACIÓ**|**C. DEFINITIU**|
+|---|---|---|---|---|
+|1|Impostos directes|618.600,00|0|618.600,00|
+|2|Impostos indirectes|13.000,00|0|13.000,00|
+|3|Taxes, p. públics i altres ingressos|221.122,40|0|221.122,40|
+|4|Transferències corrents|501.236,55|0|501.236,55|
+|5|Ingressos patrimonials|2.000,00|0|2.000,00|
+|7|Transferències de capital|555.539,55|12.388,70|567.928,25|
+|8|Actius Financers|23.098,84|6.670,83|29.769,67|
+|9|Passius financers|244.000,00|0,00|244.000,00|
+||Total|2.178.597,34|19.059,53|2.197.656,87|
+
+
+Contra l’anterior, i sense perjudici de qualsevol altre que es consideri procedent, es podrà interposar recurs contenciós administratiu davant de la sala corresponent del Tribunal Superior de Justícia de Catalunya, en el termini dels 2 mesos següents a la publicació del present, d’acord amb el que disposen els articles 171.1 i 177.2 del citat Reial Decret legislatiu 2/2004, de 5 de març. 
+
+Sens perjudici d’això, a tenor de l’establert en l’article 171.3 del Reial Decret legislatiu 2/2004, de 5 de març, la interposició del citat recurs no suspendrà per sí sola l’efectivitat de l’acte o acord impugnat. 
+
+Oliana a 22 de maig de 2015 Digitally signed by e-bop L’alcalde, Miquel Sala MuntadaDate: 2015.05.21 12:55:22 CEST Reason: ——— Location: es_ca 
+
+Administració Local 
+
+22

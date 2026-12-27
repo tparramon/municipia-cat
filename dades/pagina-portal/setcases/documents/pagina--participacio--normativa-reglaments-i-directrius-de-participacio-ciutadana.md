@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/participaci
 data: "2024-11-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 398
+paraules: 396
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 #### Participació ciutadana
 
@@ -26,5 +26,3 @@ Així doncs, per la seva proximitat a la ciutadania i el seu coneixement de la r
 En aquest sentit, l'Ajuntament de Setcases vol treballar amb el Reglament de Participació, el qual ha de reconèixer el nostre compromís, davant els ciutadans i ciutadanes per a fomentar la participació democràtica i la transparència en els assumptes públics locals. El criteri essencial és la creació dels canals més adequats per facilitar la participació universal, a partir de la idea que tothom que vulgui participar pugui ferho acompanyat d’una acció instigadora des de la mateixa institució.
 
 El reglament hauria de recollir els diferents òrgans, processos i mecanismes de participació, que s’han d’aplicar depenent de cada circumstància específica, i, d’aquesta manera, es reflecteix la pluralitat de realitats i sensibilitats que configuren la ciutat.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

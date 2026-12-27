@@ -1,0 +1,49 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--39df3e"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43109"
+titol: "PUBLICITAT-WEB-SUBVENCIONS 2014"
+url: "https://www.poblamafumet.cat/wp-content/uploads/PUBLICITAT-WEB-SUBVENCIONS-20141.pdf"
+data: "2014-10-17"
+pdf: "https://www.poblamafumet.cat/wp-content/uploads/PUBLICITAT-WEB-SUBVENCIONS-20141.pdf"
+pagines: 2
+paraules: 534
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>ACTUACIONS  SUBVENCIONADES PER LA DIPUTACIÓ DE TARRAGONA DURANT EL 2014</u>** 
+
+- **<u>SUBVENCIONS DEL SAC-CULTURA</u>** 
+
+- **Subvenció per a inversions en equipaments municipals d’interès ciutadà i edificis singulars:** La Diputació de Tarragona col·labora econòmicament amb l’Ajuntament en les inversions realitzades al Complex Poliesportiu Municipal, concretament amb la compra   d’un equipament de megafonia per la pista poliesportiva coberta, i d’un equip de sonorització portable per a la piscina. Import concedit: 5.840,35 €. 
+
+- **Subvenció per a programes i activitats culturals:** La Diputació de Tarragona, contribueix econòmicament amb l’Ajuntament perquè puguem oferir als pobletans una programació cultural adreçada a tota la família, amb activitats tant diverses com cicles teatrals i de cinema, espectacles de màgia, cursos de cuina i fins i tot tallers de pesebres. Import concedit: 4.626,54 €. 
+
+- **Subvenció per al foment i difusió de publicacions locals:** La Diputació de Tarragona, ha concedit un ajut econòmic a l’Ajuntament per l’edició de la 1ª edició del llibre Visca els nuvis! Import concedit: 2.500,00 € 
+
+- **<u>SUBVENCIONS DEL SAM- MEDI AMBIENT, SALUT PÚBLICA I TERRITORI</u>** 
+
+- **Subvenció per a actuacions de protecció de la salut pública per la seguretat a zones de bany (piscines):** La Diputació de Tarragona col·labora econòmicament amb el Consistori per garantir la seguretat a les piscines. L’Ajuntament de la Pobla de Mafumet porta una gestió directa del servei de seguretat a les piscines municipals del Complex Poliesportiu Municipal. En compliment de la normativa vigent, les piscines municipals, disposen d’un servei de socorrisme durant tot l’horari d’obertura al públic, amb personal acreditat amb titulació en materia de socorrisme i salvament aquàtic. Import concedit: 7.808,80 €. 
+
+Pàg. 1 
+
+<u>http://www.poblamafumet.cat/wp-content/uploads/PUBLICITAT-WEB-SUBVENCIONS-2014.pdf</u>
+
+<!-- pàgina 2 -->
+
+- **Subvenció per a actuacions de protección de la salut pública per a la reducció de la proliferació d’animals peridomèstics i control de plagues:** La Diputació de Tarragona col·labora econòmicament amb els tractaments de desinsectació i desinfecció que contracta l’Ajuntament per controlar els rosegadors i insectes de les diverses dependències municipals i a la xarxa pública de clavegueram. Així mateix l’ajut contribueix a mantenir polítiques de control d’animals domèstics abandonats i/o perduts. Import concedit: 6.736,80 €. 
+
+- **Subvenció per a actuacions de protección de la salut pública per la millora de la qualitat de l’aigua de consum humà.** La Diputació de Tarragona subvenciona l’Ajuntament per donar compliment amb el Real Decret 140/2003, de 7 de febrer, pel qual s’estableixen els criteris sanitaris de l’aigua de consum humà, i es garanteix que es facin totes les analítiques d’aigua necessàries per garantir el compliment dels criteris sanitaris de l’aigua de consum humà. Import concedit: 5.777,60. 
+
+- **<u>SUBVENCIONS ACTUACIONS INTEGRALS AL TERRITORI I COOPERACIÓ</u>** 
+
+- **Pla Especial d’Inversions Sostenibles.** La Diputació de Tarragona subvenciona l’Ajuntament inversions financerament sostenibles, en el nostre cas, la II i III fase de la pavimentació de camins del Parc de les Pobles. Import concedit: 51.338,19 €. 
+
+Pàg. 2 
+
+<u>http://www.poblamafumet.cat/wp-content/uploads/PUBLICITAT-WEB-SUBVENCIONS-2014.pdf</u>
+

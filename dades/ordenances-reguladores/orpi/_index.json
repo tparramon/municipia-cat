@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/orpi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 41,
   "amb_text": 29,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 10,
   "pagines": 149,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-adbdd3",
@@ -635,10 +637,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/381631"
   },
   {
-   "id": "OR-2008-0937ab",
+   "id": "OR-2008-33f14a",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva de modificació — Fitxer Xarxa d'Informació de Serveis Socials d'Atenció Primària (XISSAP) (BOPB 272)",
    "data": "2008-11-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081112/BOPB_20081112_057_058.pdf&ee880c7bbf0147f8280d68a1d39fdd9fe8f5ec0c5fdbad004986a9a5b293b7fd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081112/BOPB_20081112_057_058.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -646,7 +648,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081112/BOPB_20081112_057_058.pdf&ee880c7bbf0147f8280d68a1d39fdd9fe8f5ec0c5fdbad004986a9a5b293b7fd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081112/BOPB_20081112_057_058.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081112/BOPB_20081112_057_058.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -654,10 +656,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-14e115",
+   "id": "OR-2008-1682e0",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva — Fitxer Xarxa d'Informació de Serveis Socials d'Atenció Primària (XISSAP) (BOPB 226)",
    "data": "2008-09-19",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080919/BOPB_20080919_053_053.pdf&541f139984240d76d5b426df5b0faf74a6f70a35687034307b8ec6c0af4021e6",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080919/BOPB_20080919_053_053.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -665,7 +667,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080919/BOPB_20080919_053_053.pdf&541f139984240d76d5b426df5b0faf74a6f70a35687034307b8ec6c0af4021e6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080919/BOPB_20080919_053_053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080919/BOPB_20080919_053_053.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -673,10 +675,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2005-030c23",
+   "id": "OR-2005-156698",
    "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions, de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats",
    "data": "2005-08-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_061.pdf&a795c1ccfc9dd2026cad4b7621dd4c8530dbd3c8ca1ee066361afbe3556ac4f2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_061.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -684,7 +686,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_061.pdf&a795c1ccfc9dd2026cad4b7621dd4c8530dbd3c8ca1ee066361afbe3556ac4f2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_061.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_061.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -692,10 +694,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2005-a364b4",
+   "id": "OR-2005-b5af0a",
    "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions",
    "data": "2005-08-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_062.pdf&01b30f0f8867442b01244315079aa2592f19065397a6dd6f8f65f6a8b785cad3",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_062.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -703,7 +705,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_062.pdf&01b30f0f8867442b01244315079aa2592f19065397a6dd6f8f65f6a8b785cad3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050816/DOGC_20050816_061_062.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -711,10 +713,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2005-8c6777",
+   "id": "OR-2005-9da23e",
    "titol": "Plecs de clàusules administratives generals aplicables als contractes d'obres i instal·lacions, de consultoria i assistència, de serveis i de subministraments, a altres contractes administratius i als privats — Aprovació inicial d'adhesió (BOPB 192)",
    "data": "2005-08-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_065_066.pdf&1e189442c762d3d0f3ca3b357779fb2da48fc0675097dd469588b7351a10ae38",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_065_066.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -722,7 +724,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_065_066.pdf&1e189442c762d3d0f3ca3b357779fb2da48fc0675097dd469588b7351a10ae38 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_065_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_065_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -730,10 +732,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2005-883d1f",
+   "id": "OR-2005-afd880",
    "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial de modificació (BOPB 192)",
    "data": "2005-08-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_066_066.pdf&11a109d17d30fed65661cd9a0ddb9d6ee723166410a53a56ac301072425d4191",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_066_066.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -741,7 +743,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_066_066.pdf&11a109d17d30fed65661cd9a0ddb9d6ee723166410a53a56ac301072425d4191 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_066_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050812/BOPB_20050812_066_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -749,10 +751,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2000-fb3591",
+   "id": "OR-2000-23296b",
    "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació definitiva d'adhesió (BOPB 53)",
    "data": "2000-03-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000302/BOPB_20000302_075_075.pdf&f67309f2ba2ae33179befd0567fdc503054b13b940ab1cd847966c24c68fd88d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000302/BOPB_20000302_075_075.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -760,7 +762,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000302/BOPB_20000302_075_075.pdf&f67309f2ba2ae33179befd0567fdc503054b13b940ab1cd847966c24c68fd88d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000302/BOPB_20000302_075_075.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000302/BOPB_20000302_075_075.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -768,10 +770,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1999-825e85",
+   "id": "OR-1999-371209",
    "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial d'adhesió (BOPB 282)",
    "data": "1999-11-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991125/BOPB_19991125_041_041.pdf&a17fcee15d4d6a0a2a69c36c6b5a72afde56c61756f9d8f0d11c360018f475c6",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991125/BOPB_19991125_041_041.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -779,7 +781,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991125/BOPB_19991125_041_041.pdf&a17fcee15d4d6a0a2a69c36c6b5a72afde56c61756f9d8f0d11c360018f475c6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991125/BOPB_19991125_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/11/19991125/BOPB_19991125_041_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -787,10 +789,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1997-8d2ac6",
+   "id": "OR-1997-63e916",
    "titol": "Reglament del servei municipal de subministrament d'aigua",
    "data": "1997-12-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971213/BOPB_19971213_027_032.pdf&313e7ea60677d7caa403d8985eaf36dff272b0133bc1f37d06215c99c89888cf",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971213/BOPB_19971213_027_032.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -798,7 +800,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971213/BOPB_19971213_027_032.pdf&313e7ea60677d7caa403d8985eaf36dff272b0133bc1f37d06215c99c89888cf (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971213/BOPB_19971213_027_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971213/BOPB_19971213_027_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

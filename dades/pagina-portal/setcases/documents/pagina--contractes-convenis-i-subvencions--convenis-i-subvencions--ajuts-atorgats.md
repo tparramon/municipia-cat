@@ -9,28 +9,12 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-
 data: "2026-12-10"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 218
+paraules: 204
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.
-
 | Descripció | Data de concessió | Àmbit | Convocatòria | Base reguladora | Import concedit | Informe de fiscalització |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Institut Germans Vila Riera | 25-06-2025 | Social - Educatiu | Nominativa. | Nominativa. Decret d'alcaldia: 2025DECR000111 | 500.0 |  |
 | Escola Doctor Robert de Camprodon | 04-03-2025 | Social - Educatiu | Nominativa | Nominativa. Decret d'alcaldia: 2025DECR000048 | 1000.0 |  |
 | Concert amb l’actuació musical de l’Associació d’amics del blues de la Garrotxa “The Rusties” a la Plaça Major de Setcases | 17-09-2025 | Cultural - Social -Lúdic | Decret d'alcaldia | Decret d'alcaldia | 350.0 |  |

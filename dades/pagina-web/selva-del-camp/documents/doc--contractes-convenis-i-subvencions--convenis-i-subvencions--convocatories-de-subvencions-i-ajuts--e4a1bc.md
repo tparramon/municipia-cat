@@ -1,0 +1,23 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e4a1bc"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43145"
+titol: "planol-selva-2021_compressed (1)"
+url: "https://laselvadelcamp.cat/wp-content/uploads/2024/06/planol-selva-2021_compressed-1.pdf"
+data: "2024-06-10"
+pdf: "https://laselvadelcamp.cat/wp-content/uploads/2024/06/planol-selva-2021_compressed-1.pdf"
+pagines: 1
+paraules: 807
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# LA SELVA DEL CAMP 
+
+
+<!-- Start of picture text -->
+TP-7013 CR<br>P<br>P<br>P<br>H<br>i<br>LLEGENDA<br>P<br>i Punt d’Informació Turística<br>Ajuntament<br>Església - Convent<br>P<br>P P Pàrquing públic<br>P<br>Àrea d’Autocaravanes<br>Baixador RENFE<br>Parada Autobús<br>El Castell<br>P P Escola - Institut - Escola Bressol<br>Biblioteca<br>Piscina Municipal<br>P<br>Casal d’Avis<br>Residència d’Avis “El Vilar”<br>Centre d’Atenció Primària<br>P<br>Casal d’Entitats<br>Casal del Nucli Antic i Jutjat de Pau<br>Escorralons<br>Parc infanil<br>Skatepark<br>Pipi-can<br>P CR Casa Rural<br>H Hotel<br>T-3231 Cementiri<br>Oficina Vigilants Municipals<br>24 hores - 977 13 44 46<br>Aula de<br>Natura i<br>Agroecologia<br>Plaça de<br>Sant Andreu<br>La Creu<br>Coberta<br>Plaça de<br>les Pletes<br>Plaça<br>Major<br>Plaça de<br>Simó Salvador<br>GIL<br>CRISTIÀ<br>ESCOLA BRESSOL<br>ANNA FRANK<br>Plaça de Plaça<br>la Palma L’ATENEU d’Europa<br>ANA Plaça del<br>Portal d'Avall<br>LA DEFENSA<br>AGRÀRIA<br>PAVELLÓ<br>MUNICIPAL<br>CASAL<br>D’ESPORTS<br>D’AVIS<br>COL·LEGI<br>SANT RAFAEL<br>ESCOLA<br>BRESSOL<br>EL PONIOL<br>Urb.<br>Hort<br>La Rasa<br>d’Iglésies<br>Plaça de<br>la República<br>Catalana<br>ESCOLA<br>Plaça de<br>INS JOAN ABEL FERRATER<br>PUIG I FERRETER Catalunya<br>Plaça de l’Onze<br>de Setembre<br>Raval de Sant<br>Bosc de<br>la Rasa<br>Carrer de Joan Pié i Faidella<br>Carrer de<br>Raval de Sant Pere<br>Passatge de la Carnisseria<br>Carrer de Paretdelgada<br>Carrer dels Molins<br>Ptge. de Marta Mata<br>Ptge. de Marie Curie<br>Ptge. de Mercè Rodoreda<br>C<br>del Progrés<br>Avinguda de la Llibertat<br>Carrer de l’Enciclopèdia<br>Carrer de la República<br>Carrer de la Igualtat<br>Carrer del Torrent de Cassans<br>Camí de la Mare de Déu<br>Carrer de Dionís Vergonyós<br>Avinguda<br>Carrer de les Monges<br>Camí dels Molins<br>Passatge de l’Univers<br>Avinguda de la Llibertat<br>Raval de Sant Pere<br>Avinguda de la Mediterrània<br>Carrer de l’Horta<br>Carrer de Joan Pié i Faidella<br>Carrer de l'Hort de Guitarró<br>Avinguda del Camp<br>Puig d’en Cama<br>Carrer de la Botànica<br>Passeig de<br>Carrer dels Ponts<br>Carrer de la Il·lustració<br>Carrer de l’Abadia<br>del Forn d’Avall<br>Carrer<br>Passatge de les Amèriques<br>Carrer del Doctor Fleming<br>de les Clavegueres<br>Rafael<br>Carrer<br>Carrer de Carrer Major<br>de Sant Rafael<br>Gentil i Vellet<br>Carrer de Pau Casals<br>Raval de Sant Rafael<br>Carrer<br>Carrer de Vidal i Barraquer<br>Carrer de Rafael Ripollès<br>Carrer de Joaquim Guitert Fontseré<br>l’Hort del Tàrrech<br>Carrer del Pou de la Vila<br>de la Peixateria<br>Avinguda de Puig i Ferreter<br>Carrer de l’Església<br>Carrer d’en Puig<br>Castella<br>Carrer de l’Horta<br>Carretera a Almoster<br>Passatge de Cosme de Montserrat<br>Avinguda de la Fraternitat<br>Carrer de Joan Domingo i Anguera<br>Carrer del President Companys<br>Carrer de Pompeu Fabra<br>Carrer d’Onofre Manescal<br>Raval de Sant Pau<br>Carrer de Boada<br>Carrer de<br>Carrer de Joan de la Creu Baiget<br>Carrer de la Pau<br>Camí de la Trampa<br>Carrer dels<br>Passeig de Josep Cristià<br>Carrer de les Eres<br>Carrer del Forn Nou<br>Carrer de<br>Carrer de l’Hospital<br>Carrer de VarràCarrer de Sensmudaina Carrer Cantó de’n Vaquer<br>Raval de Sant Rafael<br>Carrer del Doctor Fleming<br>Carrer de la Creu Coberta<br>Camí d’Alcover<br>Carrer de l’Hort del Planter<br>Carrer de Ramon Blasi Rabassa<br>Carrer d’Europa<br>Carrer del Pare Francesc Crusats<br>Raval<br>Carrer d’Eufemià Fort<br>Passatge de Ca Flassada<br>Carrer de Tarragona<br>Passatge de Pere Voltes<br>Carrer del Rosselló<br>Carrer de Tarragona<br>Carrer del Vilar<br>Carrer d’Abel Ferrater Hortet<br>Carrer de la Il·lustració<br>Carrer de la Botànica<br>l’Estació<br>Carrer del Vilar<br>Carretera a Vilaplana i Alforja<br>Carrer de Ventura Gassol<br>Carrer de Joan XXIII<br>Avinguda de l’Alumini<br>Avinguda de Luther King<br>Carrer de Gandhi<br>Camí d’Almoster<br>Carrer de<br>la Font<br>Ollers<br><!-- End of picture text -->
+

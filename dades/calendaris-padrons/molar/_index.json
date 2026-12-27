@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/elmolar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 47,
   "amb_text": 46,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 903,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -882,10 +884,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/59765"
   },
   {
-   "id": "CF-2002-232444",
+   "id": "CF-2002-a64a46",
    "titol": "Calendari i padrons fiscals per a l'any 2002 — Aprovació definitiva — Anunci emès per la Diputació de Tarragona (BOPT 28)",
    "data": "2002-02-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020202/BOPT_20020202_010_011.pdf&c72d2c3d888cb9320fa19adac749ef3e560cf0ab46675c41b8412086fc9a4287",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020202/BOPT_20020202_010_011.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -893,7 +895,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020202/BOPT_20020202_010_011.pdf&c72d2c3d888cb9320fa19adac749ef3e560cf0ab46675c41b8412086fc9a4287 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020202/BOPT_20020202_010_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020202/BOPT_20020202_010_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

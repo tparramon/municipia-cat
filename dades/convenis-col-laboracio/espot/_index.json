@@ -4,7 +4,7 @@
   "nom": "Espot",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://espot.ddl.net",
+  "web": "https://espot.ddl.net",
   "slug_portal": "espot"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/espot/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 6,
   "amb_text": 6,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 33,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2023-b80327",

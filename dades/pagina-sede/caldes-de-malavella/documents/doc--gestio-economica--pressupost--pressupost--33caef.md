@@ -1,0 +1,1854 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--33caef"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17033"
+titol: "P1703700C_2025_NOR_LIQUIDACIO_RESUMS"
+url: "https://caldesdemalavella.eadministracio.cat/preview-document/52526d58-e14a-4dc7-a844-5a0780be90f4"
+pdf: "https://caldesdemalavella.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuCrhaHizlDOTWvtS5Kj1tlMuPNf1RVkiVM_I8LPG0vdfCvpQeMfNOvRED4taOFdfWxBcahb6P1Bdm4H3A-xDMytKPJeY0bwoXYNEX-rY4FS80rjgTmpxwxdzet__RiuQi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 50
+paraules: 17861
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_1_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|10|Òrgan|s de govern i personal directiu||||||||||
+||100|Retribucions bàsiques i altres remu<br>dels membres|neracions|||||||||
+||10000|Retribucions bàsiques||93.767,55||93.767,55|61.324,87|61.324,87|61.324,87||32.442,68|
+||||Total Concepte|93.767,55||93.767,55|61.324,87|61.324,87|61.324,87||32.442,68|
+||||Total Article|93.767,55||93.767,55|61.324,87|61.324,87|61.324,87||32.442,68|
+|12|Person|al Funcionari||||||||||
+||120|Retribucions bàsiques||||||||||
+||12000|Sous del Grup A1||217.051,80|-6.643,00|210.408,80|146.816,67|138.613,03|138.613,03||71.795,77|
+||12001|Sous del Grup A2||31.810,63||31.810,63|31.406,52|31.406,52|31.406,52||404,11|
+||12003|Sous del Grup C1||271.044,15||271.044,15|322.675,73|322.675,73|322.675,73||-51.631,58|
+||12004|Sous del Grup C2||20.651,24||20.651,24|20.386,32|20.386,32|20.386,32||264,92|
+||12005|Sous del Grup E||9.462,96||9.462,96|9.341,60|9.341,60|9.341,60||121,36|
+||12006|Triennis||67.220,40||67.220,40|73.701,43|70.228,77|70.228,77||-3.008,37|
+||||Total Concepte|617.241,18|-6.643,00|610.598,18|604.328,27|592.651,97|592.651,97||17.946,21|
+||121|Retribucions complementàries||||||||||
+||12100|Complement de destinació||299.264,49|-23.710,51|275.553,98|283.637,37|279.644,55|279.644,55||-4.090,57|
+||12101|Complement específic||643.975,33|-62.938,85|581.036,48|602.518,11|597.272,23|597.272,23||-16.235,75|
+||||Total Concepte|943.239,82|-86.649,36|856.590,46|886.155,48|876.916,78|876.916,78||-20.326,32|
+||||Total Article|1.560.481,00|-93.292,36|1.467.188,64|1.490.483,75|1.469.568,75|1.469.568,75||-2.380,11|
+|13|Person|al Laboral||||||||||
+||130|Laboral Fix||||||||||
+||13000|Retribucions bàsiques||841.180,23|14.595,67|855.775,90|833.485,62|833.485,62|833.485,62||22.290,28|
+||13001|Hores extraordinàries||4.000,00||4.000,00|6.177,01|6.177,01|6.177,01||-2.177,01|
+||13002|Altres remuneracions||10.000,00|10.000,00|20.000,00|24.907,84|24.907,84|24.907,84||-4.907,84|
+
+<!-- pàgina 2 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_2_ 
+
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE|CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Concepte|855.180,23|24.595,67|879.775,90|864.570,47|864.570,47|864.570,47||15.205,43|
+||131<br>Laboral temporal||||||||||
+||13100<br>Laboral temporal||258.557,95|-55.063,71|203.494,24|190.564,05|190.564,05|190.564,05||12.930,19|
+|||Total Concepte|258.557,95|-55.063,71|203.494,24|190.564,05|190.564,05|190.564,05||12.930,19|
+|||Total Article|1.113.738,18|-30.468,04|1.083.270,14|1.055.134,52|1.055.134,52|1.055.134,52||28.135,62|
+|15|Incentius al rendiment||||||||||
+||151<br>Gratificacions||||||||||
+||15100<br>Gratificacions||20.000,00|43.294,36|63.294,36|142.371,60|142.371,60|142.371,60||-79.077,24|
+|||Total Concepte|20.000,00|43.294,36|63.294,36|142.371,60|142.371,60|142.371,60||-79.077,24|
+|||Total Article|20.000,00|43.294,36|63.294,36|142.371,60|142.371,60|142.371,60||-79.077,24|
+|16|Quotes, prestacions i despeses socials a càrre<br>l'ocupado|c de|||||||||
+||160<br>Quotes socials||||||||||
+||16000<br>Seguretat Social||960.790,21|-93.000,00|867.790,21|810.341,97|810.341,97|810.341,97||57.448,24|
+|||Total Concepte|960.790,21|-93.000,00|867.790,21|810.341,97|810.341,97|810.341,97||57.448,24|
+||162<br>Despeses socials del personal||||||||||
+||16200<br>Formació i perfeccionament del perso|nal|8.000,00||8.000,00|6.117,90|4.871,20|4.871,20||3.128,80|
+||16205<br>Assegurances|||||2.157,72|2.157,72|2.157,72||-2.157,72|
+|||Total Concepte|8.000,00||8.000,00|8.275,62|7.028,92|7.028,92||971,08|
+|||Total Article|968.790,21|-93.000,00|875.790,21|818.617,59|817.370,89|817.370,89||58.419,32|
+|||Total Capítol|3.756.776,94|-173.466,04|3.583.310,90|3.567.932,33|3.545.770,63|3.545.770,63||37.540,27|
+
+<!-- pàgina 3 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_3_ 
+
+**(2025)** 
+
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|20|Arrend|aments i cànons|||||||||
+||200|Arrendaments de terrenys i béns naturals|||||||||
+||20000|LLOGUERS|3.050,00||3.050,00|||||3.050,00|
+|||Total Concepte|3.050,00||3.050,00|||||3.050,00|
+||202|Arrendaments d'edificis i altres construccions|||||||||
+||20200|Arrendaments d'edificis i altres construccions|19.940,00||19.940,00|19.892,40|19.892,40|19.892,40||47,60|
+|||Total Concepte|19.940,00||19.940,00|19.892,40|19.892,40|19.892,40||47,60|
+||203|Arrendaments de maquinària, instal·lacions i<br>utillatge|||||||||
+||20300|Arrendaments de maquinària, instal·lacions i<br>utillatge|4.130,00||4.130,00|||||4.130,00|
+|||Total Concepte|4.130,00||4.130,00|||||4.130,00|
+||204|Arrendaments de material de transport|||||||||
+||20400|Arrendaments de material de transport|16.340,00|2.643,24|18.983,24|17.181,06|17.181,06|17.181,06||1.802,18|
+|||Total Concepte|16.340,00|2.643,24|18.983,24|17.181,06|17.181,06|17.181,06||1.802,18|
+||208|Arrendaments d'altre immobilitzat material|||||||||
+||20800|Arrendaments d'altre immobilitzat material|13.640,00||13.640,00|17.367,81|13.167,81|13.167,81||472,19|
+|||Total Concepte|13.640,00||13.640,00|17.367,81|13.167,81|13.167,81||472,19|
+||209|Cànons|||||||||
+||20900|Cànons|10.290,00|1.007,97|11.297,97|14.279,49|11.329,46|11.329,46||-31,49|
+|||Total Concepte|10.290,00|1.007,97|11.297,97|14.279,49|11.329,46|11.329,46||-31,49|
+|||Total Article|67.390,00|3.651,21|71.041,21|68.720,76|61.570,73|61.570,73||9.470,48|
+|21|Repara|cions, manteniment i conservació|||||||||
+||210|Infraestructures i béns naturals|||||||||
+||21000|Infraestructures i béns naturals|219.780,00|94.757,44|314.537,44|362.455,15|344.344,65|338.654,63|5.690,02|-29.807,21|
+
+<!-- pàgina 4 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+**(2025)** 
+
+
+_Pàg._ 
+
+_4_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+||21001|REPARACIO INFRAESTRUCTURES I BENS<br>NATURAL|1.000,00||1.000,00|||||1.000,00|
+|||Total Concepte|220.780,00|94.757,44|315.537,44|362.455,15|344.344,65|338.654,63|5.690,02|-28.807,21|
+||212|Edificis i altres construccions|||||||||
+||21200|Edificis i altres construccions|91.660,00|91.899,22|183.559,22|177.729,38|150.541,27|150.541,27||33.017,95|
+||21201|REPARACIO I MANTENIMENT EDIFICIS|33.340,00|15.031,98|48.371,98|59.147,95|59.075,35|59.075,35||-10.703,37|
+||21202|REPARACIO I MANTENIMENT EDIFICIS I<br>CONSTRUCCIONS|23.180,00|11.902,66|35.082,66|29.944,31|29.944,31|29.944,31||5.138,35|
+||21203|REPARACIO I MANTENIMENT EDIFICIS I<br>CONSTRUCCIONS|19.670,00|10.094,98|29.764,98|22.320,06|22.320,06|22.320,06||7.444,92|
+|||Total Concepte|167.850,00|128.928,84|296.778,84|289.141,70|261.880,99|261.880,99||34.897,85|
+||213|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||21300|Maquinària, isntal·lacions tècniques i utillatge|96.000,00|37.600,94|133.600,94|121.051,29|112.426,32|111.504,80|921,52|21.174,62|
+|||Total Concepte|96.000,00|37.600,94|133.600,94|121.051,29|112.426,32|111.504,80|921,52|21.174,62|
+||214|Elements de transport|||||||||
+||21400|Elements de trasnport|17.800,00|6.000,00|23.800,00|23.827,35|23.827,35|23.827,35||-27,35|
+|||Total Concepte|17.800,00|6.000,00|23.800,00|23.827,35|23.827,35|23.827,35||-27,35|
+||215|Mobiliari|||||||||
+||21500|Mobiliari|38.000,00|23.142,34|61.142,34|59.348,99|56.704,05|56.704,05||4.438,29|
+|||Total Concepte|38.000,00|23.142,34|61.142,34|59.348,99|56.704,05|56.704,05||4.438,29|
+||216|Equips per a processos d'informació|||||||||
+||21600|Equips per a processos d'informació|27.970,00|25.090,74|53.060,74|82.406,39|82.406,39|82.406,39||-29.345,65|
+|||Total Concepte|27.970,00|25.090,74|53.060,74|82.406,39|82.406,39|82.406,39||-29.345,65|
+||219|Altre immobilitzat material|||||||||
+||21900|REPARACIO I MANTENIMENT ALTRE<br>IMMOBILITZAT MATERIAL|24.970,00|5.500,00|30.470,00|34.287,72|27.560,69|27.560,69||2.909,31|
+|||Total Concepte|24.970,00|5.500,00|30.470,00|34.287,72|27.560,69|27.560,69||2.909,31|
+
+<!-- pàgina 5 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_5_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+||||Total Article|593.370,00|321.020,30|914.390,30|972.518,59|909.150,44|902.538,90|6.611,54|5.239,86|
+|22|Materi|al, subministraments i altres||||||||||
+||220|Material d'oficina||||||||||
+||22000|Ordinari no inventariable||30.660,00|2.680,20|33.340,20|22.379,37|21.356,92|21.278,27|78,65|11.983,28|
+||22001|Premsa, revistes, llibres i altres publi|cacions|17.430,00||17.430,00|11.440,58|11.440,58|11.440,58||5.989,42|
+||22002|Material informàtic no inventariable||1.410,00|2.603,55|4.013,55|2.672,55|2.672,55|2.672,55||1.341,00|
+||||Total Concepte|49.500,00|5.283,75|54.783,75|36.492,50|35.470,05|35.391,40|78,65|19.313,70|
+||221|Subministraments||||||||||
+||22100|Energia elèctrica||369.820,00|91.776,16|461.596,16|298.615,11|282.383,44|274.939,37|7.444,07|179.212,72|
+||22102|Gas||23.790,00||23.790,00|24.047,26|20.190,60|20.190,60||3.599,40|
+||22103|Combustibles i carburants||43.610,00|16.764,18|60.374,18|59.425,53|57.812,25|55.639,48|2.172,77|2.561,93|
+||22104|Vestuari||22.230,00|8.823,04|31.053,04|27.379,91|27.379,91|27.379,91||3.673,13|
+||22111|Subministraments de recanvis de ma<br>utillatge i elem|quinària,|19.430,00||19.430,00|21.934,14|19.182,60|19.182,60||247,40|
+||||Total Concepte|478.880,00|117.363,38|596.243,38|431.401,95|406.948,80|397.331,96|9.616,84|189.294,58|
+||222|Comunicacions||||||||||
+||22200|Serveis de telecomunicacions||43.420,00||43.420,00|59.027,84|59.027,84|59.027,84||-15.607,84|
+||22201|Postals||10.160,00||10.160,00|10.270,49|10.270,49|10.270,49||-110,49|
+||22202|Telegràfiques||2.500,00|338,80|2.838,80|1.514,92|1.514,92|1.514,92||1.323,88|
+||22203|Informàtiques||3.800,00||3.800,00|||||3.800,00|
+||||Total Concepte|59.880,00|338,80|60.218,80|70.813,25|70.813,25|70.813,25||-10.594,45|
+||224|Primes d'assegurances||||||||||
+||22400|Primes d'assegurances||38.760,00|20.369,20|59.129,20|58.842,93|58.842,93|58.842,93||286,27|
+||225|Tributs|Total Concepte|38.760,00|20.369,20|59.129,20|58.842,93|58.842,93|58.842,93||286,27|
+
+<!-- pàgina 6 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_6_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+||22502|Tributs de les entitats locals|10.440,00||10.440,00|13.765,09|13.765,09|13.765,09||-3.325,09|
+|||Total Concepte|10.440,00||10.440,00|13.765,09|13.765,09|13.765,09||-3.325,09|
+||226|Despeses diverses|||||||||
+||22601|Atencions protocol·làries i representatives|4.270,00||4.270,00|9.618,60|9.618,60|9.618,60||-5.348,60|
+||22602|Publicitat i propaganda|41.810,00||41.810,00|36.490,00|36.489,99|36.489,99||5.320,01|
+||22603|Publicació en Diaris Oficials|9.850,00||9.850,00|7.271,80|7.271,80|7.271,80||2.578,20|
+||22604|Jurídics, contenciosos|11.070,00|3.630,00|14.700,00|8.207,06|4.577,06|4.577,06||10.122,94|
+||22605|DESPESES DIVERSES|3.770,00||3.770,00|8.385,61|8.385,61|8.385,61||-4.615,61|
+||22606|Reunions, conferències i cursos|4.600,00||4.600,00|5.084,00|5.084,00|5.084,00||-484,00|
+||22607|Oposicions i proves selectives|4.180,00||4.180,00|4.676,55|4.676,55|4.676,55||-496,55|
+||22609|Activitats culturals i esportives|137.180,00|39.872,11|177.052,11|139.940,27|117.154,13|117.154,13||59.897,98|
+||22610|DESPESES DIVERSES|51.150,00|8.474,50|59.624,50|63.178,68|55.409,68|55.409,68||4.214,82|
+||22611|CURSOS VARIS|82.570,00|8.520,27|91.090,27|67.190,67|67.190,67|67.190,67||23.899,60|
+||22698|DESPESES DIVERSES|2.780,00||2.780,00|1.613,73|1.613,73|1.613,73||1.166,27|
+||22699|Altres despeses diverses|229.210,00|79.247,97|308.457,97|372.121,07|352.006,84|351.814,12|192,72|-43.548,87|
+|||Total Concepte|582.440,00|139.744,85|722.184,85|723.778,04|669.478,66|669.285,94|192,72|52.706,19|
+||227|Treballs realitzats per altres empreses i<br>professionals|||||||||
+||22700|Neteja|316.410,00|28.161,99|344.571,99|281.490,63|274.524,58|274.524,58||70.047,41|
+||22701|Seguretat|11.810,00|8.000,00|19.810,00|20.241,84|20.241,84|20.241,84||-431,84|
+||22702|Valoracions i peritatges|12.500,00|-6.326,00|6.174,00|||||6.174,00|
+||22704|Custòdia, dipòsit i emmagatzematge|11.450,00|5.817,66|17.267,66|19.216,21|15.757,67|15.757,67||1.509,99|
+||22706|Estudis i treballs tècnics|223.040,00|53.555,67|276.595,67|252.559,85|200.440,35|200.440,35||76.155,32|
+||22708|Serveis de recaptació a favor de l'entitat|238.515,23|114.042,57|352.557,80|360.150,10|360.150,10|360.150,10||-7.592,30|
+||22709|NETEJA I HIGIENE|2.000,00||2.000,00|||||2.000,00|
+||22710|NETEJA I HIGIENE|35.000,00|916,58|35.916,58|32.458,38|31.530,60|31.530,60||4.385,98|
+
+<!-- pàgina 7 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_7_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||22798|ALTRES TREBALLS REALITZATS PER<br>ALTRES EMPRESES I PROFES.|154.140,00|250,00|154.390,00|140.494,02|140.494,02|140.494,02||13.895,98|
+||22799|Altres treballs realitzats per altres empreses i<br>professiona|2.301.518,04|507.314,20|2.808.832,24|2.881.997,96|2.553.936,14|2.553.936,14||254.896,10|
+|||Total Concepte|3.306.383,27|711.732,67|4.018.115,94|3.988.608,99|3.597.075,30|3.597.075,30||421.040,64|
+|||Total Article|4.526.283,27|994.832,65|5.521.115,92|5.323.702,75|4.852.394,08|4.842.505,87|9.888,21|668.721,84|
+|23|Indem|nitzacions per raó del servei|||||||||
+||230|Dietes|||||||||
+||23020|Del personal no directiu|930,00||930,00|3.129,69|3.129,69|3.129,69||-2.199,69|
+|||Total Concepte|930,00||930,00|3.129,69|3.129,69|3.129,69||-2.199,69|
+||231|Locomoció|||||||||
+||23120|Del personal no directiu|2.220,00||2.220,00|2.898,61|2.898,61|2.898,61||-678,61|
+|||Total Concepte|2.220,00||2.220,00|2.898,61|2.898,61|2.898,61||-678,61|
+||233|Indemnitzacions per raó del servei|||||||||
+||23300|Indemnitzacions per raó del servei|185.040,00||185.040,00|155.430,00|155.430,00|155.430,00||29.610,00|
+|||Total Concepte|185.040,00||185.040,00|155.430,00|155.430,00|155.430,00||29.610,00|
+|||Total Article|188.190,00||188.190,00|161.458,30|161.458,30|161.458,30||26.731,70|
+|24|Despe|ses de publicacions|||||||||
+||240|Despeses d'edició i distribució|||||||||
+||24000|GESTIÓ PROCÉS PARTICIPATIU|8.090,00|5.660,07|13.750,07|7.636,60|7.636,60|7.636,60||6.113,47|
+|||Total Concepte|8.090,00|5.660,07|13.750,07|7.636,60|7.636,60|7.636,60||6.113,47|
+|||Total Article|8.090,00|5.660,07|13.750,07|7.636,60|7.636,60|7.636,60||6.113,47|
+|25|Treball|s realitzats per administracions públiques i altres e|||||||||
+||250|Treballs realitzats per administracions públiques<br>i altres e|||||||||
+||25000|Treballs realitzats per administracions públiques<br>i altres e|28.040,00||28.040,00|31.764,37|28.993,87|28.993,87||-953,87|
+
+<!-- pàgina 8 -->
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** _Data obtenció 29/06/2026_ 
+
+# **(2025)** 
+
+
+_7:47:56_ 
+
+_Pàg. 8_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE|CONCEPTE||CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Concepte|28.040,00||28.040,00|31.764,37|28.993,87|28.993,87||-953,87|
+|||Total Article|28.040,00||28.040,00|31.764,37|28.993,87|28.993,87||-953,87|
+|||Total Capítol|5.411.363,27|1.325.164,23|6.736.527,50|6.565.801,37|6.021.204,02|6.004.704,27|16.499,75|715.323,48|
+
+<!-- pàgina 9 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_9_ 
+
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 3 DESPESES FINANCERES** 
+
+|||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS<br>||
+|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE||||||DESPESES<br>|<br>RECONEGUDES|PAGAMENTS|PENDENTS DE|ROMANENTS<br>|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|31|De pré|stecs i altres operacions financeres en euros|||||||||
+||310|Interessos|||||||||
+||31000|Interessos|113.098,33||113.098,33|104.985,99|104.985,99|104.985,99||8.112,34|
+|||Total Concepte|113.098,33||113.098,33|104.985,99|104.985,99|104.985,99||8.112,34|
+||311|Despeses de formalització, modificació i<br>cancel·lació|||||||||
+||31100|Despeses de formalització, modificació i<br>cancel·lació|2.000,00||2.000,00|||||2.000,00|
+|||Total Concepte|2.000,00||2.000,00|||||2.000,00|
+|||Total Article|115.098,33||115.098,33|104.985,99|104.985,99|104.985,99||10.112,34|
+|35|Interes|sos de demora i altres despeses financeres|||||||||
+||359|Altres despeses financeres|||||||||
+||35900|Interessos de demora i recàrrecs del període<br>executiu||||1.256,30|1.256,30|1.256,30||-1.256,30|
+|||Total Concepte||||1.256,30|1.256,30|1.256,30||-1.256,30|
+|||Total Article||||1.256,30|1.256,30|1.256,30||-1.256,30|
+|||Total Capítol|115.098,33||115.098,33|106.242,29|106.242,29|106.242,29||8.856,04|
+
+<!-- pàgina 10 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_10_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|45|A Com|unitats Autònomes|||||||||
+||451|A organismes autònoms i agències de les<br>Comunitats Autònom|||||||||
+||45100|A organismes autònoms i agències de les<br>Comunitats Autònom|250,00||250,00|240,00|240,00|240,00||10,00|
+|||Total Concepte|250,00||250,00|240,00|240,00|240,00||10,00|
+|||Total Article|250,00||250,00|240,00|240,00|240,00||10,00|
+|46|A Entit|ats Locals|||||||||
+||465|A Comarques|||||||||
+||46500|A Comarques|77.043,54|4.205,26|81.248,80|78.133,36|72.870,51|72.870,51||8.378,29|
+||46501|A COMARQUES|5.098,56|732,19|5.830,75|5.563,76|5.277,20|5.277,20||553,55|
+||46502|A COMARQUES|19.577,70|5.904,26|25.481,96|25.758,95|13.637,45|13.637,45||11.844,51|
+||46503|A COMARQUES|53.379,82|3.140,66|56.520,48|64.494,93|53.044,84|53.044,84||3.475,64|
+||46504|A COMARQUES|6.870,00||6.870,00|14.692,50|6.532,50|6.532,50||337,50|
+||46505|A COMARQUES.|5.310,00||5.310,00|2.990,00|2.990,00|2.990,00||2.320,00|
+||46506|A Comarques||11.679,58|11.679,58|11.679,42|11.679,42|11.679,42||0,16|
+|||Total Concepte|167.279,62|25.661,95|192.941,57|203.312,92|166.031,92|166.031,92||26.909,65|
+||466|A altres entitats que agrupin municipis|||||||||
+||46600|A altres entitats que agrupin municipis|1.500,00||1.500,00|1.494,00|1.494,00|1.494,00||6,00|
+||46601|A ALTRES ENTITATS QUE AGRUPIN<br>MUNICIPIS.|1.600,00||1.600,00|1.634,14|1.634,14|1.634,14||-34,14|
+||46602|A ALTRES ENTITATS QUE AGRUPIN<br>MUNICIPIS.|800,00||800,00|800,00|800,00|800,00|||
+||46603|A altres entitats que agrupin municipis||400,00|400,00|||||400,00|
+|||Total Concepte|3.900,00|400,00|4.300,00|3.928,14|3.928,14|3.928,14||371,86|
+||467|A Consorcis|||||||||
+||46700|A Consorcis|15.613,04||15.613,04|17.913,04|15.613,04|15.613,04|||
+||46701|A CONSORCIS.|975,00||975,00|984,91|984,91|984,91||-9,91|
+
+<!-- pàgina 11 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_11_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|U<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Concepte|16.588,04||16.588,04|18.897,95|16.597,95|16.597,95||-9,91|
+|||Total Article|187.767,66|26.061,95|213.829,61|226.139,01|186.558,01|186.558,01||27.271,60|
+|47|A Emp|reses privades|||||||||
+||479|Altres subvencions a empreses privades|||||||||
+||47900|Altres subvencions a empreses privades|16.000,00||16.000,00|2.500,00|2.500,00|2.500,00||13.500,00|
+|||Total Concepte|16.000,00||16.000,00|2.500,00|2.500,00|2.500,00||13.500,00|
+|||Total Article|16.000,00||16.000,00|2.500,00|2.500,00|2.500,00||13.500,00|
+|48|A famíl|ies i institucions sense ànim de lucre|||||||||
+||480|A famílies i institucions sense ànim de lucre|||||||||
+||48000|A famílies i institucions sense ànim de lucre|135.940,00|21.050,00|156.990,00|149.212,68|149.212,68|138.712,68|10.500,00|7.777,32|
+||48001|A FAMILIES I INSTITUCIONS SENSE FINS DE<br>LUCRE|47.510,00|3.500,00|51.010,00|44.065,00|44.065,00|44.065,00||6.945,00|
+||48002|FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|5.605,00|3.480,00|9.085,00|9.076,53|9.076,53|9.076,53||8,47|
+||48003|TRANSFERENCIES INSTITUCIONS SENSE<br>ANIMS DE LUCRE|990,00||990,00|980,20|980,20|980,20||9,80|
+||48004|TRANSFERENCIES|50.350,00||50.350,00|50.334,26|50.334,26|50.334,26||15,74|
+||48005|FAMILIAS I INSTITUCIONES SIN ANIMO DE<br>LUCRO|8.380,00||8.380,00|8.380,00|8.380,00|8.380,00|||
+||48006|A FAMILIES I INSTITUCIONS SENSE FINS DE<br>LUCRE|30.000,00||30.000,00|3.514,61|3.514,61|2.911,21|603,40|26.485,39|
+||48007|FAMILIAS I INSTITUCIONES SIN ANIMO DE<br>LUCRO|2.620,00||2.620,00|2.617,00|2.617,00|2.617,00||3,00|
+||48008|FAMILIAS I INSTITUCIONES SIN ANIMO DE<br>LUCRO|15.850,00||15.850,00|5.850,00|5.850,00|5.850,00||10.000,00|
+||48009|FAMILIAS I INSTITUCIONES SIN ANIMO DE<br>LUCRO|3.410,00|800,00|4.210,00|5.816,00|5.816,00|5.816,00||-1.606,00|
+||48010|FAMILIAS I INSTITUCIONES SIN ANIMO DE<br>LUCRO|500,00||500,00|1.000,00|500,00|500,00|||
+||48011|FAMILIAS I INSTITUCIONES SIN ANIMO DE<br>LUCRO|2.000,00||2.000,00|2.805,25|2.305,25|2.305,25||-305,25|
+||48012|FAMILIAS I INSTITUCIONES SIN ANIMO DE<br>LUCRO|7.500,00||7.500,00|4.356,58|4.356,58|4.356,58||3.143,42|
+
+<!-- pàgina 12 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+
+# **(2025)** 
+
+_Pàg. 12_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||48013|FAMILIAS I INSTITUCIONES SIN ANIMO DE<br>LUCRO|16.440,00|9.643,80|26.083,80|34.229,23||||26.083,80|
+||48020|SUBVENCIONS AFA LA BENAULA PER<br>RECURSOS PSICOPEDAGOGICS|2.900,00||2.900,00|2.900,00|2.900,00|2.900,00|||
+||48025|SUBVENCIONS AFA SANT ESTEVE PER<br>RECURSOS PSICOPEDAGOGICS|4.640,00||4.640,00|4.640,00|4.640,00|4.640,00|||
+|||Total Concepte|334.635,00|38.473,80|373.108,80|329.777,34|294.548,11|283.444,71|11.103,40|78.560,69|
+|||Total Article|334.635,00|38.473,80|373.108,80|329.777,34|294.548,11|283.444,71|11.103,40|78.560,69|
+|||Total Capítol|538.652,66|64.535,75|603.188,41|558.656,35|483.846,12|472.742,72|11.103,40|119.342,29|
+
+<!-- pàgina 13 -->
+
+_Data obtenció 29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **(2025)** 
+
+_Pàg. 13_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 5 Fons de contingència** 
+
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE||INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|50|Fons de contingència||||||||||
+||500<br>Fons de contingència||||||||||
+||50000<br>Fons de contingència||10.000,00||10.000,00|||||10.000,00|
+|||Total Concepte|10.000,00||10.000,00|||||10.000,00|
+|||Total Article|10.000,00||10.000,00|||||10.000,00|
+|||Total Capítol|10.000,00||10.000,00|||||10.000,00|
+
+<!-- pàgina 14 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_14_ 
+
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|60|Inversi|ó nova en infraestructures i béns destinats a l'ús|||||||||
+||609|Altres inversions noves en infraestructures i<br>béns destin|||||||||
+||60900|Altres inversions noves en infraestructures i<br>béns destin|159.857,07|231.860,44|391.717,51|192.754,69|192.754,69|192.754,69||198.962,82|
+|||Total Concepte|159.857,07|231.860,44|391.717,51|192.754,69|192.754,69|192.754,69||198.962,82|
+|||Total Article|159.857,07|231.860,44|391.717,51|192.754,69|192.754,69|192.754,69||198.962,82|
+|61|Inversi<br>destina|ons de reposició en infraestructures i béns<br>ts|||||||||
+||619|Altres inversions de reposició en infraestructures<br>i béns|||||||||
+||61900|Altres inversions de reposició en infraestructures|380.000,00|1.942.965,92|2.322.965,92|1.390.724,58|984.167,98|984.167,98||1.338.797,94|
+||61901|ALTRES INVERSIONS||295.000,00|295.000,00|||||295.000,00|
+|||Total Concepte|380.000,00|2.237.965,92|2.617.965,92|1.390.724,58|984.167,98|984.167,98||1.633.797,94|
+|||Total Article|380.000,00|2.237.965,92|2.617.965,92|1.390.724,58|984.167,98|984.167,98||1.633.797,94|
+|62|Inversi|ó nova associada al funcionament operatiu dels|||||||||
+||621|Terrenys i béns naturals|||||||||
+||62101|TERRENYS I BÉNS NATURALS.||736.000,00|736.000,00|||||736.000,00|
+|||Total Concepte||736.000,00|736.000,00|||||736.000,00|
+||622|Edificis i altres construccions|||||||||
+||62200|Edificis i altres construccions||4.316.579,41|4.316.579,41|305.707,15|300.651,29|300.651,29||4.015.928,12|
+|||Total Concepte||4.316.579,41|4.316.579,41|305.707,15|300.651,29|300.651,29||4.015.928,12|
+||623|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||62300|Maquinària, instal·lacions tècniques i utillatge||244.771,17|244.771,17|123.154,50|123.154,50|123.154,50||121.616,67|
+||62301|MAQUINARIA, INSTAL·LACIONS TECNIQUES<br>I UTILLATGE|||||||||
+||62302|Maquinària, instal·lacions tècniques i utillatge||151.029,50|151.029,50|||||151.029,50|
+||62303|Substitució de la xarxa d'aigua potable Ctra.<br>Llagostera||340.248,22|340.248,22|261.360,00|44.807,87|44.807,87||295.440,35|
+
+<!-- pàgina 15 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_15_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+||||Total Concepte||736.048,89|736.048,89|384.514,50|167.962,37|167.962,37||568.086,52|
+||624|Elements de transport||||||||||
+||62400|Elements de transport|||25.000,00|25.000,00|||||25.000,00|
+||||Total Concepte||25.000,00|25.000,00|||||25.000,00|
+||625|Mobiliari||||||||||
+||62500|Mobiliari||80.000,00|-33.143,17|46.856,83|15.387,05|15.387,05|15.387,05||31.469,78|
+||62501|MOBILIARI.||16.000,00||16.000,00|16.065,35|16.065,35|16.065,35||-65,35|
+||||Total Concepte|96.000,00|-33.143,17|62.856,83|31.452,40|31.452,40|31.452,40||31.404,43|
+||626|Equips per a processos d'informació||||||||||
+||62600|Equips per a processos d'informació||174.900,00|74.477,07|249.377,07|15.107,98|14.294,86|14.294,86||235.082,21|
+||||Total Concepte|174.900,00|74.477,07|249.377,07|15.107,98|14.294,86|14.294,86||235.082,21|
+||627|Projectes complexos||||||||||
+||62700|Projectes complexos|||291.559,02|291.559,02|108.773,41|85.137,02|85.137,02||206.422,00|
+||||Total Concepte||291.559,02|291.559,02|108.773,41|85.137,02|85.137,02||206.422,00|
+||||Total Article|270.900,00|6.146.521,22|6.417.421,22|845.555,44|599.497,94|599.497,94||5.817.923,28|
+|63|Inversi|ó de reposició associada al funcionamen|t operatiu|||||||||
+||631|Terrenys i béns naturals||||||||||
+||63100|Terrenys i béns naturals|||220.000,00|220.000,00|94.582,46|94.582,46|94.582,46||125.417,54|
+||63102|TERRENS I BÉNS NATURALS.|||460.000,00|460.000,00|||||460.000,00|
+||63103|TERRENS I BÉNS NATURALS.||||||||||
+||||Total Concepte||680.000,00|680.000,00|94.582,46|94.582,46|94.582,46||585.417,54|
+||632|Edificis i altres construccions||||||||||
+||63200|Edificis i altres construccions||344.064,04|-16.072,90|327.991,14|||||327.991,14|
+||63201|EDIFICIS I ALTRES CONSTRUCCIO|NS||144.433,64|144.433,64|94.444,62|61.300,58|61.300,58||83.133,06|
+
+<!-- pàgina 16 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_16_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS<br>PENDENTS DE||
+|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE||||||DESPESES|RECONEGUDES|PAGAMENTS||ROMANENTS|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||63202|EDIFICIS I ALTRES CONSTRUCCIONS|50.000,00|10.379,83|60.379,83|39.581,52|4.552,02|4.552,02||55.827,81|
+||63203|EDIFICIS I ALTRES CONSTRUCCIONS||34.932,42|34.932,42|20.056,96|20.056,96|20.056,96||14.875,46|
+|||Total Concepte|394.064,04|173.672,99|567.737,03|154.083,10|85.909,56|85.909,56||481.827,47|
+||633|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||63300|Maquinària, instal·lacions tècniques i utillatge|124.729,75|49.784,23|174.513,98|7.894,89|7.894,89|7.894,89||166.619,09|
+||63301|MAQUINARIA INSTALACIONS TECNIQUES|10.500,00|54.040,44|64.540,44|19.229,93|5.845,21|5.845,21||58.695,23|
+||63302|MAQUINARIA INSTALACIONS TECNIQUES||384.727,75|384.727,75|||||384.727,75|
+|||Total Concepte|135.229,75|488.552,42|623.782,17|27.124,82|13.740,10|13.740,10||610.042,07|
+|||Total Article|529.293,79|1.342.225,41|1.871.519,20|275.790,38|194.232,12|194.232,12||1.677.287,08|
+|64|Despe|ses en inversions de caràcter immaterial|||||||||
+||641|Despeses en aplicacions informàtiques|||||||||
+||64100|Despeses en aplicacions informàtiques||870,11|870,11|868,11|868,11|868,11||2,00|
+|||Total Concepte||870,11|870,11|868,11|868,11|868,11||2,00|
+|||Total Article||870,11|870,11|868,11|868,11|868,11||2,00|
+|68|Despe|ses en inversions de béns patrimonials|||||||||
+||682|Edificis i altres construccions|||||||||
+||68200|Edificis i altres construccions|72.000,00||72.000,00|66.766,51|66.766,51|66.766,51||5.233,49|
+|||Total Concepte|72.000,00||72.000,00|66.766,51|66.766,51|66.766,51||5.233,49|
+|||Total Article|72.000,00||72.000,00|66.766,51|66.766,51|66.766,51||5.233,49|
+|||Total Capítol|1.412.050,86|9.959.443,10|11.371.493,96|2.772.459,71|2.038.287,35|2.038.287,35||9.333.206,61|
+
+<!-- pàgina 17 -->
+
+_29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_17_ 
+
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 8 ACTIUS FINANCERS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|83|Conce|ssió de préstecs fora del sector públic||||||||||
+||830|Préstecs a curt termini||||||||||
+||83000|Préstecs a curt termini||5.000,00||5.000,00|2.000,00|2.000,00|2.000,00||3.000,00|
+||||Total Concepte|5.000,00||5.000,00|2.000,00|2.000,00|2.000,00||3.000,00|
+||||Total Article|5.000,00||5.000,00|2.000,00|2.000,00|2.000,00||3.000,00|
+|85|Adquis|ició d'accions i participacions del sector|públic|||||||||
+||850|Adquisició d'accions i participacions d<br>públic|el sector|||||||||
+||85090|Resta d'adquisicions d'accions|||4.958,64|4.958,64|4.958,64|4.958,64|4.958,64|||
+||||Total Concepte||4.958,64|4.958,64|4.958,64|4.958,64|4.958,64|||
+||||Total Article||4.958,64|4.958,64|4.958,64|4.958,64|4.958,64|||
+||||Total Capítol|5.000,00|4.958,64|9.958,64|6.958,64|6.958,64|6.958,64||3.000,00|
+
+<!-- pàgina 18 -->
+
+_Data obtenció 29/06/2026_ 
+
+_7:47:56_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **(2025)** 
+
+_Pàg. 18_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 9 PASSIUS FINANCERS** 
+
+|ARTICLE||CONCEPTE<br>SUBCONCEPTE||INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|91|Amorti|tzació de préstecs i de||||||||||
+||913|Amortització de préstecs a llarg ter<br>fora de|mini d'ens de|||||||||
+||91300|Amortització de préstecs a llarg ter<br>fora de|mini d'ens de|471.345,93|1.271.718,59|1.743.064,52|1.711.090,19|1.711.090,19|1.711.090,19||31.974,33|
+||||Total Concepte|471.345,93|1.271.718,59|1.743.064,52|1.711.090,19|1.711.090,19|1.711.090,19||31.974,33|
+||||Total Article|471.345,93|1.271.718,59|1.743.064,52|1.711.090,19|1.711.090,19|1.711.090,19||31.974,33|
+||||Total Capítol|471.345,93|1.271.718,59|1.743.064,52|1.711.090,19|1.711.090,19|1.711.090,19||31.974,33|
+||||Total|11.720.287,99|12.452.354,27|24.172.642,26|15.289.140,88|13.913.399,24|13.885.796,09|27.603,15|10.259.243,02|
+
+<!-- pàgina 19 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+
+# **(2025)** 
+
+_Pàg. 1_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 0 DEUTE PÚBLIC.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTAR|IS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|01|DEUT|E PÚBLIC.||||||||||
+||011|DEUTE PÚBLIC.||||||||||
+||011|DEUTE PÚBLIC.||586.444,26|1.271.718,59|1.858.162,85|1.817.332,48|1.817.332,48|1.817.332,48||40.830,37|
+||||Total Gr. Progra. . .|586.444,26|1.271.718,59|1.858.162,85|1.817.332,48|1.817.332,48|1.817.332,48||40.830,37|
+||||Total Política|586.444,26|1.271.718,59|1.858.162,85|1.817.332,48|1.817.332,48|1.817.332,48||40.830,37|
+||||Total Àrea de Despesa|586.444,26|1.271.718,59|1.858.162,85|1.817.332,48|1.817.332,48|1.817.332,48||40.830,37|
+
+<!-- pàgina 20 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_2_ 
+
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|13|SEGU|RETAT I MOBILITAT CIUTADANA.|||||||||
+||132|SEGURETAT I ORDRE PÚBLIC.|||||||||
+||132|SEGURETAT I ORDRE PÚBLIC.|828.640,66|41.334,72|869.975,38|1.058.379,08|1.055.038,96|1.054.861,10|177,86|-185.063,58|
+|||Total Gr. Progra. . .|828.640,66|41.334,72|869.975,38|1.058.379,08|1.055.038,96|1.054.861,10|177,86|-185.063,58|
+||133|ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.|||||||||
+||133|ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.|37.570,00|31.484,30|69.054,30|66.509,81|64.117,65|63.196,13|921,52|4.936,65|
+|||Total Gr. Progra. . .|37.570,00|31.484,30|69.054,30|66.509,81|64.117,65|63.196,13|921,52|4.936,65|
+||135|PROTECCIÓ CIVIL|||||||||
+||135|PROTECCIÓ CIVIL||25.000,00|25.000,00|||||25.000,00|
+|||Total Gr. Progra. . .||25.000,00|25.000,00|||||25.000,00|
+|||Total Política|866.210,66|97.819,02|964.029,68|1.124.888,89|1.119.156,61|1.118.057,23|1.099,38|-155.126,93|
+|15|HABIT|ATGE I URBANISME.|||||||||
+||150|ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.|||||||||
+||150|ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.|1.203.362,29|293.219,42|1.496.581,71|1.221.181,95|1.168.740,48|1.168.740,48||327.841,23|
+|||Total Gr. Progra. . .|1.203.362,29|293.219,42|1.496.581,71|1.221.181,95|1.168.740,48|1.168.740,48||327.841,23|
+||151|URBANISME.|||||||||
+||151|URBANISME.|258.190,00|880.950,49|1.139.140,49|95.282,58|87.224,84|87.224,84||1.051.915,65|
+|||Total Gr. Progra. . .|258.190,00|880.950,49|1.139.140,49|95.282,58|87.224,84|87.224,84||1.051.915,65|
+||152|HABITATGE.|||||||||
+||1521|PROMOCIÓ I GESTIÓ D'HABITATGE DE<br>PROTECCIÓ PÚBLICA|35.000,00||35.000,00|||||35.000,00|
+|||Total Gr. Progra. . .|35.000,00||35.000,00|||||35.000,00|
+||153|VIES PÚBLIQUES|||||||||
+||1531|ACCÉS ALS NUCLIS DE POBLACIÓ|3.050,00|460.000,00|463.050,00|||||463.050,00|
+
+<!-- pàgina 21 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_3_ 
+
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||1532|PAVIMENTACIÓ DE VIES PÚ|BLIQUES|130.230,00|1.596.542,15|1.726.772,15|739.026,93|734.085,31|734.085,31||992.686,84|
+||||Total Gr. Progra. . .|133.280,00|2.056.542,15|2.189.822,15|739.026,93|734.085,31|734.085,31||1.455.736,84|
+||||Total Política|1.629.832,29|3.230.712,06|4.860.544,35|2.055.491,46|1.990.050,63|1.990.050,63||2.870.493,72|
+|16|BENES|TAR COMUNITARI.||||||||||
+||160|CLAVEGUERAM||||||||||
+||160|CLAVEGUERAM||24.470,00|340.478,60|364.948,60|323.447,64|251.666,01|251.666,01||113.282,59|
+||||Total Gr. Progra. . .|24.470,00|340.478,60|364.948,60|323.447,64|251.666,01|251.666,01||113.282,59|
+||161|PROVEÏMENT DOMICILIAR|I D'AIGUA|||||||||
+||161|PROVEÏMENT DOMICILIARI D|'AIGUA|120.990,00|1.011.490,50|1.132.480,50|668.702,64|408.583,16|408.583,16||723.897,34|
+||||Total Gr. Progra. . .|120.990,00|1.011.490,50|1.132.480,50|668.702,64|408.583,16|408.583,16||723.897,34|
+||162|RECOLLIDA, GESTIÓ I TRA<br>RESIDUS.|CTAMENT DE|||||||||
+||1621|RECOLLIDA DE RESIDUS.||1.384.641,98|353.028,97|1.737.670,95|1.743.100,52|1.539.020,91|1.539.020,91||198.650,04|
+||1623|TRACTAMENT DE RESIDUS||385.686,06|81.746,42|467.432,48|459.284,60|355.963,04|355.963,04||111.469,44|
+||||Total Gr. Progra. . .|1.770.328,04|434.775,39|2.205.103,43|2.202.385,12|1.894.983,95|1.894.983,95||310.119,48|
+||163|NETEJA VIÀRIA.||||||||||
+||163|NETEJA VIÀRIA.||8.810,00|6.000,00|14.810,00|10.666,06|10.666,06|10.666,06||4.143,94|
+||||Total Gr. Progra. . .|8.810,00|6.000,00|14.810,00|10.666,06|10.666,06|10.666,06||4.143,94|
+||164|CEMENTIRI I SERVEIS FUN|ERARIS.|||||||||
+||164|CEMENTIRI I SERVEIS FUNE|RARIS.|11.640,00|17.244,02|28.884,02|13.237,84|13.237,84|13.237,84||15.646,18|
+||||Total Gr. Progra. . .|11.640,00|17.244,02|28.884,02|13.237,84|13.237,84|13.237,84||15.646,18|
+||165|ENLLUMENAT PÚBLIC.||||||||||
+||165|ENLLUMENAT PÚBLIC.||290.570,00|478.748,29|769.318,29|253.855,14|240.187,68|228.327,03|11.860,65|529.130,61|
+||||Total Gr. Progra. . .|290.570,00|478.748,29|769.318,29|253.855,14|240.187,68|228.327,03|11.860,65|529.130,61|
+|17|MEDI A|MBIENT.|Total Política|2.226.808,04|2.288.736,80|4.515.544,84|3.472.294,44|2.819.324,70|2.807.464,05|11.860,65|1.696.220,14|
+
+<!-- pàgina 22 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+
+# **(2025)** 
+
+_Pàg. 4_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTAR|IS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||170|ADMINISTRACIÓ GENERAL DEL MEDI<br>AMBIENT.|||||||||
+||170|ADMINISTRACIÓ GENERAL DEL MEDI<br>AMBIENT.|56.003,43|2.500,00|58.503,43|55.742,81|55.742,81|55.742,81||2.760,62|
+|||Total Gr. Progra. . .|56.003,43|2.500,00|58.503,43|55.742,81|55.742,81|55.742,81||2.760,62|
+||171|PARCS I JARDINS.|||||||||
+||171|PARCS I JARDINS.|220.797,07|49.910,14|270.707,21|222.602,91|222.189,50|222.189,50||48.517,71|
+|||Total Gr. Progra. . .|220.797,07|49.910,14|270.707,21|222.602,91|222.189,50|222.189,50||48.517,71|
+||172|PROTECCIÓ I MILLORA DEL MEDI AMBIENT.|||||||||
+||1721|PROTECCIÓ CONTRA LA CONTAMINACIÓ<br>ACÚSTICA,LUMÍNICA I ATMO|63.010,00|916,58|63.926,58|44.769,82|43.842,04|43.842,04||20.084,54|
+|||Total Gr. Progra. . .|63.010,00|916,58|63.926,58|44.769,82|43.842,04|43.842,04||20.084,54|
+|||Total Política|339.810,50|53.326,72|393.137,22|323.115,54|321.774,35|321.774,35||71.362,87|
+|||Total Àrea de Despesa|5.062.661,49|5.670.594,60|10.733.256,09|6.975.790,33|6.250.306,29|6.237.346,26|12.960,03|4.482.949,80|
+
+<!-- pàgina 23 -->
+
+_29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **(2025)** 
+
+
+_7:48:05 Pàg. 5_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|23|SERV|EIS SOCIALS I PROMOCIÓ SOCIAL.|||||||||
+||231|ASSISTÈNCIA SOCIAL PRIMÀRIA|||||||||
+||231|ASSISTÈNCIA SOCIAL PRIMÀRIA|302.774,55|25.242,44|328.016,99|302.615,67|256.277,67|255.671,39|606,28|71.739,32|
+|||Total Gr. Progra. . .|302.774,55|25.242,44|328.016,99|302.615,67|256.277,67|255.671,39|606,28|71.739,32|
+|||Total Política|302.774,55|25.242,44|328.016,99|302.615,67|256.277,67|255.671,39|606,28|71.739,32|
+|||Total Àrea de Despesa|302.774,55|25.242,44|328.016,99|302.615,67|256.277,67|255.671,39|606,28|71.739,32|
+
+<!-- pàgina 24 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_6_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|31|SANITA|T.|||||||||
+||311|PROTECCIÓ DE LA SALUBRITAT PÚBLICA|||||||||
+||311|PROTECCIÓ DE LA SALUBRITAT PÚBLICA|60.720,00|10.870,66|71.590,66|77.509,18|61.624,94|61.624,94||9.965,72|
+|||Total Gr. Progra. . .|60.720,00|10.870,66|71.590,66|77.509,18|61.624,94|61.624,94||9.965,72|
+|||Total Política|60.720,00|10.870,66|71.590,66|77.509,18|61.624,94|61.624,94||9.965,72|
+|32|EDUCA|CIÓ.|||||||||
+||320|ADMINISTRACIÓ GENERAL D'EDUCACIÓ.|||||||||
+||320|ADMINISTRACIÓ GENERAL D'EDUCACIÓ.|46.220,00||46.220,00|50.294,21|44.675,65|44.675,65||1.544,35|
+|||Total Gr. Progra. . .|46.220,00||46.220,00|50.294,21|44.675,65|44.675,65||1.544,35|
+||323|FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA|||||||||
+||323|FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA|685.389,77|-6.282,08|679.107,69|583.046,19|578.334,72|578.334,72||100.772,97|
+|||Total Gr. Progra. . .|685.389,77|-6.282,08|679.107,69|583.046,19|578.334,72|578.334,72||100.772,97|
+||326|SERVEIS COMPLEMENTARIS D'EDUCACIÓ|||||||||
+||326|SERVEIS COMPLEMENTARIS D'EDUCACIÓ|213.450,00|31.586,60|245.036,60|237.572,17|190.408,22|190.408,22||54.628,38|
+|||Total Gr. Progra. . .|213.450,00|31.586,60|245.036,60|237.572,17|190.408,22|190.408,22||54.628,38|
+|||Total Política|945.059,77|25.304,52|970.364,29|870.912,57|813.418,59|813.418,59||156.945,70|
+|33|CULTUR|A.|||||||||
+||330|ADMINISTRACIÓ GENERAL DE CULTURA.|||||||||
+||330|ADMINISTRACIÓ GENERAL DE CULTURA.|107.870,00|498.423,29|606.293,29|590.807,71|216.975,69|216.895,09|80,60|389.317,60|
+|||Total Gr. Progra. . .|107.870,00|498.423,29|606.293,29|590.807,71|216.975,69|216.895,09|80,60|389.317,60|
+||332|BIBLIOTEQUES I ARXIUS|||||||||
+||3321|BIBLIOTEQUES PÚBLIQUES|128.013,72|3.694.430,99|3.822.444,71|116.854,26|116.854,26|116.854,26||3.705.590,45|
+||3322|ARXIUS|11.450,00|5.817,66|17.267,66|19.216,21|15.757,67|15.757,67||1.509,99|
+|||Total Gr. Progra. . .|139.463,72|3.700.248,65|3.839.712,37|136.070,47|132.611,93|132.611,93||3.707.100,44|
+
+<!-- pàgina 25 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_7_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||333|EQUIPAMENTS CULTURALS I MUSEUS|||||||||
+||333|EQUIPAMENTS CULTURALS I MUSEUS|47.090,00|-30.000,00|17.090,00|18.095,67|17.502,63|17.502,63||-412,63|
+|||Total Gr. Progra. . .|47.090,00|-30.000,00|17.090,00|18.095,67|17.502,63|17.502,63||-412,63|
+||334|PROMOCIÓ CULTURAL.|||||||||
+||334|PROMOCIÓ CULTURAL.|315.523,87|-547,86|314.976,01|293.806,86|269.053,27|269.041,29|11,98|45.922,74|
+|||Total Gr. Progra. . .|315.523,87|-547,86|314.976,01|293.806,86|269.053,27|269.041,29|11,98|45.922,74|
+||336|PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.|||||||||
+||336|PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.|133.500,00|66.312,25|199.812,25|158.152,55|123.123,05|112.623,05|10.500,00|76.689,20|
+|||Total Gr. Progra. . .|133.500,00|66.312,25|199.812,25|158.152,55|123.123,05|112.623,05|10.500,00|76.689,20|
+||337|INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|||||||||
+||337|INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|184.227,23|-13.435,77|170.791,46|172.739,95|153.720,35|153.720,35||17.071,11|
+|||Total Gr. Progra. . .|184.227,23|-13.435,77|170.791,46|172.739,95|153.720,35|153.720,35||17.071,11|
+||338|FESTES POPULARS|||||||||
+||338|FESTES POPULARS|242.640,00|64.861,94|307.501,94|376.241,80|371.483,59|371.483,59||-63.981,65|
+|||Total Gr. Progra. . .|242.640,00|64.861,94|307.501,94|376.241,80|371.483,59|371.483,59||-63.981,65|
+|||Total Política|1.170.314,82|4.285.862,50|5.456.177,32|1.745.915,01|1.284.470,51|1.273.877,93|10.592,58|4.171.706,81|
+|34|ESPOR|T.|||||||||
+||340|ADMINISTRACIÓ GENERAL D'ESPORTS.|||||||||
+||340|ADMINISTRACIÓ GENERAL D'ESPORTS.|267.952,36|1.801,51|269.753,87|221.773,58|215.763,74|215.732,55|31,19|53.990,13|
+|||Total Gr. Progra. . .|267.952,36|1.801,51|269.753,87|221.773,58|215.763,74|215.732,55|31,19|53.990,13|
+||341|PROMOCIÓ I FOMENT DE L'ESPORT.|||||||||
+||341|PROMOCIÓ I FOMENT DE L'ESPORT.|339.910,00|5.557,70|345.467,70|348.484,94|343.549,40|343.549,40||1.918,30|
+||342|Total Gr. Progra. . .<br>INSTAL·LACIONS ESPORTIVES.|339.910,00|5.557,70|345.467,70|348.484,94|343.549,40|343.549,40||1.918,30|
+
+<!-- pàgina 26 -->
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **(2025)** 
+
+
+_29/06/2026_ 
+
+_Pàg. 8_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||342|INSTAL·LACIONS ESPORTIVES|.|657.809,75|57.299,57|715.109,32|152.647,40|134.355,74|132.182,97|2.172,77|580.753,58|
+||||Total Gr. Progra. . .|657.809,75|57.299,57|715.109,32|152.647,40|134.355,74|132.182,97|2.172,77|580.753,58|
+||||Total Política|1.265.672,11|64.658,78|1.330.330,89|722.905,92|693.668,88|691.464,92|2.203,96|636.662,01|
+|||To|tal Àrea de Despesa|3.441.766,70|4.386.696,46|7.828.463,16|3.417.242,68|2.853.182,92|2.840.386,38|12.796,54|4.975.280,24|
+
+<!-- pàgina 27 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_9_ 
+
+**(2025)** 
+
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|43|COME<br>EMPR|RÇ, TURISME I PETITES I MITJANES<br>ESES.|||||||||
+||430|ADMINISTRACIÓ GENERAL DE COMERÇ,<br>TURISME I PIMES.|||||||||
+||430|ADMINISTRACIÓ GENERAL DE COMERÇ,<br>TURISME I PIMES.|140.529,81|27.620,80|168.150,61|142.712,35|137.950,77|137.950,77||30.199,84|
+|||Total Gr. Progra. . .|140.529,81|27.620,80|168.150,61|142.712,35|137.950,77|137.950,77||30.199,84|
+||431|COMERÇ.|||||||||
+||4310|COMERÇ.|2.500,00||2.500,00|2.500,00|2.500,00|2.500,00|||
+||4311|FIRES|85.440,00|12.695,01|98.135,01|129.760,17|126.981,17|126.981,17||-28.846,16|
+|||Total Gr. Progra. . .|87.940,00|12.695,01|100.635,01|132.260,17|129.481,17|129.481,17||-28.846,16|
+||432|INFORMACIÓ I PROMOCIÓ TURÍSTICA.|||||||||
+||432|INFORMACIÓ I PROMOCIÓ TURÍSTICA.|46.455,00|1.011,35|47.466,35|40.462,70|39.555,19|39.555,19||7.911,16|
+|||Total Gr. Progra. . .|46.455,00|1.011,35|47.466,35|40.462,70|39.555,19|39.555,19||7.911,16|
+|||Total Política|274.924,81|41.327,16|316.251,97|315.435,22|306.987,13|306.987,13||9.264,84|
+|45|INFRA|ESTRUCTURES.|||||||||
+||454|CAMINS VEÏNALS.|||||||||
+||454|CAMINS VEÏNALS.|55.000,00|22.931,92|77.931,92|70.293,16|67.928,82|67.928,82||10.003,10|
+|||Total Gr. Progra. . .|55.000,00|22.931,92|77.931,92|70.293,16|67.928,82|67.928,82||10.003,10|
+|||Total Política|55.000,00|22.931,92|77.931,92|70.293,16|67.928,82|67.928,82||10.003,10|
+|49|ALTRE|S ACTUACIONS DE CARÀCTER ECONÒMIC.|||||||||
+||491|SOCIETAT DE LA INFORMACIÓ.|||||||||
+||491|SOCIETAT DE LA INFORMACIÓ.|13.370,00|2.903,69|16.273,69|15.884,28|14.916,38|14.916,38||1.357,31|
+|||Total Gr. Progra. . .|13.370,00|2.903,69|16.273,69|15.884,28|14.916,38|14.916,38||1.357,31|
+||492|GESTIÓ DEL CONEIXEMENT.|||||||||
+||492|GESTIÓ DEL CONEIXEMENT.|33.000,00||33.000,00|23.137,66|23.137,66|23.137,66||9.862,34|
+|||Total Gr. Progra. . .|33.000,00||33.000,00|23.137,66|23.137,66|23.137,66||9.862,34|
+
+<!-- pàgina 28 -->
+
+_29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **(2025)** 
+
+
+_7:48:05_ 
+
+_Pàg. 10_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+|POLÍTICA|GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|
+||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||Total Política|46.370,00|2.903,69|49.273,69|39.021,94|38.054,04|38.054,04||11.219,65|
+||Total Àrea de Despesa|376.294,81|67.162,77|443.457,58|424.750,32|412.969,99|412.969,99||30.487,59|
+
+<!-- pàgina 29 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_11_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|91|ÒRGA|NS DE GOVERN.||||||||||
+||912|ÒRGANS DE GOVERN.||||||||||
+||912|ÒRGANS DE GOVERN.||316.823,17|-6.000,00|310.823,17|250.078,57|250.078,57|250.078,57||60.744,60|
+|||T|otal Gr. Progra. . .|316.823,17|-6.000,00|310.823,17|250.078,57|250.078,57|250.078,57||60.744,60|
+||||Total Política|316.823,17|-6.000,00|310.823,17|250.078,57|250.078,57|250.078,57||60.744,60|
+|92|SERV|EIS DE CARÀCTER GENERAL.||||||||||
+||920|ADMINISTRACIÓ GENERAL.||||||||||
+||920|ADMINISTRACIÓ GENERAL.||1.132.541,83|331.127,11|1.463.668,94|1.214.254,01|1.186.174,50|1.184.934,20|1.240,30|277.494,44|
+|||T|otal Gr. Progra. . .|1.132.541,83|331.127,11|1.463.668,94|1.214.254,01|1.186.174,50|1.184.934,20|1.240,30|277.494,44|
+||924|PARTICIPACIÓ CIUTADANA||||||||||
+||924|PARTICIPACIÓ CIUTADANA|||86.015,35|86.015,35|||||86.015,35|
+|||T|otal Gr. Progra. . .||86.015,35|86.015,35|||||86.015,35|
+||929|IMPREVISTOS I FUNCIONS NO<br>CLASSIFICADES.||||||||||
+||929|IMPREVISTOS I FUNCIONS NO<br>CLASSIFICADES.|||||2.157,72|2.157,72|2.157,72||-2.157,72|
+|||T|otal Gr. Progra. . .||||2.157,72|2.157,72|2.157,72||-2.157,72|
+||||Total Política|1.132.541,83|417.142,46|1.549.684,29|1.216.411,73|1.188.332,22|1.187.091,92|1.240,30|361.352,07|
+|93|ADMIN|ISTRACIÓ FINANCERA I TRIBUTÀRIA|.|||||||||
+||931|POLÍTICA ECONÒMICA I FISCA|L.|||||||||
+||931|POLÍTICA ECONÒMICA I FISCAL.||181.557,24|-16.000,00|165.557,24|176.952,58|176.952,58|176.952,58||-11.395,34|
+|||T|otal Gr. Progra. . .|181.557,24|-16.000,00|165.557,24|176.952,58|176.952,58|176.952,58||-11.395,34|
+||932|GESTIÓ DEL SISTEMA TRIBUTA|RI.|||||||||
+||932|GESTIÓ DEL SISTEMA TRIBUTAR|I.|250.475,23|114.042,57|364.517,80|373.600,75|373.600,75|373.600,75||-9.082,95|
+||933|T<br>GESTIÓ DEL PATRIMONI.|otal Gr. Progra. . .|250.475,23|114.042,57|364.517,80|373.600,75|373.600,75|373.600,75||-9.082,95|
+
+<!-- pàgina 30 -->
+
+_29/06/2026_ 
+
+_7:48:05_ 
+
+# **AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **(2025)** 
+
+
+_Pàg. 12_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||||||||RECONEGUDES||||
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||933|GESTIÓ DEL PATRIMONI.|||521.754,38|521.754,38|264.000,00|264.000,00|264.000,00||257.754,38|
+||||Total Gr. Progra. . .||521.754,38|521.754,38|264.000,00|264.000,00|264.000,00||257.754,38|
+||934|GESTIÓ DEL DEUTE I DE L|A TRESORERIA.|||||||||
+||934|GESTIÓ DEL DEUTE I DE LA|TRESORERIA.|68.948,71||68.948,71|70.365,77|70.365,77|70.365,77||-1.417,06|
+||||Total Gr. Progra. . .|68.948,71||68.948,71|70.365,77|70.365,77|70.365,77||-1.417,06|
+||||Total Política|500.981,18|619.796,95|1.120.778,13|884.919,10|884.919,10|884.919,10||235.859,03|
+||||Total Àrea de Despesa|1.950.346,18|1.030.939,41|2.981.285,59|2.351.409,40|2.323.329,89|2.322.089,59|1.240,30|657.955,70|
+||||Total|11.720.287,99|12.452.354,27|24.172.642,26|15.289.140,88|13.913.399,24|13.885.796,09|27.603,15|10.259.243,02|
+
+<!-- pàgina 31 -->
+
+_29/06/2026_ 
+
+_7:48:10_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_1_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL||||TOTAL|
+|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|9<br>8||
+|0<br>**DEUTE PÚBLIC.**<br>01<br>DEUTE PÚBLIC.|||||||||
+|011<br>DEUTE PÚBLIC.|||106.242,29||||1.711.090,19|1.817.332,48|
+|Total Política|||106.242,29||||1.711.090,19|1.817.332,48|
+|Total Àrea de Despesa|||106.242,29||||1.711.090,19|1.817.332,48|
+|1<br>**SERVEIS PÚBLICS BÀSICS.**<br>13<br>SEGURETAT I MOBILITAT CIUTADANA.|||||||||
+|132<br>SEGURETAT I ORDRE PÚBLIC.|924.234,28|130.804,68||||||1.055.038,96|
+|133<br>ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.<br>135<br>PROTECCIÓ CIVIL||64.117,65||||||64.117,65|
+|Total Política|924.234,28|194.922,33||||||1.119.156,61|
+|15<br>HABITATGE I URBANISME.|||||||||
+|150<br>ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.|805.846,07|165.120,33||3.011,25|194.762,83|||1.168.740,48|
+|151<br>URBANISME.||50.573,55|||36.651,29|||87.224,84|
+|152<br>HABITATGE.|||||||||
+|153<br>VIES PÚBLIQUES||64.388,14|||669.697,17|||734.085,31|
+|Total Política|805.846,07|280.082,02||3.011,25|901.111,29|||1.990.050,63|
+|16<br>BENESTAR COMUNITARI.|||||||||
+|160<br>CLAVEGUERAM||27.246,84|||224.419,17|||251.666,01|
+|161<br>PROVEÏMENT DOMICILIARI D'AIGUA||59.470,45||2.300,00|346.812,71|||408.583,16|
+|162<br>RECOLLIDA, GESTIÓ I TRACTAMENT DE<br>RESIDUS.||1.894.983,95||||||1.894.983,95|
+|163<br>NETEJA VIÀRIA.||10.666,06||||||10.666,06|
+|164<br>CEMENTIRI I SERVEIS FUNERARIS.||13.237,84||||||13.237,84|
+|165<br>ENLLUMENAT PÚBLIC.||240.187,68||||||240.187,68|
+|Total Política||2.245.792,82||2.300,00|571.231,88|||2.819.324,70|
+|17<br>MEDI AMBIENT.|||||||||
+
+<!-- pàgina 32 -->
+
+_29/06/2026_ 
+
+_7:48:10_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_2_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL|||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|170<br>ADMINISTRACIÓ GENERAL DEL MEDI AMBIENT.|41.724,52|1.455,25||12.563,04|||||55.742,81|
+|171<br>PARCS I JARDINS.||216.302,75|||5.886,75||||222.189,50|
+|172<br>PROTECCIÓ I MILLORA DEL MEDI AMBIENT.||43.842,04|||||||43.842,04|
+|Total Política|41.724,52|261.600,04||12.563,04|5.886,75||||321.774,35|
+|Total Àrea de Despesa|1.771.804,87|2.982.397,21||17.874,29|1.478.229,92||||6.250.306,29|
+|2<br>**ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.**<br>23<br>SERVEIS SOCIALS I PROMOCIÓ SOCIAL.||||||||||
+|231<br>ASSISTÈNCIA SOCIAL PRIMÀRIA|25.561,88|47.115,04||178.642,11|||4.958,64||256.277,67|
+|Total Política|25.561,88|47.115,04||178.642,11|||4.958,64||256.277,67|
+|Total Àrea de Despesa|25.561,88|47.115,04||178.642,11|||4.958,64||256.277,67|
+|3<br>**PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER**<br>**PREFERENT.**<br>31<br>SANITAT.||||||||||
+|311<br>PROTECCIÓ DE LA SALUBRITAT PÚBLICA||61.624,94|||||||61.624,94|
+|Total Política||61.624,94|||||||61.624,94|
+|32<br>EDUCACIÓ.||||||||||
+|320<br>ADMINISTRACIÓ GENERAL D'EDUCACIÓ.||44.675,65|||||||44.675,65|
+|323<br>FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA<br>326<br>SERVEIS COMPLEMENTARIS D'EDUCACIÓ|373.125,01|205.209,71<br>118.338,04||56.004,83|16.065,35||||578.334,72<br>190.408,22|
+|Total Política|373.125,01|368.223,40||56.004,83|16.065,35||||813.418,59|
+|33<br>CULTURA.||||||||||
+|330<br>ADMINISTRACIÓ GENERAL DE CULTURA.||149.891,35|||67.084,34||||216.975,69|
+|332<br>BIBLIOTEQUES I ARXIUS|90.846,88|41.765,05|||||||132.611,93|
+|333<br>EQUIPAMENTS CULTURALS I MUSEUS||17.502,63|||||||17.502,63|
+|334<br>PROMOCIÓ CULTURAL.|73.541,59|85.613,28||109.898,40|||||269.053,27|
+|336<br>PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.||247,56||31.500,00|91.375,49||||123.123,05|
+
+<!-- pàgina 33 -->
+
+_29/06/2026_ 
+
+_7:48:10_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_3_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL||||TOTAL|
+|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|9<br>8||
+|337<br>INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|90.245,89|63.474,46||||||153.720,35|
+|338<br>FESTES POPULARS||371.483,59||||||371.483,59|
+|Total Política|254.634,36|729.977,92||141.398,40|158.459,83|||1.284.470,51|
+|34<br>ESPORT.|||||||||
+|340<br>ADMINISTRACIÓ GENERAL D'ESPORTS.|114.350,41|91.035,30||10.378,03||||215.763,74|
+|341<br>PROMOCIÓ I FOMENT DE L'ESPORT.||286.549,40||57.000,00||||343.549,40|
+|342<br>INSTAL·LACIONS ESPORTIVES.||113.123,48|||21.232,26|||134.355,74|
+|Total Política|114.350,41|490.708,18||67.378,03|21.232,26|||693.668,88|
+|Total Àrea de Despesa|742.109,78|1.650.534,44||264.781,26|195.757,44|||2.853.182,92|
+|4<br>**ACTUACIONS DE CARÀCTER ECONÒMIC.**<br>43<br>COMERÇ, TURISME I PETITES I MITJANES EMPRESES.|||||||||
+|430<br>ADMINISTRACIÓ GENERAL DE COMERÇ,<br>TURISME I PIMES.|93.880,47|44.070,30||||||137.950,77|
+|431<br>COMERÇ.||115.301,75||14.179,42||||129.481,17|
+|432<br>INFORMACIÓ I PROMOCIÓ TURÍSTICA.||35.114,29||4.440,90||||39.555,19|
+|Total Política|93.880,47|194.486,34||18.620,32||||306.987,13|
+|45<br>INFRAESTRUCTURES.|||||||||
+|454<br>CAMINS VEÏNALS.||67.928,82||||||67.928,82|
+|Total Política||67.928,82||||||67.928,82|
+|49<br>ALTRES ACTUACIONS DE CARÀCTER ECONÒMIC.|||||||||
+|491<br>SOCIETAT DE LA INFORMACIÓ.||14.916,38||||||14.916,38|
+|492<br>GESTIÓ DEL CONEIXEMENT.||23.137,66||||||23.137,66|
+|Total Política||38.054,04||||||38.054,04|
+|Total Àrea de Despesa|93.880,47|300.469,20||18.620,32||||412.969,99|
+|9<br>**ACTUACIONS DE CARÀCTER GENERAL.**|||||||||
+|91<br>ÒRGANS DE GOVERN.|||||||||
+|912<br>ÒRGANS DE GOVERN.|82.973,69|167.104,88||||||250.078,57|
+
+<!-- pàgina 34 -->
+
+_29/06/2026_ 
+
+_7:48:10_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **(2025)** 
+
+_Pàg. 4_ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|Í<br>ÀREA DE DESPESA||||CAPÍTOL||||||
+|---|---|---|---|---|---|---|---|---|---|
+|POLTICA|||||||||TOTAL|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|Total Política|82.973,69|167.104,88|||||||250.078,57|
+|92<br>SERVEIS DE CARÀCTER GENERAL.||||||||||
+|920<br>ADMINISTRACIÓ GENERAL.|579.963,87|499.982,50||3.928,14|100.299,99||2.000,00||1.186.174,50|
+|924<br>PARTICIPACIÓ CIUTADANA||||||||||
+|929<br>IMPREVISTOS I FUNCIONS NO CLASSIFICADES.|2.157,72||||||||2.157,72|
+|Total Política|582.121,59|499.982,50||3.928,14|100.299,99||2.000,00||1.188.332,22|
+|93<br>ADMINISTRACIÓ FINANCERA I TRIBUTÀRIA.||||||||||
+|931<br>POLÍTICA ECONÒMICA I FISCAL.|176.952,58||||||||176.952,58|
+|932<br>GESTIÓ DEL SISTEMA TRIBUTARI.||373.600,75|||||||373.600,75|
+|933<br>GESTIÓ DEL PATRIMONI.|||||264.000,00||||264.000,00|
+|934<br>GESTIÓ DEL DEUTE I DE LA TRESORERIA.|70.365,77||||||||70.365,77|
+|Total Política|247.318,35|373.600,75|||264.000,00||||884.919,10|
+|Total Àrea de Despesa|912.413,63|1.040.688,13||3.928,14|364.299,99||2.000,00||2.323.329,89|
+|Total|3.545.770,63|6.021.204,02|106.242,29|483.846,12|2.038.287,35||6.958,64|1.711.090,19|13.913.399,24|
+
+<!-- pàgina 35 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 1_ 
+
+# **(2025)** 
+
+|**Capítol:**|**1**<br>**IMPOSTOS DIRECTES**<br>NEPTE|PREVI|IN PREPT|ÀRIE||||DRET||DRETS|EXÉ  DEFETE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|COC<br>SUBCONCEPTE|<br>INICIALS|OS SSUOS<br>MODIFICACIONS|S<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|S<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|CS / C<br>PREVISIÓ|
+|11|Impostos sobre el capital|||||||||||
+||112<br>Impost sobre Béns Immobles.<br>Béns Immobles de Natural|||||||||||
+||11200 Impost sobre Béns Immobles.<br>Béns Immobles de Natural|63.000,00||63.000,00|64.949,48|38,88|548,16|64.362,44|59.160,46|5.201,98|1.362,44|
+||Total Concepte|63.000,00||63.000,00|64.949,48|38,88|548,16|64.362,44|59.160,46|5.201,98|1.362,44|
+||113<br>Impost sobre Béns Immobles.<br>Béns Immobles de Natural|||||||||||
+||11300 Impost sobre Béns Immobles.<br>Béns Immobles de Natural|3.050.000,00||3.050.000,00|3.180.461,96|21.401,51|1.629,57|3.157.430,88|2.878.964,66|278.466,22|107.430,88|
+||Total Concepte|3.050.000,00||3.050.000,00|3.180.461,96|21.401,51|1.629,57|3.157.430,88|2.878.964,66|278.466,22|107.430,88|
+||115<br>Impost sobre Vehicles de<br>Tracció|||||||||||
+||11500 Impost sobre Vehicles de<br>Tracció|475.000,00||475.000,00|497.423,96|8.665,30|3.406,59|485.352,07|406.741,85|78.610,22|10.352,07|
+||Total Concepte|475.000,00||475.000,00|497.423,96|8.665,30|3.406,59|485.352,07|406.741,85|78.610,22|10.352,07|
+||116<br>Impost sobre l'Increment del<br>Valor dels Terrenys de Na|||||||||||
+||11600 Impost sobre l'Increment del<br>Valor dels Terrenys de Na|285.000,00||285.000,00|249.347,61|8.324,65|5.811,50|235.211,46|176.158,44|59.053,02|-49.788,54|
+||Total Concepte|285.000,00||285.000,00|249.347,61|8.324,65|5.811,50|235.211,46|176.158,44|59.053,02|-49.788,54|
+||Total Article|3.873.000,00||3.873.000,00|3.992.183,01|38.430,34|11.395,82|3.942.356,85|3.521.025,41|421.331,44|69.356,85|
+|13|Impost sobre les Activitats<br>Econòmiques|||||||||||
+||130<br>Impost sobre Activitats<br>Econòmiques|||||||||||
+||13000 Impost sobre Activitats<br>Econòmiques|402.000,00||402.000,00|428.267,56|||428.267,56|425.480,47|2.787,09|26.267,56|
+||Total Concepte|402.000,00||402.000,00|428.267,56|||428.267,56|425.480,47|2.787,09|26.267,56|
+||Total Article|402.000,00||402.000,00|428.267,56|||428.267,56|425.480,47|2.787,09|26.267,56|
+||Total Capítol|4.275.000,00||4.275.000,00|4.420.450,57|38.430,34|11.395,82|4.370.624,41|3.946.505,88|424.118,53|95.624,41|
+
+<!-- pàgina 36 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 2_ 
+
+# **(2025)** 
+
+|**Capítol:**|**2**<br>**IMPOSTOS INDIRECTES**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|ÀRIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|29|Altres impostos indirectes|||||||||||
+||290<br>Impost sobre construccions,<br>instal·lacions i obres|||||||||||
+||29000 Impost sobre construccions,<br>instal·lacions i obres|575.000,00||575.000,00|369.518,80|8.539,65||360.979,15|360.979,15||-214.020,85|
+||Total Concepte|575.000,00||575.000,00|369.518,80|8.539,65||360.979,15|360.979,15||-214.020,85|
+||Total Article|575.000,00||575.000,00|369.518,80|8.539,65||360.979,15|360.979,15||-214.020,85|
+||Total Capítol|575.000,00||575.000,00|369.518,80|8.539,65||360.979,15|360.979,15||-214.020,85|
+
+<!-- pàgina 37 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_Pàg. 3_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+|30|Taxes per la prestació de serveis<br>públics bàsics|||||||||||
+||301<br>Servei de clavegueram|||||||||||
+||30100 Servei de clavegueram|90.000,00||90.000,00|101.324,23|||101.324,23|101.095,92|228,31|11.324,23|
+||Total Concepte|90.000,00||90.000,00|101.324,23|||101.324,23|101.095,92|228,31|11.324,23|
+||302<br>Servei de recollida<br>d'escombraries|||||||||||
+||30200 Servei de recollida<br>d'escombraries|1.405.000,00||1.405.000,00|1.529.793,61|130.902,93|586,76|1.398.303,92|1.283.245,05|115.058,87|-6.696,08|
+||Total Concepte|1.405.000,00||1.405.000,00|1.529.793,61|130.902,93|586,76|1.398.303,92|1.283.245,05|115.058,87|-6.696,08|
+||309<br>Altres taxes per prestació de<br>serveis bàsics realització|||||||||||
+||30900 Altres taxes per prestació de<br>serveis bàsics realització|24.000,00||24.000,00|27.003,81|||27.003,81|25.449,61|1.554,20|3.003,81|
+||Total Concepte|24.000,00||24.000,00|27.003,81|||27.003,81|25.449,61|1.554,20|3.003,81|
+||Total Article|1.519.000,00||1.519.000,00|1.658.121,65|130.902,93|586,76|1.526.631,96|1.409.790,58|116.841,38|7.631,96|
+|31|Taxes per la prestació de serveis<br>públics de caràcter social|||||||||||
+||312<br>Serveis educatius|||||||||||
+||31200 Serveis educatius|45.000,00||45.000,00|42.217,00|||42.217,00|42.217,00||-2.783,00|
+||31201 SERVEIS EDUCATIUS|55.000,00||55.000,00|57.133,00|||57.133,00|57.133,00||2.133,00|
+||Total Concepte|100.000,00||100.000,00|99.350,00|||99.350,00|99.350,00||-650,00|
+||313<br>Serveis esportius|||||||||||
+||31300 Serveis esportius|28.000,00||28.000,00|29.072,15|||29.072,15|29.072,15||1.072,15|
+||31301 SERVEIS ESPORTIUS|37.000,00||37.000,00|29.536,24|||29.536,24|29.536,24||-7.463,76|
+||Total Concepte|65.000,00||65.000,00|58.608,39|||58.608,39|58.608,39||-6.391,61|
+||319<br>Altres taxes per prestació de<br>serveis de caràcterpreferent|||||||||||
+
+<!-- pàgina 38 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_Pàg. 4_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||31900 Altres taxes per prestació de<br>serveis de caràcterpreferent|75.000,00||75.000,00|82.394,25|417,10||81.977,15|81.977,15||6.977,15|
+||Total Concepte|75.000,00||75.000,00|82.394,25|417,10||81.977,15|81.977,15||6.977,15|
+||Total Article|240.000,00||240.000,00|240.352,64|417,10||239.935,54|239.935,54||-64,46|
+|32|Taxes per la realització d'activitats de<br>competència local|||||||||||
+||321<br>Llicències urbanístiques|||||||||||
+||32100 Llicències urbanístiques|21.000,00||21.000,00|25.068,97|1.210,50||23.858,47|23.858,47||2.858,47|
+||Total Concepte|21.000,00||21.000,00|25.068,97|1.210,50||23.858,47|23.858,47||2.858,47|
+||325<br>Taxa per expedició de<br>documents|||||||||||
+||32500 Taxa per expedició de<br>documents|2.000,00||2.000,00|1.870,09|||1.870,09|1.870,09||-129,91|
+||Total Concepte|2.000,00||2.000,00|1.870,09|||1.870,09|1.870,09||-129,91|
+||326<br>Taxa per retirada de vehicles|||||||||||
+||32600 Taxa per retirada de vehicles|13.000,00||13.000,00|16.523,00|||16.523,00|16.523,00||3.523,00|
+||Total Concepte|13.000,00||13.000,00|16.523,00|||16.523,00|16.523,00||3.523,00|
+||329<br>Altres taxes per la realització<br>d'activitats de competència|||||||||||
+||32900 Altres taxes per la realització<br>d'activitats de competència|3.500,00||3.500,00|3.293,75|815,85||2.477,90|2.477,90||-1.022,10|
+||32901 Drets examen||||3.200,00|||3.200,00|3.200,00||3.200,00|
+||Total Concepte|3.500,00||3.500,00|6.493,75|815,85||5.677,90|5.677,90||2.177,90|
+||Total Article|39.500,00||39.500,00|49.955,81|2.026,35||47.929,46|47.929,46||8.429,46|
+|33|Taxes per la utilització privativa o<br>l'aprofitament especial|||||||||||
+||331<br>Taxa per entrada de vehicles|||||||||||
+||33100 Taxa per entrada de vehicles|6.300,00||6.300,00|6.816,68|||6.816,68|6.615,93|200,75|516,68|
+
+<!-- pàgina 39 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_5_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|CONCEPTE<br>ARTICLE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|
+|SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+|Total Concepte|6.300,00||6.300,00|6.816,68|||6.816,68|6.615,93|200,75|516,68|
+|332<br>Taxa per utilització privativa o<br>aprofitament especialpo|||||||||||
+|33200 Taxa per utilització privativa o<br>aprofitament especial po|27.000,00||27.000,00|25.301,21|||25.301,21|25.301,21||-1.698,79|
+|33201 TAXA PER UTILITZACIO<br>PRIVATIVA O APROFITAMENT<br>ESPECIAL EMPRE|100.000,00||100.000,00|101.714,61|||101.714,61|101.714,61||1.714,61|
+|33202 TAXA PER UTIL. PRIVATIVA O<br>APROF. ESPECIAL PER<br>EMPRESE EXP.|10.000,00||10.000,00|9.367,71|||9.367,71|9.367,71||-632,29|
+|33203 TAXA PER UTIL. PRIVATIVA O<br>APROF. ESPECIAL PER<br>EMPRESE EXP.|74.800,00||74.800,00|74.820,43|||74.820,43|74.820,43||20,43|
+|Total Concepte|211.800,00||211.800,00|211.203,96|||211.203,96|211.203,96||-596,04|
+|333<br>Taxa per utilització privativa o<br>aprofitament especialpo|||||||||||
+|33300 Taxa per utilització privativa o<br>aprofitament especial po<br>33301 TAXA PER UTIL. PRIVATIVA O<br>APROF. ESPECIAL PER<br>EMPRESE EXP.|3.500,00||3.500,00|3.526,73|||3.526,73|3.526,73||26,73|
+|Total Concepte|3.500,00||3.500,00|3.526,73|||3.526,73|3.526,73||26,73|
+|336<br>Taxa per ocupació de la via<br>pública amb suspensió temporal|||||||||||
+|33600 Taxa per ocupació de la via<br>pública amb suspensió temporal|31.000,00||31.000,00|31.983,53|118,27||31.865,26|31.025,26|840,00|865,26|
+|Total Concepte|31.000,00||31.000,00|31.983,53|118,27||31.865,26|31.025,26|840,00|865,26|
+|338<br>Compensació de Telefónica de<br>España S.A.|||||||||||
+|33800 Compensació de Telefónica de<br>España S.A.|23.000,00||23.000,00|26.005,30|||26.005,30|26.005,30||3.005,30|
+|Total Concepte|23.000,00||23.000,00|26.005,30|||26.005,30|26.005,30||3.005,30|
+|339<br>Altres taxes per utilització<br>privativa del dominipúblic|||||||||||
+
+<!-- pàgina 40 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_Pàg. 6_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||33900 Altres taxes per utilització<br>privativa del dominipúblic|500,00||500,00|||||||-500,00|
+||Total Concepte|500,00||500,00|||||||-500,00|
+||Total Article|276.100,00||276.100,00|279.536,20|118,27||279.417,93|278.377,18|1.040,75|3.317,93|
+|34|Preus públics|||||||||||
+||342<br>Serveis educatius|||||||||||
+||34200 Serveis educatius|14.000,00||14.000,00|15.028,56|||15.028,56|15.028,56||1.028,56|
+||Total Concepte|14.000,00||14.000,00|15.028,56|||15.028,56|15.028,56||1.028,56|
+||343<br>Serveis esportius|||||||||||
+||34300 Serveis esportius|||||||||||
+||Total Concepte|||||||||||
+||349<br>Altres preus públics|||||||||||
+||34901 ALTRES PREUS PUBLICS|45.000,00||45.000,00|56.196,28|||56.196,28|56.196,28||11.196,28|
+||34902 ALTRES PREUS PUBLICS|2.000,00||2.000,00|10.324,98|36,00||10.288,98|10.288,98||8.288,98|
+||34903 Alres preus publics|3.000,00||3.000,00|||||||-3.000,00|
+||34999 ALTRES PREUS PUBLICS|8.500,00||8.500,00|4.560,67|||4.560,67|4.560,67||-3.939,33|
+||Total Concepte|58.500,00||58.500,00|71.081,93|36,00||71.045,93|71.045,93||12.545,93|
+||Total Article|72.500,00||72.500,00|86.110,49|36,00||86.074,49|86.074,49||13.574,49|
+|35|Contribucions especials|||||||||||
+||350<br>Per a l'execució d'obres|||||||||||
+||35000 Per a l'execució d'obres||569.933,75|569.933,75|54.440,74|||54.440,74|50.645,44|3.795,30|-515.493,01|
+||Total Concepte||569.933,75|569.933,75|54.440,74|||54.440,74|50.645,44|3.795,30|-515.493,01|
+||Total Article||569.933,75|569.933,75|54.440,74|||54.440,74|50.645,44|3.795,30|-515.493,01|
+
+<!-- pàgina 41 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_7_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+|38|Reintegraments d'operacions corrents|||||||||||
+||389<br>Altres reintegraments<br>d'operacions corrents|||||||||||
+||38900 Altres reintegraments<br>d'operacions corrents||||4.254,03|||4.254,03|4.254,03||4.254,03|
+||Total Concepte||||4.254,03|||4.254,03|4.254,03||4.254,03|
+||Total Article||||4.254,03|||4.254,03|4.254,03||4.254,03|
+|39|Altres ingressos|||||||||||
+||391<br>Multes|||||||||||
+||39100 Multes per infraccions<br>urbanístiques|1.500,00||1.500,00|4.200,00|||4.200,00|4.200,00||2.700,00|
+||39120 Multes per infraccions de<br>l'Ordenança de circulació|33.300,00||33.300,00|||||||-33.300,00|
+||39190 Altres multes i sancions|17.000,00||17.000,00|248.415,80|1.261,00|250,00|246.904,80|67.796,66|179.108,14|229.904,80|
+||Total Concepte|51.800,00||51.800,00|252.615,80|1.261,00|250,00|251.104,80|71.996,66|179.108,14|199.304,80|
+||392<br>Recàrrecs del període executiu i<br>per declaració extemporàne|||||||||||
+||39200 Recàrrecs per declaració<br>extemporània sense requeriment<br>prev|2.000,00||2.000,00|2.097,15|91,54|11,00|1.994,61|307,51|1.687,10|-5,39|
+||39211 Recàrrec de constrenyiment|92.000,00||92.000,00|96.269,81|671,01||95.598,80|95.598,80||3.598,80|
+||Total Concepte|94.000,00||94.000,00|98.366,96|762,55|11,00|97.593,41|95.906,31|1.687,10|3.593,41|
+||393<br>Interessos de demora|||||||||||
+||39300 Interessos de demora|35.000,00||35.000,00|41.388,13|149,76||41.238,37|41.059,86|178,51|6.238,37|
+||Total Concepte|35.000,00||35.000,00|41.388,13|149,76||41.238,37|41.059,86|178,51|6.238,37|
+||396<br>Ingressos per actuacions<br>d'urbanització|||||||||||
+||39610 Quotes d'urbanització||473.295,53|473.295,53|||||||-473.295,53|
+||Total Concepte||473.295,53|473.295,53|||||||-473.295,53|
+
+<!-- pàgina 42 -->
+
+_7:48:13 29/06/2026_ 
+
+# **AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 8_ 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES||||NETS||<br>31 DE||
+||398<br>Indemnitzacions d'assegurances<br>de no vida|||||||||||
+||39800 Indemnitzacions d'assegurances<br>de no vida|9.000,00||9.000,00|3.841,53|||3.841,53|3.841,53||-5.158,47|
+||Total Concepte|9.000,00||9.000,00|3.841,53|||3.841,53|3.841,53||-5.158,47|
+||399<br>Altres ingressos diversos|||||||||||
+||39900 Altres ingressos diversos|200,00||200,00|2.948,29|||2.948,29|2.948,29||2.748,29|
+||39901 ALTRES INGRESSOS<br>DIVERSOS|100,00||100,00|||||||-100,00|
+||39902 ALTRES INGRESSOS<br>DIVERSOS|55.816,57||55.816,57|||||||-55.816,57|
+||Total Concepte|56.116,57||56.116,57|2.948,29|||2.948,29|2.948,29||-53.168,28|
+||Total Article|245.916,57|473.295,53|719.212,10|399.160,71|2.173,31|261,00|396.726,40|215.752,65|180.973,75|-322.485,70|
+||Total Capítol|2.393.016,57|1.043.229,28|3.436.245,85|2.771.932,27|135.673,96|847,76|2.635.410,55|2.332.759,37|302.651,18|-800.835,30|
+
+<!-- pàgina 43 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_9_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**<br>|**RENTS**<br>||||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|RIES|DRETS|DRETS|DRETS|DRETS<br>RECONEGUTS|RECAPTACIÓ|PENDENTS DE|EXCS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|42|De l'Administració de l'Estat|||||||||||
+||420<br>De l'Administració Gral de<br>l'Estat|||||||||||
+||42000 Participació en Tributs de l'Estat|2.214.560,00||2.214.560,00|2.503.288,23|||2.503.288,23|2.503.288,23||288.728,23|
+||Total Concepte|2.214.560,00||2.214.560,00|2.503.288,23|||2.503.288,23|2.503.288,23||288.728,23|
+||Total Article|2.214.560,00||2.214.560,00|2.503.288,23|||2.503.288,23|2.503.288,23||288.728,23|
+|45|De Comunitats Autònomes|||||||||||
+||450<br>De l'administració general de les<br>comunitats autònomes|||||||||||
+||45080 Altres subvencions corrents de<br>l'Administració General d'<br>45081 FONS PER AL FOMENT DE<br>TURISME<br>45083 DE L'ADMINISTRACIÓ<br>GENERAL DE LES<br>COMUNITATS AUTÒNOMES.|298.580,00<br>80.370,00<br>2.630,00||298.580,00<br>80.370,00<br>2.630,00|414.043,95<br>89.653,00|||414.043,95<br>89.653,00|414.043,95<br>89.653,00||115.463,95<br>9.283,00<br>-2.630,00|
+||Total Concepte|381.580,00||381.580,00|503.696,95|||503.696,95|503.696,95||122.116,95|
+||Total Article|381.580,00||381.580,00|503.696,95|||503.696,95|503.696,95||122.116,95|
+|46|D'entitats locals|||||||||||
+||461<br>De Diputacions, Consells o<br>Cabildos|||||||||||
+||46100 De Diputacions, Consells o<br>Cabildos|352.870,00||352.870,00|250.945,78|||250.945,78|250.945,78||-101.924,22|
+||46102 DE DIPUTACION CONSELLS O<br>CABILDS<br>46103 DE DIPUTACIONS, CONSELLS<br>O CABILDOS|183.240,00||183.240,00|246.720,99<br>109.409,96|||246.720,99<br>109.409,96|70.638,08<br>109.409,96|176.082,91|63.480,99<br>109.409,96|
+||Total Concepte|536.110,00||536.110,00|607.076,73|||607.076,73|430.993,82|176.082,91|70.966,73|
+|47|Total Article<br>D'empreses privades|536.110,00||536.110,00|607.076,73|||607.076,73|430.993,82|176.082,91|70.966,73|
+
+<!-- pàgina 44 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_Pàg. 10_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**|**RENTS**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||470<br>D'empreses privades|||||||||||
+||47000 D'empreses privades|3.650,00||3.650,00|3.600,00|||3.600,00|3.600,00||-50,00|
+||Total Concepte|3.650,00||3.650,00|3.600,00|||3.600,00|3.600,00||-50,00|
+||Total Article|3.650,00||3.650,00|3.600,00|||3.600,00|3.600,00||-50,00|
+|48|De famílies i institucions sense ànim de<br>lucre|||||||||||
+||480<br>De famílies i institucions sense<br>ànim de lucre|||||||||||
+||48000 De famílies i institucions sense<br>ànim de lucre||||1.524,45|||1.524,45|1.524,45||1.524,45|
+||Total Concepte||||1.524,45|||1.524,45|1.524,45||1.524,45|
+||Total Article||||1.524,45|||1.524,45|1.524,45||1.524,45|
+||Total Capítol|3.135.900,00||3.135.900,00|3.619.186,36|||3.619.186,36|3.443.103,45|176.082,91|483.286,36|
+
+<!-- pàgina 45 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_Pàg. 11_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**5**<br>**INGRESSOS PATRIMONI**<br>|**ALS**<br>||||||||DRETS||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|52|Interessos de dipòsits|||||||||||
+||520<br>Interessos de dipòsits|||||||||||
+||52000 Interessos de dipòsits|94.600,00||94.600,00|94.501,21|||94.501,21|94.501,21||-98,79|
+||Total Concepte|94.600,00||94.600,00|94.501,21|||94.501,21|94.501,21||-98,79|
+||Total Article|94.600,00||94.600,00|94.501,21|||94.501,21|94.501,21||-98,79|
+|54|Rendes de béns immobles|||||||||||
+||541<br>Arrendaments de finques<br>urbanes|||||||||||
+||54100 Arrendaments de finques<br>urbanes||||2.864,00|||2.864,00|2.864,00||2.864,00|
+||Total Concepte||||2.864,00|||2.864,00|2.864,00||2.864,00|
+||Total Article||||2.864,00|||2.864,00|2.864,00||2.864,00|
+|55|Productes d'explotacions forestals|||||||||||
+||550<br>Productes de concessions i<br>aprofitaments especials|||||||||||
+||55001 DE CONCESSIONS ADMTIVAS<br>AMB CONTRAPRESTACIÓ<br>PERIÒDICA|10.800,00||10.800,00|4.900,00|||4.900,00|4.900,00||-5.900,00|
+||Total Concepte|10.800,00||10.800,00|4.900,00|||4.900,00|4.900,00||-5.900,00|
+||551<br>De concessions administratives<br>amb contraprestació noperiòd|||||||||||
+||55100 De concessions administratives<br>amb contraprestació noperiòd|83.900,00||83.900,00|||||||-83.900,00|
+||Total Concepte|83.900,00||83.900,00|||||||-83.900,00|
+||Total Article|94.700,00||94.700,00|4.900,00|||4.900,00|4.900,00||-89.800,00|
+||Total Capítol|189.300,00||189.300,00|102.265,21|||102.265,21|102.265,21||-87.034,79|
+
+<!-- pàgina 46 -->
+
+_7:48:13 29/06/2026_ 
+
+# **AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 12_ 
+
+# **(2025)** 
+
+|**Capítol:**|**6**<br>**ALIENACIÓ D'INVERSION**|**S**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PRE<br>INICIALS|VISIONS PRESSUPOST<br>MODIFICACIONS|ÀRIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|60|De terrenys|||||||||||
+||600<br>Venda de solars|||||||||||
+||60000 Venda de solars|||||||||||
+||Total Concepte|||||||||||
+||Total Article|||||||||||
+||Total Capítol|||||||||||
+
+<!-- pàgina 47 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+**ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_13_ 
+
+_Pàg._ 
+
+# **(2025)** 
+
+|**Capítol:**|**7**<br>**TRANSFERÈNCIES DE C**<br>|**APITAL**<br>||||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE<br>|EXCS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+|75|De Comunitats Autònomes|||||||||||
+||750<br>De l'administració general de les<br>comunitats autònomes|||||||||||
+||75080 GENERALITAT - PUOSC I NG<br>75081 DE L'ADMINISTRACIÓ<br>GENERAL DE LES<br>COMUNITATS AUTÒNOMES.|653.751,69|518.665,22|1.172.416,91|||||||-1.172.416,91|
+||Total Concepte|653.751,69|518.665,22|1.172.416,91|||||||-1.172.416,91|
+||751<br>D'organismes autònoms i<br>agències de les comunitats<br>autònomes|||||||||||
+||75102 DE ORG. AUTONOMS I<br>AGENCIES DE LES<br>COMUNITATS AUTONOMES||||15.468,77|||15.468,77|15.468,77||15.468,77|
+||Total Concepte||||15.468,77|||15.468,77|15.468,77||15.468,77|
+||Total Article|653.751,69|518.665,22|1.172.416,91|15.468,77|||15.468,77|15.468,77||-1.156.948,14|
+|76|D'entitats locals|||||||||||
+||761<br>De Diputacions, Consells o<br>Cabildos|||||||||||
+||76101 DE DIPUTACIONS CONSELLS<br>O CABILDOS||||50.000,00|||50.000,00|50.000,00||50.000,00|
+||76102 SUBVENCIO DIPUTACIO|28.319,73|6.954,49|35.274,22|73.932,74|||73.932,74|73.932,74||38.658,52|
+||76103 SUBV. PROJ. 09-09 PLANTA<br>POTABILITAZADORA<br>76105 DE DIPUTACIONS CONSELL O<br>CABILDOS||5.764,46|5.764,46|||||||-5.764,46|
+||76109 DIPUTACIÓ - Aquae Calidae||8.847,70|8.847,70|||||||-8.847,70|
+||Total Concepte|28.319,73|21.566,65|49.886,38|123.932,74|||123.932,74|123.932,74||74.046,36|
+|77|Total Article<br>D'empreses privades|28.319,73|21.566,65|49.886,38|123.932,74|||123.932,74|123.932,74||74.046,36|
+
+<!-- pàgina 48 -->
+
+_7:48:13 29/06/2026_ 
+
+_Pàg. 14_ 
+
+# **AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**7**<br>**TRANSFERÈNCIES DE C**|**APITAL**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||770<br>D'empreses privades|||||||||||
+||77000 D'empreses privades||174.328,42|174.328,42|||||||-174.328,42|
+||Total Concepte||174.328,42|174.328,42|||||||-174.328,42|
+||Total Article||174.328,42|174.328,42|||||||-174.328,42|
+|79|De l'exterior|||||||||||
+||791<br>Del Fons de Desenvolupament<br>Regional|||||||||||
+||79100 Del Fons de Desenvolupament<br>Regional||180.000,00|180.000,00|||||||-180.000,00|
+||Total Concepte||180.000,00|180.000,00|||||||-180.000,00|
+||Total Article||180.000,00|180.000,00|||||||-180.000,00|
+||Total Capítol|682.071,42|894.560,29|1.576.631,71|139.401,51|||139.401,51|139.401,51||-1.437.230,20|
+
+<!-- pàgina 49 -->
+
+_7:48:13 29/06/2026_ 
+
+**AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+_15_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+|**Capítol:**|**8**<br>**ACTIUS FINANCERS**<br>CONCEPTE|PREVI|IONS PRESSUPOSTÀ|RIES||||DRETS||DRETS|EXCÉS / DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|||||DRETS<br>|DRETS<br>|DRETS<br>|<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE<br>|<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+|83|Reintegrament de préstecs de fora del<br>sectorpúblic|||||||||||
+||830<br>Reintegrament de préstecs de<br>fora del sectorpúblic a curt t|||||||||||
+||83000 Reintegrament de préstecs de<br>fora del sectorpúblic a curt t|5.000,00||5.000,00|||||||-5.000,00|
+||Total Concepte|5.000,00||5.000,00|||||||-5.000,00|
+||Total Article|5.000,00||5.000,00|||||||-5.000,00|
+|87|Romanent de tresoreria|||||||||||
+||870<br>Romanent de tresoreria|||||||||||
+||87000 Per a despeses generals||3.779.269,23|3.779.269,23|||||||-3.779.269,23|
+||87010 Per a despeses amb<br>finançament afectat||6.735.295,47|6.735.295,47|||||||-6.735.295,47|
+||Total Concepte||10.514.564,70|10.514.564,70|||||||-10.514.564,70|
+||Total Article||10.514.564,70|10.514.564,70|||||||-10.514.564,70|
+||Total Capítol|5.000,00|10.514.564,70|10.519.564,70|||||||-10.519.564,70|
+
+<!-- pàgina 50 -->
+
+_7:48:13 29/06/2026_ 
+
+_Pàg. 16_ 
+
+# **AJUNTAMENT DE CALDES DE MALAVELLA** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**9**<br>**PASSIUS FINANCERS**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|91|Préstecs rebuts en euros|||||||||||
+||913<br>Préstecs rebuts a llarg termini<br>d'ens de fora del sect|||||||||||
+||91300 Préstecs rebuts a llarg termini<br>d'ens de fora del sect|465.000,00||465.000,00|465.000,00|||465.000,00|465.000,00|||
+||Total Concepte|465.000,00||465.000,00|465.000,00|||465.000,00|465.000,00|||
+||Total Article|465.000,00||465.000,00|465.000,00|||465.000,00|465.000,00|||
+||Total Capítol|465.000,00||465.000,00|465.000,00|||465.000,00|465.000,00|||
+||Total|11.720.287,99|12.452.354,27|24.172.642,26|11.887.754,72|182.643,95|12.243,58|11.692.867,19|10.790.014,57|902.852,62|-12.479.775,07|
+
+
+**Resum Electrònic** 
+
+**f87ca21e5684c5270cb973bb39e3af87**
+

@@ -4,7 +4,7 @@
   "nom": "Josa i Tuixén",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://tuixent.ddl.net",
+  "web": "https://www.josaituixent.cat",
   "slug_portal": "josaituixen"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/josaituixen/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 6,
   "amb_text": 0,
@@ -23,14 +23,16 @@
   "pendent_ocr": 0,
   "errors": 6,
   "pagines": 0,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "ET-2010-36406f",
+   "id": "ET-2010-6c9e53",
    "titol": "Estatuts de Recursos i Iniciatives Tuixent, SA",
    "data": "2010-07-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100720/10193049.pdf&fbe461d5ad9f4136a3cb97f40c07d1c91152f6689405ee89fdbc7baffe3ba9ab",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100720/10193049.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -38,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100720/10193049.pdf&fbe461d5ad9f4136a3cb97f40c07d1c91152f6689405ee89fdbc7baffe3ba9ab (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100720/10193049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100720/10193049.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -46,10 +48,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2010-e2ced7",
+   "id": "ET-2010-80b4a6",
    "titol": "Estatuts de Recursos i Iniciatives Tuixent, SA — Correcció d'errades (BOPL 97)",
    "data": "2010-07-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100715/BOPL_20100715_026_026.pdf&71ac940c4cf8eedcdf39f09ca1be30ecf7b531254ce83ec94f41f903920c4a5f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100715/BOPL_20100715_026_026.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -57,7 +59,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100715/BOPL_20100715_026_026.pdf&71ac940c4cf8eedcdf39f09ca1be30ecf7b531254ce83ec94f41f903920c4a5f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100715/BOPL_20100715_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/07/20100715/BOPL_20100715_026_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -65,10 +67,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2010-cd275d",
+   "id": "ET-2010-b34ce4",
    "titol": "Estatuts de Recursos i Iniciatives Tuixent, SA — Anunci de referència (DOGC 5611)",
    "data": "2010-04-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100420/10105033.pdf&d28e530154a770b7eae9383c2ade29b0e050a3a6987a9a6fee1d511ae7401a2c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100420/10105033.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -76,7 +78,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100420/10105033.pdf&d28e530154a770b7eae9383c2ade29b0e050a3a6987a9a6fee1d511ae7401a2c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100420/10105033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100420/10105033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -84,10 +86,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2010-4631b0",
+   "id": "ET-2010-b8183d",
    "titol": "Estatuts de Recursos i Iniciatives Tuixent, SA — Aprovació definitiva de modificació (BOPL 44)",
    "data": "2010-03-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100330/BOPL_20100330_063_064.pdf&e0f587f0d52683a31091ded8b914c5a58f6cf048115c127f44016d0a90901883",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100330/BOPL_20100330_063_064.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -95,7 +97,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100330/BOPL_20100330_063_064.pdf&e0f587f0d52683a31091ded8b914c5a58f6cf048115c127f44016d0a90901883 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100330/BOPL_20100330_063_064.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/03/20100330/BOPL_20100330_063_064.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -103,10 +105,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2010-7a0571",
+   "id": "ET-2010-4da275",
    "titol": "Estatuts de Recursos i Iniciatives Tuixent, SA — Aprovació inicial de modificació (DOGC 5557)",
    "data": "2010-02-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100201/10025110.pdf&226f72067da9c90bd26fa12c2725779f757a436143863d8c83f1d673941b3f7a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100201/10025110.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -114,7 +116,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100201/10025110.pdf&226f72067da9c90bd26fa12c2725779f757a436143863d8c83f1d673941b3f7a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100201/10025110.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/02/20100201/10025110.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -122,10 +124,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2010-4d250c",
+   "id": "ET-2010-40bb97",
    "titol": "Estatuts de Recursos i Iniciatives Tuixent, SA — Aprovació inicial de modificació (BOPL 15)",
    "data": "2010-01-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100130/BOPL_20100130_030_030.pdf&46895a45cf550775469d0ff3619b3efebd56043ed80bcd59bf83ef4ccf57dc89",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100130/BOPL_20100130_030_030.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -133,7 +135,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100130/BOPL_20100130_030_030.pdf&46895a45cf550775469d0ff3619b3efebd56043ed80bcd59bf83ef4ccf57dc89 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100130/BOPL_20100130_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/01/20100130/BOPL_20100130_030_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En aquest apartat s'hi actualitzarà la informació sobre la gestió del patrimoni, incloent-hi les compres, vendes, drets reals, cessions d’ús i arrendaments, a mesura que es produeixin aquest moviments patrimonials.

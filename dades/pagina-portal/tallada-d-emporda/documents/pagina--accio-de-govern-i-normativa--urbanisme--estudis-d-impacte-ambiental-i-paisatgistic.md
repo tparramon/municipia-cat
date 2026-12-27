@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/ac
 data: "2026-08-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 561
+paraules: 558
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ## 🌿 Estudis d’impacte ambiental i paisatgístic
 
@@ -96,5 +96,3 @@ Els estudis d’impacte ambiental i paisatgístic es regeixen, principalment, pe
 # 📂 Accés a la informació
 
 En aquest apartat es poden consultar els estudis d’impacte ambiental i d’integració paisatgística elaborats per aquest ens, en compliment de la normativa de transparència i amb la voluntat de facilitar l’accés a la informació ambiental a la ciutadania.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

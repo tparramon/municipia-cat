@@ -4,7 +4,7 @@
   "nom": "Castell de l'Areny",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.castelldelareny.cat",
+  "web": "https://www.castelldelareny.cat",
   "slug_portal": "castelldelareny"
  },
  "font": {
@@ -20,7 +20,7 @@
    "exercici": null
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 160,
-  "publicacions": 6,
-  "publicacions_text": 6,
-  "amb_text": 6
+  "pagines": 269,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
@@ -332,6 +332,48 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança de contribucions especials / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6e7a9b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança de contribucions especials (BOPB 0)",
+   "data": "2026-12-22",
+   "url": "http://bop.diba.cat/anunci/4031319",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4031319",
+   "fitxer": "documents/OF-2026-6e7a9b.md",
+   "pagines": 109,
+   "paraules": 60259,
+   "sha256": "d9a83cf7be088b29",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (109 pàgines). S'ha transcrit el que fa referència a Castell de l'Areny (pàg. 1–109); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–109",
+   "pagines_text": 109,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22419543",
+   "classificacio": {
+    "codis": [
+     "CE",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-URBANISME": [
+      "11"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 1 sobre taxes i l'Ordenança de contribucions especials",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

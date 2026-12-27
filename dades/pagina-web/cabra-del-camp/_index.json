@@ -1,0 +1,187 @@
+{
+ "municipi": {
+  "ine": "43036",
+  "nom": "Cabra del Camp",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "https://cabra.altanet.org",
+  "slug_portal": "cabradelcamp"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://cabra.altanet.org/delegacions-de-competencies-del-ple-en-la-junta-de-govern-local"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://cabra.altanet.org/edicte-delegacio-competencies-de-l-alcaldia-la-junta-de-govern-local"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://cabra.altanet.org/ordenances-fiscals-pel-2015"
+   },
+   {
+    "seccio": "participacio/directori-d-associacions-i-entitats",
+    "url": "https://cabra.altanet.org/activitats-entitats"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://cabra.altanet.org/edicte-aprovacio-del-compte-general-de-l-exercici-2014"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 5,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 5,
+  "documents_text": 5,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 4713,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 6
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--07e5bb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43036",
+   "titol": "Edicte delegacions ple a la junta",
+   "url": "https://cabra.altanet.org/sites/cabradelcamp/files/edicte_delegacions_ple_a_la_junta.doc",
+   "data": null,
+   "pdf": "https://cabra.altanet.org/sites/cabradelcamp/files/edicte_delegacions_ple_a_la_junta.doc",
+   "dins_de": "https://cabra.altanet.org/delegacions-de-competencies-del-ple-en-la-junta-de-govern-local",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 388,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "b76f3a1c3ca60fc148a6f4a0431a07dcbf60e99811d9c9fb0d38e910b65e8caa",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--07e5bb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4c5e94",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43036",
+   "titol": "Edicte delegacions alcaldia a la junta",
+   "url": "https://cabra.altanet.org/sites/cabradelcamp/files/edicte_delegacions_alcaldia_a_la_junta.doc",
+   "data": null,
+   "pdf": "https://cabra.altanet.org/sites/cabradelcamp/files/edicte_delegacions_alcaldia_a_la_junta.doc",
+   "dins_de": "https://cabra.altanet.org/edicte-delegacio-competencies-de-l-alcaldia-la-junta-de-govern-local",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 524,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "5d6b8a9d7122217555ff19ad9f1902b494b164893506ea587ada9e0f363c6761",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4c5e94.md"
+  },
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--3c4ef1",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "43036",
+   "titol": "Cartell segar i mostra 2010 color web",
+   "url": "https://cabra.altanet.org/sites/cabradelcamp/files/cartell_segar_i_mostra_2010_color_web.pdf",
+   "data": null,
+   "pdf": "https://cabra.altanet.org/sites/cabradelcamp/files/cartell_segar_i_mostra_2010_color_web.pdf",
+   "dins_de": "https://cabra.altanet.org/activitats-entitats/7a-mostra-doficis-i-xxiii-festa-del-segar",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 261,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b952e11e87758066f57ce4604a25971c8e0cc0dca6c316b8e18638ba31f092a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--3c4ef1.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1391c1",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43036",
+   "titol": "Edicte compte general 2014",
+   "url": "https://cabra.altanet.org/sites/cabradelcamp/files/edicte_compte_general_2014.doc",
+   "data": null,
+   "pdf": "https://cabra.altanet.org/sites/cabradelcamp/files/edicte_compte_general_2014.doc",
+   "dins_de": "https://cabra.altanet.org/edicte-aprovacio-del-compte-general-de-l-exercici-2014",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 98,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "0e63998ae1a7be3b84cd7ac1c8ca4c4626c02f2767db0a4c52b576d04aec60bf",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1391c1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--329d8b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43036",
+   "titol": "Edicte aprovacio definitiva ordenances 2015",
+   "url": "https://cabra.altanet.org/sites/cabradelcamp/files/edicte_aprovacio_definitiva_ordenances_2015.pdf",
+   "data": null,
+   "pdf": "https://cabra.altanet.org/sites/cabradelcamp/files/edicte_aprovacio_definitiva_ordenances_2015.pdf",
+   "dins_de": "https://cabra.altanet.org/ordenances-fiscals-pel-2015",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3442,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a2e1f623312db29d9730aca2bf35a509a1888cbf6534d4e8c072d852cc3d817b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--329d8b.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU",
+     "TX-TAULES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-TAULES": [
+      "17"
+     ],
+     "TX-EQUIPAMENTS": [
+      "31"
+     ]
+    },
+    "exercici": 2015,
+    "fase": "definitiva",
+    "detall": "Edicte aprovacio definitiva ordenances 2015"
+   }
+  }
+ ],
+ "pendents": 0
+}

@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/albages/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 193,
   "amb_text": 191,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 221,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-896e9b",
@@ -3029,10 +3031,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/200423"
   },
   {
-   "id": "PR-2007-4e1f7d",
+   "id": "PR-2007-2ef211",
    "titol": "Pressupost i plantilla per a l'any 2006 — Informació pública del compte general (BOPL 148)",
    "data": "2007-10-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_020_020.pdf&5d15ff77501f821445b7db02ea1804a682d41b69339c4daa5d38e8c5c0c71924",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_020_020.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3040,7 +3042,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_020_020.pdf&5d15ff77501f821445b7db02ea1804a682d41b69339c4daa5d38e8c5c0c71924 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -3105,10 +3107,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249419"
   },
   {
-   "id": "PR-2007-2db0aa",
+   "id": "PR-2007-ce012c",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial de modificació de crèdit — 2/06 (BOPL 7)",
    "data": "2007-01-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_016_016.pdf&e82e8faf51a367749f49cb66df0cd92495b7387c0deb9714aeda6767cca2b299",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_016_016.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3116,7 +3118,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_016_016.pdf&e82e8faf51a367749f49cb66df0cd92495b7387c0deb9714aeda6767cca2b299 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070113/BOPL_20070113_016_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

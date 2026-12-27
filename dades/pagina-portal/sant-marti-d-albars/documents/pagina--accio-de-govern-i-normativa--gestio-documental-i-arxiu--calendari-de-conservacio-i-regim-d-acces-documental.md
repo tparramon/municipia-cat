@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santmartidalbars/govern-obert-i-transparencia/acc
 data: "2025-02-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 128
+paraules: 125
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - Calendari de conservació: Tots els documents del fons són de titularitat pública i, per tant, estan sotmesos a la normativa d'avaluació, sobre la base de la qual se'n determina la conservació, per raó del valor cultural, informatiu o juridic, o bé l'eliminació.
 
@@ -26,5 +26,3 @@ L’Ajuntament utilitza per al calendari de conservació i per al règim d’acc
 - [Descarrega Calendari d'accés (pdf)](https://www.diba.cat/documents/99058/249188075/Calendari+d%27Acc%C3%A9s+v.2.0.pdf/c61980e0-cf60-435b-a0c6-67635d92d6e0)
 
 - [Descarrega Calendari d'accés (csv)](https://www.diba.cat/documents/99058/249188075/Calendari+d%27acces+v.2.0.csv/a5479fe2-e8ec-4f49-b396-21c1099da345)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmartidalbars/indicadors-de-transparencia)

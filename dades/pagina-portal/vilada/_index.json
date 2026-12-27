@@ -4,14 +4,14 @@
   "nom": "Vilada",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.vilada.cat",
+  "web": "https://www.vilada.cat",
   "slug_portal": "vilada"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2206,24 +2206,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://xam.diba.cat/sites/xam.diba.cat/files/qc_vilada_0.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/qc_vilada_0.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--b210e3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
-   "ine": "08299",
-   "titol": "Descripció de què podem trobar a cada sèrie documental",
-   "url": "https://setdiba.diba.cat/sites/setdiba.diba.cat/files/llis_codis_quadre_de_classificacio_definicions_29042021.pdf",
-   "data": null,
-   "pdf": "https://setdiba.diba.cat/sites/setdiba.diba.cat/files/llis_codis_quadre_de_classificacio_definicions_29042021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
-   "paraules": 19097,
-   "pagines": 55,
-   "extraccio": "text-natiu",
-   "sha256": "8169560f48240c6807f0d69d281501272ea85c66c1a92c6a96ae79e16252190b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--b210e3.md"
-  },
-  {
    "id": "doc--participacio--processos-participatius-en-tramit--9ef998",
    "classe": "document",
    "seccio": "participacio/processos-participatius-en-tramit",
@@ -2240,6 +2222,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--9ef998.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--b210e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
+   "ine": "08299",
+   "titol": "Descripció de què podem trobar a cada sèrie documental",
+   "url": "https://setdiba.diba.cat/sites/setdiba.diba.cat/files/llis_codis_quadre_de_classificacio_definicions_29042021.pdf",
+   "data": null,
+   "pdf": "https://setdiba.diba.cat/sites/setdiba.diba.cat/files/llis_codis_quadre_de_classificacio_definicions_29042021.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
+   "paraules": 19097,
+   "pagines": 55,
+   "extraccio": "text-natiu",
+   "sha256": "8169560f48240c6807f0d69d281501272ea85c66c1a92c6a96ae79e16252190b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--b210e3.md"
   }
  ],
  "pendents": 1

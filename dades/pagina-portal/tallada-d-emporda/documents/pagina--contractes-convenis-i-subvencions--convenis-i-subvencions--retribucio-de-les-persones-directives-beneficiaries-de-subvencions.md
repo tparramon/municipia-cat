@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/co
 data: "2026-08-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 38
+paraules: 35
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'ajuntament de la Tallada d'Empordà no disposa de retribucions de les persones que formen part dels òrgans de direcció o administració de les persones jurídiques que rebin subvencions i ajuts públics superiors a 10.000 euros.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

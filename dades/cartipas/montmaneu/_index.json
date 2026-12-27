@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/montmaneu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 14,
   "amb_text": 14,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 29,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2024-c0e862",
@@ -103,25 +105,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16270405"
   },
   {
-   "id": "CT-2023-034ea8",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPB 0)",
-   "data": "2023-10-27",
-   "url": "http://bop.diba.cat/anunci/3544096",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3544096",
-   "fitxer": "documents/CT-2023-034ea8.md",
-   "pagines": 1,
-   "paraules": 345,
-   "sha256": "efa66cfdfc6e7832",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16270405"
-  },
-  {
    "id": "CT-2023-b850c6",
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPB 0)",
    "data": "2023-10-27",
@@ -137,6 +120,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16270405"
+  },
+  {
+   "id": "CT-2023-034ea8",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPB 0)",
+   "data": "2023-10-27",
+   "url": "http://bop.diba.cat/anunci/3544096",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3544096",
+   "fitxer": "documents/CT-2023-034ea8.md",
+   "pagines": 1,
+   "paraules": 345,
+   "sha256": "efa66cfdfc6e7832",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16270405"
   },

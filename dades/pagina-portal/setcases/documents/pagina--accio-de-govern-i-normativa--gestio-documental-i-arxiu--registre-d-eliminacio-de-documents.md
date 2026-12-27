@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 79
+paraules: 77
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Registre d’eliminació de documents informa de tota la documentació de l'Ajuntament de Setcases que ha estat eliminada seguint les directrius de [Comissió Nacional d’Accés, Avaluació i Tria Documental de la Generalitat de Catalunya](http://cultura.gencat.cat/ca/departament/estructura_i_adreces/organismes/dgpc/temes/arxius_i_gestio_documental/cnaatd).
 
@@ -20,5 +20,3 @@ El servei de Gestió documental i Arxiu gestiona l’eliminació de documentaci�
 Registre d'eliminació: Fons eliminat any 2023 (atenent estudi arxivístic).
 
 - [Descarrega Detall fons eliminat](https://seu-e.cat/documents/3283976/18224586/Detall+fons+eliminat/8a217953-cf5a-42fb-94da-a636a81356d5)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

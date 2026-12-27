@@ -4,7 +4,7 @@
   "nom": "Nou de Berguedà",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.lanoudebergueda.cat",
+  "web": "https://www.lanoudebergueda.cat",
   "slug_portal": "lanoudebergueda"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lanoudebergueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 31,
   "amb_text": 28,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 3,
   "pagines": 271,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-7ca000",
@@ -578,10 +580,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/410780"
   },
   {
-   "id": "OR-2009-dd9d5f",
+   "id": "OR-2009-fe2f35",
    "titol": "Dades de caràcter personal: reglamentació i fitxers",
    "data": "2009-03-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090331/B902_20090331_039_040.pdf&b70190f771e71ec96295d72e08be9f7cb518a89602afc99c0cebd27051bc14d0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090331/B902_20090331_039_040.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -589,7 +591,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090331/B902_20090331_039_040.pdf&b70190f771e71ec96295d72e08be9f7cb518a89602afc99c0cebd27051bc14d0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090331/B902_20090331_039_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090331/B902_20090331_039_040.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -597,10 +599,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-b9b5cb",
+   "id": "OR-2008-7d62e5",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPB 142)",
    "data": "2008-06-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080613/BOPB_20080613_062_063.pdf&6c2170ce325b22f2619feacf849302a38310bb3e9d6a5ef891f9155b6dc6bc94",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080613/BOPB_20080613_062_063.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -608,7 +610,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080613/BOPB_20080613_062_063.pdf&6c2170ce325b22f2619feacf849302a38310bb3e9d6a5ef891f9155b6dc6bc94 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080613/BOPB_20080613_062_063.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080613/BOPB_20080613_062_063.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

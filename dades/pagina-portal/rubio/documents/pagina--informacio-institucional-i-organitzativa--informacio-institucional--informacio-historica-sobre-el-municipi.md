@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/informacio-ins
 data: "2025-04-16"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1157
+paraules: 1155
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 # Història
 
@@ -44,5 +44,3 @@ El conflicte rabassaire, un dels desencadenants de la Guerra civil, també va te
 A partir de l’inici de la Guerra Civil, Rubió va ser dirigida pel republicà Joan Estruch Mas. La manca d’informació sobre el transcurs de la guerra, que arribava amb prou feines i mitjançant el boca-orella, emfatitzà la divisió ideològica dels habitants de Rubió. Alguns, per por a ser enxampats pel bàndol contrari, s’amagaven en coves o cases de la zona. Es té constància que el bàndol roig va cremar diversos documents de l’Ajuntament i la rectoria del poble, i d’aquest enfrontament tampoc no en van sobreviure les esglésies i altres símbols religiosos, eliminats pels republicans. El retaule de Santa Maria de Rubió va ser una de les poques coses que se salvaren, gràcies a l’esforç d’un grup d’excursionistes de l’Ateneu igualadí, que s’acostaren al poble vuit dies després de la crema per recuperar els objectes artístics i protegir-los de la guerra. L’antic Local Social del Pla de Rubió va servir al sector roig per interrogar a les persones del bàndol nacional.
 
 Al Llibre d’Actes de la rectoria de Rubió hi consten dues morts causades per la Guerra civil: un dels successos més destacats d’aquells anys, esdevingut el 9 d’agost de 1936, va ser l’arrest de Pablo Vives Casanoves, el penúltim alcalde del poble abans de la guerra, per part del bàndol republicà. Dies després se’l trobà mort a un bosc del municipi d’Òdena. D'altra banda, José Vila Mosella, de 14 anys, morí el 18 de juny de 1939 en finalitzar la guerra, quan una bomba va explotar a Rubió.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

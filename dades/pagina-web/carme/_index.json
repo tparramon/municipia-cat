@@ -1,0 +1,63 @@
+{
+ "municipi": {
+  "ine": "08048",
+  "nom": "Carme",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "https://www.carme.cat",
+  "slug_portal": "carme"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.carme.cat/ajuntament-seu-electronica/anuncis-edictes"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 597,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 2
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--6be66b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08048",
+   "titol": "CTA tribunal qualificador",
+   "url": "https://www.carme.cat/media/repository/etauler/01_ACTA_tribunal_qualificador.pdf",
+   "data": null,
+   "pdf": "https://www.carme.cat/media/repository/etauler/01_ACTA_tribunal_qualificador.pdf",
+   "dins_de": "https://www.carme.cat/ajuntament-seu-electronica/anuncis-edictes",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 597,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "004346486b4290bef11a36349b350c0e0a9dd4481aef00cce63aef762b93b40e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--6be66b.md"
+  }
+ ],
+ "pendents": 0
+}

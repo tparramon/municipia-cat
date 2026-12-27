@@ -1,0 +1,158 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--802ca9"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08094"
+titol: "Convocatòria junta de govern"
+url: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/CONVOCATORIA_JGL_NUM_15_DEL_28-9-2026.pdf"
+data: "2026"
+pdf: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/CONVOCATORIA_JGL_NUM_15_DEL_28-9-2026.pdf"
+pagines: 3
+paraules: 744
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+CONVOCATORIA (TD06-014): **CONVOC_Convocatòria JGL-28/09/2026-15 _24092026** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+**SIGNAT** 24/09/2026 11:38 
+
+ALTRES DADES 
+
+Codi per a validació: **A44E3-5C369-0AD09** Data d'emissió: **24 de Setembre de 2026 a les 16:59:06 Pàgina 1 de 3** 
+
+1.- Alcalde-President de l'Ajuntament de la Granada. Signat 24/09/2026 11:38 
+
+ESTAT 
+
+
+**AJUNTAMENT DE LA GRANADA** 
+
+C/ de l’Estació, 25  - 08792 LA GRANADA (BARCELONA)  - Tel. 93 897 40 25  -  granada@lagranada.cat 
+
+# **CONVOCATÒRIA** 
+
+## **Junta de Govern Local número 15 del 28 de setembre de 2026.** 
+
+Per la present em plau convocar-vos a la sessió Ordinària de **Junta de Govern Local** d'aquest Ajuntament, que tindrà lloc el proper **28 de setembre de 2026, a les 13:00 h** , a Sala de plens de l’Ajuntament de la Granada **.** 
+
+## <u>Persones convocades:</u> 
+
+## **President** 
+
+JOAN AMAT DOMENÈCH (ENTESA LA GRANADA- ACORD MUNICIPAL) 
+
+## **ENTESA LA GRANADA- ACORD MUNICIPAL** 
+
+GEMMA CASAÑAS RODAS HÈCTOR CARDELO GONZALO XAVIER CIÉRCOLES LLUSIÀ 
+
+## **Secretària** 
+
+CARMEN JOUNOU TORRENT 
+
+Amb l’ordre del dia, que aprovo, i que es transcriu a continuació: 
+
+## **ORDRE DEL DIA** 
+
+|**_Núm._**<br>**_d'Ordre_**|**_Punts d'ordredeldia_**|**_Expedients_**|
+|---|---|---|
+|1|APROVACIÓ ACTA SESSIÓ ANTERIOR||
+|2|APROVACIÓ RELACIONS D'OBLIGACIONS O/2026/34<br>DESPESESIORDENACIÓDEPAGAMENTS EXP 2026_66|2026/1659/66|
+|3|PRESSUPOST INTERVENCIO EDUCATIVA ESCOLA JACINT<br>VERDAGUER EXP. 2026_1490|2026/1403/1490|
+|4|PRESSUPOST REPARACIÓ ASCENSOR ESCOLA EXP. 2026_1522|2026/1403/1522|
+|5|PRESSUPOST PORTER AUTOMÀTIC CONSULTORI MÈDIC EXP.<br>2026_1539|2026/1403/1539|
+|6|PRESSUPOST ADAPTACIO PORTA CONSULTORI MÈDIC EXP.<br>2026_1539|2026/1403/1539|
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+CONVOCATORIA (TD06-014): **CONVOC_Convocatòria JGL-28/09/2026-15 _24092026** 
+
+SIGNATURES 
+
+ESTAT 
+
+El document ha estat signat per : 
+
+**SIGNAT** 24/09/2026 11:38 
+
+1.- Alcalde-President de l'Ajuntament de la Granada. Signat 24/09/2026 11:38 
+
+ALTRES DADES 
+
+Codi per a validació: **A44E3-5C369-0AD09** Data d'emissió: **24 de Setembre de 2026 a les 16:59:06 Pàgina 2 de 3** 
+
+
+### **AJUNTAMENT DE LA GRANADA** 
+
+C/ de l’Estació, 25  - 08792 LA GRANADA (BARCELONA)  - Tel. 93 897 40 25  -  granada@lagranada.cat 
+
+|7|PRESSUPOST_HONORARIS PROJECTE ELÈCTRIC LOCAL SALA<br>D'ESTUDIS EXP. 2026_1484|2026/1403/1484|
+|---|---|---|
+|8|PRESSUPOST_AMBULÀNCIES FESTA DEL MOST EXP.<br>2026_1479|2026/1403/1479|
+|9|PRESSUPOST LLOGUER LAVABOS FESTA DEL MOST EXP.<br>2026_1483|2026/1403/1483|
+|10|PRESSUPOST_AUTOBUS MONTSERRATAPEU EXP.<br>2026_1531|2026/2758/1531|
+|11|PRESSUPOST EXTINTORS VEHICLES BRIGADA EXP. 2026_1492|2026/1431/1492|
+|12|CM_SERVEI VETLLADORA ESCOLA JACINT VERDAGUER EXP.<br>2026_1491|2026/1403/1491|
+|13|APROVACIÓ JUSTIFICACIÓIPAGAMENT AJUT MOBILITAT N.T.<br>EXP. 2026_955|2026/2244/955|
+|14|APROVACIÓ CONVENI MILLORES PATI ESCOLA JACINT<br>VERDAGUER EXP. 2026_1220|2026/1376/1220|
+||APROVACIÓ CONVENI AMB CONSORCIDEPROMOCIÓ||
+|15|TURÍSTICA DEL PENEDÈS PERA LARENOVACIÓDE LA<br>SENYALITZACIÓ TURÍSTICADE LADESTINACIÓ.|2026/1376/1387|
+|16|APROVACIÓ CONVENI QUIETFOC-ASS RUCDE LAGRANADA<br>EXP. 2026_1403|2026/2244/1403|
+|17|PROPOSTA APROVACIÓ CONVENI PLANS INTEGRALS GESTIÓ<br>SISTEMESDESANEJAMENT EXP 2026_1379|2026/2514/1379|
+|18|PROPOSTA ACCEPTACIÓ CESSIÓ NÍNXOL NÚM 147 DEP3R<br>DEL CEMENTIRI MUNICIPAL EXP 2026_1538|2026/2911/1538|
+|19|PROPOSTA CONCESSIÓAL.R.C TARIFA SOCIAL<br>SUBMINISTRAMENT AIGUA EXP 2026_1475.|2026/2864/1475|
+|20|PROPOSTA AJUT ECÒNOMIC PUNTUAL PER LLIBRES<br>BATXILLERAT EXP 2026_1549|2026/2883/1549|
+|21|PROPOSTA AJUT ECÒNOMIC NECESSITATS ESPECIALS EXP<br>2026_1526|2026/2864/1526|
+|22|PROPOSTA ADJUDICACIÓ CONCURS OBRES CLIMATITZACIÓ<br>AUDITORI CENTRE CÍVIC EXP 2026_243.|2026/1379/243|
+|23|PROPOSTA COMUNICACIO PREVIA OBRES 57/2026 EXP.<br>2026_1450|2026/2410/1450|
+|24|PROPOSTA DEVOLUCIÓ FIANÇA RESIDUS COMUNICACIÓ<br>PRÈVIA OBRES 7/2026 EXP. 2026_1459|2026/1741/1459|
+|25|PROPOSTA DEVOLUCIÓ FIANÇA RESIDUS COMUNICACIÓ<br>PRÈVIA OBRES 37/2026 EXP. 2026_1275|2026/1741/1275|
+
+<!-- pàgina 3 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+CONVOCATORIA (TD06-014): **CONVOC_Convocatòria JGL-28/09/2026-15 _24092026** 
+
+SIGNATURES El document ha estat signat per : 
+
+ESTAT 
+
+**SIGNAT** 24/09/2026 11:38 
+
+ALTRES DADES 
+
+Codi per a validació: **A44E3-5C369-0AD09** Data d'emissió: **24 de Setembre de 2026 a les 16:59:06 Pàgina 3 de 3** 
+
+1.- Alcalde-President de l'Ajuntament de la Granada. Signat 24/09/2026 11:38 
+
+
+### **AJUNTAMENT DE LA GRANADA** 
+
+C/ de l’Estació, 25  - 08792 LA GRANADA (BARCELONA)  - Tel. 93 897 40 25  -  granada@lagranada.cat 
+
+|26|PROPOSTA DEVOLUCIÓ FIANÇA RESIDUS COMUNICACIÓ<br>PRÈVIA OBRES 46/2026 EXP. 2026_1443.|2026/1741/1443|
+|---|---|---|
+|27|ASSUMPTES URGENTS(SIH'HI HA)||
+
+
+Ajuntament de la Granada, dijous, 24 de setembre de 2026 
+
+**Document signat electrònicament**
+

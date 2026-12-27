@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/juncosa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 246,
   "amb_text": 246,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 541,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-849ffe",
@@ -3067,25 +3069,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/398137"
   },
   {
-   "id": "CF-2012-66d1e7",
-   "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPL 144)",
-   "data": "2012-10-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/10/20121016/BOPL_20121016_040_040.pdf&64115af2a4255bc789c872c8b90843ceb3f1020d30c35c60af51fd286ec4c97f",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2012_10_20121016_BOPL_20121016_040_040.pdf",
-   "fitxer": "documents/CF-2012-66d1e7.md",
-   "pagines": 1,
-   "paraules": 1113,
-   "sha256": "9df4951f92af4e57",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/398137"
-  },
-  {
    "id": "CF-2012-0e0a5f",
    "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPL 144)",
    "data": "2012-10-16",
@@ -3101,6 +3084,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/398137"
+  },
+  {
+   "id": "CF-2012-66d1e7",
+   "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPL 144)",
+   "data": "2012-10-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/10/20121016/BOPL_20121016_040_040.pdf&64115af2a4255bc789c872c8b90843ceb3f1020d30c35c60af51fd286ec4c97f",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2012_10_20121016_BOPL_20121016_040_040.pdf",
+   "fitxer": "documents/CF-2012-66d1e7.md",
+   "pagines": 1,
+   "paraules": 1113,
+   "sha256": "9df4951f92af4e57",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/398137"
   },
@@ -3542,25 +3544,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/352391"
   },
   {
-   "id": "CF-2010-b00f5f",
-   "titol": "Calendari i padrons fiscals per a l'any 2010 — Exposició al públic (BOPL 76)",
-   "data": "2010-06-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/06/20100603/BOPL_20100603_079_079.pdf&9911f3fa609ca2c631daf691ef8a151ed553f6cb50b49655d85e62ab9b4893a0",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2010_06_20100603_BOPL_20100603_079_079.pdf",
-   "fitxer": "documents/CF-2010-b00f5f.md",
-   "pagines": 1,
-   "paraules": 1043,
-   "sha256": "d6e3bfc210ceba1d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/352391"
-  },
-  {
    "id": "CF-2010-8f38b0",
    "titol": "Calendari i padrons fiscals per a l'any 2010 — Exposició al públic (BOPL 76)",
    "data": "2010-06-03",
@@ -3576,6 +3559,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/352391"
+  },
+  {
+   "id": "CF-2010-b00f5f",
+   "titol": "Calendari i padrons fiscals per a l'any 2010 — Exposició al públic (BOPL 76)",
+   "data": "2010-06-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2010/06/20100603/BOPL_20100603_079_079.pdf&9911f3fa609ca2c631daf691ef8a151ed553f6cb50b49655d85e62ab9b4893a0",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2010_06_20100603_BOPL_20100603_079_079.pdf",
+   "fitxer": "documents/CF-2010-b00f5f.md",
+   "pagines": 1,
+   "paraules": 1043,
+   "sha256": "d6e3bfc210ceba1d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/352391"
   },
@@ -4321,25 +4323,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/156776"
   },
   {
-   "id": "CF-2005-6ccae9",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPL 172)",
-   "data": "2005-12-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051217/BOPL_20051217_020_020.pdf&e444432439adda8f8b434cd2172e0c2da048a791925fab32899fab165526e1a2",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_12_20051217_BOPL_20051217_020_020.pdf",
-   "fitxer": "documents/CF-2005-6ccae9.md",
-   "pagines": 1,
-   "paraules": 1087,
-   "sha256": "33b2b83549e535ac",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/156776"
-  },
-  {
    "id": "CF-2005-02530c",
    "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPL 172)",
    "data": "2005-12-17",
@@ -4355,6 +4338,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/156776"
+  },
+  {
+   "id": "CF-2005-6ccae9",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPL 172)",
+   "data": "2005-12-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051217/BOPL_20051217_020_020.pdf&e444432439adda8f8b434cd2172e0c2da048a791925fab32899fab165526e1a2",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_12_20051217_BOPL_20051217_020_020.pdf",
+   "fitxer": "documents/CF-2005-6ccae9.md",
+   "pagines": 1,
+   "paraules": 1087,
+   "sha256": "33b2b83549e535ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/156776"
   },

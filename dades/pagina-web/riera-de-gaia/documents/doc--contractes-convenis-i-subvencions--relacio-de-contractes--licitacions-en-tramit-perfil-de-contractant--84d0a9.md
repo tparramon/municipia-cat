@@ -1,0 +1,315 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--84d0a9"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+municipi: "43126"
+titol: "RELACIO DE BENS ACTES PRÈVIES OCUPACIO COL.RIU GAIA"
+url: "https://www.rieradegaia.cat/wp-content/uploads/2022/02/RELACIO-DE-BENS-ACTES-PREVIES-OCUPACIO-COL.RIU-GAIA.pdf"
+data: "2022-02-09"
+pdf: "https://www.rieradegaia.cat/wp-content/uploads/2022/02/RELACIO-DE-BENS-ACTES-PREVIES-OCUPACIO-COL.RIU-GAIA.pdf"
+pagines: 8
+paraules: 2800
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/8 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8594 - 28.1.2022 
+
+CVE-DOGC-A-22024060-2022 
+
+# **<mark>ANUNCIS</mark>** 
+
+## **DEPARTAMENT D'ACCIÓ CLIMÀTICA, ALIMENTACIÓ I AGENDA RURAL** 
+
+### **AGÈNCIA CATALANA DE L'AIGUA** 
+
+**ANUNCI d'informació pública del lloc, el dia i l'hora per a la redacció d'actes prèvies a l'ocupació de les finques afectades per l'execució del projecte constructiu del nou col·lector de la riera de Gaià del sistema de sanejament d’Altafulla i sanejament del sector nord-est del Catllar, als termes municipals del Catllar, la Riera de Gaià, Altafulla i Tarragona (Tarragonès).** 
+
+Se sotmeten a informació pública el lloc, el dia i l'hora per a la redacció d'actes prèvies a l'ocupació de les finques afectades per l'execució del projecte a dalt esmentat. 
+
+La present informació pública s'efectua de conformitat amb la Resolució de 18 de gener de 2022 de l'Agència Catalana de l'Aigua del Departament d'Acció Climàtica, Alimentació i Agenda Rural, que textualment diu: 
+
+"Atès que, d'acord amb el que estableix l'article 56 del Reglament de 26 d'abril de 1957 de la Llei d'expropiació forçosa de 16 de desembre de 1954, s'ha publicat la relació dels béns i els drets afectats pel projecte esmentat al DOGC núm. 8054, de data 31 de gener de 2020, i als diaris El Periódico de Catalunya de data 3 de febrer de 2020 i El Diarimés de data 3 de febrer de 2020. Així mateix, l'anunci fou tramés als Ajuntaments del Catllar, La Riera de Gaià, Tarragona i Altafulla, per ésser exposat al tauler d'edictes municipals. 
+
+El present projecte s'emmarca dins el previst a l'article 11 de la Llei 10/2011, de 29 de desembre, de simplificació i millorament de la regulació normativa, on es fa referència a que l'aprovació de projectes corresponents a obres hidràuliques d'interès prioritari de la Generalitat de Catalunya comporta la declaració d'urgent ocupació dels béns i drets afectats. 
+
+D'acord amb el que preveu l'article 52, conseqüència 2, de la Llei esmentada, he resolt: 
+
+Fixar el lloc, el dia i l'hora assenyalades a l'annex d'aquesta Resolució per procedir a la redacció de les actes prèvies a l'ocupació dels béns i els drets que s'expropien. 
+
+Aquesta Resolució es notificarà individualment a les persones interessades que s'hagin convocat, que són les que figuren a la relació exposada al tauler d'anuncis dels esmentats Ajuntaments i en els anuncis d'informació pública promoguts per l'Agència. 
+
+Han d'assistir a l'acte els titulars dels béns i els drets afectats, personalment o representats per una persona degudament autoritzada, i presentar els documents acreditatius de la seva titularitat i l'últim rebut de l'impost sobre els béns immobles (IBI) que correspongui al bé afectat i, si ho estimen convenient, poden anar acompanyats, a càrrec seu, de perits o notari. 
+
+La reunió tindrà lloc als Ajuntaments esmentats. A continuació, els assistents es traslladaran, si escau, als terrenys afectats per tal de procedir a la redacció de les actes. 
+
+Es fa públic per a coneixement general i als efectes oportuns. 
+
+En aplicació de l'art. 42.1 de de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, el qual disposa que totes les notificacions que es practiquin en paper hauran de ser posades a disposició de la persona interessada a la seu electrònica de l'Administració o Organisme actuant per tal que puguin accedir al contingut de les mateixes de manera voluntària, es fa avinent que la Resolució del Director de l'Agència Catalana de l'Aigua per la qual es fixen les dates per a la redacció d'Actes Prèvies a l'Ocupació objecte del present anunci, es troba consultable al portal de l'Agència, secció d'Informació Pública, apartat d'Expropiacions: http://aca.gencat.cat/ca/laca/informacio-publica/expropiacions/ 
+
+Barcelona, 19 de gener de 2022 
+
+Sílvia Esteve García 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
+<!-- pàgina 2 -->
+
+2/8 
+
+
+CVE-DOGC-A-22024060-2022 
+
+Cap del Departament de Gestió Administrativa 
+
+Annex 
+
+Clau: LSA.00285/01.E 
+
+Terme municipal: El Catllar 
+
+NF: número de finca; PL: polígon; PR: parcel·la 
+
+|**NF**|**PL**|**PR**|**Titulars Afectats**|**Dia**|**Hora**|
+|---|---|---|---|---|---|
+|001|6|68|VIDAL GIBERT, MARIA ISABEL|14/02/2022|09:00|
+|002|90|9000|AJUNTAMENT D'EL CATLLAR|14/02/2022|13:00|
+|003|98974|13|ATT. PRESIDENT DE LA COMUNITAT DE VEÏNS|14/02/2022|12:00|
+|004|9897|5|ATT. PRESIDENT DE LA COMUNITAT DE VEÏNS|14/02/2022|12:30|
+|005|5|9010|AJUNTAMENT D'EL CATLLAR|14/02/2022|13:00|
+|006|5|9011|AJUNTAMENT D'EL CATLLAR|14/02/2022|13:00|
+|007|5|9000|AJUNTAMENT D'EL CATLLAR|14/02/2022|13:00|
+|008|6|69|DOMIGO CALAF, MARIA|14/02/2022|09:00|
+|009|6|72|DOMIGO CALAF, MARIA|14/02/2022|09:00|
+|010|6|73|DOMIGO CALAF, MARIA|14/02/2022|09:00|
+|011|6|75|BALDRICH FORTUNY MARIA ASUNCION|14/02/2022|12:00|
+|012|6|76|BALDRICH FORTUNY MARIA ASUNCION|14/02/2022|12:00|
+|013|6|77|BOVE PERELLO, ROSOR|14/02/2022|09:30|
+|014|6|78|NOVELL SARDA, JUAN|14/02/2022|09:30|
+|015|6|9005|COMUNIDAD DE REGANTES|14/02/2022|12:30|
+|016|6|109|FORTUNY INGLES, JOSE MARIA|14/02/2022|10:00|
+|017|6|110|INGLES RAMON, CARMEN|14/02/2022|10:00|
+|018|6|111|NOVELL CONDAL ANTONIA<br>INGLES NOVELL FRANCISCO<br>INGLES NOVELL MARIA MONTSERRAT|14/02/2022|10:30|
+|019|6|79|ESMEL ESMEL, JUAN|14/02/2022|10:30|
+
+<!-- pàgina 3 -->
+
+3/8 
+
+
+CVE-DOGC-A-22024060-2022 
+
+|020|6|80|VELASCO LANZAS ANTONIO<br>CLAVERIAS LEIVA DOLORES|14/02/2022 11:00|
+|---|---|---|---|---|
+|021|6|81|SALORT GASPA, MONTSERRAT|14/02/2022 11:00|
+|022|6|82|CORTADAS ARBAT, MERCEDES|14/02/2022 11:30|
+|023|6|87|MORLA MENSA, JOAN|14/02/2022 11:30|
+|024|6|9003|AJUNTAMENT D'EL CATLLAR|14/02/2022 13:00|
+|025|6|9021|AJUNTAMENT D'EL CATLLAR|14/02/2022 13:00|
+
+
+#### Terme municipal: La Riera de Gaià 
+
+|**NF**|**PL**|**PR**|**Titulars Afectats**|**Dia**|**Hora**|
+|---|---|---|---|---|---|
+|026|9|2|ORTEGA PAÑOS MARIA<br>BATET ORTEGA ANA<br>BATET ORTEGA JOSE MARIA|16/02/2022|15:25|
+|027|9|3|CORTADAS ARBAT, MERCEDES|15/02/2022|12:20|
+|028|9|9006|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|029|9|9012|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|030|10|153|SUÑE SANROMA, MARIA MONTSERRAT|15/02/2022|09:00|
+|031|9|9001|AJUNTAMENT D'EL CATLLAR|14/02/2022|13:00|
+|032|10|9002|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|033|10|9009|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|034|10|95|SUÑE SANROMA, MARIA MAGDALENA|15/02/2022|09:00|
+|035|10|96|GIROL SANROMA, MARIA ROSA|16/02/2022|09:25|
+|036|10|98|FORTUNY ESTELLER, JUAN|16/02/2022|15:00|
+|037|10|99|NAVARRO ZARZOSO EDUARDO<br>RUIZ FORTEA ANGELES|17/02/2022|13:15|
+|038|9|9013|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|039|9|9021|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|040|10|143|VIRGILI SALVAT, JORDI|16/02/2022|16:15|
+|041|10|154|MERCADE TORREBADELL, ANTONIO (HEREUS DE)|16/02/2022|10:40|
+|042|10|77|RAMOS FELIP EUGENIO<br>BOXO CUCURNY MARIA DEL DULCE|15/02/2022|13:35|
+|043|10|78|INGLES SOLE ANTONIO|16/02/2022|09:50|
+
+<!-- pàgina 4 -->
+
+4/8 
+
+
+CVE-DOGC-A-22024060-2022 
+
+||||VALLVE ROCA JOSEFA|||
+|---|---|---|---|---|---|
+|044|10|82|CASAS MARTI MARIA NIEVES<br>VIRGILI CASAS MARIA NEUS|15/02/2022|11:30|
+|045|10|83|QUERALT CAPDEVILA, ALEXANDRE|17/02/2022|09:55|
+|046|10|85|INGLES VALLVE JOAQUIN|15/02/2022|12:45|
+|047|10|86|EN INVESTIGACIÓ, ARTICLE 47 DE LA LLEI 33/2003|15/02/2022|11:05|
+|048|10|88|LLOMBART MARCH MARIA TERESA<br>CALBO LLOMBART DAVID|16/02/2022|11:55|
+|049|10|89|LLOMBART MARCH MARIA TERESA<br>CALBO LLOMBART DAVID|16/02/2022|11:55|
+|050|10|90|BORONAT GAVALDA PERE|15/02/2022|10:15|
+|051|10|9011|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|052|10|92|TURRION TURRION MARIA DOLORS<br>VIRGILI SALVAT JORDI|16/02/2022|09:00|
+|053|10|93|VIRGILI SALVAT, MARIA DOLORS|17/02/2022|12:50|
+|054|10|94|FIGUERES SANROMA, ANTONIA|15/02/2022|13:35|
+|055|6|1|BLANCH AMADEO|15/02/2022|09:25|
+|056|6|144|FIGUERES RECASENS, JOSE (HEREUS DE)|15/02/2022|13:10|
+|057|6|150|VIDAL TOMAS LUIS<br>VIDAL TOMAS JOSE MARIA<br>VIDAL TOMAS IMMACULADA|17/02/2022|09:00|
+|058|6|2|GARRETA MAGRIÑA MARIA ANGELES<br>GUAL GARRETA JOAN CARLES|16/02/2022|15:00|
+|059|6|3|MANET PARES, JUAN|16/02/2022|11:30|
+|060|6|4|SUÑE SALVAT, MARIA MONTSERRAT|17/02/2022|12:25|
+|061|6|5|OLIVELLA FUSTER ROSA MARIA|17/02/2022|13:15|
+|062|6|9001|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|063|6|9006|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|064|6|9016|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|065|10|142|BATET ESPINA, JUAN (HEREUS DE)|15/02/2022|09:25|
+|066|10|61|BLANCH SOLA, MARIA|15/02/2022|09:50|
+|067|10|62|BOADA BELART, AMADEO<br>RUIZ POZO MARIA CARMEN|15/02/2022|09:50|
+|068|10|63|VIRGILI MARTI, ALEJANDRO|16/02/2022|15:50|
+|069|10|64|VIRGILI DALMAU, MARIA TERESA|16/02/2022|12:45|
+
+<!-- pàgina 5 -->
+
+5/8 
+
+
+CVE-DOGC-A-22024060-2022 
+
+|070|10|65|VIRGILI MIRACLE, JUAN|17/02/2022|09:00|
+|---|---|---|---|---|---|
+|071|10|66|VIRGILI MIRACLE, JUAN|17/02/2022|09:00|
+|072|10|67|VIDAL TOMAS JOSE MARIA<br>VIDAL TOMAS LUIS<br>VIDAL TOMAS IMMACULADA|17/02/2022|09:00|
+|073|10|68|REINLEIN FARRE AURORA|16/02/2022|13:10|
+|074|10|69|VIRGILI MIRACLE, JUAN|17/02/2022|09:00|
+|075|10|70|RAMOS MENDEZ DULCINA<br>RODRIGO FRAMIS MARTIN|17/02/2022|10:45|
+|076|10|71|INIESTA CARMONA SUSANA<br>MOLINA ARRONIS SERGIO|16/02/2022|10:15|
+|077|10|73|INIESTA CARMONA SUSANA<br>MOLINA ARRONIS SERGIO|16/02/2022|10:15|
+|078|10|74|INIESTA CARMONA SUSANA<br>MOLINA ARRONIS SERGIO|16/02/2022|10:15|
+|079|10|75|VIRGILI GUARI, JOAN|16/02/2022|12:45|
+|080|10|9012|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|081|10|9013|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|082|6|10|TERRAFETA BADIA, ROSA MARIA|16/02/2022|15:50|
+|083|6|137|SUÑE SANROMA, MARIA MAGDALENA|15/02/2022|09:00|
+|084|6|174|SIERRA MORENO MANUEL<br>CANTOS ALARCON MARIA TERESA|17/02/2022|11:35|
+|085|6|175|HERRERA CHAMORRO, ISABEL|16/02/2022|09:50|
+|086|6|181|CAMPDERRICH PALMERO RAMON<br>BRAVO VIGARA MANUELA|15/02/2022|10:40|
+|087|6|23|SUÑE SANROMA, JOSE (HEREUS)|17/02/2022|12:25|
+|088|6|24|FERNANDEZ AMPOSTA RICARDO|16/02/2022|09:00|
+|089|6|25|CLARIANA SABATE RAMON [HEREDEROS DE]<br>LACHOS CLARIANA JOSE RAMON|15/02/2022|11:55|
+|090|6|26|MORALES SANCHEZ, VICENTE|16/02/2022|13:10|
+|091|6|48|PLANA MARQUES, JACINTO|16/02/2022|15:25|
+|092|6|49|VIRGILI BELTRAN, JOSEP MARIA|17/02/2022|09:30|
+|093|6|50|PLANA MERCADE, FRANCISCO JAVIER|17/02/2022|09:30|
+|094|6|51|VIRGILI BELTRAN, JOSEP MARIA|17/02/2022|09:30|
+|095|6|52|MARQUES FERRANDO, MARIA DOLORES|16/02/2022|12:20|
+
+<!-- pàgina 6 -->
+
+6/8 
+
+
+CVE-DOGC-A-22024060-2022 
+
+|096|6|53|ESPASA FIGUEROLA, GLORIA|15/02/2022|13:10|
+|---|---|---|---|---|---|
+|097|6|54|SUMOY VIDAL, ANA MARIA|17/02/2022|12:00|
+|098|6|8|HEREDIA ORTIZ, ANTONIO|16/02/2022|09:25|
+|099|6|9|SEDO RAMON, LUIS|17/02/2022|11:10|
+|100|6|9009|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|101|5|1|LLIMA FERRAN OLGA<br>LLIMA FERRAN NATALIA|16/02/2022|11:55|
+|102|5|2|CASAS SORDE, BARTOLOME<br>CASAS SORDE, JAUME|15/02/2022|11:55|
+|103|5|3|CASAS SORDE BARTOLOME<br>CASAS SORDE JAUME|15/02/2022|11:55|
+|104|5|4|RAMON SOLE, JOSE MARIA|17/02/2022|10:20|
+|105|5|5|SALVAT SEGUES, AGUSTIN|17/02/2022|11:10|
+|106|5|61|CARRERA OVIEDO, JOSE|15/02/2022|11:30|
+|107|5|9001|GENERALITAT DE CATALUNYA|17/02/2022|13:30|
+|108|5|9002|GENERALITAT DE CATALUNYA|17/02/2022|13:30|
+|109|5|9003|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|110|5|9011|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|111|6|159|RECASENS RECASENS, GUILLERMINA|17/02/2022|10:45|
+|112|6|161|LACASA PLANA, NURIA<br>LACASA PLANA, MARIA ANTONIA<br>LACASA PLANA, MARIA DEL CARMEN|16/02/2022|11:05|
+|113|6|55|VIDAL TOMAS, LUIS|17/02/2022|09:00|
+|114|6|65|RAMON FUENTES MANUEL|17/02/2022|09:55|
+|115|6|66|FRUITIME 2014 SL|15/02/2022|12:20|
+|116|6|78|LLAURADO SEDO JOSEP MARIA|16/02/2022|11:05|
+|117|6|79|LLAURADO SEDO LUIS<br>VIDAL BATET MONTSERRAT|16/02/2022|10:15|
+|118|6|80|LLORACH PLANA, FELISA (HEREUS DE)|16/02/2022|10:40|
+|119|6|84|SERRAMIA FERRAN, SEBASTIA|17/02/2022|11:35|
+|120|6|85|LLAURADO SEDO, PABLO|16/02/2022|11:30|
+|121|6|86|LLAURADO SEDO, PABLO|16/02/2022|11:30|
+|122|6|9012|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+
+<!-- pàgina 7 -->
+
+7/8 
+
+
+CVE-DOGC-A-22024060-2022 
+
+|123|6|9017|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|---|---|---|---|---|---|
+|124|5|60|BOSCH LABRUS REIG, ROSARIO|15/02/2022|10:40|
+|125|5|9006|UNIDAD DE CARRETERAS EN TARRAGONA MINISTERIO DE TRANSPORTE|16/02/2022|13:35|
+|126|5|9006|UNIDAD DE CARRETERAS EN TARRAGONA MINISTERIO DE TRANSPORTE|16/02/2022|13:35|
+|127|5|74|BOSCH LABRUS REIG, ROSARIO|15/02/2022|10:40|
+|128|5|9006|UNIDAD DE CARRETERAS EN TARRAGONA MINIST|16/02/2022|13:35|
+|129|5|9008|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|130|5|9014|CONFEDERACIÓN HIDROGRAFICA EBRO MOP|16/02/2022|13:35|
+|131|5|30|BOSCH LABRUS REIG, ROSARIO|15/02/2022|10:40|
+|132|5|37|SOLA ROVIRA JOSE MARIA|17/02/2022|12:00|
+|133|5|38|VIRGILI TORREBADELL FRANCISCO [HEREDEROS DE]|16/02/2022|16:15|
+|134|5|39|RAMON FUENTES MANUEL|17/02/2022|10:20|
+|135|5|43|LLAURADO SEDO, LUIS|16/02/2022|10:15|
+|136|5|44|BUILDINGCENTER SAU|15/02/2022|12:45|
+|137|5|75|BOSCH LABRUS REIG, ROSARIO|15/02/2022|10:40|
+|138|5|9007|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|139|5|9012|AJUNTAMENT DE LA RIERA DE GAIÀ|17/02/2022|13:30|
+|140|5|9070|CONFEDERACIÓN HIDROGRAFICA EBRO MOP|16/02/2022|13:35|
+|141|5|31|CUSINE LLIMA, JUAN (HEREUS DE)|15/02/2022|11:05|
+|142|5|34|MARTI GUASCH, JOSEP MARIA<br>ESPINA LLAURADO ROSA|16/02/2022|12:20|
+|143|5|35|HERREIZ BORDAS BELEN<br>HERREIZ BORDAS ENRIQUE|15/02/2022|10:15|
+
+
+Terme municipal: Tarragona 
+
+|**NF**|**PL**|**PR**|**Titulars Afectats**|**Dia**|**Hora**|
+|---|---|---|---|---|---|
+|144|41|22|DE CELAS DE MONTAGUT, PILAR|14/02/2022|15:00|
+|145|41|23|DE CELAS DE MONTAGUT, PILAR|14/02/2022|15:00|
+|146|41|24|VILA ROBERT JOSE DANIEL<br>VILA ROBERT MARIA DOLORES|14/02/2022|15:00|
+
+<!-- pàgina 8 -->
+
+8/8 
+
+
+CVE-DOGC-A-22024060-2022 
+
+147 41 9012 COMUNITAT DE REGANTS DE LES HORTES 14/02/2022 15:30 
+
+|148 41|9013|AJUNTAMENT DE TARRAGONA|14/02/2022 15:30|
+|---|---|---|---|
+|149 41|9016|AJUNTAMENT DE TARRAGONA|14/02/2022 15:30|
+|150 41|9021|AJUNTAMENT DE TARRAGONA|14/02/2022 15:30|
+|151 41|9026|COMUNITAT DE REGANTS DE LES HORTES|14/02/2022 15:30|
+|153 41|26|UROGA SA|14/02/2022 15:30|
+
+
+Terme municipal: Altafulla 
+
+|**NF**|**PL**|**PR**|**Titulars Afectats**|**Dia**|**Hora**|
+|---|---|---|---|---|---|
+|152|6|9001|GENERALITAT DE CATALUNYA|14/02/2022|16:30|
+
+
+(22.024.060)
+

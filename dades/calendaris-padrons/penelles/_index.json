@@ -4,7 +4,7 @@
   "nom": "Penelles",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.penelles.cat",
+  "web": "https://www.penelles.cat",
   "slug_portal": "penelles"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/penelles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 189,
   "amb_text": 188,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 484,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-4f3245",
@@ -3105,10 +3107,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/254918"
   },
   {
-   "id": "CF-2007-d20565",
+   "id": "CF-2007-96b3de",
    "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic (BOPL 117)",
    "data": "2007-08-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_015_015.pdf&aabf0325d99ae5bc40439fbd07c1cbc9b8b38e78bdc69cbec42a26abc3503ffa",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_015_015.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3116,7 +3118,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_015_015.pdf&aabf0325d99ae5bc40439fbd07c1cbc9b8b38e78bdc69cbec42a26abc3503ffa (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

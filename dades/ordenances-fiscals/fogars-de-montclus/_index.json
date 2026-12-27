@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2025,
    2027
   ],
-  "pagines": 75,
-  "publicacions": 14,
-  "publicacions_text": 13,
-  "amb_text": 13
+  "pagines": 84,
+  "publicacions": 15,
+  "publicacions_text": 14,
+  "amb_text": 14
  },
  "exercicis": [
   2024,
@@ -236,6 +236,47 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-12d28c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 3, impost sobre vehicles de tracció mecànica (BOPB 0)",
+   "data": "2026-12-22",
+   "url": "http://bop.diba.cat/anunci/4029401",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029401",
+   "fitxer": "documents/OF-2026-12d28c.md",
+   "pagines": 9,
+   "paraules": 3652,
+   "sha256": "7e791c328f1555e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22413508",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 3, impost sobre vehicles de tracció mecànica",
     "butlleti": {

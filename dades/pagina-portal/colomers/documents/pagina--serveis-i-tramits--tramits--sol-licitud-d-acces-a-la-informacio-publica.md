@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/serveis-i-t
 data: "2022-11-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 45
+paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 #### Dades de contacte de l'Ajuntament de Colomers:
 
@@ -19,11 +19,13 @@ Adreça: Pl. Vila, 1
 
 Codi Postal: 17144
 
+Comarca: Baix Empordà
+
 Telèfon: 972 768 066
 
 Fax: 972 768 212
 
-Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#ceafa4bba0baafa3aba0ba8eada1a2a1a3abbcbde0adafba)
+Adreça electrònica: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#523338273c26333f373c2612313d3e3d3f3720217c313326)
 
 Horari d’atenció al públic:
 

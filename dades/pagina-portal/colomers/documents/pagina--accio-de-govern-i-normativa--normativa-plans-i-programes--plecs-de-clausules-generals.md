@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Plec de Clàusules Administratives Particulars per a la Rehabilitació i Adequació del Cementiri Municipal en el Terme de Colomers](https://www.seu-e.cat/documents/5753460/12897757/Plec.Cl%C3%A0usules.Adm+Cementiri.pdf/206a7860-9ed0-465a-8b25-217d9f245d25).
 

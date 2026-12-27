@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 71
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Atesa la dificultat d'elaborar el Registre de grups d'interès que han manifestat els ens locals, el Departament de Justícia de la Generalitat de Catalunya ha pres la iniciativa d'elaborar-ne un de comú.
 

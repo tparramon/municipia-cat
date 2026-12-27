@@ -1,0 +1,36 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--43541b"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "08175"
+titol: "Carta adhesión Individual (ESP)"
+url: "https://puig-reig.cat/wp-content/uploads/Carta-adhesion-Individual-ESP.docx"
+data: "2024-12-24"
+pdf: "https://puig-reig.cat/wp-content/uploads/Carta-adhesion-Individual-ESP.docx"
+pagines: 1
+paraules: 268
+extraccio: "docx"
+motor: "6"
+---
+ADHESIÓN CANDIDATURA CREU DE SANT JORDI 2025
+
+PARA JOSEP PONS I VILADOMAT
+
+A la atención de la Honorable Señora Sònia Hernández
+
+Consellera de Cultura de la Generalitat de Catalunya
+
+Honorable señora Consellera,
+
+Yo, ……………………………………………………………………………………………., con DNI ………………………….………., he tenido conocimiento de la decisión del Ayuntamiento de Puig-reig de presentar la candidatura de Josep Pons i Viladomat para la concesión de la Creu de Sant Jordi 2025.
+
+Considero que Josep Pons i Viladomat es merecedor de tan preciada distinción no solo por reconocer su amplia y brillante trayectoria como director musical, por la cual ha sido ya galardonado con premios como el Premio Ciudad de Barcelona (1992), el Premio Nacional de Música (1999) o la Medalla de Oro al Mérito en las Bellas Artes (2019), sino también en reconocimiento a su compromiso con el panorama musical y cultural de Cataluña; a su contribución en la recuperación y difusión del patrimonio musical hispánico; a su apoyo a los compositores contemporáneos y a las nuevas generaciones de instrumentistas; al impulso de proyectos innovadores y de excelencia; a su implicación por abrir el ámbito musical a los nuevos públicos del siglo XXI; y a su convicción en la capacidad de la cultura para transformar, para fortalecer vínculos entre las personas y para construir un futuro mejor, que ha brillado a lo largo de su carrera y proyectos. Su labor ha tenido un impacto profundo y duradero en nuestro país, y por ello considero que merece el reconocimiento institucional más alto por parte de la Generalitat de Cataluña.
+
+Por todo lo expuesto, quiero expresar nuestro apoyo a dicha concesión.
+
+Antentamente,
+
+(Firma)
+
+……………………………………., ………. de …………………………… de 2025

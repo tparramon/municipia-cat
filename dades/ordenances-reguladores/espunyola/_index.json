@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 39,
   "amb_text": 38,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 132,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-f2a438",
@@ -749,10 +751,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/380832"
   },
   {
-   "id": "OR-2006-a963e7",
+   "id": "OR-2006-06a47d",
    "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPB 144)",
    "data": "2006-06-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060617/BOPB_20060617_069_069.pdf&ae14b0dd079418778fac5f1afcdd105e8f0d33796e8867f36ebe0052f5198718",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060617/BOPB_20060617_069_069.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -760,7 +762,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060617/BOPB_20060617_069_069.pdf&ae14b0dd079418778fac5f1afcdd105e8f0d33796e8867f36ebe0052f5198718 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060617/BOPB_20060617_069_069.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060617/BOPB_20060617_069_069.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

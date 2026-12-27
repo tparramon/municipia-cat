@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/blancafort/govern-obert-i-transparencia/gestio-ec
 data: "2026-11-05"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 49
+paraules: 202
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,17 @@ motor: "6"
 - [Descarrega 2024 Objectius d'estabilitat pressupostària](https://seu-e.cat/documents/645865/6522597/2024+Objectius+d%27estabilitat+pressupost%C3%A0ria/eb949775-af21-4368-9776-9dccc10bffde)
 
 - [Descarrega 2025 Objectius d'estabilitat pressupostària](https://seu-e.cat/documents/645865/6522597/2025+Objectius+d%27estabilitat+pressupost%C3%A0ria/c2326a8b-4aac-46c2-834c-83ffbf939a83)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | Compleix | 93551.7 | Sí | 2025-05-08T00:00:00 |
+| 2023 | Necessitat de finançament | -102985.14 | Sí | 2024-04-11T00:00:00 |
+| 2022 | Necessitat de finançament | -208223.86 | Sí | 2023-03-23T00:00:00 |
+| 2021 | Capacitat de finançament | 60325.72 | Sí | 2022-04-07T00:00:00 |
+| 2020 | Necessitat de finançament | 3458.26 | Sí | 2021-03-22T00:00:00 |
+| 2019 | Compleix | 50435.53 | Sí | 2020-06-11T00:00:00 |
+| 2018 | No compleix | 30435.92 | Sí | 2019-04-25T00:00:00 |
+| 2017 | Compleix | 13725.91 | Sí | 2018-04-26T00:00:00 |
+| 2016 | Compleix | 135517.01 | Sí | 2017-04-04T00:00:00 |
+| 2015 | Compleix | 128774.36 | Sí | 2016-04-25T00:00:00 |
+| 2025 | No compleix | -256010.35 | Sí | 2026-06-03T00:00:00 |

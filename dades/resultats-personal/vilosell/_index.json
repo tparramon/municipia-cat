@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
-  "amb_text": 1,
-  "sense_document": 2,
+  "amb_text": 3,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
-  "ocr": 0
+  "pagines": 12,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2024-aff2e2",
@@ -50,38 +52,38 @@
    "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals — Resolució de la convocatòria (TA 0)",
    "data": "2024-06-26",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=505571&idens=2525370005",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/cbf64927-a52b-4825-8c8d-316bac38b39e/info?ens=2525370005",
+   "fitxer": "documents/RP-2024-3aa78a.md",
+   "pagines": 1,
+   "paraules": 222,
+   "sha256": "6f0376b204a6973f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17465270"
   },
   {
    "id": "RP-2024-0241b3",
    "titol": "2 places de Personal de manteniment de les piscines, gestió del bar i control d'accés a les piscines municipals — Bases específiques. Convocatòria (TA 0)",
    "data": "2024-05-21",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=498905&idens=2525370005",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/7c5766be-a629-4774-b334-eba8191c4348/info?ens=2525370005",
+   "fitxer": "documents/RP-2024-0241b3.md",
+   "pagines": 11,
+   "paraules": 2893,
+   "sha256": "33e3df85fc03d920",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17465270"
   }
  ]
 }

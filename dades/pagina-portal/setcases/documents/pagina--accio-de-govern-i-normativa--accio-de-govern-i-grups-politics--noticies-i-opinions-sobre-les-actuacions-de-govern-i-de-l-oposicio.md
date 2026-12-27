@@ -9,14 +9,12 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 45
+paraules: 43
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Notícies i Opinió sobre les Actuacions del Govern i de l'Oposició
 
 Vols estar al corrent de l'actualitat sobre les actuacions del govern i de l'oposició? En aquest apartat trobaràs tota la informació actualitzada sobre les seves actuacions.
 
 Enllaç: [Actualitat - Ajuntament de Setcases](https://setcases.cat/actualitat/)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

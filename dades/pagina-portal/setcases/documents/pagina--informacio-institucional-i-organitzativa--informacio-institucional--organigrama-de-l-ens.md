@@ -9,13 +9,17 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 157
+paraules: 158
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ## ALCALDIA
 
+ALCALDE
+
 JOAN CASADEVALL CASTELLÀ
+
+Alcalde President
 
 Membre d'equip de govern
 
@@ -49,36 +53,34 @@ Secretaria-Intervenció
 
 Secretària-interventora: Lluís Muñoz LLoret
 
-972 13 60 89 | [l](https://seu-e.cat/cdn-cgi/l/email-protection#553f27203c2f152d34393a36323c273a3b347b363421)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
+972 13 60 89 | [l](https://seu-e.cat/cdn-cgi/l/email-protection#2c465e5945566c544d40434f4b455e43424d024f4d58)[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
 
 Atenció Ciutadana / Padró d'Habitants / Registre Civil / Serveis de secretaria
 
 Pilar Palomeras
 
-972 13 60 89 |[info@s](https://seu-e.cat/cdn-cgi/l/email-protection#6c05020a032c0103000003420f0d18)etcases.cat
+972 13 60 89 |[info@s](https://seu-e.cat/cdn-cgi/l/email-protection#60090e060f200d0f0c0c0f4e030114)etcases.cat
 
 Atenció Ciutadana / Padró d'Habitants / Comptabilitat / Subvencions / Àrea cultural
 
 Meritxell Coll
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#fa93949c95ba9795969695d4999b8e)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#c2abaca4ad82afadaeaeadeca1a3b6)@setcses.cat
 
 Àrea d’Urbanisme, Planejament i Habitatge:
 
 Tècnic: Joan Alonso
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#84edeae2ebc4e9ebe8e8ebaae7e5f0)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#046d6a626b44696b68686b2a676570)@setcses.cat
 
 Àrea de Brigada Municipal
 
 Brigada: Ioan Heres / David
 
-972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#5a33343c351a373536363574393b2e)@setcses.cat
+972 13 60 89 |[info](https://seu-e.cat/cdn-cgi/l/email-protection#d0b9beb6bf90bdbfbcbcbffeb3b1a4)@setcses.cat
 
 Àrea de Serveis Socials
 
 Tècnica: Marta Ferrando
 
-972 71 58 39 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#55263734266115273c253a393930267b363421)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
+972 71 58 39 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#81f2e3e0f2b5c1f3e8f1eeedede4f2afe2e0f5)

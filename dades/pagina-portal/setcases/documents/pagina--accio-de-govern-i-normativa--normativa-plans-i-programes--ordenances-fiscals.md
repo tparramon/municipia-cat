@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17192"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 304
+paraules: 348
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 #### Ordenances de l'Ajuntament de Setcases
 
@@ -65,4 +65,7 @@ Altres Ordenances:
 
 - Ordenança reguladora de l’atorgament de llicències per a la 1a ocupació o utilització d’edificis i instal·lacions (BOPG Núm. 117, 17 de juny de 2008)
 
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2025 | 2024-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18232500) | True |
+| Ordenances fiscals per a l'any 2024 | 2024-03-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16349703) | True |

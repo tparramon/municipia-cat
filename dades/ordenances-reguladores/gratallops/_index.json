@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/gratallops/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 21,
   "amb_text": 16,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 5,
   "pagines": 58,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-ec4697",
@@ -331,10 +333,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/405690"
   },
   {
-   "id": "OR-2012-c547a3",
+   "id": "OR-2012-08d893",
    "titol": "Reglament regulador del Registre municipal de parelles de fet — Aprovació inicial (BOPT 93)",
    "data": "2012-04-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120421/BOPT_20120421_004_004.pdf&80b684a6882403aeceaa2d6fa7f19735ca544eb244beb8e3807e7ad491b11527",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120421/BOPT_20120421_004_004.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -342,7 +344,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120421/BOPT_20120421_004_004.pdf&80b684a6882403aeceaa2d6fa7f19735ca544eb244beb8e3807e7ad491b11527 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120421/BOPT_20120421_004_004.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120421/BOPT_20120421_004_004.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -350,10 +352,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2009-ac3054",
+   "id": "OR-2009-a19d20",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció",
    "data": "2009-02-19",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090219/BOPT_20090219_021_021.pdf&88569cdb588e734f966a52547959c6b5e0760f89763c6806c47dc558bd1f9b1f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090219/BOPT_20090219_021_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -361,7 +363,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090219/BOPT_20090219_021_021.pdf&88569cdb588e734f966a52547959c6b5e0760f89763c6806c47dc558bd1f9b1f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090219/BOPT_20090219_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/02/20090219/BOPT_20090219_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -369,10 +371,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-f69532",
+   "id": "OR-2008-d568a2",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció — Aprovació inicial (BOPT 289)",
    "data": "2008-12-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081216/BOPT_20081216_015_015.pdf&049198a4950f22c072ec573fbf7d1acc5a28d962ab4a59c2f2b7c6d057c2bebe",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081216/BOPT_20081216_015_015.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -380,7 +382,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081216/BOPT_20081216_015_015.pdf&049198a4950f22c072ec573fbf7d1acc5a28d962ab4a59c2f2b7c6d057c2bebe (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081216/BOPT_20081216_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081216/BOPT_20081216_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -388,10 +390,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-13d063",
+   "id": "OR-2002-3d9342",
    "titol": "Ordenança reguladora de la tinença d'animals — Aprovació definitiva de modificació (BOPT 137)",
    "data": "2002-06-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_005_007.pdf&07ae06b296fac9c19340c1aac54371f8f99c7c7d3eda370c32329f6288e6f21d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_005_007.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -399,7 +401,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_005_007.pdf&07ae06b296fac9c19340c1aac54371f8f99c7c7d3eda370c32329f6288e6f21d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_005_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/06/20020613/BOPT_20020613_005_007.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -407,10 +409,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-398634",
+   "id": "OR-2002-856844",
    "titol": "Ordenança reguladora de la tinença d'animals — Aprovació inicial de modificació (BOPT 101)",
    "data": "2002-05-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020502/BOPT_20020502_048_048.pdf&35125f86177d5dc7e93a1f726f686e68b8816f927fe3a18dc92fc01b5f18d83e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020502/BOPT_20020502_048_048.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -418,7 +420,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020502/BOPT_20020502_048_048.pdf&35125f86177d5dc7e93a1f726f686e68b8816f927fe3a18dc92fc01b5f18d83e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020502/BOPT_20020502_048_048.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020502/BOPT_20020502_048_048.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santmartidalbars/govern-obert-i-transparencia/acc
 data: "2026-10-30"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 335
+paraules: 332
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En els corresponents enllaços podeu disposar de la informació dels decrets d'alcaldia:
 
@@ -68,5 +68,3 @@ En els corresponents enllaços podeu disposar de la informació dels decrets d'a
 - [Descarrega Relació de decrets del 2019](https://seu-e.cat/documents/6230990/7206852/Relaci%C3%B3+de+decrets+del+2019/82f40ca9-c30b-4b93-9073-7cbf2be204ed)
 
 - [Descarrega Relació de decrets del 2018](https://seu-e.cat/documents/6230990/7206852/Relaci%C3%B3+de+decrets+del+2018/dd0f8def-1f19-4642-8640-ac85d80cd179)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santmartidalbars/indicadors-de-transparencia)

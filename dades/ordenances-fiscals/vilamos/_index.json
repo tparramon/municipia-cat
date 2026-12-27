@@ -4,7 +4,8 @@
   "nom": "Vilamòs",
   "comarca": "Aran",
   "provincia": "Lleida",
-  "web": "http://vilamos.ddl.net"
+  "web": "http://www.vilamos.org",
+  "slug_portal": "vilamos"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,211 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vilamos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2026
   ],
-  "pagines": 0
+  "pagines": 10,
+  "publicacions": 4,
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2024,
   2026
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2023-d91903",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (2, 3, 7, 17 i 27) (BOPL 219)",
+   "data": "2023-11-14",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/219/202321909511.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/219/202321909511.pdf",
+   "fitxer": "documents/OF-2023-d91903.md",
+   "pagines": 1,
+   "paraules": 332,
+   "sha256": "97083a775abcc265",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16366835",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "17"
+     ],
+     "TX-PARADES": [
+      "27"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes (2, 3, 7, 17 i 27)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 219
+    }
+   }
+  },
+  {
+   "id": "OF-2023-005330",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (2, 3, 7, 17 i 27) (BOPL 248)",
+   "data": "2023-12-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/248/2023248011000.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/248/2023248011000.pdf",
+   "fitxer": "documents/OF-2023-005330.md",
+   "pagines": 5,
+   "paraules": 1707,
+   "sha256": "f6bf8292da3c3387",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16366835",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-PARADES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-AIGUA": [
+      "17"
+     ],
+     "TX-PARADES": [
+      "27"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes (2, 3, 7, 17 i 27)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2025-17fb60",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Taxa de la prestació de serveis al cementiri municipal (BOPL 221)",
+   "data": "2025-11-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/221/202522109548.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/221/202522109548.pdf",
+   "fitxer": "documents/OF-2025-17fb60.md",
+   "pagines": 1,
+   "paraules": 329,
+   "sha256": "55dcd14a260e8bfc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20641742",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "inicial",
+    "detall": "Taxa de la prestació de serveis al cementiri municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 221
+    }
+   }
+  },
+  {
+   "id": "OF-2026-4dfa50",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa de la prestació de serveis al cementiri municipal (BOPL 11)",
+   "data": "2026-01-19",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/11/2026110283.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/11/2026110283.pdf",
+   "fitxer": "documents/OF-2026-4dfa50.md",
+   "pagines": 3,
+   "paraules": 949,
+   "sha256": "a98330488343f051",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20641742",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa de la prestació de serveis al cementiri municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 11
+    }
+   }
+  }
+ ]
 }

@@ -1,0 +1,81 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aae0c4"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "43094"
+titol: "BOE-A-2020-4302"
+url: "https://www.moralanova.cat/wp-content/uploads/BOE-A-2020-4302.pdf"
+data: "2020-04-06"
+pdf: "https://www.moralanova.cat/wp-content/uploads/BOE-A-2020-4302.pdf"
+pagines: 2
+paraules: 908
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**Núm. 96** 
+
+**Sec. I.   Pág. 28352** 
+
+**Lunes 6 de abril de 2020** 
+
+
+## **I. DISPOSICIONES GENERALES** 
+
+# MINISTERIO DE SANIDAD 
+
+**4302** _Orden SND/323/2020, de 5 de abril, por la que se dejan sin efectos las restricciones previstas en la Orden SND/290/2020, de 26 de marzo, por la que se prorroga la Resolución INT/718/2020, de 12 de marzo de 2020, de la Generalitat de Cataluña, por la que se acuerda restringir la salida de las personas de los municipios de Igualada, Vilanova del Camí, Santa Margarida de Montbui y Òdena._ 
+
+El Real Decreto 463/2020, de 14 de marzo, por el que se declara el estado de alarma para la gestión de la situación de crisis sanitaria ocasionada por el COVID-19, contempla una serie de medidas dirigidas a proteger el bienestar, la salud y seguridad de los ciudadanos y la contención de la progresión de la enfermedad. 
+
+El artículo 4.2.d) del citado Real Decreto 463/2020, de 14 de marzo, determina que, para el ejercicio de las funciones previstas en el mismo y bajo la superior dirección del Presidente del Gobierno, el Ministro de Sanidad tendrá la condición de autoridad competente delegada, tanto en su propia área de responsabilidad como en las demás áreas que no recaigan en el ámbito específico de competencias de los demás Ministros designados como autoridad competente delegada a los efectos de este real decreto. 
+
+En concreto, de acuerdo con lo establecido en el artículo 4.3 del Real Decreto 463/2020, de 14 de marzo, el Ministro de Sanidad queda habilitado para dictar, de oficio o a solicitud motivada, las órdenes, resoluciones, disposiciones e instrucciones interpretativas que, dentro de su ámbito de actuación como autoridad delegada, sean necesarios para garantizar la prestación de todos los servicios, ordinarios o extraordinarios, en orden a la protección de personas, bienes y lugares, mediante la adopción de cualquiera de las medidas previstas en el artículo once de la Ley Orgánica 4/1981, de 1 de junio, de los estados de alarma, excepción y sitio. 
+
+Asimismo, de acuerdo con la disposición final primera del citado real decreto quedan ratificadas todas las disposiciones y medidas adoptadas previamente por las autoridades competentes de las comunidades autónomas y de las entidades locales con ocasión del coronavirus COVID-19, que continuarán vigentes y producirán los efectos previstos en ellas, siempre que resulten compatibles con este real decreto. 
+
+En aplicación de dicho marco, y a petición de la Generalitat de Cataluña, se dictó la Orden SND/290/2020, de 26 de marzo, por la que se prorroga la Resolución INT/718/2020, de 12 de marzo de 2020, de la Generalitat de Cataluña, por la que se acuerda restringir la salida de las personas de los municipios de Igualada, Vilanova del Camí, Santa Margarida de Montbui y Òdena, la cual establecía una serie de restricciones a la circulación de personas en los citados municipios durante un período de quince días naturales a contar desde las 00:00 horas del 27 de marzo de 2020. 
+
+Actualmente, y a la vista de la evolución de las cifras epidemiológicas en dichos municipios, presentadas por el Departament de Salut de la Generalitat de Cataluña, así como las nuevas medidas establecidas en el Real Decreto-ley 10/2020, de 29 de marzo, de 29 de marzo, por el que se regula un permiso retribuido recuperable para las personas trabajadoras por cuenta ajena que no presten servicios esenciales, con el fin de reducir la movilidad de la población en el contexto de la lucha contra el COVID-19, la Generalitat de Cataluña ha solicitado reconsiderar las medidas, vigentes desde el 12 de marzo, de restricción de la salida de las personas de los municipios de Igualada, Vilanova del Camí, Santa Margarida de Montbui y Òdena, y dejar sin efecto la citada Orden SND/290/2020, de 26 de marzo.
+
+<!-- pàgina 2 -->
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**Núm. 96** 
+
+**Sec. I.   Pág. 28353** 
+
+**Lunes 6 de abril de 2020** 
+
+
+En su virtud, a propuesta de la Generalitat de Cataluña, resuelvo: 
+
+### Primero. _Orden SND/290/2020, de 26 de marzo._ 
+
+Dejar sin efecto las restricciones establecidas en la Orden SND/290/2020, de 26 de marzo, por la que se prorroga la Resolución INT/718/2020, de 12 de marzo de 2020, de la Generalitat de Cataluña, por la que se acuerda restringir la salida de las personas de los municipios de Igualada, Vilanova del Camí, Santa Margarida de Montbui y Òdena. 
+
+Segundo. _Procedimientos sancionadores._ 
+
+Los procedimientos sancionadores iniciados antes de la entrada en vigor de la presente orden en aplicación de lo previsto en el apartado cuarto de la Orden SND/290/2020, de 26 de marzo, se entenderán válidos y podrán proseguir su tramitación. 
+
+Tercero. _Efectos._ 
+
+Esta orden producirá efectos el mismo día de su publicación en el «Boletín Oficial del Estado». 
+
+Cuarto. _Régimen de recursos._ 
+
+Contra la presente orden, se podrá interponer recurso contencioso-administrativo en el plazo de dos meses a partir del día siguiente al de su publicación ante la Sala de lo Contencioso-Administrativo del Tribunal Supremo, de conformidad con lo dispuesto en el artículo 12 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción ContenciosoAdministrativa. 
+
+Madrid, 5 de abril de 2020.–El Ministro de Sanidad, Salvador Illa Roca. 
+
+**BOLETÍN OFICIAL DEL ESTADO** 
+
+**https://www.boe.es** 
+
+**D. L.: M-1/1958 - ISSN: 0212-033X**
+

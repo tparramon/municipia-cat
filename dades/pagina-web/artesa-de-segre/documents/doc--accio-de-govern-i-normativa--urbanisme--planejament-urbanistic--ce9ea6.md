@@ -1,0 +1,2177 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ce9ea6"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "25034"
+titol: "04 - DOC 4 - PLÀNOLS"
+url: "https://www.artesadesegre.cat/ajuntament/informacio-urbanistica/poum/modificacions-poum/sud-8/urbanitzacio-sud8/04-doc-4-planols.pdf/@@download/file"
+pdf: "https://www.artesadesegre.cat/ajuntament/informacio-urbanistica/poum/modificacions-poum/sud-8/urbanitzacio-sud8/04-doc-4-planols.pdf/@@download/file"
+pagines: 49
+paraules: 5864
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+LLAMBORDA 20x10x6cm.
+
+TANQUES I MURS
+
+VORADA TIPUS T-2.
+RIGOLA 30x30x8cm
+
+AGLOMERAT ASFALTIC
+2 CAPES 10cm.
+
+VORADA TIPUS T-2.
+RIGOLA 30x30x8cm
+
+MORTER 3cm.
+
+DS Eereis — : H
+RA A I o Re mL o o o LL RR mL I o I A RAL RAÓ
+
+7 A—— XY SS SN NS NN NN NN NN NN NY NN NY NY SS NS NN NN NN NY
+
+RR RR X RR RSS LRR RR SRA
+
+DS SS SS SV VS VS VV NS NN NN NN NN NN NN NN MN NN NN NN NN NN NN NN NN NN NN VV) NS
+
+RRRRR RA RAL RR RR RAC RR RR
+
+CNN DIN MN VM VINE NS NS I SN I NN NN NN
+
+(RRI I RLT LLA, ARA
+
+LL XS SIS
+
+ESPLANADA EXISTENT
+(INCLÒS SUB-BASE EXISTENT)
+
+BASE GRANULAR 20cm.
+SUB-BASE GRANULAR 15cm.
+
+2.00
+
+12.00
+
+NJ A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A A
+
+ANQUES I MURS
+
+FORMIGÓ HM-20 10cm.
+
+ENGINYER DIRECTOR DEL PROJECTE:
+
+PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+À í 145 ABRIL 2016
+-— sl L el DIN—A12 1/50 Li
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA) DE: COMPENSACIÓ rr / PLÀ PARCIAL URBANISTIC SUD-8 DETALLS CONSTRUCTIUS. SENYALITZACIÓ, PAVIMENTACIÓ I rreroc
+DIN—A3 — 1/100 ARTESA DE SEGRE Fun: toE1 l MOBILIARI URBÀ
+
+130626-01.2
+
+<!-- pàgina 2 -->
+
+2 CONDUCTES POLIETILÉ 63 MM B2
+
+4 CONDUCTES POLIETILÉ 110 MM B2
+
+6 CONDUCTES POLIETILÉ 110/63 MM B3
+
+CANALITZACIÓ EN VORERA
+
+L
+
+dl
+
+ses 15 / 1ols H
+
+16 113 j 46
+tas"
+
+Q) Excavació i rebliment de terres
+
+G) Sauló o sorra fina
+
+0) Tub de polietilé doble paret Dext 683 mm
+G) Cinta de senyalització
+
+G) Cinta de plàstic
+
+CANALITZACIÓ EN VORERA
+
+Oga
+D
+
+d
+
+d
+
+2
+
+5
+
+ns
+
+—
+sp 22 l 15 J4olsl H
+
+O Excavació i rebliment de terres
+
+Q) Sauló o sorra fina
+
+0) Tub de polietilé doble paret Dext 110 mm
+G) Cinta de senyalització
+
+G) Cinta de plàstic
+
+CANALITZACIÓ EN VORERA
+
+58.3
+
+283 l 15 J 40/58) Ò
+
+si
+
+9) 22 19
+
+O Excavació i rebliment de terres
+
+G) Sauló o sorra fina
+
+0) Tub de polietilé doble paret Dext 110/63 mm
+G) Cinta de senyalització
+
+G) Cinta de plàstic
+
+2 CONDUCTES POLIETILÉ63 MM B2
+
+4 CONDUCTES POLIETILÉ 110 MM B2
+
+6 CONDUCTES POLIETILÉ110/63 MM B3
+
+60
+
+CANALITZACIÓ EN CALÇADA
+
+16.3
+
+OE .
+
+88468 5
+11.7) 411.7
+
+O Excavació i rebliment de terres
+
+G) Formigó prisma HM-15
+
+G) Tub de polietilé doble paret Dext 63 mm
+G) Cinta de senyalització
+
+CANALITZACIÓ EN CALÇADA
+
+60
+
+dal als
+
+8/1 11 4 ERO)
+
+O Excavació i rebliment de terres
+
+QG) Formigó prisma HM-15
+
+G) Tub de polietilé doble paret Dext 110 mm
+G) Cinta de senyalització
+
+CANALITZACIÓ EN CALÇADA
+
+60
+
+RR
+
+to
+—at
+— o.
+—NI
+BC
+Elo
+, x
+
+Q) Excavació i rebliment de terres
+
+Q) Formigó prisma HM-15
+
+0) Tub de polietilé doble paret Dext 110/63 mm
+G) Cinta de senyalització
+
+ENGINYER DIRECTOR DEL PROJECTE:
+
+PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/50 PLÀ PARCIAL URBANÍSTIC SUD-8 14.4 ABRIL 2016
+SUD 8 ROC DEL CUDÓS SUBSTITUIT PER: DETALLS TELECOMUNICACIONS EROSIÓ
+DIN—A3 — 1/100 ARTESA DE SEGRE IE (sotac. ora
+HATrEn .
+
+<!-- pàgina 3 -->
+
+FONAMENTACIÓ PUNTS DE LLUM
+
+Esc: 1/20
+
+Ll
+
+x
+
+d
+
+TERRA — T,ç -
+
+fGGAl 118
+
+8
+UNA —
+9
+
+CABLE 06/1RV
+
+EI
+0.60
+PLANTA
+CAIXA DE CONNEXIONS ESTANCA — RA rusiie
+
+PUNT DE POSTA A TERRA
+
+—
+
+M:20. CABLE TERRA 35 mm2 Cu
+
+CABLE ixiGmm2 Cul
+
+"ib de 9 Gamm.
+VORERA
+LÍNIA DE TERRA AMB
+PERNS 20 MM 8 h CABLE DE 35 mm2 Cu.
+8 FORMIGÓ H-150.
+080 PIQUETA DE TERRA
+SECCIÓ
+LLUMINÀRIA XSPR
+XSPA LED Street Light
+ve dé my
+0.085 8 c 5
+—————.-
+F—l-—
+/
+COLUMNA Feu CO an
+TRONCOCÒNICA 6m ae"
+
+Esc: 1/20
+
+BTCA1- RASA TIPUS PAS VORERA AMB PROTECCIÓ
+TUBULAR. 1 CIRCUIT
+
+Escala 1:10. Cotes cm
+
+Escala 1:10 Cotes cm.
+
+ACABAT SUPERFICIAL CORRESPONENT
+
+70
+70
+
+BTCA2- RASA TIPUS PAS VORERA AMB PROTECCIÓ
+TUBULAR DE 50
+
+ACABAT SUPERFICIAL CORRESPONENT
+
+RASA NORMAL
+Esc: 1/20
+
+REPLÈ AMB MATERIAL
+SELECCIONAT
+
+CINTA SENYALITZADORA
+EMAS 7
+
+SORRA
+
+CABLE TERRA 35 mm2 Cu
+
+RASA PAS SOTA VIAL
+Esc: 1/20
+
+REPLÈ AMB MATERIAL
+SELECCIONAT
+
+FORMIGÓ HM-15.
+
+CABLE Cu DE 35 mm2
+
+La
+A
+
+e
+
+3/0,
+I
+ó
+
+É
+
+4
+
+Al — SORRA
+
+PLACA SENYALITZACIÓ PVC
+
+C. Subt. 3x1x24021x150 Al RV 0.8/1 RV.
+
+CAIXA DE PAVIMENT
+
+0.80
+
+BTCA3- RASA TIPUS PAS VORERA SENSE PROTECCIÓ
+TUBULAR. 1 CIRCUIT
+
+Escala 1:10. Cotes cm.
+
+ACABAT SUPERFICIAL CORRESPONENT
+
+TERRA COMPACTADA
+
+ARQUETA 40 x 40
+
+ARQUETA 60 x 60
+
+Esc: 1/20
+
+Tapa i marc de fosa
+
+0.60
+
+4.00
+
+Esc: 1/20
+
+PAVIMENT PASSEIG Tapa i marc de fosa
+
+RR
+
+0.80
+
+Tapa
+
+0.40
+
+Escala 1:10. Cotes cm.
+
+ACABAT SUPERFICIAL CORRESPONENT
+
+90
+
+C. Subt. 3x1X24021x150 Al RV 0.811 RV.
+
+TAP:
+
+BTCA4- RASA TIPUS PAS CARRER
+
+TERRA COMPACTADA
+
+Tapa
+
+PAVIMENT PASSEIG
+
+NJ
+
+QS
+
+AS
+
+RS
+RSSASI
+
+SORRA
+
+0.60
+
+PLACA SENYALITZACIÓ PVC
+
+TOTXO Cia. ELÈCTRICA
+C. Subt. 341224071x150 Al RV 0.8/1 RV
+
+ACABAT SUPERFICIAL CORRESPONENT
+TERRA COMPACTADA
+
+BTCAS5- RASA TIPUS PAS VORERA SENSE PROTECCIÓ
+TUBULAR. 2 CIRCUITS
+
+Escala 1:10 Cotes cm.
+
+DETALL PRESA DE TERRA
+Esc: 1/25
+
+CABLE VV 1x16mm2 750V
+VIA Flexible
+
+GRAPA
+
+2.00
+
+CABLE DE Cu NU
+DE 1 x35mm2,
+
+2 CIRCUITS
+
+Escala 1:10 Cotes cm.
+
+ACABAT SUPERFICIAL CORRESPONENT
+
+TERRA COMPACTADA
+
+90
+
+FORMIGÓ
+
+C. Sub, 3x1x240:1x150 Al RV 06/1 RV
+
+BTCA6- RASA TIPUS PAS CARRER
+
+TUBULAR POLIETILÉ 9160.
+
+ENGINYER DIRECTOR DEL PROJECTE:
+
+PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/50 PLÀ PARCIAL URBANÍSTIC SUD-8 Mu RE EUR
+SUD 8 ROC DEL CUDÓS SUBSTITUIT PER: DETALLS ENLLUMENAT, B.T. N PROJECTE:
+DIN—A3 — 1/100 ARTESA DE SEGRE Ra tora re
+
+ETTEn
+
+<!-- pàgina 4 -->
+
+MUNTATGE VENTOSA
+
+SECCIÓ Los
+
+FORMIGÓ H-100
+
+——— 0.90 i
+
+PLANTA
+
+aprox. 0.40,
+—
+
+ESCALA 1/20
+
+MUNTATGE HIDRANT SOTERRAT TIPUS 1
+
+HIDRANT D'ARQUETA
+
+COLZE 909 AMB BASE
+
+ARQUETA I TAPA
+
+CORBA "S" DE REGLATGE Ç
+
+VÀLVULA
+TE
+
+BASE DE FORMIGÓ
+
+MUNTATGE VÀLVULA DESCARREGA
+
+060
+q— 050 4
+
+SECCIÓ
+
+BOCA DE REG 45 mm
+
+COLLARÍ
+
+ESCALA 1/20
+
+o 2,
+
+.12,
+
+ESCALA 1/20
+
+MUNTATGE HIDRANT SOTERRAT TIPUS 2
+
+HIDRANT D'ARQUETA
+
+ARQUETA I TAPA
+
+VÀLVULA
+TE
+
+COLZE 909 AMB BASE
+BASE DE FORMIGÓ
+
+MUNTATGE BOCA REG
+HORITZONTAL 45mm
+
+AIGUA SOTA VIAL
+Esc: 1/20
+
+ENLLAÇ PER TUB DE PE O 1"1/4
+
+Replè material seleccionat
+procedent d'excavació
+
+Tub PEAD 9 315 mm.
+
+MUNTATGE HIDRANT SOTERRAT TIPUS 3
+
+HIDRANT D'ARQUETA
+
+COLZE 909 AMB BASE
+
+BOCA DE CLAU
+
+ALLARGADORA
+
+CORBA 'S" DE REGLATGE
+
+VÀLVULA
+
+BASE DE FORMIGÓ
+
+RASA PROTECCIÓ PASSOS
+
+RASA NORMAL CONDUCCIÓ AIGUA
+Esc: 1/20
+
+Replè material seleccionat
+procedent de l'excavació
+
+MUNTATGE HIDRANT SOTERRAT TIPUS 4
+
+HIDRANT D'ARQUETA
+
+BOCA DE CLAU
+
+ALLARGADORA
+
+Ç
+
+VÀLVULA
+TE
+
+COLZE 909 AMB BASE
+BASE DE FORMIGÓ
+
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+À í 14.2 ABRIL 2016
+o ERa . : - . CAl- L
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ rar DIN 1/50 PLA PARCIAL URBANISTIC SUD-8 DETALLS ABASTAMENT AIGUA POTABLE, REG I INCENDIS EE
+SUD 8 ROC DEL CUDÓS i DIN—A3 — 1/100 ARTESA DE SEGRE i
+IE — FULL: 1 DE 1 130626—01.2
+
+<!-- pàgina 5 -->
+
+DETALL EMBORNAL (sifònic)
+
+Esc: 1/20
+
+8 —
+
+PLANTA
+
+0.70 j zd0 0.70
+T
+
+(70x35)
+89
+NIVELL CALÇADA d 8
+Gi QREIXA DE FOSA 70X35X4
+RIGOLA n
+air
+osol
+151. Ei El
+El
+Íl FORMIGÓ HM-15
+e
+e
+s B a
+Sl 100 /J l as
+8
+SECCIÓ A-A'
+
+DETALL ESCOMESES AIGUES RESIDUALS I PLUVIALS
+
+Esc: 1/20
+
+TUB PEAD 6200 mm
+
+TUB PEAD 4200 mm
+
+SECCIÓ B-B'
+
+DETALL TAPA POU DE REGISTRE E-600
+
+MITGERA
+
+FAÇANA A VIAL
+
+SECCIÓ LONGITUDINAL XARXA CLAVEGUERAM
+
+LES TAPES
+
+DERIVACIÓ A 45"
+
+TUB PEAD 8200 mm
+CONNEXIÓ A XARXA CLAVEGUERAM
+
+Esc: 1/20
+
+44,90
+
+2,40
+
+0,90
+
+40,00
+
+e—
+
+Esc: 1/10
+
+TAPA I MARC DE FOSA MODEL "ESTANCA'
+
+PORTARAN LA INSCRIPCIÓ
+
+"RESIDUALS: O "PLUVIALS"
+
+VAL 83 Pdt
+
+TUB PEAD RESIDUALS 33 Pdt
+
+TUB PEAD PLUVIALS 33 Pat
+
+Realiztada en fundició dàctil, cumpleix
+amb les prescripcions de la Norma
+Europea EN-124.
+
+Clase D— 400. Per us en carrers i
+carreteres.
+Revestida amb pintura negra.
+
+Superfície metàlica antilliscant.
+
+Estanqueitat certificada per INTEMAC,
+tant en el interior com en el exterior,
+aguantant presions superiors a 1 Xp/em.
+
+Marc provist de junta d' elastòmer
+Tanca: deixar caure la tapa sobre la
+base i roscar a fons els tres cargols d
+acer inoxidable M10, conseguint un
+conjunt totalment hermètic.
+
+Zona de instalació: calçados, carrers
+peatonals, àrees de estacionamient.
+
+RASA TIPUS TUB SANEJAMENT I PLUVIALS
+
+Esc: 1/20
+
+NN
+
+N
+
+3,90
+
+N
+
+4
+
+R
+LD
+
+Y
+
+X
+
+XY
+
+No
+
+RC
+
+No
+
+RR
+IV,
+
+NN
+
+Na
+
+R
+2
+
+RN
+
+R
+
+S
+
+J
+A
+
+Re
+
+NN
+
+SY
+
+a
+
+XV
+
+F
+XX
+
+NIVELL VIAL
+
+REPLÈ DE TERRES SELECCIONADES
+mn PROCEDENTS D'EXCAVACIÓ.
+
+H32,40
+
+TUB PEAD RESIDUALS
+
+ee
+
+SORRA
+r TUB PEAD PLUVIALS
+El
+i
+o)
+El
+R)
+6
+El
+R)
+6
+- —L
+El
+cl
+
+PROMIG EXCAVACIÓ RASA CLAVEGUERA 3,90 m
+
+PO7- POU DE SALT REGISTRABLE PREFABRICAT PER A TUB CIRCULAR
+
+Escala - 1:25
+Cotes en cm.
+
+TAPA I BASTIMENT TIPUS CC-155
+
+ez PY S
+
+ANELL SUPERIOR
+600
+
+1000
+
+ANELLS INTERMEDIS
+
+FORMIGÓ
+
+BASE
+
+230
+
+SECCIÓ B-B' LLAMBORDINS GRANÍTICS
+
+FORMIGÓ Re 150 hg/em"
+
+TUB PEAD RESIDUALS 33 Pat
+
+VIAL 83 Pat
+
+SECCIÓ A-A'
+
+FORMIGÓ
+
+FORMIGÓ
+
+1000
+1195
+
+SECCIÓ ANELL SUPERIOR
+
+- Anells intermedis longitud màxima 1.00 metro
+
+- Per profunditats variables, longitud anells intermedis 0.10, 0.25 i 0.50 metres.
+- Compensar petites diferencies d'alçada en el ajust del marc i anell superior.
+
+2,40
+
+TUB PEAD PLUVIALS 3Z Pdt
+
+43,30
+
+TUB PEAD RESIDUALS 0315
+
+TUB PEAD PLUVIALS 0315
+
+- La base haurà de construir-se segons comanda, segons posicions de l'escomesa.
+
+ENGINYER DIRECTOR DEL PROJECTE:
+
+20,00
+PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+a À í 14.1 ABRIL 2016
+- i il i — Cd. et DIN—A1- vòri - :
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ era vàries PLÀ PARCIAL URBANISTIC SUD-8 DETALLS CONSTRUCTIUS. AIGUA POTABLE i SANEJAMENT rere
+SUD 8 ROC DEL CUDÓS 5 Crea ciaeries ARTESA DE SEGRE i
+— FULL: 1 DE 2
+HErrn 130626—01.2
+
+<!-- pàgina 6 -->
+
+h x v u
+N
+- 46539750 4639750 i 463975 4639750 a
+Llegendà:
+ENJARDINAMENT - MOBILIARI URBÀ
+Arbre caducifoli (a determinar)
+N EI Banc mides 200x40 cm
+1 6) Paperera
+X i
+I
+X I j
+N N i
+N l l I
+X i i
+N i
+N : i i i
+N si S N i i o
+8 8 i 8
+. go i I 8
+Le) dis i i i o
+l I I /
+00 ant Ys 4639700 4 539700 i i i Ys 539700 us
+X Vi i i
+i i i
+I , I I
+i j
+RI li I
+Ú NM)
+Ú i /
+i ú X
+Ú : 1
+i NY
+/ Ll
+PROJECCIÓ 1 SISTEMA DE REFERENCIA
+as — ROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONAL (HAYFORD)
+ISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAT—70260
+OTES REFERIDES AL NIVELL MIG DEL MAR A ALACANT
+N — — CORBES DE NIVELL CADA METRE.
+Ro.
+El El El
+x Tel o
+El El 3 S
+he) he) he) qx he)
+. . —— AN Ú
+— A
+- 4639650 - 50 7 Ys 463 0 ya l xi RI Q l
+—
+Dl
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 es PLANTA ENJARDINAMENT — MOBILIARI URBA ABRIL 2016
+SUBSTITUIT PER: N' PROJECTE:
+4 SUD 8 ROC DEL CUDÓS DIN—A3 £ 1/500 ARTESA DE SEGRE FULL: 3 DE 3 130626-01.2
+
+<!-- pàgina 7 -->
+
+3538450
+338500
+
+Fi
+538600
+
+X-
+X-
+
+Y- 4639650
+
+- 50 , — Y- 46390 —Yy—
+
+Llegenda:
+
+N A r
+N , NN ENJARDINAMENT - MOBILIARI URBÀ
+A
+
+Arbre caducifoli (a determinar)
+
+EI Banc mides 200x40 cm
+0) Paperera
+
+450
+58500
+585:
+
+X-
+
+4659600
+
+YS - YS 4639600
+
+El
+
+X
+
+PROJECCIO 1 SISTEMA DE REFÈRENYIA N
+
+PROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONXL (HAYFORD) N,
+
+SISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAN—702Q0 N N
+COTES REFERIDES AL NIVELL MIG DEL MAR A ALACÀNT N
+CORBES DE NIVELL CADA METRE. NN
+
+o h o
+9)
+2 XoN
+co N co co co
+Mn N, Mn he) Mn
+Le) N, Le)
+
+Ll
+
+l
+xX
+
+X
+ll YS 46359550 ll YE 46359550 vi 0 46
+
+LD
+
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: D PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN-AI- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 EE P ABRIL 2016
+mem PER LANTA ENJARDINAMENT — MOBILIARI URBÀ ERGECT
+SUD 8 ROC DEL CUDÓS DIN—A3 — 1/500 ARTESA DE SEGRE
+- - LES CES El 130626-01.2
+
+<!-- pàgina 8 -->
+
+N
+
+: 7
+
+N
+0
+
+Q
+
+1)
+N N o
+
+A
+
+pp 7)
+
+Llegenda:
+
+ENGINYER DIRECTOR DEL PROJECTE:
+
+JUNTA DE COMPENSACIÓ
+
+SUBSTITUEIX A:
+
+ESCALES:
+
+TÍTOL DEL PROJECTE:
+
+DESIGNACIÓ DEL PLÀNOL:
+
+PLANTA ENJARDINAMENT — MOBILIARI URBÀ
+
+DATA:
+ABRIL 2016
+
+N' PROJECTE:
+
+<!-- pàgina 9 -->
+
+- 46539750
+
+N 4639750
+
+NM UM AMI 1
+i
+RASA PROTECCIÓ PASSOS
+RASA NORMAL CONDUCCIÓ GAS GAS SOTA VIAL
+Esc: h:1/20 (DIN A-1) Esc: h:1/20 (DIN A-1) A)
+h:1/40 (DIN A-3) h:1/40 (DIN A-3)
+I)
+—- I Caixa paviment o
+i et ce lament
+N N Tub projectat EE PED E SS dm
+h Tub projectat
+N 2 S N Ec SS El
+S el LLIT DE SORRA o
+co I co
+hel hel i hel
+he) Le) i he)
+, I 4
+i I
+00 ant Y- 46359700 4 593700 i Y- 539700 us
+h) Ç
+i
+I i
+j
+I /
+i I
+i i /
+i Q /
+Ú b
+I 8 l
+NY
+I
+j PROJECCIÓ 1 SISTEMA DE REFERENCIA
+/ as — ROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONAL (HAYFORD)
+ISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAT—70260
+OTES REFERIDES AL NIVELL MIG DEL MAR A ALACANT
+— — CORBES DE NIVELL CADA METRE.
+Es
+Es 8 8 NN :
+el o o
+x Tel o
+co co co
+hel hel hel hel
+he) he) he) qx he)
+Ú —— DS Ú
+x x sl an x
+—— -—
+- 4639650 - 50 , 7 Ys 4638850 lo l xi las Q
+—
+—
+Le A
+y A AN DN
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1250 PLÀNPARCIAL URBANÍSTIC SUD-8 es p . ABRIL 2016
+a LANTA XARXA GAS i DETALLS CONSTRUCTIUS PROJECTE
+SUD 8 ROC DEL CUDÓS DINCA3 — 1500 ARTESÀ DE SEGRE
+— FULL: 3 DE 3
+mn 130626-—01.2
+
+XARXA DE GAS PROJECTADA
+
+Previsió de xarxa de gas 6 a determinar segons
+
+companyia subministradora
+
+EE Protecció pas de vial
+
+<!-- pàgina 10 -->
+
+538600
+
+338450
+D
+z 338500
+P
+
+nda:
+XARXA DE GAS PROJECTADA
+
+xX
+z 50 , n YS 4659890 —— l — 46359650
+a Previsió de xarxa de gas $ a determinar segons
+
+companyia subministradora
+
+N ) EE Protecció pas de vial
+
+: AA MN AN
+
+RASA PROTECCIÓ PASSOS
+
+- RASA NORMAL CONDUCCIÓ GAS GAS SOTA VIAL
+: Esc: h:1/20 (DIN A-1) Esc: h:1/20 (DIN A-1)
+h:1/40 (DIN A-3) h:1/40 (DIN A-3)
+I)
+
+Vorera
+
+Caixa paviment -
+
+Replè material seleccionat. XY
+procedent de l'excavació
+
+Sorra
+
+Replè material seleccionat
+procedent de l'excavació
+
+Tub projectat
+La Tub PEAD 6 315 mm
+Tub PEAD 8 ss mm ò
+
+Tub projectat
+LUT DE SORRA
+
+450
+58500
+585:
+
+X-
+
+4659600
+
+YS - YS 4639600
+
+a LL
+I X
+L
+El
+N
+PROJECCIÓ 1 SISTEMA DE REFÈRENVIA N
+PROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONXL (HAYFORD) N,
+SISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAN—702Q0 N N
+COTES REFERIDES AL NIVELL MIG DEL MAR A ALACÀNT N
+CORBES DE NIVELL CADA METRE. NN
+
+o h o
+9) o 9)
+: NN 2 Ó
+hel N hel
+Le) N, Le)
+I N I e
+xX N
+
+X
+ll YS 46359550 ll YE 46359550 0
+
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: D PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ OIN—At- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 122 P ABRIL 2016
+Lema EF LANTA XARXA GAS i DETALLS CONSTRUCTIUS SERGECT
+SUD 8 ROC DEL CUDÓS Lleis ARTESA DE SEGRE
+— FULL: 2 DE 3
+le 130626-01.2
+
+<!-- pàgina 12 -->
+
+N hJ v I
+N
+- 46539750 N 4639750 i 463975 Ys 4659750 a
+I da:
+TELECOMUNICACIONS - PROJECTAT N
+Escomesa telefonia J 63mm.
+, Prisma telefonia Z 110mm.
+N N Prisma telefonia S 110mm. t tritub
+N La Pedestal armari per a escomeses
+i .
+Arqueta tipus "M" escomeses
+N a Arqueta tipus "H"
+N
+X I j
+N 1
+N l l I
+X i i
+N i
+N : i i i
+N si S N i i o
+9) o o
+IX un i i i I o
+co co
+hel hel i 1 hel
+i ol I AC :
+i i i
+I I Ú Ú
+x i i i i x
+00 ant Ys 4639700 j 4 539700 i i Ys 539700 us
+X Ç i es
+i
+i
+j
+i A
+1 I
+I i / /
+i Q
+Ú i 1
+j NY
+/ Ll
+j PROJECCIÓ 1 SISTEMA DE REFERENCIA
+/ as — ROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONAL (HAYFORD)
+ISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAT—70260
+OTES REFERIDES AL NIVELL MIG DEL MAR A ALACANT
+N — — CORBES DE NIVELL CADA METRE.
+Ro.
+El El El
+x Tel o
+El El 3 S
+he) he) he) qx he)
+. . —— AN Ú
+— A
+- 4639650 - 50 6 — y- 463 yY l xi RN Q l
+—
+NY:
+Le Dl
+/ X Ni
+A ) A AN DN
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 ES PLANTA XARXA TELECOMUNICACIONS ABRIL 2016
+SUBSTITUIT PER: N' PROJECTE:
+4 SUD 8 ROC DEL CUDÓS DIN—A3 £ 1/500 ARTESA DE SEGRE FULL: 3 DE 3 130626-01.2
+
+<!-- pàgina 13 -->
+
+3538450
+
+450
+
+PROJECCIO I SISTEMA DE REFÈRENÇIA N
+
+PROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONAL (HAYFORD) N
+SISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAR-702Ç0 h
+
+COTES REFERIDES AL NIVELL MIG DEL MAR A ALACÀNT N
+
+CORBES DE NIVELL CADA METRE. NN
+
+538450
+
+l
+xX
+
+ll YS 46359550
+
+Ll
+
+ENGINYER DIRECTOR DEL PROJECTE:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319
+
+PEL CONSULTOR:
+
+ETEn
+
+XS 3358500
+Fi
+
+Ys 4635
+o
+e
+
+le)
+o
+9)
+5)
+Ú
+xX
+
+Y-—
+
+Y
+NS)
+RX
+
+El
+El
+he)
+I
+Xx
+
+ll YE 46359550
+
+PEL PROMOTOR:
+
+JUNTA DE COMPENSACIÓ
+SUD 8 ROC DEL CUDÓS
+
+538600
+
+X-
+
+Y- 4639650
+
+TELECOMUNICACIONS - PROJECTAT
+
+Escomesa telefonia S 63mm.
+Prisma telefonia Z 110mm.
+
+Prisma telefonia S 110mm. t tritub
+Ll Pedestal armari per a escomeses
+
+Arqueta tipus "M" escomeses
+
+El Arqueta tipus "H"
+
+585:
+
+- YS 4639600
+
+55
+
+SUBSTITUEIX A:
+
+SUBSTITUIT PER:
+
+ESCALES: TÍTOL DEL PROJECTE:
+
+PLÀ PARCIAL URBANÍSTIC SUD-8
+ARTESA DE SEGRE
+
+DIN—A1- 1/250
+DIN—A3 — 1/500
+
+4659600
+
+co
+Lel
+
+LD
+
+46
+
+N' PLÀNOL:
+11.2
+
+FULL: 2 DE 3
+
+DESIGNACIÓ DEL PLÀNOL:
+
+PLANTA XARXA TELECOMUNICACIONS
+
+DATA:
+ABRIL 2016
+
+N' PROJECTE:
+130626—01.2
+
+<!-- pàgina 14 -->
+
+RCIAL URBANÍSTIC SUD-8
+
+—hg,
+
+NI
+
+<!-- pàgina 15 -->
+
+Rv 4x6mm:
+
+32m Q LS Rv 4x6mm:
+30m Rv 4x6mm: Rv 4x6mm: Rv 4x6mm:
+2
+45m 45m 45m Rv 4x6mm
+Da 9 o LA De 46m
+v rai v y a 05 xi
+s , AS
+9 x R
+xv Qe
+N
+had
+Rv 4x6mm: Rv 4x6mm: Rv 4x6mm: Rv 4x6mm:
+35m 45m 45m 45m
+Rv 4x6mm-"
+2
+32m R 3 Rv 4x6mm
+v 4x6mm
+45m
+45m
+N
+R
+S
+S o
+NM
+PROTECCIÓ CONTRA SOBRETENSIONS
+PERMANENTS I TRANSITÒRIES
+1 13/58 7
+EMAS GA
+15A
+2 146 j8
+13 (5 17 es
+NLT lorM v
+15A
+2 14 l6 j8
+DI 9 5 0.03 A GA
+PD) o. 1 1 LO l RELLOTGE ASTRONÒMIC SL
+(D o 3 o
+O- 2 REGULADOR ——
+o 1
+P Rv 4x6mmf
+RVIn o- 8
+o 40m
+LLL
+I I IES o
+63 A
+2 14 J6 I
+4x1x16 cl I I I 40A 300mA 40A 300mA 40A 300mA
+RV 0,6/1Rv
+NRST i
+ESCOMESA 10A GA 10A
+3x400/230 V
+N R S T N R S T N R S T
+SORTIDA N2 1 SORTIDA N2 2 SORTIDA N2 3
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.:12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/50 PLÀ PARCIAL URBANÍSTIC SUD-8 ce: RERLL ENS
+CEIC EE CL EES SUBSTIUT PER ONCAS — 1/0 LGARTESA DE SEGRE rs XARXA ENLLUMENAT. ESQUEMA UNIFILAR I QUADRE COMAND. ç RE ,
+
+<!-- pàgina 16 -->
+
+- 46539750 N 4639750 i
+
+N
+o
+o
+el
+El
+el
+al
+
+EI:
+
+XARXA PROJECTADA
+
+—————— Tub reserva sense línia
+
+8L1 Punt de llum columna tronco cònica 6m i
+lluminària JCH-250/CC 70 vv VSAP
+
+4 Piqueta posta a terra 2,0m.
+
+CJ Arqueta 60x60x100cm.
+
+a Arqueta 40x40x60cm.
+
+Línia enllumenat CU-4x6 RV 0.6/1Rv en tub
+Corrugat Z63mm - cable posta a terra 35 mm" Cu nu
+
+ea Protecció pas carrers amb N línies 4 1 tub PEAD 90 mm formigonat
+
+T
+i
+l I
+8 N i El
+2 i i 8
+he) i I a
+i i I o
+Ú i i I I o Ú
+L9 ) i us
+00 ant Ys 4639700 i 4 39700 i Ys j 4638700 7 i)
+L8 Ú i
+i
+i j
+l /
+i
+/
+l Q /
+I 10
+I o
+i $
+i
+/ L7 NY
+I
+i
+j PROJECCIÓ 1 SISTEMA DE REFERENCIA
+/ as ROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONAL (HAYFORD)
+ISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAT—70260
+OTES REFERIDES AL NIVELL MIG DEL MAR A ALACANT
+N — — CORBES DE NIVELL CADA METRE.
+Es
+o o Ò o
+2 A sl 8
+El El ao SS S
+he) he) he) o qx he)
+N i —— SS L
+DV 11 hi — SS hi
+—
+—
+—
+Le A
+A ) A AN DN
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 (es PLANTA XARXA ENLLUMENAT ABRIL 2016
+SUD 8 ROC DEL CUDÓS Dits Leni OA3 — ARTESA DE SEGRE N' PROJECTE:
+DIN—AS — 1/800 Es DIES Ll 130626-01.2
+EHTEN .
+
+<!-- pàgina 17 -->
+
+3538450
+
+450
+
+PROJECCIO I SISTEMA DE REFÈRENÇIA
+
+SISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAR-702Ç0
+
+N
+PROJECCIO UTM FUS 31 ELIPSOIDE LOCAL cant de YFORD) N
+
+N
+COTES REFERIDES AL NIVELL MIG DEL MAR A ALACÀNT N
+
+CORBES DE NIVELL CADA METRE. NN
+S Lc
+9)
+Es ON
+El N
+Le) N,
+I NN,
+x
+
+ll YS 46359550
+
+ENGINYER DIRECTOR DEL PROJECTE:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319
+
+PEL CONSULTOR:
+
+ETEn
+
+338500
+VV
+Fi
+
+Ys 4635
+o
+L6
+e
+le)
+o
+Es
+Le)
+I
+Y-—
+Y
+X
+NS)
+RX
+El
+El
+he)
+I
+Xx
+
+ll YE 46359550
+
+PEL PROMOTOR:
+
+JUNTA DE COMPENSACIÓ
+SUD 8 ROC DEL CUDÓS
+
+L12
+
+L5
+
+$
+4
+
+13
+
+SUBSTITUEIX A:
+
+SUBSTITUIT PER:
+
+co
+he)
+L4
+C 0
+ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+DIN—At- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 CE ABRIL 2016
+
+DIN—A3 — 1/500
+
+P) 4
+enda: SsFqGmQRyl EX xx 5
+1 XARXA PROJECTADA
+Punt de llum columna tronco cònica 6m i
+
+8.1 lluminària JCH-250/CC 70 vv VSAP
+
+4 Piqueta posta a terra 2,0m.
+CJ Arqueta 60x60x100cm.
+a) Arqueta 40x40x60cm.
+
+Línia enllumenat CU-4x6 RV 0.6/1Rv en tub
+Corrugat Z63mm -Y cable posta a terra 35 mm Cu nu
+
+ea Protecció pas carrers amb N línies t 1 tub PEAD 90 mm formigonat
+
+Tub reserva sense línia
+
+585:
+
+X:
+nn
+qe
+
+- YS 4639600
+
+ts 4639600
+
+PLANTA XARXA ENLLUMENAT N' PROJECTE:
+
+ARTESA DE SEGRE
+FULL: 2 DE 3 130626—01.2
+
+<!-- pàgina 18 -->
+
+XARXA PROJ
+
+cònica 6m i
+0/CC 70 vv VSAP
+
+umna tronco
+
+si
+ol
+OL
+
+l 52
+
+m
+ria JC
+
+CTAD:
+t de
+
+c
+
+LL c
+
+Pu
+lluminà
+
+1 tub PEAD 90 mm formigonat
+
+5
+c
+5
+6)
+N
+E
+o E
+2 o
+c Ó
+o g
+238
+er o
+as GC Q
+o gç C
+Es qu El
+. SS 8 Z
+€ ea
+o oQ L E£
+T RX DD qg CG
+NE SS Q c
+co E 54 ÒO P o
+EÈ OO O I" 0
+co GO È
+Lc OL E€ Q
+GS XC gç ò 5
+0 O CÇ
+Soro o o
+SES 8 SL
+Gos is o
+cC CG 56
+SSE8s o 8 $
+o DL Q od
+so sSeE es ço
+I ar o 5
+CL La o a -—
+Da) ,
+
+/
+
+Va
+
+LI a o i
+3 8 88
+
+IC SUD-8
+
+<!-- pàgina 19 -->
+
+- 46539750
+
+538450
+
+4639750
+
+ant Y- 4639700 N
+
+Dret
+
+538500
+
+4639750
+
+N
+
+SERVEIS PROJECTATS
+
+N
+n
+—
+PS
+-
+
+SERVEIS EXISTENTS
+MT AERIA
+
+Centre transformador projectat
+
+Centre transformador existent
+
+Empalmaments
+
+ADU (Armari de Distribució Urbana)
+
+CDU (Caixa de Distribució Urbana)
+
+Suport de formigó
+Conversió A/S
+
+Protecció pas de vial
+
+I
+
+4654700 I
+i i
+
+RS
+
+I
+o
+
+La
+
+PROJECCIÓ 1 SISTEMA DE REFERENCIA
+
+OJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONAL (HAYFORD)
+
+Ri
+ISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAT—70260
+OTES REFERIDES AL NIVELL MIG DEL MAR A ALACANT
+
+CORBES DE NIVELL CADA METRE.
+
+538600
+
+Es
+Es 8 8 NN :
+el o o
+x Tel o
+co co co
+hel hel hel hel
+he) he) he) qx he)
+Ú Ú —— AN Ú
+x x sl an x
+—— go
+- 4639650 - 50 , Ys 4638850 lo l xi las Q l
+—
+Le A
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 Es p 0 ABRIL 2016
+ós SUBSTITUIT PER: LANTA XARXA BAIXA TENSI NERORC IE
+SUD 8 ROC DEL CUDI DIN—A3 — 1/500 ARTESA DE SEGRE FULL 30€ 3
+
+FEFEn 130626—01.2
+
+<!-- pàgina 20 -->
+
+Res 8 / 8
+J
+- 50 , Y- 46330 YyY
+ma. II
+À Centre transformador projectat
+N È N Centre transformador existent
+Q
+La Ag JJ Empalmaments
+ha. ADU (Armari de Distribució Urbana)
+CDU (Caixa de Distribució Urbana)
+LS
+I mM Suport de formigó
+e Conversió A/S
+ea — Protecció pas de vial
+$ SERVEIS EXISTENTS
+ee —— MT AERIA
+sl El
+NS el el
+sl El
+I
+
+4659600
+
+YS - YS 4639600
+
+NS)
+RA
+3 3
+PROJECCIO I SISTEMA DE REFÈRENÇIA N
+PROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONXL (HAYFORD) N,
+SISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAN—702Q0 N N
+COTES REFERIDES AL NIVELL MIG DEL MAR A ALACÀNT N
+CORBES DE NIVELL CADA METRE. a
+o h o o
+XN, : :
+co N co co co
+Mn N, Mn Mn
+Le) N, Le)
+Ú N Ú e
+Xx N Xx
+ll Ys 4639550 ll Ys 4639550 0
+NN
+X
+N
+NN
+N
+u A
+N N y
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: D PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN-AI- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 En ABRIL 2016
+nn PLANTA XARXA BAIXA TENSIÓ en
+SUD 8 ROC DEL CUDÓS : CA3 - ARTESA DE SEGRE I
+DIN—A3 — 1/500 FULL: 2 DE 3 130626-01.2
+ETA h
+
+<!-- pàgina 22 -->
+
+T N T —vy T
+i i Mega ANA A Ls :
+- 4639750 N 46359750 i 463975 Aigua potable - projectat as
+—— Canonada P.E.A.D. Z 63mm, 10 atm
+Pas de vial
+N N bd Clau de pas
+h - — Tapcec N
+4) —Hidrant H-100
+H-100
+N Arqueta de reg 40x40cm. amb clau de pas boca de reg N
+j 0) ès C ONS POR MR NTA SENYALITZADORA
+X i
+I
+X I j
+N i i
+N x N i N i i
+Ú X i i i
+N : i i i
+N o Q i i o
+D 3 i N i I :
+hel hel 1 hel
+v I i
+I i i l Ú Ú
+i I i I 1
+00 ant Y- 46359700 593700 Y- 539700 A
+V ti i i i 7) LI
+i i
+I , I
+j
+I MN '
+i I Ll I
+i / l / (D
+i
+i G E
+Ú i 1
+I
+j YÇ
+I
+j PROJECCIÓ 1 SISTEMA DE REFERENCIA
+/ as — ROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONAL (HAYFORD)
+ISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAT—70260
+OTES REFERIDES AL NIVELL MIG DEL MAR A ALACANT
+N — RoT— CORBES DE NIVELL CADA METRE.
+Ro.
+El El El
+x Tel o
+El El 3 S
+he) he) he) qx he)
+' Í —Y———— AN Ú
+— A
+- 4639650 - 50 , vs 4659800 ya l xen RI l
+—
+Le I
+A Ni
+N l y AN NN
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 ce PLANTA XARXA DISTRIBUCIÓ AIGUA POTABLE l REC ABRIL 2016
+SUD 8 ROC DEL CUDÓS an DIN—A3 — 1/5009 ab SEcRe FULL: 3 DE 3 h (3026. 01 2
+EHTEN .
+
+<!-- pàgina 23 -->
+
+3538450
+
+450
+
+PROJECCIO I SISTEMA DE REFÈRENÇIA N
+PROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONXL (HAYFORD) N
+SISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAN—702Q0 N
+COTES REFERIDES AL NIVELL MIG DEL MAR A ALACÀNT N
+
+CORBES DE NIVELL CADA METRE. NN
+
+538450
+
+l
+xX
+
+ll YS 46359550
+
+Ll
+
+ENGINYER DIRECTOR DEL PROJECTE:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319
+
+PEL CONSULTOR:
+
+ETEn
+
+338500
+
+XI
+
+YS 4639890
+
+xÀ
+QV
+Ve
+
+58500
+
+X-
+
+538500
+
+X-
+
+ll YE 46359550
+
+PEL PROMOTOR:
+
+JUNTA DE COMPENSACIÓ
+SUD 8 ROC DEL CUDÓS
+
+SUBSTITUEIX A:
+
+SUBSTITUIT PER:
+
+ESCALES:
+DIN—A1- 1/250
+DIN—A3 — 1/500
+
+e) ASS —y AN o
+Ú Aigua potable - projectat
+—— Canonada P.E.A.D. S 63mm, 10 atm
+l — 4639650
+RX — Pas de vial
+pd Clau de pas
+- — Tap cec
+CR I Hidrant H-100
+7n H-100
+
+Arqueta de reg 40x40cm. amb clau de pas boca de reg
+
+—. FOQTES DESXCONDUCCIONS GS: MI ANTZADORA
+N
+)
+i
+
+N dl
+
+385
+NS
+0
+59)
+
+4659600
+
+- YS 4639600
+
+ARTESA DE SEGRE FULL: 2 DE 3
+
+rel
+fel
+co
+o
+10)
+Ni
+TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+
+À í 8.2 ABRIL 2016
+
+PLA PARCIAL URBANÍSTIC SUD-8 PLANTA XARXA DISTRIBUCIÓ AIGUA POTABLE I REG ——
+
+150626—01.2
+
+<!-- pàgina 24 -->
+
+RCIAL URBANÍSTIC SUD-8
+
+NA
+
+<!-- pàgina 25 -->
+
+h u v u
+h
+- 4639750 N 4659750 i 465975 Ys 46359750 a
+——— Ll : N
+Canonada Pluvials Projectada de PEAD 9315 Coarrugat
+—l Escomesa pluvial projectada de PEAD 8200 Coarrugat
+8 Pou Projectat pluvial
+X
+V h
+i
+x l
+X I j
+N N i N i I
+N i i
+N I
+N : i i i
+N si S N i i o
+8 8 i 8
+co I I co
+3 CI) i I i 3
+i I i i
+, I I I )
+00 ant Y- 46359700 4 593700 i i i Y- 539700 us
+hi , I I Z
+i i i
+I , I I
+i )
+I I h I
+i Ú MN)
+j
+l Ú /
+I l /
+i o
+Ú PP1 PEAD2315 (pluviàls ) V
+I
+i NY
+/ Ll
+i PROVECCIO I SISTEMA DE REFERENCIA
+/ as — ROJECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONAL (HAYFORD)
+ISTEMA REFERENCIA CAT—70260 MODEL GEOIDE CAT—70260
+OTES REFERIDES AL NIVELL MIG DEL MAR A ALACANT
+N — — CORBES DE NIVELL CADA METRE.
+QR.
+sl 8 El
+$ El Es
+el el el SN el
+. —— AN Ú
+— A
+- 4839650 - 50 , - 463950 l — 4639650 RN l
+, ya RX
+AN
+ON
+Le Dl
+/ X NI
+Ís) AN DN
+ENGINYER DIRECTOR DEL PROJECTE: PEL CONSULTOR: PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE: N' PLÀNOL: DESIGNACIÓ DEL PLÀNOL: DATA:
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319 JUNTA DE COMPENSACIÓ DIN—A1- 1/250 PLÀ PARCIAL URBANÍSTIC SUD-8 Les PLANTA EVACUACIÓ AIGUES PLUMALS ABRIL 2016
+SUBSTITUIT PER: N' PROJECTE:
+4 SUD 8 ROC DEL CUDÓS DIN—A3 £ 1/500 ARTESA DE SEGRE FULL: 3 DE 3 130626-01.2
+
+<!-- pàgina 26 -->
+
+3538450
+
+538600
+
+Canonada Pluvials Projectada de PEAD 8315 Coarrugat
+—————. Escomesa pluvial projectada de PEAD 8200 Coarrugat
+
+450
+
+PROJECCIÓ 1 SISTEMA DE REFÈRENÇIA DM eo
+PROVECCIO UTM FUS 31 ELIPSOIDE LOCAL INTERNACIONXL (HXYFORD) NA 4
+SISTEMA REFERENCIA CAT—/70260 MODEL GEOIDE CAN-702X0 NA /
+COTES REFERIDES AL NIVELL MIG DEL MAR A ALACÀNT NC
+CORBES DE NIVELL CADA METRE. NS
+o Z A,
+ie) NO,
+I NA,
+xX N,
+
+ll YS 46359550
+
+N N
+AV
+XX N
+
+ENGINYER DIRECTOR DEL PROJECTE:
+
+ENRIC SANJUAN CABEZAS — Enginyer Camins, Canals i Ports — Col. núm.: 12319
+
+PEL CONSULTOR:
+
+ETEn
+
+8 Pou Projectat pluvial
+
+o
+o
+el
+co
+el /
+I -
+x x
+463950 —— l — 4639650
+3 Le RX
+Q Q
+COR
+DD
+B PEAD 15 (p) Ís)
+D Ex
+o
+o
+9) o)
+co co
+Le) Le
+Ú
+xX
+y B PE 5 (pluvigls) 4639600
+i
+P
+NS)
+ax
+
+P
+o
+o 9)
+0) Te)
+co co
+Mn he)
+Le)
+Ú)
+x
+
+ll Y- 4639550 -
+Li
+PEL PROMOTOR: SUBSTITUEIX A: ESCALES: TÍTOL DEL PROJECTE:
+
+JUNTA DE COMPENSACIÓ
+SUD 8 ROC DEL CUDÓS
+
+SUBSTITUIT PER:
+
+DIN—A1- 1/250
+DIN—A3 — 1/500
+
+PLÀ PARCIAL URBANÍSTIC SUD-8
+ARTESA DE SEGRE
+
+N' PLÀNOL:
+7.2.2
+
+FULL: 2 DE 3
+
+DESIGNACIÓ DEL PLÀNOL:
+
+PLANTA EVACUACIÓ AIGUES PLUVIALS
+
+DATA:
+ABRIL 2016
+
+N' PROJECTE:
+130626—01.2
+

@@ -1,0 +1,43 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--be9233"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "25208"
+titol: "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa d'aigua (BOPL 49)"
+url: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/49/20264901789.pdf"
+data: "2026-03-12"
+pdf: "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/49/20264901789.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/20896826"
+pagines: 1
+paraules: 341
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Soriguera** Pallars Sobirà 
+
+# **EDICTE** 
+
+L’alcaldia en data 06.03.2026 ha aprovat, entre altres, el padró fiscal de l’aigua de l’exercici 2026. 
+
+Els padrons fiscals s’exposen al públic per un termini de 30 dies des de l’endemà de la publicació d’aquest edicte en el Butlletí Oficial de la Província, i està a disposició dels interessats en la Secretaria de l’Ajuntament, en hores d’oficina. 
+
+D’acord amb l’establert als articles 102.3 de la Llei 58/2003, de 17 de desembre, general tributària i l’article 14.2.c) del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text refós de la Llei d’hisendes locals, es notifica col·lectivament la següent resolució, contra la qual es podrà interposar recurs de reposició, previ al contenciós administratiu, davant el mateix òrgan que l’ha dictat, en el termini d’un mes a comptar des de l’endemà de la finalització del termini d’exposició al públic dels padrons fiscals. L’esmentat recurs s’entendrà desestimat presumptament si transcorre un mes des de la seva interposició sense que es notifiqui la seva resolució. 
+
+Contra la desestimació del recurs de reposició es podrà interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Lleida, en el termini de dos mesos comptats des de l’endemà de la notificació de l’acord resolutori del recurs de reposició i si no es notifiqués cap acord resolutori, en el termini de sis mesos a comptar des de l’endemà del dia en què el recurs de reposició s’hagi d’entendre desestimat presumptament. 
+
+No obstant, es podrà interposar qualsevol altre recurs si es considera oportú. 
+
+Vilamur, a la data de la signatura electrònica, 
+
+L’alcalde, Josep Ramon Fondevilla Isus 
+
+
+Pl. Església. Sta. Maria  de Medina.  – Telf. 973.62.01.67 – Fax. 973.62.05.38 – ajuntament@soriguera..com – 25566 Vilamur **(Lleida)** 
+
+Signat per: Diputació de Lleida 
+
+Document signat per JOSEP RAMON FONDEVILLA ISÚS -  (FIRMA) en data 07/03/2026
+

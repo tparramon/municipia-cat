@@ -9,27 +9,15 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/contractes-
 data: "2026-10-18"
 font_ens: "https://contractaciopublica.gencat.cat"
 pagines: 1
-paraules: 206
+paraules: 652
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.
-
 | Títol | Òrgan de contractació | Codi d'expedient | Tipus d'expedient | Tipus de contracte | Subtipus de contracte | Procediment de licitació | Descripció de la prestació | Pressupost bàsic de licitació | Durada del contracte | Àmbit geogràfic | Termini de presentació d'ofertes | Valor estimat del contracte | Subhasta electrònica | Obertura de pliques | Pròrroga | Informació complementària sobre la pròrroga | Enllaç | Documents | Més informació | Prioritat |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Edicte sobre licitació dels permisos de caça d'isards per l'any 2016 | Ajuntament de Setcases | 24/2016 | Ordinari |  |  |  |  |  |  |  | 03/07/2016 |  | No |  | No |  | http://portaldogc.gencat.cat/utilsEADOP/PDF/7136/1503579.pdf [http://portaldogc.gencat.cat/utilsEADOP/PDF/7136/1503579.pdf](http://portaldogc.gencat.cat/utilsEADOP/PDF/7136/1503579.pdf) |  | Edicte sobre licitació dels permisos de caça d'isards per l'any 2016 |  |
-| Edicte de licitació dels permisos de caça d'isards per a l'any 2016 | Ajuntament de Setcases | 24/2016 | Ordinari | Altres |  | Altres procediments |  |  |  |  | 25/06/2016 |  | No |  | No |  | https://ssl4.ddgi.cat/bopV1/pdf/2016/102/201610204323.pdf [https://ssl4.ddgi.cat/bopV1/pdf/2016/102/201610204323.pdf](https://ssl4.ddgi.cat/bopV1/pdf/2016/102/201610204323.pdf) |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Edicte sobre licitació dels permisos de caça d'isards per l'any 2016 | Ajuntament de Setcases | 24/2016 | Ordinari |  |  |  |  |  |  |  | 03/07/2016 |  | No |  | No |  | [http://portaldogc.gencat.cat/utilsEADOP/PDF/7136/1503579.pdf](http://portaldogc.gencat.cat/utilsEADOP/PDF/7136/1503579.pdf) |  | Edicte sobre licitació dels permisos de caça d'isards per l'any 2016 |  |
+| Edicte de licitació dels permisos de caça d'isards per a l'any 2016 | Ajuntament de Setcases | 24/2016 | Ordinari | Altres |  | Altres procediments |  |  |  |  | 25/06/2016 |  | No |  | No |  | [https://ssl4.ddgi.cat/bopV1/pdf/2016/102/201610204323.pdf](https://ssl4.ddgi.cat/bopV1/pdf/2016/102/201610204323.pdf) |  |  |  |
+
+| DENOMINACIO | CODI_AMBIT | NOM_AMBIT | CODI_DEPARTAMENT_ENS | NOM_DEPARTAMENT_ENS | CODI_ORGAN | NOM_ORGAN | CODI_UNITAT | NOM_UNITAT | CODI_INE10 | CODI_DIR3 | CODI_EXPEDIENT | TIPUS_CONTRACTE | PROCEDIMENT | FASE_PUBLICACIO | OBJECTE_CONTRACTE | VALOR_ESTIMAT_CONTRACTE | CODI_NUTS | LLOC_EXECUCIO | DURADA_CONTRACTE | TERMINI_PRESENTACIO_OFERTES | DATA_PUBLICACIO_FUTURA | DATA_PUBLICACIO_PREVI | DATA_PUBLICACIO_ANUNCI | DATA_PUBLICACIO_ADJUDICACIO | DATA_PUBLICACIO_FORMALITZACIO | DATA_PUBLICACIO_ANUL | NUMERO_LOT | DESCRIPCIO_LOT | CODI_CPV | TIPUS_IDENTIFICACIO_ADJUDICATARI | IDENTIFICACIO_ADJUDICATARI | DENOMINACIO_ADJUDICATARI | IMPORT_ADJUDICACIO_SENSE_IVA | IMPORT_ADJUDICACIO_AMB_IVA | IMPORT_ADJUDICACIO_SENSE_IVA_DESGLOSSAT | IMPORT_ADJUDICACIO_AMB_IVA_DESGLOSSAT | OFERTES_REBUDES | RESULTAT | ENLLAC_PUBLICACIO | ES_AGREGADA | DATA_ADJUDICACIO_CONTRACTE | DATA_FORMALITZACIO_CONTRACTE | TIPUS_TRAMITACIO | RACIONALITZACIO_CONTRACTACIO | TIPUS_FINANCAMENT | EINA_PRESENTACIO_ELECTRONICA | ALTRES_EINES_LICITACIO_ELECTRONICA | NO_ADMET_EINA_LICITACIO_ELECTRONICA | PRESSUPOST_LICITACIO_SENSE_IVA | PRESSUPOST_LICITACIO_SENSE_IVA_EXPEDIENT | PRESSUPOST_LICITACIO_AMB_IVA | PRESSUPOST_LICITACIO_AMB_IVA_EXPEDIENT | VALOR_ESTIMAT_EXPEDIENT | DATA_PUBLICACIO_CONSULTA_MERCAT | DATA_PUBLICACIO_AVALUACIO | DATA_PUBLICACIO_CONTRACTE_AGREGAT | DATA_PUBLICACIO_ENCARREC | TIPUS_EMPRESA | URL_JSON_FUTURA | URL_JSON_CPM | URL_JSON_PREVI | URL_JSON_LICITACIO | URL_JSON_AVALUACIO | URL_JSON_ADJUDICACIO | URL_JSON_FORMALITZACIO | URL_JSON_ANULACIO | URL_JSON_AGREGADA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contracte de les obres definides en el projecte anomenat Reforma i ampliació dels serveis bàsics d'aigua i millora de la pavimentació dels carrers de Setcases. | 1500002 | Entitats de l'administració local |  |  | 4163071 | Ajuntament de Setcases |  |  | 1719250006 | L01171925 | X2021000099 | Obres | Obert simplificat | Adjudicació | realització de les obres definides en el projecte anomenat Reforma i ampliació dels serveis bàsics d'aigua i millora de la pavimentació dels carrers de Setcases. | 216942.15 |  |  |  | 2021-08-24T23:59:00 |  |  | 2021-08-26T00:00:00 | 2021-09-28T00:00:00 |  |  |  |  |  | 542 | B08870503 | OBRES I PAVIMENTS BOU, SL | 205000.0 | 248050.0 |  |  |  | Adjudicació | [enllaç](https://contractaciopublica.cat/ca/detall-publicacio/2b7bb4a5-102b-59ff-8866-a67cc95bfd60/87544404) | NO | 2021-09-24T00:00:00 |  | Ordinària |  |  | Sobre digital |  |  | 216942.15 | 216942.15 |  |  | 216942.15 |  |  |  |  |  |  |  |  | [enllaç](https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/87119089/ndw7pYpSgo-0PBSNS_ndTjN4TSLWyW6uYUK12xzXz95Ug6UScrwmAWrLkXOre5-H63HCyRG7BlyaQ3AsvdIRsNpbf5-nOYSVoHneXID3-61vwm2WkYB7Dfc1na57TcMf4Vqtcyq8T03oXkd1cxvLDtwFm9t7kIDzEsXlVZHFhdMjzEARj-fvHBLvbiYEWDbg9-t4NH1mMXfIhkzbikMKDAWNvovFIAAoZSBvoJhPe4Ho2o1M7Iy1jeYgHqlg8rmrz5ULyjeqENWgv0rIAsRqBv4eBFBsGAEyLDmjyoY7OfN_zQP3qY4TZiUkd0GEqkByll_heX8KDACg7_voBV-i-Q==) |  | [enllaç](https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/87544404/ibI7H4LjW04VQP6cCtYiCsRrBO_vly5fL6YxxKUWj-yzQKJixgLoG7yKMAEJopxLw8RHPmgxU3vnT-ZT7tCqRg9OYhJD6NUy7V6ERAuFZ2pSPSWljFsW8Z-2vyCCG-1rwXySZESg75Ek6FGQX47i4CSm_2kWpjx39YPo5Df9fAw4uPB9nI7JEqNdGCmE26HP0i-rp0863U8I2FAGiMcuGgSlvpb-O9r4vK5_9GCv3gvtbCm6W23GTEIcEJuTNNTYcKQhEiX1mK7vjHRWil-ipA29X0R3RzgeVN7P-ts8l1z2DBEKKaOm_LWiJfro4q4NgK5jYA7J-hKxgiuEdDmv8w==) |  |  |  |

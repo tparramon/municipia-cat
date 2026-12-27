@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 135
+paraules: 112
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 #### [Informació Cartografiada de Setcases – SITMUN](https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70)
 
@@ -19,22 +19,6 @@ El Sistema d’Informació Territorial Municipal – Diputació de Girona (SITMU
 
 La plataforma SITMUN és de lliure accés per la ciutadania, que pot consultar des de les dades del cadastre fins al tipus de sòl de la seva parcel·la o la xarxa viària.
 
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.
-
 | Descripció | Enllaç | Prioritat |
-|---|---|---|
-| Informació Cartografiada de Setcases – SITMUN de la Diputació de Girona | https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70 [https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70](https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70) |  |
+| --- | --- | --- |
+| Informació Cartografiada de Setcases – SITMUN de la Diputació de Girona | [https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70](https://sitmun.ddgi.cat/sitmun/visor-ddgi.jsp?app=1&ter=70) |  |

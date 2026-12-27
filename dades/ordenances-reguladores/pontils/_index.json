@@ -4,7 +4,7 @@
   "nom": "Pontils",
   "comarca": "Conca de Barberà",
   "provincia": "Tarragona",
-  "web": "http://www.pontils.altanet.org",
+  "web": "https://pontils.altanet.org",
   "slug_portal": "pontils"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/pontils/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 24,
   "amb_text": 16,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 8,
   "pagines": 79,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-ca9de3",
@@ -312,10 +314,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/402748"
   },
   {
-   "id": "OR-2012-f7af0a",
+   "id": "OR-2012-6b571a",
    "titol": "Reglament de creació i funcionament de la seu electrònica — Aprovació inicial (BOPT 63)",
    "data": "2012-03-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_008_008.pdf&0b1b4ffa1a9a2861dd1311095a02c53971ca784b67ca12277de08cde5f0b7271",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_008_008.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -323,7 +325,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_008_008.pdf&0b1b4ffa1a9a2861dd1311095a02c53971ca784b67ca12277de08cde5f0b7271 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_008_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -331,10 +333,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2012-48899a",
+   "id": "OR-2012-caf78c",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció",
    "data": "2012-03-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_007_007.pdf&4954e06ca44f7c23cedabc620025c397eb18a5dcfe74982a4f9abfec5ea08c53",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_007_007.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -342,7 +344,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_007_007.pdf&4954e06ca44f7c23cedabc620025c397eb18a5dcfe74982a4f9abfec5ea08c53 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_007_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120315/BOPT_20120315_007_007.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -369,10 +371,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/363047"
   },
   {
-   "id": "OR-2011-031953",
+   "id": "OR-2011-180b9e",
    "titol": "Pla de protecció civil — Aprovació inicial — Nevades i Incendis forestals (BOPT 166)",
    "data": "2011-07-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110720/BOPT_20110720_013_013.pdf&3221584c3a359c2797be2539d636daca13c8c8d498f6a4e011e5dbd4c981da83",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110720/BOPT_20110720_013_013.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -380,7 +382,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110720/BOPT_20110720_013_013.pdf&3221584c3a359c2797be2539d636daca13c8c8d498f6a4e011e5dbd4c981da83 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110720/BOPT_20110720_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/07/20110720/BOPT_20110720_013_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -388,10 +390,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2010-be79dd",
+   "id": "OR-2010-5a8ddf",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció — Aprovació inicial (DOGC 5732)",
    "data": "2010-10-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101011/10278060.pdf&e8315a72e8fe3268f9ba3d9f3b72fd923fb7fe1efde35022105f1aebbd060ffd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101011/10278060.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -399,7 +401,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101011/10278060.pdf&e8315a72e8fe3268f9ba3d9f3b72fd923fb7fe1efde35022105f1aebbd060ffd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101011/10278060.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101011/10278060.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -407,10 +409,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2010-196866",
+   "id": "OR-2010-277ebd",
    "titol": "Ordenança municipal per a la gestió dels residus de la construcció — Aprovació inicial (BOPT 183)",
    "data": "2010-08-09",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100809/BOPT_20100809_020_020.pdf&ac560cd09a22164880aa1f997b82d05798c1581474934c9874b08b40905cdb0b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100809/BOPT_20100809_020_020.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -418,7 +420,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100809/BOPT_20100809_020_020.pdf&ac560cd09a22164880aa1f997b82d05798c1581474934c9874b08b40905cdb0b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100809/BOPT_20100809_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100809/BOPT_20100809_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -426,10 +428,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-c9da3c",
+   "id": "OR-2002-92a50e",
    "titol": "Reglament d'ús lingüístic del català",
    "data": "2002-10-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_005.pdf&db78711d0e27a3c7b9c4ee0a1a55a1c1eb5f6ef8848a42612db85a7714c6b14d",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_005.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -437,7 +439,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_005.pdf&db78711d0e27a3c7b9c4ee0a1a55a1c1eb5f6ef8848a42612db85a7714c6b14d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_005.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -445,10 +447,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2002-d019d6",
+   "id": "OR-2002-0dfd3b",
    "titol": "Reglament regulador dels serveis de proveïment i sanejament d'aigua",
    "data": "2002-08-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/08/20020831/BOPT_20020831_012_021.pdf&1a112895fd8355c9f83f5117c55e195d8391c82a97ecae2aadc6325ab171075f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/08/20020831/BOPT_20020831_012_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -456,7 +458,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/08/20020831/BOPT_20020831_012_021.pdf&1a112895fd8355c9f83f5117c55e195d8391c82a97ecae2aadc6325ab171075f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/08/20020831/BOPT_20020831_012_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/08/20020831/BOPT_20020831_012_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -464,10 +466,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2001-088ec0",
+   "id": "OR-2001-978837",
    "titol": "Reglament d'ús lingüístic del català — Aprovació inicial d'adhesió (BOPT 81)",
    "data": "2001-04-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/04/20010407/BOPT_20010407_017_017.pdf&b175dce8e1f956d6fd9ccaee385031ea0dbb73204c2f108cc4120e3aa8fdc447",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/04/20010407/BOPT_20010407_017_017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -475,7 +477,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/04/20010407/BOPT_20010407_017_017.pdf&b175dce8e1f956d6fd9ccaee385031ea0dbb73204c2f108cc4120e3aa8fdc447 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/04/20010407/BOPT_20010407_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/04/20010407/BOPT_20010407_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

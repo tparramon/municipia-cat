@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/vilanant/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 49,
   "amb_text": 5,
@@ -230,7 +230,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/Vilanant/DUPROCIN%20Vilanant%202023.pdf (https://www.ddgi.cat/municipis/Vilanant/DUPROCIN%20Vilanant%202023.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/Vilanant/DUPROCIN%20Vilanant%202023.pdf (https://www.ddgi.cat/municipis/Vilanant/DUPROCIN%20Vilanant%202023.pdf: ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -922,10 +922,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-2008-3c0b51",
+   "id": "OR-2008-e6ab73",
    "titol": "Reglament del servei municipal d'abastament d'aigua potable — Aprovació inicial (BOPG 173)",
    "data": "2008-09-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_074_075.pdf&ef642562d799be88be002ad3e0fea5895cf3df8bc27aeeb7c6edba1ad08c9d1a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_074_075.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -933,7 +933,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_074_075.pdf&ef642562d799be88be002ad3e0fea5895cf3df8bc27aeeb7c6edba1ad08c9d1a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_074_075.pdf&ef642562d",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_074_075.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_074_075.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/vallbonadelesmonges/govern-obert-i-transparencia/
 data: "2017-02-08"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 130
+paraules: 127
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Pagament dels tributs, taxes i preus públics a través del compte d'una entitat financera :
 
@@ -32,5 +32,3 @@ Nota important: Cal tramitar davant l’Organisme de Gestió i Recaptació de Tr
 -Taxa Impost sobre Béns Immobles
 
 En aquest cas, pot adreçar-se al web [www.oagrtl.cat](http://www.oagrtl.cat) o bé al telèfon 973 31 04 73 (oficina de Tàrrega, Pl. de les Nacions sense Estat) o la seu central a Lleida, situada a la Rambla Ferran núm. 18 (973 230 401).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vallbonadelesmonges/indicadors-de-transparencia)

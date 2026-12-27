@@ -1,0 +1,59 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--4801ca"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "25154"
+titol: "Càrrecs electes Omells de Na Gaia"
+url: "https://seu-e.cat/documents/906537/0/C%C3%A0rrecs+electes+Omells+de+Na+Gaia.xlsx/ffd04de1-f39a-414e-a2a4-31056b593017"
+pdf: "https://seu-e.cat/documents/906537/0/C%C3%A0rrecs+electes+Omells+de+Na+Gaia.xlsx/ffd04de1-f39a-414e-a2a4-31056b593017"
+pagines: 1
+paraules: 219
+extraccio: "xlsx"
+motor: "6"
+---
+MEMBRES | | Bé | | ACCIONS | VEHICLES
+
+NOM | CÀRREC | Tipus de bé | % PROPIETAT | | MARCA | MODEL | ANY
+
+DELFÍ ESCOTÉ SALLA | ALCALDE | HABITATGE | 50 | NO | PEUGEOT | 307 | 2001
+
+DELFÍ ESCOTÉ SALLA | ALCALDE | | | | PEUGEOT | 207 | 2005
+
+DELFÍ ESCOTÉ SALLA | ALCALDE | | | | WOLKSWAGEN | GOLF | 2011
+
+DELFÍ ESCOTÉ SALLA | ALCALDE | | | | FIAT | TRACTOR | 1990
+
+XAVIER SALLA XUCLÀ | TINENT D'ALCALDE | HABITATGE | 50 | NO | REANULT | MEGANE | 2006
+
+XAVIER SALLA XUCLÀ | TINENT D'ALCALDE | FINCA RUSTICA | 50 | NO | VOLKSWAGEN | GOLF | 2005
+
+XAVIER SALLA XUCLÀ | TINENT D'ALCALDE | FINCA RUSTICA | 50 | NO | NISSAN | PRIMOSTAR | 2005
+
+XAVIER SALLA XUCLÀ | TINENT D'ALCALDE | FINCA RUSTICA | 50 | NO | TRACTOR | MF4245 | 1999
+
+XAVIER SALLA XUCLÀ | TINENT D'ALCALDE | FINCA RUSTICA | 100 | NO | TRACTOR | MF5612 | 2014
+
+XAVIER SALLA XUCLÀ | TINENT D'ALCALDE | FINCA RUSTICA | 100 | NO
+
+XAVIER SALLA XUCLÀ | TINENT D'ALCALDE | FINCA RUSTICA | 100 | NO
+
+PERE FARRÉS BORI | REGIDOR | GARATGE | 50 | SI | GALLUPER | | 2001
+
+PERE FARRÉS BORI | REGIDOR | HABITATGE | 50 | | VOLKSWAGEN | TOURAN | 2008
+
+PERE FARRÉS BORI | REGIDOR | FINCA RUSTICA | 25 | | VOLKSWAGEN | GOLF | 2003
+
+PERE FARRÉS BORI | REGIDOR | HABITATGE | 100
+
+RAMON BALCELLS SALTO | REGIDOR | HABITATGE | 50 | SI | CITROËN | XARA PICASSO | 2004
+
+RAMON BALCELLS SALTO | REGIDOR | HABITATGE | 50 | | DACIA | SANDERO | 2014
+
+RAMON JOAN PIQUE | REGIDOR | HABITATGE | 100 | NO | TRACTOR | MARSEY | 2013
+
+RAMON JOAN PIQUE | REGIDOR | FINCA RUSTICA | 50 | | TRACTOR | JOHN DERE | 2003
+
+RAMON JOAN PIQUE | REGIDOR | FINCA RUSTICA | 100 | | DACIA | | 2019
+
+RAMON JOAN PIQUE | REGIDOR | FINCA RUSTICA | 50

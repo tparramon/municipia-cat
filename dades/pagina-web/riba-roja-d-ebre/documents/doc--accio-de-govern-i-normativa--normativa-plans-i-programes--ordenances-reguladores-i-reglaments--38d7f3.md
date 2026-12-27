@@ -1,0 +1,140 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38d7f3"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43125"
+titol: "6. Acta resultats convocatòria Oficial Electricitat_compressed"
+url: "https://riba-roja.cat/wp-content/uploads/2024/12/6.-Acta-resultats-convocatoria-Oficial-Electricitat_compressed.pdf"
+data: "2024-12-18"
+pdf: "https://riba-roja.cat/wp-content/uploads/2024/12/6.-Acta-resultats-convocatoria-Oficial-Electricitat_compressed.pdf"
+pagines: 4
+paraules: 861
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ACTA DE LA CONSTITUCIÓ DEL TRIBUNAL, DE CÒMPUT DE MÈRITS I DE PROPOSTA DE CONTRACTACIÓ A L’ALCALDIA DE L’AJUNTAMENT DE RIBA-ROJA** 
+
+Sessió única 
+
+A les 13:00 hores del dia 3 de desembre de 2024, es constitueix de forma virtual (Teams), el tribunal qualificador de la convocatòria del procés per seleccionar 1 plaça d’Oficial Electricitat (02.020.102), personal laboral fix, vacant a la plantilla de personal de l’Ajuntament de Riba-Roja, mitjançant concurs, en el marc del procés d’estabilització de l’ocupació temporal (Llei 20/2021 de 28 de desembre de mesures urgents per a la reducció de la temporalitat). 
+
+# **Persones assistents** 
+
+President: Jose Miguel Jiménez-Castillejo Arriazu, de Diputació de Tarragona Vocal:  Albert Riera Sensat, de Diputació de Tarragona Vocal: Montserrat Latorre Pasanau, de l’Escola d’Administració Pública Secretària: Montserrat Latorre Pasanau 
+
+# **Ordre del dia** 
+
+1. Constitució del Tribunal. 
+
+2. Calendari actuacions i pautes generals que se seguiran durant el procés. 
+
+3. Fase de coneixements de llengües. Resultats de català. 
+
+4. Torn obert de precs i preguntes. 
+
+5. Aixecament de la sessió. 
+
+# **Desenvolupament de la sessió** 
+
+# **1. Constitució del Tribunal** 
+
+A les 13:00 hores el tribunal es declara constituït vàlidament amb els/les anteriors membres, prèvia declaració de totes les persones membres que no concorre cap causa d’abstenció. 
+
+# **2. Calendari actuacions i pautes generals que se seguiran durant el procés** 
+
+El tribunal acorda dur a terme el procés en una sessió única i les pautes generals del procés selectiu que son les establertes a les bases. 
+
+**3. Fase de coneixements de llengües**
+
+<!-- pàgina 2 -->
+
+# **a. Llengua catalana** 
+
+Cap aspirant ha de realitzar la prova de coneixements de llengua catalana per haver acreditat documentalment estar en possessió del nivell exigit a la convocatòria. 
+
+# **b. Llengua castellana** 
+
+Cap aspirant ha de realitzar la prova de coneixements de llengua castellana per haver acreditat documentalment estar en possessió del nivell exigit a la convocatòria. 
+
+# **4. Còmput de mèrits i resultats finals.** 
+
+De conformitat amb les bases reguladores de la convocatòria, a la vista dels documents presentats acreditatius dels mèrits i l'experiència i de l’autobaremació aportada per les persones candidates, el Tribunal comprova aquesta baremació i procedeix al còmput dels mèrits aportats, utilitzant les dades de la vida laboral i del certificat de serveis prestats de les persones candidates per al còmput dels serveis prestats, obtenint-se el següent resultat: 
+
+# **<u>Andres Gómez Moreno (***6520**)</u>** 
+
+# 1. **Mèrits professionals** (màx 60) 
+
+|**a) Mèrits professionals**|**Certificat**|**Grup**|**Règim**<br>**jurídic**|**Data inici**|**Data fi**|**% Jornada**|**Total**<br>**mesos**|**Dies**<br>**restants**|**Puntuació**<br>**mes**|
+|---|---|---|---|---|---|---|---|---|---|
+|**a1 (Serveis prestats com a**<br>**l’Administració a laque es**|**personal la**<br>**desitja acc**|**boral t**<br>**edir)**|**emporal o**|**funcionari in**|**terí en la mat**|**eixa categori**|**a profess**|**ional de**|**104,00**|
+|AJUNTAMENT RIBAROJA|Certificat|C2|LT|11/06/1997|10/03/2024|100,00%|325|20|104,00|
+
+
+# Total = 60 punts (topall) 
+
+# 2. **Mèrits acadèmics o altres mèrits** (màx 40) 
+
+|**b**|**1. Formació rebuda**||||
+|---|---|---|---|---|
+|**Curs**|**Entitat**|**Data**|**Hores**|**Puntuaci**<br>**ó**|
+|**ALBAÑILERIA**|QUIRON PREVENCIÓN|25/02/202<br>0|20|8,00|
+|**PREVENCION PUESTO TRABAJO**|QUIRON PREVENCIÓN|22/02/202<br>2|2|6,00|
+|**LA GESTIÓ DE L'AIGUA DE CONSUM**<br>**HUMÀ.**|DIPTA/ACM|14/04/202<br>3|10|7,00|
+
+<!-- pàgina 3 -->
+
+Total = 21 punts 
+
+Total = 60 + 21 = 81 punts 
+
+**TOTAL = 60 + 21 = 81 punts** 
+
+# **El resum final de les puntuacions per ordre és:** 
+
+PLAÇA: 02.020.102 d’Oficial Electricitat 
+
+|**Cognoms, nom**|**Núm**<br>**identificació**|**Mèrits**<br>**professionals**|**Mèrits**<br>**acadèmics**|**TOTAL**|
+|---|---|---|---|---|
+|GOMEZ MORENO, ANDRES|***6520**|60|21|81|
+
+
+Determinar definitivament la persona que ha superat el procés selectiu d’acord amb les vacants ofertes és la següent: 
+
+|**Cognoms, Nom**|**Núm.**<br>**identificació**|**Punts**<br>**Obtinguts**|
+|---|---|---|
+|GOMEZ MORENO, ANDRES|***6520**|**81**|
+
+
+Formular proposta de contractació com a personal laboral fix, grup C2 (d’Oficial Electricitat), de la plaça d’aquesta convocatòria a l’aspirant següent: 
+
+|**PLAÇA**|**Cognoms, Nom**|**Núm.**|
+|---|---|---|
+|||**identificació**|
+|02.020.102|GOMEZ MORENO, ADNRES|***6520**|
+
+
+L’aspirant proposat ha de presentar els documents acreditatius de les condicions de capacitat i dels requisits exigits a la convocatòria en el termini de vint dies hàbils, comptats a partir del següent de la publicació a la Seu electrònica de l’Ajuntament de la relació de persones aspirants que han superat el procés selectiu mitjançant documents originals o degudament compulsats, i sense necessitat de previ requeriment. Les persones aspirants que dintre del termini indicat no presentin la documentació, no podran ser contractades. 
+
+Fer públics aquests resultats i trametre’ls a l’alcaldia de l’Ajuntament de RibaRoja.
+
+<!-- pàgina 4 -->
+
+# **5. Torn obert de precs i preguntes.** 
+
+No hi ha intervencions. 
+
+# **6. Aixecament de la sessió.** 
+
+L’acta de la sessió s’aprova per unanimitat de les persones assistents. 
+
+El president aixeca la sessió a les 13:30h., de la qual, com a secretària, estenc aquesta acta. 
+
+Contra aquest acte es pot interposar recurs d’alçada davant l’alcaldia de l’Ajuntament de Riba-Roja, en el termini d’un mes a comptar des de l’endemà de la seva publicació al tauler d’anuncis. 
+
+3 de desembre de 2024 
+
+Signatura
+

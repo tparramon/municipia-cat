@@ -9,14 +9,12 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/serveis-i-t
 data: "2025-12-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 44
+paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els dies 24 i 31 de desembre, l’Ajuntament romandrà tancat per a l’atenció al públic.
 
 Els tràmits es podran continuar fent online a través de la Seu Electrònica de l’Ajuntament de Setcases.
 
 - [Descarrega Dies 24 i 31 de desembre Ajuntament tancat](https://seu-e.cat/documents/3283976/20399758/Dies+24+i+31+de+desembre+Ajuntament+tancat/0b07adab-de02-4c89-9c7e-156595c5e060)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

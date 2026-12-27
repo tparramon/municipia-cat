@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "08190",
+  "nom": "Saldes",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.saldes.cat",
+  "slug_portal": "saldes"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/saldes/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 28,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2025-09c4df",
+   "titol": "Cessió temporal d'habitatges mitjançant contracte de lloguer",
+   "data": "2025-10-08",
+   "url": "https://cido.diba.cat/subvencions/20390572",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3825384",
+   "fitxer": "documents/CS-2025-09c4df.md",
+   "pagines": 7,
+   "paraules": 2580,
+   "sha256": "74178b842452bec2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2024-a3f1e2",
+   "titol": "Cessió temporal d'habitatges a Cal Metge PB1 i Cal Metge PB2",
+   "data": "2024-07-10",
+   "url": "https://cido.diba.cat/subvencions/17160574",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3607991",
+   "fitxer": "documents/CS-2024-a3f1e2.md",
+   "pagines": 21,
+   "paraules": 8644,
+   "sha256": "b3119d51f277659a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2024-639b46",
+   "titol": "Sorteig invitacions Salomon Ultrapirineu 2024",
+   "data": "2024-02-09",
+   "url": "https://cido.diba.cat/subvencions/16871329",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

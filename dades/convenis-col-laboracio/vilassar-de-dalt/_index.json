@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-26",
  "resum": {
-  "total": 40,
-  "amb_text": 28,
+  "total": 42,
+  "amb_text": 30,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 12,
   "errors": 0,
-  "pagines": 317,
-  "ocr": 2,
-  "pendents": 2
+  "pagines": 338,
+  "ocr": 3,
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-5fcb21",
@@ -785,6 +785,44 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2017-8e49e7",
+   "titol": "Conveni de col.laboració econòmica entre el Consell Comarcal del Maresme i l'Ajuntament de Vilassar de Dalt que participa a la XXXIV Mostra Literària del Maresme 2017",
+   "data": "2017-05-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1334/2017_11_1334_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1334/2017_11_1334_0.pdf",
+   "fitxer": "documents/CVL-2017-8e49e7.md",
+   "pagines": 4,
+   "paraules": 1272,
+   "sha256": "96d95140dc57ead4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CVL-2016-f65ed8",
+   "titol": "Conveni de col·laboració entre la Diputació de Barcelona, els ajuntaments d'Alella, Argentona, Cabrera de Mar, Cabrils, Martorelles, Montornès del Vallès, Òrrius, Premià de Dalt, la Roca del Vallès, Santa Maria de Martorelles, Teià, Tiana, Vallromanes, Vilanova del Vallès i Vilassar de Dalt, el Consorci del Parc de la Serralada Litoral i l'Associació de Propietaris Forestals de la Serralada Litoral Central, per a l'aprovació i execució del Pla Marc de Restauració i Millora Forestal per a la prevenció d'incendis forestals",
+   "data": "2016-11-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0243/2016_11_0243_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0243/2016_11_0243_0.pdf",
+   "fitxer": "documents/CVL-2016-f65ed8.md",
+   "pagines": 17,
+   "paraules": 6122,
+   "sha256": "dd102832aa633cac",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "17 de 17 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
    "motor": "3",
    "fitxa": null
   }

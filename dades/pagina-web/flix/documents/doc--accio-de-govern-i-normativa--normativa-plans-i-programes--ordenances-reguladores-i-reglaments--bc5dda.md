@@ -1,0 +1,43 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bc5dda"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43060"
+titol: "Retribucions càrrecs electes – Juny 2021"
+url: "https://www.flix.cat/wp-content/uploads/retribucions_carrecs_electes_juny_2021.pdf"
+data: "2021"
+pdf: "https://www.flix.cat/wp-content/uploads/retribucions_carrecs_electes_juny_2021.pdf"
+pagines: 1
+paraules: 125
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE FLIX 
+
+
+# **RETRIBUCIONS DELS CÀRRECS ELECTES PER ASSISTÈNCIA A ÒRGANS COLꞏLEGIATS** 
+
+||**Juny 2021**|
+|---|---|
+|Francesc Barbero Escrivà|1.675,00|
+|Lara Bertran López de los Mozos|668,97|
+|Norma Pujol Farré|668,97|
+|Caco Casals Rodes|668,97|
+|Gemma Abelló Treig|668,97|
+|Vera Llombart Sanjuan|668,97|
+|Pau Guiu Rofes|668,97|
+|Xavier Sabaté Ibarz|668,97|
+|Josep Solé Rojals|205,84|
+|Víctor Sabaté Torreblanca|175,00|
+|Carme Rosich Prunera|205,84|
+
+
+**NOTA:** Retribucions brutes, subjectes a l’aplicació de l’IRPF segons la situació personal de cadascun dels càrrecs electes. 
+
+www.flix.cat e-mail: aj.flix@altanet.org Tel.: 977 410 153 ꞏ Fax: 977 410 649 
+
+NIF: P 4306100 A Codi: RELC 4306070005 Carrer Major, 18 ꞏ 43750 FLIX
+

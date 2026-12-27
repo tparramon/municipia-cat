@@ -4,7 +4,7 @@
   "nom": "Torrebesses",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.torrebesses.cat",
+  "web": "https://www.torrebesses.cat",
   "slug_portal": "torrebesses"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/torrebesses/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 148,
   "amb_text": 147,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 429,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-fd1959",
@@ -2383,10 +2385,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/250247"
   },
   {
-   "id": "CF-2007-126717",
+   "id": "CF-2007-c05b38",
    "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic (BOPL 5)",
    "data": "2007-01-09",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070109/BOPL_20070109_033_033.pdf&893fd7d4d5c088c68d9cff9a7a53915c1fa5c0bd7c805d05584531d7af94967f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070109/BOPL_20070109_033_033.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2394,7 +2396,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070109/BOPL_20070109_033_033.pdf&893fd7d4d5c088c68d9cff9a7a53915c1fa5c0bd7c805d05584531d7af94967f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070109/BOPL_20070109_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070109/BOPL_20070109_033_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

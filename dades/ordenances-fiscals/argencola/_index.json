@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 217,
-  "publicacions": 13,
-  "publicacions_text": 13,
-  "amb_text": 13
+  "pagines": 320,
+  "publicacions": 14,
+  "publicacions_text": 14,
+  "amb_text": 14
  },
  "exercicis": [
   2025,
@@ -65,9 +65,9 @@
      "IIVTNU",
      "TX-RESIDUS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -308,9 +308,6 @@
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
-     "IBI": [
-      "1"
-     ],
      "IAE": [
       "2"
      ],
@@ -331,11 +328,88 @@
      ],
      "TX-ACTIVITATS": [
       "13"
+     ],
+     "TX-GRUA": [
+      "14"
      ]
     },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a11df1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — 5 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4030091",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030091",
+   "fitxer": "documents/OF-2026-a11df1.md",
+   "pagines": 103,
+   "paraules": 54521,
+   "sha256": "211e6e6325ef9cb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (103 pàgines). S'ha transcrit el que fa referència a Argençola (pàg. 1–103); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–103",
+   "pagines_text": 103,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428868",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "1",
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "13"
+     ],
+     "TX-GRUA": [
+      "14"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "detall": "5 ordenances fiscals sobre impostos, 5 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
      "nom": "BOPB",

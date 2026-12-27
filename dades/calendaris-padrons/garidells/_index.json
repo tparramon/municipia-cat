@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/garidells/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 57,
   "amb_text": 50,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 7,
   "pagines": 911,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",
@@ -711,10 +713,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6002224"
   },
   {
-   "id": "CF-2007-fc3624",
+   "id": "CF-2007-7b6194",
    "titol": "Calendari i padrons fiscals per a l'any 2007",
    "data": "2007-09-29",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/09/20070929/BOPT_20070929_078_079.pdf&dd4fdadf358a595c8239e9965f3d264c65f2e2c2c6c18a0c5c1662d0ad06b6ba",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/09/20070929/BOPT_20070929_078_079.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -722,7 +724,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/09/20070929/BOPT_20070929_078_079.pdf&dd4fdadf358a595c8239e9965f3d264c65f2e2c2c6c18a0c5c1662d0ad06b6ba (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/09/20070929/BOPT_20070929_078_079.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/09/20070929/BOPT_20070929_078_079.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -730,10 +732,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2007-ac14bc",
+   "id": "CF-2007-cb108f",
    "titol": "Calendari i padrons fiscals per a l'any 2007 — Suspensió — Anunci emès per la Diputació de Tarragona (BOPT 181)",
    "data": "2007-08-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/08/20070803/BOPT_20070803_003_003.pdf&0fd563fb94695c31a43e3f06a6f56f7eb058e5cb81c51eec16c154dd9cb77c05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/08/20070803/BOPT_20070803_003_003.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -741,7 +743,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/08/20070803/BOPT_20070803_003_003.pdf&0fd563fb94695c31a43e3f06a6f56f7eb058e5cb81c51eec16c154dd9cb77c05 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/08/20070803/BOPT_20070803_003_003.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/08/20070803/BOPT_20070803_003_003.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -958,10 +960,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/107805"
   },
   {
-   "id": "CF-2003-6f7caf",
+   "id": "CF-2003-7f7e62",
    "titol": "Calendari i padrons fiscals per a l'any 2003 — Correcció d'errades per omissió — Anunci emès per la Diputació de Tarragona (BOPT 261)",
    "data": "2003-11-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031113/BOPT_20031113_016_016.pdf&e662e8ee43c15394cf22552bca59e2e6451399912bc39d9a15550b63547f2024",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031113/BOPT_20031113_016_016.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -969,7 +971,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031113/BOPT_20031113_016_016.pdf&e662e8ee43c15394cf22552bca59e2e6451399912bc39d9a15550b63547f2024 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031113/BOPT_20031113_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031113/BOPT_20031113_016_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -977,10 +979,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2003-cdaece",
+   "id": "CF-2003-fa0e2d",
    "titol": "Calendari i padrons fiscals per a l'any 2003 — Correcció d'errades per omissió — Anunci emès per la Diputació de Tarragona (BOPT 222)",
    "data": "2003-09-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030927/BOPT_20030927_008_009.pdf&60b8b921dfd61f1ac5a7f98db3bf146968fc575b877e4474acf0aa47d6ecfe64",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030927/BOPT_20030927_008_009.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -988,7 +990,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030927/BOPT_20030927_008_009.pdf&60b8b921dfd61f1ac5a7f98db3bf146968fc575b877e4474acf0aa47d6ecfe64 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030927/BOPT_20030927_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/09/20030927/BOPT_20030927_008_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -996,10 +998,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2003-005f65",
+   "id": "CF-2003-71dd4c",
    "titol": "Calendari i padrons fiscals per a l'any 2003 — Correcció d'errades per omissió — Anunci emès per la Diputació de Tarragona (BOPT 174)",
    "data": "2003-07-29",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030729/BOPT_20030729_006_007.pdf&1612c2b547f264f0907cb96e171860c31ea7259390afea7f417fe454c5dec2ca",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030729/BOPT_20030729_006_007.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1007,7 +1009,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030729/BOPT_20030729_006_007.pdf&1612c2b547f264f0907cb96e171860c31ea7259390afea7f417fe454c5dec2ca (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030729/BOPT_20030729_006_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030729/BOPT_20030729_006_007.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1053,10 +1055,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74299"
   },
   {
-   "id": "CF-2002-16ff20",
+   "id": "CF-2002-c20c8f",
    "titol": "Calendari i padrons fiscals per a l'any 2002 — Correcció d'errades per omissió — Anunci emès per la Diputació de Tarragona (BOPT 223)",
    "data": "2002-09-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020927/BOPT_20020927_017_017.pdf&cd88f8173fe2d99acc08f32eefc1680759cefc49ed422e031617fa9c0d6decb3",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020927/BOPT_20020927_017_017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1064,7 +1066,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020927/BOPT_20020927_017_017.pdf&cd88f8173fe2d99acc08f32eefc1680759cefc49ed422e031617fa9c0d6decb3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020927/BOPT_20020927_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/09/20020927/BOPT_20020927_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1072,10 +1074,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2002-cca67c",
+   "id": "CF-2002-9e70e0",
    "titol": "Calendari i padrons fiscals per a l'any 2002 — Correcció d'errades — Anunci emès per la Diputació de Tarragona (BOPT 72)",
    "data": "2002-03-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020326/BOPT_20020326_003_005.pdf&6e6f3228a17b20a90558f556e51e9f5b9fd59af1662a3f7e2644888d45fa8af9",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020326/BOPT_20020326_003_005.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1083,7 +1085,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020326/BOPT_20020326_003_005.pdf&6e6f3228a17b20a90558f556e51e9f5b9fd59af1662a3f7e2644888d45fa8af9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020326/BOPT_20020326_003_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020326/BOPT_20020326_003_005.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

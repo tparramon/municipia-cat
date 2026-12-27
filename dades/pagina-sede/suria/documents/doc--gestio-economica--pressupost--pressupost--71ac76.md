@@ -1,0 +1,286 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--71ac76"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08274"
+titol: "PRESSUPOST DE DESPESES - Resum per àreas de despesa i article"
+url: "https://suria.eadministracio.cat/preview-document/a6d5c4ab-6f58-4778-a80b-4807b5371cc2"
+pdf: "https://suria.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkm_ciULiNartbSAeorSars3MUUwi571w3KUX-3NnpZwVZfB43YzqYrg46Gq_XCMCWxBcahb6P1Bdm4H3A-xDMzd-gJDBZgVCc5xGRrqWgcLIz5JD_9dFADRAyhZbmOhMi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 7
+paraules: 1522
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Súria** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_Data obtenció_ 
+
+_16/11/2020_ 
+
+_12:11:53PM_ 
+
+_Pàg._ 
+
+_1_ 
+
+**PRESSUPOST 2021** 
+
+|APLI<br>PRESSUP|C.<br>OSTÀRIA|ÀREA DE D|ESPESA<br>0<br>DEUTE PÚBLIC.||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE||Denominació dels conceptes||TOTA|LS<br>|
+||||||PER ARTICLE|PER CAPÍTOL|
+|||_CAPÍTOL_|DESPESES FINANCERES.<br>_3_||||
+|**0**|**30**|DE DEUTE P|ÚBLIC EN EUROS.||100,00||
+|**0**|**31**|DE PRÉSTE|CS I ALTRES OPERACIONS FINANCERES EN EUROS.||650,00||
+|**0**|**35**|INTERESSO|S DE DEMORA I ALTRES DESPESES FINANCERES.||500,00||
+||||TOTAL CAPÍTOL<br>3<br>DEL ÀREA DE DESPESA|0||1.250,00|
+|||_CAPÍTOL_|PASSIUS FINANCERS.<br>_9_||||
+|**0**|**91**|AMORTITZA|CIÓ DE PRÉSTECS I D'OPERACIONS EN EUROS.||32.374,23||
+||||TOTAL CAPÍTOL<br>9<br>DEL ÀREA DE DESPESA|0||32.374,23|
+||||**0**<br>**TOTAL DEL ÀREA DE DESPESA**|**33.624,23**|||
+||||||**Total General. . . .**|**33.624,23**|
+
+<!-- pàgina 2 -->
+
+_16/11/2020_ 
+
+_12:11:53PM_ 
+
+**Ajuntament de Súria** 
+
+_Pàg._ 
+
+_2_ 
+
+(AVANTPROJECTE) 
+
+**2021** 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+# **PRESSUPOST** 
+
+|APLI<br>PRESSUP|C.<br>OSTÀRIA|ÀREA DE D|ESPESA<br>1<br>SERVEIS PÚBLICS BÀSICS.||||
+|---|---|---|---|---|---|---|
+|ÀREA DE|||||TOT|LS|
+|<br>DESPESA|ARTICLE||Denominació dels conceptes||||
+||||||PER ARTICLE|PER CAPÍTOL|
+|||_CAPÍTOL_|DESPESES DE PERSONAL.<br>_1_||||
+|**1**|**12**|PERSONAL|FUNCIONARI.||532.006,32||
+|**1**|**13**|PERSONAL|LABORAL.||254.357,70||
+|**1**|**15**|INCENTIUS|AL RENDIMENT.||44.775,98||
+|**1**|**16**|QUOTES, PR|ESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||291.589,98||
+||||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|1||1.122.729,98|
+|||_CAPÍTOL_|DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_||||
+|**1**|**21**|REPARACIO|NS, MANTENIMENT I CONSERVACIÓ.||119.000,00||
+|**1**|**22**|MATERIAL, S|UBMINISTRAMENTS I ALTRES.||892.825,83||
+||||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|1||1.011.825,83|
+|||_CAPÍTOL_|TRANSFERÈNCIES CORRENTS.<br>_4_||||
+|**1**|**46**|A ENTITATS|LOCALS.||633.000,00||
+|**1**|**48**|A FAMÍLIES|I INSTITUCIONS SENSE FINS DE LUCRE.||3.500,00||
+||||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|1||636.500,00|
+|||_CAPÍTOL_|INVERSIONS REALS.<br>_6_||||
+|**1**|**60**|INVERS NOV|A EN INFRAESTRUCTURES I BÉNS DEST A L'ÚS GRAL||48.400,00||
+|**1**|**61**|INVERS DE|REPOSICIÓ DE INFRAES I BÉNS DEST A L'ÚS GRAL||730.083,07||
+|**1**|**62**|INVERSIÓ N|OVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.||126.300,00||
+|**1**|**65**|INVERSIONS|GESTIONADES PER A ALTRES ENS PÚBLICS.||17.242,00||
+||||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|1||922.025,07|
+||||**1**<br>**TOTAL DEL ÀREA DE DESPESA**|**3.693.080,88**|||
+||||||**Total General. . . .**|**3.726.705,11**|
+
+<!-- pàgina 3 -->
+
+_16/11/2020_ 
+
+_12:11:53PM_ 
+
+**Ajuntament de Súria** 
+
+_Pàg._ 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_3_ 
+
+# **PRESSUPOST 2021** 
+
+|APLI<br>PRESSUP|C.<br>OSTÀRIA|ÀREA DE DESPESA<br>2<br>ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOC|IAL.|||
+|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE|Denominació dels conceptes||TOTA|LS<br>|
+|||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_||||
+|**2**|**12**|PERSONAL FUNCIONARI.||87.809,65||
+|**2**|**13**|PERSONAL LABORAL.||122.206,17||
+|**2**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||62.460,66||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|2||272.476,48|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_||||
+|**2**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.||221.200,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|2||221.200,00|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_||||
+|**2**|**46**|A ENTITATS LOCALS.||5.800,00||
+|**2**|**47**|A EMPRESES PRIVADES.||60.000,00||
+|**2**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.||83.165,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|2||148.965,00|
+|||**2**<br>**TOTAL DEL ÀREA DE DESPESA**|**642.641,48**|||
+|||||**Total General. . . .**|**4.369.346,59**|
+
+<!-- pàgina 4 -->
+
+_Data obtenció 16/11/2020_ 
+
+_12:11:53PM_ 
+
+**Ajuntament de Súria** 
+
+_Pàg._ 
+
+_4_ 
+
+(AVANTPROJECTE) 
+
+**PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+**PRESSUPOST 2021** 
+
+|APLI<br>PRESSUP|C.<br>OSTÀRIA|ÀREA DE DESPESA<br>3<br>PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER|PREFERENT.|||
+|---|---|---|---|---|---|
+|ÀREA DE||||||
+|<br>|ARTICLE|Denominació dels concetes||TOT|LS|
+|DESPESA||p||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_||||
+|**3**|**12**|PERSONAL FUNCIONARI.||59.472,31||
+|**3**|**13**|PERSONAL LABORAL.||174.336,83||
+|**3**|**15**|INCENTIUS AL RENDIMENT.||4.215,48||
+|**3**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||73.422,73||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|3||311.447,35|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_||||
+|**3**|**20**|ARRENDAMENTS I CÀNONS.||10.000,00||
+|**3**|**21**|REPARACIONS, MANTENIMENT I CONSERVACIÓ.||44.000,00||
+|**3**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.||473.669,89||
+|**3**|**24**|DESPESES DE PUBLICACIONS.||7.000,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|3||534.669,89|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_||||
+|**3**|**46**|A ENTITATS LOCALS.||11.000,00||
+|**3**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.||40.025,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|3||51.025,00|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_||||
+|**3**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.||14.226,40||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|3||14.226,40|
+|||**3**<br>**TOTAL DEL ÀREA DE DESPESA**|**911.368,64**|||
+|||||**Total General. . . .**|**5.280.715,23**|
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Súria** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_16/11/2020_ 
+
+_12:11:53PM_ 
+
+_Pàg._ 
+
+_5_ 
+
+# **PRESSUPOST 2021** 
+
+|APLI<br>PRESSUP|C.<br>OSTÀRIA|ÀREA DE D|ESPESA<br>4<br>ACTUACIONS DE CARÀCTER ECONÒMIC.||||
+|---|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE||Denominació dels conceptes||TOTA<br>|LS<br>|
+||||||PER ARTICLE|PER CAPÍTOL|
+|||_CAPÍTOL_|DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_||||
+|**4**|**22**|MATERIAL,|SUBMINISTRAMENTS I ALTRES.<br> <br>||72.500,00||
+||||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|4||72.500,00|
+|||_CAPÍTOL_|TRANSFERÈNCIES CORRENTS.<br>_4_||||
+|**4**|**46**|A ENTITATS|LOCALS.||4.200,00||
+||||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|4||4.200,00|
+|||_CAPÍTOL_|INVERSIONS REALS.<br>_6_||||
+|**4**|**61**|INVERS DE|REPOSICIÓ DE INFRAES I BÉNS DEST A L'ÚS GRAL||15.648,65||
+||||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|4||15.648,65|
+||||**4**<br>**TOTAL DEL ÀREA DE DESPESA**|**92.348,65**|||
+||||||**Total General. . . .**|**5.373.063,88**|
+
+<!-- pàgina 6 -->
+
+_16/11/2020_ 
+
+_12:11:53PM_ 
+
+
+**Ajuntament de Súria** 
+
+_6_ 
+
+_Pàg._ 
+
+(AVANTPROJECTE) 
+
+**PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+**PRESSUPOST 2021** 
+
+|APLI<br>PRESSUP|C.<br>OSTÀRIA|ÀREA DE DESPESA<br>9<br>ACTUACIONS DE CARÀCTER GENERAL.||||
+|---|---|---|---|---|---|
+|ÀREA DE<br>|ARTICLE|Denominació dels conceptes||TOTA|LS|
+|DESPESA||||PER ARTICLE|PER CAPÍTOL|
+|||DESPESES DE PERSONAL.<br>_1_<br>_CAPÍTOL_||||
+|**9**|**10**|ÒRGANS DE GOVERN I PERSONAL DIRECTIU.||63.052,62||
+|**9**|**11**|PERSONAL EVENTUAL.||24.357,12||
+|**9**|**12**|PERSONAL FUNCIONARI.||473.354,54||
+|**9**|**13**|PERSONAL LABORAL.||179.429,27||
+|**9**|**15**|INCENTIUS AL RENDIMENT.||43.969,32||
+|**9**|**16**|QUOTES, PRESTACIONS I DESPESES SOC. A CÀRREC DEL EMPLEADOR.||227.042,38||
+|||TOTAL CAPÍTOL<br>1<br>DEL ÀREA DE DESPESA|9||1.011.205,25|
+|||DESPESES CORRENTS EN BÉNS I SERVEIS.<br>_2_<br>_CAPÍTOL_||||
+|**9**|**20**|ARRENDAMENTS I CÀNONS.||3.775,20||
+|**9**|**21**|REPARACIONS, MANTENIMENT I CONSERVACIÓ.||17.000,00||
+|**9**|**22**|MATERIAL, SUBMINISTRAMENTS I ALTRES.||313.500,00||
+|**9**|**23**|INDEMNITZACIONS PER RAÓ DEL SERVEI.||70.000,00||
+|||TOTAL CAPÍTOL<br>2<br>DEL ÀREA DE DESPESA|9||404.275,20|
+|||DESPESES FINANCERES.<br>_3_<br>_CAPÍTOL_||||
+|**9**|**35**|INTERESSOS DE DEMORA I ALTRES DESPESES FINANCERES.||3.000,00||
+|||TOTAL CAPÍTOL<br>3<br>DEL ÀREA DE DESPESA|9||3.000,00|
+|||TRANSFERÈNCIES CORRENTS.<br>_4_<br>_CAPÍTOL_||||
+|**9**|**46**|A ENTITATS LOCALS.||71.880,00||
+|**9**|**48**|A FAMÍLIES I INSTITUCIONS SENSE FINS DE LUCRE.||18.220,00||
+|||TOTAL CAPÍTOL<br>4<br>DEL ÀREA DE DESPESA|9||90.100,00|
+|||FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS<br>_5_<br>_CAPÍTOL_||||
+|**9**|**50**|FONS DE CONTINGÈNCIA||70.000,00||
+|||TOTAL CAPÍTOL<br>5<br>DEL ÀREA DE DESPESA|9||70.000,00|
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Súria** 
+
+# (AVANTPROJECTE) 
+
+# **PRESSUPOST DE DESPESES - Resum per àreas de despesa i article** 
+
+_16/11/2020 12:11:53PM Pàg. 7_ 
+
+# **PRESSUPOST 2021** 
+
+|APLI<br>PRESSUPO|C.<br>STÀRIA|ÀREA DE DESPESA<br>9<br>ACTUACIONS DE CARÀCTER GENERAL.||||
+|---|---|---|---|---|---|
+|ÀREA DE<br>DESPESA|ARTICLE|Denominació dels conceptes||TOTA<br>|LS<br>|
+|||||PER ARTICLE|PER CAPÍTOL|
+|||INVERSIONS REALS.<br>_6_<br>_CAPÍTOL_||||
+|**9**|**60**|INVERS NOVA EN INFRAESTRUCTURES I BÉNS DEST A L'ÚS GRAL||5.000,00||
+|**9**|**61**|INVERS DE REPOSICIÓ DE INFRAES I BÉNS DEST A L'ÚS GRAL||10.000,00||
+|**9**|**62**|INVERSIÓ NOVA ASSOCIADA AL FUNCIONAM OPERAT DELS SERV.||247.480,00||
+|||TOTAL CAPÍTOL<br>6<br>DEL ÀREA DE DESPESA|9||262.480,00|
+|||**9**<br>**TOTAL DEL ÀREA DE DESPESA**|**1.841.060,45**|||
+|||||**Total General. . . .**|**7.214.124,33**|
+

@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/pa
 data: "2026-09-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 29
+paraules: 26
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 A data de visualització de l'ítem, el procés participatiu "Decidim el nom de dos carrers de la Tallada!" ha finalitzat.
 
 Podeu consultar aquí [l'estat del procés](http://28/03/2022).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

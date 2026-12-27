@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lladorre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 45,
   "amb_text": 43,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 267,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-7b5c84",
@@ -513,7 +515,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "ajuntament-lladorre.tavascan.net: 6 fallades seguides; no es torna a provar en aquesta tasca",
+   "error": "ajuntament-lladorre.tavascan.net: 12 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -551,7 +553,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://ajuntament-lladorre.tavascan.net/wp-content/uploads/2020/04/calendari-fiscal-exercici-2020.pdf (http://ajuntament-lladorre.tavascan.net/wp-content/uploads/2020/04/calendari-fiscal-exercici-2020.pdf: ajuntament-lladorre.tavascan.net: 6 fallades seguides; no es torna a prov",
+   "error": "No s'ha pogut llegir http://ajuntament-lladorre.tavascan.net/wp-content/uploads/2020/04/calendari-fiscal-exercici-2020.pdf (http://ajuntament-lladorre.tavascan.net/wp-content/uploads/2020/04/calendari-fiscal-exercici-2020.pdf: ajuntament-lladorre.tavascan.net: 12 fallades seguides; no es torna a pro",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

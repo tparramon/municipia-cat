@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/canejan/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 107,
   "amb_text": 106,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 116,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-445341",
@@ -1718,10 +1720,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230497"
   },
   {
-   "id": "PR-2007-f68d1a",
+   "id": "PR-2007-dee687",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPL 167)",
    "data": "2007-11-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071121/BOPL_20071121_016_016.pdf&2b93d3a7404ce0b15b30755be2597bce78727bc477aa82dab5d300c637e6a7cb",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071121/BOPL_20071121_016_016.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1729,7 +1731,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071121/BOPL_20071121_016_016.pdf&2b93d3a7404ce0b15b30755be2597bce78727bc477aa82dab5d300c637e6a7cb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071121/BOPL_20071121_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071121/BOPL_20071121_016_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

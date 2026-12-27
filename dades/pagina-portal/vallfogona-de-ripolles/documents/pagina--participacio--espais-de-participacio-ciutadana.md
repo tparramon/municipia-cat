@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/vallfogonaderipolles/govern-obert-i-transparencia
 data: "2019-05-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 51
+paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 3a Trobada de gent gran del Ripollès
 
 Des del 8 al 12 d'abril de 2019, als veïns i veïnes de Vallfogona de Ripollès, majors de 65 anys es podran adreçar a les oficines de l'ajuntament de Vallfogona de Ripollès per tal d'escollir el destí de la trobada d'enguany.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/vallfogonaderipolles/indicadors-de-transparencia)

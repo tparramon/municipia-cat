@@ -4,7 +4,7 @@
   "nom": "Sant Esteve de la Sarga",
   "comarca": "Pallars Jussà",
   "provincia": "Lleida",
-  "web": "http://www.santesteve.cat",
+  "web": "https://www.santesteve.cat",
   "slug_portal": "santestevedelasarga"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/santestevedelasarga/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 115,
   "amb_text": 110,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 5,
   "pagines": 750,
-  "ocr": 3
+  "ocr": 3,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2025-adfb3c",
@@ -2003,12 +2005,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2011-088f09",
+   "id": "AP-2011-dcbbbb",
    "titol": "Acta del Ple extraordinària del 22 de agost de 2011",
    "data": "2011-08-22",
-   "url": "https://media.seu-e.cat/acteca/2519610007/2011/d6bbd0b6-6a65-43be-9271-2c3cd56aaea3/Acta%20Ple%2011-08-22.doc",
-   "pdf": "https://media.seu-e.cat/acteca/2519610007/2011/d6bbd0b6-6a65-43be-9271-2c3cd56aaea3/Acta%20Ple%2011-08-22.doc",
-   "fitxer": "documents/AP-2011-088f09.md",
+   "url": "https://media.seu-e.cat/acteca/2519610007/2011/e45761c4-759d-4dd8-840a-74bf84130b94/Acta%20Ple%2011-08-22.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2519610007/2011/e45761c4-759d-4dd8-840a-74bf84130b94/Acta%20Ple%2011-08-22.doc",
+   "fitxer": "documents/AP-2011-dcbbbb.md",
    "pagines": null,
    "paraules": 1177,
    "sha256": "79ca476133cad8d6",
@@ -2022,12 +2024,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2011-dcbbbb",
+   "id": "AP-2011-088f09",
    "titol": "Acta del Ple extraordinària del 22 de agost de 2011",
    "data": "2011-08-22",
-   "url": "https://media.seu-e.cat/acteca/2519610007/2011/e45761c4-759d-4dd8-840a-74bf84130b94/Acta%20Ple%2011-08-22.doc",
-   "pdf": "https://media.seu-e.cat/acteca/2519610007/2011/e45761c4-759d-4dd8-840a-74bf84130b94/Acta%20Ple%2011-08-22.doc",
-   "fitxer": "documents/AP-2011-dcbbbb.md",
+   "url": "https://media.seu-e.cat/acteca/2519610007/2011/d6bbd0b6-6a65-43be-9271-2c3cd56aaea3/Acta%20Ple%2011-08-22.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2519610007/2011/d6bbd0b6-6a65-43be-9271-2c3cd56aaea3/Acta%20Ple%2011-08-22.doc",
+   "fitxer": "documents/AP-2011-088f09.md",
    "pagines": null,
    "paraules": 1177,
    "sha256": "79ca476133cad8d6",

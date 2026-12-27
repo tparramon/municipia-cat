@@ -1,0 +1,1334 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--fc6d03"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08204"
+titol: "Pressupost despeses 2024"
+url: "https://www.santclimentdellobregat.cat/media/repository/pressupost/2024/previsions_inicials_pressupost_despeses_2024.pdf"
+data: "2024"
+pdf: "https://www.santclimentdellobregat.cat/media/repository/pressupost/2024/previsions_inicials_pressupost_despeses_2024.pdf"
+pagines: 34
+paraules: 8189
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció_ 
+
+_01/02/2024_ 
+
+_2:17:08PM_ 
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_Pàg._ 
+
+_1_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+||Classifica|ció|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|12000|920|01|RETRIBUCIONS BASIQUES FUNCIONARIS AMB<br>HABILITACIO NACIONAL|6,00|||||
+|**12000**|||**Sous del Grup A1**||**6,00**||||
+|12001|920|01|RETRIBUCIONS BASIQUES FUNCIONARIS<br>SECRETARIA I ALCALDIA|42.850,00|||||
+|**12001**|||**Sous del Grup A2**||**42.850,00**||||
+|12002|920|01|RETRIBUCIONS BASIQUES FUNCIONARIS HISENDA I<br>PRESSUPOSTOS|48.960,00|||||
+|**12002**|||**Sous del Grup B**||**48.960,00**||||
+|12003|150|01|RETRIBUCIONS BASIQUES FUNCIONARIS SERVEIS<br>MUN. I URB.|28.593,00|||||
+|**12003**|||**Sous del Grup C1**||**28.593,00**||||
+|12004|132|01|RETRIBUCIONS BASIQUES FUNCIONARIS POLICIA<br>LOCAL I SEG. CIUT.|138.723,00|||||
+|**12004**|||**Sous del Grup C2**||**138.723,00**||||
+|**120**|||**Retribucions bàsiques**|||**259.132,00**|||
+|12100|920|01|RETRIBUCIONS COMPL. FUNCIONARIS HABILITACIO<br>NACIONAL|6,00|||||
+|**12100**|||**Complement de destinació**||**6,00**||||
+|12101|920|01|RETRIBUCIONS COMPLEMENTARIES SECRETARIA I<br>ALCALDIA|97.654,00|||||
+|**12101**|||**Complement específic**||**97.654,00**||||
+|12102|920|01|RETRIBUCIONS COMPLEMENTARIES FUNCIONARIS<br>HISENDA I PRESSUP.|82.573,83|||||
+|**12102**|||**RETRIBUCIONS COMPLEMENTARIES FUNCIONARIS**<br>**HISENDA I PRESSUP.**||**82.573,83**||||
+|12103|150|01|RETRIB. COMPLEMENT. FUNCIONARIS SERVEIS<br>MUNIC. I URBANISME|39.120,00|||||
+|**12103**|||**Altres complements**||**39.120,00**||||
+|12104|132|01|RETRIB. COMPLEM. FUNC. POLICIA LOCAL I<br>SEGURETAT CIUTADANA|362.100,00|||||
+||||Sumen els crèdits . . .|840.585,83|478.485,83|259.132,00|||
+
+<!-- pàgina 2 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_Pàg._ 
+
+_2_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+||Classific|ació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**12104**|||**RETRIB. COMPLEM. FUNC. POLICIA LOCAL I**<br>**SEGURETAT CIUTADANA**||**362.100,00**||||
+|**121**|||**Retribucions complementàries**|||**581.453,83**|||
+|**12**|||**Personal Funcionari**||||**840.585,83**||
+|13000|920|01|RETRIBUCIONS PERSONAL NETEJA EDIFICIS- SERV.<br>MUN. I URBAN.|46.318,00|||||
+|**13000**|||**Retribucions bàsiques**||**46.318,00**||||
+|13002|321|01|RETRIBUCIONS LABORALS CONSERGE CEIP|19.456,00|||||
+|**13002**|||**Altres remuneracions**||**19.456,00**||||
+|13003|150|01|RETRIBUCIONS LABORALS SERVEIS MUNICIPALS I<br>URBANISME|105.000,00|||||
+|13003|321|01|RETRIBUCIONS LABORALS PSICOLOGA ESCOLES|23.285,00|||||
+|**13003**|||**RETRIBUCIONS LABORALS**||**128.285,00**||||
+|13004|150|01|RETRIBUCIONS PERSONAL BRIGADA MUNICIPAL-<br>SERVEIS MUN. I URB.|30.902,00|||||
+|**13004**|||**RETRIBUCIONS PERSONAL BRIGADA MUNICIPAL**||**30.902,00**||||
+|13005|312|01|RETRIBUCIONS ADMINISTRATIVA DISPENSARI|17.232,00|||||
+|**13005**|||**RETRIBUCIONS ADMINISTRATIVA DISPENSARI**||**17.232,00**||||
+|13007|330|01|PERSONAL LABORAL ADSCRIT A CULTURA|75.500,00|||||
+|**13007**|||**PERSONAL LABORAL ADSCRIT A CULTURA**||**75.500,00**||||
+|13008|920|01|PERSONAL LAB. ADSCRIT A SECRETARIA I ALCALDIA|23.200,00|||||
+|**13008**|||**PERSONAL LAB. ADSCRIT A SECRETARIA I ALCALDIA**||**23.200,00**||||
+|13009|340|01|RETRIBUCIONS PERSONAL POLIESPORTIU|21.500,00|||||
+|**13009**|||**RETRIBUCIONS PERSONAL POLIESPORTIU**||**21.500,00**||||
+|13011|321|01|RETRIBUCIONS LABORALS EDUCADORES ESCOLA<br>BRESSOL|303.370,00|||||
+|**13011**|||**RETRIBUCIONS LABORALS EDUCADORES ESCOLA**<br>**BRESSOL**||**303.370,00**||||
+||||Sumen els crèdits . . .|1.506.348,83|1.506.348,83|840.585,83|840.585,83||
+
+<!-- pàgina 3 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_Pàg._ 
+
+_3_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+||Classifica|ció|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|13012|330|01|RETRIBUCIONS PERSONAL LABORAL BIBLIOTECA CA<br>L'ALTISENT|51.000,00|||||
+|**13012**|||**RETRIBUCIONS PERSONAL LABORAL BIBLIOTECA CA**<br>**L'ALTISENT**||**51.000,00**||||
+|**130**|||**Laboral Fix**|||**716.763,00**|||
+|**13**|||**Personal Laboral**||||**716.763,00**||
+|14300|231|01|RETRIBUCIONS ASSISTENT SOCIAL|32.470,00|||||
+|**14300**|||**RETRIBUCIONS ASSISTENT/A SOCIAL**||**32.470,00**||||
+|14301|231|01|RETRIBUCIONS ASSISTENT/A FAMILIAR|26.000,00|||||
+|**14301**|||**RETRIBUCIONS ASSISTENT/A FAMILIAR**||**26.000,00**||||
+|14302|912|01|RETRIBUCIONS CARRECS ELECTES||||||
+|**14302**|||**RETRIBUCIONS CARRECS ELECTES**||||||
+|14304|231|01|RETRIBUCIONS EDUCADOR/A SOCIAL|30.050,00|||||
+|**14304**|||**RETRIBUCIONS EDUCADOR/A SOCIAL**||**30.050,00**||||
+|14305|231|01|RETRIBUCIONS TECNIC/A DE JOVENTUT||||||
+|**14305**|||**RETRIBUCIONS TECNIC/A DE JOVENTUT**||||||
+|14306|231|01|RETRIBUCIONS INTEGRADORA SOCIAL||||||
+|**14306**|||**RETRIBUCIONS INTEGRADORA SOCIAL**||||||
+|14307|240|01|RETRIBUCIONS DINAMITZADOR/A JUVENIL||||||
+|**14307**|||**RETRIBUCIONS DINAMITZADOR/A JUVENIL**||||||
+|14309|241|01|RETRIBUCIONS PERSONAL SUPORT MEDI AMBIENT||||||
+|**14309**|||**RETRIBUCIONS PERSONAL SUPORT MEDI AMBIENT**||||||
+|14310|241|01|RETRIBUCIONS PLANS D'OCUPACIO SERVEIS<br>MUNICIPALS||||||
+|**14310**|||**RETRIBUCIONS PLANS D'OCUPACIO SERVEIS**<br>**MUNICIPALS**||||||
+||||Sumen els crèdits . . .|1.645.868,83|1.645.868,83|1.557.348,83|1.557.348,83||
+
+<!-- pàgina 4 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_4_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) _Pàg._ 
+
+||Classifica|ció|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|14311|920|01|INDEMNITZACIONS ESTUDIANTS EN PRÀCTIQUES|10.000,00|||||
+|**14311**|||**INDEMNITZACIONS ESTUDIANTS EN PRÀCTIQUES**||**10.000,00**||||
+|**143**|||**Altre personal**|||**98.520,00**|||
+|**14**|||**Altre personal**||||**98.520,00**||
+|15100|920|01|PROCESSOS ELECTORALS||||||
+|**15100**|||**PROCESSOS ELECTORALS**||||||
+|**151**|||**Gratificacions**||||||
+|**15**|||**Incentius al rendiment**||||||
+|16000|912|01|SEGURETAT SOCIAL CARRECS ELECTES||||||
+|16000|920|01|SEGURETAT SOCIAL FUNCIONARIS HABILITACIO<br>NACIONAL||||||
+|**16000**|||**Seguretat Social**||||||
+|16002|241|01|SEGURETAT SOCIAL. PLA OCUPACIO LOCAL||||||
+|**16002**|||**SEGURETAT SOCIAL. PROMOCIO DEL TREBALL**||||||
+|16003|321|01|SEG. SOCIAL. PERSONAL ESCOLA BRESSOL I ESCOLA<br>SANT CLIMENT|114.500,00|||||
+|**16003**|||**SEGURETAT SOCIAL. PERSONAL ESCOLES**||**114.500,00**||||
+|16007|231|01|SEGURETAT SOCIAL. SERVEIS SOCIALS|29.200,00|||||
+|**16007**|||**SEGURETAT SOCIAL. TREBALLADOR SOCIAL**||**29.200,00**||||
+|16008|312|01|SEGURETAT SOCIAL. PERSONAL CONSULTORI METGE|5.687,00|||||
+|**16008**|||**Assistència medicofarmacèutica**||**5.687,00**||||
+|16010|342|01|SEGURETAT SOCIAL PERSONAL POLIESPORTIU|7.100,00|||||
+|**16010**|||**SEGURETAT SOCIAL. PERSONAL POLIESPORTIU**||**7.100,00**||||
+|16011|920|01|SEGURETAT SOCIAL PERSONAL SECRETARIA I<br>ALCALDIA|46.400,00|||||
+|**16011**|||**SEGURETAT SOCIAL PERSONAL SECRETARIA I**<br>**ALCALDIA**||**46.400,00**||||
+||||Sumen els crèdits . . .|1.858.755,83|1.858.755,83|1.655.868,83|1.655.868,83||
+
+<!-- pàgina 5 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_Pàg._ 
+
+_5_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+||Classific|ació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|16012|920|01|SEGURETAT SOCIAL PERSONAL HISENDA I<br>PRESSUPOSTOS|43.415,36|||||
+|**16012**|||**SEGURETAT SOCIAL PERSONAL HISENDA I**<br>**PRESSUPOSTOS**||**43.415,36**||||
+|16013|132|01|SEG. SOCIAL PERSONAL POLICIA LOCAL I<br>SEGURETAT CIUTADANA|165.000,00|||||
+|**16013**|||**SEG. SOCIAL PERSONAL POLICIA LOCAL I SEGURETAT**<br>**CIUTADANA**||**165.000,00**||||
+|16014|330|01|SEGURETAT SOCIAL PERSONAL AREA DE CULTURA|25.000,00|||||
+|**16014**|||**SEGURETAT SOCIAL PERSONAL AREA DE CULTURA**||**25.000,00**||||
+|16015|150|01|SEGURETAT SOCIAL SERVEIS MUNICIPALS I<br>URBANISME|60.000,00|||||
+|**16015**|||**SEGURETAT SOCIAL SERVEIS MUNICIPALS I**<br>**URBANISME**||**60.000,00**||||
+|16017|241|01|SEG. SOCIAL PERSONAL SUPORT MEDI AMBIENT<br>(FORESTALS)||||||
+|**16017**|||**SEG. SOCIAL PERSONAL SUPORT MEDI AMBIENT**<br>**(FORESTALS)**||||||
+|16018|330|01|SEG. SOCIAL PERSONAL BIBLIOTECA CA L'ALTISENT|17.000,00|||||
+|**16018**|||**SEG. SOCIAL PERSONAL BIBLIOTECA CA L'ALTISENT**||**17.000,00**||||
+|**160**|||**Quotes socials**|||**513.302,36**|||
+|16200|132|02|FORMACIO ESPECIFICA POLICIA LOCAL|2.000,00|||||
+|16200|241|40|FORMACIO ESPECIFICA PLANS D'OCUPACIO|5.000,00|||||
+|16200|320|01|FORMACIO I PERFECCIONAMENT DEL PERSONAL|1.000,00|||||
+|**16200**|||**Formació i perfeccionament del personal**||**8.000,00**||||
+|16204|920|01|ACCIO SOCIAL (DESPESES SOCIALS)|4.500,00|||||
+|**16204**|||**Acció social**||**4.500,00**||||
+|16210|323|50|FORMACIÓ PERSONAL EDUCACIÓ|800,00|||||
+|**16210**|||**FORMACIÓ PERSONAL EDUCACIÓ**||**800,00**||||
+||||Sumen els crèdits . . .|2.182.471,19|2.182.471,19|2.169.171,19|1.655.868,83||
+
+<!-- pàgina 6 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_6_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) _Pàg._ 
+
+|Classificació<br><br><br>|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|
+|Econ.<br>Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**162**<br>**16**<br>**1**|**Despeses socials del personal**<br>**Quotes, prestacions i despeses socials a càrrec de**<br>**l'ocupado**<br>**DESPESES DE PERSONAL**<br>Sumen els crèdits . . .|2.182.471,19|2.182.471,19|**13.300,00**<br>2.182.471,19|**526.602,36**<br>2.182.471,19|**2.182.471,19**<br>2.182.471,19|
+
+<!-- pàgina 7 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_Pàg._ 
+
+_7_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST D|E DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+||Classifica|ció||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|20400|130|02|ARRENDAMENT VEHICLES|16.000,00|||||
+|**20400**|||**ARRENDAMENT MATERIAL DE TRANSPORT**||**16.000,00**||||
+|20402|130|02|PROGRAMA DE GESTIO POLICIA LOCAL|3.000,00|||||
+|**20402**|||**ARRENDAMENT EQUIPS XARXA RESCAT POLICIA**<br>**LOCAL**||**3.000,00**||||
+|**204**|||**Arrendaments de material de transport**|||**19.000,00**|||
+|20800|920|31|ARRENDAMENT IMPRESSORES|3.500,00|||||
+|**20800**|||**ARRENDAMENT ALTRE IMMOBILITZAT MATERIAL**||**3.500,00**||||
+|**208**|||**Arrendaments d'altre immobilitzat material**|||**3.500,00**|||
+|**20**|||**Arrendaments i cànons**||||**22.500,00**||
+|21000|171|41|CONSERVACIO I MANTENIMENT PARCS I JARDINS|36.000,00|||||
+|21000|1720|70|DESPESES DIVERSES AGRICULTURA I MEDI AMBIENT|5.000,00|||||
+|**21000**|||**CONSERVACIO I MANTENIMENT PARCS I JARDINS**||**41.000,00**||||
+|21001|165|41|CONSERVACIO I MANTENIMENT ENLLUMENAT PUBLIC|40.000,00|||||
+|**21001**|||**CONSERVACIO I MANTENIMENT ENLLUMENAT PUBLIC**||**40.000,00**||||
+|21002|160|41|CONSERVACIO I MANTENIMENT CLAVEGUERAM|42.000,00|||||
+|**21002**|||**CONSERVACIO I MANTENIMENT CLAVAGUERAM**||**42.000,00**||||
+|21003|1532|40|CONSERVACIO I MANTENIMENT VIES PUBLIQUES|20.000,00|||||
+|**21003**|||**CONSERVACIO I MANTENIMENT VIES PUBLIQUES**||**20.000,00**||||
+|21004|414|70|CONSERVACIO I MANTENIMENT CAMINS RURALS|9.500,00|||||
+|**21004**|||**CONSERVACIO I MANTENIMENT CAMINS RURALS**||**9.500,00**||||
+|21005|150|40|CONSERVACIO, MANTENIMENT SENYALITZACIO I<br>PLAQUES D'OBRA|3.000,00|||||
+|**21005**|||**REPARACIONS, MANTENIMENT I CONSERVACIO**||**3.000,00**||||
+|21007|150|40|SERVEIS I ACTIV. RESILIENTS. LINIA 2 -RESILIENCIA<br>LOCAL 2.0||||||
+||||Sumen els crèdits . . .|2.360.471,19|2.360.471,19|2.204.971,19|2.204.971,19|2.182.471,19|
+
+<!-- pàgina 8 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_Pàg._ 
+
+_8_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST D|E DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+||Classifica|ció||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**21007**|||**SERVEIS I ACTIVITATS RESILIENTS. LINIA 2**||||||
+|21008|1720|40|MANTENIMENT LLERES I ESPAIS AGROFORESTALS|10.000,00|||||
+|**21008**|||**MANTENIMENT LLERES**||**10.000,00**||||
+|**210**|||**Infraestructures i béns naturals**|||**165.500,00**|||
+|21200|342|43|CONSERVACIO I MANTENIMIENT PISCINA MUNICIPAL|6.000,00|||||
+|**21200**|||**CONSERVACIO I MANTENIMIENT PISCINA MUNICIPAL**||**6.000,00**||||
+|21201|342|43|CONSERVACIO I MANTENIMENT INSTAL·LACIONS<br>ESPORTIVES|10.000,00|||||
+|**21201**|||**CONSERVACIO I MANTENIMENT INSTAL·LACIONS**<br>**ESPORTIVES**||**10.000,00**||||
+|21202|1522|43|CONSERVACIO I MANTENIMENT IMMOBLES<br>MUNICIPALS|5.000,00|||||
+|**21202**|||**CONSERVACIO I MANTENIMENT IMMOBLES**<br>**MUNICIPALS**||**5.000,00**||||
+|21203|164|43|CONSERVACIO, MANTENIMENT I PINTAT CEMENTIRI<br>MUNICIPAL|6.000,00|||||
+|**21203**|||**CONSERVACIO, MANTENIMENT I PINTAT CEMENTIRI**<br>**MUNICIPAL**||**6.000,00**||||
+|21204|321|50|CONSERVACIO I MANTENIMENT ESCOLES|7.000,00|||||
+|**21204**|||**CONSERVACIO I MANTENIMENT ESCOLES**||**7.000,00**||||
+|21205|312|43|CONSERVACIO I MANTENIMENT DISPENSARI|6.000,00|||||
+|**21205**|||**CONSERVACIO I MANTENIMENT DISPENSARI**||**6.000,00**||||
+|21207|933|43|DESPESES DE COMUNITAT BENS IMMOBLES<br>MUNICIPALS|600,00|||||
+|**21207**|||**DESPESES DE COMUNITAT BENS IMMOBLES**<br>**MUNICIPALS**||**600,00**||||
+|21208|1522|43|PROGRAMA ESPECIFIC RESILIENCIA 3- LINIA 1||||||
+|**21208**|||**PROGRAMA ESPECIFIC RESILIENCIA 3- LINIA 1**||||||
+|21209|1522|43|MANTENIMENT EDIFICIS MUNICIPALS||||||
+||||Sumen els crèdits . . .|2.411.071,19|2.411.071,19|2.370.471,19|2.204.971,19|2.182.471,19|
+
+<!-- pàgina 9 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_Pàg._ 
+
+_9_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST D|E DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._|
+|---|---|---|---|---|---|---|---|---|
+||Classifica|ció||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**21209**|||**MANTENIMENT EDIFICIS MUNICIPALS**||||||
+|**212**|||**Edificis i altres construccions**|||**40.600,00**|||
+|21300|130|02|CONSERVACIO I MANTENIMENT EQUIPS POLICIA<br>LOCAL|1.500,00|||||
+|**21300**|||**CONSERVACIO I MANTENIMENT EQUIPS POLICIA**<br>**LOCAL**||**1.500,00**||||
+|21301|150|40|MAQUINES I EINES BRIGADA|9.000,00|||||
+|21301|241|40|MATERIALS PLANS OCUPACIO|8.000,00|||||
+|**21301**|||**MAQUINES I EINES BRIGADA**||**17.000,00**||||
+|21302|1522|43|CONSERVACIO I MANTENIMENT INSTAL·LACIONS<br>MUNICIPALS|20.000,00|||||
+|**21302**|||**CONSERVACIO I MANTENIMENT INSTAL·LACIONS**<br>**MUNICIPALS**||**20.000,00**||||
+|21303|1522|43|CONSERVACIO I MANTENIMENT ASCENSORS|8.000,00|||||
+|**21303**|||**CONSERVACIO I MANTENIMENT MAQUINARIA,**<br>**INSTAL·LACIONS TECNIQU**||**8.000,00**||||
+|21304|312|61|CONSERVACIO I MANTENIMENT DESFIBRIL·LADOR|2.000,00|||||
+|**21304**|||**CONSERVACIO I MANTENIMENT DESFIBRIL·LADOR**||**2.000,00**||||
+|**213**|||**Maquinària, instal·lacions tècniques i utillatge**|||**48.500,00**|||
+|21400|130|02|CONSERVACIO I MANTENIMENT VEHICLES POLICIA<br>LOCAL|3.500,00|||||
+|21400|920|41|CONSERVACIO I MANTENIMENT VEHICLES<br>MUNICIPALS|3.000,00|||||
+|**21400**|||**CONSERVACIO I MANTENIMENT VEHICLES**<br>**MUNICIPALS**||**6.500,00**||||
+|**214**|||**Elements de transport**|||**6.500,00**|||
+|21600|920|31|CONSERVACIO I MANTENIMENT COPIADORES|5.000,00|||||
+|21600|920|86|CONSERVACIO I MANTENIMENT INFORMATIC|19.000,00|||||
+|**21600**|||**CONSERVACIO I MANTENIMENT INFORMATIC**||**24.000,00**||||
+||||Sumen els crèdits . . .|2.490.071,19|2.490.071,19|2.466.071,19|2.204.971,19|2.182.471,19|
+
+<!-- pàgina 10 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_10_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|21601|920|86|SOFTWARE INFORMATIC|15.000,00|||||
+|**21601**|||**NOVES TECNOLOGIES**||**15.000,00**||||
+|21602|920|86|GESTIO ELECTRONIC D'EXPEDIENTS|15.000,00|||||
+|**21602**|||**AUDITORIA DE SEGURETAT SISTEMES D'INFORMACIO**||**15.000,00**||||
+|21603|132|02|LLICENCIA SERVIDOR LECTURA CAMERES<br>VIDEOVIGILANCIA||||||
+|**21603**|||**LLICENCIA SERVIDOR LECTURA CAMERES**<br>**VIDEOVIGILANCIA**||||||
+|**216**|||**Equips per a processos d'informació**|||**54.000,00**|||
+|21900|135|71|MATERIAL PROTECCIO CIVIL- EMERGENCIES|3.255,00|||||
+|**21900**|||**MATERIAL PROTECCIO CIVIL- EMERGENCIES**||**3.255,00**||||
+|21901|136|71|CONSERVACIO I MANTENIMENT PARC DE<br>BOMBERS-A.D.F.|1.000,00|||||
+|**21901**|||**CONSERVACIO I MANTENIMENT PARC DE**<br>**BOMBERS-A.D.F.**||**1.000,00**||||
+|21902|920|86|MANTENIMENT SERVEI CONTROL PRESENCIA DEL<br>PERSONAL|4.000,00|||||
+|**21902**|||**MANTENIMENT SERVEI CONTROL PRESENCIA DEL**<br>**PERSONAL**||**4.000,00**||||
+|**219**|||**Altre immobilitzat material**|||**8.255,00**|||
+|**21**|||**Reparacions, manteniment i conservació**||||**323.355,00**||
+|22000|320|50|EDUCACIO MATERIAL|2.000,00|||||
+|22000|920|31|MATERIAL D'OFICINA NO INVENTARIABLE|4.000,00|||||
+|**22000**|||**Ordinari no inventariable**||**6.000,00**||||
+|**220**|||**Material d'oficina**|||**6.000,00**|||
+|22100|165|41|ENERGIA ELECTRICA-ENLLUMENAT PUBLIC|50.000,00|||||
+|22100|312|43|ENERGIA ELECTRICA DISPENSARI|4.000,00|||||
+|22100|323|43|ENERGIA ELECTRICA ESCOLES|23.000,00|||||
+||||Sumen els crèdits . . .|2.611.326,19|2.534.326,19|2.534.326,19|2.528.326,19|2.182.471,19|
+
+<!-- pàgina 11 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_11_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22100|342|43|ENERGIA ELECTRICA INSTAL·LACIONS ESPORTIVES|10.000,00|||||
+|22100|920|43|ENERGIA ELECTRICA EQUIPAMENTS MUNICIPALS|50.000,00|||||
+|**22100**|||**Energia elèctrica**||**137.000,00**||||
+|22101|161|41|AIGUA|32.000,00|||||
+|**22101**|||**Aigua**||**32.000,00**||||
+|22102|323|43|GAS ESCOLA SANT CLIMENT|55.000,00|||||
+|**22102**|||**Gas**||**55.000,00**||||
+|22103|323|43|BIOMASSA ESCOLA BRESSOL|8.000,00|||||
+|22103|920|41|COMBUSTIBLE VEHICLES MUNICIPALS|12.000,00|||||
+|**22103**|||**Combustibles i carburants**||**20.000,00**||||
+|22104|130|02|VESTUARI POLICIA LOCAL|11.000,00|||||
+|22104|320|50|VESTUARI ESCOLA BRESSOL|1.200,00|||||
+|22104|342|43|COMBUSTIBLE I CARBURANTS POLIESPORTIU|5.000,00|||||
+|22104|920|41|VESTUARI PERSONAL LABORAL|1.500,00|||||
+|**22104**|||**Vestuari**||**18.700,00**||||
+|22109|311|31|COMPRA MATERIAL NETEJA||||||
+|**22109**|||**COMPRA MATERIAL NETEJA**||||||
+|22110|311|31|PRODUCTES DE NETEJA|6.500,00|||||
+|**22110**|||**Productes de neteja i sanejament**||**6.500,00**||||
+|22113|169|70|BENESTAR ANIMAL|7.000,00|||||
+|**22113**|||**Manutenció d'animals**||**7.000,00**||||
+|**221**|||**Subministraments**|||**276.200,00**|||
+|22200|926|43|COMUNICACIONS EDIFICIS MUNICIPALS|31.000,00|||||
+|**22200**|||**Serveis de telecomunicacions**||**31.000,00**||||
+||||Sumen els crèdits . . .|2.841.526,19|2.841.526,19|2.810.526,19|2.528.326,19|2.182.471,19|
+
+<!-- pàgina 12 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_12_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22299|9230|80|INFORMACIO MUNICIPAL|25.000,00|||||
+|**22299**|||**Altres despeses en comunicacions**||**25.000,00**||||
+|**222**|||**Comunicacions**|||**56.000,00**|||
+|22400|920|30|PRIMES D'ASSEGURANCES|28.000,00|||||
+|**22400**|||**PRIMES D'ASSEGURANCES**||**28.000,00**||||
+|**224**|||**Primes d'assegurances**|||**28.000,00**|||
+|22601|912|00|ATENCIONS PROTOCOLARIES I REPRESENTATIVES|3.000,00|||||
+|22601|924|50|PARTICIPACIO CIUTADANA-PLA EDUCATIU MUNICIPAL|200,00|||||
+|22601|924|80|PARTICIPACIO CIUTADANA|1.200,00|||||
+|**22601**|||**Atencions protocol·làries i representatives**||**4.400,00**||||
+|22602|920|86|EQUIPS INFORMATICS|6.000,00|||||
+|**22602**|||**Publicitat i propaganda**||**6.000,00**||||
+|22603|9230|00|PUBLICACIO EN DIARIS OFICIALS (DOGC I BOP)|4.000,00|||||
+|**22603**|||**Publicació en Diaris Oficials**||**4.000,00**||||
+|22604|920|00|SERVEIS JURIDICS|55.000,00|||||
+|22604|929|00|INDEMNITZACIONS SENTENCIES JUDICIALS|6,00|||||
+|22604|933|85|RESPONSABILITAT PATRIMONIAL|1.500,00|||||
+|**22604**|||**Jurídics, contenciosos**||**56.506,00**||||
+|22605|338|81|SO I LLUMS ACTIVITATS|14.000,00|||||
+|**22605**|||**SO I LLUMS**||**14.000,00**||||
+|22608|337|82|ACTIVITATS GENT GRAN||||||
+|22608|337|87|ACTIVITATS GENT GRAN|1.500,00|||||
+|**22608**|||**ACTIVITATS CULTURALS**||**1.500,00**||||
+|22609|320|50|EDUCACIO- ALTRES ACTIVITATS|1.000,00|||||
+||||Sumen els crèdits . . .|2.981.932,19|2.980.932,19|2.894.526,19|2.528.326,19|2.182.471,19|
+
+<!-- pàgina 13 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_13_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22609|337|82|ACTIVITATS PELS JOVES|4.000,00|||||
+|22609|338|81|FESTES I ACTIVITATS CULTURALS|30.000,00|||||
+|22609|338|82|FESTES JUVENILS|10.000,00|||||
+|22609|341|84|ACTIVITATS ESPORTIVES|1.200,00|||||
+|**22609**|||**Activitats culturals i esportives**||**46.200,00**||||
+|22610|338|81|DESPESES DIVERSES FESTES I ACTIVITATS<br>CULTURALS|6.885,00|||||
+|**22610**|||**DESPESES DIVERSES FESTES I ACTIVITATS**<br>**CULTURALS**||**6.885,00**||||
+|22612|338|81|FESTA CIRERER EN FLOR|1.500,00|||||
+|**22612**|||**FESTA CIRERER EN FLOR**||**1.500,00**||||
+|22613|231|60|ACTIVITATS SOLIDARIES|600,00|||||
+|22613|334|81|AGERMANAMENT AMB EL POBLE DE BAIXAS|4.000,00|||||
+|22613|337|82|ACTIVITATS TALLER DE LA MEMORIA||||||
+|22613|337|87|ACTIVITATS TALLER DE LA MEMORIA|1.000,00|||||
+|22613|4310|22|DESPESES DIVERSES COMERÇ I ABASTAMENTS|100,00|||||
+|22613|4310|23|DESPESES DIVERSES- CONSUM|100,00|||||
+|**22613**|||**DESPESES DIVERSES**||**5.800,00**||||
+|22614|3321|81|ACCIO CULTURAL. PROMOCIO LECTURA I DESP. BIBL.<br>CA L'ALTISENT|5.500,00|||||
+|**22614**|||**DESPESES BIBLIOTECA CA L'ALTISENT**||**5.500,00**||||
+|22615|338|81|FESTA DE LES CIRERES|8.800,00|||||
+|**22615**|||**FESTA DE LES CIRERES**||**8.800,00**||||
+|22616|337|82|PATIS OBERTS|11.000,00|||||
+|**22616**|||**PATIS OBERTS**||**11.000,00**||||
+||||Sumen els crèdits . . .|3.066.617,19|3.066.617,19|2.894.526,19|2.528.326,19|2.182.471,19|
+
+<!-- pàgina 14 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_14_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22698|311|61|PROMOCIO DE LA SALUT|2.000,00|||||
+|**22698**|||**PROMOCIO DE LA SALUT**||**2.000,00**||||
+|22699|130|02|DESPESES DIVERSES POLICIA LOCAL I SEGURETAT<br>CIUTADANA|1.500,00|||||
+|22699|132|02|ADQUISICIO MUNICIO I PRACTIQUES DE TIR|1.000,00|||||
+|22699|133|02|SENYALITZACIO VIARIA-POLICIA LOCAL|1.000,00|||||
+|22699|231|60|DESPESES DIVERSES- INCLUSIO|3.000,00|||||
+|22699|312|61|DESPESES DIVERSES SALUT|2.000,00|||||
+|22699|320|50|DESPESES DIVERSES EDUCACIO|2.000,00|||||
+|22699|912|00|DESPESES GOVERNACIO I ALCALDIA|1.800,00|||||
+|**22699**|||**Altres despeses diverses**||**12.300,00**||||
+|**226**|||**Despeses diverses**|||**186.391,00**|||
+|22700|1522|43|SERVEI NETEJA EDIFICIS MUNICIPALS|53.000,00|||||
+|22700|1621|42|RECOLLIDA D'ESCOMBRARIES|150.000,00|||||
+|22700|311|41|DESRATITZACIO I DESINFECTACIO|6.000,00|||||
+|22700|323|50|NETEJA ESCOLA SANT CLIMENT I ESCOLA BRESSOL<br>MUNICIPAL|125.000,00|||||
+|**22700**|||**Neteja i lavabo**||**334.000,00**||||
+|22701|133|02|SERVEI RETIRADA VEHICLES|2.500,00|||||
+|22701|231|60|SERVEI TELEASSISTENCIA DOMICILIARIA|8.000,00|||||
+|22701|323|50|ALARMES ESCOLES|1.500,00|||||
+|22701|920|01|PREVENCIO DE RISCOS LABORALS|4.300,00|||||
+|22701|920|43|ALARMES EDIFICIS MUNICIPALS|6.000,00|||||
+|**22701**|||**SERVEIS EXTERNS- COMUNICACIONS I ALTRES**<br>**SERVEIS**||**22.300,00**||||
+|22703|130|70|IDENTIFICACIO ANIMALS/GOSSOS|5.000,00|||||
+||||Sumen els crèdits . . .|3.442.217,19|3.437.217,19|3.080.917,19|2.528.326,19|2.182.471,19|
+
+<!-- pàgina 15 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_15_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22703|163|40|ALTRES TREBALLS REALITZATS PER EMPRESES I<br>PROFESSIONALS||||||
+|22703|337|82|PUNT D'INFORMACIO JUVENIL|15.000,00|||||
+|22703|342|84|GESTIO PISCINA TEMPORADA D'ESTIU|35.000,00|||||
+|**22703**|||**ALTRES TREBALLS REALITZATS PER EMPRESES I**<br>**PROFESSIONALS**||**55.000,00**||||
+|22705|920|00|PROCESSOS ELECTORALS|2.000,00|||||
+|**22705**|||**Processos electorals**||**2.000,00**||||
+|22706|151|10|ESTUDIS I TREBALLS TECNICS|10.000,00|||||
+|22706|231|62|POLITIQUES D'IGUALTAT|19.204,00|||||
+|**22706**|||**Estudis i treballs tècnics**||**29.204,00**||||
+|22707|1621|42|IMPLANTACIO CANVI MODEL RECOLLIDA RESIDUS|4.000,00|||||
+|22707|231|60|SERVEI PSICOLOGIA SERVEIS SOCIALS|19.152,00|||||
+|22707|330|81|REPORTATGES FOTOGRAFICS|800,00|||||
+|**22707**|||**IMPLANTACIO CANVI MODEL RECOLLIDA RESIDUS**||**23.952,00**||||
+|22708|932|30|SERVEI RECAPTACIO ORGT|69.000,00|||||
+|**22708**|||**Serveis de recaptació a favor de l'entitat**||**69.000,00**||||
+|22709|164|41|SERVEI D'ENTERRAMENTS|10.000,00|||||
+|**22709**|||**SERVEI D'ENTERRAMENTS**||**10.000,00**||||
+|22711|1621|42|DEIXALLERIA|30.000,00|||||
+|**22711**|||**DEIXALLERIA**||**30.000,00**||||
+|22712|4310|22|PROJECTES I CAMPANYES COMERÇ LOCAL|2.500,00|||||
+|**22712**|||**PROJECTES I CAMPANYES COMERÇ LOCAL**||**2.500,00**||||
+|22713|163|42|SERVEI NETEJA VIARIA|135.000,00|||||
+|**22713**|||**SERVEI NETEJA VIARIA**||**135.000,00**||||
+||||Sumen els crèdits . . .|3.793.873,19|3.793.873,19|3.080.917,19|2.528.326,19|2.182.471,19|
+
+<!-- pàgina 16 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_16_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST|DE DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._<br>_1_|
+|---|---|---|---|---|---|---|---|---|
+||Classific|ació||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|22714|231|62|TEMPS DE CURES|6,00|||||
+|**22714**|||**TEMPS DE CURES**||**6,00**||||
+|22716|136|71|FOMENT GESTIO FORESTAL ESTRATEGICA<br>-PREVENCIO D'INCENDIS|1.000,00|||||
+|**22716**|||**FOMENT GESTIO FORESTAL ESTRATEGICA**<br>**-PREVENCIO D'INCENDIS**||**1.000,00**||||
+|22798|151|10|ACTUACIONS SUBSIDIARIES AJ (PROJ. ENDERROC,<br>ORDRES EXECUCIO)|5.000,00|||||
+|**22798**|||**ACTUACIONS SUBSIDIARIES AJUNTAMENT**||**5.000,00**||||
+|22799|920|00|TRAMITACIONS REGISTRALS (PROPIETAT,<br>MERCANTIL,ETC)|2.000,00|||||
+|**22799**|||**TRAMITACIONS REGISTRALS (PROPIETAT,**<br>**MERCANTIL,ETC)**||**2.000,00**||||
+|**227**|||**Treballs realitzats per altres empreses i professionals**|||**720.962,00**|||
+|**22**|||**Material, subministraments i altres**||||**1.273.553,00**||
+|23000|912|00|DESPESES CARRECS ELECTES|90.000,00|||||
+|**23000**|||**Dels membres dels òrgans de govern**||**90.000,00**||||
+|23020|920|01|DIETES TRIBUNALS OPOSICIONS|1.000,00|||||
+|**23020**|||**Del personal no directiu**||**1.000,00**||||
+|**230**|||**Dietes**|||**91.000,00**|||
+|23100|912|01|DESPESES PER RAO DE SERVEI- CARRECS ELECTES|1.500,00|||||
+|**23100**|||**Dels membres dels òrgans de govern**||**1.500,00**||||
+|23120|920|01|DESPESES PER RAO DE SERVEI-PERSONAL<br>CORPORACIO|1.000,00|||||
+|**23120**|||**Del personal no directiu**||**1.000,00**||||
+|**231**|||**Locomoció**|||**2.50000**|||
+|23300|920|01|CONVENI PRACTIQUES- ALTRES INDEMNITZACIONS|10.000,00||**,**|||
+|**23300**|||**CONVENI PRACTIQUES- ALTRES INDEMNITZACIONS**||**10.000,00**||||
+||||Sumen els crèdits . . .|3.905.379,19|3.905.379,19|3.895.379,19|3.801.879,19|2.182.471,19|
+
+<!-- pàgina 17 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_17_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESSUPOST DE DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._<br>_1_|
+|---|---|---|---|---|---|---|
+|Classificació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|Econ.<br>Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**233**|**CONVENI PRACTIQUES**|||**10.000,00**|||
+|**23**|**Indemnitzacions per raó del servei**||||**103.500,00**||
+|24000<br>926<br>83|SUBSCRIPCIONS I ALTRES PUBLICACIONS|5.000,00|||||
+|**24000**|**SUBSCRIPCIONS I ALTRES PUBLICACIONS**||**5.000,00**||||
+|**240**|**Despeses d'edició i distribució**|||**5.000,00**|||
+|**24**|**Despeses de publicacions**||||**5.000,00**||
+|27001<br>151<br>10|CARREGUES DIVERSES SECTOR EL MOLI|10.000,00|||||
+|**27001**|**CARREGUES DIVERSES SECTOR EL MOLI**||**10.000,00**||||
+|**270**|**DESPESES IMPREVISTES I FUNCIONS NO**<br>**CLASSIFICADES**|||**10.000,00**|||
+|**27**|**DESPESES IMPREVISTES**||||**10.000,00**||
+|**2**|**DESPESES CORRENTS EN BÉNS I SERVEIS**|||||**1.737.908,00**|
+||Sumen els crèdits . . .|3.920.379,19|3.920.379,19|3.920.379,19|3.920.379,19|3.920.379,19|
+
+<!-- pàgina 18 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_18_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST D|E DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._<br>_1_|
+|---|---|---|---|---|---|---|---|---|
+||Classifica|ció|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|Econ.|Prog.|Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|31000|934|32|INTERESSOS|15.338,68|||||
+|**31000**|||**INTERESSOS**||**15.338,68**||||
+|**310**|||**Interessos**|||**15.338,68**|||
+|31100|934|32|DESPESES FORMALITZACIO MODIF. I CANCELACIO|1.500,00|||||
+|**31100**|||**DESPESES FORMALITZACIO MODIF. I CANCELACIO**||**1.500,00**||||
+|**311**|||**Despeses de formalització, modificació i cancel·lació**|||**1.500,00**|||
+|**31**|||**De préstecs i altres operacions financeres en euros**||||**16.838,68**||
+|35900|934|32|COMISSIONS BANCARIES|4.000,00|||||
+|**35900**|||**COMISSIONS BANCARIES**||**4.000,00**||||
+|**359**|||**Altres despeses financeres**|||**4.000,00**|||
+|**35**|||**Interessos de demora i altres despeses financeres**||||**4.000,00**||
+|**3**|||**DESPESES FINANCERES**|||||**20.838,68**|
+||||Sumen els crèdits . . .|3.941.217,87|3.941.217,87|3.941.217,87|3.941.217,87|3.941.217,87|
+
+<!-- pàgina 19 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_19_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|46400|942|10|QUOTES PARTICIPACIÓ PER VARIABLES A AREES<br>METROPOLITANES|58.934,70|||||
+|**46400**|||**QUOTES PARTICIPACIÓ PER VARIABLES A AREES**<br>**METROPOLITANES**||**58.934,70**||||
+|46401|160|41|CONVENI AMB-REDACCIO PLA DIRECTOR CONCA<br>EDAR GAVA-VILADECANS|1.911,63|||||
+|**46401**|||**CONVENI AMB-REDACCIO PLA DIRECTOR CONCA**<br>**EDAR GAVA-VILADECANS**||**1.911,63**||||
+|**464**|||**A Àrees Metropolitanes**|||**60.846,33**|||
+|46500|231|60|CONVENI SEAIA|1.123,39|||||
+|**46500**|||**CONVENI EAIA II**||**1.123,39**||||
+|46501|231|60|CONVENI SEAP|1.000,00|||||
+|**46501**|||**CONVENI SEAP**||**1.000,00**||||
+|46502|231|60|CONSELL COMARCAL. SAD|101.753,00|||||
+|**46502**|||**CONSELL COMARCAL. PROGRAMES TRANSVERSALS**<br>**DESENV. COMARCAL**||**101.753,00**||||
+|46503|231|60|CONSELL COMARCAL. CONVENI TRANSPORT<br>ADAPTAT|6.501,67|||||
+|**46503**|||**CONSELL COMARCAL. CONVENI TRANSPORT**<br>**ADAPTAT**||**6.501,67**||||
+|46504|1621|42|CONVENI CONSELL COMARCAL RECOLLIDA<br>SELECTIVA|38.000,00|||||
+|**46504**|||**CONVENI CONSELL COMARCAL RECOLLIDA**<br>**SELECTIVA**||**38.000,00**||||
+|46508|414|70|CONSELL COMARCAL. CONVENI MUNTANYES DEL<br>BAIX|1.000,00|||||
+|**46508**|||**CONSELL COMARCAL. CONVENI MUNTANYES DEL**<br>**BAIX**||**1.000,00**||||
+|46509|241|21|CONSELL COMARCAL. CONVENI DESENV. ECONOMIC<br>IMPULS|9.000,00|||||
+|**46509**|||**CONSELL COMARCAL. CONVENI DESENV. ECONOMIC**<br>**IMPULS**||**9.000,00**||||
+||||Sumen els crèdits . . .|4.160.442,26|4.160.442,26|4.002.064,20|3.941.217,87|3.941.217,87|
+
+<!-- pàgina 20 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_20_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST|DE DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._<br>_2_|
+|---|---|---|---|---|---|---|---|---|
+||Classific|ació||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**465**|||**A Comarques**|||**158.378,06**|||
+|46600|922|00|QUOTES ENTITATS ASSOCIACIONS MUNICIPALS|2.350,00|||||
+|**46600**|||**QUOTES ENTITATS**||**2.350,00**||||
+|**466**|||**A altres entitats que agrupin municipis**|||**2.350,00**|||
+|46700|432|24|CONSORCI DE TURISME. CONVENI ANUAL|2.287,00|||||
+|**46700**|||**CONSORCI DE TURISME. CONVENI ANUAL**||**2.287,00**||||
+|**467**|||**A Consorcis**|||**2.287,00**|||
+|**46**|||**A Entitats Locals**||||**223.861,39**||
+|47001|241|20|AJUT ITE FOMENT REHABILITACIO|1.000,00|||||
+|**47001**|||**AJUT ITE FOMENT REHABILITACIO**||**1.000,00**||||
+|**470**|||**Subvencions per foment de l'ocupació**|||**1.000,00**|||
+|**47**|||**A Empreses privades**||||**1.000,00**||
+|48000|231|60|SERVEIS SOCIALS|22.500,00|||||
+|**48000**|||**AJUTS A FAMILIES I INSTITUCIONS SENSE ANIM DE**<br>**LUCRE**||**22.500,00**||||
+|48002|231|60|AJUT PROGRAMA POBRESA ENERGETICA|4.000,00|||||
+|**48002**|||**AJUT PROGRAMA POBRESA ENERGETICA**||**4.000,00**||||
+|48004|231|60|AJUTS A FAMILIES -NECESSITATS BASIQUES|15.000,00|||||
+|**48004**|||**AJUTS A FAMILIES -ALIMENTACIO**||**15.000,00**||||
+|48005|231|60|AJUTS A FAMILIES- SALUT|3.000,00|||||
+|**48005**|||**AJUTS A FAMILIES- PRIMERA INFANCIA**||**3.000,00**||||
+|48006|231|60|AJUTS FAMILIES ESCOLA BRESSOL|1.000,00|||||
+|**48006**|||**AJUTS A FAMILIES- ESCOLA BRESSOL**||**1.000,00**||||
+|48007|231|60|AJUTS A FAMILIES- LLIBRES|1.000,00|||||
+|**48007**|||**AJUTS A FAMILIES- LLIBRES**||**1.000,00**||||
+||||Sumen els crèdits . . .|4.212.579,26|4.212.579,26|4.166.079,26|4.166.079,26|3.941.217,87|
+
+<!-- pàgina 21 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_21_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST|DE DESP|ESES DE<br>2024||( Classificaci|ó econòmica )||_Pàg._<br>_2_|
+|---|---|---|---|---|---|---|---|---|
+||Classific|ació||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|48008|231|60|AJUTS FAMILIES MATERIAL ESCOLAR|2.000,00|||||
+|**48008**|||**AJUTS MATERIAL ESCOLAR, SORTIDES I MATRICULES**||**2.000,00**||||
+|48009|231|60|AJUTS CASAL D'ESTIU|3.000,00|||||
+|**48009**|||**AJUTS CASAL D'ESTIU**||**3.000,00**||||
+|48010|231|60|AJUTS COLONIES ESCOLARS|1.000,00|||||
+|**48010**|||**AJUTS COLONIES ESCOLARS**||**1.000,00**||||
+|48011|231|60|AJUTS MENJADOR|2.500,00|||||
+|**48011**|||**AJUTS MENJADOR**||**2.500,00**||||
+|48012|231|60|CASA ACOLLIDA d'URGENCIA|500,00|||||
+|**48012**|||**CONVENI VIOLENCIA DE GENERE- CASA D'ACOLLIDA**||**500,00**||||
+|48013|231|60|AJUTS A FAMILIES ATENCIO ALS INFANTS BEQUES<br>ESPORT|1.500,00|||||
+|**48013**|||**AJUTS A FAMILIES ATENCIO ALS INFANTS BEQUES**<br>**ESPORT**||**1.500,00**||||
+|48014|231|60|AJUTS A FAMILIES DESPLAÇAMENTS|400,00|||||
+|**48014**|||**AJUTS A FAMILIES DESPLAÇAMENTS**||**400,00**||||
+|48017|231|87|ARRANJAMENT HABITATGES PERSONES GRANS|2.000,00|||||
+|**48017**|||**ARRANJAMENT HABITATGES PERSONES GRANS**||**2.000,00**||||
+|**480**|||**A famílies i institucions sense ànim de lucre**|||**59.400,00**|||
+|48101|334|81|AREA CULTURA- PREMIS I CONCURSOS|1.500,00|||||
+|**48101**|||**PREMIS I CONCURSOS**||**1.500,00**||||
+|**481**|||**PREMIS I CONCURSOS**|||**1.500,00**|||
+|48900|321|50|SUBVENCIO ESCOLA SANT CLIMENT|4.000,00|||||
+|**48900**|||**AJUTS INSTITUCIONS SENSE ANIM DE LUCRE**||**4.000,00**||||
+|48901|321|50|SUBVENCIO AMPA EBM SANT CLIMENT|700,00|||||
+||||Sumen els crèdits . . .|4.231.679,26|4.230.979,26|4.226.979,26|4.166.079,26|3.941.217,87|
+
+<!-- pàgina 22 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_22_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST|DE DESP|ESES DE<br>2024||( Classificaci|ó econòmica )||_Pàg._<br>_2_|
+|---|---|---|---|---|---|---|---|---|
+||Classific|ació||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**48901**|||**SUBVENCIO AMPA EBM**||**700,00**||||
+|48902|321|50|SUBVENCIO AFA ESCOLA SANT CLIMENT|1.200,00|||||
+|**48902**|||**SUBVENCIO ENTITATS SENSE ANIM DE LUCRE**||**1.200,00**||||
+|48903|337|82|ASSOCIACIO ESPLAI DEL JUBILAT||||||
+|48903|337|87|SUBVENCIO ASSOCIACIO ESPLAI DEL JUBILAT|600,00|||||
+|**48903**|||**SUBVENCIO ENTITATS GENT GRAN**||**600,00**||||
+|48904|340|81|SUBVENCIO CLUB BASQUET SANT CLIMENT|1.000,00|||||
+|**48904**|||**SUBVENCIO ACTIVITATS ESPORTIVES**||**1.000,00**||||
+|48905|337|82|SUBVENCIO ENTITATS JUVENILS||||||
+|**48905**|||**SUBVENCIO ENTITATS JUVENILS**||||||
+|48906|321|50|SUBVENCIO ASSOCIACIO DE SUPORT A LA CRIANÇA<br>"LA CIRERETA"|500,00|||||
+|48906|337|81|SUBVENCIO AAVV LA MORENETA|725,00|||||
+|**48906**|||**SUBVENCIO ENTITATS**||**1.225,00**||||
+|48907|340|81|SUBVENCIO CLUB FUTBOL SALA SANT CLIMENT|1.300,00|||||
+|**48907**|||**SUBVENCIO CLUB FUTBOL SALA SANT CLIMENT**||**1.300,00**||||
+|48908|334|81|SUBVENCIONS ACTIVITATS EXTRAORDINARIES<br>D'INTERES PUBLIC|3.000,00|||||
+|**48908**|||**SUBVENCIONS ACTIVITATS EXTRAORDINARIES**||**3.000,00**||||
+|48909|340|81|SUBVENCIO ASSOCIACIO ESPORTIVA SANT CLIMENT|2.100,00|||||
+|**48909**|||**SUBVENCIO ASSOCIACIO ESPORTIVA SANT CLIMENT**||**2.100,00**||||
+|48910|337|82|SUBVENCIO DAU DE 5|500,00|||||
+|**48910**|||**SUBVENCIODAU DE 5**||**500,00**||||
+|48911|337|81|SUBVENCIO GRUP ESCENIC|800,00|||||
+|**48911**|||**SUBVENCIO GRUP ESCENIC**||**800,00**||||
+||||Sumen els crèdits . . .|4.243.404,26|4.243.404,26|4.226.979,26|4.166.079,26|3.941.217,87|
+
+<!-- pàgina 23 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_23_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|48912|337|71|SUBVENCIO ASSOC. BOMBERS VOLUNTARIS|550,00|||||
+|**48912**|||**SUBVENCIO ASSOC. BOMBERS VOLUNTARIS**||**550,00**||||
+|48913|337|81|SUBVENCIO CARAMELLES|800,00|||||
+|**48913**|||**SUBVENCIOCARAMELLES**||**800,00**||||
+|48914|337|81|SUBVENCIO CORAL LA VALL (35è ANIVERSARI)|1.980,00|||||
+|**48914**|||**SUBVENCIO CORAL LA VALL**||**1.980,00**||||
+|48915|337|81|SUBVENCIO CORALS INFANTILS|1.000,00|||||
+|**48915**|||**SUBVENCIO CORALS INFANTILS**||**1.000,00**||||
+|48916|337|70|SUBVENCIO ENTITAT CLIMENTGATS|1.500,00|||||
+|**48916**|||**SUBVENCIO ENTITAT CLIMENTGATS**||**1.500,00**||||
+|48917|337|81|SUBVENCIO A.C. L'EMPELT (30È AN. GEGANTS I 10È<br>AN. GITANES)|2.200,00|||||
+|**48917**|||<br>**SUBVENCIO ASSOCIACIO CULTURAL L'EMPELT**||**2.200,00**||||
+|48918|337|81|SUBVENCIO MES DE 1000 HISTORIES|900,00|||||
+|**48918**|||**SUBVENCIO MES DE 1000 HISTORIES**||**900,00**||||
+|48919|337|81|SUBVENCIO CLUB SANGLAS|865,00|||||
+|**48919**|||**SUBVENCIO CLUB SANGLAS**||**865,00**||||
+|48920|337|81|SUBVENCIO FOMARIANS|1.100,00|||||
+|**48920**|||**SUBVENCIO FOMARIANS**||**1.100,00**||||
+|48921|340|81|SUBVENCIO CLUB VOLEIBOL|400,00|||||
+|**48921**|||**SUBVENCIO CLUB VOLEIBOL**||**400,00**||||
+|48922|337|81|SUBVENCIO COR FEMENI|600,00|||||
+|**48922**|||**SUBVENCIO COR FEMENI**||**600,00**||||
+|48923|337|82|SUBVENCIO SUBVENCIO MEMORIA I VIDA DE SANT<br>CLIMENT|600,00|||||
+||||Sumen els crèdits . . .|4.255.899,26|4.255.299,26|4.226.979,26|4.166.079,26|3.941.217,87|
+
+<!-- pàgina 24 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_24_ 
+
+|PRESS|UPOST|DE DESP|ESES DE<br>2024||( Classificaci|ó econòmica )||_Pàg._<br>_2_|
+|---|---|---|---|---|---|---|---|---|
+||Classific|ació||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**48923**|||**SUBVENCIO SUBVENCIO MEMORIA I VIDA DE SANT**<br>**CLIMENT**||**600,00**||||
+|48924|290|22|SUBVENCIO ASSOCIACIO "QUEDAT A SANT CLIMENT"|500,00|||||
+|48924|337|81|SUBVENCIO PENYA CULE|300,00|||||
+|**48924**|||**SUBVENCIO PENYA CULE**||**800,00**||||
+|48925|337|81|SUBVENCIO VIBRACIONS|725,00|||||
+|**48925**|||**SUBVENCIO VIBRACIONS**||**725,00**||||
+|48926|337|81|SUBVENCIO VINYA GROUP|725,00|||||
+|**48926**|||**SUBVENCIO VINYA GROUP**||**725,00**||||
+|48927|337|81|SUBVENCIO SOMRIURESDELLUM|725,00|||||
+|**48927**|||**SUBVENCIO SOMRIURESDELLUM**||**725,00**||||
+|**489**|||**SUBVENCIO**|||**31.895,00**|||
+|**48**|||**A famílies i institucions sense ànim de lucre**||||**92.795,00**||
+|**4**|||**TRANSFERÈNCIES CORRENTS**|||||**317.656,39**|
+||||Sumen els crèdits . . .|4.258.874,26|4.258.874,26|4.258.874,26|4.258.874,26|4.258.874,26|
+
+<!-- pàgina 25 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_25_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classificació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|
+|Econ.|Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|50000|929<br>30|FONS DE CONTINGENCIA|10.000,00|||||
+|**50000**||**FONS DE CONTINGENCIA**||**10.000,00**||||
+|50001|929<br>30|F.C. INCREMENTS REGULATS PER LPGE I/O<br>NORMATIVA ESTATAL|15.000,00|||||
+|**50001**||**F.C. INCREMENTS REGULATS PER LPGE I/O**<br>**NORMATIVA ESTATAL**||**15.000,00**||||
+|**500**||**FONS DE CONTINGENCIA**|||**25.000,00**|||
+|**50**||**FONS DE CONTINGENCIA**||||**25.000,00**||
+|**5**||**FONS DE CONTINGENCIA**<br>Sumen els crèdits . . .|4.283.874,26|4.283.874,26|4.283.874,26|4.283.874,26|**25.000,00**<br>4.283.874,26|
+
+<!-- pàgina 26 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_26_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST D|E DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._<br>_2_|
+|---|---|---|---|---|---|---|---|---|
+||Classifica|ció||||Crèdits inicials|||
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|60100|1532|40|BARANES, TANCAMENTS I SEGURETAT VIES<br>PUBLIQUES|42.000,00|||||
+|**60100**|||**BARANES I SEGURETAT VIES PUBLIQUES**||**42.000,00**||||
+|**601**|||**BARANES I SEGURETAT**|||**42.000,00**|||
+|60901|151|10|EX06- ALTRES EXPROPIACIONS||||||
+|**60901**|||**EXPROPIACIONS**||||||
+|60902|151|10|PROJECTE REPARC. TRAV. PRAT DE LA RIBA, MOLI,<br>CA L'ESQUERRA|1.166.361,76|||||
+|**60902**|||**PROJECTE REPARC. TRAV. PRAT DE LA RIBA, MOLI,**<br>**CA L'ESQUERRA**||**1.166.361,76**||||
+|**609**|||**Altres inversions noves en infraestructures i béns**<br>**destin**|||**1.166.361,76**|||
+|**60**|||**Inversió nova en infraestructures i béns destinats a**<br>**l'ús**||||**1.208.361,76**||
+|61900|151|10|ESTUDIS I TREBALLS TECNICS D'INVERSIÓ|21.119,79|||||
+|**61900**|||**ESTUDIS I TREBALLS TECNICS**||**21.119,79**||||
+|61901|136|71|ADF- INSTAL·LACIO ELECTRICA|1.500,00|||||
+|61901|321|50|ADEQUACIO ESCOLA BRESSOL|10.909,11|||||
+|**61901**|||**INVERSIONS DE REPOSICIÓ D'INFRAESTR. BENS DEST.**<br>**US GRAL**||**12.409,11**||||
+|61902|1531|40|ARRANJAMENT CAMINS (MEDI AMBIENT)|2.518,05|||||
+|**61902**|||**ARRANJAMENT CARRERS I ENLLUMENAT**||**2.518,05**||||
+|61903|1531|40|ACTUACIONS SOSTENIBLES MEDIAMBIENTALMENT I<br>TERRITORIALMENT||||||
+|**61903**|||**SEGURETAT VIARIA I MILLORA MOBILITAT PEATONAL**||||||
+|61905|160|41|INVERSIONS CLAVEGUERAM CONCESSIÓ AGBAR|3.000,00|||||
+|**61905**|||**INVERSIONS CLAVEGUERAM CONCESSIÓ AGBAR**||**3.000,00**||||
+|61911|1532|40|INVERSIO SOSTENIBLE ARRANJAMENT CARRERS|148.379,12|||||
+||||Sumen els crèdits . . .|5.679.662,09|5.531.282,97|5.492.236,02|5.492.236,02|4.283.874,26|
+
+<!-- pàgina 27 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_27_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**61911**|||**INVERSIO SOSTENIBLE ARRANJAMENT CARRERS**||**148.379,12**||||
+|61920|1532|40|NOVA VORERA BV-2004 FASE 2||||||
+|**61920**|||**NOVA VORERA BV-2004 FASE 2**||||||
+|61922|342|43|ARRANJAMENT PISCINA MUNICIPAL||||||
+|**61922**|||**ARRANJAMENT PISCINA MUNICIPAL**||||||
+|61923|1532|10|ASFALTAT VIA PUBLICA|41.452,09|||||
+|**61923**|||**ALFALT CARRERS (FASE 3)**||**41.452,09**||||
+|61924|1532|40|TREBALLS ARRANJAMENT CAMINS FORESTALS|12.791,24|||||
+|**61924**|||**ARRANJAMENT CAMIS FORESTALS**||**12.791,24**||||
+|61925|333|43|ACTUACIONS REFORMA, MILLORA I MANTENIMENT<br>CASAL CULTURA|803.745,13|||||
+|**61925**|||**ACTUACIONS REFORMA, MILLORA I MANTENIMENT**<br>**CASAL CULTURA**||**803.745,13**||||
+|61926|1720|71|PROGRAMA ANUAL INVERSIONS-PREVENCIO<br>INCENDIS FORESTALS||||||
+|**61926**|||**PROGRAMA ANUAL INVERSIONS-PREVENCIO**<br>**INCENDIS FORESTALS**||||||
+|61927|171|43|INVERSIO PARCS I JARDINS (JOCS INFANTILS, PARC<br>ESGLESIA)||||||
+|**61927**|||**INVERSIO PARCS I JARDINS (JOCS INFANTILS, PARC**<br>**ESGLESIA)**||||||
+|61928|1532|40|REURBANITZACIO RAMBLA RIERA||||||
+|**61928**|||**REURBANITZACIO RAMBLA RIERA**||||||
+|61929|1532|40|ARRANJAMENT TALUS CARRER MOLL|6,00|||||
+|**61929**|||**ARRANJAMENT TALUS CARRER MOLL**||**6,00**||||
+|61930|1532|40|ACTUACIONS URBANITZACIO RODERA|15.000,00|||||
+|**61930**|||**ACTUACIONS URBANITZACIO RODERA**||**15.000,00**||||
+||||Sumen els crèdits . . .|6.552.656,55|6.552.656,55|5.492.236,02|5.492.236,02|4.283.874,26|
+
+<!-- pàgina 28 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_28_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|61931|1532|40|ARRANJAMENT PLAÇA FRANCESC MACIA, PADRO,<br>CAMI TORRELLES|3.000,00|||||
+|**61931**|||**ARRANJAMENT PLAÇA FRANCESC MACIA, PADRO,**<br>**CAMI TORRELLES**||**3.000,00**||||
+|61932|171|43|REURBANITZACIO PARC ESGLESIA||||||
+|**61932**|||**REURBANITZACIO PARC ESGLESIA**||||||
+|61933|150|40|INVERSIONS RESILIENTS. LINIA 1 - RESILIENCIA<br>LOCAL 2.0||||||
+|**61933**|||**INVERSIONS RESILIENTS. LINIA 1**||||||
+|61934|1522|43|PROGRAMA ESPECIFIC RESILIENCIA 3- LINIA 2||||||
+|**61934**|||**PROGRAMA ESPECIFIC RESILIENCIA 3- LINIA 2**||||||
+|61936|171|40|JOCS INFANTILS- EL MOLI||||||
+|**61936**|||**JOCS INFANTILS- EL MOLI**||||||
+|61937|171|40|PARC CALESTENIA|6,00|||||
+|**61937**|||**PARC CALESTENIA**||**6,00**||||
+|61938|1532|40|PARQUING PLAÇA DE LA VILA|6,00|||||
+|**61938**|||**PARQUING PLAÇA DE LA VILA**||**6,00**||||
+|61939|1532|40|ASFALT CARRER MIXERRIS|6,00|||||
+|**61939**|||**ASFALT CARRER MIXERRIS**||**6,00**||||
+|61940|1532|40|CAMI TRAV. PADRO- CAMI DE LA CREU|6,00|||||
+|**61940**|||**CAMI TRAV. PADRO- CAMI DE LA CREU**||**6,00**||||
+|**619**|||**Altres inversions de reposició en infraestructures i**<br>**béns**|||**1.063.444,53**|||
+|**61**|||**Inversions de reposició en infraestructures i béns**<br>**destinats**||||**1.063.444,53**||
+|62201|231|10|CENTRE D'ATENCIÓ PER A LA GENT GRAN||||||
+|62201|342|84|AMPLIACIO POLIESPORTIU MUNICIPAL|1.343.711,52|||||
+||||Sumen els crèdits . . .|7.899.392,07|6.555.680,55|6.555.680,55|6.555.680,55|4.283.874,26|
+
+<!-- pàgina 29 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_29_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**62201**|||**AMPLIACIO POLIESPORTIU MUNICIPAL**||**1.343.711,52**||||
+|62205|130|70|INV. NOU EQUIPAMENT ANIMALS DE COMPANYIA||||||
+|**62205**|||**INV. NOU EQUIPAMENT ANIMALS DE COMPANYIA**||||||
+|62206|1522|43|PROGRAMA GENERAL D'INVERSIONS PGI 2020-2023||||||
+|**62206**|||**PROGRAMA GENERAL D'INVERSIONS PGI 2020-2023**||||||
+|62207|920|43|ADQUISICIO CENTRE DE SERVEIS||||||
+|**62207**|||**ADQUISICIO CENTRE DE SERVEIS**||||||
+|**622**|||**Edificis i altres construccions**|||**1.343.711,52**|||
+|62300|311|61|DESFIBRIL·LADOR I ACCESSORIS||||||
+|**62300**|||**DESFIBRIL·LADOR I ACCESSORIS**||||||
+|62301|130|02|PROJECTE VIDEOVIGILANCIA||||||
+|62301|132|02|ARMES POLICIA LOCAL I ESTRIS RELACIONATS|1.000,00|||||
+|**62301**|||**PROJECTE VIDEOVIGILANCIA**||**1.000,00**||||
+|62302|1522|43|INSTAL·LACIO PLAQUES FOTOVOLTAIQUES CASAL<br>CULTURA||||||
+|**62302**|||**INSTAL·LACIO PLAQUES FOTOVOLTAIQUES CASAL**<br>**CULTURA**||||||
+|62303|1721|70|MESURADOR QUALITAT AIRE I SOROLL AMBIENTAL|5.000,00|||||
+|**62303**|||**MESURADOR QUALITAT AIRE I SOROLL AMBIENTAL**||**5.000,00**||||
+|**623**|||**Maquinària, instal·lacions tècniques i utillatge**|||**6.000,00**|||
+|62500|320|50|MOBILIARI I JOGUINES EBM I ESCOLA SANT CLIMENT|1.000,00|||||
+|62500|3321|81|MOBILIARI BIBLIOTECA DE CA L'ALTISENT||||||
+|62500|337|82|MOBILIARI I MATERIAL PUNT JOVE||||||
+|**62500**|||**MOBILIARI**||**1.000,00**||||
+|62502|133|02|MILLORA I PACIFICACIO VIA PUBLICA, MOB. URBA I<br>SENYALITZACIO|5.000,00|||||
+||||Sumen els crèdits . . .|7.911.392,07|7.906.392,07|7.905.392,07|6.555.680,55|4.283.874,26|
+
+<!-- pàgina 30 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_30_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**62502**|||**MOBILIARI URBA I SENYALITZACIO**||**5.000,00**||||
+|62503|312|61|MOBILIARI CONSULTORI|6,00|||||
+|**62503**|||**MOBILIARI CONSULTORI**||**6,00**||||
+|**625**|||**Mobiliari**|||**6.006,00**|||
+|62602|920|86|EQUIPS INFORMATICS|5.000,00|||||
+|**62602**|||**EQUIPS INFORMATICS**||**5.000,00**||||
+|**626**|||**Equips per a processos d'informació**|||**5.000,00**|||
+|62701|165|41|MILLORES ENERGETIQUES, LUMINIQUES I<br>ECONOMIQUES ENLLUMENAT||||||
+|**62701**|||**MILLORES ENERGETIQUES, LUMINIQUES I**<br>**ECONOMIQUES ENLLUMENAT**||||||
+|**627**|||**Projectes complexos**||||||
+|62902|1621|41|ELEMENT MATERIALS RECOLLIDA SELECTIVA|3.000,00|||||
+|**62902**|||**ELEMENT MATERIALS RECOLLIDA SELECTIVA**||**3.000,00**||||
+|62903|3321|81|FONS DOCUMENTAL BIBLIOTECA CA L'ALTISENT|5.400,00|||||
+|**62903**|||**FONS DOCUMENTAL BIBLIOTECA CA L'ALTISENT**||**5.400,00**||||
+|**629**|||**Altres inversions noves associades al funcionament**<br>**operatiu**|||**8.400,00**|||
+|**62**|||**Inversió nova associada al funcionament operatiu**<br>**dels**||||**1.369.117,52**||
+|63100|933|10|PROJECTE ARRANJAMENT PARC TORRENT I<br>ENTORNS CA L'ALTISENT|6,00|||||
+|**63100**|||**Terrenys i béns naturals**||**6,00**||||
+|63102|1720|40|RIERA PAISOS CATALANS|6,00|||||
+|**63102**|||**RIERA PAISOS CATALANS**||**6,00**||||
+|**631**|||**Terrenys i béns naturals**|||**12,00**|||
+|63200|1522|43|ARRANJAMENT IMMOBLES MUNICIPALS||||||
+||||Sumen els crèdits . . .|7.924.810,07|7.924.810,07|7.924.810,07|7.924.798,07|4.283.874,26|
+
+<!-- pàgina 31 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_31_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classifica|ció||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|63200|333|43|ARRANJAMENT FORESTAL CA L'ALTISENT|6,00|||||
+|63200|342|84|ARRANJAMENT INSTAL·LACIONS ESPORTIVES|11.000,00|||||
+|**63200**|||**REHABILITACIO FONT DEL RECTOR**||**11.006,00**||||
+|63201|330|43|REHABILITACIO CASAL DE CULTURA||||||
+|63201|933|10|REFORMA I AMPLIACIO EDIFICI CA L'ALTISENT||||||
+|**63201**|||**REFORMA I AMPLIACIO EDIFICI CA L'ARTISENT**||||||
+|63202|933|10|MILLORA ACCESSIBILITAT ESCALA I SALA DE PLENS<br>DE L'AJUNTAMEN||||||
+|**63202**|||**CONSTRUCCIO ESCALA INTERIOR AJUNTAMENT**||||||
+|63203|164|43|ARRANJAMENT CEMENTIRI MUNICIPAL|6,00|||||
+|**63203**|||**ARRANJAMENT CEMENTIRI MUNICIPAL**||**6,00**||||
+|63204|130|43|AMPLIACIO POLICIA LOCAL|6,00|||||
+|**63204**|||**AMPLIACIO POLICIA LOCAL**||**6,00**||||
+|63205|333|43|MILLORA I ADEQUACIO MUSEU D'EINES DEL PAGES|425.147,32|||||
+|**63205**|||**MILLORA I ADEQUACIO MUSEU D'EINES DEL PAGES**||**425.147,32**||||
+|63207|920|43|AJUNTAMENT OAC|6,00|||||
+|**63207**|||**AJUNTAMENT OAC**||**6,00**||||
+|63208|1522|43|ENDERROC CAN BONET- AUXILIARS|6,00|||||
+|**63208**|||**ENDERROC CAN BONET- AUXILIARS**||**6,00**||||
+|63209|1522|43|ENDERROC CAL MARI|6,00|||||
+|**63209**|||**ENDERROC CAL MARI**||**6,00**||||
+|63210|230|43|NOVA UBICACIO SERVEIS SOCIALS|6,00|||||
+|**63210**|||**NOVA UBICACIO SERVEIS SOCIALS**||**6,00**||||
+|63241|1522|43|REHABILITACIO EL MOLI- SERRALLERIA|6,00|||||
+||||Sumen els crèdits . . .|8.361.005,39|8.360.999,39|7.924.810,07|7.924.798,07|4.283.874,26|
+
+<!-- pàgina 32 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_32_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+# ( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classific|ació||||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|---|
+|Econ.|Prog.|Org.|DENOMINACIÓ DE LES APLICACIONS|Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|**63241**|||**REHABILITACIO EL MOLI- SERRALLERIA**||**6,00**||||
+|**632**|||**Edificis i altres construccions**|||**436.195,32**|||
+|63301|330|43|ADAPTACIO NORMATIVA CASAL CULTURA MUNICIPAL||||||
+|**63301**|||**INSTAL.LACIO EMERGENCIA I SEG. BOQUES INCENDI**<br>**CASAL CULTURA**||||||
+|**633**|||**Maquinària, instal·lacions tècniques i utillatge**||||||
+|63900|321|50|INVERSIO ESCOLA SANT CLIMENT. PROJECTE PATI|6,00|||||
+|63900|342|84|ELEMENTS INSTAL·LACIONS ESPORTIVES<br>(PORTERIES, CISTELLES..)||||||
+|**63900**|||**ELEMENTS INSTAL·LACIONS ESPORTIVES**<br>**(PORTERIES, CISTELLES..)**||**6,00**||||
+|63901|320|10|ALTRES INVERSIONS ESCOLA BRESSOL|6.000,00|||||
+|**63901**|||**ALTRES INVERSIONS ESCOLA BRESSOL**||**6.000,00**||||
+|63902|323|40|ARRANJAMENT CAMI ESCOLAR|6,00|||||
+|**63902**|||**ARRANJAMENT CAMI ESCOLAR**||**6,00**||||
+|**639**|||**Altres inversions de reposició associades al**<br>**funcionament**|||**6.012,00**|||
+|**63**|||**Inversió de reposició associada al funcionament**<br>**operatiu**||||**442.219,32**||
+|64100|230|87|MILLORA EQUIPAMENTS- AUIDOVISUALS ESPLAI<br>JUBILAT||||||
+|**64100**|||**MILLORA EQUIPAMENTS- AUIDOVISUALS ESPLAI**<br>**JUBILAT**||||||
+|**641**|||**Despeses en aplicacions informàtiques**||||||
+|**64**|||**Despeses en inversions de caràcter immaterial**||||||
+|**6**|||**INVERSIONS REALS**|||||**4.083.143,13**|
+||||Sumen els crèdits . . .|8.367.017,39|8.367.017,39|8.367.017,39|8.367.017,39|8.367.017,39|
+
+<!-- pàgina 33 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_33_ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+( Classificació econòmica ) 
+
+_Pàg._ 
+
+||Classificació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|---|---|---|---|---|---|---|---|
+|Econ.|Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|76401|942<br>10|PROGRAMA ACTUACIONS MILLORA URBANA I SOCIAL<br>2020-2023|115.938,48|||||
+|**76401**||**A ÀREES METROPOLITANES.**||**115.938,48**||||
+|**764**||**A Àrees Metropolitanes**|||**115.938,48**|||
+|**76**||**A Entitats Locals**||||**115.938,48**||
+|78000|334<br>81|SUBVENCIO INVERSIONS EXTRAORDINARIES<br>D'ENTITATS|3.000,00|||||
+|**78000**||**SUBVENCIO INVERSIONS EXTRAORDINARIES**<br>**ENTITATS**||**3.000,00**||||
+|**780**||**A famílies i institucions sense ànim de lucre**|||**3.000,00**|||
+|**78**<br>**7**||**A famílies i institucions sense ànim de lucre**<br>**TRANSFERÈNCIES DE CAPITAL**||||**3.000,00**|**118.938,48**|
+|||Sumen els crèdits . . .|8.485.955,87|8.485.955,87|8.485.955,87|8.485.955,87|8.485.955,87|
+
+<!-- pàgina 34 -->
+
+_01/02/2024_ 
+
+
+**Ajuntament de Sant Climent de Llobregat** 
+
+_34_ 
+
+_Pàg._ 
+
+# PRESSUPOST DE DESPESES DE 2024 
+
+|RESS|UPOST DE DESP|ESES DE<br>2024||( Classificació|econòmica )||_Pàg._<br>_3_|
+|---|---|---|---|---|---|---|---|
+||Classificació|DENOMINACIÓ DE LES APLICACIONS|||Crèdits inicials|||
+|Econ.|Prog.<br>Org.||Aplicacions|Subconceptes|Conceptes|Articles|Capítols|
+|91100|011<br>32|AMORTITZACIO PRESTECS A LLARG S. PUBLIC|40.000,00|||||
+|**91100**||**AMORTITZACIO PRESTECS A LLARG S. PUBLIC**||**40.000,00**||||
+|**911**||**Amortització de préstecs a llarg termini d'ens del**<br>**sector**|||**40.000,00**|||
+|91300|011<br>32|AMORTITZ. PRESTECS A MIG I LLARG FORA S.P.||||||
+|**91300**||**AMORTITZ. PRESTECS A MIG I LLARG FORA S.P.**||||||
+|91301|011<br>32|AMORTITZACIÓ PRESTECS PLA SANEJAMENT<br>2010-2012|261.000,00|||||
+|**91301**||**AMORTITZACIÓ PRESTECS PLA SANEJAMENT**<br>**2010-2012**||**261.000,00**||||
+|**913**||**Amortització de préstecs a llarg termini d'ens de fora**<br>**de**|||**261.000,00**|||
+|**91**||**Amortització de préstecs i de**||||**301.000,00**||
+|**9**||**PASSIUS FINANCERS**|||||**301.000,00**|
+|||Sumen els crèdits . . .|8.786.955,87|8.786.955,87|8.786.955,87|8.786.955,87|8.786.955,87|
+

@@ -21,7 +21,7 @@
    }
   ]
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 4,
@@ -41,25 +41,6 @@
   "pagines_pdf": 2
  },
  "documents": [
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cee9ba",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17058",
-   "titol": "Crespià_Annex Rat",
-   "url": "https://crespia.eadministracio.cat/preview-document/ab924bc2-fa34-47f9-b396-fc5472d1faa0",
-   "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 150,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8d37b60caea8b49f06b9e38765c3859ccb0a1a15f396e7057fe80d796be6a7dc",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00)."
-  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bab6fd",
    "classe": "document",
@@ -97,6 +78,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cee9ba",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17058",
+   "titol": "Crespià_Annex Rat",
+   "url": "https://crespia.eadministracio.cat/preview-document/ab924bc2-fa34-47f9-b396-fc5472d1faa0",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 150,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8d37b60caea8b49f06b9e38765c3859ccb0a1a15f396e7057fe80d796be6a7dc",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--471e00)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--490390",

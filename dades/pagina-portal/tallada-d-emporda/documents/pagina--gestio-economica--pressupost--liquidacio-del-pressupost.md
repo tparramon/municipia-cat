@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/ge
 data: "2026-06-30"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 48
+paraules: 45
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Informe de la liquidació del pressupost - Any 2025](https://seu-e.cat/documents/2039753/21504452/Liquidaci%C3%B3+pressupost+2025.pdf/2698abf0-05c2-433d-9774-91e58fcbe525)
 
@@ -22,5 +22,3 @@ motor: "3"
 [Informe de la liquidació del pressupost - Any 2022](https://seu-e.cat/documents/2039753/21504452/Liquidaci%C3%B3+pressupost+2022.pdf/7c296d1e-730b-4405-a9f7-31ac81cef454)
 
 [Informe de la liquidació del pressupost - Any 2021](https://seu-e.cat/documents/2039753/21504452/Liquidaci%C3%B3+pressupost+2021.pdf/1dd1d11e-1813-4d6a-8f19-6a1137bd132c)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

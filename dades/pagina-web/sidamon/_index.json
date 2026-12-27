@@ -1,0 +1,87 @@
+{
+ "municipi": {
+  "ine": "25205",
+  "nom": "Sidamon",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.sidamon.cat",
+  "slug_portal": "sidamon"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.sidamon.cat/ajuntament/actes-de-ple"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.sidamon.cat/ajuntament/organitzacio-arees-regidories"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 2,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 2,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 1471,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 9
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bdbf71",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25205",
+   "titol": "20230713_198_EDICTE CARTIPÀS_ORGANITZACIÓ-",
+   "url": "https://www.sidamon.cat/ajuntament/20230713_198_edicte-cartipas_organitzacio.pdf",
+   "data": null,
+   "pdf": "https://www.sidamon.cat/ajuntament/20230713_198_edicte-cartipas_organitzacio.pdf",
+   "dins_de": "https://www.sidamon.cat/ajuntament/actes-de-ple",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1019,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f85ecc9dec5731f1fd17c93e5d08857269d652a049a7c15f92274d028154a8d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bdbf71.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--0377da",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "25205",
+   "titol": "20230713_198_EDICTE CARTIPÀS_ORGANITZACIÓ-",
+   "url": "https://www.sidamon.cat/ajuntament/20230713_198_edicte-cartipas_organitzacio.pdf/view",
+   "data": null,
+   "pdf": "https://www.sidamon.cat/ajuntament/20230713_198_edicte-cartipas_organitzacio.pdf/view",
+   "dins_de": "https://www.sidamon.cat/ajuntament/organitzacio-arees-regidories",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 452,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "edc8b103d2935324c037ec67f8901f3c63241d37d11a2d25a6c2d2e0cdcf8ba5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--0377da.md"
+  }
+ ],
+ "pendents": 0
+}

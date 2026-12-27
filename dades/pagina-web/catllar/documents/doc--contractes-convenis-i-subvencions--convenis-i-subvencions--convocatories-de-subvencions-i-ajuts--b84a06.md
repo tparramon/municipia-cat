@@ -1,0 +1,120 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b84a06"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43043"
+titol: "F12"
+url: "https://www.elcatllar.cat/wp-content/uploads/2023/06/f12-3.pdf"
+data: "2023-06-30"
+pdf: "https://www.elcatllar.cat/wp-content/uploads/2023/06/f12-3.pdf"
+pagines: 3
+paraules: 903
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **F12. ORDENANÇA FISCAL REGULADORA DE LA TAXA PER A L’ÚS DE LES INSTAL·LACIONS ESPORTIVES MUNICIPALS.** 
+
+# **Article 1. Fonament i naturalesa** 
+
+A l’empara del que estableixen  els articles 20 i següents del Reial Decret Legislatiu 2/2004, de 5 de març, mitjançant el qual s’aprova el Text Refós  de la Llei reguladora de les Hisendes Locals, aquest Ajuntament estableix la taxa per a l’ús, utilització i aprofitament especial de les instal·lacions esportives municipals. 
+
+# **Article 2. Fet imposable** 
+
+Consisteix en la utilització privativa o l’aprofitament especial de les següents instal·lacions esportives: 
+
+- Piscines Municipals 
+
+- Pistes de tennis i pàdel 
+
+   - Camp de futbol 
+
+# **Article 3. Subjecte passiu** 
+
+1. Són subjectes passius de la taxa, en concepte de contribuents, les persones físiques i jurídiques, així com les entitats a què es refereix l’art. 33 de la Llei general tributària, que  utilitzin qualsevol dels espais esmentats en l’article anterior. 
+
+# **Article 4. Responsables** 
+
+1. Juntament amb el subjecte passiu, respondran solidàriament de les obligacions tributàries les persones físiques o jurídiques a què es refereixen els articles 38.1 i 39 de la Llei general tributària. 
+
+2. Seran responsables subsidiaris els administradors de les societats i els síndics, els interventors o liquidadors de fallides, concursos, societats i entitats en general en el supòsits i abast que assenyala l'article 40 de la Llei general tributària. 
+
+# **Article 5. Beneficis fiscals** 
+
+1.No s’aplicaran exempcions, bonificacions ni reduccions per la determinació del deute tributari que els subjectes passius hagin de satisfer per a aquesta taxa. 
+
+- 2.L’Alcalde podrà establir una bonificació, de fins al 100 % de la taxa per l’ús dels espais cedits quan les activitats a realitzar es considerin d’interès general pel municipi. 
+
+**Article 6. Quota tributària** 
+
+|**PISCINES MUNICIPALS**||
+|---|---|
+|Entrada individual|6,00 €|
+|**ABONAMENTS**||
+|Temporada|72,00 €|
+
+
+1
+
+<!-- pàgina 2 -->
+
+|31 dies(No consecutius)<br>48,00 €|
+|---|
+|15 dies(No consecutius)<br>32,00 €|
+|**COL·LECTIUS**|
+|Entitats que organitzin activitats de lleure per<br>1,00 €|
+|infants i/ojoves amb seu al municipi.<br>́|
+|Concessionari de l’explotació́ del restaurant de la<br>Torre d’en Guiu per actes col·lectius que<br>organitzinper infants i/ojoves<br>2,5 €|
+|L’accés a la piscina dels menors de 5 anys serà gratuït i caldrà que vagin sempre<br>acompanyats per un major d’edat.|
+
+
+Bonificar en un 50% el preu d’entrada/abonament a menors de 18 anys, majors de 65 anys, posseïdors de carnet de família nombrosa, monoparental o discapacitats. 
+
+Els abonaments de 15 i 31 dies podran ser emprats per la persona titular de l’abonament i per aquelles que autoritzi en el moment de la seva adquisició fins <u>un màxim de 5.</u> 
+
+|**PISTES DE TENNIS I PÀDEL**|
+|---|
+|1 hora i 30 minuts de reserva de pista amb llum<br>natural<br>10 €|
+|1 hora i 30 minuts de reserva de pista amb<br>enllumenat artificial<br>14 €|
+|La liquidació de la taxa es materialitzarà exclusivament mitjançant una aplicació de<br>telefonia mòbil. Una sola persona usuària haurà de fer la reserva de la pista, malgrat<br>els usuaris puguin ser fins a 4 de forma simultània (partit de dobles).<br>La persona usuària, sota la seva responsabilitat, liquidarà la taxa.|
+|La discriminació entre llum natural i llum artificial es determina des de l’aplicació,<br>sense discrecionalitatperpart de lapersona usuària.|
+
+
+|**CAMP DE FUTBOL GESPA**||
+|---|---|
+|Perpartit defutbol 7|130,00€|
+|Per partit de futbol 11|200,00€|
+|Perpartit defutbol 7 mésllum|180,00€|
+|Perpartit defutbol 11 mésllum|250,00€|
+
+
+# **Article 7. Normes de gestió** 
+
+1. En l’acord de concessió o autorització s’establirà la fiança a dipositar, dipòsit que es realitzarà amb caràcter previ a la utilització de la sala i que es retornarà un cop comprovat el seu correcte estat. 
+
+2. El cost de totes les actuacions originades amb motiu de la utilització incorrecta de 
+
+2
+
+<!-- pàgina 3 -->
+
+les instal·lacions que superin l'import de la fiança constituïda, seran repercutides a l'usuari mitjançant la notificació de l'oportuna liquidació de despeses. 
+
+3. L’ús continuat fa referència a la reserva d’ús de la instal·lació durant els dies i hores que es determinin i s’establirà per mesos o anys, no essent possible la seva reserva per setmanes discontinues o la modificació dels dies i hores sense continuïtat. 4. La liquidació de la quota corresponent a cada mes, en el cas d’ús continuat, es farà d’acord amb els dies i hores reservats corresponents al mes en qüestió i tindrà lloc els primers cinc dies del mes que s’està liquidant. 
+
+# **Article 8. Meritació** 
+
+La taxa es meritarà en el moment que es realitzi la reserva de l’espai. 
+
+# **Article 9. Infraccions i sancions** 
+
+Les infraccions i sancions en matèria tributària es regeixen pel que disposa la Llei general tributària i la normativa que la desplega. 
+
+# **Modificació** 
+
+El Ple de l’Ajuntament, a la sessió de  12 de maig de 2022 va aprovar provisionalment la modificació d’aquesta ordenança, publicada al BOPT, CVE 2022-04073, de data 18 de maig de 2022. Un cop resoltes les al·legacions presentades, d’acord amb la normativa reguladora de les hisendes locals, l’acord de modificació d’aquesta ordenança s’ha aprovat definitivament en la sessió de 14 de Juliol de 2022 i s’ha publicat al BOPT, CVE 2022-06437, de data 20 de Juliol de 2022. 
+
+3
+

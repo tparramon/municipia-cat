@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/ge
 data: "2026-08-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 31
+paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 A data de visualització de l'ítem, l'Ajuntament de la Tallada d'Empordà no disposa d'un Inventari de béns mobles de valor històric i artístic.
 
 Podeu consultar [més informació aquí](https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

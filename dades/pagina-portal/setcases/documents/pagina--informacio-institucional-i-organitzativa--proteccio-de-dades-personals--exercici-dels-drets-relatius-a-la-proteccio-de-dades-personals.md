@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 135
+paraules: 133
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Com es poden exercir o defensar els drets?
 
@@ -20,5 +20,3 @@ Si desitja exercir els seus drets o conèixer més informació sobre els tractam
 Si no s’ha obtingut resposta satisfactòria en l’exercici dels drets és possible presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades, per mitjà dels formularis o altres canals accessibles des de la seva web ([www.apdcat.gencat.cat](https://apdcat.gencat.cat/ca/inici)).
 
 En tots els casos, ja sigui per presentar reclamacions, demanar aclariments o fer arribar suggeriments, és possible adreçar-se al Delegat de Protecció de Dades mitjançant missatge de correu electrònic a l’adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

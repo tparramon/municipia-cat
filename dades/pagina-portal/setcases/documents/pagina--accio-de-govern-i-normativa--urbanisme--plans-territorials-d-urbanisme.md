@@ -8,28 +8,12 @@ titol: "Plans territorials d'urbanisme"
 url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/plans-territorials-d-urbanisme"
 data: "2024-11-26"
 pagines: 1
-paraules: 71
+paraules: 46
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)
-
-Ajuntament de Setcases
-
-Adreça: Pl. Major, 1
-
-17969 Setcases
-
-(Girona)
-
-Telèfon: 972 13 60 89
-
-Horari: de 9 h a 14 h
-
-De dilluns a divendres.
-
 | Descripció | Enllaç | Prioritat |
-|---|---|---|
-| Pla territorial general de Catalunya | https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/pla_territorial_general/ [https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/pla_territorial_general/](https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/pla_territorial_general/) |  |
-| Pla territorial parcial de les Comarques Gironines | https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/territorials_parcials/ptp_de_les_comarques_gironines/ [https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/territorials_parcials/ptp_de_les_comarques_gironines/](https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/territorials_parcials/ptp_de_les_comarques_gironines/) |  |
-| Plans territorials sectorials i directors | http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/ [http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/](http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/) |  |
+| --- | --- | --- |
+| Pla territorial general de Catalunya | [https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/pla_territorial_general/](https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/pla_territorial_general/) |  |
+| Pla territorial parcial de les Comarques Gironines | [https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/territorials_parcials/ptp_de_les_comarques_gironines/](https://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/territorials_parcials/ptp_de_les_comarques_gironines/) |  |
+| Plans territorials sectorials i directors | [http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/](http://territori.gencat.cat/ca/01_departament/05_plans/01_planificacio_territorial/plans_territorials_nou/) |  |

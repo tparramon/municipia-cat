@@ -4,7 +4,7 @@
   "nom": "Castellar del Riu",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.castellardelriu.cat",
+  "web": "https://www.castellardelriu.cat",
   "slug_portal": "castellardelriu"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castellardelriu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 18,
-  "amb_text": 13,
-  "sense_document": 2,
+  "amb_text": 14,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 3,
-  "pagines": 77,
-  "ocr": 4
+  "pagines": 82,
+  "ocr": 4,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-8d50c8",
@@ -259,19 +261,19 @@
    "titol": "1 plaça de Peó de manteniment (PFO)",
    "data": "2018-05-29",
    "url": "https://www.castellardelriu.cat/media/repository/imatges_generiques/bases_po_2018_aprovades.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://www.castellardelriu.cat/media/repository/imatges_generiques/bases_po_2018_aprovades.pdf (https://www.castellardelriu.cat/media/repository/imatges_generiques/bases_po_2018_aprovades.pdf: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificat",
+   "pdf": "https://www.castellardelriu.cat/media/repository/imatges_generiques/bases_po_2018_aprovades.pdf",
+   "fitxer": "documents/CP-2018-7aa62c.md",
+   "pagines": 5,
+   "paraules": 2497,
+   "sha256": "e0fbf56e32e73129",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/7836027"
   },
   {
    "id": "CP-2018-c1ea9b",
@@ -284,8 +286,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "estat": "error",
+   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=157171&idens=805000000",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

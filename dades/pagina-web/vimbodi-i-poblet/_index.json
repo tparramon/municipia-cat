@@ -1,0 +1,63 @@
+{
+ "municipi": {
+  "ine": "43176",
+  "nom": "Vimbodí i Poblet",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "http://www.vimbodiipoblet.cat",
+  "slug_portal": "vimbodiipoblet"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "http://www.vimbodiipoblet.cat/reglaments"
+   }
+  ]
+ },
+ "revisat": "2026-12-26",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 2574,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 6
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6f9b2a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43176",
+   "titol": "Reglament us pista de padel vimbodi i poblet",
+   "url": "http://www.vimbodiipoblet.cat/sites/vimbodi/files/recursos/ordenances/reglaments/reglament_us_pista_de_padel_vimbodi_i_poblet.pdf",
+   "data": null,
+   "pdf": "http://www.vimbodiipoblet.cat/sites/vimbodi/files/recursos/ordenances/reglaments/reglament_us_pista_de_padel_vimbodi_i_poblet.pdf",
+   "dins_de": "http://www.vimbodiipoblet.cat/reglaments",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2574,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a5598c38d0e0496fc758ff56964dadd45533b8c1d150ab9cd625da4914178c30",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6f9b2a.md"
+  }
+ ],
+ "pendents": 0
+}

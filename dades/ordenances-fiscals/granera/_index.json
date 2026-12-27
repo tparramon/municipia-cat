@@ -4,7 +4,7 @@
   "nom": "Granera",
   "comarca": "Moianès",
   "provincia": "Barcelona",
-  "web": "http://www.granera.cat",
+  "web": "https://www.granera.cat",
   "slug_portal": "granera"
  },
  "font": {
@@ -20,7 +20,7 @@
    "exercici": 2025
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -312,7 +312,6 @@
      "IIVTNU",
      "TX-RESIDUS",
      "TX-URBANISME",
-     "TX-ACTIVITATS",
      "TX-GRUA"
     ],
     "metode": "regla-numero",
@@ -337,9 +336,6 @@
      ],
      "TX-URBANISME": [
       "8"
-     ],
-     "TX-ACTIVITATS": [
-      "9"
      ],
      "TX-GRUA": [
       "13"

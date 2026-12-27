@@ -4,7 +4,7 @@
   "nom": "Sobremunt",
   "comarca": "Lluçanès",
   "provincia": "Barcelona",
-  "web": "http://www.sobremunt.cat",
+  "web": "https://www.sobremunt.cat",
   "slug_portal": "sobremunt"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/sobremunt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 36,
   "amb_text": 35,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3282,
-  "ocr": 7
+  "ocr": 7,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2025-fe1ada",
@@ -654,10 +656,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/97934"
   },
   {
-   "id": "CF-2003-a19209",
+   "id": "CF-2003-8a99e8",
    "titol": "Calendari i padrons fiscals per a l'any 2003",
    "data": "2003-01-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf&1f35ae67bc0302dd64c12be378462f6beef929ca02d5151f352060d16221a2ea",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -665,7 +667,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf&1f35ae67bc0302dd64c12be378462f6beef929ca02d5151f352060d16221a2ea (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

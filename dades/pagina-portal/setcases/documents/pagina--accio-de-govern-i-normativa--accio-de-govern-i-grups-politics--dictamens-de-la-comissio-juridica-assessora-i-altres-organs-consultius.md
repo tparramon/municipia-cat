@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-25"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 49
+paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Consulta de Dictàmens de la Comissió Jurídica Assessora
 
 En el cas que la Comissió Jurídica Assessora, l'alt òrgan consultiu de la Generalitat i dels ens locals en matèria jurídica, hagi emès algun dictamen que faci referència a aquest ens local, podràs consultar-lo en l'enllaç a dalt indicat.
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

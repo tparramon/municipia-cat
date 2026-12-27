@@ -1,0 +1,130 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c23dba"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08094"
+titol: "Convocatoria junta de govern"
+url: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/CONVOCAToRIA_JGL_27.07.2026.pdf"
+data: "2026"
+pdf: "https://www.lagranada.cat/media/repository/documents_oficials/juntes_govern/CONVOCAToRIA_JGL_27.07.2026.pdf"
+pagines: 2
+paraules: 646
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** CONVOCATORIA (TD06-014): **CONVOC_Convocatòria JGL-27/07/2026-13 _23072026** 
+
+**SIGNAT** 23/07/2026 13:27 
+
+ALTRES DADES 
+
+Codi per a validació: **4B656-0C281-3C888** Data d'emissió: **23 de Juliol de 2026 a les 13:28:53 Pàgina 1 de 2** 
+
+SIGNATURES 
+
+El document ha estat signat per : 
+
+1.- Alcalde-President de l'Ajuntament de la Granada. Signat 23/07/2026 13:27 
+
+ESTAT 
+
+
+## **AJUNTAMENT DE LA GRANADA** 
+
+C/ de l’Estació, 25  - 08792 LA GRANADA (BARCELONA)  - Tel. 93 897 40 25  -  granada@lagranada.cat 
+
+# **CONVOCATORIA** 
+
+# **Junta de Govern Local número 13 del 27 de juliol de 2026.** 
+
+Per la present em plau convocar-vos a la sessió Ordinària de **Junta de Govern Local** d'aquest Ajuntament, que tindrà lloc el proper **27 de juliol de 2026, a les 13:00 h** , a Sala de plens de l’Ajuntament de la Granada **.** 
+
+<u>Persones convocades:</u> 
+
+# **President** 
+
+JOAN AMAT DOMENÈCH (ENTESA LA GRANADA- ACORD MUNICIPAL) 
+
+# **ENTESA LA GRANADA- ACORD MUNICIPAL** 
+
+GEMMA CASAÑAS RODAS HÈCTOR CARDELO GONZALO XAVIER CIÉRCOLES LLUSIÀ 
+
+# **La Secretària** 
+
+CARMEN JOUNOU TORRENT 
+
+Amb l’ordre del dia, que aprovo, i que es transcriu a continuació: 
+
+# **ORDRE DEL DIA** 
+
+|**_Nº_**<br>**_d'Ordre_**|**_Punt d'ordredeldia_**|**_Expedient_**|
+|---|---|---|
+|1|APROVACIÓ ACTA SESSIÓ ANTERIOR||
+|2|APROVACIÓ RELACIONS D’OBLIGACIONS O/2026/27 DESPESES<br>IORDENACIÓDEPAGAMENTS|2026/1659/66|
+|3|PROPOSTA APROVACIÓ CRÈDITS INCOBRABLES FALLITS ORGT<br>EXP 2026_1240|2026/2229/1240|
+|4|PROPOSTA PROTOCOL ADHESIÓ CIRCUIT XARXA ESPAIS<br>ESCÈNICS MUNICIPALS PERÍODE 2027-2030. EXP 2026_1191|2026/1289/1191|
+|5|PROPOSTA ADHESIÓISOL·LICITUD SUBVENCIÓ PER CENTRES<br>EDUCATIUS PÚBLICS EXP 2026_1199|2026/2240/1199|
+||APROVACIÓ CONVENI PERA LAPRESTACIÓ DELS SERVEIS||
+|6|SOCIALS BÀSICSIALTRES PROGRAMES RELATIUSALBENESTAR<br>SOCIALIPOLÍTIQUES D’IGUALTAT 2026 EXP 2026_853|2026/1376/853|
+|7|PROPOSTA PRÒRROGA CONVENI VIDEOVIGILÀNCIA POLICIA<br>MOSSOS ESQUADRA EXP 2026_1253|2026/2938/1253|
+|8|PRESSUPOST SUBSTITUCIO COMANDAMENTS AIRE|2026/1403/1252|
+
+<!-- pàgina 2 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** 
+
+CONVOCATORIA (TD06-014): **CONVOC_Convocatòria JGL-27/07/2026-13 _23072026** 
+
+SIGNATURES 
+
+ESTAT 
+
+El document ha estat signat per : 
+
+**SIGNAT** 23/07/2026 13:27 
+
+Codi per a validació: **4B656-0C281-3C888** Data d'emissió: **23 de Juliol de 2026 a les 13:28:53 Pàgina 2 de 2** 
+
+ALTRES DADES 
+
+1.- Alcalde-President de l'Ajuntament de la Granada. Signat 23/07/2026 13:27 
+
+
+## **AJUNTAMENT DE LA GRANADA** 
+
+C/ de l’Estació, 25  - 08792 LA GRANADA (BARCELONA)  - Tel. 93 897 40 25  -  granada@lagranada.cat 
+
+||CONDICIONAT SALA 1-O CENTRE CIVIC EXP. 2026_1252||
+|---|---|---|
+|9|SUBSTITUCIO PORTA CENTRE CIVIC|2026/1403/431|
+|10|PRESSUPOST DESBROSSAT FRANJA DARRERA CARRER NOU<br>EXP. 2026_1254|2026/1403/1254|
+|11|CM CONTROL LEGIONEL·LA DEPENDENCIES MUNICIPALS EXP.<br>2026_1245|2026/1403/1245|
+|12|CONTRACTACIO MENOR PROJECTEDEREFORMAIAMPLIACIO<br>DE LALLAR D'INFANTS|2026/1403/1173|
+|13|CM PROJECTE REFORMA PER CASAL D'AVIS EXP. 2026_1171|2026/1403/1171|
+|14|PROPOSTA CONCESSIÓ TARGETA APARCAMENT M.V.G EXP<br>2026_1155.|2026/2860/1155|
+||PROPOSTA REGIDORIA D’URBANISME PER L’APROVACIÓ DEL||
+|15|PLADESEGURETATISALUTDE LASALA D’ESTUDIS,<br>BIBLIOTECA,SALA D’ACTESILOCAL PERAJOVES|2024/1403/301|
+|16|PROPOSTA LLICENCIA OBRES 15/2026,EXP. 2026_1097|2026/2436/1097|
+|17|PROPOSTA LLICENCIA OBRES 16/2026,EXP. 2026_1137|2026/2436/1137|
+|18|PROPOSTA COMUNICACIO PREVIA OBRES 34/2026 EXP.<br>2026_1016|2026/2410/1016|
+|19|PROPOSTA COMUNICACIO PREVIA OBRES 40/2026 EXP.<br>2026_1161|2026/2410/1161|
+|20|PROPOSTA OCUPACIÓ VIA PÚBLICA EXP. NÚM. 2026_1226|2026/1599/1226|
+|21|PROPOSTA DEVOLUCIÓ FIANÇA RESIDUS COMUNICACIÓ<br>PRÈVIA OBRES 24/2026 EXP. 2026_1164|2026/1741/1164|
+|22|PROPOSTA DEVOLUCIÓ FIANÇA RESIDUS COMUNICACIÓ<br>PRÈVIA OBRES 33/2026 EXP. 2026_1149|2026/1741/1149|
+|23|PROPOSTA AUTORITZACIÓ COMPRA NÍNXOL NÚM62DEP.8è<br>DEL CEMENTIRI MUNICIPAL|2026/2911/1286|
+|24|PROPOSTA AUTORITZACIÓ COMPRA NÍNXOL NUM 102 DEP.<br>3RCEMENTIRI MUNICIPAL EXP 2026_1203.|2026/2911/1203|
+|25|PRECSIPREGUNTES||
+|26|ASSUMPTES URGENTS (SIH'HI HA)||
+
+
+Ajuntament de la Granada, dijous, 23 de juliol de 2026 
+
+# **Document signat electrònicament**
+

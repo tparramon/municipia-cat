@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/viveriserrateix/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 25,
   "amb_text": 19,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 71,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2025-40f582",
@@ -122,31 +124,12 @@
    "fitxa": "https://cido.diba.cat/oposicions/17215046"
   },
   {
-   "id": "CP-2024-2deba9",
-   "titol": "1 plaça de Peó manteniment. Pla Local d'Ocupació — Convocatòria (BOPB 0)",
-   "data": "2024-03-13",
-   "url": "http://bop.diba.cat/anunci/3599543",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3599543",
-   "fitxer": "documents/CP-2024-2deba9.md",
-   "pagines": 1,
-   "paraules": 156,
-   "sha256": "a0c3380c8dd9e5d0",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17058543"
-  },
-  {
-   "id": "CP-2024-85ebb7",
-   "titol": "1 plaça de Peó manteniment. Pla Local d'Ocupació",
+   "id": "CP-2024-a0da87",
+   "titol": "1 plaça de Peó manteniment. Pla Local d'Ocupació — Bases específiques. Convocatòria (TA 0)",
    "data": "2024-03-13",
    "url": "https://www.viveriserrateix.cat/images/pdf/basesocupacio2024.pdf",
    "pdf": "https://www.viveriserrateix.cat/images/pdf/basesocupacio2024.pdf",
-   "fitxer": "documents/CP-2024-85ebb7.md",
+   "fitxer": "documents/CP-2024-a0da87.md",
    "pagines": 5,
    "paraules": 1870,
    "sha256": "e0f816ee305464aa",
@@ -156,6 +139,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17058543"
+  },
+  {
+   "id": "CP-2024-84bc69",
+   "titol": "1 plaça de Peó manteniment. Pla Local d'Ocupació",
+   "data": "2024-03-13",
+   "url": "http://bop.diba.cat/anunci/3599543",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3599543",
+   "fitxer": "documents/CP-2024-84bc69.md",
+   "pagines": 1,
+   "paraules": 156,
+   "sha256": "a0c3380c8dd9e5d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17058543"
   },

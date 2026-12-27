@@ -4,7 +4,7 @@
   "nom": "Espot",
   "comarca": "Pallars Sobirà",
   "provincia": "Lleida",
-  "web": "http://espot.ddl.net",
+  "web": "https://espot.ddl.net",
   "slug_portal": "espot"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/espot/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 111,
   "amb_text": 111,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1323,
-  "ocr": 46
+  "ocr": 46,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-e297f1",

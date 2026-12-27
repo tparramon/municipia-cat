@@ -4,7 +4,7 @@
   "nom": "Nou de Berguedà",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.lanoudebergueda.cat",
+  "web": "https://www.lanoudebergueda.cat",
   "slug_portal": "lanoudebergueda"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/lanoudebergueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 53,
   "amb_text": 53,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 49,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-cb45f9",
@@ -217,25 +219,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2017-1df388",
-   "titol": "Acta del Ple ordinària del 19 de gener de 2017",
-   "data": "2017-01-19",
-   "url": "https://media.seu-e.cat/acteca/814240003/2017/0e9617a9-710d-4a2d-804e-a426f4b095f2/ACTA%2019%20gener%202017.doc",
-   "pdf": "https://media.seu-e.cat/acteca/814240003/2017/0e9617a9-710d-4a2d-804e-a426f4b095f2/ACTA%2019%20gener%202017.doc",
-   "fitxer": "documents/AP-2017-1df388.md",
-   "pagines": null,
-   "paraules": 1933,
-   "sha256": "17c52d29115bb411",
-   "extraccio": "doc (textutil)",
-   "estat": "extret",
-   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "format": "doc",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2017-6b2fd1",
    "titol": "Acta del Ple ordinària del 19 de gener de 2017",
    "data": "2017-01-19",
@@ -251,6 +234,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2017-1df388",
+   "titol": "Acta del Ple ordinària del 19 de gener de 2017",
+   "data": "2017-01-19",
+   "url": "https://media.seu-e.cat/acteca/814240003/2017/0e9617a9-710d-4a2d-804e-a426f4b095f2/ACTA%2019%20gener%202017.doc",
+   "pdf": "https://media.seu-e.cat/acteca/814240003/2017/0e9617a9-710d-4a2d-804e-a426f4b095f2/ACTA%2019%20gener%202017.doc",
+   "fitxer": "documents/AP-2017-1df388.md",
+   "pagines": null,
+   "paraules": 1933,
+   "sha256": "17c52d29115bb411",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
    "fitxa": null
   },

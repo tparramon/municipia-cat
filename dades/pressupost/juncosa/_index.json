@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/juncosa/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 110,
   "amb_text": 109,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 130,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-9bd875",
@@ -1737,10 +1739,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/253436"
   },
   {
-   "id": "PR-2007-988204",
+   "id": "PR-2007-a51fc6",
    "titol": "Pressupost i plantilla per a l'any 2006",
    "data": "2007-09-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070906/BOPL_20070906_022_022.pdf&af9b517604bf249983caae92cf70c4e88f816df3958b91303d0946852c293bf0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070906/BOPL_20070906_022_022.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1748,7 +1750,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070906/BOPL_20070906_022_022.pdf&af9b517604bf249983caae92cf70c4e88f816df3958b91303d0946852c293bf0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070906/BOPL_20070906_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/09/20070906/BOPL_20070906_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

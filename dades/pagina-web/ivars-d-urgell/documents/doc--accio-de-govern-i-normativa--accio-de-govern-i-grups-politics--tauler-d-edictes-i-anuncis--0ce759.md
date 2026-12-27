@@ -1,0 +1,279 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--0ce759"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+municipi: "25113"
+titol: "View"
+url: "https://ivarsurgell.ddl.net/actualitat/noticies/calendari-de-cobranca-any-2026/20260116_publicacio_edicte_edicte-bop-1.pdf/view"
+data: "2026-01-21"
+pdf: "https://ivarsurgell.ddl.net/actualitat/noticies/calendari-de-cobranca-any-2026/20260116_publicacio_edicte_edicte-bop-1.pdf/view"
+pagines: 5
+paraules: 616
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+### <u>al</u> <u><mark>contingut</mark> a la</u> <u><mark>navegació Informació de contacte</mark></u> 
+
+### Menú 
+
+- <u>Ajuntament</u> 
+
+   - <u>Salutació de l'alcalde</u> 
+
+   - <u>Composició del Consistori</u> 
+
+   - <u>Òrgans de govern</u> 
+
+   - <u>Actes dels plens</u> 
+
+   - <u>Informació Urbanística</u> 
+
+   - <u>Atenció ciutadana</u> 
+
+   - <u>Ordenances i reglaments</u> 
+
+   - <u>Història d'Ivars d'Urgell</u> 
+
+   - <u>Turisme</u> 
+
+   - <u>En xifres</u> 
+
+- 
+
+   - <u>Seu Electrònica</u> 
+
+   - <u>Tauler d'Anuncis</u> il Contractant 
+
+   - <u>Perfil Contractant</u> 
+
+   - <u>Factura Electrònica</u> 
+
+   - <u>Altres publicacions:edictes, projectes...</u> 
+
+   - <u>Instància Genèrica</u> 
+
+   - <u>Model sol·licitud llicència obres</u> 
+
+   - <u>Comunicació obres menors</u> 
+
+   - <u>Sol·licitud cessió instal·lacions municipals</u> 
+
+   - <u>Sol·licitud autorització parada al mercat</u> 
+
+   - ○ <u>Sol·licitud instal·lació estructura no permanent Festa Major</u> 
+
+   - <u>Model preinscripció a la llar d'infants</u> 
+
+   - <u>Butlleta menjador llar infants</u> 
+
+- 
+
+- <u>Mapa interactiu</u> 
+
+- <u>Directori</u> 
+
+<u>El Municipi</u>   <u>Turisme</u>  <u>En xifres Tràmits</u>           ○ <u>Major</u>   <u>Guia</u>
+
+<!-- pàgina 2 -->
+
+- <u>Telèfons d'interès</u> 
+
+- ○ <u>Activitats econòmiques</u> 
+
+- <u>Actualitat</u> ○ <u>Agenda</u> ○ <u>Avisos</u> ○ <u>Destacats</u> ○ <u>Notícies</u> 
+
+- <u>Mancomunitat</u> ○ <u>Mancomunitat</u> ○ <u>Actualitat</u> 
+
+- 
+
+- 
+
+Cerca Cerca 
+
+<u>[image] Ajuntament d'Ivars d'Urgell</u> 
+
+- ○ <u>https://www.facebook.com/ajuntamentivars</u> 
+
+   - <u>https://twitter.com/IvarsAjuntament</u> 
+
+   - ○ <u>https://www.instagram.com/ajuntamentivarsdurgell</u> 
+
+- Choose language Sense opcions 
+
+- 
+
+   - <u>Salutació de l'alcalde</u> 
+
+   - <u>Composició del Consistori</u> 
+
+   - <u>Òrgans de govern</u> 
+
+   - <u>Actes dels plens</u> 
+
+   - <u>Informació Urbanística</u> 
+
+   - <u>Atenció ciutadana</u> 
+
+   - <u>Ordenances i reglaments</u> 
+
+- 
+
+- <u>Història d'Ivars d'Urgell</u> 
+
+- <u>Turisme</u> 
+
+- ○ <u>En xifres</u> 
+
+•
+
+<!-- pàgina 3 -->
+
+- <u>Seu Electrònica</u> 
+
+   - <u>Tauler d'Anuncis</u> il Contractant 
+
+   - <u>Perfil Contractant</u> 
+
+   - <u>Factura Electrònica</u> 
+
+   - <u>Altres publicacions:edictes, projectes...</u> 
+
+   - <u>Instància Genèrica</u> 
+
+   - <u>Model sol·licitud llicència obres</u> 
+
+   - <u>Comunicació obres menors</u> 
+
+   - <u>Sol·licitud cessió instal·lacions municipals</u> 
+
+   - <u>Sol·licitud autorització parada al mercat</u> 
+
+   - ○ <u>Sol·licitud instal·lació estructura no permanent Festa Major</u> 
+
+   - <u>Model preinscripció a la llar d'infants</u> 
+
+   - <u>Butlleta menjador llar infants</u> 
+
+- 
+
+   - <u>Mapa interactiu</u> 
+
+   - <u>Directori</u> 
+
+   - <u>Telèfons d'interès</u> 
+
+   - <u>Activitats econòmiques</u> 
+
+- 
+
+- <u>Agenda</u> 
+
+- <u>Avisos</u> 
+
+- <u>Destacats</u> 
+
+- <u>Notícies</u> 
+
+• 
+
+- <u>Mancomunitat</u> 
+
+- <u>Actualitat</u> 
+
+## **Cercador** 
+
+Cerca 
+
+[image]
+
+<!-- pàgina 4 -->
+
+## **Sou a:** 
+
+1. <u>Inici</u> 
+
+2. <u>Actualitat</u> 
+
+3. <u>Notícies</u> 
+
+4. <u>Calendari de cobrança any 2026</u> 
+
+5. 20260116_Publicació_Edicte_EDICTE BOP (1).pdf 
+
+# **20260116_Publicació_Edicte_EDICTE BOP (1).pdf** 
+
+<u>[image] 20260116_Publicació_Edicte_EDICTE BOP (1).pdf</u> — 216 KB 
+
+### <u>Navegació</u> 
+
+- <u>Agenda</u> 
+
+- <u>Avisos</u> 
+
+- <u>Destacats</u> 
+
+- <u>Notícies</u> 
+
+   - <u>Calendari de cobrança any 2026</u> 
+
+■ <u>[image] 20260116_Publicació_Edicte_EDICTE BOP (1).pdf</u> 
+
+## **Document Actions** 
+
+- <u>Imprimeix-ho</u> 
+
+- <u>Enviar per email</u> 
+
+### Compartir 
+
+- <u>facebook</u> 
+
+- <u>twitter</u>
+
+<!-- pàgina 5 -->
+
+- <u>linkedin</u> 
+
+- <u>Whatsapp</u> 
+
+<u>[image]</u> 
+
+<u>Ajuntament d'Ivars d'Urgell</u> 
+
+Ajuntament d'Ivars d'Urgell 
+
+Pg. Felip Rodés, 11, Ivars d'Urgell | 25260 | Tel: <u>973580125</u> | Fax: 973718044 
+
+<u>ajuntament@ivarsurgell.ddl.net</u> | P2514300I 
+
+- <u>Inici</u> 
+
+- <u>Avís Legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>RAT</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Mapa del lloc</u> 
+
+- <u>Contacte</u> 
+
+- <u>Crèdits</u> 
+
+- <u>https://www.facebook.com/ajuntamentivars</u> 
+
+- <u>https://twitter.com/IvarsAjuntament</u> 
+
+- <u>https://www.instagram.com/ajuntamentivarsdurgell</u> 
+
+Projecte desenvolupat per <u>Diputació de Lleida</u> 
+
+Tancar Cerca
+

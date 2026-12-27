@@ -1,0 +1,46 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--2b4fec"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08053"
+titol: "20231004_Uns altres_Documentació comptable_Estat del deute a 01 01 2023"
+url: "https://castellbellielvilar.eadministracio.cat/preview-document/08d2642c-8bfc-4a10-9454-8d1a026183f3"
+pdf: "https://castellbellielvilar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpTS9BtVaF0scpPautyeuKN41pX8nvb1NPVW5dxfClqa2Spj-knOVZpjuaTK2q17uGxBcahb6P1Bdm4H3A-xDMw9CR-NhGvIETlDIc9NhQK-jA6RjB4UWOiiwy-CYadKSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 1
+paraules: 478
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE CASTELLBELL I EL VILAR ÀREA DE SERVEIS FINANCERS Regidoria d’Economia i Hisenda 
+
+# <u>ESTAT DEL DEUTE A 01/ 01/ 2023</u> 
+
+
+|**Préstec:**|**Descripció**|**Capital del**<br>**Préstec**|**Capital vençut**<br>**(O)**|**Capital**<br>**Amortitzat**<br>**®**|**Capital**<br>**pendent**|
+|---|---|---|---|---|---|
+|2010 / 1 / PIE08|Reconeixement deute PIE 2008|56.297,16|42.388,08|42.388,08|13.909,08|
+|2011 / 1 / PIE09|RECONEIXEMENT DEUTE PIE 2009|105.358,85|70.652,88|70.652,88|34.705,97|
+|2016 / 1 / 0001|PRÉSTEC B.SABADELL REFORMA PISCINA MUNICIPAL|312.603,97|178.427,21|178.427,21|134.176,76|
+|2016 / 1 / 0002|CRÈDIT DIP.BCN. OBRES REMODELACIÓ I MILLORA PISCINA MUNICIPAL|175.000,00|87.500,00|87.500,00|87.500,00|
+|2017 / 1 / 0001|CRÈDIT DIP.BCN. EXP.94 / 2017 CINERARIS CEMENTIRI MUNICIPAL|3.023,06|2.418,44|2.418,44|604,62|
+|2017 / 1 / 0002|CRÈDIT DIP.BCN: INVERSIONS 2017<br>CRÈDIT DIP.BCN: INVERSIONS 2020 ADQUISICIÓ DE BÉNS MOBLES VIA PÚBLICA  G|82.710,00|33.084,00|33.084,00|49.626,00|
+|2021 / 1 / 0001|2392/2020<br>CRÈDIT DIP. BCN. INVERSIONS 2020 : OBRES I INSTAL·LACIONS GESTIONA|14.112,41|2.822,48|2.822,48|11.289,93|
+|2021 / 1 / 0002<br>2021 / 1 / 0003<br>2021 / 1 / 0004|2392/2020<br>PRÉSTEC BBVA ESGLÈSIA BAUMA (2a fase) + TANCAMENT PISTA POLIESPORTIVA G<br>2342/2021<br>CRÈDIT DIP. BCN INVERSIONS 2021OBRES -REPOSICIÓ VIA PÚBLICA- C.C. 90 / 2021<br>G 2252/2021<br>CRÈDIT DB BCN: INVERSIONS 2021 ADQUISICIÓ DE BÉNS: MOBILIARI<br>|70.584,90<br>240.480,97<br> <br>73.482,00|7.058,49<br>5.805,11<br>0,00|7.058,49<br>5.805,11<br>0,00|63.526,41<br>234.675,86<br>73.482,00|
+|2021 / 1 / 0005|CULTURA,TURISME I NETEJADORA V.PÚBLICA C.C 91/  G 2252/2021|113.119,39|0,00|0,00|113.119,39|
+|2021 / 2 / 0001|PÒLISSA DE CRÈDIT CAIXABANK ,SA  03.06.2021-17.05.2022<br>CRÈDIT DB BCN: INVERSIONS 2022 ADQUISICIÓ DE BÉNS: VEHICLE,|300.000,00|0,00|0,00|0,00|
+|2022 / 1 / 0001|P.MULTIESPORTIVA BAUMA I MOBILIARI SALA DE PLENS G 1991 22|38.865,46|0,00|0,00|38.865,46|
+|2022 / 1 / PIE20|RECONEIXEMENT DEUTE PIE 2020|96.843,46|16.427,98|16.427,98|80.415,48|
+|2022 / 2 / 0001|PÓLISSA DE CRÈDIT CAIXABANK, SA|300.000,00|0,00|0,00|0,00|
+|TOTAL||1.982.481,63|446.584,67|446.584,67|935.896,96|
+
+
+806.866,43 EUR 
+
+DEUTE VIU 01 01 2023 
+
+
+CIF P0805200-C   www.castellbellielvilar.cat   c. de Joaquim Borràs, 40  08296 Castellbell i el Vilar (BCN) Tel. 938 340 350   Fax. 938 282 122   Mail. castellbell@diba.cat
+

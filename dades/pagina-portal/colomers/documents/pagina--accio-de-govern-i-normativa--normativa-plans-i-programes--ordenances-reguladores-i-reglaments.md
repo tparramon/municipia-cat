@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17055"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/colomers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-11"
+data: "2026-12-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 79
+paraules: 280
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Ordenances (clicant a sobre trobareu la documentació oficial)
 
@@ -58,3 +58,17 @@ Ordenances (clicant a sobre trobareu la documentació oficial)
 - [Tractament de façanes i carta de colors](https://www.seu-e.cat/documents/5753460/16779042/O.+N%C3%BAm.+21+-+Tractament+de+fa%C3%A7anes+i+carta+de+colors.docx/5f80af3b-9967-4fed-93e6-99fd09aab777)
 
 - [Energia fotovoltaica](https://www.seu-e.cat/documents/5753460/16779042/O.+N%C3%BAm.+22+Energia+Fotovoltaica.docx/ea382307-735e-403d-9b50-f10f2152e472)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Planejament urbanístic | 2026-05-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7785066) | True |
+| Ordenança municipal Núm. 24, reguladora de la tinença d'animals | 2025-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20565351) | True |
+| Pla de protecció civil | 2025-04-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/357819) | True |
+| Ordenança núm. 22, per a la promoció de les instal·lacions d'autoconsum amb energia fotovoltaica | 2019-11-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9402312) | True |
+| Ordenança núm. 21, reguladora del tractament de façanes i carta de colors | 2018-12-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8312196) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2011-06-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/250898) | True |
+| Ordenança de protecció del medi ambient per emissió inadequada de sorolls | 2010-11-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/369610) | True |
+| Ordenança de l'aplicació de fems i purins | 2010-11-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/369611) | True |
+| Ordenança municipal reguladora de requisits formals en el procés d'empadronament | 2010-02-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/343356) | True |
+| Pla i Manual d'Actuació per a inundacions (INUNCAT) | 2009-04-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/331357) | True |
+| Ordenança reguladora d'abastament d'aigua potable al terme municipal de Viladasens /Colomers | 2001-07-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/2735) | True |

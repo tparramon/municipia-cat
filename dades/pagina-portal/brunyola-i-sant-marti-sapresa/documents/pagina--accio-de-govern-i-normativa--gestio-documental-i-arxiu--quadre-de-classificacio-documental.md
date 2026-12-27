@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 80
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Des de febrer del 2018, i a conseqüència de les noves lleis 39/2015 i 40/2015 s’ha implementat amb el suport de la Diputació una eina de Gestor d’Expedients per impulsar i donar compliment a dites lleis.
 

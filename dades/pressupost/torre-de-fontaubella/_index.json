@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/latorredefontaubella/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 130,
   "amb_text": 129,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 151,
-  "ocr": 19
+  "ocr": 19,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-f233a4",
@@ -2307,10 +2309,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/205595"
   },
   {
-   "id": "PR-2005-2bb2b3",
+   "id": "PR-2005-ead22f",
    "titol": "Pressupost i plantilla per a l'any 2004",
    "data": "2005-09-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050907/BOPT_20050907_021_021.pdf&6b118c5f9f776b733ec82a21fbf5df620bf8f222ed20aba5a394ffa7a4ec81d1",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050907/BOPT_20050907_021_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2318,7 +2320,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050907/BOPT_20050907_021_021.pdf&6b118c5f9f776b733ec82a21fbf5df620bf8f222ed20aba5a394ffa7a4ec81d1 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050907/BOPT_20050907_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/09/20050907/BOPT_20050907_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

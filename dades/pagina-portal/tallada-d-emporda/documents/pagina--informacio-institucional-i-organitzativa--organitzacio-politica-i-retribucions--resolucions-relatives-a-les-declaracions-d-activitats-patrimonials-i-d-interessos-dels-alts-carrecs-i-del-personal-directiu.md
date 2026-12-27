@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/in
 data: "2026-08-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 70
+paraules: 67
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu consultar les declaracions responsables d'activitats, patrimonials i d'interessos dels alts càrrecs i del personal directiu de l'ajuntament de la Tallada d'Empordà.
 
@@ -28,5 +28,3 @@ Podeu consultar les declaracions responsables d'activitats, patrimonials i d'int
 [Declaració d'interessos Jordi Colomé Garcia. ](https://seu-e.cat/documents/2039753/21547182/Declaraci%C3%B3+Jordi+Colom%C3%A9+Garcia.pdf/81fb5fd3-6fbc-43d5-aa7c-118cbe31d265)
 
 [Declaració d'interessos Joaquim Maria Zuriaga Baixauli. ](https://seu-e.cat/documents/2039753/21547182/Declaracio+J+M+Z+B.pdf/4e7a9589-6fe2-4557-a0db-516a73d19c57)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/informacio-
 data: "2024-11-27"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 95
+paraules: 93
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Informació històrica sobre el municipi ](https://setcases.cat/coneix/descobreix-setcases/un-passeig-per-la-historia-de-setcases/) Disponible a: Propi Ens
 
@@ -46,5 +46,3 @@ motor: "3"
 - Els traginers
 
 - [Descarrega Un passeig per la història de Setcases](https://seu-e.cat/documents/3283976/18224586/Un+passeig+per+la+hist%C3%B2ria+de+Setcases/6a06f971-68c8-4f8c-bdce-9db0f7bf3408)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

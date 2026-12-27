@@ -4,7 +4,7 @@
   "nom": "Llimiana",
   "comarca": "Pallars Jussà",
   "provincia": "Lleida",
-  "web": "http://llimiana.ddl.net",
+  "web": "https://www.llimiana.cat",
   "slug_portal": "llimiana"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/llimiana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 107,
   "amb_text": 99,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 8,
   "pagines": 326,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-598918",
@@ -1509,10 +1511,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/430775"
   },
   {
-   "id": "CF-2012-70efa8",
+   "id": "CF-2012-ddc631",
    "titol": "Calendari i padrons fiscals per a l'any 2011",
    "data": "2012-02-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/02/20120228/BOPL_20120228_022_023.pdf&31b0f20b31b235fa036c73cda25b3f0caafca61f5d9787371b88fd37a67cfb23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/02/20120228/BOPL_20120228_022_023.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1520,7 +1522,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/02/20120228/BOPL_20120228_022_023.pdf&31b0f20b31b235fa036c73cda25b3f0caafca61f5d9787371b88fd37a67cfb23 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/02/20120228/BOPL_20120228_022_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2012/02/20120228/BOPL_20120228_022_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1528,10 +1530,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2011-794e34",
+   "id": "CF-2011-58e85e",
    "titol": "Calendari i padrons fiscals per a l'any 2010",
    "data": "2011-03-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110324/BOPL_20110324_044_044.pdf&99812170da9d1617854f29157c05fa044f3552c591a89499f3066573bc872959",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110324/BOPL_20110324_044_044.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1539,7 +1541,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110324/BOPL_20110324_044_044.pdf&99812170da9d1617854f29157c05fa044f3552c591a89499f3066573bc872959 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110324/BOPL_20110324_044_044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2011/03/20110324/BOPL_20110324_044_044.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1547,10 +1549,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2009-0c7881",
+   "id": "CF-2009-a27637",
    "titol": "Calendari i padrons fiscals per a l'any 2009",
    "data": "2009-03-19",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/03/20090319/BOPL_20090319_060_060.pdf&54147a1a766a19be511f64203385378ca67e7d08ba3d538d1bc03be33f1ddff8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/03/20090319/BOPL_20090319_060_060.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1558,7 +1560,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/03/20090319/BOPL_20090319_060_060.pdf&54147a1a766a19be511f64203385378ca67e7d08ba3d538d1bc03be33f1ddff8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/03/20090319/BOPL_20090319_060_060.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/03/20090319/BOPL_20090319_060_060.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1566,10 +1568,10 @@
    "fitxa": null
   },
   {
-   "id": "CF-2008-640c9a",
+   "id": "CF-2008-1a6496",
    "titol": "Calendari i padrons fiscals per a l'any 2008",
    "data": "2008-03-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080327/BOPL_20080327_023_024.pdf&48d81ccd08d76768bb703e94590175ebb09e8ed7975be057ec32c43f6149b62c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080327/BOPL_20080327_023_024.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1577,7 +1579,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080327/BOPL_20080327_023_024.pdf&48d81ccd08d76768bb703e94590175ebb09e8ed7975be057ec32c43f6149b62c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080327/BOPL_20080327_023_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/03/20080327/BOPL_20080327_023_024.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1623,10 +1625,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/254907"
   },
   {
-   "id": "CF-2007-b4c25c",
+   "id": "CF-2007-4246a6",
    "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic (BOPL 91)",
    "data": "2007-06-23",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070623/BOPL_20070623_023_023.pdf&f4bc1b8e8beb38689fe8e6dfca564aac552a22f1e150476c160720f841e386a2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070623/BOPL_20070623_023_023.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1634,7 +1636,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070623/BOPL_20070623_023_023.pdf&f4bc1b8e8beb38689fe8e6dfca564aac552a22f1e150476c160720f841e386a2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070623/BOPL_20070623_023_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/06/20070623/BOPL_20070623_023_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1737,10 +1739,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/206145"
   },
   {
-   "id": "CF-2006-b1ebd4",
+   "id": "CF-2006-2df82c",
    "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic (BOPL 76)",
    "data": "2006-06-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060603/BOPL_20060603_057_057.pdf&5d0dc0f54c39cd48bd395739e919fabd5fb10b5b05b28ccea6b3679ce4f8cf0a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060603/BOPL_20060603_057_057.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1748,7 +1750,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060603/BOPL_20060603_057_057.pdf&5d0dc0f54c39cd48bd395739e919fabd5fb10b5b05b28ccea6b3679ce4f8cf0a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060603/BOPL_20060603_057_057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/06/20060603/BOPL_20060603_057_057.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1775,25 +1777,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/206145"
   },
   {
-   "id": "CF-2006-8e9deb",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 56)",
-   "data": "2006-04-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060425/BOPL_20060425_004_005.pdf&b8df446dc2473fdeff552db8bbc6402a9ea57dd7bfda633c20b32c320766d4c7",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_04_20060425_BOPL_20060425_004_005.pdf",
-   "fitxer": "documents/CF-2006-8e9deb.md",
-   "pagines": 2,
-   "paraules": 2421,
-   "sha256": "0f7e024325a93097",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/206145"
-  },
-  {
    "id": "CF-2006-50ecdf",
    "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 56)",
    "data": "2006-04-25",
@@ -1809,6 +1792,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/206145"
+  },
+  {
+   "id": "CF-2006-8e9deb",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 56)",
+   "data": "2006-04-25",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060425/BOPL_20060425_004_005.pdf&b8df446dc2473fdeff552db8bbc6402a9ea57dd7bfda633c20b32c320766d4c7",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_04_20060425_BOPL_20060425_004_005.pdf",
+   "fitxer": "documents/CF-2006-8e9deb.md",
+   "pagines": 2,
+   "paraules": 2421,
+   "sha256": "0f7e024325a93097",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/206145"
   },
@@ -1851,10 +1853,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/157016"
   },
   {
-   "id": "CF-2005-958926",
+   "id": "CF-2005-2ece36",
    "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPL 80)",
    "data": "2005-06-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050614/BOPL_20050614_035_035.pdf&9a7ff4afac5967386a860930a3271539f10d3e4e2c59eb313d88f39ab6853d1c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050614/BOPL_20050614_035_035.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1862,7 +1864,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050614/BOPL_20050614_035_035.pdf&9a7ff4afac5967386a860930a3271539f10d3e4e2c59eb313d88f39ab6853d1c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050614/BOPL_20050614_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/06/20050614/BOPL_20050614_035_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1965,10 +1967,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/110513"
   },
   {
-   "id": "CF-2004-6ed1e2",
+   "id": "CF-2004-7f53fa",
    "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic (BOPL 66)",
    "data": "2004-05-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/05/20040527/BOPL_20040527_028_028.pdf&fb91f33ea3cad9bf7e647004135806908dd34e2c6423e04d5259aa61333f246e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/05/20040527/BOPL_20040527_028_028.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1976,7 +1978,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/05/20040527/BOPL_20040527_028_028.pdf&fb91f33ea3cad9bf7e647004135806908dd34e2c6423e04d5259aa61333f246e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/05/20040527/BOPL_20040527_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/05/20040527/BOPL_20040527_028_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -9,12 +9,10 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/ac
 data: "2026-08-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 52
+paraules: 49
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment, a l'Ajuntament de la Tallada d'Empordà no existeix cap directiva, instrucció, circular ni resposta relativa a cap norma que tingui una incidència especial en la seva interpretació.
 
 En cas que se’n generi alguna en el futur, serà incorporada en aquest espai per garantir-ne el coneixement i l’accés públic.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

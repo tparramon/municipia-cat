@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/setcases/govern-obert-i-transparencia/accio-de-go
 data: "2024-11-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 170
+paraules: 168
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Quadre de Classificació (QdC) és l’instrument on es fonamenta el sistema de gestió dels documents de l’Ajuntament de Setcases. Ens permet:
 
@@ -26,5 +26,3 @@ Aquest QdC és per als procediments actius. És l’eina que utilitzen els serve
 Adjuntem el quadre de classificació documental que actualment està fent servei l'Ajuntament de Setcases en el seu sistema informàtic de gestor d'expedients.
 
 - [Descarrega Quadre de Classificació documental Gestor d'expedients actual](https://seu-e.cat/documents/3283976/18224586/Quadre+de+Classificaci%C3%B3+documental+Gestor+d%27expedients+actual/3f563937-d76d-4ff8-ada9-1128073d22fa)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/setcases/atencio-ciutadana)

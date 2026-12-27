@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/lafloresta/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 185,
   "amb_text": 183,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 491,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-598918",
@@ -2972,10 +2974,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/254892"
   },
   {
-   "id": "CF-2007-8bbaa6",
+   "id": "CF-2007-d689b0",
    "titol": "Calendari i padrons fiscals per a l'any 2006",
    "data": "2007-01-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_032_032.pdf&f402020fce94ebb210dfb71602659601338d2ffdc462eef209f2e37b57973d33",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_032_032.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2983,7 +2985,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_032_032.pdf&f402020fce94ebb210dfb71602659601338d2ffdc462eef209f2e37b57973d33 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_032_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_032_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -3048,10 +3050,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/206129"
   },
   {
-   "id": "CF-2006-b51d23",
+   "id": "CF-2006-447e01",
    "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic (BOPL 95)",
    "data": "2006-07-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_010.pdf&26a872fbc62a7d4a461e57679824d815efb44708b8567849e0f38afa04f9c403",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_010.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3059,7 +3061,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_010.pdf&26a872fbc62a7d4a461e57679824d815efb44708b8567849e0f38afa04f9c403 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_010_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

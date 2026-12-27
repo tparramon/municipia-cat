@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 46,
-  "amb_text": 44,
-  "sense_document": 2,
+  "amb_text": 45,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 121,
-  "ocr": 0
+  "pagines": 123,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-d383e2",
@@ -278,19 +280,19 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Mesures excepcionals (TA 0)",
    "data": "2020-03-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=244046&idens=2525370005",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/1b4c4d07-3a55-4d53-ab17-afaa30b4c0f8/info?ens=2525370005",
+   "fitxer": "documents/OR-2020-a1747b.md",
+   "pagines": 2,
+   "paraules": 700,
+   "sha256": "d3f43fd96d2217a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9973834"
   },
   {
    "id": "OR-2019-e0be57",

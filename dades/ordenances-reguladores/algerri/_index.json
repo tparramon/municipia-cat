@@ -4,7 +4,7 @@
   "nom": "Algerri",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://algerri.ddl.net",
+  "web": "https://algerri.ddl.net",
   "slug_portal": "algerri"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/algerri/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 20,
-  "amb_text": 19,
-  "sense_document": 1,
+  "amb_text": 20,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 47,
-  "ocr": 1
+  "pagines": 48,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-95c780",
@@ -145,19 +147,19 @@
    "titol": "Pla de mesures antifrau — Aprovació definitiva (TA 0)",
    "data": "2024-01-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=475096&idens=2501560009",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/7f5dce52-005c-48ce-a887-4a2f3afe0734/info?ens=2501560009",
+   "fitxer": "documents/OR-2024-68342c.md",
+   "pagines": 1,
+   "paraules": 156,
+   "sha256": "8f81fef762a80b03",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16740106"
   },
   {
    "id": "OR-2022-704914",

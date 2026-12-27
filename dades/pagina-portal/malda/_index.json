@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-26",
  "motor": "6",
  "resum": {
   "total": 140,
   "pagines": 135,
   "pagines_text": 10,
   "documents": 5,
-  "documents_text": 4,
+  "documents_text": 5,
   "sense_text": 125,
-  "errors": 1,
-  "paraules": 148960,
+  "errors": 0,
+  "paraules": 149196,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 10,
   "seccions_antigues": 4,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--51d997",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "25130",
+   "titol": "FACTURES 2018",
+   "url": "https://seu-e.cat/documents/2997177/0/FACTURES+2018/633238fe-0b8d-4135-938d-da4cfd85c64e",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/2997177/0/FACTURES+2018/633238fe-0b8d-4135-938d-da4cfd85c64e",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 64186,
+   "pagines": 99,
+   "extraccio": "text-natiu",
+   "sha256": "dbab4a2deb03fa33d46df0ba0fac40497e5f604c9d699e90fe7a25821be8ada9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--51d997.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fada21",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2214,7 +2232,6 @@
      "OGGIR",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
-     "TX-AIGUA",
      "TX-CEMENTIRI",
      "TX-URBANISME",
      "TX-GUALS",
@@ -2222,8 +2239,7 @@
      "TX-PARADES",
      "TX-RASES",
      "TX-ESPORTS",
-     "TX-EQUIPAMENTS",
-     "TX-SERVEIS-SOCIALS"
+     "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -2238,9 +2254,6 @@
      ],
      "TX-CLAVEGUERAM": [
       "9"
-     ],
-     "TX-AIGUA": [
-      "1"
      ],
      "TX-CEMENTIRI": [
       "13"
@@ -2262,9 +2275,6 @@
      ],
      "TX-EQUIPAMENTS": [
       "5"
-     ],
-     "TX-SERVEIS-SOCIALS": [
-      "14"
      ]
     },
     "exercici": 2024,
@@ -2290,24 +2300,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--2b6c85.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--51d997",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "25130",
-   "titol": "FACTURES 2018",
-   "url": "https://seu-e.cat/documents/2997177/0/FACTURES+2018/633238fe-0b8d-4135-938d-da4cfd85c64e",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/2997177/0/FACTURES+2018/633238fe-0b8d-4135-938d-da4cfd85c64e",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "paraules": 64186,
-   "pagines": 99,
-   "extraccio": "text-natiu",
-   "sha256": "dbab4a2deb03fa33d46df0ba0fac40497e5f604c9d699e90fe7a25821be8ada9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--51d997.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--301d2b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
@@ -2315,11 +2307,15 @@
    "titol": "Càrrecs electes Malda",
    "url": "https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8 (https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-f90e3eb420f8: ZIP que no sabem llegir a https://seu-e.cat/documents/2997177/0/C%C3%A0rrecs+electes+Malda.xlsx/4464e2d3-e1aa-4b20-98a1-)"
+   "paraules": 236,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "17d84275e32afa47ea4e64e00fbb10406139c129dc163b82f033acc36477e0ea",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--301d2b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--34e1a1",
@@ -2340,5 +2336,5 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--34e1a1.md"
   }
  ],
- "pendents": 1
+ "pendents": 0
 }

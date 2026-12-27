@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tram
 data: "2025-12-01"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 81
+paraules: 79
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Notificacions i Comunicacions Electròniques
 
@@ -20,5 +20,3 @@ Per tal d'accedir a les vostres notificacions electròniques, necessiteu disposa
 Per contra, podreu accedir a les vostres comunicacions mitjançant un istema de claus que se us enviaran al vostre telèfon mòbil i que caduquen després de 15 minuts.
 
 [Consulteu des d'aquí les vostres notificacions i comunicacions electròniques](https://usuari.enotum.cat/webCiutada/login?codiOrganisme=818590004&codiDepartament=818590004)
-
-[Atenció ciutadana](https://seu-e.cat/ca/web/rubio/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana)

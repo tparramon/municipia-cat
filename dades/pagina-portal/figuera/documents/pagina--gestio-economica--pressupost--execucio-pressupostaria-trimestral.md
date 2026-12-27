@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega 1T 2025 EXECUCIÓ TRIMESTRAL.pdf](https://seu-e.cat/documents/1521845/21167748/1T+2025+EXECUCI%C3%93+TRIMESTRAL.pdf/fcebd532-e5de-4139-beff-6e5edf9f5bee)
 

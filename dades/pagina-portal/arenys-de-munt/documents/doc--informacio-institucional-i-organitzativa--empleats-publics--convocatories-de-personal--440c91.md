@@ -1,0 +1,385 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--440c91"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08007"
+titol: "1 plaça de Monitor de la brigada jove (PFO) — Bases específiques. Convocatòria (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010627.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+data: "2018-05-18"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010627.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+fitxa: "https://cido.diba.cat/oposicions/7820114"
+pagines: 7
+paraules: 2527
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+3
+
+Ajuntament
+
+d'Arenys de Munt
+
+EDICTE
+
+L'alcaldia presidència, per resolució núm. 88 de data 16/05/18, ha aprovat les bases
+reguladores del procés de selecció per cobrir un lloc de treball de tècnic/a mig de
+gestió inclòs en el Pla d'Ocupació 2017/2018(Fase 3) de l'Ajuntament d'Arenys de
+Munt.
+
+"1. OBJECTE DE LA CONVOCATÒRIA
+
+És objecte d'aquestes bases regular el procés de selecció d'1 treballador/a, en el marc dels
+Plans Locals d'Ocupació de l'Ajuntament d'Arenys de Munt, d'acord amb la subvenció atorgada
+per la Diputació de Barcelona, en el marc del "Programa complementari de foment de
+l'ocupació local 2017-2018", en la Línia de suport a l'ocupació local (línia 1). Modalitat de
+suport als plans locals d'ocupació.
+
+El lloc de treball objecte de la selecció és el seguent:
+PO 6/2017-2018. 1 MONITOR/A DE LA BRIGADA JOVE
+
+2. REQUISITS PARTICIPACIÓ.
+Les persones interessades en participar en la convocatòria han de complir els requisits
+seguents:
+
+- — Tenir 16 anys complerts i no excedir l'edat màxima de la jubilació forçosa.
+
+- — Estar inscrit al SOC en la data de publicació de l'oferta al tauler d'anuncis de l'Ajuntament, i
+trobar-se en situació legal de desocupació, no estar d'alta a la Seguretat Social ni cotitzant
+en cap règim de la Seguretat Social.
+
+- — Estar en possessió com a mínim del Graduat Escolar, Formació Professional de Primer Grau
+d'una branca tècnica o Cicle Formatiu de Grau Mig d'una branca tècnica.
+
+- — Estar en possessió del títol i/o el nivell de Català B, s'acreditarà mitjançant el certificat
+expedit per la Secretaria de Política Lingúística de la Generalitat de Catalunya o certificació
+equivalent.
+
+- — Estar en possessió del permís de conduir classe B.
+
+- — Posseir la capacitat funcional necessària per al desenvolupament de les tasques pròpies
+del lloc de treball ofert i no patir cap malaltia ni tenir cap limitació física o psíquica
+incompatible amb l'exercici de les funcions pròpies dels llocs a proveir.
+
+- — Autoritzar per escrit a l'Ajuntament per realitzar les comprovacions pertinents davant
+l'Oficina de Treball en quant a la condició de DONO (situació d'atur).
+
+Diputació
+Barcelona
+
+o
+
+https://bop.diba.cat
+
+Pàg. 1-7
+
+CVE 2018020357
+
+Data 18-5-2018
+
+BOPB Butlletí Oficial de la Província de Barcelona
+
+<!-- pàgina 2 -->
+
+- — No estar inhabilitat/da per l'exercici de les funcions públiques per sentència ferma, ni estar
+separat/da, mitjançant expedient disciplinari, del servei de qualsevol administració
+pública.
+
+- — No tenir ni haver tingut cap contenciós administratiu ni judicial amb l'Ajuntament d'Arenys
+de Munt.
+
+- . No haver estat condemnat per cap delicte. No constar al registre de delictes sexuals.
+
+- — El compliment de les condicions i els requisits exigits per poder participar en aquest procés
+selectiu, s'ha de produir en la data de publicació de l'oferta al tauler d'anuncis de
+l'Ajuntament i mantenir-se fins a l'inici de la contractació laboral.
+
+Així mateix, per participar en la convocatòria caldrà presentar instància a l'OFICINA D'ATENCIÓ
+DE LA VILA de l'Ajuntament d'Arenys de Munt, a partir del dia seguent de la publicació al BOPB
+de l'esmentada convocatòria durant un termini de 20 dies naturals.
+
+A les sol-licituds els aspirants hauran de manifestar que reuneixen totes i cadascuna de les
+condicions que s'exigeixen a aquestes bases.
+
+Les instàncies aniran acompanyades de la documentació relativa a la base segona. Respecte a
+la documentació relativa a titulació i antecedents de delictes sexuals, l'aspirant ha de donar
+consentiment per tal que l'Ajuntament pugui consultar aquesta informació a través del servei
+de Via Oberta, al Ministeri d'Educació o a la Direcció General de la Policia. Caldrà adjuntar:
+
+1. Currículum personal i professional detallat on constin tots els mèrits que es valoren,
+tant d'estudis, com d'experiència professional (amb especificació expressa de les
+tasques desenvolupades) i els criteris socials, sense que es puguin valorar els mèrits
+que no constin al currículum.
+
+2. Fotocòpia del DNI.
+
+3. Informe de vida laboral actualitzat i en període de validesa (antiguitat no superior a 3
+mesos).
+
+4. Fotocòpia de la documentació acreditativa del nivell de coneixements de Llengua
+Catalana.
+
+5. Declaració jurada de la veracitat de la informació que consta en el currículum.
+
+L'imprès de sol-licitud i les bases de la convocatòria, es podrà sol-licitar a l'OFICINA D'ATENCIÓ
+DE LA VILA de l'Ajuntament d'Arenys de Munt, així com l'annex de la declaració jurada.
+
+3. CARACTERÍSTIQUES DEL CONTRACTE
+
+Diputació
+Barcelona
+
+o
+
+https://bop.diba.cat
+
+<!-- pàgina 3 -->
+
+A la persona seleccionada se li efectuarà un contracte laboral d'obra i servei per interès social.
+La durada del contracte és de 3 mesos no prorrogables a jornada complerta (37:30 hores
+setmanals) des del dia 15 de juny fins al dia 14 de setembre.
+
+Les funcions bàsiques a realitzar i l'horari de treball serà la corresponent a monitor de la
+Brigada jove. Sent les tasques bàsiques les que es valorem com a experiència i cal relaxar al
+currículum vitae, a més d'altres de caràcter similar i pròpies de la categoria professional i el
+lloc de treball d'adscripció.
+
+El sou brut mensual amb pagues prorratejades és de 1.383,67 EUR. , segons la taula salarial de
+l'ajuntament en la categoria d'oficial de segona.
+
+4. PROCÉS DE SELECCIÓ
+El Procés de selecció constarà de dues fases:
+
+1a Fase: Concurs de mèrits: valoració dels mèrits al-legats al currículum vitae i degudament
+certificats documentalment pel que fa al perfil professional, els criteris socials, i l'itinerari
+d'inserció. La puntuació màxima serà de 15,5 punts.
+
+4.1 Valoració de mèrits.
+
+El Tribunal de Valoració avaluarà els mèrits al-legats i degudament especificats al currículum
+vítae pels aspirants, certificats documentalment i subjectes a la declaració responsable
+conforme el barem seguent
+
+- — Perfil professional: (10 punts)
+
+1. Experiència professional desenvolupant tasques similars amb les funcions pròpies del lloc
+a cobrir, fins a un màxim de 8 punts a raó d'1 punt per cada any complet, 0,5 punts per
+períodes de 6 mesos, els períodes inferiors a 6 mesos no meritaran.
+
+Caldrà presentar un informe de la vida laboral i especificar al currículum vitae les tasques
+desenvolupades en els diferents llocs de treball que es facin constar. Les tasques que no
+constin especificades no es valoraran.
+
+Per aquest lloc de treball es valoraran les tasques seguents:
+a) Direcció d'equips de treball
+
+b) Direcció de grups de joves (àmbit educatiu, lleure o ocupacional)
+c) Docència, preferiblement en l'àmbit de la formació professionalitzadora.
+d) Redacció d'informes i memòries.
+
+e) Realització de tasques de manteniment i/o obra.
+
+Diputació
+Barcelona
+
+o
+
+https://bop.diba.cat
+
+<!-- pàgina 4 -->
+
+2. Altres titulacions acadèmiques que no siguin les exigides com a requisit a la convocatòria
+sempre que estiguin relacionades amb el lloc de treball i cursos de formació i
+perfeccionament relacionats amb el lloc de treball a cobrir, fins a un màxim de 2 punts,
+segons el barem seguent:
+2.1.- Altres titulacions acadèmiques relacionats amb el lloc de treball: 0,50 punts
+per a cadascuna. Per aquest lloc de treball es valorarà haver especialment haver
+realitzat formació en Formació de Formadors, Lleure o pedagogia.
+2.2.- Cursos de formació i perfeccionament relacionats amb el lloc de treball:
+només es valorarà la formació realitzada en els últims 5 anys i d'acord amb els
+paràmetres seguents:
+um. — D'una durada fins a 20 hores: a raó de 0,10 punt cadascun.
+
+um. — D'una durada fins a 40 hores: a raó de 0,20 punt cadascun.
+um. — D'una durada fins a 60 hores: a raó de 0,30 punt cadascun.
+um — D'una durada superior a 60 hores: a raó de 0,40 punt cadascun.
+
+En el supòsit que no quedi acreditat el nombre d'hores de durada es meritarà el
+mínim de punts.
+
+Criteris socials: (5 punts)
+
+Estar en situació d'atur de més de dos anys: 1 punt. Per acreditar el temps d'atur caldrà
+aportar un certificat del SOC (anomenat certificat integrat), que es pot obtenir a través de
+la seva pàgina vveb (vvvvvv.oficinadetreball.cat), mitjançant la clau d'accés personal, i el
+certificat de vida laboral.
+
+No percebre cap tipus de prestació contributiva: 1 punt. Per acreditar el fet que no es
+percep cap tipus de prestació contributiva caldrà aportar un certificat del SEPE (anomenat
+certificat. de situació), que es pot obtenir a través de la seva pàgina vveb
+(http://ivivyv.sepe.es), o telefònicament mitjançant el telèfon oficial d'informació del
+SEPE-INEM901 11 99 99.
+
+Persona major de 45 anys o menor de 30 anys: 1 punt.
+
+Tenir una disminució certificada que no impedeixi el desenvolupament del lloc de treball:
+1 punts. Per acreditar-lo caldrà presentar el Certificat de reconeixement de la
+discapacitat.
+
+Estar inscrit/a en un Servei Local d'Ocupació de la Xarxa Xaloc de la Diputació de
+Barcelona: 1 punt. S'acreditarà d'ofici a través del Servei Local d'Ocupació de
+l'Ajuntament d'Arenys de Munt.
+
+Diputació
+Barcelona
+
+o
+
+https://bop.diba.cat
+
+<!-- pàgina 5 -->
+
+3
+
+
+Els mèrits socials que no es puguin acreditar no seran computats
+
+2a Fase: Entrevista: amb els candidats que hagin obtingut millor puntuació en la valoració dels
+mèrits. La puntuació màxima serà de 3 punts. Els candidats que a la valoració de mèrits hagin
+obtingut una valoració més de 3 punts inferior respecte del candidat que hagi obtingut la
+millor puntuació no seran convocats a entrevista.
+
+- — Entrevista personal:
+
+L'entrevista serà realitzada pels membres del Tribunal de Valoració i consistirà en mantenir un
+diàleg amb els/les aspirants, per tal d'avaluar la seva idoneitat respecte de les funcions del lloc
+a cobrir. La conversa versarà sobre l'exposició que faci l'aspirant del seu perfil personal i
+professional, de la motivació per l'oferta de treball i alguna pregunta tècnica sobre el treball a
+realitzar.
+
+Es valorarà fins a un màxim de 3 punts. La no presentació de l'aspirant a l'entrevista
+determinarà la seva exclusió del procés selectiu.
+
+En cas d'empat en la puntuació es prioritzarà el candidat/a que tingui millor puntuació en
+l'apartat del perfil professional, en cas de persistir l'empat es prioritzarà qui porti més temps a
+l'atur.
+
+5. LLISTAT PROVISIONAL D'ADMESOS/ES I EXCLOSOS/ES
+
+Una vegada finalitzat el termini de presentació de sol-licituds i dins dels 10 dies hàbils
+seguents, es farà pública la llista d'admesos/es i exclosos/es provisional al tauler d'anuncis i a
+la pàgina vveb d'aquest Ajuntament, on l'aspirant s'haurà d'identificar amb el seu NIF i número
+i data del registre d'entrada de la sol-licitud.
+
+6.- LLISTAT DEFINITIU D'ADMESOS/ES I EXCLOSOS/ES I DATA DE LES ENTREVISTES
+
+Les persones excloses podran presentar dins del termini de 7 dies hàbils, al-legacions i esmenar
+el motiu pel quan han resultat excloses presentant la documentació necessària. Les
+al-legacions es resoldran en el termini màxim de 10 dies naturals transcorreguts els quals es
+publicarà al taulell d'anuncis i a la vveb de l'Ajuntament la llista definitiva de persones aspirants
+admeses i excloses, fixant el dia, lloc i hora de les entrevistes.
+
+7. RESULTATS DE LA SELECCIÓ
+
+Un cop finalitzades la 1a Fase, on el Tribunal valora els mèrits aportats, i la 2a Fase, en que es
+fa la qualificació de les entrevistes, el Tribunal de Valoració publicarà la llista de persones
+seleccionades, amb la puntuació total obtinguda per cada aspirant i es penjarà al tauler
+d'anuncis i a la pàgina vveb de l'Ajuntament.
+
+El Tribunal de Valoració demanarà a l'aspirant amb més puntuació, i per tant, al proposat, que
+aporti original dels documents acreditatius relacionats a la Declaració Jurada en el termini de
+cinc dies hàbils. Si l'aspirant, no presentés la documentació o renunciés per qualsevol causa, es
+
+Diputació
+Barcelona
+
+o
+
+https://bop.diba.cat
+
+<!-- pàgina 6 -->
+
+3
+
+
+realitzarà proposta de contractació a la seguent persona candidata millor classificada segons la
+llista de puntuacions.
+
+El/l'aspirant que hagi superat el procés de selecció serà cridat per ocupar el lloc de treball
+ofertat d'acord amb l'ordre de puntuació obtinguda, i la resta de persones quedaran en llista
+d'espera durant el període de vigència del pla d'ocupació municipal, pel cas que es produeixi
+alguna nova necessitat per cobrir un lloc de la mateixa categoria i funcions iguals o similars.
+
+En el cas que el lloc de treball quedi desert, es tibarà de les llistes de demandants d'ocupació
+del Servei Local d'Ocupació que reuneixin els requisits.
+
+8. CONSTITUCIÓ D'UNA BORSA DE TREBALL
+
+Els/les aspirants que passin a la fase d'entrevista per ordre de puntuació, constituiran una
+borsa de treball pels casos de vacants, substitucions o altres circumstàncies puntuals de la
+mateixa categoria i ocupació. La borsa quedarà sense efecte quan es realitzi un nou
+procediment selectiu de la mateixa tipologia i tindrà una vigència màxima de dos anys a partir
+de la data de finalització del procediment de selecció.
+
+9. PERÍODE DE PROVA
+El/l'aspirant contractat estarà sotmès/a a un període de prova d'un mes, si no es supera es
+declararà extingida la relació laboral amb l'Ajuntament.
+
+10. INCIDÈNCIES
+El Tribunal de Valoració resoldrà totes aquelles incidències o dubtes que es plantegin en el
+desenvolupament de la selecció, adoptant els acords necessaris per al correcte
+desenvolupament del procés selectiu i resoldrà, també, tot allò que no estigui previst en
+aquestes bases.
+
+11. IMPUGNACIONS
+
+Aquestes bases, la convocatòria i tots els actes administratius que se'n derivin i de l'actuació
+del Tribunal de Valoració, podran ser impugnats pels/per les interessats/ades en els casos i en
+la manera que estableix la Llei 39/2015 procediment administratiu comú.
+
+12. TRIBUNAL DE VALORACIÓ
+El Tribunal de Valoració estarà formada pels membres amb veu i vot seguents:
+- — Un/a tècnic/a de Recursos Humans o un/a tècnic/a de Secretària o Intervenció, que
+farà les funcions de presidència.
+
+- — Un/a tècnic/a del Servei Local d'Ocupació, que farà les funcions de secretaria.
+
+- Un/a responsable de la Brigada d'Obres o un/a tècnic/a de l'Àrea de Joventut, que farà
+les funcions de vocal.
+
+Diputació
+Barcelona
+
+o
+
+https://bop.diba.cat
+
+<!-- pàgina 7 -->
+
+A decisió del Tribunal, es podrà convocar a un/a professional extern/a al personal municipal,
+per temes d'assessorament en la selecció.
+
+El Tribunal no podrà constituir-se ni actuar sense l'assistència de menys de la meitat dels seus
+membres, ja siguin titulars o suplents i les decisions s'adoptaran per majoria de vots. En el cas
+d'empat, el/la President/a podrà exercir el seu vot de qualitat".
+
+La secretària
+M Carmen Gómez Mufioz-Torrero (document signat electrònicament)
+
+. Firmado digitalmente por TCAT
+TCAT P Maria Carmen P Maria Carmen Gómez Mufioz-
+
+Gómez Mufioz-Torrero Torrero - DNI 11787830P
+
+Fecha: 2018.05.17 09:20:03
+- DNI 11787830P a
+
+Diputació
+Barcelona
+
+o
+
+https://bop.diba.cat
+

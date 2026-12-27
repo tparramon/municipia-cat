@@ -1,0 +1,52 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--19256f"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08027"
+titol: "Convocatòria"
+url: "https://www.lescabanyes.cat/media/repository/Plens_i_juntes/Plens/Plens_2024/CONVOC_SESSIO_PLE_24-01-24_RECTIFICADA_19012024-1.PDF"
+pdf: "https://www.lescabanyes.cat/media/repository/Plens_i_juntes/Plens/Plens_2024/CONVOC_SESSIO_PLE_24-01-24_RECTIFICADA_19012024-1.PDF"
+pagines: 1
+paraules: 306
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **-  C O N V O C A T O R I A   D E    P L E  -** 
+
+**============================================** 
+
+Convocada sessió ordinària del Ple de l'Ajuntament, la qual tindrà lloc el dia 24 de gener de 2024 a les 18.30 hores, a la Casa de la Vila, per a tractar dels assumptes inclosos a l'Ordre del dia, us ho faig avinent, per tal que sigueu present a la sessió indicada o, en cas de no poder assistir-hi, ho justifiqui amb la deguda antelació davant l’alcaldia. 
+
+Aquesta convocatòria va acompanyada de les copies de les propostes corresponents, les quals es sotmeten a la consideració del Ple i els esborranys de les actes de les sessions ordinària del dia 22 de novembre de 2023 i la sessió extraordinària de 21 de desembre de 2023. 
+
+Les Cabanyes, 19 de gener de 2024 
+
+# <u>PUNTS DE L'ORDRE DEL DIA :</u> 
+
+1. Aprovació de l’esborrany de l’acta de la sessió ordinària de 22 de novembre de 2023 
+
+2. Aprovació de l’esborrany de l’acta de la sessió extraordinària de 21 de desembre  de 2023 
+
+3. Proposta d’adjudicació del contracte administratiu d’obres “Camins escolars segurs” fase 1” 
+
+4. Aprovació compte general de recaptació. 
+
+5. Proposta d’encàrrec de gestió al Consell Comarcal de l’Alt Penedès per a la prestació continuada d’assistència tècnica en matèria d’arquitectura i urbanisme. 
+
+6. Proposta de nomenament del jutge de pau 
+
+7. Donar compte dels decrets de l’alcaldia 
+
+8. Despatx d'ofici. 
+
+9. Precs i preguntes. 
+
+# **Signat electrònicament per qui s’indica.** 
+
+CODI DE L’EXPEDIENT: 58  NOM DE L’EXPEDIENT: 2024_58___ 
+
+C/Bisbe Torras i Bages, núm. 6 - 08794  LES CABANYES (Alt Penedès – Barcelona) - Telèfon : 93 892 10 48  - Fax : 93 222 02 73 correu electrònic: cabanyes@lescabanyes.cat — web: lescabanyes.cat
+

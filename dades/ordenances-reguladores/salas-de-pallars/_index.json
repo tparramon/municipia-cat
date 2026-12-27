@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/salasdepallars/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 32,
-  "amb_text": 31,
-  "sense_document": 1,
+  "amb_text": 32,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 181,
-  "ocr": 1
+  "pagines": 182,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-a618f9",
@@ -69,19 +71,19 @@
    "titol": "Pla de mesures antifrau — Aprovació definitiva (TA 0)",
    "data": "2025-06-10",
    "url": "http://tauler.seu-e.cat/detall?idEns=2519020002&idEdicte=570872",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a9545e97-160e-43b5-af8a-259a139524dd/info?ens=2519020002",
+   "fitxer": "documents/OR-2025-85758e.md",
+   "pagines": 1,
+   "paraules": 313,
+   "sha256": "602cc081451f7eea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/19610029"
   },
   {
    "id": "OR-2025-d21363",
