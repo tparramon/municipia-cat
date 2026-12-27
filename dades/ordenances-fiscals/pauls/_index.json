@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/pauls/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 16,
-  "publicacions": 12,
-  "publicacions_text": 12,
-  "amb_text": 12
+  "pagines": 17,
+  "publicacions": 13,
+  "publicacions_text": 13,
+  "amb_text": 13
  },
  "exercicis": [
   2025,
@@ -75,41 +75,6 @@
    }
   },
   {
-   "id": "OF-2024-d00df8",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 29, preu públic de l'escola municipal de música (BOPT 0)",
-   "data": "2024-11-29",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241129&anyp=2024&num=10718&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241129&anyp=2024&num=10718&v=i",
-   "fitxer": "documents/OF-2024-d00df8.md",
-   "pagines": 1,
-   "paraules": 477,
-   "sha256": "dc1b374c1204f174",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18368266",
-   "classificacio": {
-    "codis": [
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "detall": "OF núm. 29, preu públic de l'escola municipal de música",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "OF-2024-b87b3e",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa per tinença de gossos (BOPT 0)",
    "data": "2024-11-29",
@@ -144,6 +109,41 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 11, taxa per tinença de gossos",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d00df8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 29, preu públic de l'escola municipal de música (BOPT 0)",
+   "data": "2024-11-29",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241129&anyp=2024&num=10718&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241129&anyp=2024&num=10718&v=i",
+   "fitxer": "documents/OF-2024-d00df8.md",
+   "pagines": 1,
+   "paraules": 477,
+   "sha256": "dc1b374c1204f174",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18368266",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 29, preu públic de l'escola municipal de música",
     "butlleti": {
      "nom": "BOPT",
      "num": 0
@@ -517,6 +517,47 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 18, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fe68dd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 20, taxa pel subministrament d'aigua (BOPT 0)",
+   "data": "2026-12-18",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367719",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367719",
+   "fitxer": "documents/OF-2026-fe68dd.md",
+   "pagines": 1,
+   "paraules": 373,
+   "sha256": "95650f23848dcc91",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22351154",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "20"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa pel subministrament d'aigua",
     "butlleti": {
      "nom": "BOPT",
      "num": 0

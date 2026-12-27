@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25215",
+  "nom": "Talarn",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://www.talarn.cat",
+  "slug_portal": "talarn"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/talarn/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CT-2024-23cdff",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2024-07-02",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/127/202412705457.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/127/202412705457.pdf",
+   "fitxer": "documents/CT-2024-23cdff.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "bc1fda8736c516e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15752464"
+  },
+  {
+   "id": "CT-2023-6472a8",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia i delegacions en les regidories (BOPL 134)",
+   "data": "2023-07-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/134/202313405979.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/134/202313405979.pdf",
+   "fitxer": "documents/CT-2023-6472a8.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "8eafee41eff43c35",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15752464"
+  },
+  {
+   "id": "CT-2019-b7a2ab",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2019-08-07",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_152_5558",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_152_5558",
+   "fitxer": "documents/CT-2019-b7a2ab.md",
+   "pagines": 1,
+   "paraules": 222,
+   "sha256": "bb6fba6fcccea128",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9135645"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f8f16"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08170"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/817050006/2023/3c01e2da-9af0-4cba-b47b-502c62c2f609/ACTA%202023_10%20EXTRAORDINARI%2027.06.2023.pdf"
+data: "2023"
+pdf: "https://media.seu-e.cat/acteca/817050006/2023/3c01e2da-9af0-4cba-b47b-502c62c2f609/ACTA%202023_10%20EXTRAORDINARI%2027.06.2023.pdf"
+pagines: 13
+paraules: 553
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS Núm.: **2023/10** 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+ESTAT 
+
+**SIGNAT** 
+
+03/08/2023 11:28 
+
+ALTRES DADES 
+
+Codi per a validació: **TC9Y5-I7IU4-FCIHV** Data d'emissió: **4 de Setembre de 2023 a les 18:21:17 Pàgina 1 de 13** 
+
+SIGNATURES 
+
+1.- Secretària-Interventora municipal de l'Ajuntament dels Prats de Rei.Signat 03/08/2023 09:48 
+
+2.- Alcaldessa de l'Ajuntament dels Prats de Rei.Signat 03/08/2023 11:28
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 
+
+03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 3 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 4 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 
+
+03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 5 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+Núm.: **2023/10** 
+
+
+**SIGNAT** 
+
+03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 6 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 03/08/2023 11:28 
+
+ALTRES DADES 
+
+Codi per a validació: **TC9Y5-I7IU4-FCIHV** Data d'emissió: **4 de Setembre de 2023 a les 18:21:17** 
+
+**Pàgina 6 de 13** 
+
+
+- 1.- Secretària-Interventora municipal de l'Ajuntament dels Prats de Rei.Signat 03/08/2023 09:48
+
+<!-- pàgina 7 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 
+
+03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 8 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 
+
+03/08/2023 11:28 
+
+ALTRES DADES 
+
+
+- 1.- Secretària-Interventora municipal de l'Ajuntament dels Prats de Rei.Signat 03/08/2023 09:48
+
+<!-- pàgina 9 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 
+
+03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 10 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 11 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 12 -->
+
+**DOCUMENT** ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 03/08/2023 11:28 
+
+ALTRES DADES
+
+<!-- pàgina 13 -->
+
+**DOCUMENT** 
+
+ACTA PLE (TD10-010): **ACTA_PLE_2023/10_SESSIO EXTRAORDINARIA CELEBRADA PER AJUNTAMENT EL DIA 27 DE JUNY DE 2023 PLE 10 _19072023** (versión 3) 
+
+
+**SIGNAT** 
+
+03/08/2023 11:28 
+
+ALTRES DADES
+

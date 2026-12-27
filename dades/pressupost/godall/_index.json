@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/godall/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 127,
-  "amb_text": 127,
+  "amb_text": 126,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 153,
-  "ocr": 0
+  "errors": 1,
+  "pagines": 151,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-83b51d",
@@ -1851,23 +1853,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/247175"
   },
   {
-   "id": "PR-2007-2c8079",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació pressupostària — 3/07 (BOPT 249)",
+   "id": "PR-2007-39e824",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 3/07 (BOPT 249)",
    "data": "2007-10-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/10/20071026/BOPT_20071026_015_016.pdf&174267c7435f31df2c7dbd3b73bad0866d12745df0e545affacc95fa69535d2c",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2007_10_20071026_BOPT_20071026_015_016.pdf",
-   "fitxer": "documents/PR-2007-2c8079.md",
-   "pagines": 2,
-   "paraules": 1841,
-   "sha256": "b24879605436613a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/10/20071026/BOPT_20071026_015_016.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/10/20071026/BOPT_20071026_015_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/10/20071026/BOPT_20071026_015_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/247175"
+   "fitxa": null
   },
   {
    "id": "PR-2007-445e6c",

@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "17135",
+  "nom": "Pont de Molins",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.pontdemolins.cat",
+  "slug_portal": "pontdemolins"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/pontdemolins/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2026-47a96d",
+   "titol": "Ajuntament de Pont de Molins, empleats públics",
+   "data": "2026-05-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803693.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803693.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803693.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CV-2015-310888",
+   "titol": "Ajuntament de Pont de Molins, empleats públics — Adhesió — 01/01/2015 - 31/12/2017 (BOPG 227)",
+   "data": "2015-11-25",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/227/2015227010868.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/227/2015227010868.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/227/2015227010868.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

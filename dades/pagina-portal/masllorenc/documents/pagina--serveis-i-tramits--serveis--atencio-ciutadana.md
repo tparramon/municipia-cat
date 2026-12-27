@@ -1,0 +1,20 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "43079"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/masllorenc/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+pagines: 1
+paraules: 408
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| C/ Camp de la Bena, 25 | Masllorenç | 977-628515 | 977-628545 | P4308000A | Baix Penedès | 8101200000 | Tarragona | 8004330008 | N | 2025 | 573 | 2 | 649 |  | Municipis | 43718 | tots els dies de 16h a 20h | N | BP | 304 | H | Masllorenç | ajuntament@masllorenc.cat | ajuntament@masllorenc.cat | [enllaç](http://www.masllorenc.cat) | El Vendrell | El Vendrell | masllorençans | Masllorenç | Penedès | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=4307990004) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=367271.0107&lat=4569899.5168) | [enllaç](https://goo.gl/maps/kvUb19SyK5a94VTMA) |  | Benvolgut Alcalde President | 2024-07-20 | Ajuntament de Masllorenç | Ajuntament de Masllorenç | L01430799 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.masllorenc.cat) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4307990004) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4307990004) | [enllaç](https://www.seu-e.cat/mygov/4307990004) | [enllaç](https://www.seu-e.cat/web/masllorenc) | [enllaç](https://tauler.seu.cat/inici.do?idens=4307990004) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/33334148) | Amb seguretat sense publicació d'evidències |  |  | [enllaç](https://usuari.enotum.cat/webCiutada/login?codiOrganisme=4307990004&codiDepartament=4307990004) | [enllaç](https://efact.aoc.cat/bustia/home.htm?siteLanguage=ca) | SÍ | SÍ | SÍ | SÍ | NO | NO |  | [enllaç](https://actio.dipta.cat/catalegserveis/id/4307990004) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4307990004) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4307990004) |

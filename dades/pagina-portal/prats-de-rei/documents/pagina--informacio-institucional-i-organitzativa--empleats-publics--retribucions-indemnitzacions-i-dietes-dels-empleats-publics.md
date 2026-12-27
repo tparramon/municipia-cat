@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 29
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu consultar aquesta informació al pressupost de despeses i a la plantilla de personal aprovada per la Corporació.
 

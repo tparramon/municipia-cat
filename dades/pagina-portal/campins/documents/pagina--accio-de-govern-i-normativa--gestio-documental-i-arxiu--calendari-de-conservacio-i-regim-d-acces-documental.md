@@ -25,4 +25,4 @@ Obert: Hores convingudes
 
 Telèfon: 93 847 50 30
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a4c7c5c9d4cdcad7e4c0cdc6c58ac7c5d0)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6e0d0f031e07001d2e0a070c0f400d0f1a)

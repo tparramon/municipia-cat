@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "25077",
+  "nom": "Coll de Nargó",
+  "comarca": "Alt Urgell",
+  "provincia": "Lleida",
+  "web": "https://collnargo.ddl.net",
+  "slug_portal": "colldenargo"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/colldenargo/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 7,
+  "ocr": 1,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2024-b51373",
+   "titol": "II Concurs de fotografia Aplec i Fira d'octubre a Nargó 2024",
+   "data": "2024-10-30",
+   "url": "https://collnargo.ddl.net/actualitat/noticies/concurs-de-fotografia-aplec-i-fira",
+   "pdf": "https://collnargo.ddl.net/publicitat-subvencions-atorgades/publicidad.pdf",
+   "fitxer": "documents/CS-2024-b51373.md",
+   "pagines": 1,
+   "paraules": 87,
+   "sha256": "8970de731387b1ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/18254178"
+  },
+  {
+   "id": "CS-2024-444ba8",
+   "titol": "II Concurs de fotografia Aplec i Fira d'octubre a Nargó 2024 — Bases. Convocatòria (TA 0)",
+   "data": "2024-10-17",
+   "url": "https://collnargo.ddl.net/actualitat/noticies/concurs-de-fotografia-aplec-i-fira-bases/fira-bases-foto-24.pdf",
+   "pdf": "https://collnargo.ddl.net/actualitat/noticies/concurs-de-fotografia-aplec-i-fira-bases/fira-bases-foto-24.pdf",
+   "fitxer": "documents/CS-2024-444ba8.md",
+   "pagines": 4,
+   "paraules": 1124,
+   "sha256": "859b3bb5d7ba606d",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/18254178"
+  },
+  {
+   "id": "CS-2023-b11f8e",
+   "titol": "Concurs de fotografia Aplec i Fira d'octubre a Nargó",
+   "data": "2023-10-02",
+   "url": "https://collnargo.ddl.net/actualitat/noticies/bases-del-i-concurs-de-fotografia-digital-aplec-i-fira-d2019octubre-a-nargo-2023",
+   "pdf": "https://collnargo.ddl.net/publicitat-subvencions-atorgades/publicidad.pdf",
+   "fitxer": "documents/CS-2023-b11f8e.md",
+   "pagines": 1,
+   "paraules": 87,
+   "sha256": "8970de731387b1ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/16120849"
+  },
+  {
+   "id": "CS-2023-9bf6df",
+   "titol": "Concurs de pintura: Pint'Alt",
+   "data": "2023-05-08",
+   "url": "https://collnargo.ddl.net/actualitat/noticies/concurs-de-pintura-pintalt",
+   "pdf": "https://collnargo.ddl.net/publicitat-subvencions-atorgades/publicidad.pdf",
+   "fitxer": "documents/CS-2023-9bf6df.md",
+   "pagines": 1,
+   "paraules": 87,
+   "sha256": "8970de731387b1ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/15384387"
+  }
+ ]
+}

@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 40
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Ayuntamiento de Els Prats de Rei no dispone de un espacio en la web o de un boletín municipal donde se publique la información relativa a las noticias y opiniones sobre las actuaciones del gobierno y de la oposición.

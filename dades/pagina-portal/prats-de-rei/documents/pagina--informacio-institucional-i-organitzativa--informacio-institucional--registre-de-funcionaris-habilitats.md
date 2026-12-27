@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/regis
 municipi: "08170"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/elspratsderei/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 108
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Actualment l'Ajuntament dels Prats de Rei no disposa de funcionaris habilitats. Si es produeix alguna modificació la informació sortirà publicada a la taula superior.
 

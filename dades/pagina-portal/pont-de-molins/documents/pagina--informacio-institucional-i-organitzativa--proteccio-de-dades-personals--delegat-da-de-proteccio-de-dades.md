@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/pontdemolins/govern-obert-i-transparencia/informa
 data: "2022-05-05"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 35
+paraules: 118
 extraccio: "html"
 motor: "6"
 ---
@@ -22,3 +22,7 @@ Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protec
 Telèfon: 972 18 52 05
 
 Adreça: Pujada de Sant Martí, núm. 4-5, 17004 Girona
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

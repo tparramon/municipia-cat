@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43079"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/masllorenc/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 41
+paraules: 87
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,8 @@ motor: "6"
 - [Descarrega 12.-Text_refos_preu_public_llar_infants.pdf](https://seu-e.cat/documents/2828647/4908575/12.-Text_refos_preu_public_llar_infants.pdf/500e1cac-9f45-49da-928c-2fca1883fcc4)
 
 - [Descarrega 13.-preu_public_el_portico.pdf](https://seu-e.cat/documents/2828647/4908575/13.-preu_public_el_portico.pdf/ce0bb584-bcb0-4fab-9f83-4e440fd2dc9e)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2025-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20547493) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-12-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20321438) | True |
