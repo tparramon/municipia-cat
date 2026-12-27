@@ -10,54 +10,1534 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
-   {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments"
-   },
    {
     "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
     "url": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-    "url": "https://www.ser.cat/ajuntament/informacio-oficial/planejament-urbanistic"
-   },
-   {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-    "url": "https://www.ser.cat/ajuntament/informacio-oficial/convenis"
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments"
    },
    {
     "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
     "url": "https://www.ser.cat/ajuntament/informacio-oficial/contractacio"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-    "url": "https://www.ser.cat/serveis-i-tramits/subvencions-i-ajuts"
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.ser.cat/ajuntament/informacio-oficial/planejament-urbanistic"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-01-10-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-02-07-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-03-09-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-05-11-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-08-10-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-09-07-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-10-09-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-15-10-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-16-07-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-17-09-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-18-06-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-22-07-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-22-10-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-24-09-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-25-06-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-29-10-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-30-07-2026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.ser.cat/ajuntament/ple-municipal/noticies-dels-plens"
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 2,
+  "total": 71,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 2,
-  "documents_text": 1,
+  "documents": 71,
+  "documents_text": 71,
   "sense_text": 0,
-  "errors": 1,
-  "paraules": 20392,
+  "errors": 0,
+  "paraules": 550192,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 179
+  "pagines_pdf": 982
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97bcf3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 1 Impost de Béns Immobles",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_1_Impost_de_Bens_Immobles_2026.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_1_Impost_de_Bens_Immobles_2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-1-impost-sobre-bens-immobles.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7957,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "7e2ebec4ce7681775b622e5aa9851d8c8858889b821ac0ab69ca02d602451219",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--97bcf3.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "OF 1 Impost de Béns Immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--827f08",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 2 Impost sobre vehicles de tracció mecànica",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 2 Impost sobre vehicles de tracció mecànica 2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 2 Impost sobre vehicles de tracció mecànica 2025.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-2-impost-sobre-vehicles-de-traccio-mecanica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3370,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "699b540ff5ee5fcec0d0a49564b4bc5a9ffd68215f31cc696fb4d75af394cc5b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--827f08.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "detall": "OF 2 Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3999ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 0 Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipal",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_0_Ordenanca_general_inspeccio_i_recaptacio_2026.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_0_Ordenanca_general_inspeccio_i_recaptacio_2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-0-ordenanca-general-de-gestio-liquidacio-inspeccio-i-recaptacio-dels-ingressos-de-dret-public-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 16804,
+   "pagines": 38,
+   "extraccio": "text-natiu",
+   "sha256": "260cdc91750f56c78e4d26ee39d5449a43cbf7e75044b1e22cf482a5c01a9cde",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3999ff.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OF 0 Ordenança general de gestió, liquidació, inspecció i recaptació dels ingressos de dret públic municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa9101",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 3 Impost sobre construccions, instal·lacions i obres",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 3 Impost sobre construccions, instal·lacions i obres 2023_modificada juliol 2023.pdf",
+   "data": "2023",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 3 Impost sobre construccions, instal·lacions i obres 2023_modificada juliol 2023.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-3-impost-sobre-construccions-installacions-i-obres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4413,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "9eb294b6d1f5a06e4e606f2c662f176cee8ac065ea86a55a09eb0ca02a67622b",
+   "format": "pdf",
+   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa9101.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "detall": "OF 3 Impost sobre construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43ca0c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 4 Impost sobre l'increment de valor dels terrenys n.u.",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 4 Impost sobre l'increment de valor dels terrenys n.u. 2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 4 Impost sobre l'increment de valor dels terrenys n.u. 2025.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-4-impost-sobre-lincrement-de-valor-dels-terrenys-de-naturalesa-urbana.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6929,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "2e0de9a6b834ec354f492d5c5b1c8ce0d94d2d1aa1eed0928cf121178057841b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43ca0c.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OF 4 Impost sobre l'increment de valor dels terrenys n.u."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc3a4d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 5 Impost sobre activitats econòmiques",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_5_Impost_sobre_activitats_economiques_2026.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_5_Impost_sobre_activitats_economiques_2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-5-impost-sobre-activitats-economiques.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4127,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "9908de35460dc1b8d27a84a9e450615ca722f1b5a8170ef654ca53ca94eebd53",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc3a4d.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
+    "detall": "OF 5 Impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b1bda",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 7 Taxa per llicències o la comprovació d'actes o actuacions",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_7_Taxa_per_llicencies_o_la_comprovacio_d_actes_o_actuacions_2026.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_7_Taxa_per_llicencies_o_la_comprovacio_d_actes_o_actuacions_2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-7-taxa-per-llicencies-o-la-comprovacio-dactivitats-comunicades-en-materia-durbanisme.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2815,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0093579b7c42e16eb2d9851b6adcdc6d1f5ad403aa0c2f6ead40a5cd83289cf4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6b1bda.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "detall": "OF 7 Taxa per llicències o la comprovació d'actes o actuacions"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c50494",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 6 Contribucions Especials",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 6 Contribucions Especials 2023.pdf",
+   "data": "2023",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 6 Contribucions Especials 2023.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-6-contribucions-especials.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3789,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "e7486790c9de418726730567417f35b5149396756e33043059b4501de3b742cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c50494.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "detall": "OF 6 Contribucions Especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4cafe3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 8 Taxa per la prestació dels serveis d'intervenció administrativa",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_8_Taxa_per_la_prestacio_dels_serveis_d_intervencio_administrativa_2026.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_8_Taxa_per_la_prestacio_dels_serveis_d_intervencio_administrativa_2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-8-taxa-per-la-prestacio-dels-serveis-dintervencio-administrativa-en-lactivitat-dels-ciutadans-i-les-empreses.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2303,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "00360bb018b2a99de019b00e815c8b449ca7116c0db55e5600f9890e1cd60e6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4cafe3.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "detall": "OF 8 Taxa per la prestació dels serveis d'intervenció administrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b520e2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 9 Taxa per prestació de serveis de cementiris",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 9 Taxa per prestació de serveis de cementiris-1704704231.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 9 Taxa per prestació de serveis de cementiris-1704704231.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-9-taxa-per-prestacio-de-serveis-de-cementiris.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1430,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ded2fab175907aed6bcdf0efd3ea249dae30da38e97a73c75d6b99b05b95aa20",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b520e2.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
+    "detall": "OF 9 Taxa per prestació de serveis de cementiris"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3fdf55",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Ordenança fiscal número 11",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_11_Preus_Publics_2026.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_11_Preus_Publics_2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2265,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d973c081174e14688bae0b507df35b2ffef955ff062e4a55ba18a7db4d11b89b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3fdf55.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "11"
+     ]
+    },
+    "detall": "Ordenança fiscal número 11"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f7aa8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Preus públics instal·lacions esportives municipals",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Preus públics instal·lacions esportives municipals.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Preus públics instal·lacions esportives municipals.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 406,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "715dc1809c70e1f8226b092624de42fc8079a178bc16f89018592353369ca979",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f7aa8.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Preus públics instal·lacions esportives municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d74d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Fitxer PDF Preus públics En moviment!",
+   "url": "https://www.ser.cat/media/repository/noticies/2023/Preus%20p%C3%BAblics%20En%20Moviment.pdf",
+   "data": "2023",
+   "pdf": "https://www.ser.cat/media/repository/noticies/2023/Preus%20p%C3%BAblics%20En%20Moviment.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 198,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "756ed4c2dc05ec9fdbca74c66c52c2096ca454a1f990cdd42c2bee58a96da378",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d74d5.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "detall": "Fitxer PDF Preus públics En moviment!"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b866e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 10 Taxa per prestació del servei de gestió de residus municipals",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_10_Taxa_per_prestacio_del_servei_de_gestio_de_residus_municipals_2026.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_10_Taxa_per_prestacio_del_servei_de_gestio_de_residus_municipals_2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-10-taxa-per-la-prestacio-del-servei-de-gestio-de-residus-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4852,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "c44b18232dc70aa86b1a4cfec88a735e93d166dddd0b38eed26792b5ad80635b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b866e.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "detall": "OF 10 Taxa per prestació del servei de gestió de residus municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a8583",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Preus públics Escola Bressol Municipal L'Alzina",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/Informacio_economica_a_families.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/Informacio_economica_a_families.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 745,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "06f2b645058ec419a0021c8dc2ee879b5ed622a330d63311d2fc12826d5a292d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a8583.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Preus públics Escola Bressol Municipal L'Alzina"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2fd14",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Preus públics lloguer i reposició de material",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/Preus_Publics_lloguer_i_reposicio_material.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/Preus_Publics_lloguer_i_reposicio_material.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 155,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bd1b9a32578535430813ff3b60f68186abdb84b960b8e1b68db9c535ee86a8c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2fd14.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "11"
+     ]
+    },
+    "detall": "Preus públics lloguer i reposició de material"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ac820",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Preus públics del Casal d'Estiu de Pinedes",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/3417718.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/3417718.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 315,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "007b7f4d0fd286bc4ca0864bbd9a3dce31f4c98c151bb9a93237b95b03499a8b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ac820.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "detall": "Preus públics del Casal d'Estiu de Pinedes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ed675",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Preus públics Pinedes",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/anunci_Preus_Pinedes_BOPB_10.3.20.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/anunci_Preus_Pinedes_BOPB_10.3.20.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 417,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "386b0594e40aa61c18d2ecfef8ffdcaa67f2f383078c22f1dbea10f61971e935",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4ed675.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "detall": "Preus públics Pinedes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1109f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Preus públics lloguer sala Pinedes",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Preus públics lloguer sala Pinedes.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Preus públics lloguer sala Pinedes.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 368,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "da278f3ee600970a8268b49933f6576e2001706745339264357b3e5d9318458c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1109f.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "Preus públics lloguer sala Pinedes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--109dac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "Preus públics piscina i cursets Pinedes",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Anunci BOPB preus públics piscina i cursets.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Anunci BOPB preus públics piscina i cursets.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-11-preus-publics.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 375,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "58ed734da3b936503a65996aa3fd5a5cc10a6cb2267d4018a8edb8fcd812126b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--109dac.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "detall": "Preus públics piscina i cursets Pinedes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38154b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 12 Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, etc.",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 12 Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, etc..pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 12 Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, etc..pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-12-taxa-per-locupacio-de-terrenys-dus-public-amb-mercaderies-materials-de-construccio-etc.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1644,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "575d29878d6bca7a965489b997507a733d80f043f665c8818749a499c7da1188",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38154b.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "12"
+     ]
+    },
+    "detall": "OF 12 Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, etc."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--363c7c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 13 Taxa per expedició de documents administratius",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 13 Taxa per expedició de documents administratius 2022.pdf",
+   "data": "2022",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 13 Taxa per expedició de documents administratius 2022.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-13-taxa-per-expedicio-de-documents-administratius.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1023,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8208cded17a90b7339cb255c165a5110ea27dacd18b5ec40f30a685a20d07b26",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--363c7c.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "13"
+     ]
+    },
+    "detall": "OF 13 Taxa per expedició de documents administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d197dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 14 Taxa per la llicència d'autotaxi",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 14 Taxa per la llicència d'autotaxi.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 14 Taxa per la llicència d'autotaxi.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-14-taxa-per-la-llicencia-dautotaxi.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 862,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "be2b0f26c35a252d8b334231dc03b1cac0e3d191e91c30fce4174bc7705ad8c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d197dc.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "14"
+     ]
+    },
+    "detall": "OF 14 Taxa per la llicència d'autotaxi"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6065e9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 15 Taxa per utilització privativa o aprofitament especial (guals)",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 15 Taxa per utilització privativa o aprofitament especial (guals) 2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 15 Taxa per utilització privativa o aprofitament especial (guals) 2024.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-15-taxa-per-utilitzacio-privativa-o-aprofitament-especial-de-la-via-publica-amb-entrades-de-vehicles-a-traves-de-les-voreres.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2091,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "471b494e1e0d861d4896b5e67b6ada3ac1e33586efcc811273fa84065fa131b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6065e9.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "15"
+     ]
+    },
+    "detall": "OF 15 Taxa per utilització privativa o aprofitament especial (guals)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d08f65",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 17 Taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_17_Taxa_retirada_vehicles_abandonats_o_estacionats_defectuosament_via_publica_2025.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF_17_Taxa_retirada_vehicles_abandonats_o_estacionats_defectuosament_via_publica_2025.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-17-taxa-per-la-retirada-de-vehicles-abandonats-o-estacionats-defectuosament-o-abusivament-a-la-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 800,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "fab6c357f359eab290f50f4807c933b68072b4a473a06b0bebc931295d55a0f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d08f65.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "17"
+     ]
+    },
+    "detall": "OF 17 Taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e72fb8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 16 Taxa per ocupacions del subsòl, el sòl i la volada de la via pública",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 16 Taxa per ocupacions del subsòl, el sòl i la volada de la via pública 2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 16 Taxa per ocupacions del subsòl, el sòl i la volada de la via pública 2025.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-16-taxa-per-ocupacions-del-subsol-el-sol-i-la-volada-de-la-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2527,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "a99ad60c908e8e1971345b619c0a5f0e7b4166d9d9a0de6920d60205f1ce3476",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e72fb8.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "16"
+     ]
+    },
+    "detall": "OF 16 Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c81f1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 18 Taxa per aprofitament especial del domini públic local, a favor d'empreses explotadores de serveis de subministraments d'interès general",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 18 Taxa per aprofitament especial del domini públic local.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 18 Taxa per aprofitament especial del domini públic local.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-18-taxa-per-aprofitament-especial-del-domini-public-local-a-favor-dempreses-explotadores-de-serveis-de-subministraments-dinteres-general.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2213,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d454e165c5eedcf30db993970c760d85bec3e8a7bca6a2b8afc4de022e761e6e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c81f1.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ]
+    },
+    "detall": "OF 18 Taxa per aprofitament especial del domini públic local, a favor d'empreses explotadores de serveis de subministraments d'interès general"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5541ea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 19 Taxa i fiança per la gestió de runa",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 19 Taxa i fiança per la gestió de runa-1610966552.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 19 Taxa i fiança per la gestió de runa-1610966552.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-19-taxa-i-fianca-per-la-gestio-de-runa.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2449,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5ab5b794a0c7d0fba18cbc29ec7c44fe50160121f56724442ce85ffafc7069a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5541ea.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "19"
+     ]
+    },
+    "detall": "OF 19 Taxa i fiança per la gestió de runa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af2300",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 20 Taxa per la prestació de serveis relacionats amb els animals de companyia",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 20 Taxa per la prestació de serveis relacionats amb els animals de companyia 2023.pdf",
+   "data": "2023",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 20 Taxa per la prestació de serveis relacionats amb els animals de companyia 2023.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-20-taxa-pels-serveis-animals-de-companyia.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 979,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1cea9532b9174e80713b490e8ff436e4ee82ceee37c0f203fa887718c939ca2e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af2300.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "20"
+     ]
+    },
+    "detall": "OF 20 Taxa per la prestació de serveis relacionats amb els animals de companyia"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e93df5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08248",
+   "titol": "OF 21 Taxa pel servei de clavegueram",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 21 Taxa pel servei de clavegueram.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/OF 21 Taxa pel servei de clavegueram.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-fiscals/ordenanca-fiscal-num-21-taxa-pel-servei-de-clavegueram.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1201,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b6587b01a9319dd305be77f29de18b33039b76eacdd7a955c3f88732aa0d24f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e93df5.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "21"
+     ]
+    },
+    "detall": "OF 21 Taxa pel servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb0c7a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança de sequera",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança de sequera.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança de sequera.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenanca-municipal-reguladora-de-les-mesures-aplicables-a-labastament-daigua-potable-i-als-usos-de-laigua-en-situacio-de-sequera.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4659,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "f23eea5266e7f16c1b6deece869b5c6d16236abc3f247a6a380eba0285edf99d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb0c7a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7720d4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança Policia i bon Govern",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/OPBG_vigents_2026.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/OPBG_vigents_2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenances-generals-de-policia-i-bon-govern.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10713,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "d742bde45d423cf864777ed198129f9eb5d4605c92a8d4933d1c2aab399ccf56",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7720d4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba4612",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança del mercat de venda no sedentària",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança del mercat de venda no sedentària.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança del mercat de venda no sedentària.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenanca-del-mercat-de-venda-no-sedentaria.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8299,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "76542604b862fa9545e4d494d4dcc0790d765fe7b0ed26ad5709ed8682782550",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba4612.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7406d4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança municipal de residus",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança Municipal de residus.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança Municipal de residus.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenanca-municipal-de-residus.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4874,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "d12a08b8dfa89b041b8f25b799b45f32c37a21e7e6b762c96de0d4607e7c534a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7406d4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--262e29",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança municipal per a la prevenció i el control dels mosquits, i particularment del mosquit tigre",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança municipal per a la prevenció i el control dels mosquits, i particularment del mosquit tigre.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança municipal per a la prevenció i el control dels mosquits, i particularment del mosquit tigre.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenanca-municipal-per-a-la-prevencio-i-el-control-dels-mosquits-particularment-del-mosquit-tigre-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6067,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "8f2b8d6896f649febb22c0abd698e65822cd7c39d1a2f140eb8a32f2e8ba666b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--262e29.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c73c2d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança de Protecció de Dades de Caràcter Personal",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança de Protecció de Dades de Caràcter Personal.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança de Protecció de Dades de Caràcter Personal.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenanca-de-fitxers-de-proteccio-de-dades-de-caracter-personal-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4056,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "945f83703d1345fa04bee3c731cdfa0a4c26f8922134bb504fe5b8aa65ffd25f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c73c2d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c0c0ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança municipal sobre tinença d'animals de companyia",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança municipal sobre tinença d'animals de companyia.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança municipal sobre tinença d'animals de companyia.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenanca-municipal-sobre-tinenca-danimals-de-companyia-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5432,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "fc04541e6c95e9ab0099a746e7fc83afa35ddb86bd8ebe1be78c3c2bee0cfb04",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c0c0ca.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a4e4d8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança municipal de circulació de vehicles i vianants",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança municipal de circulació de vehicles i vianants.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança municipal de circulació de vehicles i vianants.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenanca-municipal-de-circulacio-de-vehicles-i-vianants.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 22257,
+   "pagines": 54,
+   "extraccio": "text-natiu",
+   "sha256": "bb27a4cf9f8a2004e5ddd769286e8b4e7e0db3498eacd0de1a778c4e7829cbee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a4e4d8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72a7d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Anunci d'aprovació del reglament per a l'ús de la llengua catalana",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Reglament per a l'ús de la llengua catalana.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Reglament per a l'ús de la llengua catalana.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-per-a-lus-de-la-llengua-catalana.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1087,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "54bb8ed79cd311b7f588271b1b466d242e0532c585a998bbdda52ecfa1c4649b",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72a7d0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c62876",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Ordenança de serveis funeraris",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança de serveis funeraris.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Ordenança de serveis funeraris.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/ordenanca-de-serveis-funeraris.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4894,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "0fce324ae6bdad3579221566f016e5383358bc0a3a09f91f2c35a25a39a6f0f0",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c62876.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--512e21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament de funcionament de la seu electrònica",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Reglament de funcionament de la seu electrònica de l'Ajuntament de Santa Eulàlia de Ronçana.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Reglament de funcionament de la seu electrònica de l'Ajuntament de Santa Eulàlia de Ronçana.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-de-funcionament-de-la-seu-electronica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1301,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c69551fa43cedb49b7d431a327ae8315d855590281778bb61ed3c5d14fc01cb9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--512e21.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0f54a5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament municipal per a la cessió d'ús de material municipal a entitats i particulars",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/Reglament_d_us_de_material_del_Ajuntament__de_Santa_Eulalia_de_Roncana.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_fiscal/Reglament_d_us_de_material_del_Ajuntament__de_Santa_Eulalia_de_Roncana.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-municipal-per-a-la-cessio-dus-de-material-municipal-a-entitats-i-particulars.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 616,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c3f61cbcd854838ddbce90ddb0b7782d1a845b41fca9ffda605b7fb70d5c8383",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0f54a5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--90b81a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament per a l'ús de la llengua catalana",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Reglament per a l'ús de la llengua catalana-1586943898.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Reglament per a l'ús de la llengua catalana-1586943898.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-per-a-lus-de-la-llengua-catalana.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3507,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "f2dc0bff9290ea9af9f23ab8719f5ce67ac0afcc631e0329ffdbc8fed68a07e7",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--90b81a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ac83b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Modificació Reglament intern del Cos de la Policia Local",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Modificació Reglament intern del Cos de la Policia Local.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Modificació Reglament intern del Cos de la Policia Local.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-intern-del-cos-de-policia-local-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1317,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "81c87f480824ea1885b296a2c147b1b9be13239576edea283de159ccd8c56370",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ac83b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--86d04f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament ús Fàbrica",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-us-fabrica.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-us-fabrica.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-dus-del-centre-civic-i-cultural-la-fabrica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2147,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f3f10d620e01b01c7371a00f5ffab2cc3c46630ce7b47ab34cd2b983ac491df3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--86d04f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--113eb1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament servei aparcament camions",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-servei-aparcament-camions.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-servei-aparcament-camions.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-de-funcionament-del-servei-daparcament-municipal-de-camions-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1819,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "6e0f72835ff19f122205562747e0224eb9e3d42d13aa6e6df7c06fc71843e05a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--113eb1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e8e864",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament Mercat",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-mercat-municipal.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-mercat-municipal.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-del-mercat-municipal.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5293,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "9c5c5b929302e19dca810dac6bf8a4955b5aadfecec5d26b6387206f0315e776",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e8e864.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ff4a23",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament Registre Municipal Entitats",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-inscripcio-entitats.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-inscripcio-entitats.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-per-a-la-inscripcio-dentitats-i-associacions.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1129,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "524b72c280254b696028a3befd2e1b0452cf3b6e43a6591d15199ec03f98353f",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ff4a23.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53f22c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament de distincions",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-de-distincions.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/reglament-de-distincions.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-de-distincions.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 592,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a8baeeb90b3a621f853a3d104847f6fd2181309f82be68bf6a9faab1fb92aebb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53f22c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--798c6f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament orgànic municipal",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/ROM vigent.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/ROM vigent.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-organic-municipal.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11265,
+   "pagines": 31,
+   "extraccio": "text-natiu",
+   "sha256": "fedf911e9e7a51cb64c74b0d5dd6bca231b5ea602498a4051d562358ea7fb2ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--798c6f.md"
+  },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dbd621",
    "classe": "document",
@@ -66,13 +1546,17 @@
    "titol": "Contractació 2025",
    "url": "https://www.ser.cat/media/repository/documents_oficials/contractacio/Contractacio_2025.xlsx",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/contractacio/Contractacio_2025.xlsx",
    "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/contractacio",
    "tipus": "pagina-web",
    "node": "web",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.ser.cat/media/repository/documents_oficials/contractacio/Contractacio_2025.xlsx (https://www.ser.cat/media/repository/documents_oficials/contractacio/Contractacio_2025.xlsx: ZIP que no sabem llegir a https://www.ser.cat/media/repository/documents_oficials/contractacio/Contractacio_2025.xlsx)"
+   "paraules": 174372,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "50b5d9ecc8befa1045d458880504651d2c89a1fe554cd99c2f4ba6e95338eca8",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--dbd621.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--161085",
@@ -94,6 +1578,387 @@
    "avisos": "Document gran (179 pàgines, plànols o imatges): 2 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--161085.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f48d2f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 01-10-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-35_Ordinari_01-10-2026.pdf",
+   "data": "2026-10-01",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-35_Ordinari_01-10-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-01-10-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9634,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "cebfaad36558a4015ea83cfc9b1a310b97eadccd0d9e8afc04145b2b2b79de94",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f48d2f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--370a2d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 02-07-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-26_Ordinari_02-07-2026.pdf",
+   "data": "2026-07-02",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-26_Ordinari_02-07-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-02-07-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 20942,
+   "pagines": 51,
+   "extraccio": "text-natiu",
+   "sha256": "f622655d11a70c8ff40a83fac304ddade69ae00b1e7d5cffd130d275bed79bdb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--370a2d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--00303c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 03-09-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-31_Ordinari_03-09-2026.pdf",
+   "data": "2026-09-03",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-31_Ordinari_03-09-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-03-09-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8151,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "5b2c9b34a7c76e3ff0f7b82a933681e22f33e8127c6115e8bca4347fe80e77ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--00303c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0c7007",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 05-11-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-40_Ordinari_05-11-2026.pdf",
+   "data": "2026-11-05",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-40_Ordinari_05-11-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-05-11-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8375,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "89fc35e17683bdf0376b357b61086fd49196c28f16677adde0356a09512a898d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0c7007.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--69d20d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 08-10-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-36_Ordinari_08-10-2026.pdf",
+   "data": "2026-10-08",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-36_Ordinari_08-10-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-08-10-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6032,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "610a5c2c71c65cfd64ed666a3acb90b0ff407dbc29c72b14749dccdc48c8b9ea",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--69d20d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--744981",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08248",
+   "titol": "Reglament intern del Cos de la Policia Local",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Reglament intern del Cos de la Policia Local.pdf",
+   "data": null,
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/normativa_general/Reglament intern del Cos de la Policia Local.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/informacio-oficial/ordenances-i-reglaments/reglament-intern-del-cos-de-policia-local-.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 18827,
+   "pagines": 15,
+   "extraccio": "ocr",
+   "sha256": "b9afcb212a3b2a7f5d68df09180c91cacbc507157cc3586bbac6748412bab945",
+   "format": "pdf",
+   "avisos": "15 de 15 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--744981.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--afba84",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 09-07-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-27_Ordinari_09-07-2026.pdf",
+   "data": "2026-07-09",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-27_Ordinari_09-07-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-09-07-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11295,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "850d685e124bb4875a6d056ddf024ab902222b28535acfe536bb44b9ed7125c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--afba84.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b5f92a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 10-09-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-32_Ordinari_10-09-2026.pdf",
+   "data": "2026-09-10",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-32_Ordinari_10-09-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-10-09-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6013,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "fdcf330d39ec6a51c0e3b8a838ef2c79f28eb66df3ebcbe004147c469754ff41",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b5f92a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1402d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 15-10-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-37_Ordinari_15-10-2026.pdf",
+   "data": "2026-10-15",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-37_Ordinari_15-10-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-15-10-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9987,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "9bf7bf11ce3cca39c8cce7543c1cca066b2d1bc333ecae10d0670428f396943a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1402d3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e14075",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 16-07-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-28_Ordinari_16-07-2026.pdf",
+   "data": "2026-07-16",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-28_Ordinari_16-07-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-16-07-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14049,
+   "pagines": 36,
+   "extraccio": "text-natiu",
+   "sha256": "ceb60a933a25e966d8552b24eaec749867cbb6eeb40e9bfe69898662681ab481",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e14075.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--568046",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 17-09-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-33_Ordinari_17-09-2026.pdf",
+   "data": "2026-09-17",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-33_Ordinari_17-09-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-17-09-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11221,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "e9796e259e2fea9a06b58bfd2af17339bb99b6b0d2c8b9c1415a3c0f5d85d4ab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--568046.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1548e1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 18-06-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-24_Ordinari_18-06-2026.pdf",
+   "data": "2026-06-18",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-24_Ordinari_18-06-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-18-06-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6457,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "404e21bd04c76b41e80b40e91c1574ff706826925de240f2bf251e6b3a9bfdb9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1548e1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--69e8fa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 22-07-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-29_Ordinari_22-07-2026.pdf",
+   "data": "2026-07-22",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-29_Ordinari_22-07-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-22-07-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6382,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "9ee1d622e81e977a89e729c14113878ac50341e5489a3570f82a4007e61a8628",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--69e8fa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7d0279",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 24-09-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-34_Ordinari_24-09-2026.pdf",
+   "data": "2026-09-24",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-34_Ordinari_24-09-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-24-09-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6775,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "250dd517abe7f563abba2e9b314d64dc387ab88cfac1ffc8686192b516097034",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7d0279.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5e41e1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 25-06-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-25_Ordinari_25-06-2026.pdf",
+   "data": "2026-06-25",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-25_Ordinari_25-06-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-25-06-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1584,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "71ced7c4e57719a70a22c05c01ee270dfcb9d3b51e2a2b23be7f31432e9eb62d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5e41e1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b666f5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 22-10-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-38_Ordinari_22-10-2026.pdf",
+   "data": "2026-10-22",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-38_Ordinari_22-10-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-22-10-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11405,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "583bdc9403b97b94c11d49952b6c7c3a156f6aca31b9687d70e0565e39adcb2f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b666f5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--63b658",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 30-07-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-30_Ordinari_30-07-2026.pdf",
+   "data": "2026-07-30",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-30_Ordinari_30-07-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-30-07-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5909,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "f4df3de45ee335bd1014e877e3032a7dba7c32cb36f597a65917566d4247fe89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--63b658.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cc748f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08248",
+   "titol": "Manifest del Mil·lenari",
+   "url": "https://www.ser.cat/media/repository/noticies/2026/ManifestDelMillenari_080920206.pdf",
+   "data": "2026",
+   "pdf": "https://www.ser.cat/media/repository/noticies/2026/ManifestDelMillenari_080920206.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/ple-municipal/noticies-dels-plens/santa-eulalia-sadhereix-al-manifest-del-millenari-de-les-assemblees-de-pau-i-treva.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 938,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6ca181803667b861ac1aeb467bfe7ce5982de60b4bd5a2bd8cafd7921a5c92d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cc748f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5f0315",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08248",
+   "titol": "Acta Junta de Govern Local - 29-10-2026",
+   "url": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-39_Ordinari_29-10-2026.pdf",
+   "data": "2026-10-29",
+   "pdf": "https://www.ser.cat/media/repository/documents_oficials/juntes/2026/JGL2026-39_Ordinari_29-10-2026.pdf",
+   "dins_de": "https://www.ser.cat/ajuntament/juntes-de-govern/acta-junta-de-govern-local-29-10-2026.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 10306,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "30becae4e9bf9178f91770d0bd4b9db52e998ec0ab8a9bda0f7d3c5bd5fb89d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5f0315.md"
   }
  ],
  "pendents": 0
