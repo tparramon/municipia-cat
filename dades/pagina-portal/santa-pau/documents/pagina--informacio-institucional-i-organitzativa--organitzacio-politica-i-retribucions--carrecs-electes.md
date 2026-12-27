@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santapau/govern-obert-i-transparencia/informacio-
 data: "2026-12-05"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 202
+paraules: 397
 extraccio: "html"
 motor: "6"
 ---
@@ -106,3 +106,15 @@ MARIA NEUS SERRA BOSCH
 Regidora
 
 [Veure fitxa ](https://seu-e.cat/ca/web/santapau/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals/-/grupPolitic/veureCarrec/18466?p_auth=2RQyRawh)
+
+| CARREC | NOM_REGIDOR | PARTIT | AREA | MUNICIPI_REPRESENTA | DATA_NOMENAMENT | E_MAIL | SEXE | ORDRE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Regidora | ANNA PLANAS I FÀBREGA | JxSP-CM |  |  |  |  | D | 9 |
+| Regidora | MARIA NEUS SERRA BOSCH | JxSP-CM |  |  |  |  | D | 8 |
+| Regidor | IGNASI GRABOLOSA I ROURA | JxSP-CM |  |  |  |  | H | 7 |
+| Alcaldessa Presidenta | CRIS CAPÓ PIRIS | UxSP-AM |  |  |  |  | D | 1 |
+| Regidor | ARMAND PLANAS BUXEDA | UxSP-AM |  |  |  |  | H | 6 |
+| Regidor | MARC PAGÈS RÚBIES | UxSP-AM |  |  |  |  | H | 5 |
+| Regidor | JAUME BERGA CLOTA | UxSP-AM |  |  |  |  | H | 3 |
+| Regidor | ALBERT PLANAS SERRA | UxSP-AM |  |  |  |  | H | 2 |
+| Regidora | MONTSERRAT MASDÉU CULLELL | UxSP-AM |  |  |  |  | D | 4 |

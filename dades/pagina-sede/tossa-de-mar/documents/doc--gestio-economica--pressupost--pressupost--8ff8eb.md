@@ -1,0 +1,148 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--8ff8eb"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17202"
+titol: "Estat de despeses amb finançament afectat"
+url: "https://tossademar.eadministracio.cat/preview-document/5af2c00f-f0e0-4419-84fd-4836196f58e9"
+pdf: "https://tossademar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmJcm358DWJ_ForRuqA5jPWg_6vLt10RjCBtTH6INa25O-grby-Y7y46k8MEzJ-ipWxBcahb6P1Bdm4H3A-xDMxxrsXA0sI_fmb3f5WB1kD46xZrA4mCEOhDY1MHEQj7CC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 4
+paraules: 1819
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+Data: 18/02/2026 Pàgina 1 de 4 
+
+Pàgina 1 
+
+# **ESTAT DE DESPESES AMB FINANÇ. AFECTAT** 
+
+Selecció Aplicada: Projectes de l´any Tipus de Projecte: Òrgan Gestor: 
+
+al 
+
+|2025<br>Exercici:||||||ACUMU|LAT|||EN EXER|CICI||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Projecte<br>Codi|Denominació<br>Agent Financiador|Finançament<br>Previst|Previstos<br>Crèdits|Coef.|Drets<br>Reconeguts|Obligacions<br>reconegudes|Desv.<br>Positives|Desv.<br>Negatives|Drets<br>Reconeguts|Obligacions<br>reconegudes|Desv.<br>Positives|Desv.<br>Negatives|
+|2021/2/0001/1|Adequació de l'antic ajuntament -<br>Serveis socials  - XALOC<br>P1700000A|150.000,00|440.099,66|0,3408|150.000,00|437.951,91|732,02||||||
+||TOTAL PROJECTE|150.000,00|440.099,66|0,3408|150.000,00|437.951,91|732,02||||||
+|2021/2/0001/4|PROJECTE ADEQUACIÓ DE LA<br>VIL.LA ROMANA DELS AMETLLERS.||||||||||||
+||P1700000A|205.081,95|256.592,74|0,7992|181.803,90|256.592,74||23.278,05|19.683,90|21.551,75|4.231,28|1.772,63|
+||S0811001G|2.293,21|256.592,74|0,0089|2.293,21|256.592,74||||21.551,75||192,61|
+||TOTAL PROJECTE|207.375,16|256.592,74|0,8081|184.097,11|256.592,74||23.278,05|19.683,90|21.551,75|4.231,28|1.965,24|
+|2021/2/0001/5|CONSOLIDACIÓ I RESTAURACIÓ DE<br>L'ESGLÉSIA VELLA DE SANT||||||||||||
+||S0811001G|199.829,06|309.633,48|0,6454|119.897,44|309.633,48||79.931,62|||||
+||TOTAL PROJECTE|199.829,06|309.633,48|0,6454|119.897,44|309.633,48||79.931,62|||||
+|2022/2/CULT/1|PROJECTE NOVA BIBLIOTECA - ajut<br>DDGI (exp. 79/2021 - 2633/2023)<br>P1700000A|52.905,15|115.945,77|0,4563|52.905,15|115.945,77|||52.905,15|26.356,63|40.878,83||
+||TOTAL PROJECTE|52.905,15|115.945,77|0,4563|52.905,15|115.945,77|||52.905,15|26.356,63|40.878,83||
+|2022/2/MEDAM/2|Instal·lació plaques solars i<br>emmagatzematge - piscina i pavelló -||||||||||||
+||Q5850020H|143.680,00|470.467,32|0,3054|143.680,00|463.287,00|2.192,86||-2.720,00|97.021,07||32.350,09|
+||P1721500E||470.467,32|0,0000||463.287,00||||97.021,07|||
+||TOTAL PROJECTE|143.680,00|470.467,32|0,3054|143.680,00|463.287,00|2.192,86||-2.720,00|97.021,07||32.350,09|
+|2022/2/MEDAM/3|Caldera de biomassa al CEIP Ignasi<br>Melé - ajut DDGI||||||||||||
+||<br>P1700000A|70.000,00|260.937,33|0,2683|70.000,00|260.937,33|||||||
+||Q5850020H|80.000,00|260.937,33|0,3066|80.000,00|260.937,33|||80.000,00||80.000,00||
+||TOTAL PROJECTE|150.000,00|260.937,33|0,5749|150.000,00|260.937,33|||80.000,00||80.000,00||
+|2023/2/BNSOC/1|ADEQUACIÓ 2n PIS HABITATGE<br>EMERGÈNCIA SOCIAL - AJUT DDGI<br>P1700000A|15.000,00|47.004,43|0,3191|15.000,00|47.004,43|||||||
+||TOTAL PROJECTE|15.000,00|47.004,43|0,3191|15.000,00|47.004,43|||||||
+|2023/2/MUSEU/1|ADEQUACIÓ MUSEU MUNICIPAL DE<br>TOSSA - EXP. 1889/2022 - CONVENI||||||||||||
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+
+# **ESTAT DE DESPESES AMB FINANÇ. AFECTAT** 
+
+|Selecció Aplicada:|Projectes de l´any|al|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|2025<br>Exercici:|Òrgan Gestor:<br>Tipus de Projecte:|||||ACUMU|LAT|||EN EXER|CICI||
+|Projecte<br>Codi|Denominació<br>Agent Financiador|Finançament<br>Previst|Previstos<br>Crèdits|Coef.|Drets<br>Reconeguts|Obligacions<br>reconegudes|Desv.<br>Positives|Desv.<br>Negatives|Drets<br>Reconeguts|Obligacions<br>reconegudes|Desv.<br>Positives|Desv.<br>Negatives|
+||S0811001G|253.523,94|670.182,61|0,3783|253.523,94|565.838,21|39.472,53|||407.242,58||154.056,14|
+||S2800101D|333.345,59|670.182,61|0,4974|333.345,59|565.838,21|51.900,40|||407.242,58||202.560,49|
+||TOTAL PROJECTE|586.869,53|670.182,61|0,8757|586.869,53|565.838,21|91.372,93|||407.242,58||356.616,63|
+|2023/2/PATRI/1|IL·LUMINACIÓ EFICIENT VILA<br>ROMANA - C.CULTURA I ACERBI||||||||||||
+||S0811001G|53.568,01|60.559,83|0,8845|53.568,01||53.568,01||||||
+||S2800101D|70.433,82|60.559,83|1,1630|70.433,82||70.433,82||||||
+||TOTAL PROJECTE|124.001,83|60.559,83|2,0475|124.001,83||124.001,83||||||
+|2023/3/BIBLI/1|EX. 2023 - OSIC - FONS<br>BIBLIOGRÀFICS - BIBLIOTECA<br>S0811001G|6.000,00|7.311,90|0,8206|6.000,00|7.311,90|||||||
+||Q0801883J|6.000,00|7.311,90|0,8206|6.000,00|7.311,90|||1.000,00||1.000,00||
+||TOTAL PROJECTE|12.000,00|7.311,90|1,6412|12.000,00|7.311,90|||1.000,00||1.000,00||
+|2023/3/ENERG/1|PROJ. COMUNITAT ENERGÈTICA -<br>CASAL DE JOVES - PLA ACCIÓ L6||||||||||||
+||P1700000A|36.000,00|13.310,00|2,7047|32.000,00|10.285,00|4.181,82||||||
+||TOTAL PROJECTE|36.000,00|13.310,00|2,7047|32.000,00|10.285,00|4.181,82||||||
+|2023/3/GGRAN/1|AMPLIACIÓ RESIDÈNCIA I CENTRE<br>DIA "TURSIA" - NGEU||||||||||||
+||S0811001G|2.039.368,74|1.822.894,48|1,1188|1.355.836,92|662.199,17|614.999,59||672.305,10|662.199,17||68.532,23|
+||TOTAL PROJECTE|2.039.368,74|1.822.894,48|1,1188|1.355.836,92|662.199,17|614.999,59||672.305,10|662.199,17||68.532,23|
+|2023/3/IGUAL/1|CONTIGUT DIGITAL "MUSEU DE LA<br>DONA" - EXP. 1889/2022 - CONVENI||||||||||||
+||S0811001G|3.254,25|7.533,10|0,4320|3.254,25|2.449,04|2.196,28|||913,55||394,65|
+||S2800101D|4.278,85|7.533,10|0,5680|4.278,85|2.449,04|2.887,78|||913,55||518,90|
+||TOTAL PROJECTE|7.533,10|7.533,10|1,0000|7.533,10|2.449,04|5.084,06|||913,55||913,55|
+|2023/3/MOBIL/1|PLA PACIFICACIÓ EIX CULTURAL<br>(AV PELEGRÍ) - EXP. 1889/2022 -||||||||||||
+||<br>S0811001G|7.775,89|15.488,00|0,5021|7.775,89|15.488,00||||14.338,50||7.198,77|
+||S2800101D|10.224,11|15.488,00|0,6601|10.224,11|15.488,00||||14.338,50||9.465,29|
+||TOTAL PROJECTE|18.000,00|15.488,00|1,1622|18.000,00|15.488,00||||14.338,50||16.664,06|
+
+<!-- pàgina 3 -->
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+
+# **ESTAT DE DESPESES AMB FINANÇ. AFECTAT** 
+
+Selecció Aplicada: Projectes de l´any Tipus de Projecte: Òrgan Gestor: 
+
+al 
+
+Exercici: 2025 
+
+|||||||ACUMUL|AT|||EN EXER|CICI||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Projecte<br>Codi|Denominació<br>Agent Financiador|Finançament<br>Previst|Previstos<br>Crèdits|Coef.|Drets<br>Reconeguts|Obligacions<br>reconegudes|Desv.<br>Positives|Desv.<br>Negatives|Drets<br>Reconeguts|Obligacions<br>reconegudes|Desv.<br>Positives|Desv.<br>Negatives|
+|2023/3/MOBIL/2|PLAN DIGITAL INTELIGENTE<br>CONTROL DE AFORO Y MOVILIDAD<br>S0811001G|50.080,14|52.245,08|0,9586|50.080,14||50.080,14||||||
+||TOTAL PROJECTE|50.080,14|52.245,08|0,9586|50.080,14||50.080,14||||||
+|2023/3/MUSEU/1|Restaurar tres Museu municipal -<br>pintures i altres elements mobles<br>Q0801883J|5.036,00|6.848,60|0,7353|5.036,00|6.848,60|||653,80||653,80||
+||TOTAL PROJECTE|5.036,00|6.848,60|0,7353|5.036,00|6.848,60|||653,80||653,80||
+|2023/3/TURIS/1|SENYALITZACIÓ TURÍSTICA<br>DISTINTIVA - CONVENI TURISME<br>S0811001G|50.080,13|14.187,26|3,5299|50.080,13|14.187,26||||9.831,26||34.703,73|
+||TOTAL PROJECTE|50.080,13|14.187,26|3,5299|50.080,13|14.187,26||||9.831,26||34.703,73|
+|2024/2/ESPOR/1|PLATAFORMA SALVA ESCALES<br>PAVELLÓ - AJUT DDGI -<br>P1700000A|6.400,00|16.000,00|0,4000|6.400,00|16.000,00||||16.000,00||6.400,00|
+||TOTAL PROJECTE|6.400,00|16.000,00|0,4000|6.400,00|16.000,00||||16.000,00||6.400,00|
+|2024/2/LLAR/1|NOVA ESCOLA BRESSOL - LLAR<br>D'INFANTS<br>201008|||0,0000|||||||||
+||TOTAL PROJECTE|||0,0000|||||||||
+|2024/2/MEDAM/1|SUBSTITUCIÓ PER LÀMPADES<br>LEDS - ENLLUMENAT PÚBLIC<br>P1700000A|10.000,00|52.337,06|0,1911|10.000,00|52.225,82|21,25||5.419,46|50.559,70||4.240,94|
+||TOTAL PROJECTE|10.000,00|52.337,06|0,1911|10.000,00|52.225,82|21,25||5.419,46|50.559,70||4.240,94|
+|2024/2/PATRI/1|LÀMPADES LED ENLLUMENAT<br>INTERIOR DEL MUSEU DE LA DONA<br>P1700000A|7.346,40|9.247,79|0,7944|7.346,40|9.247,79|||3.893,59|9.247,79||3.452,81|
+||TOTAL PROJECTE|7.346,40|9.247,79|0,7944|7.346,40|9.247,79|||3.893,59|9.247,79||3.452,81|
+|2024/2/URBAN/1|Redacció P.E.U. del catàleg de béns a<br>protegir - ajut OSIC<br>Q0801883J|4.524,40|22.622,00|0,2000|4.524,40||4.524,40||||||
+||TOTAL PROJECTE|4.524,40|22.622,00|0,2000|4.524,40||4.524,40||||||
+
+<!-- pàgina 4 -->
+
+# **AJUNTAMENT DE TOSSA DE MAR** 
+
+# **ESTAT DE DESPESES AMB FINANÇ. AFECTAT** 
+
+Selecció Aplicada: Projectes de l´any Tipus de Projecte: Òrgan Gestor: 
+
+al 
+
+Exercici: 
+
+|2025<br>xercici:|||||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|||||||ACUMUL|AT|||EN EXER|CICI||
+|Projecte<br>Codi|Denominació<br>Agent Financiador|Finançament<br>Previst|Previstos<br>Crèdits|Coef.|Drets<br>Reconeguts|Obligacions<br>reconegudes|Desv.<br>Positives|Desv.<br>Negatives|Drets<br>Reconeguts|Obligacions<br>reconegudes|Desv.<br>Positives|Desv.<br>Negatives|
+|2025/2/MEDAM/2|SUBSTITUCIÓ COBERTA<br>MAGATZEM BRIGADA / AJUT A.<br>Q5856373E|15.656,55|15.656,55|1,0000|||||||||
+||TOTAL PROJECTE|15.656,55|15.656,55|1,0000|||||||||
+|2025/2/PISCI/1|INV. NOVA / MAQUIN. I<br>INSTAL·LACIONS / INVERSIONS<br>P1700000A||410.000,00|0,0000||85.617,53||||85.617,53|||
+||TOTAL PROJECTE||410.000,00|0,0000||85.617,53||||85.617,53|||
+|2025/2/SRGEN/1|EQUIPS PER A PROCESSOS<br>D'INFORMACIÓ / SERVEIS||||||||||||
+||P1700000A|1.200,00|66.734,33|0,0180||19.681,50||353,91||19.681,50||353,91|
+||TOTAL PROJECTE|1.200,00|66.734,33|0,0180||19.681,50||353,91||19.681,50||353,91|
+||TOTAL......|3.892.886,19|5.163.839,32|0,7539|3.085.288,15|3.358.732,48|897.190,90|103.563,58|833.141,00|1.420.561,03|126.763,91|526.193,19|
+

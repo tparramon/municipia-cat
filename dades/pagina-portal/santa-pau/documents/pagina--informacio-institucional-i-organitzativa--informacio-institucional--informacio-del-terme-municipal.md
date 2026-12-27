@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "17184"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/santapau/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-15"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 635
+paraules: 893
 extraccio: "html"
 motor: "6"
 ---
@@ -44,3 +44,7 @@ El producte estrella de la cuina local són els fesols de Santa Pau, varietat de
 Les postres més tradicionals són les farinetes de fajol, un plat típic d’hivern. A Santa Pau s’hi elaboren embotits tradicionals de la zona i es produeixen iogurts i làctics de qualitat.
 
 Als restaurants de Santa Pau s’hi pot degustar una oferta de plats locals molt variada, basada en els productes de proximitat, que conserva l’essència del passat: ànec amb peres, estofat de vedella, pollastre amb escarlets, etc
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Major, 23 | Santa Pau | 972-680002 | 972-680456 | P1719600G | Garrotxa | 8101920002 | Girona | 8001760009 | N | 2025 | 1579 | 2 | 4.878 |  | Municipis | 17811 |  | N | GX | 496 | D | Santa Pau | ajuntament@santapau.cat | ajuntament@santapau.cat | [enllaç](http://www.santapau.cat) | Olot | Olot | santapauencs | Santa Pau | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1718480001) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=464443.5761&lat=4665950.5244) | [enllaç](https://goo.gl/maps/9Ermqh6B6SjTSLmi8) |  | Benvolguda Alcaldessa Presidenta | 2025-11-13 | Ajuntament de Santa Pau | Ajuntament de Santa Pau | L01171848 |

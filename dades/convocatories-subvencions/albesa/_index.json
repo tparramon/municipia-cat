@@ -14,25 +14,27 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/albesa/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 7,
-  "amb_text": 4,
+  "total": 8,
+  "amb_text": 5,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 21,
-  "ocr": 0
+  "pagines": 27,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CS-2026-fbc0d3",
+   "id": "CS-2026-06e566",
    "titol": "Ajuts a esportistes d'elit, anualitat 2026",
    "data": "2026-09-15",
-   "url": "https://cido.diba.cat/subvencions/22181193",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/176/202617607621.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/176/202617607621.pdf",
-   "fitxer": "documents/CS-2026-fbc0d3.md",
+   "fitxer": "documents/CS-2026-06e566.md",
    "pagines": 10,
    "paraules": 3125,
    "sha256": "8b6c1861a11a70a3",
@@ -43,15 +45,15 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22181193"
   },
   {
-   "id": "CS-2025-f8c3ba",
+   "id": "CS-2025-9e7e2c",
    "titol": "Subvencions per a esportistes d'elit per a l'any 2025",
    "data": "2025-08-29",
-   "url": "https://cido.diba.cat/subvencions/19991374",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/165/202516507138.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/165/202516507138.pdf",
-   "fitxer": "documents/CS-2025-f8c3ba.md",
+   "fitxer": "documents/CS-2025-9e7e2c.md",
    "pagines": 8,
    "paraules": 2859,
    "sha256": "92d63440bdf07656",
@@ -62,15 +64,34 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19991374"
   },
   {
-   "id": "CS-2024-ce15f4",
+   "id": "CS-2024-b31513",
    "titol": "Pla estratègic de subvencions",
    "data": "2024-04-15",
-   "url": "https://cido.diba.cat/subvencions/17063631",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/73/20247303097.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/73/20247303097.pdf",
+   "fitxer": "documents/CS-2024-b31513.md",
+   "pagines": 6,
+   "paraules": 2643,
+   "sha256": "4cb5ae6d58ad5b78",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17063631"
+  },
+  {
+   "id": "CS-2024-c90687",
+   "titol": "Pla estratègic de subvencions — Aprovació inicial — 2024 (BOPL 54)",
+   "data": "2024-03-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/54/20245402240.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/54/20245402240.pdf",
-   "fitxer": "documents/CS-2024-ce15f4.md",
+   "fitxer": "documents/CS-2024-c90687.md",
    "pagines": 1,
    "paraules": 225,
    "sha256": "cf1ced2ce5569121",
@@ -81,13 +102,13 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/17063631"
   },
   {
-   "id": "CS-2023-545c79",
+   "id": "CS-2023-488145",
    "titol": "Concurs de cassola de Tros'23",
    "data": "2023-03-16",
-   "url": "https://cido.diba.cat/subvencions/15098797",
+   "url": "https://www.albesa.cat/actualitat/noticies/concurs-de-cassola-de-tros23-albesa",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -103,10 +124,10 @@
    "fitxa": null
   },
   {
-   "id": "CS-2020-ef21d6",
+   "id": "CS-2020-b63c13",
    "titol": "Concurs de façanes nadalenques 2020",
    "data": "2020-11-30",
-   "url": "https://cido.diba.cat/subvencions/10975426",
+   "url": "https://www.albesa.cat/actualitat/noticies/concurs-de-facanes-de-nadal-2020/bases-concurs-de-facanes-de-nadal-20-docx.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -114,7 +135,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/10975426 (https://www.albesa.cat/actualitat/noticies/concurs-de-facanes-de-nadal-2020/bases-concurs-de-facanes-de-nadal-20-docx.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir https://www.albesa.cat/actualitat/noticies/concurs-de-facanes-de-nadal-2020/bases-concurs-de-facanes-de-nadal-20-docx.pdf (https://www.albesa.cat/actualitat/noticies/concurs-de-facanes-de-nadal-2020/bases-concurs-de-facanes-de-nadal-20-docx.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -122,10 +143,10 @@
    "fitxa": null
   },
   {
-   "id": "CS-2020-59ec33",
+   "id": "CS-2020-94d411",
    "titol": "Concurs de fotografia, any 2020",
    "data": "2020-05-05",
-   "url": "https://cido.diba.cat/subvencions/10090465",
+   "url": "https://www.albesa.cat/single-post/2020/05/05/BASES-CONCURS-DE-FOTOGRAFIA-DE-L%E2%80%99AJUNTAMENT-D%E2%80%99ALBESA",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -141,12 +162,12 @@
    "fitxa": null
   },
   {
-   "id": "CS-2019-89198e",
+   "id": "CS-2019-dde068",
    "titol": "Concurs de façanes nadalenques 2019",
    "data": "2019-11-08",
-   "url": "https://cido.diba.cat/subvencions/9390032",
+   "url": "https://5834fad1-6279-4573-ba28-bce81020e170.filesusr.com/ugd/5c7bc1_1bd597623bd64ec48f8e49d097d85fb7.pdf",
    "pdf": "https://5834fad1-6279-4573-ba28-bce81020e170.filesusr.com/ugd/5c7bc1_1bd597623bd64ec48f8e49d097d85fb7.pdf",
-   "fitxer": "documents/CS-2019-89198e.md",
+   "fitxer": "documents/CS-2019-dde068.md",
    "pagines": 2,
    "paraules": 214,
    "sha256": "538f8a9c38739183",
@@ -157,7 +178,7 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/9390032"
   }
  ]
 }

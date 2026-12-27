@@ -69,7 +69,7 @@
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 36,
@@ -90,25 +90,6 @@
  },
  "documents": [
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "25008",
-   "titol": "Alerta de productes cosmètics, productes de cura personal i/o biocides YODEYMA KIDS.pdf",
-   "url": "https://albesa.eadministracio.cat/preview-document/aa73d903-9001-4215-a455-6d5096815d8a",
-   "data": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/6413cd46-5e41-4d22-bef2-1ed59231b7c0/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 560,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "ae2e9882914cefdd6c7931bc9f666a35ed2a1544ab3870a1c596b8cdfc242890",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--45cdd4",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -126,6 +107,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--45cdd4.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25008",
+   "titol": "Alerta de productes cosmètics, productes de cura personal i/o biocides YODEYMA KIDS.pdf",
+   "url": "https://albesa.eadministracio.cat/preview-document/aa73d903-9001-4215-a455-6d5096815d8a",
+   "data": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/6413cd46-5e41-4d22-bef2-1ed59231b7c0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 560,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ae2e9882914cefdd6c7931bc9f666a35ed2a1544ab3870a1c596b8cdfc242890",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--ca2c31.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--21ec67",
@@ -164,25 +164,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--630642.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--ab0f66",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25008",
-   "titol": "Anunci informació pública comptes anuals",
-   "url": "https://albesa.eadministracio.cat/preview-document/12a9a147-73f4-464f-a7eb-25bd709313a3",
-   "data": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 159,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "bad7d09dbc0bfde14c8a200d3969aa8b13261dffc24782f851138d190b38ff97",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ab0f66.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--82d72f",
@@ -736,22 +717,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fcabf6.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--5db072",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25008",
-   "titol": "CTES ANUALS_MEMORIA 2025",
-   "url": "https://albesa.eadministracio.cat/preview-document/399308de-e78e-428e-8488-9434f768eaa8",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--80833c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -769,6 +734,41 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--80833c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--5db072",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25008",
+   "titol": "CTES ANUALS_MEMORIA 2025",
+   "url": "https://albesa.eadministracio.cat/preview-document/399308de-e78e-428e-8488-9434f768eaa8",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--ab0f66",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25008",
+   "titol": "Anunci informació pública comptes anuals",
+   "url": "https://albesa.eadministracio.cat/preview-document/12a9a147-73f4-464f-a7eb-25bd709313a3",
+   "data": null,
+   "dins_de": "https://albesa.eadministracio.cat/transparency/1d37beea-04b1-4206-9552-6ff342acd53f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 159,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bad7d09dbc0bfde14c8a200d3969aa8b13261dffc24782f851138d190b38ff97",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ab0f66.md"
   }
  ],
  "pendents": 1
