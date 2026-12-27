@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-26",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 330,
@@ -2177,21 +2177,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/31/20253101054.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/31/20253101054.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b61e1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17070",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 37)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf",
-   "data": "2026-02-24",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/21139669",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b466aa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2205,6 +2190,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/24/2024240687.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b61e1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17070",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 37)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf",
+   "data": "2026-02-24",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/21139669",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701223.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--efe0a4",
@@ -2380,6 +2380,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f2ffd2.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fa6db",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17070",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 49)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050311/BOPG_20050311_010_013.pdf&f695bec90a5c9e929f7bda667219a38aa9fa3b89fc97f8aa94c02c50b8d745ee",
+   "data": "2005-03-11",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050311_BOPG_20050311_010_013.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/152813",
+   "paraules": 3190,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c3ba1b87ebe29381c5a142bf0745016487bbff1c1a1a8587028717c19c07295d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fa6db.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a8d9ee",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2397,25 +2416,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a8d9ee.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b29a79",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17070",
-   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 45)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030306/BOPG_20030306_015_019.pdf&939e7e05daca4f6c93c8b8f6f6711c9f377b4bd6bb2abebbab4adc5b074848f8",
-   "data": "2003-03-06",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_03_20030306_BOPG_20030306_015_019.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/64409",
-   "paraules": 2649,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "584a7588fd9ab3ef511f58159afc6be162f89865ff8e897368f104744f02e258",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b29a79.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--efd215",
@@ -2598,23 +2598,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c6914b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b20f7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b29a79",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17070",
-   "titol": "Pla de protecció civil — Aprovació inicial — Inundacions (DOGC 5368)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/04/20090428/09114004.pdf&3b0060d222208b96631dc881b19014d55c26eafeea4fc246c736a76abbe938c6",
-   "data": "2009-04-28",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_04_20090428_09114004.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/331088",
-   "paraules": 162,
-   "pagines": 1,
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 45)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030306/BOPG_20030306_015_019.pdf&939e7e05daca4f6c93c8b8f6f6711c9f377b4bd6bb2abebbab4adc5b074848f8",
+   "data": "2003-03-06",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_03_20030306_BOPG_20030306_015_019.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/64409",
+   "paraules": 2649,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "fc2ed66511bfb9d20a4e558af3ab71a895fb01d7efded971b88b70f5a158a8c7",
+   "sha256": "584a7588fd9ab3ef511f58159afc6be162f89865ff8e897368f104744f02e258",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b20f7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b29a79.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39ee53",
@@ -2636,6 +2636,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39ee53.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b20f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17070",
+   "titol": "Pla de protecció civil — Aprovació inicial — Inundacions (DOGC 5368)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/04/20090428/09114004.pdf&3b0060d222208b96631dc881b19014d55c26eafeea4fc246c736a76abbe938c6",
+   "data": "2009-04-28",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_04_20090428_09114004.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/331088",
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fc2ed66511bfb9d20a4e558af3ab71a895fb01d7efded971b88b70f5a158a8c7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3b20f7.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--367456",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2653,25 +2672,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--367456.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d47920",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17070",
-   "titol": "Pla de protecció civil — Aprovació inicial — Incendis forestals, Transport de mercaderies perilloses, Nevades, Emergències sísmiques i Inundacions (BOPG 142)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/07/20110727/BOPG_20110727_018_018.pdf&d30c25f953dbf5a4373869636b5e701f86003dc131eeae7f4821bc91bf16f143",
-   "data": "2011-07-27",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2011_07_20110727_BOPG_20110727_018_018.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/331088",
-   "paraules": 143,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e7d33b1137c4881b3030e8ef5a50668afae84ece65db8b356aec132df5146e80",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d47920.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2e7f41",
@@ -2772,23 +2772,23 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/116/202111605394.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/116/202111605394.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3a57d",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d47920",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17070",
-   "titol": "Ordenança de la tinença d'animals — Aprovació inicial (DOGC 7245)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=763791&type=01&language=ca_ES",
-   "data": "2016-11-11",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=763791&type=01&language=ca_ES",
+   "titol": "Pla de protecció civil — Aprovació inicial — Incendis forestals, Transport de mercaderies perilloses, Nevades, Emergències sísmiques i Inundacions (BOPG 142)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/07/20110727/BOPG_20110727_018_018.pdf&d30c25f953dbf5a4373869636b5e701f86003dc131eeae7f4821bc91bf16f143",
+   "data": "2011-07-27",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2011_07_20110727_BOPG_20110727_018_018.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/6663450",
-   "paraules": 187,
+   "fitxa": "https://cido.diba.cat/normativa_local/331088",
+   "paraules": 143,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "ba8c49521d89b1fe68c1e8b25be91611eecd3dc313c26ca02f59722ad4863cc7",
+   "sha256": "e7d33b1137c4881b3030e8ef5a50668afae84ece65db8b356aec132df5146e80",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3a57d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d47920.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--96b19f",
@@ -5130,6 +5130,25 @@
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/117/201411706679.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/117/201411706679.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3a57d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17070",
+   "titol": "Ordenança de la tinença d'animals — Aprovació inicial (DOGC 7245)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=763791&type=01&language=ca_ES",
+   "data": "2016-11-11",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=763791&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6663450",
+   "paraules": 187,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ba8c49521d89b1fe68c1e8b25be91611eecd3dc313c26ca02f59722ad4863cc7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3a57d.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--15312b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5152,30 +5171,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--15312b.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e69beb",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "17070",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva (BOPG 18)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/01/20120126/BOPG_20120126_085_085.pdf&b40e117f74beabfd959dfd866e095360d2533a1a079e68e1631eb2ab04dc21f0",
-   "data": "2012-01-26",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2012_01_20120126_BOPG_20120126_085_085.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/395906",
-   "paraules": 276,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c9cf93e2517366ce4a8b05dc02b9d2be976c07ed885392a94e7e1cef33781cca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e69beb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4f4f3c",
@@ -5236,6 +5231,30 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/94/20139405520.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/94/20139405520.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e69beb",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "17070",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva (BOPG 18)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/01/20120126/BOPG_20120126_085_085.pdf&b40e117f74beabfd959dfd866e095360d2533a1a079e68e1631eb2ab04dc21f0",
+   "data": "2012-01-26",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2012_01_20120126_BOPG_20120126_085_085.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/395906",
+   "paraules": 276,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c9cf93e2517366ce4a8b05dc02b9d2be976c07ed885392a94e7e1cef33781cca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e69beb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ba7bc8",
@@ -6054,6 +6073,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--74f9ba.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--91a00e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17070",
+   "titol": "1 plaça d'Assessor jurídic-tècnic de secretaria — Bases específiques. Convocatòria (BOPG 243)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf",
+   "data": "2022-12-22",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/14364303",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c76448",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6077,13 +6115,13 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c76448.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--91a00e",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ab26e3",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17070",
-   "titol": "1 plaça d'Assessor jurídic-tècnic de secretaria — Bases específiques. Convocatòria (BOPG 243)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf",
-   "data": "2022-12-22",
+   "titol": "1 plaça d'Assessor jurídic-tècnic de secretaria — Llista d'admesos i exclosos (BOPG 23)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf",
+   "data": "2023-02-02",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
@@ -6093,7 +6131,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/14364303",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/243/2022243011580.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75bebb",
@@ -6117,44 +6155,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75bebb.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ab26e3",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "17070",
-   "titol": "1 plaça d'Assessor jurídic-tècnic de secretaria — Llista d'admesos i exclosos (BOPG 23)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf",
-   "data": "2023-02-02",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/14364303",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/23/2023230817.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fa6db",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17070",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès pel Consell Comarcal del Baix Empordà (BOPG 49)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050311/BOPG_20050311_010_013.pdf&f695bec90a5c9e929f7bda667219a38aa9fa3b89fc97f8aa94c02c50b8d745ee",
-   "data": "2005-03-11",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_03_20050311_BOPG_20050311_010_013.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/152813",
-   "paraules": 3190,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "c3ba1b87ebe29381c5a142bf0745016487bbff1c1a1a8587028717c19c07295d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0fa6db.md"
   }
  ],
  "pendents": 143

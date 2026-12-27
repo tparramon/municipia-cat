@@ -4,7 +4,7 @@
   "nom": "Pera",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.lapera.cat",
+  "web": "https://www.lapera.cat/ca",
   "slug_portal": "lapera"
  },
  "font": {
@@ -14,15 +14,18 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/lapera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 0,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
+  "pendent_ocr": 0,
   "errors": 0,
   "pagines": 0,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": []
 }
