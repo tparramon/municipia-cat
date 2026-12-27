@@ -1,0 +1,47 @@
+---
+id: "PR-2016-fcffd0"
+tipus: "pressupost"
+municipi: "08214"
+titol: "Pressupost i plantilla per a l'any 2017 — Aprovació inicial (BOPB 0)"
+data: "2016-12-29"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016023374.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016023374.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "b498a6c17bdbbacd"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/6751910"
+---
+
+<!-- pàgina 1 -->
+
+Dijous, 29 de desembre de 2016 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Vilassar de Dalt** 
+
+_EDICTE sobre l'exposició pública del pressupost general, de la plantilla de personal i la relació de llocs de treball, de l'Ajuntament de Vilassar de Dalt per a l'exercici 2017_ 
+
+A la Intervenció d'aquesta entitat local, i de conformitat amb el que disposen els articles 112 de la Llei 7/85, de 2 d'abril, l'art. 169.1 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text refós de la Llei reguladora de les hisendes locals, i l'article 20.1 del RD 500/90, es troba exposat al públic, per poder-hi fer reclamacions, el pressupost general per a l'exercici 2017, la plantilla de personal i la relació de llocs de treball, aprovats inicialment pel Ple de l'Ajuntament en la sessió extraordinària del dia 27 de desembre de 2016. 
+
+Aquest pressupost integra el de l'Ajuntament de Vilassar de Dalt, el de l'organisme autònom del Museu-Arxiu Municipal, el del Consorci del Centre Teatral i Cultural La Massa i els estats financers de la societat mercantil de capital íntegrament municipal Viserma, Serveis i Manteniments SLU, les bases d'execució d'aquests pressupostos i les plantilles i annexos de personal. 
+
+Les persones legítimament interessades, segons el que disposa l'article 170.1 del RDL 2/2004, de 5 de març, pel qual s'aprova el Text refós de la Llei reguladora de les hisendes locals i pels motiu enumerats en el punt 2 de l'article 170, podran presentar reclamacions amb subjecció als tràmits següents: 
+
+a) Termini d'exposició i admissió de reclamacions: quinze dies hàbils a partir del següent de la data de la publicació d'aquest anunci en el Butlletí Oficial de la Província. 
+
+b) Oficina de presentació: Registre General 
+
+c) Òrgan davant el qual es reclama: Ple de l'Ajuntament. 
+
+En el supòsit que no es presenti cap reclamació, el pressupost i la plantilla es consideraran definitivament aprovats. 
+
+Vilassar de Dalt, 27 de desembre de 2016 L'alcalde, Xavier Godàs i Peréz 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002
