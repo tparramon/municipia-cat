@@ -113,21 +113,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 560,
+  "total": 561,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 560,
-  "documents_text": 397,
+  "documents": 561,
+  "documents_text": 398,
   "sense_text": 19,
   "errors": 11,
-  "paraules": 1440627,
+  "paraules": 1479522,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 4568
+  "pagines_pdf": 4674
  },
  "documents": [
   {
@@ -11368,8 +11368,29 @@
    "avisos": "3 de 58 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5cc22f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8034d4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43162",
+   "titol": "File",
+   "url": "https://www.vandellos-hospitalet.cat/temes/urbanisme-i-obres/planejament-i-gestio-urbanistica/poum/volums/volum-xii-annex-justificatiu-de-zones-inundables/volum_xii_06_barranc_de_la_porrassa.pdf",
+   "data": null,
+   "pdf": "https://www.vandellos-hospitalet.cat/temes/urbanisme-i-obres/planejament-i-gestio-urbanistica/poum/volums/volum-xii-annex-justificatiu-de-zones-inundables/volum_xii_06_barranc_de_la_porrassa.pdf",
+   "dins_de": "https://www.vandellos-hospitalet.cat/temes/urbanisme-i-obres/planejament-i-gestio-urbanistica/poum/volums/volum-xii-annex-justificatiu-de-zones-inundables",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 38895,
+   "pagines": 106,
+   "extraccio": "mixt",
+   "sha256": "46847b5b831eef331df2d87f90de94062dd26f0983cecb7bcb536081f08ffedf",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 12 pagines i 3 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8034d4.md"
   }
  ],
- "pendents": 805,
+ "pendents": 1364,
  "en_curs": true
 }
