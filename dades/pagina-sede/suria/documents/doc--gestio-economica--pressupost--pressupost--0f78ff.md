@@ -1,0 +1,33 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--0f78ff"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08274"
+titol: "Formulari CE2a"
+url: "https://suria.eadministracio.cat/preview-document/a88b9817-238b-451e-8f4c-c101cc04514b"
+pdf: "https://suria.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtSOfMeMoLh2NjbnHodZW_FWEoOkvJyZeHXlopJW4nZnjtqoumKX0h7qagbcezUqkWxBcahb6P1Bdm4H3A-xDMyeepokdSMU-5CKY_nhAgCND41BYyOiAlc58X2Wb8C8AC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 1
+paraules: 1396
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ejercicio: 2016Ente Principal: SúriaFormulario: CE2a** 
+
+|IdInforme<br>Código Ente Principal<br>Tipo Ente Principal<br>Nombre Ente Principal<br>Código Ente<br>Tipo Ente<br>Nombre Ente<br>Grupo deprograma/Programa<br>Descripción<br>directa_publica_directos_gastos_personal<br>directa_publica_directos_gastos_corrientes_servicios<br>directa_publica_directos_amortizacion<br>directa_publica_directos_arrendamiento<br>directa_publica_directos_transferencias<br>directa_publica_directos_otros_no_financieros<br>directa_publica_indirectos<br>directa_empresarial_aprovisionamiento<br>directa_empresarial_gastos_personal<br>directa_empresarial_otros_explotacion<br>directa_empresarial_amortizacion_inmovilizado<br>directa_empresarial_otros_no_financieros<br>indirecta_contraprestaciones<br>coste_efectivo<br>18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>165<br>Alumbradopúblico<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>51367,17<br>51367,17<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>Formulario CE2a|
+|---|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>164<br>Cementerio<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>22866,25<br>22866,25<br>18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>1621<br>Recogida de residuos<br>0<br>472807,39<br>9713,66<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>482521,05|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>163<br>Limpieza viaria<br>0<br>213462,85<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>213462,85<br><br><br><br><br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>161<br>Abastecimiento domiciliario de aguapotable<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>300525,31<br>300525,31<br><br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>160<br>Alcantarillado<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br><br><br><br><br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>1531/150P<br>Acceso a los núcleos depoblación<br>0<br>0<br>466469,69<br>0<br>0<br>0<br>208,94<br>0<br>0<br>0<br>0<br>0<br>0<br>466678,63<br>18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>1532/150P<br>Pavimentación de las víaspúblicas<br>310683,61<br>259786,9<br>0<br>0<br>0<br>0<br>256,98<br>0<br>0<br>0<br>0<br>0<br>0<br>570727,49<br><br><br><br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>171/170P<br>Parquepúblico<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>3275,47<br>3275,47<br><br><br><br><br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>3321/330P<br>Bibliotecapública<br>25418,6<br>10712,7<br>350,02<br>0<br>0<br>0<br>24897,73<br>0<br>0<br>0<br>0<br>0<br>0<br>61379,05|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>1623<br>Tratamiento de residuos<br>0<br>0<br>4915,1<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>72834,07<br>77749,17<br><br><br><br><br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>135/130P<br>Protección civil<br>0<br>3285,8<br>0<br>0<br>0<br>0<br>148,74<br>0<br>0<br>0<br>0<br>0<br>0<br>3434,54<br>18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>231<br>Evaluación e información de situaciones de necesidad socialyla atención inmediata apersonas en situación o riesgo de exclusión social<br>219428,34<br>87220,64<br>0<br>0<br>46066,32<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>352715,3<br><br><br><br><br><br><br><br>  <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>136/130P<br>Prevenciónyextinción de incendios<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>342/340P<br>Instalaciones deportivas de usopúblico<br>16344,27<br>79507,27<br>66713,99<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>162565,53<br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>4411/440P<br>Transporte colectivo urbano de viajeros<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br><br><br><br><br><br><br><br> <br><br><br><br><br><br><br><br><br><br><br><br><br><br>|
+|18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>1721/170P<br>Medio ambiente urbano<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>171/170P<br>Medio ambiente urbano: Parquesy jardinespúblicos<br>0<br>30083,51<br>0<br>0<br>0<br>0<br>1728,38<br>0<br>0<br>0<br>0<br>0<br>0<br>31811,89<br>18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>1622<br>Medio ambiente urbano: Gestión de los residuos sólidos urbanos<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>18295 09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>09‐08‐274‐AA‐000<br>Ayuntamiento<br>Súria<br>1721/170P<br>Medio ambiente urbano: Protección contra la contaminación acústica,lumínicayatmosférica en las zonas urbanas<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0<br>0|
+
