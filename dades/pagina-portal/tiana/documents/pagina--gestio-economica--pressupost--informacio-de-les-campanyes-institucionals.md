@@ -10,7 +10,7 @@ data: "2026-02-20"
 pagines: 1
 paraules: 174
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Nom de la campanya | Mes | Any | Mitjà de comunicació | Concepte | Import (iva inclòs) | Àmbit | Prioritat |
 | --- | --- | --- | --- | --- | --- | --- | --- |

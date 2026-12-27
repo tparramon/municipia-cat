@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08282"
 titol: "Resolucions i decrets"
 url: "https://seu-e.cat/ca/web/tiana/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
-data: "2026-11-24"
+data: "2026-12-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 183
+paraules: 189
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Llistat decrets d'Alcaldia de l'any 2026
 
@@ -34,6 +34,8 @@ Llistat decrets d'Alcaldia de l'any 2026
 - [Setembre](https://seu-e.cat/documents/2558596/21084323/09+Setembre.pdf/05979c0a-0043-4918-b837-5ab592d9b71b) (del 468 al 538)
 
 - [Octubre](https://seu-e.cat/documents/2558596/21084323/10+Octubre.pdf/36ed460b-54f7-43a1-b045-e8be1c61483a) (del 539 al 610)
+
+- [Novembre](https://seu-e.cat/documents/2558596/21084323/11+Novembre.pdf/9e902779-25e1-482d-a99e-11813ae68be4) (del 611 al 667)
 
 [Llistat decrets d'Alcaldia de l'any 2025](https://seu-e.cat/documents/2558596/18355142/2025.xlsx/3bb80ae4-c6dc-405e-9dd8-b091d7ecefe8)
 

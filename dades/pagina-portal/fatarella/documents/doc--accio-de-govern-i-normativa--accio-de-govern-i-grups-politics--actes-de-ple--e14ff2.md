@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43056"
 titol: "http://media.seu-e.cat/acteca/4305680001/2016/7f3974ff-4dc1-4ee6-985e-57d6c3d34b92/Acta%20Ple%202016-08-29E.pdf"
 url: "http://media.seu-e.cat/acteca/4305680001/2016/7f3974ff-4dc1-4ee6-985e-57d6c3d34b92/Acta%20Ple%202016-08-29E.pdf"
-data: "2016-08-29"
+data: "2016"
 pdf: "http://media.seu-e.cat/acteca/4305680001/2016/7f3974ff-4dc1-4ee6-985e-57d6c3d34b92/Acta%20Ple%202016-08-29E.pdf"
 pagines: 4
 paraules: 758

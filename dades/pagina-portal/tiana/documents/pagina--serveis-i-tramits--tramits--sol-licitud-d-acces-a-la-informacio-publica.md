@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 2762
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Resolucions de sol·licitud d'accés a la informació pública any 2026
 

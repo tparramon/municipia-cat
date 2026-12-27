@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25008"
 titol: "Pla d'igualtat intern — Aprovació inicial (TA 0)"
 url: "https://seu-e.cat/documents/2763494/0/Pla+igualtat+intern+ajuntament+d%27Albesa.pdf/14a73515-a90e-4e4f-bfd4-89eba8767bee"
-data: "0018-10-18"
+data: "2018-10-18"
 pdf: "https://seu-e.cat/documents/2763494/0/Pla+igualtat+intern+ajuntament+d%27Albesa.pdf/14a73515-a90e-4e4f-bfd4-89eba8767bee"
 fitxa: "https://cido.diba.cat/normativa_local/22492093"
 pagines: 42

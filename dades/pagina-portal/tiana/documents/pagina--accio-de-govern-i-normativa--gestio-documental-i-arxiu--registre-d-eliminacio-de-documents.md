@@ -11,7 +11,7 @@ font_ens: "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document"
 pagines: 1
 paraules: 31
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El Registre d’eliminacions informa de tota la documentació que s’ha eliminat d’acord amb les TAAD’s publicades per la CNAATD de la Generalitat de Catalunya.
 

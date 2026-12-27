@@ -1,0 +1,184 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--658436"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08030"
+titol: "Ordenança municipal de gestió de residus de construcció i demolició"
+url: "https://www.cabrils.cat/media/repository/documents/normativa_general/Ordenanca_de_gestio_de_residus_de_construccio_i_demolicio.pdf"
+pdf: "https://www.cabrils.cat/media/repository/documents/normativa_general/Ordenanca_de_gestio_de_residus_de_construccio_i_demolicio.pdf"
+pagines: 5
+paraules: 2167
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>ORDENANÇA MUNICIPAL DE GESTIÓ DE RESIDUS DE CONSTRUCCIÓ I DEMOLICIÓ</u>** 
+
+**CAPÍTOL I.** 
+
+# **DISPOSICIONS GENERALS** 
+
+**Article 1r.** 
+
+_Objecte de l’ordenança_ 
+
+Aquesta Ordenança té per objecte establir el règim jurídic de la producció i gestió dels residus de construcció i demolició, sense perjudici de la normativa que resulta d’aplicació. 
+
+# **Article 2n.** 
+
+# _Àmbit d’aplicació_ 
+
+2.1. La present Ordenança és d’aplicació al terme municipal de Cabrils. 
+
+2.2. Aquesta Ordenança és aplicable als residus de la construcció i demolició, que es generen a les obres de construcció o demolició a les que fa referència l’article 3r. 
+
+2.3. Queden excloses de l’àmbit d’aplicació de la present Ordenança les terres i pedres no contaminades per substàncies perilloses, reutilitzades a la mateixa obra, en una obra diferent o en una activitat de restauració, condicionament o rebliment, sempre que es pugui acreditar de forma fefaent la seva destinació a reutilització i que s’hagi previst aquesta reutilització en l’estudi de gestió i en el pla de gestió de residus de la construcció i demolició. 
+
+# **Article 3r** . _Definicions_ 
+
+Als efectes d’aquesta Ordenança s’entén per: 
+
+3.1. Residu de construcció i demolició: qualsevol substància o objecte de què el seu posseïdor o la seva posseïdora es desprèn o tingui la intenció o l’obligació de desprendre-se’n i es genera en una obra de construcció o demolició. 
+
+3.2. Obra de construcció o demolició: l’activitat que consisteix en: 
+
+a) La construcció, rehabilitació, reparació, reforma o demolició d’un bé immoble, com ara un edifici, una carretera, un port, un aeroport, un ferrocarril, un canal, una presa, una instal·lació esportiva o d’oci, així com qualsevol anàleg d’enginyeria civil. 
+
+b) La realització de treballs que modifiquen la forma o substància del terreny o del subsòl, com ara excavacions, injeccions, urbanitzacions o altre anàlegs, amb l’exclusió d’activitats a les quals sigui aplicable la directiva 2006/21/CE del Parlament Europeu i del Consell, de 15 de març, sobre gestió dels residus d’indústries extractives. 
+
+Es considera part integrant de l’obra tota instal·lació que hi doni servei exclusiu, i en la mesura que el seu muntatge i desmuntatge tingui lloc durant l’execució de l’obra o al final, com ara plantes de matxucar, plantes de fabricació de formigó, grava-ciment o sòl-ciment, plantes de prefabricats de formigó, plantes de fabricació de mescles 
+
+1
+
+<!-- pàgina 2 -->
+
+bituminoses, tallers de fabricació d’encofrats, tallers d’elaboració de ferralla, magatzems de materials i magatzems de residus de l’obra mateixa i plantes de tractament dels residus de construcció i demolició de l’obra. 
+
+3.3. Obra menor de construcció o reparació domiciliària: obra de construcció o demolició en un domicili particular, comerç, oficina o immoble del sector serveis, de senzilla tècnica i entitat constructiva i econòmica escassa, que no suposi alteració del volum, de l’ús, de les instal·lacions d’ús comú o del nombre d’habitatges i locals, i que no precisa de projecte signat per professionals titulats. 
+
+3.4. Persona productora de residus de construcció i demolició: 
+
+a) La persona física o jurídica titular de la llicència urbanística en una obra de construcció o demolició; en les obres que no necessiten llicència d’obres, té la consideració de persona productora del residu la persona física o jurídica titular del bé immoble objecte d’una obra de construcció o demolició. 
+
+b) La persona física o jurídica que efectua operacions de tractament, de mescla o d’un altre tipus, que ocasionen un canvi de naturalesa o de composició dels residus de construcció o demolició. 
+
+c) La persona importadora o adquirent de residus de la construcció i demolició en qualsevol Estat membre de la Unió Europea. 
+
+3.5. Persona posseïdora de residus de construcció i demolició: la persona física o jurídica que té en el seu poder els residus de construcció i demolició i que no té la condició de gestor o gestora de residus. En tot cas, té la consideració de persona posseïdora la persona física o jurídica que executa l’obra de construcció o demolició, com ara la persona constructora, els o les subcontractistes o els treballadors i treballadores autònomes. En tot cas, no tenen la consideració de persona posseïdora de residus de construcció i demolició els treballadors i treballadores per compte d’altri. 
+
+# **CAPÍTOL II.** 
+
+# **GESTIÓ DELS RESIDUS DE CONSTRUCCIÓ I DEMOLICIÓ** 
+
+# **Article 4t** . 
+
+_Obligacions de la persona productora de residus de construcció i demolició_ 
+
+4.1. Quan la persona productora de residus de construcció i demolició presenta la sol·licitud de llicència d’obres (i en el moment que determini l’ens local en cas que decideixi que aquest requisit l’han de complir també els productors de residus de la construcció provinents d’obres menors) ha de complir amb les següents obligacions: 
+
+a) Incloure en el projecte d’execució de l’obra, si aquest escau, un estudi de gestió de residus de construcció i demolició, d’acord amb allò establert a l’article 4 del Reial Decret 105/2008 en la forma i amb el contingut establert en el model normalitzat que aprovi l’Agència de Residus de Catalunya, i que està disponible a la seva seu electrònica (www.arc.cat). 
+
+b) Presentar davant de l’ajuntament, juntament amb la sol·licitud de la llicència d’obres, un document d’acceptació que sigui signat per un gestor de residus autoritzat per tal de garantir la correcta destinació dels residus separats per tipus. En aquest  document hi ha de constar el codi de gestor, el domicili de l’obra, i l’import rebut en concepte de dipòsit per a la posterior gestió. 
+
+2
+
+<!-- pàgina 3 -->
+
+L’import del dipòsit es fixa, per a tots els residus de la construcció i la demolició, en 11 €/tona de residus previstos en l’estudi de gestió, amb un mínim de 150 euros. 
+
+El dipòsit té per objecte garantir que la gestió dels residus de la construcció i la demolició que siguin generats en una obra concreta per la persona productora s’efectua d’acord amb la normativa vigent. 
+
+4.2. Una vegada finalitzades les obres, la persona productora de residus de construcció i demolició té la obligació de presentar a l’Ajuntament el certificat de gestió que fa referència l’article 15 del Decret 89/2010, de 29 de juny, pel qual s’aprova el Programa de gestió de residus de la construcció de Catalunya (PROGROC), es regula la producció i gestió dels residus de la construcció i demolició, i el cànon sobre la deposició controlada dels residus de la construcció. 
+
+4.3. En cas que en l’Estudi de Gestió i en el corresponent Pla de Gestió s’hagi previst la reutilització de residus generats en la mateixa obra, en una obra diferent o en una activitat de restauració, condicionament o rebliment, cal que a la llicència d’obres es determini com s’ha d’acreditar aquesta gestió. Aquesta acreditació pot realitzar-se mitjançant els serveis tècnics del mateix Ajuntament o mitjançant empreses acreditades externes i el cost d’aquesta acreditació ha de ser assumit pel productor dels residus. 
+
+**Article 5è** . _Obligacions de la persona posseïdora de residus de construcció i demolició_ 
+
+5.1. La persona posseïdora dels residus de construcció i demolició ha de: 
+
+a) Presentar al productor o productora un pla de gestió que reflecteixi com es portaran a terme les obligacions que li corresponen en relació amb els  residus de la construcció i demolició, d’acord amb el que estableix l’article 4 del Reial decret 105/2008, en la forma i amb el contingut establert en el model normalitzat que aprovi l’Agència de Residus de Catalunya, i que està disponible a la seva seu electrònica (www.arc.cat). 
+
+b) Separar, en tot cas, els residus, en les fraccions de petris i no petris i, en les següents fraccions, quan de forma individualitzada per a cadascuna d’elles, la quantitat prevista de generació per al total de l’obra superi les quantitats següents: 
+
+Formigó: 80 t. Maons, teules, ceràmics: 40 t. Metall: 2 t. Fusta: 1 t. Vidre: 1 t. Plàstic: 0,5 t. Paper i cartró: 0,5 t. 
+
+5.2. La separació en fraccions de petris i no petris s’ha de portar a terme pel posseïdor o posseïdora dels residus de la construcció i demolició dintre de l’obra en què es produeixin. 
+
+5.3 La separació en la resta de fraccions s’ha de portar a terme preferentment pel posseïdor o posseïdora dels residus de construcció i demolició dintre de l’obra en què es produeixin. Quan per manca d’espai físic a l’obra no resultin tècnicament viable efectuar l’esmentada separació en origen, el posseïdor o posseïdora pot encomanar la 
+
+3
+
+<!-- pàgina 4 -->
+
+separació de fraccions a una persona gestora de residus a una instal·lació externa a l’obra. En aquest últim cas, la persona posseïdora ha d’obtenir de la persona gestora de la instal·lació documentació acreditativa que aquesta ha complert5, en el seu nom, amb l’obligació esmentada. 
+
+**CAPÍTOL III.** 
+
+# **INSTAL·LACIÓ, DIPÒSIT I RETIRADA DE CONTENIDORS DE RESIDUS DE LA CONSTRUCCIÓ I DEMOLICIÓ A LA VIA PÚBLICA** . 
+
+**Article 6è** . 
+
+_Recollida de residus de la construcció i demolició_ 
+
+El dipòsit de residus de la construcció i demolició a la via pública s’ha d’efectuar per mitjà de contenidors o de sacs degudament homologats, que han de comptar amb la preceptiva llicència municipal d’ocupació de la via pública. 
+
+# **Article 7è** . _Prohibicions_ 
+
+Es prohibeix expressament: 
+
+a) L’abandonament i la recollida d’altres residus no especificats a l’article 3r de la present Ordenança en els contenidors i sacs, així com també el dipòsit d’aquests residus de las construcció en recipients diferents dels contenidors i sacs. 
+
+b) Dipositar en els contenidors o en els sacs residus que, tot i procedir de moviments de terres, obres de reforma o d’enderrocs d’immobles, siguin caracteritzables com a residus especials d’acord amb allò que disposa el Catàleg de Residus de Catalunya. 
+
+c) Dipositar en els contenidors o en els sacs residus que continguin matèries inflamables, explosives, nocives o perilloses; siguin susceptibles de putrefacció o de produir olors desagradables, i tota mena de materials que, per qualsevol motiu, puguin causar molèsties als veïns i vianants. 
+
+d) Dipositar mobles, estris, trastos vells i qualsevol altre material residual en els contenidors i sacs que no siguin els provinents directament de la pròpia obra o demolició. 
+
+# **Article 8è.** _Identificació dels contenidors i sacs_ 
+
+Tots els contenidors i els sacs instal·lats a la via pública hauran de presentar al seu exterior de manera perfectament visible: 
+
+a) El nom o raó social i telèfon del responsable del sac o del contenidor. 
+
+b) El nom o raó social del transportista que ha de recollir el contenidor o el sac, sinó es tracta de la mateixa empresa responsable. 
+
+c) Número d’identificació del contenidor o sac. 
+
+L’omissió de qualsevol d’aquests requisits comportarà la consideració del sac o contenidor com a residu abandonat a la via pública i justificarà per sí mateixa la seva retirada pels serveis municipals, amb el cost del transport, dipòsit i disposició del 
+
+4
+
+<!-- pàgina 5 -->
+
+contingut a càrrec, solidàriament, del responsable del sac o contenidor, del transportista i de l’usuari, amb independència de la sanció que pugui correspondre. 
+
+# **Article 9è.** 
+
+# _Retirada dels contenidors i sacs_ 
+
+9.1. Els contenidors i sacs hauran de ser retirats de l’espai públic en un termini no superiors a 48 hores comptats des que siguin plens. En tot cas els contenidors i sacs de residus s’hauran de retirar de la via pública durant els caps de setmana des de les 20:00 hores del divendres i fins les 8:00 hores del dilluns i els altres dies festius de l’any. 
+
+No obstant i en qualsevol cas, s’ha de procedir a la retirada dels contenidors i sacs quan hagi caducat el termini per al qual s’ha atorgat la llicència d’ocupació de la via pública, i en tot cas, quan hagi expirat el de la llicència d’obres. 
+
+# **CAPÍTOL IV.** 
+
+# **RÈGIM SANCIONADOR** 
+
+# **Article 10è.** 
+
+# _Infraccions i sancions_ 
+
+Les infraccions a les disposicions d’aquesta Ordenança són sancionades d’acord amb el que disposa el Decret Legislatiu 1/2009, de 21 de juliol, pel qual s’aprova el Text refós de la Llei reguladora dels residus. 
+
+# **DISPOSICIÓ TRANSITÒRIA** 
+
+Els titulars de les obres iniciades amb anterioritat a l’entrada en vigor d’aquesta ordenança, pendents encara de la seva gestió, tot i no haver constituït les fiances corresponents, estan obligats a realitzar-la d’acord amb la normativa aplicable i podran ser requerits en qualsevol moment per l’Ajuntament per tal que així ho acreditin. 
+
+# **DISPOSICIÓ FINAL** 
+
+La present ordenança entra en vigor transcorregut el termini de 15 dies hàbils comptats a partir de l’endemà del dia de la publicació de la seva aprovació definitiva, al Butlletí Oficial de la Província. 
+
+5
+
