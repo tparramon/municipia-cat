@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 S'adjunta els informes d'incidències de via pública per Tipologia i per estat (solucionades i/o pendents).
 

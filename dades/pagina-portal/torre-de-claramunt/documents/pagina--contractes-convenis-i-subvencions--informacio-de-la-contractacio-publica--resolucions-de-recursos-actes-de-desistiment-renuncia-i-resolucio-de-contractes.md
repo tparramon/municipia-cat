@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 82
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 En aquest apartat , des del dia 1 de gener de 2016, es publiquen les següent resolucions i actes:
 

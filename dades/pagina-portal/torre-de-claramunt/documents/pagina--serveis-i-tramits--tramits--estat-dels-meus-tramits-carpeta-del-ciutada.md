@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 121
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El meu espai té com a objectiu donar resposta als següents objectius:
 

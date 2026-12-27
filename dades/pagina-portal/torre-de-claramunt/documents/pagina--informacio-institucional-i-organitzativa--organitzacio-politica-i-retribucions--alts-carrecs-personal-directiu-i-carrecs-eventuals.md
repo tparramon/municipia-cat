@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 125
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 A l'enllaç http://www.latorredeclaramunt.cat/ajuntament/el-govern-municipal/consistori/ trobareu la informació relativa als alts càrrecs electes (perfils i trajectòries professionals).
 

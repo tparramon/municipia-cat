@@ -4,7 +4,7 @@
   "nom": "Torre de Claramunt",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://www.latorredeclaramunt.cat",
+  "web": "https://www.latorredeclaramunt.cat",
   "slug_portal": "latorredeclaramunt"
  },
  "font": {
@@ -14,18 +14,39 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 61,
-  "amb_text": 61,
+  "total": 62,
+  "amb_text": 62,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 252,
-  "ocr": 16
+  "pagines": 586,
+  "ocr": 16,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "CF-2026-2b9b22",
+   "titol": "Calendari i padrons fiscals per a l'any 2027 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2026-12-10",
+   "url": "http://bop.diba.cat/anunci/4025359",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025359",
+   "fitxer": "documents/CF-2026-2b9b22.md",
+   "pagines": 334,
+   "paraules": 131233,
+   "sha256": "1af24b8badaf8889",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 334,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22531707"
+  },
   {
    "id": "CF-2026-8747e4",
    "titol": "Calendari i padrons fiscals per a l'any 2027",

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 46
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 A continuació, documents de l'expedient d'APROVACIÓ DEL COMPTE GENERAL 2025
 

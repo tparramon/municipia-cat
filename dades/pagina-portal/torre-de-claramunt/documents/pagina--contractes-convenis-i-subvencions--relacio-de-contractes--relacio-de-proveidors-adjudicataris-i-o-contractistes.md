@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 121
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 * A la relació de proveïdors, adjudicataris i/o contractistes, en el cas de tractar-se de persones físiques, s'han tingut en compte les disposicions que regulen la protecció de les dades de caràcter personal i el seu règim de protecció: La Llei Orgànica 15/1999, de 13 de desembre, de protecció de dades de caràcter personal, i el reial Decret 1720/2007, de 21 de desembre, de desenvolupament de la Llei orgànica, de tal manera que no es publica el NIF
 

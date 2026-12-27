@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 135
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 En aquest apartat es publica, en relació amb els projectes normatius en curs (ordenances, reglaments, ordenances fiscals i planejament) la informació dels projectes que encara estan en tramitació i no s'han aprovat definitivament ni publicat.
 

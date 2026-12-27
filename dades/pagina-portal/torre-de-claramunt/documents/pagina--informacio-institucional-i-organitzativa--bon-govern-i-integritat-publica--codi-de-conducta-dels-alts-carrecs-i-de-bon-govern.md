@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia/i
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 225
+paraules: 258
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 L'Ajuntament de La Torre de Claramunt, en sessió extraordinària urgent del 04/08/2022 va adoptar, amb la majoria exigida, l'acord d'aprovació inicial del Codi de Conducta dels seus alts càrrecs.
 
@@ -32,3 +32,7 @@ A continuació, es pot descarregar la següent documentació:
 - [Descarrega ANUNCI DOGC 8895 APROVACIÓ INICIAL CODI DE CONDUCTA DELS ALTS CÀRRECS DE L'AJUNTAMENT DE LA TORRE DE CLARAMUNT](https://seu-e.cat/documents/1946839/15628367/ANUNCI+DOGC+8895+APROVACI%C3%93+INICIAL+CODI+DE+CONDUCTA+DELS+ALTS+C%C3%80RRECS+DE+L%27AJUNTAMENT+DE+LA+TORRE+DE+CLARAMUNT/d18e0893-9e23-4595-9b8b-1819468dbf92)
 
 - [Descarrega ANUNCI BOPB 30032023 APROVACIÓ INICIAL CODI DE CONDUCTA DELS ALTS CÀRRECS DE L'AJUNTAMENT DE LA TORRRE DE CLARAMUNT](https://seu-e.cat/documents/1946839/15628367/ANUNCI+BOPB+30032023+APROVACI%C3%93+INICIAL+CODI+DE+CONDUCTA+DELS+ALTS+C%C3%80RRECS+DE+L%27AJUNTAMENT+DE+LA+TORRRE+DE+CLARAMUNT/91631f24-ab2f-4b66-b950-51beefadc391)
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta dels alts càrrecs de l'Ajuntament | 2024-07-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15191894) |  |

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 40
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega DECRETS 2019. Ordre descendent](https://seu-e.cat/documents/1946839/10248574/DECRETS+2019.+Ordre+descendent/f020fcff-a0d2-4dd8-a799-7b6d32dd0ba0)
 

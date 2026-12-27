@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 69
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 En aquest espai trobareu la informació sobre processos de participació ciutadana. Per ajudar-vos a localitzar la informació, hi trobareu:
 

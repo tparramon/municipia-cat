@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 64
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega INFORME ESTAT PRESSUPOST 1ER TRIMESTRE 2019](https://seu-e.cat/documents/1946839/7858578/INFORME+ESTAT+PRESSUPOST+1ER+TRIMESTRE+2019/29e098a5-acd4-4a91-a165-e767463e8afc)
 

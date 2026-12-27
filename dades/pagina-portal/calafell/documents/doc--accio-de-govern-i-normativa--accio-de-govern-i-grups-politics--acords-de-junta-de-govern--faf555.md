@@ -1,0 +1,98 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--faf555"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "43037"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/3017083/8305778/jgl42.pdf/94b44840-cc24-46ff-bbd0-bf70702ead47"
+pdf: "https://www.seu-e.cat/documents/3017083/8305778/jgl42.pdf/94b44840-cc24-46ff-bbd0-bf70702ead47"
+pagines: 2
+paraules: 710
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Junta de Govern Local** 
+
+# **ACTA NÚM: JGL2018/42** 
+
+A Calafell, en data 15 d'octubre de 2018, es reuneixen els membres de la Junta de Govern Local, sota la presidència del senyor RAMON FERRÉ SOLÉ, i amb l'assistència dels regidors anomenats a continuació, assistits pel secretari de la corporació senyor Alexandre Pallarès Cervilla, amb l'objecte de celebrar sessió de caràcter ordinari de primera convocatòria. 
+
+# **ASSISTENTS:** 
+
+Sr/a. ADRIÀ IGNASI SERAS VIOLA Sr/a. TERESA GONZÁLEZ SANTIAGO Sra. JOSEP PARERA RIBELL 
+
+# **NO ASSISTENTS:** 
+
+Sr/a. HELENA RUBIO PÉREZ 
+
+# **ALTRES ASSISTENTS:** 
+
+Sr/a. JOAN MARIA TRIADÓ JUAN Sr/a. JUAN JOSÉ GARCÍA ÁLVAREZ Sr/a. MARIA LLUÏSA LASTRA FLORES Sr/a. MIGUEL ÁNGEL PERÍN TIENDA 
+
+I a les 11:20, el Sr/a president/a obre la sessió i s'inicia a continuació el desenvolupament dels assumptes inclosos en l'ordre del dia que seguidament s'indiquen: 
+
+# **1.1. MEDI AMBIENT I SEGURETAT - RECURSOS HUMANS** 
+
+**1.1.1. PROPOSTA SOBRE L’APROVACIÓ DE LA LLISTA PROVISIONAL DE PERSONES ADMESES I EXCLOSES EN LA CONVOCATÒRIA DEL PROCÉS SELECTIU, MITJANÇANT CONCURS-OPOSICIÓ LLIURE, PER A LA CREACIÓ D’UNA BORSA DE TREBALL D’AUXILIARS ADMINISTRATIUS DE L’AJUNTAMENT DE CALAFELL.** 
+
+# **Fets** 
+
+**1.1.2. DONAR COMPTE A LA JUNTA DE GOVERN LOCAL DEL DECRET D'ALCALDIA NÚMERO 4267, DE 10 D’OCTUBRE DE 2018** 
+
+**1.1.3. DONAR COMPTE A LA JUNTA DE GOVERN LOCAL DEL DECRET D'ALCALDIA NÚMERO 4269,  DE 10 D’OCTUBRE DE 2018** 
+
+**1.2. SERV. ECONÒMICS I URBANÍSTICS - URBANISME** 
+
+**1.2.1. PROPOSTA D’INICI D’EXPEDIENT DE RESTAURACIÓ DE LA LEGALITAT URBANÍSTICA A L’AVDA. MARCA HISPÀNICA, 146 URB. SEGUR DE DALT. EXPEDIENT 7959/2018** 
+
+# **1.2.2. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. PETÚNIA, 24 URB. VALLDEMAR.** 
+
+**EXPEDIENT 3683/2018** 
+
+**1.2.3. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. RUPERTO CHAPI, 5-11 URB. MAS ROMEU. EXPEDIENT 3689/2018** 
+
+**1.2.4. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. GLADIOL, 42 URB. VALLDEMAR. EXPEDIENT 3652/2018** 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació 30ca6f048f284733a17cad7442970e09001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Acta  -
+
+<!-- pàgina 2 -->
+
+**1.2.5. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. PEP VENTURA, 1 URB. MAS ROMEU. EXPEDIENT 3688/2018** 
+
+**1.2.6. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. DE LA ROSA, 40-42 URB. VALLDEMAR. EXPEDIENT 3674/2018** 
+
+**1.2.7. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. GLADIOL, 38 URB. VALLDEMAR. EXPEDIENT 3653/2018** 
+
+**1.2.8. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. DÀLIA, 7 URB. VALLDEMAR. EXPEDIENT 991/2018** 
+
+**1.2.9. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE RONDA UNIVERSITAT, 41 SEGUR DE CALAFELL. EXPEDIENT 6359/2017** 
+
+**1.2.10. PROPOSTA ORDENACIÓ DE RESTAURACIÓ LEGALITAT URBANÍSTICA A LA FINCA RÚSTEGA, POLÍGON 3 PARCEL•LA 49 DEL PARATAGE LA RAFELA DE CALAFELL. EXPEDIENT 4488/2018.** 
+
+**1.2.11. RESOLUCIÓ DESESTIMANT RECURS DE REPOSICIÓ. EXPEDIENT 10659/2017** 
+
+**1.2.12. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. ANDALUSIA, 9-11. EXPEDIENT 8880/2017.** 
+
+**1.2.13. PROPOSTA D’ARXIU D’EXPEDIENT D’ORDRE C. LOIRA, 13-17 SEGUR DE CALAFELL. EXPEDIENT 9109/2017** 
+
+**1.2.14. RESOLUCIÓ D’INICI I ORDENACIÓ EXPEDIENT ORDRE D’EXECUCIÓ PER INCOMPLIMENT DEURES D’ÚS, CONSERVACIÓ I REHABILITACIÓ A L’AVDA. MOSSÈN JAUME SOLER, 19 INTERIOR. EXPEDIENT 9003/2018** 
+
+**1.3. TURISME I VIA PÚBLICA - VIA PÚBLICA** 
+
+**1.3.1. AUTORITZACIÓ PER L’OCUPACIÓ DE VIA PÚBLICA PER FER UNA ESCOMESA DE CLAVEGUERAM AL CARRER TERRA ALTA 17** 
+
+**1.3.2. AUTORITZACIÓ PER L’OCUPACIÓ DE VIA PÚBLICA PER FER UNA ESCOMESA DE CLAVEGUERAM RONDA SANT MIQUEL 98** 
+
+**1.3.3. ALTA LLICÈNCIA DE GUAL PERMANENT AV.REPÚBLICA ARGENTINA, 509  AMB PLACA NÚM.4660** 
+
+**1.3.4. AUTORITZACIONS PER OCUPACIONS DE VIA PÚBLICA.** 
+
+**1.3.5. PROPOSTA DE PETICIÓ D’INCREMENT D’UNA PERSONA ACOMPANYANT EN EL SERVEI DE TRANSPORT ESCOLAR A L’ESCOLA CASTELL DE CALAFELL.** 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació 30ca6f048f284733a17cad7442970e09001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Classificador:Acta  -
+
