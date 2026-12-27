@@ -18,10 +18,10 @@
  "resum": {
   "total": 975,
   "amb_text": 615,
-  "sense_document": 12,
+  "sense_document": 13,
   "sense_text": 1,
   "pendent_ocr": 0,
-  "errors": 347,
+  "errors": 346,
   "pagines": 3463,
   "ocr": 9,
   "pendents": 0
@@ -7772,8 +7772,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
