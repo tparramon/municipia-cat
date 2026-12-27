@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -520,6 +520,46 @@
    }
   },
   {
+   "id": "OF-2025-f33158",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 18, taxa de subministrament d'aigua potable (BOPB 0)",
+   "data": "2025-12-19",
+   "url": "http://bop.diba.cat/anunci/3876729",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876729",
+   "fitxer": "documents/OF-2025-f33158.md",
+   "pagines": 6,
+   "paraules": 1787,
+   "sha256": "bef3208f4d6399dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20525453",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. 18, taxa de subministrament d'aigua potable",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
    "id": "OF-2025-b8c14f",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, impost sobre béns immobles (BOPB 0)",
    "data": "2025-12-19",
@@ -595,46 +635,6 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 7, taxa sobre clavegueram",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
-  },
-  {
-   "id": "OF-2025-f33158",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 18, taxa de subministrament d'aigua potable (BOPB 0)",
-   "data": "2025-12-19",
-   "url": "http://bop.diba.cat/anunci/3876729",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876729",
-   "fitxer": "documents/OF-2025-f33158.md",
-   "pagines": 6,
-   "paraules": 1787,
-   "sha256": "bef3208f4d6399dd",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 6,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20525453",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-AIGUA": [
-      "18"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "OF núm. 18, taxa de subministrament d'aigua potable",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

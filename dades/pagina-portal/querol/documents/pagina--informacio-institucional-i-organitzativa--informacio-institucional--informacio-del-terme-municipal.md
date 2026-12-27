@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/querol/govern-obert-i-transparencia/informacio-in
 data: "2019-12-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 344
+paraules: 605
 extraccio: "html"
 motor: "6"
 ---
@@ -20,3 +20,7 @@ Comprèn, a més del poble de Querol, cap del municipi, el despoblat d’Esblada
 El municipi de Querol, que actualment compta amb 526 habitants, es comunica amb la pròpia comarca per una carretera local que ve des del Pont d’Armentera i que continua fins a Esblada, al nord, on es bifurca en una que porta a Santa Perpètua i a la Conca i una altra que va cap a Santa Maria de Miralles i Igualada.
 
 Bona part de la superfície del terme està inclosa dins la zona de protecció de la Xarxa Natura 2000, en l’Espai del Sistema Prelitoral Central, amb Codi d’Espai ES5110015, de 19.649,13 ha. Querol aporta un 24% d’aquesta superfície protegida, amb 4.705,24 ha, el que representa un 65,1% del municipi.
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Sant Sebastià, 1 | Querol | 977-638288 | 977-639244 | P4312200A | Alt Camp | 8100170005 | Tarragona | 8004330008 | N | 2025 | 611 | 2 | 7.192 |  | Municipis | 43816 | dimarts a dissabte de 8h-14h | N | AC | 565 | D | Querol | jperez@querol.altanet.org | jperez@querol.altanet.org | [enllaç](http://www.querol.cat) | Valls | Valls | querolencs | Querol | Tarragona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=4312050006) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=366110.8242&lat=4586989.148) | [enllaç](https://goo.gl/maps/R7GfovThSScVTqs58) |  | Benvolguda Alcaldessa Presidenta | 2025-07-25 | Ajuntament de Querol | Ajuntament de Querol | L01431205 |

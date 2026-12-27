@@ -1,0 +1,27 @@
+---
+id: "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "43120"
+titol: "Relació de contractes menors (històric)"
+url: "https://seu-e.cat/ca/web/querol/govern-obert-i-transparencia/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+pagines: 1
+paraules: 958
+extraccio: "html"
+motor: "6"
+---
+| SITUACIO_CONTRACTUAL | EXERCICI | SUBJECTE_AMBIT | ID_AGRUPACIO_ORGANISME | AGRUPACIO_ORGANISME | ID_ORGANISME_CONTRACTANT | ORGANISME_CONTRACTANT | CODI_EXPEDIENT | PROCEDIMENT_ADJUDICACIO | TIPUS_CONTRACTE | DESCRIPCIO_EXPEDIENT | NUMERO_LOT | CODI_CPV | ADJUDICATARI | IMPORT_ADJUDICACIO | DATA_ADJUDICACIO | CONTRACTE | LOT_DESERT | DIES_DURADA | MESOS_DURADA | ANYS_DURADA | NUMERO_PRORROGA | DATA_INICI_PRORROGA | DATA_FI_PRORROGA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| menor | 2021 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 20 | Menor | 5. SERVEIS | Reposició amagacontenidors | 1 | 34928200-0 | ENRIC FONTS FERRER | 1555.00 | 2021-10-22 | Reposició amagacontenidors | No | 0 | 3 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | LLISTA DE CONTRACTES MENORS 2025 | Menor | 5. SERVEIS | Publicació de la llista de contractes menors 2025 | 1 |  | PELLICER ENGINYERS SOCIEDAD LIMITADA | 2400.00 | 2025-01-15 | Publicació de la llista de contractes menors 2025 | No | 0 | 0 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2025-176 | Menor | 1. OBRES | Reforma del local social de Mas Bermell | 1 | 45259000-7 | Jose Manuel Vidal Rios | 22192.66 | 2025-11-06 | Reforma del local social de Mas Bermell | No | 27 | 2 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2025-15 | Menor | 1. OBRES | Pavimentació de la Plaça de l¿església de Valldossera i el carrer Sant Jordi | 1 | 45233222-1 | MARGARITA LEÓN VARELA | 33250.00 | 2025-03-10 | Pavimentació de la Plaça de l¿església de Valldossera i el carrer Sant Jordi | No | 1 | 1 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2025-41 | Menor | 1. OBRES | Reparació Av. Esports de Mas Bermell | 1 | 45233140-2 | MARGARITA LEÓN VARELA | 8700.00 | 2025-03-10 | Reparació Av. Esports de Mas Bermell | No | 1 | 1 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2025-278 | Menor | 5. SERVEIS | Excursió a Tortosa | 1 | 63515000-2 | VIATGES ÍNDIC | 8080.06 | 2025-05-05 | Excursió a Tortosa | No | 1 | 0 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2023-444 | Menor | 5. SERVEIS | Direcció d¿obra i coordinació de seguretat i salut de l¿actuació ¿Renovació xarxa aigua en baixa Bonany i Valldossera¿ | 1 | 71520000-9 | ACCIÓ-2 ENGINYERS, SCP | 5109.12 | 2025-02-03 | Direcció d¿obra i coordinació de seguretat i salut de l¿actuació ¿Renovació xarxa aigua en baixa Bonany i Valldossera¿ | No | 28 | 5 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2025-522 | Menor | 5. SERVEIS | Redacció projecte descalcificació aigua i renovació canonada abastament en alta de Mas Bermell a Bonany | 1 | 71242000-6 | ACCIÓ-2 ENGINYERS, SCP | 6714.50 | 2025-08-13 | Redacció projecte descalcificació aigua i renovació canonada abastament en alta de Mas Bermell a Bonany | No | 3 | 2 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2022-451 | Menor | 1. OBRES | Arranjament i millora espai públic nucli de Bonany | 1 | 45233140-2 | MARGARITA LEÓN VARELA | 29867.43 | 2025-02-03 | Arranjament i millora espai públic nucli de Bonany | No | 13 | 3 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2024-744 | Menor | 1. OBRES | Renovació parcs infantils i de salut ¿ Adquisició i instal·lació | 1 | 43325000-7 | HAPPYLUDIC PLAYGROUND AND URBAN EQUIPMENT SL | 39840.30 | 2025-02-03 | Renovació parcs infantils i de salut ¿ Adquisició i instal·lació | No | 28 | 3 | 0 |  |  |  |
+| menor | 2025 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 2025-362 | Menor | 1. OBRES | Instal·lació de fanals solars en el T.M. de Querol | 1 | 45316000-5 | BIOCHAR TECHNOLOGIES, SL | 33391.58 | 2025-10-13 | Instal·lació de fanals solars en el T.M. de Querol | No | 18 | 2 | 0 |  |  |  |
+| menor | 2021 | Entitats de l'Administració Local | 4312050006 | Ajuntament de Querol | 4312050006 | Ajuntament de Querol | 21 | Menor | 5. SERVEIS | Reposició papereres | 1 | 34928400-2 | HAPPYLUDIC PLAYGROUND AND URBAN EQUIPMENT SL | 329.00 | 2021-10-22 | Reposició papereres | No | 0 | 3 | 0 |  |  |  |

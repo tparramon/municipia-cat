@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "43116",
+  "nom": "Prades",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://prades.cat",
+  "slug_portal": "prades"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/prades/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2024-2e764c",
+   "titol": "X Concurs d'Instagram \"Estiu a Prades\" 2024",
+   "data": "2024-08-23",
+   "url": "https://prades.cat/festes/concurs-instagram-estiu/",
+   "pdf": "https://prades.cat/wp-content/uploads/2024/08/concurs-instagram-estiu-2024-2.pdf",
+   "fitxer": "documents/CS-2024-2e764c.md",
+   "pagines": 2,
+   "paraules": 856,
+   "sha256": "fc1c02f382f606f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17978504"
+  },
+  {
+   "id": "CS-2022-47e593",
+   "titol": "IX Concurs d'Instagram \"Estiu a Prades\"",
+   "data": "2022-08-02",
+   "url": "https://prades.cat/instagram/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

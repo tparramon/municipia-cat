@@ -19,7 +19,7 @@ Passeig Joan Brudieu, 18, baixos
 
 25700 LA SEU D’URGELL
 
-E-mail: [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#0c7e696f7f69794c68657c79786d6f656360606965686d226f6d78)
+E-mail: [[email protected] ](https://seu-e.cat/cdn-cgi/l/email-protection#ea988f89998f9faa8e839a9f9e8b89838586868f838e8bc4898b9e)
 
 Telèfon: 973 35 31 35
 
