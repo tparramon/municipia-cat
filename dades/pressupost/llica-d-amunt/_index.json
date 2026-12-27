@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/llicadamunt/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 233,
-  "amb_text": 233,
+  "amb_text": 232,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 366,
-  "ocr": 86
+  "errors": 1,
+  "pagines": 365,
+  "ocr": 85,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-4147bc",
@@ -2174,12 +2176,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/420332"
   },
   {
-   "id": "PR-2013-406161",
-   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 82/13 (BOPB 0)",
+   "id": "PR-2013-b2bbc0",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació — Plantilla i Bases d'execució del pressupost (BOPB 0)",
    "data": "2013-07-22",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018552.pdf&8f8bdb85de0bde4cd32b1762541a9f3a0b77f1c80371bdc3b48ed20f74fea99b",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018552.pdf&8f8bdb85de0bde4cd32b1762541a9f3a0b77f1c80371bdc3b48ed20f74fea99b",
-   "fitxer": "documents/PR-2013-406161.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018552.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013018552.pdf",
+   "fitxer": "documents/PR-2013-b2bbc0.md",
    "pagines": 1,
    "paraules": 197,
    "sha256": "e16ab94ffe99f1f2",
@@ -3143,23 +3145,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230304"
   },
   {
-   "id": "PR-2007-19d02e",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació pressupostària — 105/07 (BOPB 192)",
+   "id": "PR-2007-5e35c7",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva de modificació pressupostària — 64/07 (BOPB 192)",
    "data": "2007-08-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070811/BOPB_20070811_026_026.pdf&1ffc52fb65f6e9185637d4a1014642579e80ae113bc82fef712d53bc9f31b281",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_08_20070811_BOPB_20070811_026_026.pdf",
-   "fitxer": "documents/PR-2007-19d02e.md",
-   "pagines": 1,
-   "paraules": 1119,
-   "sha256": "d5753ebdae3d621d",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070811/BOPB_20070811_026_026.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070811/BOPB_20070811_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070811/BOPB_20070811_026_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/230304"
+   "fitxa": null
   },
   {
    "id": "PR-2007-519612",
