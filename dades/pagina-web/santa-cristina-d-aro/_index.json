@@ -273,21 +273,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 277,
+  "total": 279,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 277,
-  "documents_text": 272,
+  "documents": 279,
+  "documents_text": 274,
   "sense_text": 1,
   "errors": 1,
-  "paraules": 1029814,
+  "paraules": 1147366,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2408
+  "pagines_pdf": 2700
  },
  "documents": [
   {
@@ -5905,8 +5905,50 @@
    "avisos": "4 de 12 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c363f3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f027f6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17181",
+   "titol": "Guixols_Vall-dAro-Informe-Final-definitiu-130325",
+   "url": "https://santacristina.cat/wp-content/uploads/Guixols_Vall-dAro-Informe-Final-definitiu-130325.pdf",
+   "data": "2025-06-13",
+   "pdf": "https://santacristina.cat/wp-content/uploads/Guixols_Vall-dAro-Informe-Final-definitiu-130325.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 116837,
+   "pagines": 289,
+   "extraccio": "text-natiu",
+   "sha256": "0fac6154181f0c269a99075115ced3fc3529caf9a9208a8973897e54b3ebfcb1",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 20 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f027f6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bf746a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17181",
+   "titol": "20250224120355_2025_1586_PACT_LA_SANTA_2025_v6_4-5_s",
+   "url": "https://santacristina.cat/wp-content/uploads/20250224120355_2025_1586_PACT_LA_SANTA_2025_v6_4-5_s.pdf",
+   "data": "2025-04-25",
+   "pdf": "https://santacristina.cat/wp-content/uploads/20250224120355_2025_1586_PACT_LA_SANTA_2025_v6_4-5_s.pdf",
+   "dins_de": "wp-media",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 715,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "92bfaec1a76731306bc166aedd4909825e372daa838522200c247647f5ec022d",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 3 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bf746a.md"
   }
  ],
- "pendents": 327,
+ "pendents": 325,
  "en_curs": true
 }
