@@ -2156,3 +2156,33 @@ publiquen el 2026.
 Queda pendent a posta el `sha_repetit` (49.585 documents amb el mateix hash en
 dos tipus del mateix municipi): els derivats ja no els compten dos cops i
 `marca-duplicats` no els ha de marcar si no és que es vol canviar l'estat.
+
+## 83. Els enllaços antics de dibaaps ja no serveixen cap document
+
+`dibaaps.diba.cat` és el servidor de documents del CIDO (Diputació de
+Barcelona): les fitxes `cido.diba.cat/normativa_local/<id>` hi pengen les
+publicacions als butlletins de Barcelona, Girona, Lleida i Tarragona i al DOGC.
+Al corpus hi apunten 143.997 documents: 55.520 tenen text i **87.938 són a
+`error`** (43.449 a `pagina-portal`, 24.875 a `pressupost`, 11.099 a
+`ordenances-reguladores`, 7.763 a `calendaris-padrons`, i la resta a tipus
+petits). És el segon grup d'errors després del BOP de Girona, i el més gran que
+no ve de cap amfitrió tallat per IP.
+
+La comprovació del 27/12 diu que no és cosa nostra. Des del mirall (una petició
+feta des de la xarxa de Cloudflare, no des de casa) el host respon 200 amb la
+pàgina `vnis/pendent/pendent.htm` —«No s'ha trobat el document sol·licitat»— o
+un 404 d'IIS, i ho fa per a tots els URLs provats, també per a documents que fa
+mesos que vam transcriure bé (BOPB del 2009, DOGC del 2008). El `.asp` redirigeix
+a `.aspx` i el `.aspx` ja no troba el fitxer: l'arxiu ha canviat de lloc o s'ha
+buidat. Les fitxes del CIDO encara hi enllacen, amb testimonis nous cada
+setmana, o sigui que el CIDO encara no ha actualitzat els enllaços.
+
+No es recupera amb cap mirall (el mirall només canvia qui demana; l'origen ja no
+té el document) ni amb Wayback (no hi ha cap captura d'aquests URLs). Els
+documents es queden a `error` amb el seu motiu i els que ja teníem transcrits es
+conserven. El mirall torna a tenir un sol amfitrió, `ssl4.ddgi.cat`: afegir-hi
+dibaaps per provar-ho es va desfer el mateix dia.
+
+De passada, el mirall fa unes 1.000 peticions l'hora (analítica del Worker, 27/12
+a la tarda): molt per sota del límit gratuït de 100.000 al dia i del que va fer
+saltar el tall de Girona (1.500 peticions en un dia des de la mateixa IP).
