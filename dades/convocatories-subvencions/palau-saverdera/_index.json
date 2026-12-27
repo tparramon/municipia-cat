@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "17120",
+  "nom": "Palau-saverdera",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "https://www.palau-saverdera.cat",
+  "slug_portal": "palau-saverdera"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/palau-saverdera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 3,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 3,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 47
+ },
+ "pendents": 47,
+ "documents": [
+  {
+   "id": "CS-2026-e21ed2",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2026-11-12",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/218/202621809684.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/218/202621809684.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/218/202621809684.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-32e8b9",
+   "titol": "Pla estratègic de subvencions — Aprovació definitiva — 2022-2024 (TA 0)",
+   "data": "2022-08-30",
+   "url": "https://www.palau-saverdera.cat/wp-content/uploads/2022/08/PLA-ESTRATEGIC-SUBVENCIONS-22-24.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://www.palau-saverdera.cat/wp-content/uploads/2022/08/PLA-ESTRATEGIC-SUBVENCIONS-22-24.pdf (https://www.palau-saverdera.cat/wp-content/uploads/2022/08/PLA-ESTRATEGIC-SUBVENCIONS-22-24.pdf: <urlopen error timed out>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2022-f8b893",
+   "titol": "Pla estratègic de subvencions — Aprovació definitiva — 2022-2024 (BOPG 165)",
+   "data": "2022-08-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/165/202216507663.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/165/202216507663.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/165/202216507663.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

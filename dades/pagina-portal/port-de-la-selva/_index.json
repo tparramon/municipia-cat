@@ -2192,20 +2192,6 @@
    "motiu": "La pàgina només remet a un altre lloc (la seu electrònica, el web municipal o el portal) i no hi publica cap document."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "17140",
-   "titol": "BOP de Girona, núm. 195 del dia 11 d'octubre de 2016",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf",
-   "data": "2016",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2222,6 +2208,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--32e06e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d0cd46",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "17140",
+   "titol": "BOP de Girona, núm. 195 del dia 11 d'octubre de 2016",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf",
+   "data": "2016",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/195/201619508330.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6bd767",
@@ -2293,6 +2293,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 1 IBI urbana i rústica 2017",
+   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7050,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "OF núm 1 IBI urbana i rústica 2017"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--139b1c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2323,39 +2357,6 @@
      ]
     },
     "detall": "OF núm 3 Vehicles tracció mecànica"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--069a82",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 4 Increment Valor terrenys de naturalesa urbana",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+4+Increment+Valor+terrenys+de+naturalesa+urbana.pdf/25bc43dc-0ee4-4df3-ae3b-300f44f18608",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+4+Increment+Valor+terrenys+de+naturalesa+urbana.pdf/25bc43dc-0ee4-4df3-ae3b-300f44f18608",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 5849,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "169b12ed7082a2371fbd96b23ca538094b7550596f78150adfe52fba27c64719",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--069a82.md",
-   "classificacio": {
-    "codis": [
-     "IIVTNU"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IIVTNU": [
-      "4"
-     ]
-    },
-    "detall": "OF núm 4 Increment Valor terrenys de naturalesa urbana"
    }
   },
   {
@@ -2392,6 +2393,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--069a82",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 4 Increment Valor terrenys de naturalesa urbana",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+4+Increment+Valor+terrenys+de+naturalesa+urbana.pdf/25bc43dc-0ee4-4df3-ae3b-300f44f18608",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+4+Increment+Valor+terrenys+de+naturalesa+urbana.pdf/25bc43dc-0ee4-4df3-ae3b-300f44f18608",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 5849,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "169b12ed7082a2371fbd96b23ca538094b7550596f78150adfe52fba27c64719",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--069a82.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "OF núm 4 Increment Valor terrenys de naturalesa urbana"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2847cc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2422,39 +2456,6 @@
      ]
     },
     "detall": "OF núm 6 Ocupacions subsòl, sòl i volada"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 7 Taxa expedició documents administratius",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1907,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "f2f53f599c9f99d10ecabccd9d47d46745eddf47c99c7ad49c5f911694df71b7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b.md",
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-DOCUMENTS": [
-      "7"
-     ]
-    },
-    "detall": "OF núm 7 Taxa expedició documents administratius"
    }
   },
   {
@@ -2491,6 +2492,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 7 Taxa expedició documents administratius",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+7+Taxa+expedici%C3%B3+documents+administratius.pdf/a17411fe-6c75-49be-af62-3a74c4adaccb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1907,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f2f53f599c9f99d10ecabccd9d47d46745eddf47c99c7ad49c5f911694df71b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7fc27b.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "OF núm 7 Taxa expedició documents administratius"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3d89b1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2521,39 +2555,6 @@
      ]
     },
     "detall": "OF núm 9 Taxa atorgament llicències o compovació activitats en matèria d'urbanisme"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--065ef7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 10 Taxa serveis intervenció adva. en l'activitat",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+10+Taxa+serveis+intervenci%C3%B3+adva.+en+l%27activitat.pdf/deb344f9-8fe6-4b61-91d1-6af64fa7ae8e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+10+Taxa+serveis+intervenci%C3%B3+adva.+en+l%27activitat.pdf/deb344f9-8fe6-4b61-91d1-6af64fa7ae8e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1932,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "7e7510e8b71b563e75b6fe88a42030c76f76c63ada4c7eb3d31b8d1d514b2e14",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--065ef7.md",
-   "classificacio": {
-    "codis": [
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "TX-ACTIVITATS": [
-      "10"
-     ]
-    },
-    "detall": "OF núm 10 Taxa serveis intervenció adva. en l'activitat"
    }
   },
   {
@@ -2590,6 +2591,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--065ef7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 10 Taxa serveis intervenció adva. en l'activitat",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+10+Taxa+serveis+intervenci%C3%B3+adva.+en+l%27activitat.pdf/deb344f9-8fe6-4b61-91d1-6af64fa7ae8e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+10+Taxa+serveis+intervenci%C3%B3+adva.+en+l%27activitat.pdf/deb344f9-8fe6-4b61-91d1-6af64fa7ae8e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1932,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7e7510e8b71b563e75b6fe88a42030c76f76c63ada4c7eb3d31b8d1d514b2e14",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--065ef7.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "detall": "OF núm 10 Taxa serveis intervenció adva. en l'activitat"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc8fa4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2619,39 +2653,6 @@
       "12"
      ]
     }
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f2e37",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 13 Taxa entrada de vehicles",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+13+Taxa+entrada+de+vehicles.pdf/fdd90bab-1b7d-474c-9396-d79bc81d2ea2",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+13+Taxa+entrada+de+vehicles.pdf/fdd90bab-1b7d-474c-9396-d79bc81d2ea2",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1520,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "1a9a8f1ffc212e85f5a14e6bb1d2221c0de696e2de7ab296cd0af4911758ed0a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f2e37.md",
-   "classificacio": {
-    "codis": [
-     "TX-GUALS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-GUALS": [
-      "13"
-     ]
-    },
-    "detall": "OF núm 13 Taxa entrada de vehicles"
    }
   },
   {
@@ -2688,6 +2689,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f2e37",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 13 Taxa entrada de vehicles",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+13+Taxa+entrada+de+vehicles.pdf/fdd90bab-1b7d-474c-9396-d79bc81d2ea2",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+13+Taxa+entrada+de+vehicles.pdf/fdd90bab-1b7d-474c-9396-d79bc81d2ea2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1520,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1a9a8f1ffc212e85f5a14e6bb1d2221c0de696e2de7ab296cd0af4911758ed0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f2e37.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "13"
+     ]
+    },
+    "detall": "OF núm 13 Taxa entrada de vehicles"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ba4047",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2718,39 +2752,6 @@
      ]
     },
     "detall": "OF núm 15 Taxa ocupació terrenys taules i cadires"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c49db",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "17140",
-   "titol": "OF núm 16 Taxa serveis especials vigilància",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+16+Taxa+serveis+especials+vigil%C3%A0ncia.pdf/f1c2d9df-7910-4183-9f6c-242ecc2eaaad",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+16+Taxa+serveis+especials+vigil%C3%A0ncia.pdf/f1c2d9df-7910-4183-9f6c-242ecc2eaaad",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1057,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "b4edaaef0d7b2c1a6c446ee859afb10ce0000c4492852466f6bb6ca86ad847ca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c49db.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESPECTACLES": [
-      "16"
-     ]
-    },
-    "detall": "OF núm 16 Taxa serveis especials vigilància"
    }
   },
   {
@@ -2882,36 +2883,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02cb70",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c49db",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17140",
-   "titol": "OF núm 21 Taxa subministrament informació ambiental",
-   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+21+Taxa+subministrament+informaci%C3%B3+ambiental.pdf/61c942af-586a-4525-837e-4cd0b2991a00",
+   "titol": "OF núm 16 Taxa serveis especials vigilància",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+16+Taxa+serveis+especials+vigil%C3%A0ncia.pdf/f1c2d9df-7910-4183-9f6c-242ecc2eaaad",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+21+Taxa+subministrament+informaci%C3%B3+ambiental.pdf/61c942af-586a-4525-837e-4cd0b2991a00",
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+16+Taxa+serveis+especials+vigil%C3%A0ncia.pdf/f1c2d9df-7910-4183-9f6c-242ecc2eaaad",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 847,
+   "paraules": 1057,
    "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "0a7654a74b1ea84fcc4a6df80c00082d68bcc7d8644e5fd072f1f9f038a16fb5",
+   "sha256": "b4edaaef0d7b2c1a6c446ee859afb10ce0000c4492852466f6bb6ca86ad847ca",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02cb70.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c49db.md",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-GENERAL": [
-      "21"
+     "TX-ESPECTACLES": [
+      "16"
      ]
     },
-    "detall": "OF núm 21 Taxa subministrament informació ambiental"
+    "detall": "OF núm 16 Taxa serveis especials vigilància"
    }
   },
   {
@@ -2993,6 +2994,39 @@
    "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7fe17)."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02cb70",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17140",
+   "titol": "OF núm 21 Taxa subministrament informació ambiental",
+   "url": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+21+Taxa+subministrament+informaci%C3%B3+ambiental.pdf/61c942af-586a-4525-837e-4cd0b2991a00",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2091992/5814860/OF+n%C3%BAm+21+Taxa+subministrament+informaci%C3%B3+ambiental.pdf/61c942af-586a-4525-837e-4cd0b2991a00",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 847,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0a7654a74b1ea84fcc4a6df80c00082d68bcc7d8644e5fd072f1f9f038a16fb5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02cb70.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "21"
+     ]
+    },
+    "detall": "OF núm 21 Taxa subministrament informació ambiental"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3009,24 +3043,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--322e04.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17140",
-   "titol": "2014 - ORDENANÇA REGULADORA DE LA iNSTAL·LACIÓ D’APARELLS DE CLIMATITZACIÓ I ALTRES ELEMENTS ASSIMILABLES A L'EXTERIOR DELS IMMOBLES",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
-   "data": "2014",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 1331,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "d16147e7ed79491cd41242ffadc46e80268495341e1203cdb1bcbe41ea154e63",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa208e",
@@ -3101,22 +3117,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--69f13b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17140",
-   "titol": "2009 - Modificació Reglament general del servei municipal d'abastament domiciliari d'aigua",
-   "url": "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba",
-   "data": "2009",
-   "pdf": "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba",
+   "titol": "2014 - ORDENANÇA REGULADORA DE LA iNSTAL·LACIÓ D’APARELLS DE CLIMATITZACIÓ I ALTRES ELEMENTS ASSIMILABLES A L'EXTERIOR DELS IMMOBLES",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
+   "data": "2014",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2014+-+ORDENAN%C3%87A+REGULADORA+DE+LA+iNSTAL%C2%B7LACI%C3%93+D%E2%80%99APARELLS+DE+CLIMATITZACI%C3%93+I+ALTRES+ELEMENTS+ASSIMILABLES+A+L%27EXTERIOR+DELS+IMMOBLES.pdf/262d6dc8-757b-4fd6-abca-50129402a81e",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 2308,
-   "pagines": 6,
+   "paraules": 1331,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "c9744a1389ce1c3f2df67aa81563327b5166c9c65741ce5c6382626edd8cf232",
+   "sha256": "d16147e7ed79491cd41242ffadc46e80268495341e1203cdb1bcbe41ea154e63",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--33b7bf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6596c3",
@@ -3631,38 +3647,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--5075e0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17140",
-   "titol": "OF núm 1 IBI urbana i rústica 2017",
-   "url": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/2091992/6833749/OF+n%C3%BAm+1+IBI+urbana+i+r%C3%BAstica+2017.pdf/d1381d8c-2e94-459b-9df2-d429876ec121",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 7050,
-   "pagines": 16,
+   "titol": "2009 - Modificació Reglament general del servei municipal d'abastament domiciliari d'aigua",
+   "url": "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba",
+   "data": "2009",
+   "pdf": "https://seu-e.cat/documents/2091992/5816614/2009+-+Modificaci%C3%B3+Reglament+general+del+servei+municipal+d%27abastament+domiciliari+d%27aigua.pdf/7db88cfd-e5e4-4d65-9593-cd250b6aa6ba",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2308,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "92125f533ff53859276b282b0c5239736af5f94dfe6b7279417b414ae2e85cc6",
+   "sha256": "c9744a1389ce1c3f2df67aa81563327b5166c9c65741ce5c6382626edd8cf232",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--647ba8.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "exercici": 2017,
-    "detall": "OF núm 1 IBI urbana i rústica 2017"
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04c73b.md"
   }
  ],
  "pendents": 2

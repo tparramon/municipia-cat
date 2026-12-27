@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/artesadelleida/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 32,
   "amb_text": 31,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 100,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-264c30",
@@ -483,10 +485,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/182097"
   },
   {
-   "id": "OR-2005-099e3d",
+   "id": "OR-2005-b1c688",
    "titol": "Ordenança municipal reguladora d'energia solar tèrmica — Aprovació inicial (BOPL 169)",
    "data": "2005-10-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051012/BOPL_20051012_041_041.pdf&fc65e5407ca16441537baa170bc58ac9ba07d28d3ad4639928960102623824dc",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051012/BOPL_20051012_041_041.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -494,7 +496,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051012/BOPL_20051012_041_041.pdf&fc65e5407ca16441537baa170bc58ac9ba07d28d3ad4639928960102623824dc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051012/BOPL_20051012_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/10/20051012/BOPL_20051012_041_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

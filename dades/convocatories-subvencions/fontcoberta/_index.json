@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "17071",
+  "nom": "Fontcoberta",
+  "comarca": "Pla de l'Estany",
+  "provincia": "Girona",
+  "web": "http://www.fontcoberta.cat",
+  "slug_portal": "fontcoberta"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/fontcoberta/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2025-03b284",
+   "titol": "Ajuts al transport públic",
+   "data": "2025-11-04",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1707150006&idEdicte=1707150006_629668",
+   "pdf": "https://tauler.seu-e.cat/api/documents/8f3f55a0-445b-44b1-ab31-d990ee799fa1/info?ens=1707150006",
+   "fitxer": "documents/CS-2025-03b284.md",
+   "pagines": 6,
+   "paraules": 2023,
+   "sha256": "9a02db6e1231854c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/20568273"
+  }
+ ]
+}

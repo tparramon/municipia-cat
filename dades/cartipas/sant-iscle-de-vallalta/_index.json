@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/santiscledevallalta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 51,
   "amb_text": 51,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 81,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2026-18c558",
@@ -863,25 +865,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6111756"
   },
   {
-   "id": "CT-2015-d24748",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local (BOPB 0)",
-   "data": "2015-07-14",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015017963.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015017963.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
-   "fitxer": "documents/CT-2015-d24748.md",
-   "pagines": 1,
-   "paraules": 518,
-   "sha256": "18d48f5d3ecc104f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6111756"
-  },
-  {
    "id": "CT-2015-9ea619",
    "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local (BOPB 0)",
    "data": "2015-07-14",
@@ -897,6 +880,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6111756"
+  },
+  {
+   "id": "CT-2015-d24748",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local (BOPB 0)",
+   "data": "2015-07-14",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015017963.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015017963.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
+   "fitxer": "documents/CT-2015-d24748.md",
+   "pagines": 1,
+   "paraules": 518,
+   "sha256": "18d48f5d3ecc104f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/6111756"
   },
