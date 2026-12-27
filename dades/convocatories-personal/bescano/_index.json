@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 77,
-  "amb_text": 48,
-  "sense_document": 0,
+  "total": 82,
+  "amb_text": 49,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 29,
-  "pagines": 237,
+  "errors": 32,
+  "pagines": 245,
   "ocr": 1,
-  "pendents": 5
+  "pendents": 0
  },
- "pendents": 5,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-92a10d",
@@ -1435,6 +1435,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/10671719"
   },
   {
+   "id": "CP-2020-e92446",
+   "titol": "Borsa de treball de places d'Educador de llars d'infants municipals — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2020-12-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=278449&idens=1702090004",
+   "pdf": "https://tauler.seu-e.cat/api/documents/75b56ab8-db22-4f57-83d8-9997f28eb9c4/info?ens=1702090004",
+   "fitxer": "documents/CP-2020-e92446.md",
+   "pagines": 8,
+   "paraules": 1283,
+   "sha256": "57ee5bb6b69ab629",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10671719"
+  },
+  {
    "id": "CP-2020-a2e155",
    "titol": "Borsa de treball de places d'Educador de llars d'infants municipals — Anunci de referència (DOGC 8243)",
    "data": "2020-10-08",
@@ -1452,6 +1471,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/10671719"
+  },
+  {
+   "id": "CP-2020-0d91c9",
+   "titol": "Borsa de treball de places d'Educador de llars d'infants municipals — Bases específiques. Convocatòria. Temari (BOPG 191)",
+   "data": "2020-10-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/191/202019106868.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/191/202019106868.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/191/202019106868.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CP-2020-8f2ab3",
@@ -1473,6 +1511,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/10671719"
   },
   {
+   "id": "CP-2017-d1135d",
+   "titol": "Borsa de treball de places d'Educador de llars d'infants municipals",
+   "data": "2017-07-05",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=116790&idens=1702090004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2017-877ae8",
    "titol": "Borsa de treball de places d'Educador de llars d'infants municipals — Convocatòria (DOGC 7394)",
    "data": "2017-06-20",
@@ -1490,6 +1547,44 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7100535"
+  },
+  {
+   "id": "CP-2017-aeedee",
+   "titol": "Borsa de treball de places d'Educador de llars d'infants municipals — Bases específiques. Convocatòria. Temari (BOPG 113)",
+   "data": "2017-06-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/113/201711305064.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/113/201711305064.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/113/201711305064.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2016-3f5be6",
+   "titol": "1 plaça de Conserge mantenidor",
+   "data": "2016-02-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/24/2016240888.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/24/2016240888.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/24/2016240888.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }
