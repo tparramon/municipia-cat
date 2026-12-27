@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 54
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 A la sessió ordinària del Ple del dia 13 de gener de 2023 es va aprovar per majoria absoluta el codi de conducta dels alts càrrecs de l'Ajuntament de la Palma de Cervelló.
 
