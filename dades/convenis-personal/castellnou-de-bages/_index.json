@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/castellnoudebages/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 1,
   "amb_text": 1,
@@ -23,16 +23,18 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2014-2a6032",
+   "id": "CV-2014-fd786a",
    "titol": "Ajuntament de Castellnou de Bages, personal laboral i funcionari",
    "data": "2014-10-09",
-   "url": "https://cido.diba.cat/convenis_collectius/1616925",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025042.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
-   "fitxer": "documents/CV-2014-2a6032.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025042.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025042.pdf&1",
+   "fitxer": "documents/CV-2014-fd786a.md",
    "pagines": 1,
    "paraules": 80,
    "sha256": "6bdc3bd9fd06deec",
@@ -43,7 +45,7 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/1616925"
   }
  ]
 }
