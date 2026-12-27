@@ -4,7 +4,7 @@
   "nom": "Cava",
   "comarca": "Alt Urgell",
   "provincia": "Lleida",
-  "web": "http://cava.ddl.net",
+  "web": "https://cava.ddl.net",
   "slug_portal": "cava"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/cava/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 17,
-  "amb_text": 16,
-  "sense_document": 1,
+  "amb_text": 17,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 91,
-  "ocr": 0
+  "pagines": 238,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-79477d",
@@ -88,19 +90,19 @@
    "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (TA 0)",
    "data": "2025-10-08",
    "url": "https://tauler.seu-e.cat/detall?idEns=2507140003&idEdicte=590097",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/26033f72-de25-40da-b58c-7b200b318ad2/info?ens=2507140003",
+   "fitxer": "documents/OR-2025-2bfda0.md",
+   "pagines": 147,
+   "paraules": 36848,
+   "sha256": "224af477221bee04",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 147,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/15523997"
   },
   {
    "id": "OR-2024-ef533c",

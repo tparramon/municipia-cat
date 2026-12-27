@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elsplansdesio/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -190,41 +190,6 @@
    }
   },
   {
-   "id": "OF-2025-2300ea",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la prestació del servei de visites turístiques guiades i altres serveis (BOPL 151)",
-   "data": "2025-08-08",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/151/202515106654.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/151/202515106654.pdf",
-   "fitxer": "documents/OF-2025-2300ea.md",
-   "pagines": 3,
-   "paraules": 1222,
-   "sha256": "4fc4142417f4f025",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 3,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19280744",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "detall": "Taxa per la prestació del servei de visites turístiques guiades i altres serveis",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 151
-    }
-   }
-  },
-  {
    "id": "OF-2025-8cef39",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 5, impost sobre l'increment del valor dels terrenys de naturalesa urbana (BOPL 151)",
    "data": "2025-08-08",
@@ -259,6 +224,41 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 5, impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 151
+    }
+   }
+  },
+  {
+   "id": "OF-2025-2300ea",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la prestació del servei de visites turístiques guiades i altres serveis (BOPL 151)",
+   "data": "2025-08-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/151/202515106654.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/151/202515106654.pdf",
+   "fitxer": "documents/OF-2025-2300ea.md",
+   "pagines": 3,
+   "paraules": 1222,
+   "sha256": "4fc4142417f4f025",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19280744",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Taxa per la prestació del servei de visites turístiques guiades i altres serveis",
     "butlleti": {
      "nom": "BOPL",
      "num": 151

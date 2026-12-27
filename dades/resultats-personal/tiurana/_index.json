@@ -4,7 +4,7 @@
   "nom": "Tiurana",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.tiurana.cat",
+  "web": "https://www.tiurana.cat",
   "slug_portal": "tiurana"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 11,
-  "amb_text": 10,
-  "sense_document": 1,
+  "amb_text": 11,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 39,
-  "ocr": 0
+  "pagines": 40,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2025-59deb5",
@@ -126,19 +128,19 @@
    "titol": "1 plaça de Tècnic d'administració general — Llista d'admesos i exclosos (TA 0)",
    "data": "2023-05-11",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=428211&idens=2522280001",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/0129960a-5f51-4b05-9c9f-5757bb395b13/info?ens=2522280001",
+   "fitxer": "documents/RP-2023-2b95ce.md",
+   "pagines": 1,
+   "paraules": 383,
+   "sha256": "22ced5b83aa3bb5f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13588262"
   },
   {
    "id": "RP-2023-6cce29",

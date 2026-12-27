@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43164"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/vespelladegaia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-11"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 168
+paraules: 405
 extraccio: "html"
 motor: "6"
 ---
@@ -78,3 +78,19 @@ Ordenança reguladora preus públics i preu públic transport
 Ordenança taxa trànsit vehicles pesants
 
 - [2001 Text ordenança](https://seu-e.cat/documents/1151743/12766025/2001+ORDENAN%C3%87A+REGULADORA+TAXA+VEHICLES+PESANTS+BOPT+133.pdf/e5f0f3f4-b2b7-462b-9f62-1e022a43c6c5)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Plànol de delimitació de mesures de prevenció d'incendis forestals | 2026-08-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13876358) | True |
+| Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera | 2024-08-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16322035) | True |
+| Pla de protecció civil | 2024-08-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16568204) | True |
+| Planejament urbanístic | 2023-12-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12233312) | True |
+| Ordenança municipal reguladora de civisme i convivència | 2020-09-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/10280290) | True |
+| Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 | 2020-03-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9974095) | True |
+| Ordenança municipal per a la prevenció i control dels mosquits i particularment del mosquit tigre | 2013-04-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/431005) | True |
+| Ordenança municipal de tinença d'animals | 2011-03-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/49160) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2009-10-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/340813) | True |
+| Reglament d'ús de la nau annexa al Mas d'en Plana | 2006-07-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/213280) | True |
+| Normes reguladores del Registre municipal d'unions civils | 2003-01-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/58821) | True |
+| Ordenança municipal reguladora de les activitats i instal·lacions de radiocomunicació | 2002-11-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/49159) | True |
+| Ordenança de camins i vies rurals | 2001-06-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/33344) | True |
