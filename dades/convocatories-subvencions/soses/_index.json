@@ -14,25 +14,27 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/soses/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 2,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
-  "ocr": 0
+  "pagines": 8,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CS-2025-547557",
+   "id": "CS-2025-d053c8",
    "titol": "Pla estratègic de subvencions",
    "data": "2025-12-30",
-   "url": "https://cido.diba.cat/subvencions/20818774",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010693.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010693.pdf",
-   "fitxer": "documents/CS-2025-547557.md",
+   "fitxer": "documents/CS-2025-d053c8.md",
    "pagines": 1,
    "paraules": 169,
    "sha256": "04f1c3565701a7f3",
@@ -43,7 +45,26 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/20818774"
+  },
+  {
+   "id": "CS-2025-7f1071",
+   "titol": "Pla estratègic de subvencions — Aprovació definitiva — 2026 (TA 0)",
+   "data": "2025-12-21",
+   "url": "https://tauler.seu-e.cat/detall?idEns=2521080001&idEdicte=604662",
+   "pdf": "https://tauler.seu-e.cat/api/documents/bac3189f-8841-4945-9452-a073b68ad446/info?ens=2521080001",
+   "fitxer": "documents/CS-2025-7f1071.md",
+   "pagines": 7,
+   "paraules": 2478,
+   "sha256": "97bae8d1f8c83066",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/20818774"
   }
  ]
 }

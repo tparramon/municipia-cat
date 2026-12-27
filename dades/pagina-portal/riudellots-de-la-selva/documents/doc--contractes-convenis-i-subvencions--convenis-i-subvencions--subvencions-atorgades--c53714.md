@@ -1,0 +1,56 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c53714"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+municipi: "17150"
+titol: "Subvencions atorgades"
+url: "https://www.seu-e.cat/documents/28820/8028270/Subvencions+2017/342e2100-4dc5-4976-b18f-c2c6c0cc6a09"
+data: "2017"
+pdf: "https://www.seu-e.cat/documents/28820/8028270/Subvencions+2017/342e2100-4dc5-4976-b18f-c2c6c0cc6a09"
+pagines: 1
+paraules: 332
+extraccio: "xlsx"
+motor: "6"
+---
+SUBVENCIONS ATORGADES A ENTITATS I ALTRES - ANY 2017
+
+NÚM. EXP. | Partida pressupost | ENTITAT / ORGANISME | FINALITAT | IMPORT CONCEDIT
+
+143-01-05 006 57/2017 | 340/480.21 | CLUB PETANCA RIUDELLOTS | Pintura banc | 89.25
+
+144-01-05 006 58/2017 | 231/480.04 | FUNDACIÓ PRIVADA ONCOLLIGA GIRONA | Caminada/Cursa Riudellots | 202.6
+
+149-01-05 006 59/2017 | 341/480.13 | CLUB HANDBOL RIUDELLOTS | Despeses de desem/16 a novem/17 | 3324.61
+
+151-01-05 006 60/2017 | 334/480.07 | AMPA LLAR D'INFANTS RIUDELLOTS | Despeses curs 2016/2017 | 2094.4299999999998
+
+189-01-05 006 72/2017 | 337/480.22 | ESPLAI PARROQUIAL RIUDELLOTS | Despeses activitats 2016/2017 | 2171.9
+
+200-01-05 006 75/2017 | 334/480.05 | AMPA ESCOLA RIUDELLOTS | Reciclatext | 1500
+
+201-01-05 006 76/2017 | 334/480.05 | AMPA ESCOLA RIUDELLOTS | Activitats curs 2016/2017 | 2220
+
+215-01-05 006 80/2017 | 341/480,12 | ACER RIUDELLOTS | Activitats 2017 | 16500
+
+217-01-05 006 81/2017 | 340/480.21 | CLUB PETANCA RIUDELLOTS | Campionat Social 2017 | 1042.3
+
+218-01-05 006 82/2017 | 231/480.15 | PARRÒQUIA RIUDELLOTS | Manteniment ordinari+reparacions | 3000
+
+249-01-05 006 93/2017 | 334/480.11 | COLLA GEGANTERA | Festa Major, desplaçaments, roba | 3429.65
+
+250-01-05 006 94/2017 | 430/480.18 | ASSOCIACIÓ COMERCIANTS RIUDELLOTS | Dinamització comerç 2017 | 2000
+
+252-01-05 006 95/2017 | 430/480.19 | ASSOCIACIÓ PROPIETARIS POLIGON RIUDELLOTS | Dinamització poligon 2017 | 6000
+
+253-041-05 006 97/2017 | 334/480.09 | CORAL LES VEUS DEL CRIC | Activitats 2017 | 2389.2199999999998
+
+254-01-05 006 98/2017 | 231/480.14 | ATENEU DE LA DONA | Activitats 2017 | 123.44
+
+370-01-05 006 129/2017 | 334/480.08 | IES CASSÀ DE LA SELVA | PLA LECTURA | 1176.1199999999999
+
+20- 01 04 003 2/2017 | 338/22609 | CASTELLERS DE LES GAVARRES | CONVENI COL·LABORACIÓ | 2000
+
+82 - 01 05 006 28 /2017 | 480/ 26341 | CENTRE DE RECURSOS PEDAGÒGICS I ESCOLA DE RIUDELLOTS | JORNADA ESPORTIVA DE LA SELVA | 50
+
+TOTAL CONCEDIT | | | | 49313.520000000004

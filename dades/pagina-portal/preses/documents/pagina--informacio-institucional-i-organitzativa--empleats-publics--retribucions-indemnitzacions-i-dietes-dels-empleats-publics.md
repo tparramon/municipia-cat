@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1620
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 [Aprovació de la relació i valoració dels llocs de treball aprovats pel Ple de a 27 de juliol de 2022](https://ssl4.ddgi.cat/bopV1/pdf/2022/154/202215407296.pdf)
 

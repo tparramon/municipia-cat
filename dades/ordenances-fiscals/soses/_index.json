@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/soses/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -31,47 +31,6 @@
   2026
  ],
  "documents": [
-  {
-   "id": "OF-2024-f5c074",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 26, taxa per la prestació dels serveis de Llars d'Infants municipals (BOPL 207)",
-   "data": "2024-10-25",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/207/202420708502.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/207/202420708502.pdf",
-   "fitxer": "documents/OF-2024-f5c074.md",
-   "pagines": 1,
-   "paraules": 282,
-   "sha256": "002e6ec0f8c06e60",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18304318",
-   "classificacio": {
-    "codis": [
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-ESCOLA-BRESSOL": [
-      "26"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "OF núm. 26, taxa per la prestació dels serveis de Llars d'Infants municipals",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 207
-    }
-   }
-  },
   {
    "id": "OF-2024-0a0e40",
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 25/10/2024 (BOPL 207)",
@@ -110,6 +69,47 @@
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 25/10/2024",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 207
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f5c074",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 26, taxa per la prestació dels serveis de Llars d'Infants municipals (BOPL 207)",
+   "data": "2024-10-25",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/207/202420708502.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/207/202420708502.pdf",
+   "fitxer": "documents/OF-2024-f5c074.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "002e6ec0f8c06e60",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18304318",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 26, taxa per la prestació dels serveis de Llars d'Infants municipals",
     "butlleti": {
      "nom": "BOPL",
      "num": 207

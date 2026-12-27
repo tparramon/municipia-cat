@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 32
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - [Descarrega Organigrama 2018](https://seu-e.cat/documents/2436349/16346325/Organigrama+2018/1a3a846c-6fde-4080-9d56-be840d240e76)
 

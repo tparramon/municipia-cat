@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43126"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/rieradegaia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 132
+paraules: 178
 extraccio: "html"
 motor: "6"
 ---
@@ -66,3 +66,8 @@ motor: "6"
 - [Descarrega ACTIVITATS SENSE REGULACIO ESPECIFICA](https://seu-e.cat/documents/2099993/17400032/ACTIVITATS+SENSE+REGULACIO+ESPECIFICA/a6209bb8-860b-4704-a57d-7e202a6bb50a)
 
 - [Descarrega SERVEI DE PISCINA](https://seu-e.cat/documents/2099993/17400032/SERVEI+DE+PISCINA/46b9a3dd-4edf-4e7c-ba4b-8eb731d8f72e)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-08-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21775824) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-04-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18973408) | True |

@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 1060,
   "pagines": 135,
   "pagines_text": 50,
   "documents": 925,
-  "documents_text": 513,
+  "documents_text": 541,
   "sense_text": 85,
-  "errors": 407,
-  "paraules": 4212848,
+  "errors": 379,
+  "paraules": 4309153,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 50,
   "seccions_antigues": 14,
   "actualitzat_propi": "2026-08-17",
   "seccions_propies_amb_data": 30,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 11154
+  "pagines_pdf": 11305
  },
  "documents": [
   {
@@ -7013,7 +7013,7 @@
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/97/20189704310.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/97/20189704310.pdf: ssl4.ddgi.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/97/20189704310.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/97/20189704310.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--calendari-de-conservacio-i-regim-d-acces-documental--baddd0",
@@ -9095,7 +9095,7 @@
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.riudellots.cat/sites/default/files/justificacio.xlsx"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.riudellots.cat/sites/default/files/justificacio.xlsx (http://www.riudellots.cat/sites/default/files/justificacio.xlsx: <urlopen error [Errno 8] nodename nor servname provided, or not known>)"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1da341",
@@ -9105,11 +9105,15 @@
    "titol": "Subvencions atorgades",
    "url": "https://www.riudellots.cat/uploads/imagenes/812-subvencions-2023-1708675993.xlsx?1708675993",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/812-subvencions-2023-1708675993.xlsx?1708675993",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 315,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "90685539fc39a0b76cbc32cfdc889bed36d1818a4c653aa377369a7441a708b9",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--1da341.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--25305e",
@@ -9133,11 +9137,15 @@
    "titol": "Subvencions atorgades",
    "url": "https://www.seu-e.cat/documents/28820/8028270/Subvencions+2021/58fbe587-d9cc-432e-ac57-d4b7c8619d44",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://www.seu-e.cat/documents/28820/8028270/Subvencions+2021/58fbe587-d9cc-432e-ac57-d4b7c8619d44",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/28820/8028270/Subvencions+2021/58fbe587-d9cc-432e-ac57-d4b7c8619d44 (https://www.seu-e.cat/documents/28820/8028270/Subvencions+2021/58fbe587-d9cc-432e-ac57-d4b7c8619d44: ZIP que no sabem llegir a https://www.seu-e.cat/documents/28820/8028270/Subvencions+2021/58fbe587-d9cc-432e-ac57-d4b7c86)"
+   "paraules": 341,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "d0b6ddfdb904a00601297dcf7f01ae3dbaf69b63cb17d202b4d66946455b8825",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e54c91.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e1eb2b",
@@ -9147,11 +9155,15 @@
    "titol": "Subvencions atorgades",
    "url": "https://riudellots.cat/uploads/imagenes/350-subvencions-concedides-any-2020-1614.pdf?1614242790",
    "data": "2020",
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/350-subvencions-concedides-any-2020-1614.pdf?1614242790",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/350-subvencions-concedides-any-2020-1614.pdf?1614242790 (https://riudellots.cat/uploads/imagenes/350-subvencions-concedides-any-2020-1614.pdf?1614242790: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 377,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "826c5435633a40c953dd2840b0e80da33b1674dd6cad0de0a091c9e76ef5cb38",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e1eb2b.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c75477",
@@ -9161,11 +9173,15 @@
    "titol": "Subvencions atorgades",
    "url": "https://www.seu-e.cat/documents/28820/8028270/Subvencions+2019+concedides/f89fe8aa-f3e9-400c-b432-bad0db97b74b",
    "data": "2019",
-   "pdf": null,
+   "pdf": "https://www.seu-e.cat/documents/28820/8028270/Subvencions+2019+concedides/f89fe8aa-f3e9-400c-b432-bad0db97b74b",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/28820/8028270/Subvencions+2019+concedides/f89fe8aa-f3e9-400c-b432-bad0db97b74b (https://www.seu-e.cat/documents/28820/8028270/Subvencions+2019+concedides/f89fe8aa-f3e9-400c-b432-bad0db97b74b: ZIP que no sabem llegir a https://www.seu-e.cat/documents/28820/8028270/Subvencions+2019+concedides/f89fe8aa-f3e9-400c-b)"
+   "paraules": 403,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "8eb36ae811b81b4e8d0c344e720d353ffce59635eb14796629a8fb82132bdcd2",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c75477.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--45a494",
@@ -9189,11 +9205,15 @@
    "titol": "Subvencions atorgades",
    "url": "https://www.seu-e.cat/documents/28820/8028270/Subvencions+2017/342e2100-4dc5-4976-b18f-c2c6c0cc6a09",
    "data": "2017",
-   "pdf": null,
+   "pdf": "https://www.seu-e.cat/documents/28820/8028270/Subvencions+2017/342e2100-4dc5-4976-b18f-c2c6c0cc6a09",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/28820/8028270/Subvencions+2017/342e2100-4dc5-4976-b18f-c2c6c0cc6a09 (https://www.seu-e.cat/documents/28820/8028270/Subvencions+2017/342e2100-4dc5-4976-b18f-c2c6c0cc6a09: ZIP que no sabem llegir a https://www.seu-e.cat/documents/28820/8028270/Subvencions+2017/342e2100-4dc5-4976-b18f-c2c6c0c)"
+   "paraules": 332,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "9cda471d02d737ab643f9fb4292ba5e753dfb5edae542ecb4c531e3e65e494f9",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c53714.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--da7e62",
@@ -9231,11 +9251,15 @@
    "titol": "Relació de contractes menors",
    "url": "https://seu-e.cat/documents/28820/9131162/Contractes+2025/0f3607ab-3eb6-4091-8a4e-01bea01f5d55",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/28820/9131162/Contractes+2025/0f3607ab-3eb6-4091-8a4e-01bea01f5d55",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/28820/9131162/Contractes+2025/0f3607ab-3eb6-4091-8a4e-01bea01f5d55 (https://seu-e.cat/documents/28820/9131162/Contractes+2025/0f3607ab-3eb6-4091-8a4e-01bea01f5d55: ZIP que no sabem llegir a https://seu-e.cat/documents/28820/9131162/Contractes+2025/0f3607ab-3eb6-4091-8a4e-01bea01f5d55)"
+   "paraules": 10919,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "a3ba44ba1250e1ac4002c66dee1d4acd1f611e5264e7e349da108327a7120107",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--741817.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--dfd1ce",
@@ -9317,11 +9341,15 @@
    "titol": "Relació de vehicles de l'Ajuntament de Riudellots de la Selva",
    "url": "https://riudellots.cat/uploads/imagenes/361-relacio-vehicles-1614706754.pdf?1614706754",
    "data": null,
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/361-relacio-vehicles-1614706754.pdf?1614706754",
    "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-vehicles-oficials",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/361-relacio-vehicles-1614706754.pdf?1614706754 (https://riudellots.cat/uploads/imagenes/361-relacio-vehicles-1614706754.pdf?1614706754: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 131,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "32985d2ef71d8d1bf7b72ad4a522787765bea2bc854394f057f22aa6b1c026b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--096537.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--bcf2c1",
@@ -9657,11 +9685,15 @@
    "titol": "Estat d'execució de despeses del 3r trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/959-despeses-3t-despeses-1728990458.pdf?1728990458",
    "data": null,
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/959-despeses-3t-despeses-1728990458.pdf?1728990458",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/959-despeses-3t-despeses-1728990458.pdf?1728990458 (https://riudellots.cat/uploads/imagenes/959-despeses-3t-despeses-1728990458.pdf?1728990458: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6714,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "412d63399c60cc169515ce8bc434f51674c5f6a8375e4e2058e727d184b4ffbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--02de87.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--fab588",
@@ -9671,11 +9703,15 @@
    "titol": "Estat d'execució d'ingressos del 3r trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/958-iingressos-3t-2024-1728990410.pdf?1728990410",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/958-iingressos-3t-2024-1728990410.pdf?1728990410",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/958-iingressos-3t-2024-1728990410.pdf?1728990410 (https://riudellots.cat/uploads/imagenes/958-iingressos-3t-2024-1728990410.pdf?1728990410: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2319,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c57b8a61f24dbc832839f330a7f68f488740d1a3fcdc336b2cbb080061fbabc3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--fab588.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1deb8f",
@@ -9685,11 +9721,15 @@
    "titol": "Estat d'execució de despeses del 2n trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/904-despeses-2t-24-1720531532.pdf?1720531532",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/904-despeses-2t-24-1720531532.pdf?1720531532",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/904-despeses-2t-24-1720531532.pdf?1720531532 (https://www.riudellots.cat/uploads/imagenes/904-despeses-2t-24-1720531532.pdf?1720531532: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6431,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "6d94e5b48cd47c18b5485d0aef7bff5cdaff4dcfb92e35b244af038ebbc13d91",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1deb8f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a8f6eb",
@@ -9699,11 +9739,15 @@
    "titol": "Estat d'execució d'ingressos del 2n trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/903-ingressos-2t-2024-1720531496.pdf?1720531496",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/903-ingressos-2t-2024-1720531496.pdf?1720531496",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/903-ingressos-2t-2024-1720531496.pdf?1720531496 (https://www.riudellots.cat/uploads/imagenes/903-ingressos-2t-2024-1720531496.pdf?1720531496: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2142,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2f94238438162fcfce6da3baff7a8cbb80e58548535319631388768102699018",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a8f6eb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--23e18e",
@@ -9713,11 +9757,15 @@
    "titol": "Estat d'execució de despeses del 4r trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/811-4-t-despeses-2023-1708675781.pdf?1708675781",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/811-4-t-despeses-2023-1708675781.pdf?1708675781",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/811-4-t-despeses-2023-1708675781.pdf?1708675781 (https://www.riudellots.cat/uploads/imagenes/811-4-t-despeses-2023-1708675781.pdf?1708675781: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6777,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "38ebb707241b191618039445e520d3315faa9ef781b9274d3ad776d3b5100da1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--23e18e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--df2019",
@@ -9727,11 +9775,15 @@
    "titol": "Estat d'execució d'ingressos del 4r trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/810-4t-ingressos-203-1708675759.pdf?1708675759",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/810-4t-ingressos-203-1708675759.pdf?1708675759",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/810-4t-ingressos-203-1708675759.pdf?1708675759 (https://www.riudellots.cat/uploads/imagenes/810-4t-ingressos-203-1708675759.pdf?1708675759: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2501,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c77e790410fd328673423f3d55006645fd7720b2364b71c850a237477795c493",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--df2019.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c63b55",
@@ -9849,11 +9901,15 @@
    "titol": "Estat execució ingressos primer trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/527-ex-pressupost-1t-2022-ingressos-1651.pdf?1651519734",
    "data": "2022",
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/527-ex-pressupost-1t-2022-ingressos-1651.pdf?1651519734",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/527-ex-pressupost-1t-2022-ingressos-1651.pdf?1651519734 (https://riudellots.cat/uploads/imagenes/527-ex-pressupost-1t-2022-ingressos-1651.pdf?1651519734: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1688,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "617a13880da2f8a946de3bfb4099cf95026d1f06fc551f44b80f56369b20846f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f60e51.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e3f65b",
@@ -9899,11 +9955,15 @@
    "titol": "Estat execució despeses primer trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/528-ex-pressupost-1t-despeses-2022-16515.pdf?1651519792",
    "data": "2022",
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/528-ex-pressupost-1t-despeses-2022-16515.pdf?1651519792",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/528-ex-pressupost-1t-despeses-2022-16515.pdf?1651519792 (https://riudellots.cat/uploads/imagenes/528-ex-pressupost-1t-despeses-2022-16515.pdf?1651519792: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 7641,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "628eb38acbcf674905236b06ddb6c72b363d7491e6ca604558e3e0e7e5d2c4a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5fea40.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--234a59",
@@ -9949,11 +10009,15 @@
    "titol": "Estat execució ingressos primer trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/491-2021execucioingresos1t-1644839583.pdf?1644839631",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/491-2021execucioingresos1t-1644839583.pdf?1644839631",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/491-2021execucioingresos1t-1644839583.pdf?1644839631 (https://www.riudellots.cat/uploads/imagenes/491-2021execucioingresos1t-1644839583.pdf?1644839631: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1969,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f32cf874dba51168b11d005be3541847be53b76b72ed032d8bfe3cfd71f5038a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d4c98d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3e3cfa",
@@ -9963,11 +10027,15 @@
    "titol": "Estat execució ingressos segon trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/492-2021execucioingresos2t-1644839601.pdf?1644839631",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/492-2021execucioingresos2t-1644839601.pdf?1644839631",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/492-2021execucioingresos2t-1644839601.pdf?1644839631 (https://www.riudellots.cat/uploads/imagenes/492-2021execucioingresos2t-1644839601.pdf?1644839631: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2110,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3eda156ec52c8e872e2269de3b0e13cbf955dd2776ade6c3f61d362178eef74a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3e3cfa.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a5555f",
@@ -9977,11 +10045,15 @@
    "titol": "Estat execució ingressos tercer trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/493-2021execucioingresos3t-1644839615.pdf?1644839631",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/493-2021execucioingresos3t-1644839615.pdf?1644839631",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/493-2021execucioingresos3t-1644839615.pdf?1644839631 (https://www.riudellots.cat/uploads/imagenes/493-2021execucioingresos3t-1644839615.pdf?1644839631: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2186,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b9faac4441f187efdea7a2422d4f38cca360f426526a4a015866181b94b6ae31",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a5555f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--bb750d",
@@ -9991,11 +10063,15 @@
    "titol": "Estat execució ingressos quart trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/494-2021execucioingresos4t-1644839631.pdf?1644839631",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/494-2021execucioingresos4t-1644839631.pdf?1644839631",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/494-2021execucioingresos4t-1644839631.pdf?1644839631 (https://www.riudellots.cat/uploads/imagenes/494-2021execucioingresos4t-1644839631.pdf?1644839631: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2342,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0513cbe9c13ee59a8160ce12afa5ee83a8cf8263e5fffe83515bacb42a4ef31f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--bb750d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e19ea1",
@@ -10005,11 +10081,15 @@
    "titol": "Estat execució despeses primer trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/487-2021execuciodespeses1t-1644839381.pdf?1644839435",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/487-2021execuciodespeses1t-1644839381.pdf?1644839435",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/487-2021execuciodespeses1t-1644839381.pdf?1644839435 (https://www.riudellots.cat/uploads/imagenes/487-2021execuciodespeses1t-1644839381.pdf?1644839435: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6445,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "484332bdb4de310cedd18740cf16150f4fca25d9b77147c720544a4b0a995204",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e19ea1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--ae4889",
@@ -10019,11 +10099,15 @@
    "titol": "Estat execució despeses segon trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/488-2021execuciodespeses2t-1644839409.pdf?1644839435",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/488-2021execuciodespeses2t-1644839409.pdf?1644839435",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/488-2021execuciodespeses2t-1644839409.pdf?1644839435 (https://www.riudellots.cat/uploads/imagenes/488-2021execuciodespeses2t-1644839409.pdf?1644839435: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6769,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "c43844d9c0e2b5b9d6640b49edabf1d1c67174024935f6e22bae0be088d722e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--ae4889.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--872da7",
@@ -10033,11 +10117,15 @@
    "titol": "Estat execució despeses tercer trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/489-2021execuciodespeses3t-1644839422.pdf?1644839435",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/489-2021execuciodespeses3t-1644839422.pdf?1644839435",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/489-2021execuciodespeses3t-1644839422.pdf?1644839435 (https://www.riudellots.cat/uploads/imagenes/489-2021execuciodespeses3t-1644839422.pdf?1644839435: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 6891,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "ad6a7a32559d803bc60716a85f71843e8d2a2ad5bc4f9d0f8d14875bfa199905",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--872da7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--143525",
@@ -10047,11 +10135,15 @@
    "titol": "Estat execució despeses quart trimestre",
    "url": "https://www.riudellots.cat/uploads/imagenes/490-2021execuciodespeses4t-1644839435.pdf?1644839435",
    "data": null,
-   "pdf": null,
+   "pdf": "https://www.riudellots.cat/uploads/imagenes/490-2021execuciodespeses4t-1644839435.pdf?1644839435",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.riudellots.cat/uploads/imagenes/490-2021execuciodespeses4t-1644839435.pdf?1644839435 (https://www.riudellots.cat/uploads/imagenes/490-2021execuciodespeses4t-1644839435.pdf?1644839435: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 7058,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "7dae6a4e32f6e15e1d79c64ce5a3c6a941c517b3c315157d9671950bc071beb8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--143525.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6fed31",
@@ -10061,11 +10153,16 @@
    "titol": "Estat execució ingressos primer trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/352-excecucioingressos1t-1614276351.pdf?1614276453",
    "data": null,
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/352-excecucioingressos1t-1614276351.pdf?1614276453",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/352-excecucioingressos1t-1614276351.pdf?1614276453 (https://riudellots.cat/uploads/imagenes/352-excecucioingressos1t-1614276351.pdf?1614276453: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1702,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "09326ecf0920a1ab264e08441c9a92c8a2600dbc9d9fba312b4e973edac93037",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6fed31.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--18e345",
@@ -10075,11 +10172,16 @@
    "titol": "Estat execució ingressos segon trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/353-excecucioingressos2t-1614276368.pdf?1614276453",
    "data": null,
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/353-excecucioingressos2t-1614276368.pdf?1614276453",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/353-excecucioingressos2t-1614276368.pdf?1614276453 (https://riudellots.cat/uploads/imagenes/353-excecucioingressos2t-1614276368.pdf?1614276453: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1019,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "e7bd6a79219fe2b07c229f8432945fc9b6798edf7820cdd93d0bc99783a016ec",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--18e345.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a92431",
@@ -10089,11 +10191,16 @@
    "titol": "Estat execució ingressos tercer trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/357-execucioingressos3t-1614276435.pdf?1614276453",
    "data": null,
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/357-execucioingressos3t-1614276435.pdf?1614276453",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/357-execucioingressos3t-1614276435.pdf?1614276453 (https://riudellots.cat/uploads/imagenes/357-execucioingressos3t-1614276435.pdf?1614276453: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1724,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "f4b08624aed99f7534c74a43cc8f045281fd3b8694808c374eefe5bc38db4fce",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a92431.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b3e412",
@@ -10103,11 +10210,16 @@
    "titol": "Estat execució ingressos quart trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/358-execucioingressos4t-1614276453.pdf?1614276453",
    "data": null,
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/358-execucioingressos4t-1614276453.pdf?1614276453",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/358-execucioingressos4t-1614276453.pdf?1614276453 (https://riudellots.cat/uploads/imagenes/358-execucioingressos4t-1614276453.pdf?1614276453: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1896,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "901b8b39617b40e9f09c6a2c64b1e97610a4eb1f1a7abb707a9c47aabd94bd4e",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b3e412.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f16890",
@@ -10131,11 +10243,16 @@
    "titol": "Estat execució despeses segon trimestre",
    "url": "https://riudellots.cat/uploads/imagenes/354-execuciodespeses2t-1614276386.pdf?1614276453",
    "data": null,
-   "pdf": null,
+   "pdf": "https://riudellots.cat/uploads/imagenes/354-execuciodespeses2t-1614276386.pdf?1614276453",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://riudellots.cat/uploads/imagenes/354-execuciodespeses2t-1614276386.pdf?1614276453 (https://riudellots.cat/uploads/imagenes/354-execuciodespeses2t-1614276386.pdf?1614276453: riudellots.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 5163,
+   "pagines": 11,
+   "extraccio": "ocr",
+   "sha256": "8a053f4d1d2c1bc0184bece0e3c82af221508d31b17e8bfe3647f633a734b2f3",
+   "format": "pdf",
+   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5eaf42.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a38060",
@@ -18588,5 +18705,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--cfe135.md"
   }
  ],
- "pendents": 407
+ "pendents": 368,
+ "en_curs": true
 }
