@@ -1,0 +1,1648 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--4e991b"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08208"
+titol: "Text Refós Bases Pressupost (Maig 2016)"
+url: "https://santestevesesrovires.eadministracio.cat/preview-document/b7d53923-0d1f-4c63-b197-0f51865c9f6e"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg5bySPvtHA-bGy2LrUSC1QNaDU7rm2PYqsmKwuiZPj67CPnFVA6OXB4ZrYYdBOJ22xBcahb6P1Bdm4H3A-xDMwUoP4xjQz8vLQM8EsZSYY5pmrBvekd5MQJJ5Lykdwz0KATSdfdbYeaPu5RzfhERbw.pdf"
+pagines: 30
+paraules: 12252
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+8
+
+Ajuntament de
+Sant Esteve Sesrovires
+
+TEXT REFÓS DE LES BASES
+D'EXECUCIÓ DEL
+PRESSUPOST MUNICIPAL
+PER A L'EXERCICI 2015, PRORROGAT
+PER A L'EXERCICI DE 2016
+
+Ajuntament de Sant Esteve Sesrovires
+Societat Mercantil Municipal "Serveis Municipals Sant Esteve Sesrovires, S.L.U."
+
+<!-- pàgina 2 -->
+
+Índex
+
+Capítol I. Normes generals
+
+1.
+. Normativa general
+
+. Abast del pressupost general
+
+. Estructura pressupostària
+
+. Vinculacions jurídiques
+
+. Informació sobre execució pressupostària
+
+aus uN
+
+co NI
+
+1. Àmbit i abast del pressupost general
+Àmbit d'aplicació i vigència
+
+2. Modificacions de Crèdit
+
+. Tramitació de les modificacions de crèdit
+. Aprovació de les modificacions de crèdit
+. Incorporació de romanents de crèdit
+
+Capítol II. Execució del pressupost de despeses
+
+1. Normes generals
+
+10. Anualitat pressupostària
+11. Situació dels crèdits pressupostaris
+12. Competències dels òrgans de govern
+
+13.
+
+Fases de la gestió de la despesa
+
+14. Documents justificatius de reconeixement de la despesa
+
+15.
+
+Tramitació i aprovació de factures
+
+16. Projectes de despesa
+
+17. Despeses amb finançament afectat
+
+18. Compromisos de despesa amb caràcter plurianual
+19. Pagaments a justificar
+
+20. Provisions de fons
+
+21. Bestretes de caixa fixa
+
+22. Suport dels registres comptables
+
+23. Rectificació d'errades
+
+24. Prescripció d'obligacions
+
+25.
+
+2. Despeses de personal
+Retribucions del personal i dels càrrecs electes
+
+26. Indemnitzacions per raó del servei
+
+27. Retribucions dels membres de la Corporació
+
+28. Indemnitzacions per assistència a òrgans col-tegiats
+29. Aportacions als grups municipals i regidor
+
+Capítol III. Execució del pressupost d'ingressos
+
+30. Normes generals
+
+31. Comptabilització dels ingressos
+32. Aplicació dels ingressos
+
+33. Transferències i subvencions
+
+34. Drets econòmics de baixa quantia
+35. Operacions de crèdit
+
+2
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 83 771 30 17 - Fax 93 771 31 20 J ajuntamentesesrovires.cat - vinv.sesrovires.cat
+
+J
+
+<!-- pàgina 3 -->
+
+Capitol IV. Tresoreria
+
+36. Pla de disposició de fons
+
+37. Pagament de les obligacions
+38. Perceptors dels pagaments
+39. Fiances i dipòsits
+
+Capítol V. Organismes i entitats municipals
+
+40. Àmbit d'aplicació
+
+41. Gestió pressupostària
+42. Comptes anuals
+
+43. Contractació
+
+44. Endeutament
+
+Capítol VI. Liquidació del pressupost i comptes
+45. Liquidació del pressupost
+46. Compte general
+
+Capítol VII. Control i fiscalització
+
+47. Àmbit i competències
+
+48. Funció interventora
+
+49. Omissió de la intervenció
+
+50. Fiscalització prèvia de drets i ingressos
+51. Control financer
+
+Disposicions addicionals (1a, 2a)
+
+3
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona I Tel. 93 771 30 17 - Fax 93 771 31 20/ ajuntamentesesrovires.cat - vvvvvv.sesrovires.cat
+
+<!-- pàgina 4 -->
+
+CAPÍTOL I. NORMES GENERALS
+1. ÀMBIT Il ABAST DEL PRESSUPOST GENERAL
+
+1. Àmbit d'aplicació i vigència
+
+Les bases d'execució del pressupost municipal general per a l'exercici 2015 seran d'aplicació al
+pressupost de l'Ajuntament de Sant Esteve Sesrovires i de la Societat Mercantil Municipal
+"Serveis Municipals de Sant Esteve Sesrovires, S.L." i tindran la mateixa vigència que el
+pressupost i la seva possible pròrroga, si procedeix.
+
+2. Normativa general
+L'aprovació, gestió i liquidació del pressupost general s'haurà d'ajustar a la seguent normativa:
+
+e — Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local (LRBRL).
+
+e RDL 2/2004, de 5 de març, pel qual s'aprova el text refós de la Llei reguladora de les
+hisendes locals (LRHL).
+RD 500/1990, de 20 d'abril, que desenvolupa el títol VI de la LRHL (RP).
+
+e Ordre ministerial, de 20 de setembre de 1989, per la que s'estableix l'estructura dels
+pressupostos de les entitats locals (EPEL).
+
+e Instrucció de comptabilitat per a l'administració local, aprovada per l'Ordre
+HAP/1781/2013, de 20 de setembre.
+
+e Llei orgànica 2/2012, de 27 d'abril, d'estabilitat pressupostària i sostenibilitat
+financera, i
+
+e al que preveuen aquestes Bases.
+
+Amb caràcter supletori serà d'aplicació la Llei 47/2003, de 26 de novembre, general
+pressupostària (LGP) i el RD 2188/1995, de 28 de desembre, què desenvolupa el règim de
+control intern exercit per la intervenció general de l'Estat.
+
+En les parts que li són d'aplicació també regirà el Real Decret Legislatiu 3/2011, de 14 de
+novembre, pel qual s'aprova la llei de contractes del sector públic (LCSP), la Llei 7/2007, de 12
+d'abril, de l'Estatut bàsic de l'empleat públic (EBEP) i la resta de normativa aplicable.
+
+I, per últim, també serà d'aplicació a la societat mercantil municipal el RD 1514/2007, de 16 de
+novembre, pel que s'aprova el Pla General de Comptabilitat, i tota la normativa de la mateixa
+matèria.
+
+3. Abast del pressupost general
+El pressupost municipal general de l'Ajuntament de Sant Esteve Sesrovires per a l'exercici 2015
+està integrat per:
+
+a) El pressupost del mateix Ajuntament.
+
+b) L'estat de previsió d'ingressos i despeses de la societat mercantil municipal "Serveis
+Municipals de Sant Esteve Sesrovires, S.A."
+
+4
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona l Tel. 93 771 30 17 - Fax 93 771 31 20 / ajuntamentesesrovires.cat - vevyv.sesrovires.cat
+
+<!-- pàgina 5 -->
+
+7
+Ú
+/,
+Es
+a
+
+É
+LS
+
+
+Els seus imports són els segúents:
+
+Entitat
+
+Despeses
+
+Ingressos
+
+Ajuntament —Sant — Esteve
+Sesrovires
+
+11.651.015,02 €
+
+11.651.015,02 €
+
+Serveis Municipals de Sant
+Esteve Sesrovires, S.L.
+
+1.892.185,48 €
+
+1.892.185,48 €
+
+TOTALS
+
+13.543.200,50 €
+
+13.543.200,50 €
+
+4. Estructura pressupostària
+
+Les aplicacions pressupostàries de despeses venen definides per tres nivells de classificació:
+
+a) Quatre dígits de classificació orgànica en funció de la gestió de la despesa d'acord
+amb les àrees de gestió en què està organitzat l'Ajuntament.
+
+b) Tres dígits per la classificació de programes d'acord amb la finalitat dels crèdits que
+són àrea de despesa, política de despesa i grup de programes.
+
+c) Sis dígits corresponents a la classificació econòmica que són capítol, article,
+concepte, els dos darrers dígits del subconcepte i l'últim que defineix l'aplicació
+
+pressupostària.
+
+Les àrees sobre les quals s'organitza l'activitat de l'Ajuntament de Sant Esteve Sesrovires són:
+
+AJUNTAMENT
+Àrea d'activitat Classificació
+orgànica
+Alcaldia i òrgans de govern 1511
+Cultura 1521
+Benestar Social, Gent Gran i Dona 1524
+Joventut 1529
+Educació i Infància 1522
+Barris — Serveis Exteriors 1552
+Barris 1528
+Medi Ambient — Serveis Territorials 1542
+Salut 1525
+Administració General, Gerència i S. Jurídics 1513
+Secretaria - Intervenció 1565
+Serveis Econòmics 1562
+Premsa i comunicació 1512
+Recursos Humans 1561
+Tic i Noves Tecnologies 1564
+Serveis Territorials — Obres i Serveis 1541
+Promoció Econòmica 1526
+Comerç, Acció Turística, Formació i Ocupació 1527
+Via Pública i Mobilitat 1544
+Serveis Externs i Manteniment 1551
+Seguretat Ciutadana - Policia Local 1563
+J Esports 1531
+Participació i Civisme 1523
+
+5
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 j ajuntamentebsesrovires.cat - vvvvv.sesrovires.cat
+
+<!-- pàgina 6 -->
+
+Administració Servei a la persona I 1520 1
+
+L'aplicació pressupostària, definida per la conjunció de la classificació orgànica, funcional i
+econòmica, constitueix la unitat bàsica d'informació sobre la qual s'efectuarà el registre
+comptable dels crèdits i les seves modificacions.
+
+Les previsions de l'estat d'ingressos s'han classificat econòmicament distingint capítols,
+articles, conceptes i subconceptes, i l'últim que defineix l'aplicació pressupostària.
+
+5. Vinculacions jurídiques
+
+Els crèdits per a despeses es destinaran exclusivament a ja finalitat específica per a la qual han
+estat autoritzats en el pressupost general o per a les seves modificacions degudament
+aprovades, i tindran caràcter limitatiu i vinculant. No podran adquirir-se compromisos de
+despesa en quantia superior a l'import d'aquests crèdits, essent nuls de ple dret els acords,
+resolucions i actes administratius que infringeixin l'expressada norma, sense perjudici de les
+responsabilitats que se'n puguin derivar.
+
+El compliment d'aquesta limitació es verificarà al nivell de vinculació jurídica seguent:
+a) Respecte a la classificació per programes, l'àrea de despesa.
+b) Respecte a la classificació econòmica, l'article.
+
+Tindran caràcter vinculant a nivell d'aplicació pressupostària els crèdits que recullin
+subvencions nominatives o projectes amb finançament afectat i la incorporació de romanents
+de crèdit.
+
+No es considerarà modificació de crèdit la creació d'una nova aplicació pressupostària dins
+d'un nivell de vinculació jurídica, que no suposi variació quantitativa d'aquesta, sinó únicament
+una major definició del concepte econòmic.
+
+Sense modificar l'import total de l'aplicació pressupostària es podrà variar justificadament
+l'import, en més o en menys, dels projectes detallats en el pla d'inversions, així com el seu
+finançament, llevat que per les seves característiques això no sigui possible. Així mateix, en el
+cas que en una aplicació hi figurin projectes genèrics, es podran desglossar en projectes
+concrets referits a la mateixa finalitat.
+
+6. Informació sobre execució pressupostària
+
+En compliment de l'article 207 de la LRHL i les Regles 105 i 106 de la ICAL, la intervenció
+municipal presentarà al Ple de l'Ajuntament per conducte de l'Alcaldia, per semestres vençuts,
+informació sobre l'execució dels pressupostos i el moviment i situació. de tresoreria de
+l'Ajuntament i de la societat mercantil municipal "Serveis Municipals de Sant Esteve Sesrovires,
+
+Amb aquesta finalitat, l'Àrea de Serveis Econòmics elaborarà i trametrà semestralment a la
+intervenció municipal els documents informatius adaptats, i que tindrà la seguent estructura:
+1. Informació sobre l'execució del pressupost d'ingressos corrent que comprendrà:
+a) Previsions inicials, modificacions i previsions definitives.
+b) Drets reconeguts nets.
+c) Baixes netes.
+d) Recaptació bruta, devolucions d'ingressos i recaptació neta.
+
+6
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona ( Tel. 93 771 30 17 - Fax 93 771 31 20 ( ajuntamentQsesrovires.cat - veyvvy.sesrovires.cat
+
+<!-- pàgina 7 -->
+
+e) Pendent de cobrament.
+
+f) Percentatge que representen els drets reconeguts nets respectes a les previsions
+definitives i la recaptació neta respecte als drets reconeguts nets.
+
+2. Informació sobre l'execució del pressupost de despeses de l'exercici corrent que
+
+comprendrà:
+
+a) Crèdits inicials, modificacions i crèdits definitius.
+
+b) Retencions de crèdit, despeses autoritzades, despeses compromeses, obligacions
+netes, pagaments ordenats i pagaments efectius.
+
+c) Percentatge que representen les despeses compromeses respecte als crèdits
+definitius, les obligacions reconegudes netes respecte als crèdits definitius i els
+pagaments realitzats respecte a les obligacions reconegudes netes.
+
+3. Informació sobre els moviments i la situació de la tresoreria, que comprendrà:
+a) Existència inicial a 1 de gener.
+b) Cobraments i pagaments del període.
+c) Existència neta de la tresoreria.
+d) Pendent de cobrament i pendent de pagament.
+e) Superàvit o dèficit de la tresoreria.
+
+2. MODIFICACIONS DE CRÈDIT
+
+7. Tramitació de les modificacions de crèdit
+
+Quan s'hagi de realitzar una despesa específica i determinada que no pugui demorar-se fins a
+l'exercici seguent i que excedeixi del nivell de vinculació jurídica disponible, es tramitarà un
+expedient de modificació pressupostària amb subjecció a les normes fixades en la LRHL i el RP.
+
+Qualsevol modificació de crèdits exigeix, a efectes de la seva tramitació, el lliurament a la
+intervenció d'una proposta raonada de l'àrea gestora de la despesa a proposta del Regidor
+d'economia i hisenda amb informe de l'interventor municipal. L'expedient se sotmetrà a
+l'aprovació de l'òrgan competent, d'acord amb el que s'estableix en aquestes Bases.
+
+En el cas que l'expedient de modificació de crèdits impliqui la recurrència de despeses en
+exercicis futurs, incloses les despeses de personal, l'informe d'intervenció inclourà una anàlisi
+d'impacte pressupostari.
+
+Sense perjudici del número de registre que correspongui a l'expedient oportú i del tipus de
+modificació, cada expedient de modificació de crèdits es numerarà amb un número correlatiu.
+
+Per part de la intervenció municipal es podrà establir la utilització de models normalitzats.
+
+8. Aprovació de les modificacions de crèdit
+Els òrgans competents per a l'aprovació de les modificacions de crèdit seran els seguents:
+
+a) Per als crèdits extraordinaris, que es refereixin a despesa concreta, no prevista o
+inajornable, i finançats amb romanent de tresoreria, majors ingressos previstos,
+anul-lació o baixa d'altres crèdits i operacions de crèdit, i suplements de crèdit, que es
+refereixen a despesa concreta, inajornable, no ampliable o amb crèdit insuficient, i
+finançats amb romanent de tresoreria, majors ingressos previstos, anul-lació o baixa
+d'altres crèdits i operacions de crèdit: Ple municipal.
+
+7
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona I Tel. 93 771 30 17 - Fax 93 771 31 20 ( ajuntamentgèsesrovires.cat - vevy.sesrovires.caf
+
+<!-- pàgina 8 -->
+
+a
+
+b) Per a les transferències de crèdit que afectin a partides de diferents grups de funció,
+excepte quan es tracti d'altes i baixes que afectin a crèdits del capítol primer: Ple
+municipal.
+
+c) Per a laresta de transferències de crèdit: Junta de Govern Local.
+
+d) Per a la generació de crèdits, que es refereixen a ingressos per operacions i finançats
+amb compromisos d'ingrés, drets reconeguts o recaptació: Junta de Govern Local.
+
+e) Per a l'expedient d'incorporació de romanents, que es refereixin a romanents de
+crèdits segons l'article 182 del RDL 2/2004, i finançats amb romanent de tresoreria,
+majors ingressos previstos o compromisos d'ingressos: Junta de Govern Local.
+
+D'acord amb l'article 179 de la LRHL, les modificacions de crèdits indicades en els apartats a) i
+b) anteriors seguiran les normes sobre informació, reclamacions, recursos i publicitat
+establertes per a l'aprovació del pressupost general.
+
+Les modificacions de crèdit aprovades per un òrgan diferent al Ple són executives des de
+l'acord d'aprovació.
+
+9. Incorporació de romanents de crèdit
+Finalitzat l'exercici, la intervenció municipal elaborarà un estat que comprengui els romanents
+de crèdit, segons allò previst a l'article 47.1 del RP, sense perjudici del compliment de la
+incorporació obligatòria a què es refereix l'article 47.5 del RP. L'alcalde - president resoldrà
+l'expedient d'incorporació d'aquests romanents de crèdits de l'exercici vigent, en funció dels
+recursos financers existents, amb l'informe previ d'intervenció, i establirà la prioritat
+d'actuacions, atenent en primer lloc el compliment d'obligacions que resultin de compromisos
+de despesa aprovats l'any anterior.
+
+Amb caràcter general, la liquidació del pressupost precedirà a la incorporació de romanents.
+
+Malgrat això, la incorporació de romanents es podrà aprovar abans de la liquidació del
+pressupost, quan es tracti de crèdits pressupostaris amb finançament afectat, o bé, quan es
+tracti de despeses adjudicades a l'exercici anterior, sempre que la intervenció hagi informat
+que la incorporació no produirà dèficit.
+
+La incorporació de romanents es farà mitjançant aplicacions concretes, que s'actualitzaran per
+la intervenció municipal, si s'escau, en el cas que s'haguessin produit alteracions en la
+codificació de la classificació orgànica, de programes i econòmica del pressupost de despesa
+respecte a l'exercici anterior.
+
+CAPÍTOL II. EXECUCIÓ DEL PRESSUPOST DE DESPESES
+1. NORMES GENERALS
+
+10. Anualitat pressupostària
+
+Amb càrrec als crèdits de l'estat de despeses només es podran contreure obligacions derivades
+de despeses realitzades durant l'exercici. No obstant, i amb caràcter excepcional, podran
+aplicar-se als crèdits del pressupost vigent en el moment del seu reconeixement les obligacions
+seguents:
+
+a) L'aprovació de les liquidacions per endarreriments a favor del personal.
+
+8
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 l ajuntamentebsesrovires.cat - vvv.sesrovires.cat
+
+<!-- pàgina 9 -->
+
+b) Les que siguin conseguència de resolucions judicials.
+
+c) Les derivades de compromisos degudament adquirits en exercicis anteriors.
+
+d) Les procedents d'exercicis anteriors com a consequència d'una despesa realitzada i no
+reconeguda amb anterioritat, que no es trobi en el supòsit de l'apartat anterior.
+
+Sempre que existeixi crèdit pressupostari, l'aprovació de les despeses que formen el
+reconeixement de deutes s'efectuarà per la Junta de Govern Local.
+
+11. Situació dels crèdits pressupostaris
+Els crèdits consignats al pressupost de despeses, així com els procedents de les modificacions
+pressupostàries poden trobar-se en qualsevol de les situacions seguents:
+
+a) Crèdits disponibles. El principi general és la disponibilitat de tots els crèdits que
+figuren en el pressupost, amb excepció de les despeses que s'hagin de finançar, total o
+parcialment, mitjançant subvencions, aportacions d'altres institucions o operacions de
+crèdit, que queden en situació de crèdits no disponibles fins que s'acrediti el
+compromís ferm d'aportació per tercers.
+
+b) Crèdits retinguts pendents d'utilització. Quan la naturalesa de la despesa ho
+aconselli, el regidor/a responsable de l'àrea gestora podrà sol-licitar la retenció de
+crèdit en una aplicació pressupostària. Rebuda ta sollicitud, es verificarà per la
+intervenció municipal l'existència de saldo i s'expedirà l'oportuna certificació
+d'existència de crèdit. La retenció de crèdit serà preceptiva quan la seva finalitat sigui
+una posterior transferència de crèdit entre partides que comporti una minoració de la
+consignació pressupostària objecte de retenció, així com abans dela tramitació de
+qualsevol expedient que suposi una despesa.
+
+c) Crèdits no disponibles. Quan el regidor/a responsable d'una àrea gestora consideri
+necessari retenir, totalment o parcialment, crèdit d'una aplicació pressupostària, de
+l'execució de la qual n'és responsable, haurà de formular proposta raonada a l'alcalde -
+president, qui sotmetrà aquesta proposta a la Junta de Govern Local, previ informe de
+fa intervenció municipal.
+
+Amb càrrec at saldo declarat no disponible no es poden acordar autoritzacions de despeses ni
+transferències i el seu import no podrà ser incorporat al pressupost de l'exercici seguent.
+
+12. Competències dels òrgans de govern
+
+El règim de competències per a l'autorització de despeses és l'establert a la LRBRL, la LCSP,
+sense perjudici de les delegacions que pugui efectuar l'alcalde - president a la Junta de Govern
+Local, als tinents d'alcalde i als regidors/res delegats/des.
+
+De conformitat amb el que preveu la disposició addicional segona de ta LCSP, correspon a
+l'alcaldia, la contractació d'obres, subministraments, serveis, gestió de serveis públics,
+contractes administratius especials i contractes privats quan el seu import no superi el 1096
+dels recursos ordinaris del pressupost ni, en qualsevol cas, els 6.000.000 €, inclosos els de
+caràcter plurianual quan la seva durada no sigui superior a quatre anys, sempre que l'import
+acumulat de totes les seves anualitats no superi el percetatge indicat, relatiu als recursos
+ordinaris del pressupost del primer exercici, ni a la quantia assenyalada.
+
+Així mateix, correspon a l'alcaldia l'adjudicació de concessions sobre els béns de les mateixes i
+l'adquisició de béns immobles i drets subjectes a la legislació patrimonial, sempre i quan, que
+
+9
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 83 771 30 17 - Fax 93 771 31 20 l ajuntamentGsesrovires.cat - vrvvyv.sesrovires.cat
+
+<!-- pàgina 10 -->
+
+. Sant Esteve Sesrovires
+
+el seu valor no sigui superior al 1096 del recursos ordinaris del pressupost ni l'import de
+3.000.000,00 €, així com l'alineació de patrimoni, quan el seu valor no superi el percentatge ni
+les quantia indicada.
+
+Correspon al Ple les competències com òrgan de contractació respecte dels contractes no
+mencionats a l'apartat anterior que celebri l'entitat local.
+
+Així mateix, correspon al Ple l'adjudicació de concessions sobre els béns de la Corporació i
+l'adquisició de béns immobles i drets subjectes a legislació patrimonial, així com l'alineació del
+patrimoni quan no estigui atribuida a l'Alcalde — president, i dels béns declarats de valor
+històric o artístic independentment del seu valor.
+
+13. Fases de la gestió de la despesa
+La gestió del pressupost s'executarà d'acord amb les fases d'execució del pressupost de
+despeses establertes als articles 52 a 68 del RP.
+
+Fase Document
+Autorització de la despesa A
+Disposició de la despesa D
+Reconeixement de l'obligació 8)
+Ordenació del pagament P
+
+Els expedients d'autorització de despeses s'iniciaran amb la proposta justificada de l'àrea
+gestora, la conformitat de l'Àrea de Serveis Econòmics, a nivell pressupostari i de tresoreria, i
+amb el vist-i-plau del Regidor/a competent i haurà de ser aprovada per l'òrgan de govern
+competent de l'Ajuntament i de la societat mercantil municipal "Serveis Municipals Sant
+Esteve Sesrovires, S.L.".
+
+Un cop conegut el tercer i l'import exacte de les despeses es tramitarà el document comptable
+D. Tots els documents comptables D, han de portar degudament complimentades les dades
+segúents: nom complert de la persona física o jurídica, NIF, adreça, import i compte bancari
+on realitzar el pagament. Quan a l'inici de l'expedient de despesa es coneguin el nom del
+perceptor i la quantia exacta, s'acumularan les fases d'autorització i disposició tramitant-se el
+document comptable AD.
+
+El reconeixement de despeses, fase ADO o O, correspon a l'òrgan de govern de cada entitat
+municipal.
+
+Amb caràcter general, l'ordenació de pagaments s'efectuarà mitjançant relacions d'ordres de
+pagament elaborades per la tresoreria municipal. La relació numerada i amb tots els elements
+identificatius dels manaments de pagament individuals estarà signada per l'ordenador de
+pagaments, per l'interventor i la tresoreria i substituirà als manaments individuals. Un cop
+autoritzada la relació, es procedirà al seu pagament efectiu per la tresoreria municipal.
+
+En determinades situacions es podran acumular: vàries fases de les enumerades anteriorment.
+Entre d'altres, podran donar-se els seguents casos d'acumulació de fases:
+
+a) Autorització-disposició (AD): Despeses plurianuals, per l'import de l'anualitat compromesa,
+contractes de tracte successiu (neteja, recollida d'escombraries, aportacions societats
+
+10
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona ( Tel. 93 771 30 17 - Fax 93 771 31 20 J ajuntamentEsesrovires.cat - vvvvye.sesrovires.caft
+
+<!-- pàgina 11 -->
+
+municipals, arrendaments, contractes de subministrament (aigua, electricitat, telèfon,
+carburants), subvencions nominatives, despeses de personal i quotes seguretat social,
+subvencions grups polítics i contractes menors.
+
+b) Autorització-disposició-obligació (ADO): Quotes d'amortització i interessos d'operacions de
+crèdit, interessos de demora i altres despeses financeres, despeses derivades de resolucions
+judicials, dietes i despeses de locomoció, pagaments a justificar, bestretes reintegrables al
+personal, despeses de quantia inferior a 500,00 € i despeses reconegudes per conversió
+administrativa.
+
+En els casos d'imports estimats se substituirà l'AD per una retenció de crèdit a l'inici de
+l'exercici, per l'import estimat de la despesa, amb l'objectiu d'assegurar la reserva de crèdit
+corresponent, tramitant el document ADO sobre l'esmentada retenció a la presentació de les
+factures corresponents.
+
+14. Documents justificatius de reconeixement de la despesa
+
+Tos els actes de reconeixement d'obligació han de portar annex el document acreditatiu de la
+realització de la prestació o del dret del creditor, segons procedeixi. A tal efecte els documents
+que justifiquin la realització de la despesa seran:
+
+a) En les despeses de personal, les nòmines mensuals. Les nòmines s'expediran en
+base a un expedient justificatiu on s'acreditarà pel cap de recursos humans l'efectiva
+prestació de serveis del personal relacionat i les variacions respecte al mes anterior.
+
+b) Les despeses relatives a dietes i locomoció es reconeixeran mitjançant el model
+establert per la intervenció municipal, amb els documents acreditatius que en cada cas
+corresponguin.
+
+c) Les quotes de seguretat social queden justificades mitjançant les liquidacions
+corresponents.
+
+d) Per a tes despeses del capítol Il, compra de béns i serveis, s'exigirà amb caràcter
+general la presentació de la factura electrònica, en virtut de la Llei 25/2013, de 27 de
+desembre, d'impuls de ia factura electrònica i creació del registre comptable de
+factures del Sector Públic.. Tanmateix, s'exigirà amb caràcter general factura
+electrònica per a les despeses d'inversió, capítol VI, conjuntament amb la certificació
+de la despesa d'inversió, quan s'escaigui.
+
+e) Per a les despeses financeres, capítols III i IX, el justificant serà la liquidació bancària
+de cada operació financera.
+
+f) Per a les transferències, corrents o de capital, capítols IV i VII, es requerirà justificació
+de la despesa de conformitat amb el que s'estableix en aquestes bases.
+
+g) La concessió de bestretes al personal, capítol VIII, requerirà la corresponent
+resolució administrativa.
+
+h) En els supòsits no contemplats expressament, qualsevol altre document que acrediti
+fefaentment el reconeixement de l'obligació.
+
+11
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 J ajuntamentesesrovires.cat - vrvvyv.sesrovires.cat
+
+<!-- pàgina 12 -->
+
+Val a dir, que en relació a l'ús i presentació de factures electròniques a partir del 15 de gener
+de 22015, la pròpia llei 25/2013, de 27 de desembre, estableix que resten obligats: tes
+societats anònimes, les societats de responsabilitat mitada, les persones jurídiques i entitats
+sense personalitat jurídica que no tinguin nacionalitat espanyola, els establiments permanents
+i sucursals d'entitats no residents al territori espanyol segons la normativa tributària, les
+unions temporals d'empreses (UTE) i les agrupacions d'interès econòmic, agrupacions
+d'interès econòmic europea, els fons de pensions, els fons de capital de risc, els fons
+d'inversions, els fons d'utilització d'actius, els.fons de regularització del mercat hipotecari, els
+fons de titulització hipotecaria o els fons de garantia d'inversions.
+
+No obstant, l'Ajuntament de Sant Esteve Sesrovires excloure de l'obligació de facturació
+electrònica a les factura d'import inferior a 5.000,00 €.
+
+15. Tramitació i aprovació de factures
+
+Les factures s'han de presentar per mitjans telemàtics al registre general de l'Ajuntament, què
+les trametrà, una vegada registrades, a la intervenció municipal. D'acord amb el RD
+1496/2003, de 28 de novembre, per tal que es procedeixi a la seva aprovació i posterior
+pagament, les factures han de tenir com a mínim les dades seguents:
+
+a) identificació correcta de les dades fiscals del proveidor i de l'Ajuntament de Sant
+Esteve Sesrovires i/o Serveis Municipals de Sant Esteve Sesrovires, S.L., segons a qui
+s'hagi prestat el servei, obra, etc.
+
+b) Lloc i data de l'expedició.
+
+c) Número de la factura.
+
+d) Descripció de l'obra, servei o subministrament realitzat.
+
+e) Departament de l'Ajuntament que ha efectuat l'encàrrec.
+
+f) Import de la factura, amb el desglossament de la base imposable, l'IVA i el total.
+
+En el cas que les factures no continguin correctament les dades indicades anteriorment, es
+faculta a la intervenció municipal perquè demani directament als proveidors la informació que
+hi manqui i, en el cas que això no sigui possible, retorni les factures indicant el motiu.
+
+Una vegada comprovades i registrades les factures en el mòdul informàtic de la intervenció
+municipal es faran arribar a l'àrea gestora de la despesa perquè puguin ser conformades pel
+tècnic responsable del seguiment del contracte, amb el vistiplau de la gerència. La signatura
+en el document de la factura implica que l'obra, servei o subministrament s'ha fet d'acord amb
+les condicions contractuals que s'hagin pogut establir, inclòs el preu, i la recepció de
+conformitat.
+
+Les certificacions d'obra, expedides pel seu director, portaran adjuntes les corresponents
+factures amb els requisits indicats anteriorment. La Junta de Govern Local podrà aprovar un
+model de certificació per a la seva utilització obligatòria en les obres que realitzi l'Ajuntament.
+
+Queden excloses del tràmit anterior les factures derivades de contractes d'arrendament
+d'immobles, ja que el seu reconeixement s'entén directament derivat del contracte aprovat i
+fins a la seva modificació o finalització. No obstant això, per part de la intervenció municipal es
+verificarà que els imports facturats s'ajustin al que es preveu contractualment.
+
+12
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 98 771 30 17 - Fax 93 771 31 20 l ajuntamentesesrovires.cat - vimv.sesrovires.cat
+
+<!-- pàgina 13 -->
+
+En el termini màxim de 10 dies, a comptar des de la data de recepció per part del servei gestor,
+les factures s'han de retornar a intervenció, als efectes de la seva fiscalització i
+comptabilització. Quan no correspongui la conformitat, el responsable del seguiment del
+contracte trametrà un escrit a la intervenció municipal on s'exposaran les causes i,
+simultàniament, realitzarà les gestions pertinents amb el proveidor. La intervenció municipal
+retornarà la factura al proveidor indicant el motiu i el nom del responsable del servei gestor.
+
+En el tràmit de fiscalització documental de la despesa, la intervenció haurà de verificar la
+suficiència probatòria dels justificants, la seva regulació formal, l'exactitud aritmètica, la
+conformitat atorgada pel tècnic responsable establert per a la seva conformitat, amb el
+vistiplau de la gerència corresponent, i la seva aplicació als compromisos de despesa aprovats.
+
+Si l'informe de fiscalització és de conformitat, el reconeixement de la despesa es considerarà
+justificat i es procedirà a la seva aprovació. En cas contrari, se suspendrà la tramitació de
+l'expedient fins que el reparament sigui esmenat per l'òrgan gestor o, en el cas de no estar
+d'acord amb aquest òrgan, es resoldrà la discrepància per l'alcalde - president.
+
+Les factures es podran presentar en format electrònic d'acord amb la normativa reguladora
+d'aquesta matèria.
+
+16. Projectes de despesa
+
+Tindran la consideració de projectes de despesa els projectes d'inversió inclosos en l'annex
+d'inversions que acompanya al pressupost, les despeses amb finançament afectat i qualsevol
+altra unitat de despesa pressupostària sobre la qual es vulgui efectuar un seguiment i control
+individualitzat.
+
+Tot projecte de despeses dotat pressupostàriament tindrà un únic agent finançador. En cas
+que un projecte de despeses d'inversió estigui finançat amb diferents agents finançadors, es
+crearan tantes referències pressupostàries de despeses com tipus d'ingressos les financin.
+
+17. Despeses amb finançament afectat
+
+Són despeses amb finançament afectat aquelles que per les seves característiques o per
+prescripció legal es financen amb aportacions o ingressos específics que tenen una relació
+objectiva i directa amb la despesa a finançar, d'acord amb la normativa vigent, com ara
+subvencions, contribucions especials, quotes d'urbanització i operacions de crèdit.
+
+En la tramitació de les despeses amb finançament afectat ha de quedar acreditada la
+disponibilitat de la totalitat de les línies de finançament establertes.
+
+18. Compromisos de despesa amb caràcter plurianual I
+Podran adquirir-se compromisos de despesa que hagin d'estendre's a exercicis posteriors, en
+els termes i condicions establerts en l'article 174.2 de la LRHL i 94.2 de la LCSP.
+
+Així mateix, la tramitació dels expedients de despesa podrà ultimar-se, incloent-hi l'adjudicació
+i formalització del corresponent contracte, encara que la seva execució hagi d'iniciar-se en
+l'exercici seguent. Amb aquests efectes els plecs de clàusules administratives particulars o
+acords corresponents hauran de sotmetre la seva adjudicació a la condició suspensiva
+d'existència de crèdit adequat i suficient per a finançar les obligacions que es derivin del
+contracte dins l'exercici corresponent.
+
+13
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 l ajuntamentQsesrovires.cat - vamv.sesrovires.cat
+
+<!-- pàgina 14 -->
+
+En el cas d'expropiacions, a l'expedient s'hi haurà de determinar, de forma certa o
+aproximada, la quantia prevista així com l'exercici pressupostari-al què previsiblement afectarà
+la despesa.
+
+En aquests casos, la certificació de l'existència de crèdit serà substituida per una certificació on
+es farà constar si existeix normalment crèdit adequat i suficient en el pressupost municipal per
+a la despesa a efectuar.
+
+19. Pagaments a justificar
+
+Tindran el caràcter a justificar les ordres de pagaments que en el moment de la seva expedició
+no es puguin acompanyar de la documentació corresponent, segons allò establert a la
+normativa vigent.
+
+Només podran lliurar-se quantitats a justificar a empleats o membres de la corporació
+municipal. En cap cas es podran expedir ordres de pagament a justificar a perceptors que
+encara no hagin justificat la inversió dels fons rebuts amb anterioritat.
+
+Les ordres de pagaments a justificar seran objecte de control i comptabilització independent, a
+fi que es posi de manifest el deutor del justificant, el concepte pressupostari d'aplicació,
+l'import i la data de lliurament, el venciment per a la justificació, el termini de pròrroga i la
+data del compte justificatiu. El límit quantitatiu de les ordres de pagament a justificar es fixa en
+2.000 €.
+
+Els perceptors dels fons estan obligats a:
+
+a) Destinar la quantitat rebuda exclusivament a la finalitat específica per a la qual ha
+estat autoritzada i per la quantia màxima establerta en la mateixa autorització.
+b) Realitzar la despesa durant l'exercici pressupostari.
+c) Justificar l'aplicació de les quantitats percebudes en un termini màxim de tres mesos
+des de la seva percepció davant la intervenció municipal, i sempre abans del 31 de
+desembre.
+d) Presentar la justificació, d'acord amb el model de compte justificatiu establert per la
+intervenció municipal, i que haurà de contenir:
+1) La relació detallada de factures pagades.
+2) Les factures i resta de justificants originals, correctament expedits i
+conformats, que demostrin l'aplicació dels fons lliurats, amb el justificant o
+document que acrediti el seu pagament.
+3) En el seu cas, la carta de pagament del reintegrament a la caixa de la
+Corporació del sobrant de la quantitat lliurada.
+
+Vençut el termini sense haver-se presentat el compte justificatiu O en els casos en què es
+detectin deficiències per la intervenció municipal, el perceptor tindrà un termini de 10 dies per
+presentar el compte o esmenar la documentació, segons procedeixi. Esgotat aquest termini,
+s'emetrà un informe adreçat a l'alcalde - president a qui correspondrà emetre l'oportuna
+resolució i, en el seu cas, ordenar l'expedició de la certificació de descobert per tal d'exigir el
+reintegrament per la via de constrenyiment. L'aprovació dels comptes justificatius de les
+despeses a justificar correspon a l'òrgan de govern de cada en municipal.
+
+14
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 / ajuntamenteèsesrovires.cat - vvvvvi.sesrovires.caf
+
+<!-- pàgina 15 -->
+
+20. Provisions de fons.
+Tenen el caràcter de provisió: de fons els lliuraments d'efectiu que s'hagin de fer a compte a
+notaris, procuradors i lletrats.
+
+El proveidor haurà de presentar una minuta de provisió de fons que s'aprovarà, segons les
+previsions establertes a l'article 15, i s'ordenarà el seu pagament, originant un càrrec no
+pressupostari i realitzant, al mateix temps, el corresponent document comptable A. Quan
+arribi la factura corresponent se seguirà el tràmit normal de gestió de la despesa. Si l'import de
+la factura és superior a la provisió de fons feta es pagarà al proveidor la diferència, en cas
+contrari s'haurà de sol-licitar el reintegrament de l'import sobrant.
+
+21. Bestretes de caixa fixa
+
+Les bestretes de caixa fixa són provisions de fons de caràcter no pressupostari i permanent,
+que es realitzen a caixes habilitades, a l'efecte d'atendre pagaments derivats de despeses
+corrents del pressupost de l'exercici que tenen caràcter periòdic o repetitiu, amb posterior
+aplicació al pressupost de l'any en què es produeixin.
+
+L'alcalde — president i/o l'òrgan de govern de les entitats municipals, amb informe previ
+d'intervenció, podrà establir i regular la constitució de bestretes amb una dotació en forma de
+provisió de fons, que serà comptabilitzada com a tal i que s'anirà actualitzant amb reposicions
+de fons que es dotaran a mesura que es vagin justificant les aplicacions pressupostàries a les
+partides corresponents.
+
+La dotació de la bestreta de caixa no podrà superar, en general, la quantia de 3.000 £, llevat de
+casos excepcionals, degudament justificats i aprovats en el decret de constitució, en què es
+prevegi que, per la seva naturalesa i característiques, l'import de les despeses pugui superar la
+xifra esmentada.
+
+S'estableix que les pagadories habilitades perceptores de la bestreta, en la mesura de llur
+necessitat de tresoreria, al menys amb una periodicitat mensuat i necessàriament abans del
+final del mes de desembre de cada any, estaran obligades a rendir comptes de les quantitats
+utilitzades amb les factures dels proveidors i hauran de tramitar les despeses realitzades per
+aquest procediment amb càrrec a les partides pressupostàries corresponents, en la forma que
+determini la intervenció general, i el seu import es destinarà a la reposició de la dotació de
+fons de la bestreta. En cap cas no s'admetran com a justificants de les despeses els albarans de
+compra.
+
+22. Suport dels registres comptables
+
+Tot acte o fet que hagi de causar una anotació comptable haurà d'estar degudament acreditat
+amb el corresponent justificant, en paper o qualsevol mitjà electrònic, informàtic o telemàtic
+sempre que s'asseguri la seva validesa i eficàcia jurídica, que posi de manifest la seva
+realització.
+
+El registre comptable de totes les operacions estarà suportat informàticament en el sistema
+
+d'informació comptable municipal, que serà suport únic i suficient, sense que sigui necessària
+la conservació en format paper.
+
+15
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 J ajuntamentEèsesrovires.cat - vvvvvv.sesrovires.cat
+
+J
+
+<!-- pàgina 16 -->
+
+23. Rectificació d'errades .
+
+. El procediment per a la rectificació d'errades produides en la comptabilització pressupostària o
+financera s'iniciarà per la intervenció municipal i, de conformitat amb els procediments de
+rectificació establerts en cada cas, en funció de l'errada comesa..
+
+24. Prescripció d'obligacions
+
+Transcorreguts els terminis de prescripció d'obligacions reconegudes i ordres de pagament
+(fases O i P), la tresoreria municipal iniciarà la tramitació de l'oportú expedient de prescripció
+que resoldrà l'òrgan competent, prèvia fiscalització de la intervenció municipal.
+
+2. DESPESES DE PERSONAL
+
+25. Retribucions del personal.
+L'aprovació de la plantilla i la relació de llocs de treball aprovada pel Ple suposa l'autorització
+de la despesa derivada de les retribucions bàsiques i complementàries.
+
+El personal laboral i funcionari al servei de l'Ajuntament de Sant Esteve Sesrovires i de la
+societat mercantil municipal es regirà pel seu propi estatut, laboral o funcionari, i pel conveni
+col-lectiu o pacte regulador de tes condicions de treball, respectivament.
+
+D'acord amb l'article 76 i DT3a de l'Estatut de l'empleat públic, transitòriament, els actuals
+grups de classificació s'integren de manera automàtica en els nous grups de classificació
+previstos a l'Estatut, amb les equivalències seguents:
+
+Grup A: Subgrup A1
+Grup B: Subgrup A2
+Grup C: Subgrup C1
+Grup D: Subgrup C2
+Grup E: agrupacions professionals (AP)
+
+Les retribucions bàsiques i complementàries del personal al servei de l'Ajuntament de Sant
+Esteve Sesrovires experimentaran per a l'exercici 2015 el creixement general que es fixi a la
+Llei de pressupostos generals de l'Estat per a aquest exercici.
+
+El que s'estableix anteriorment ha d'entendre's sense perjudici de l'adequació de les
+retribucions que, amb caràcter singular i excepcional, resultin imprescindibles pel contingut
+dels llocs de treball o pel grau de consecució dels objectius fixats a aquests llocs, així com, en el
+seu cas, per l'adequació de les retribucions complementàries quan sigui necessari per
+assegurar que les assignacions a cada lloc de treball mantenen la relació adequada amb el
+contingut d'especial dificultat tècnica, de dedicació, de responsabilitat, de perillositat o de
+penositat.
+
+Les gratificacions per serveis extraordinaris, que tenen caràcter excepcional i només poden
+ésser reconegudes per serveis extraordinaris prestats fora de la jornada normal de treball, se
+satisfaran d'acord amb les previsions contingudes en el conveni laboral o pacte regulador
+corresponent.
+
+Al personal: laboral i al personal eventual, respectant les seves pròpies peculiaritats, se'ls
+aplicarà la mateixa estructura retributiva que al personal funcionari.
+
+16
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona l Tel. 93 771 30 17 - Fax 98 771 31 20 l ajuntamenteesesrovires.cat - veyny.sesrovires.cat
+
+<!-- pàgina 17 -->
+
+26. Indemnitzacions per raó de servei
+
+Les despeses ocasionades per desplaçaments fora del terme municipal, en acompliment de
+deures inherents al càrrec públic o servei que els Regidors per delegació de l'Alcaldia prestin,
+seran indemnitzats segons les seguents normes, degudament justificades:
+
+e Desplaçaments:
+Em: 0,19 €/em
+Dietes:
+Mitja dieta: màxim 30 €
+Completa: màxim 60 €
+Computant-se separadament les despeses de peatge i pàrquing.
+
+27. Retribucions dels membres de la Corporació.
+
+Els membres de la Corporació que desenvolupen el seu càrrec a dedicació exclusiva i, per tant,
+perceben una retribució anual degudament consignada als pressupostos municipals, segons
+l'article 75 de la Llei 7/1985 Reguladora de les Bases de Règim Local, són:
+
+- Sra. M. del Carme Rallo i Casanovas, Alcaldessa — Presidenta: 43.000,00 €/anuals.
+- Sr. Antonio Centeno López, Regidor: 30.000,00 €/anuals.
+
+Tal i com disposa l'article 75.2 de la Llei 7/1985 Reguladora de les Bases de Règim Local els
+membres de la Corporació que realitzin delegacions de l'alcaldia percebran retribucions pel
+temps de dedicació efectiva a les mateixes. Dites retribucions no podran ser superiors als límits
+que es fixin ales Lleis de Pressupostos Generals de l'Estat segons estableix la normativa de
+règim retributiu dels membres de les Corporacions Locals.
+
+Els membres de la Corporació que desenvoluparan el seu càrrec a dedicació parcial, percebran
+una retribució anual degudament consignada als pressupostos municipals són:
+
+- Sra. M2 Jesús Rodríguez Carrero, Regidora: 10.000,00 €/anuals. —
+dedicació del 3396 de la jornada laboral
+
+- Sra. Elisenda Barberà Pujol, Regidora: 10.000,00 €/anuals. —
+dedicació del 3396 de la jornada laboral.
+
+- Sra. Maria Isabel Mercader i Allué: 10.000,00 €/anuals. —
+
+dedicació del 3396 de la jornada laborat.
+
+Tots queden inclosos al.règim general de la Seguretat Social i les quotes empresarials aniran a
+càrrec de l'Ajuntament, tal i com estableix l'article 75 de la Llei 7/85 Reguladora de les Bases
+de Règim Local"
+
+28. Indemnitzacions per assistència a òrgans col-legiats.
+Les indemnitzacions per assistències que rebran els membres de la Corporació Municipal a
+òrgans col-legiats, a excepció dels membres amb dedicació exclusiva i parcial, són les segúents:
+
+17
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 l ajuntamentéèsesrovires.cat - vvyvvv.sesrovires.cat
+
+<!-- pàgina 18 -->
+
+Òrgan col-legiat Càrrec Import
+Plens ordinaris Presidència 150,00 €
+Regidors 150,00 €
+Plens — extraordinaris — i/o i Presidència 30,00 €
+urgents Regidors 30,00 €
+Junta de Govern Local Presidència 150,00 €
+Tinents d'Alcaldes 150,00 €
+Comissió Informativa General 1 Presidència 150,00 €
+— Plens ordinaris Portaveus vocal 150,00 €
+Comissió Informativa General I Presidència 30,00 £
+— Plens extraordinaris i/o l Portaveus vocal 30,00 €
+urgents
+Comissió Especial de I Presidència 30,00 €
+Comptes Vocals 30,00 €
+Ple en funcions de Junta
+General de la societat manos
+mercantil municipal "Serveis Presidència 0,00 €
+Municipals de Sant Esteve Vocals 0,00 €
+Sesrovires, S.L."
+Plens extraordinaris per a
+l'elecció de membres de : Presidència 0,00 €
+meses de qualsevol tipus j Vocals 0,00 €
+d'elecció
+
+És requisit per a l'acreditament de les quantitats indicades l'efectiva assistència a les sessions
+indicades i recollides al quadre anterior.
+
+29. Aportacions als grups municipals.
+L'aportació econòmica global per als grups polítics municipals queda fixada en 6.000,00 €
+anuals que es distribuirà de ta seguent forma:
+
+1096 igual per a cada grup municipal i resta proporcional al nombre de regidors per grup.
+
+El traspàs dels imports de les aportacions anuals es farà automàticament al compte corrent
+que designi cada grup municipal, i s'efectuarà el 5096 al mes d'abril de cada any i el 5096
+restant durant el darrer trimestre de l'any."
+
+CAPÍTOL ill. EXECUCIÓ DEL PRESSUPOST D'INGRESSOS
+
+30. Normes generals
+
+La gestió, liquidació, inspecció i recaptació dels tributs i altres recursos municipals de dret
+públic, es realitzarà amb estricta subjecció a les disposicions vigents, a l'Ordenança fiscal
+general i a les ordenances fiscals específiques de cada tribut o preu públic.
+
+31. Comptabilització dels ingressos
+
+D'acord amb el que es disposa a la instrucció de comptabilitat vigent, es diferenciaran per a la
+seva comptabilització els drets reconeguts, segons el moment en què es realitzi el
+reconeixement del dret i la forma d'ingrés.
+
+18
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 Í ajuntamentQbsesrovires.cat - vvyvyy.sesrovires.cat
+
+<!-- pàgina 19 -->
+
+Les subvencions i transferències es comptabilitzaran com a compromís d'ingrés en el moment
+de l'acord formal, i el dret reconegut al moment de ser exigible.
+
+El reconeixement de drets relatius a les participacions en tributs de l'Estat es produirà en el
+moment de la recepció efectiva dels fons, excepte en aquells casos en què s'acrediti
+fefaentment el seu reconeixement.
+
+Per als préstecs a concertar, es comptabilitzarà el dret reconegut en el moment en què es
+materialitzi l'ingrés de les disposicions.
+
+Per als ingressos derivats de liquidacions per ingrés directe o per rebut, el reconeixement del
+dret es comptabilitzarà quan s'aprovi la liquidació o padró corresponent. S'exceptuen les
+autoliquidacions que, via contret simultani, es comptabilitzaran en el moment de la seva
+recaptació.
+
+Pel que fa als interessos i altres rendes, el dret reconegut es produirà en el moment de
+l'acreditament de l'ingrés.
+
+32. Aplicació dels ingressos
+
+Qualsevol classe d'ingrés, mentre no es conegui la seva aplicació pressupostària definitiva, serà
+objecte d'aplicació provisional com a ingrés pendent d'aplicació, formalitzada la seva aplicació
+al pressupost un cop es conegui la seva naturalesa.
+
+L'expedició de manaments d'ingrés i la consequent aplicació dels cobraments als conceptes
+corresponents del pressupost d'ingressos es durà a terme en base a la informació que amb
+caràcter, com a màxim, mensual, subministri la tresoreria municipal a la intervenció municipal.
+
+Els manaments d'ingrés s'expediran mitjançant relació que substituirà els manaments
+individuals. La relació numerada i amb tots els elements identificatius dels manaments d'ingrés
+individuals estarà signada per l'interventor i la tresorera.
+
+33. Transferències i subvencions
+
+Els ingressos procedents de transferències i subvencions seran gestionats, fins que es justifiqui
+la inversió i es cobrin, per part dels serveis responsables de l'actuació subvencionada. De
+l'atorgament, del tràmit per a l'obtenció dels fons i de la data de cobrament esperada, se'n
+donarà compte a intervenció i a tresoreria, per a la seva comptabilització i seguiment.
+
+34. Drets econòmics de baixa quantia
+No es practicaran liquidacions, ni s'expediran rebuts quan la quantitat resultant no superi la
+mínima per a cobrir el cost que comporta la seva notificació i recaptació.
+
+En qualsevol cas, no s'emetran liquidacions amb una quota tributària inferior a 10 €, excepte
+en el supòsit d'interessos de demora i de tots aquells ingressos que es satisfan de forma
+simultània a la sol-licitud del servei.
+
+35. Operacions de crèdit
+
+L'Ajuntament i la societat mercantil municipal podran concertar operacions de crèdit en totes
+fes seves modalitats, a curt i llarg termini, així com operacions financeres de cobertura i gestió
+de risc i tipus de canvi, sempre i quan es compleixin les condicions que estableix la LRHL.
+
+19
+
+i Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona J Tel. 93 771 30 17 - Fax 93 774 31 20 l ajuntamentesesrovires.cat - vvvvv.sesrovires.caf
+
+<!-- pàgina 20 -->
+
+Donat que les operacions de crèdit són contractes exclosos de l'àmbit de la LCSP, s'estableix el
+seguent procediment d'adjudicació:
+
+a) Se sollicitaran ofertes a un mínim de tres entitats financeres, en el marc de les
+condicions que s'estableixin per l'Òrgan competent.
+
+b) Les ofertes presentades es qualificaran segons les condiciones sol-licitades i el tècnic
+responsable de l'Àrea de Serveis Econòmics formularà proposta d'adjudicació a favor
+de la que consideri més avantatjosa.
+
+c) Previ informe de l'interventor i de la tresorera municipal, s'elaborarà proposta per a
+l'adjudicació per part de l'òrgan competent.
+
+La competència per a la concertació d'una o vàries operacions de crèdit a llarg termini per al
+finançament de les inversions previstes en el pressupost municipal correspon a l'òrgan de
+govern competent de cada en municipal, sempre que no superi l'import total el 1096 dels
+recursos de caràcter ordinari previstos en el pressupost. Així mateix, correspost a l'òrgan de
+govern la competència per a la concertació de les operacions de crèdit a curt termini, sempre
+que l'import acumulat d'aquestes operacions, inclosa la nova operació, no superi el 1596 dels
+recursos corrents liquidats en l'exercici anterior.
+
+Un cop formalitzades, se'n donarà compte al Ple municipal als efectes del seu assabentament.
+
+Les operacions es concertaran atenent les ofertes més avantatjoses que presentin tes entitats
+financeres en cada moment. L'òrgan de govern competent, a proposta de l'Alcalde — president
+amb el vistiplau de la intervenció, podrà substituir, modificar o refinançar qualsevol operació
+abans del seu venciment, quan se'n pugui obtenir una altra que representi un cost financer
+inferior, o dotar el deute d'una estructura millor, si les condicions dels mercats financers ho
+aconsellen, sempre que no s'augmenti el nivell de capital viu.
+
+El control de les operacions a curt termini es realitzarà via comptabilitat auxiliar, registrant en
+cada moment el disponible, el disposat i el pendent d'utilitzar. A final de cada mes s'ajustarà el
+compte no pressupostari 522, operacions de tresoreria, per la quantia realment utilitzada.
+
+CAPÍTOL IV. TRESORERIA
+
+36. Pla de disposició de fons
+
+Pertoca a la tresorera municipal elaborar el pla de disposició de fons, que haurà de ser aprovat
+per l'òrgan competent. La gestió dels recursos líquids es regeix pel principi de caixa única i s'ha
+de dur a terme amb el criteri de màxima rendibilitat, però assegurant, en qualsevol cas, la
+liquiditat immediata per al compliment de les obligacions en els seus venciments temporals.
+
+37. Pagament de les obligacions
+
+La realització material dels pagaments efectius s'efectuarà per la tresoreria municipal,
+conforme al pla de disposició de fons i la priorització dels pagaments, d'acord amb la
+normativa vigent.
+
+El sistema normal de pagaments a tercers serà el pagament per transferència bancària. Les
+transferències es faran efectives en el compte designat pel creditor. La relació que tes autoritzi
+deixarà constància de l'entitat bancària i de la data de realització de la transferència i
+constituirà el suport documental del pagament.
+
+20
+
+I Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona ( Tel. 93 771 30 17 - Fax 93 771 31 20 j ajuntamentEsesrovires.cat - vayvr.sesrovires.cat
+
+<!-- pàgina 21 -->
+
+Excepcionalment, atenent a raons d'urgència o la naturalesa de les obligacions, podran
+utilitzar-se els seguents sistemes de pagament:
+
+a) En metàl.lic. Aquest sistema només s'utilitzarà per pagaments de petita quantia o
+urgents. El perceptor del pagament haurà de deixar constància de l'he rebut en el propi
+manament de pagament i de la seva personalitat, exhibint la seva identificació i els
+poders que té atorgats en cas de persones jurídiques.
+b) Per xec bancari o taló nominatiu. Igualment, com en el cas anterior, el perceptor
+haurà d'acreditar-se en el moment de produir-se el pagament.
+
+c) Per ordre de càrrec en compte. En funció de la naturalesa del pagament, es podran
+autoritzar determinats pagaments mitjançant ordres de càrrec en compte. Serà
+objecte de càrrec en compte directe el pagament dels interessos i amortitzacions de la
+càrrega financera, les despeses de leasings o rentings, així com la resta de despeses
+financeres, les publicacions d'anuncis i les subscripcions als diaris oficials, els rebuts
+d'assegurances i els subministraments. El càrrec d'aquestes despeses es realitzarà
+mitjançant pagaments pendents d'aplicació per la tresoreria municipal, per realitzar la
+formalització pressupostària posteriorment, prèvia fiscalització i aprovació pels Òrgans
+competents.
+
+e) El pagament de liquidacions dels tributs de l'Estat (IRPF i IVA)'es faran d'acord amb
+la normativa reguladora de cada tribut mitjançant el càrrec en compte de l'import de
+les liquidacions corresponents en el moment de la presentació a una entitat financera
+O mitjançant el procediment telemàtic establert.
+
+Per a la realització de qualsevol pagament derivat d'obres, subministraments o prestacions de
+serveis no menors, serà requisit indispensable la presentació dels certificats específics de
+trobar-se al corrent de les seves obligacions tributàries i de la seguretat social per part del
+contractista. Per part de la tresoreria municipal, s'adoptaran les mesures pertinents perquè
+aquesta acreditació es presenti, com a mínim, amb periodicitat anual.
+
+Les transferències i xecs nominatius seran autoritzats amb les signatures dels tres clauers
+municipals: Alcalde, interventor i tresorera (titulars o substituts). Per agilitat i eficàcia
+administrativa, els traspassos de fons interns entre comptes a nom de l'Ajuntament de Sant
+Esteve Sesrovires i la societat mercantil municipal, es realitzaran amb l'autorització de la
+tresorera i l'interventor municipal, exclusivament.
+
+La tresoreria municipal compensarà d'ofici els deutes tributaris que es trobin en període
+executiu amb qualsevol pagament derivat d'obligacions reconegudes a favor del mateix
+obligat. Així mateix, podran ser compensats els deutes tributaris en període voluntari a petició
+de l'obligat tributari.
+
+38. Perceptors dels pagaments
+El perceptor del pagament serà la persona, física o jurídica, a favor de la quat s'hagi aprovat el
+reconeixement de l'obligació o el seu representant legal.
+
+La tresorera municipal exigirà la identificació de les persones a qui pagui. Els qui actuin com a
+
+representants de persones físiques o jurídiques acreditaran, amb la documentació respectiva,
+que obren amb suficient autorització de les mateixes.
+
+21
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 l ajuntamentQsesrovires.cat - vvvnyy.sesrovires.cat
+
+<!-- pàgina 22 -->
+
+39. Fiances i dipòsits
+
+Les fiances i els dipòsits que, a favor de l'Ajuntament i/o la societat mercantil municipal, hagin
+de constituir els contractistes o altres persones, tindran caràcter d'operacions no
+pressupostàries i es presentaran d'acord amb el model que aprovi l'Ajuntament.
+
+La devolució es tramitarà mitjançant el corresponent document comptable, intervingut per la
+intervenció municipal, acompanyat del trasllat del corresponent acte àdministratiu . de
+cancel-lació o devolució.
+
+Per agilitat i eficàcia administrativa, la substitució del tipus de garantia presentada per altre
+(aval-efectiu o viceversa), es podrà realitzar amb les signatures exclusives de la tresorera i la
+presa de raó de l'interventor.
+
+Els dipòsits i fiances que garanteixin el compliment d'obligacions davant l'Ajuntament de Sant
+Esteve Sesrovires es constituiran a la tresoreria municipal. Els dipòsits en metàl-lic o valors no
+retirats pels seus titulars un cop transcorreguts-20 anys del compliment efectiu de l'obligació
+garantida seran declarats, previ avís a l'interessat, en abandonament, i s'aplicaran al
+pressupost d'ingressos de l'Ajuntament.
+
+Si es dedueix de les clàusules i dels fets que varen motivar els avals presentats que aquests ja
+no són eficaços, s'hauran de retornar a l'entitat avalista. En el cas que això no sigui possible,
+per desaparició del garant o qualsevol altra causa,. podran destruir-se prèvia justificació de
+pèrdua d'objecte. Els expedients de prescripció o de pèrdua d'objecte seran tramitats per la
+tresoreria municipal i, prèvia fiscalització de la intervenció municipal, seran aprovats per
+l'òrgan de govern competent.
+
+CAPÍTOL V. ORGANISMES I ENTITATS MUNICIPALS
+
+40. Àmbit d'aplicació
+Aquest capítol serà d'aplicació a la societat mercantil municipal, "Serveis Municipals Sant
+Esteve Sesrovires, S.L.U."
+
+Als efectes previstos en la LCSP tots aquests organismes i entitats municipals es consideren
+entitats de caràcter instrumental de l'Ajuntament i, per tant, gaudeixen de la consideració de
+mitjans propis i serveis tècnics de l'Ajuntament.
+
+41. Gestió pressupostària
+
+La societat municipal dirigirà el seu funcionament a la consecució dels objectius fixats, d'acord
+amb el seus estatuts socials, les condicions d'explotació dels serveis establertes i els seus
+pressupostos anuals.
+
+L'òrgan competent per a l'aprovació del pressupost de l'entitat el trametrà a. l'Ajuntament
+abans del dia 15 de setembre de cada any. El pressupost comprendrà la previsió de despeses i
+ingressos, així com el programa anual d'inversió i finançament (PIF) per a l'exercici seguent, si
+és el cas.
+
+Les previsions d'ingressos i despeses estaran constituides per una previsió del compte de
+pèrdues i guanys i del balanç de situació, elaborat i presentat d'acord amb el Pla general de
+
+22
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 l ajuntamentéèsesrovires.cat - vvvvyv.sesrovires.cat
+
+<!-- pàgina 23 -->
+
+comptabilitat vigent i amb les instruccions que, als efectes d'homogeneització, pugui dictar la
+intervenció municipal.
+
+42. Comptes anuals
+
+La societat municipal està sotmesa al règim de comptabilitat pública en els termes establerts a
+la LRHL, sense perjudici que s'adaptin al Pla general de comptabilitat vigent i a la resta de
+normativa que sigui d'aplicació.
+
+Es formularan pel Consell d'Administració els comptes anuals (balanç, compte de pèrdues i
+guanys, memòria i estat de canvis en el patrimoni net) i la proposta d'aplicació dels resultats
+abans del 31 de març de cada exercici.
+
+Els comptes anuals hauran de ser revisats per la intervenció municipal, a la fi i efecte, de
+sotmetre'ls a una auditoria interna, i sotmesos a l'aprovació de l'òrgan competent. A la
+convocatòria de la sessió que hagi d'aprovar els comptes s'acompanyarà una còpia dels
+comptes anuals, de l'informe de gestió i de la proposta d'aplicació dels resultats.
+
+Un cop aprovats aquests comptes, es trametran, conjuntament amb una certificació de l'acord
+d'aprovació, a la intervenció municipal als efectes de la seva integració en el Compte general
+de l'Ajuntament. '
+
+43. Contractació
+
+Els contractes que hagi de celebrar la societat mercantil municipal quedaran sotmesos a la
+LCAP en els termes que siguin procedents d'acord amb la naturalesa de l'entitat, el tipus i
+quantia dels mateixos.
+
+Els contractes menors podran adjudicar-se directament, segons les competències establertes
+als estatuts, a qualsevol empresari amb capacitat d'obrar i amb l'habilitació professional
+necessària per a realitzar la prestació. Són contractes menors els d'import inferior a 50.000€
+(IVA no inclòs), quan. es tracti de contractes d'obres, o a 18.000€ (IVA no inclòs) quan es tracti
+d'altres contractes. A partir d'un import de 3.000 € es realitzaran, sempre que sigui possible,
+consultes a diverses empreses. En cas de no ser possibles aquestes consultes, caldrà justificar
+l'elecció del contractista.
+
+Per a contractes diferents dels anteriors, els organismes i entitats municipals hauran d'elaborar
+un plec, que serà part integrant del contracte, en el què s'estableixin les característiques
+bàsiques del contracte, el règim d'admissió de variants, les modalitats de recepció de les
+ofertes, els criteris d'adjudicació, les garanties que hagin de constituir-se, en el seu cas, els
+licitadors o l'adjudicatari i totes aquelles determinacions que siguin necessàries per a portar a
+terme la contractació.
+
+L'anunci de la licitació d'aquests contractes s'haurà de publicar com a mínim en la vveb de
+l'Ajuntament i en el DOGC. En l'anunci s'indicaran totes les dades d'identificació del contracte:
+tipus de contracte, denominació, objecte, preu de la licitació, termini i lloc per a la presentació
+d'ofertes i adreça on dirigir-se per obtenir la informació necessària per a participar en el
+procediment.
+
+23
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 l ajuntamentgèsesrovires.cat - veyvyy.sesrovires.caf
+
+<!-- pàgina 24 -->
+
+44. Endeutament
+
+La concertació de qualsevol operació de crèdit que realitzi la societat mercantil municipal
+haurà d'acordar-se per l'òrgan competent d'aquests, previ l'informe de la intervenció
+municipal. Si aquestes operacions són a llarg termini (superior a un any) precisaran així mateix
+la prèvia autorització del Ple de la Corporació.
+
+CAPÍTOL VI. LIQUIDACIÓ DEL PRESSUPOST I COMPTES
+
+45. Liquidació del pressupost
+
+a) Tancament del pressupost.
+Les factures rebudes per Registre d'entrada fins el dia 15 de gener, i de data anterior al 31 de
+desembre, es registraran en l'exercici què es liquida. Els processos de conformitat i aprovació
+de despeses amb càrrec a l'exercici anterior es realitzaran, com a màxim, fins a finals de gener
+de l'exercici seguent.
+
+Les despeses corresponents a l'exercici què es liquida què no hagin estat aprovades durant
+aquest període s'aplicaran als crèdits del pressupost vigent, ja sigui amb càrrec a romanents
+incorporats o directament.
+
+Els crèdits per a despeses que l'últim dia de l'exercici no estiguin afectats al compliment
+d'obligacions ja reconegudes quedaran anul-lats de forma automàtica, sense més excepcions
+que les estipulades en l'article 182 de la LRHL.
+
+b) Pagaments ordenats.
+En el cas d'existència de pagaments ordenats per devolució d'ingressos a 31 de desembre
+sense pagament efectiu, aquests pagaments ordenats quedaran anul-lats i s'expedirà una nova
+ordre de pagament amb càrrec ai pressupost de l'exercici seguent amb l'objecte d'imputar la
+devolució al pressupost en què es fa efectiva.
+
+Els documents en fase de pagament ordenat existents a la tresoreria municipal a data 31 de
+desembre que.no hagin estat satisfets, conservaran la seva plena vigència fins al moment en
+què es facin efectius als creditors, s'anul-lin o se'n declari la prescripció. Aquests documents,
+així com els expedits a partir del primer dia hàbil del mes de gener per obligacions pendents de
+pagament a 31 de desembre compreses dins la relació de creditors, seran comptabilitzats en el
+compte de pressupostos tancats.
+
+c) Pagament a justificar pendents.
+Les quantitats lliurades a justificar que no s'inverteixin durant l'exercici hauran de ser
+reintegrades a la tresoreria municipal abans del 31 de desembre.
+
+d) Despeses finançades amb romanent de tresoreria.
+D'acord amb allò establert a l'article 53 de la LRHL i als efectes de determinar les despeses
+finançades amb romanent de tresoreria, s'estableix que, en els casos d'aplicacions que hagin
+estat finançades per romanent de tresoreria i d'altres ingressos, s'entendrà que el primer
+recurs de finançament de l'esmentada aplicació pressupostària ha estat el romanent de
+tresoreria.
+
+e) Equilibri pressupostari.
+Serà d'aplicació la LOEPiSF, així com tota la normativa que sigui d'aplicació.
+
+24
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17.- Fax 93 771 31 20 l ajuntamenteèsesrovires.cat - vimy.sesrovires.cat
+
+<!-- pàgina 25 -->
+
+f) Saldos de dubtós cobrament.
+
+L'article 191.2 del Text Refós de la Llei Reguladora de tes Hisendes Locals i l'article 103 del Reial
+Decret 500/1990, de 20 d'abril, estableixen que el romanent de tresoreria s'ha de minorar per
+l'import dels drets pendents de cobrament que es consideren de difícil o impossible
+recaptació. si
+
+A l'article 103 del Reial Decret 500/1990, de 20 d'abril, s'estableix que la determinació de la
+quantia dels drets que es consideren de difícil o impossible recaptació s'ha de realitzar bé de
+forma individualitzada, bé mitjançant la fixació d'un percentatge a tant alçat. Per determinar
+els drets de difícil o impossible recaptació s'han de tenir en compte l'antiguitat dels deutes,
+l'import dels deutes, la naturalesa dels recursos que es tracti, els percentatges de recaptació
+tant en període voluntari com en via executiva i altres criteris de valoració que de forma
+ponderada estableixi l'ens local. En qualsevol cas, la consideració d'un dret com de recaptació
+difícil o impossible no implica la seva anul.lació ni produeix la seva baixa en comptes.
+
+D'acord amb la regla 8 c) de la Instrucció del model normal de comptabilitat local, correspon al
+pie de la Corporació determinar, a proposta de la intervenció o l'òrgan de l'entitat local que
+tingui atribuida la funció de comptabilitat, els criteris per calcular l'import dels drets de
+cobrament de recaptació dubtosa o impossible.
+
+A més, l'article 193 bis del Text Refós de fa Llei Reguladora de les Hisendes Locals, relatiu als
+drets de difícil o impossible recaptació, preveu uns altres criteris als efectes d'elaborar
+l'informe que s'ha de trametre al Ministeri d'Hisenda i Administracions Públiques i dei qual
+s'ha d'informar al Ple de l'ens local.
+
+Aquest criteris seran els d'aplicació als comptes municipals amb els seguents percentatges:
+
+Exercici (n- exercici de la liquidació) Percentatge mínim a efectes comptables i
+per a l'informe del MINHAP
+N 026
+n-1 2596
+n-2 2594
+n-3 5096
+p-4 7596
+n-5 7596
+n-6 i anteriors 10096
+
+G) Obertura exercici pressupostari.
+Un cop efectuat el tancament del pressupost de despeses i l'obertura de l'exercici
+pressupostari, la intervenció municipal procedirà a efectuar les retencions de crèdit per a
+l'anualitat corresponent a l'exercici 2015 de compromisos plurianuals de despeses contretes
+en anys anteriors. Així mateix, s'efectuaran retencions de crèdits per a les despeses de
+tramitació anticipada.
+
+25
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 j ajuntamentQbsesrovires.cat - vvyvye.sesrovires.cat j
+
+<!-- pàgina 26 -->
+
+46. Compte general
+
+a) Operacions de regularització. a
+En finalitzar l'exercici comptable es realitzaran les operacions de regularització i tancament
+previstes a l'ICAL, de conformitat amb els criteris segúents: -
+
+1) Amortitzacions.
+Per al càlcul dels percentatges d'amortització dels béns que figuren en l'immobilitzat del
+balanç, s'aplicaran els percentatges estableris a les taules d'amortització oficialment
+aprovades, d'acord amb la vida útil de l'inmobilitzat.
+
+2) Periodificacions
+En aplicació del principi d'importància relativa, podran no registrar-se les despeses i ingressos
+anticipats, així com les despeses i ingressos diferits, quan siguin de petita quantia o
+corresponguin a prestacions de tracte successiu i import anual similar.
+
+CAPÍTOL VII. CONTROL t FISCALITZACIÓ
+
+47. Àmbit i competències
+
+Les funcions de control intern de la gestió econòmica de la Corporació, s'exerciran, mitjançant
+l'exercici de la funció interventora i del control financer, per la intervenció municipal amb
+l'extensió i efectes que es determinen a la LRHL, el RD 1174/1987 de 18 de setembre de 1987,
+sobre el règim jurídic dels funcionaris amb habilitació de caràcter nacional i el que es
+determina en aquestes bases.
+
+La intervenció municipal exercirà la seva funció amb plena independència i autonomia
+respecte a les autoritats i entitats la gestió de les quals sigui objecte de controt i podrà
+sol-licitar tots els antecedents i documents precisos per a l'acte de control. Així mateix, podrà
+sol-licitar directament als diferents serveis de la Corporació els informes tècnics i
+l'assessorament jurídic que consideri necessaris per a l'exercici de les seves funcions.
+
+48. Funció interventora
+
+La funció interventora té per objecte fiscalitzar tots els actes de l'Ajuntament que donin ttoc al
+reconeixement i liquidació de drets i obligacions o despeses de contingut econòmic, així com
+els ingressos i despeses que d'aquells es derivin, i la recaptació, inversió i aplicació en general
+dels cabals públics administrats, amb l'objectiu d'assegurar que la gestió s'ajusti a les
+disposicions aplicables a cada cas.
+
+La funció interventora s'exercirà en ocasió de l'autorització o aprovació de despeses, la
+comprovació d'inversions, la liquidació de despeses o reconeixement d'obligacions,
+l'ordenament de pagament i el reconeixement i liquidació de drets, així com en la realització
+dels ingressos i despeses que d'ells se'n derivin.
+
+L'exercici de l'expressada funció comprendrà:
+a) La intervenció crítica o prèvia de tot acte, document o expedient susceptible de
+produir drets o obligacions de contingut econòmic o moviment de fons de valors.
+b) La intervenció de la liquidació de la despesa i de la inversió.
+Cc) La intervenció formal de l'ordenació del pagament.
+d) La intervenció material del pagament.
+
+26
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona j Tel. 93 771 30 17 - Fax 93 771 31 20 l ajuntamentebsesrovires.cat - vayyy.sesrovires.cat
+
+<!-- pàgina 27 -->
+
+S'entén per fiscalització prèvia la facultat que incumbeix a la intervenció d'examinar, abans que
+es dicti la corresponent resolució, tot acte, document o expedient susceptible de produir drets
+o obligacions de contingut econòmic o moviment de fons i valors, amb ia finalitat d'assegurar,
+segons el procediment legalment establert, la seva conformitat amb les disposicions aplicables
+en cada cas.
+
+La intervenció prèvia de la liquidació de la despesa o reconeixement d'obligacions és la facultat
+de la intervenció de comprovar, abans que es dicti la corresponent resolució, que les
+obligacions s'ajusten a la llei o als negocis jurídics subscrits per les autoritats competents i que
+el creditor ha complert o garantit, en el seu cas, la seva correlativa prestació.
+
+La intervenció formal de l'ordenació del pagament és la facultat atribuida a la intervenció per
+verificar la correcta expedició de les ordres de pagament contra ta tresoreria municipal.
+
+La intervenció material del pagament és la facultat que té la intervenció per a verificar que
+l'esmentat pagament s'ha disposat per l'òrgan competent i es realitza a favor del perceptor i
+per l'import establert.
+
+49. Omissió de la intervenció
+
+En els supòsits en què ta funció interventora fos preceptiva i s'hagués omès, no es podrà
+reconèixer l'obligació, ni tramitar el pagament, ni intervenir favorablement aquestes
+actuacions fins que se subsani aquesta omissió.
+
+S'entén que la intervenció té coneixement d'un expedient quan li ha estat tramès per a la seva
+fiscalització, no tenint aquest abast o efecte la presència de la intervenció en un òrgan en el
+que s'adopti un acord amb omissió de la intervenció.
+
+En els esmentats supòsits l'interventor municipal emetrà un informe que es remetrà a l'òrgan
+que hagués dictat l'acord o resolució sense fiscalització prèvia. Aquest informe, que no tindrà
+naturalesa de fiscalització, ni suposarà la transformació de l'acte invàlid, posarà de manifest,
+com a mínim, els seguents extrems:
+
+a) L'òrgan gestor, la descripció i naturalesa jurídica de la prestació, la data de
+realització i l'import de la despesa.
+
+b) Els incompliments normatius que, a judici de l'interventor, s'haguessin pogut posar
+de manifest en el cas d'haver-se sotmès l'expedient a la intervenció prèvia en el
+moment oportú.
+
+c) L'existència, o en el seu cas, la sol-licitud d'un informe en què es posi de manifest
+que aquestes prestacions s'han dut efectivament a terme i que el preu s'ajusta al
+mercat.
+
+d) L'existència de crèdit adequat i suficient per a fer front a la despesa.
+
+El regidor/a responsable del departament que hagi iniciat les actuacions sotmetrà l'expedient
+a l'aprovació de l'òrgan competent, fent constar l'informe emès per la intervenció, així com les
+observacions que cregui oportunes.
+
+La resolució definitiva sobre la convalidació o la revisió de l'acte dictat correspondrà al mateix
+òrgan que tingui la facultat d'autoritzar la despesa.
+
+27
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona ( Tel. 93 771 30 17 - Fax 93 771 31 20 j ajuntamentbsesrovires.cat - vvyv.sesrovires.cat
+
+<!-- pàgina 28 -->
+
+Tot això establert anteriorment podrà excepcionar-se únicament en aquells casos en què
+l'expedient es trobi en un moment del procediment que permeti resoldre fes omissions abans
+d'adoptar els acords, o sigui, abans que tingui eficàcia enfront a terceres persones.
+
+50. Fiscalització prèvia de drets i ingressos
+Els expedients d'ingressos se sotmetran a la fiscalització prèvia de la intervenció municipat, i el
+resultat de la fiscalització dels expedients d'ingressos podrà ser:
+
+a) Sense fiscalitzar. Si es comprova que l'expedient està incomplet o es constata
+l'existència d'errors materials o de fet, es tornarà l'expedient a l'àrea gestora.
+
+b) Fiscalitzat de conformitat. Si la intervenció considera que l'expedient objecte de
+fiscalització s'ajusta a la legalitat, haurà de fer constar la seva conformitat, mitjançant
+diligència firmada, sense necessitat de motivar-la.
+
+c) Fiscalitzat de disconformitat o amb reparaments. Si la intervenció es manifestés en
+desacord amb el fons o amb la forma dels actes, documents o expedients examinats,
+haurà de formular les seves objeccions per escrit abans de l'adopció de l'acord o
+resolució. En cap cas, aquesta fiscalització suspendrà la tramitació de l'expedient, però
+l'àrea gestora haurà de subsanar aquest expedient abans de sotmetre'l a l'aprovació
+de l'òrgan competent.
+
+51. Control financer
+
+El controt financer té per objecte comprovar el funcionament, en l'aspecte econòmic-financer,
+dels serveis i de les i entitats autònomes, amb la finalitat d'informar sobre l'adequada
+presentació de la informació financera, del compliment de normes i directrius que li siguin
+d'aplicació i del grau d'eficiència i eficàcia en la consecució dels objectius previstos.
+
+Per a la realització d'aquests treballs, la intervenció podrà recavar la col-laboració d'empreses
+privades d'auditoria, que actuaran com a col-laboradors d'aquesta intervenció i sota les seves
+directrius i d'acord amb les normes d'auditoria vigent.
+
+DISPOSICIONS ADDICIONALS
+
+12. Interpretació
+
+Es faculta l'alcalde - president per a dictar quantes disposicions consideri necessàries per al
+desenvolupament i aclariment de les presents Bases d'Execució.
+
+28
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona ( Tel. 93 771 30 17 - Fax 893 771 31 20 J ajuntameníQdsesrovires.cat - vvevyv.sesrovires.cat
+
+<!-- pàgina 29 -->
+
+22. Adaptació d'aquestes bases per modificacions legislatives
+
+El pressupost municipal generat de l'Ajuntament de Sant Esteve Sesrovires i les seves Bases
+d'execució: estan sotmesos a les modificacions que s'aprovin per la Llei de pressupostos
+Generals de l'Estat per al 2015 i per la Llei de mesures fiscals, administratives i d'ordre social,
+que acompanyarà als esmentats pressupostos. Així mateix, els preceptes d'aquestes Bases que
+per raons sistemàtiques reprodueixin aspectes de la legislació vigent, i aquells en què es facin
+remissions a preceptes d'aquesta legislació, s'entendrà que són automàticament modificats i/o
+substituits, en el moment en què es produeixi la modificació dels esmentats preceptes legals.
+
+L'alcaldessa-presidenta,
+
+29
+
+Major, 8-10 - 08635 Sant Esteve Sesrovires - Barcelona / Tel. 93 771 30 17 - Fax 93 771 31 20 l ajuntamentEsesrovires.cat - vvvyv.sesrovires.cat
+
