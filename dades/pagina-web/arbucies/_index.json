@@ -45,21 +45,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 16,
+  "total": 63,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 16,
-  "documents_text": 16,
+  "documents": 63,
+  "documents_text": 63,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 56397,
+  "paraules": 260715,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 144
+  "pagines_pdf": 727
  },
  "documents": [
   {
@@ -505,14 +505,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f7ad49.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL"
+     "TX-RESIDUS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "TX-OVP-GENERAL": [
+     "TX-RESIDUS": [
       "13"
      ]
     },
@@ -623,8 +623,1441 @@
     },
     "detall": "Ordenanca 16 ocupacio via publica"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c1834",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 15 ovp mercaderies materials construccio runes",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-15-ovp-mercaderies-materials-construccio-runes.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-15-ovp-mercaderies-materials-construccio-runes.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2112,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5afa4e7d58d1b8e3a7ac086289807cdc5999f94d5ba717d5fa9e50b93ebad3ab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c1834.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "15"
+     ]
+    },
+    "detall": "Ordenanca 15 ovp mercaderies materials construccio runes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b2f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 17 parades barraques casetes de venda espectacles o en terrenys municipals",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-17-parades-barraques-casetes-de-venda-espectacles-o-en-terrenys-municipals.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-17-parades-barraques-casetes-de-venda-espectacles-o-en-terrenys-municipals.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2314,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "4b04e818975ec600a4a1f1daba8395ce0d48f34f2b46162e3065f9d8edfc19a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b2f3.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "17"
+     ]
+    },
+    "detall": "Ordenanca 17 parades barraques casetes de venda espectacles o en terrenys municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df9acb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 18 via publica sol i volada",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-18-via-publica-sol-i-volada.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-18-via-publica-sol-i-volada.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2576,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "7ffb0fbc99d204ae4c0a1b43858242a4a9df60018bc0a31a73035141c12681e7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df9acb.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "18"
+     ]
+    },
+    "detall": "Ordenanca 18 via publica sol i volada"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5414a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 20 taxis",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-20-taxis.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-20-taxis.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 981,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b56486b9e7c2d1d9f39e61f23004ceb3db7123f191e31859ab4ff157b5f2f28c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5414a.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "20"
+     ]
+    },
+    "detall": "Ordenanca 20 taxis"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3d495",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 19 via publica guals",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-19-via-publica-guals.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-19-via-publica-guals.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1648,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "240324d0a802b4d7ac40184c1ca91f922e3d600fe31dca64b84e51a62897684e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d3d495.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "19"
+     ]
+    },
+    "detall": "Ordenanca 19 via publica guals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d69f1e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 21 tinenca animals",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-21-tinenca-animals.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-21-tinenca-animals.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1245,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ec3615b70fd4140e6fac7edf39e35c83213c636863d190599e2b3da984303c39",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d69f1e.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "21"
+     ]
+    },
+    "detall": "Ordenanca 21 tinenca animals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--770861",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 22 museu visites",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-22-museu-visites.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-22-museu-visites.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 734,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5d9fa76b35bc65e8234c1d4b1a17d07ab8a0c63028b40605e66e1f207f8ab119",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--770861.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "22"
+     ]
+    },
+    "detall": "Ordenanca 22 museu visites"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8cabf4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 24 taxa reguladora drets d examen",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-24-taxa-reguladora-drets-d-examen.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-24-taxa-reguladora-drets-d-examen.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 842,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0008cf1faa3b3c844e42beca688cfae1e80581222c18fdcaa9946423b9f53a1c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8cabf4.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "24"
+     ]
+    },
+    "detall": "Ordenanca 24 taxa reguladora drets d examen"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83ad03",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 25 taxa matrimonis",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-25-taxa-matrimonis.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-25-taxa-matrimonis.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 789,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "89b8633f85ad4840dc9ea532b3f0e21dc0656eefaca98105cc02dc93b0d544d5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83ad03.md",
+   "classificacio": {
+    "codis": [
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CASAMENTS": [
+      "25"
+     ]
+    },
+    "detall": "Ordenanca 25 taxa matrimonis"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6017d9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 26 zona blava",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-26-zona-blava.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-26-zona-blava.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1214,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ebb26afa4f543fe1cbe6bc6e19f063a774a34325b2924808d9ff9619dc7174fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6017d9.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "26"
+     ]
+    },
+    "detall": "Ordenanca 26 zona blava"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f29aee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 27 busties",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-27-busties.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-27-busties.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 649,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9f91b753b419381d5af27cdcd157b11e76e11755d699893359c697fd07d23bdf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f29aee.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "detall": "Ordenanca 27 busties"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--198f20",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 23 taxa per aprofit especial empreses explot",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-23-taxa-per-aprofit-especial-empreses-explot.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-23-taxa-per-aprofit-especial-empreses-explot.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2972,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "51be4f131ff9823cecca646641ccfe001614045fc87b84f2fefd3bc362552f92",
+   "format": "pdf",
+   "avisos": "2 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--198f20.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "23"
+     ]
+    },
+    "detall": "Ordenanca 23 taxa per aprofit especial empreses explot"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1c1ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 29 taxa clavegueram",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-29-taxa-clavegueram.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-29-taxa-clavegueram.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1182,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "982aa7f1d59e43262d07041c43eefbd830e0d4be64151b72f3bf781620eb2a7e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1c1ba.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "29"
+     ]
+    },
+    "detall": "Ordenanca 29 taxa clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e852a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 30 taxa prestacio de serveis i utilitzacio inst muncipals",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/ordenanca-30-taxa-prestacio-de-serveis-i-utilitzacio-inst-muncipals.pdf",
+   "data": null,
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/ordenanca-30-taxa-prestacio-de-serveis-i-utilitzacio-inst-muncipals.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 924,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "14e298e7f8df22d6fee1ebd675cc7fc03b768d7ed5c9e8bff24af8f144e4b9a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e852a2.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "30"
+     ]
+    },
+    "detall": "Ordenanca 30 taxa prestacio de serveis i utilitzacio inst muncipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bcb9fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 28 reproduccions de l arxiu i del museu",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-28-reproduccions-de-l-arxiu-i-del-museu.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-fiscals/ordenanca-28-reproduccions-de-l-arxiu-i-del-museu.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3865,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "d9cc19adadcb7f9c717fa128ed6cdd38f85ee673d526b91c2b3c970eb254edc6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bcb9fd.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Ordenanca 28 reproduccions de l arxiu i del museu"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a8b4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ord31",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2026/ord31.pdf",
+   "data": "2026",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2026/ord31.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1614,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c45061d1931e9e136b2cffb4257edac5ae3604ecf0b4d37c4d239f49e141cc0f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a8b4c.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "31"
+     ]
+    },
+    "detall": "Ord31"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ce2ad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ord1",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2026/ord1.pdf",
+   "data": "2026",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2026/ord1.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8849,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "469042300d441d324d35464128bce7114f49aa089ca98624ab34f6e4a6d3162c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ce2ad.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ord1"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ae0c7f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal de circulacio",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/02-ordenanca-municipal-de-circulacio.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/02-ordenanca-municipal-de-circulacio.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14814,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "69e34abee3d2706a9ac5d3d7ccf241fce2d72ec77e57afb1a10750d6fb71005d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ae0c7f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca municipal de circulacio"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2bc1a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca 4 amb planols",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/ordenanca-4-amb-planols.pdf",
+   "data": null,
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/ordenanca-4-amb-planols.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 19421,
+   "pagines": 67,
+   "extraccio": "text-natiu",
+   "sha256": "36a862151f1a363493baa6c587c0af5b9d16d17514ecc3230d55ee830d0099d7",
+   "format": "pdf",
+   "avisos": "Document gran (67 pàgines, plànols o imatges): 10 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2bc1a.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca 4 amb planols"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b0673",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca general de neteja",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/03-ordenanca-general-de-neteja.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/03-ordenanca-general-de-neteja.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6305,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "5342cebc95794bf47ad46994be6fa1b62c53d6b7fd3a3c26dd0fb50b2dc22a46",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b0673.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca general de neteja"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c291b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal reguladora de les subvencions i ajuts per rehabilitar facanes",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/06-ordenanca-municipal-reguladora-de-les-subvencions-i-ajuts-per-rehabilitar-facanes.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/06-ordenanca-municipal-reguladora-de-les-subvencions-i-ajuts-per-rehabilitar-facanes.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1260,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "ab19b50ab22b47603fdf3804c6c81fb41fb7ca1c90ba099f7faf8c067cfc914c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c291b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca municipal reguladora de les subvencions i ajuts per rehabilitar facanes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--acac24",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal abocaments aiguees residuals",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/05-ordenanca-municipal-abocaments-aiguees-residuals.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/05-ordenanca-municipal-abocaments-aiguees-residuals.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9396,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "ae89f0f7b5d5f29bb6a34200e41c43b42afca6b305d865a5e1af6f49e65bedbe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--acac24.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5"
+     ]
+    },
+    "detall": "Ordenanca municipal abocaments aiguees residuals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de6cf0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal d intervencio administrativa",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/07-ordenanca-municipal-d-intervencio-administrativa.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/07-ordenanca-municipal-d-intervencio-administrativa.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4326,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "712ba1fcd0c3703c75aed11f11cf1d0041ed5718306b4c37461e700c0a685600",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de6cf0.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca municipal d intervencio administrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--662b64",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal reguladora de les piscines d us publics",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/09-ordenanca-municipal-reguladora-de-les-piscines-d-us-publics.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/09-ordenanca-municipal-reguladora-de-les-piscines-d-us-publics.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14340,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "a39bc1b715cc9219dea90c4201fea0fefabf103bc75234cab89e8c44647a6eb1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--662b64.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "9"
+     ]
+    },
+    "detall": "Ordenanca municipal reguladora de les piscines d us publics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8cfb1f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal reguladora d intervencio adm actes d edificacio i us del sol",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/08-ordenanca-municipal-reguladora-d-intervencio-adm-actes-d-edificacio-i-us-del-sol.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/08-ordenanca-municipal-reguladora-d-intervencio-adm-actes-d-edificacio-i-us-del-sol.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 19190,
+   "pagines": 50,
+   "extraccio": "text-natiu",
+   "sha256": "c45e856b780ee032eb11101b65f3276ebdcb30c4216c7fc545a985e25252a5c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8cfb1f.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
+    "detall": "Ordenanca municipal reguladora d intervencio adm actes d edificacio i us del sol"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26fe0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal reguladora del servei d estacionament limitat",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/10-ordenanca-municipal-reguladora-del-servei-d-estacionament-limitat.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/10-ordenanca-municipal-reguladora-del-servei-d-estacionament-limitat.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1213,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f57f55d3e015165b8f98ec6f0dfce2646703bf66ab73e7bcbfa2f6e47695dccb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26fe0b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca municipal reguladora del servei d estacionament limitat"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--819bb3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal de civisme",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/12-ordenanca-municipal-de-civisme.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/12-ordenanca-municipal-de-civisme.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 15633,
+   "pagines": 41,
+   "extraccio": "text-natiu",
+   "sha256": "910369c52f73a9abecb89408a58ea5ab0d4742249ce33f272f5cfb8f9adc73ed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--819bb3.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca municipal de civisme"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e3d36",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca general de residus urbans",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/11-ordenanca-general-de-residus-urbans.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/11-ordenanca-general-de-residus-urbans.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14790,
+   "pagines": 49,
+   "extraccio": "text-natiu",
+   "sha256": "e5c4f8c129dc5da2f04a21185eeb696a65813e8ee22835392f334a5a52766324",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e3d36.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "detall": "Ordenanca general de residus urbans"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5327e7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ord13",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2026/ord13.pdf",
+   "data": "2026",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2026/ord13.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4017,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "eee729a26e96f4cc5250153397b810c9db8fce4f5d86442d0122962bfb10080f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5327e7.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11",
+      "13"
+     ]
+    },
+    "detall": "Ord13"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c3cffb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal reguladora dels fitxers caracter personal",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/14-ordenanca-municipal-reguladora-dels-fitxers-caracter-personal.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/14-ordenanca-municipal-reguladora-dels-fitxers-caracter-personal.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3471,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "97f9a8fc445dad085694f0fc03cd19a5317cf934c69fe5f58b379f9505d51687",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c3cffb.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca municipal reguladora dels fitxers caracter personal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e11572",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal energies renovables",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/15-ordenanca-municipal-energies-renovables.pdf",
+   "data": null,
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/15-ordenanca-municipal-energies-renovables.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1573,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1764fac8d19ade811a0527b9c7a800f1c12113062f89bb748ace55379cbfa65b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e11572.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca municipal energies renovables"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3aea2a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal gestio cobrament sistema fraccionament gratuit",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/17-ordenanca-municipal-gestio-cobrament-sistema-fraccionament-gratuit.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/17-ordenanca-municipal-gestio-cobrament-sistema-fraccionament-gratuit.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1276,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "39453dfc18fdc43b56cab08315942a7289a6ab8e1700b758b36b45e4b347aba6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3aea2a.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca municipal gestio cobrament sistema fraccionament gratuit"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3c0609",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca reguladora prestacions personals en benefici de la comunitat",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/18-ordenanca-reguladora-prestacions-personals-en-benefici-de-la-comunitat.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/18-ordenanca-reguladora-prestacions-personals-en-benefici-de-la-comunitat.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2323,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "70f02d26f9697a160b9931abdbffec0555a482a77a323b0f07918cdae4df4d62",
+   "format": "pdf",
+   "avisos": "1 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3c0609.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca reguladora prestacions personals en benefici de la comunitat"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--217577",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca municipal de la venda ambulant",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/16-ordenanca-municipal-de-la-venda-ambulant.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/16-ordenanca-municipal-de-la-venda-ambulant.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5728,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "a07872094e4c56ea8053b25ca0c6fb7373f7b2b873a28746b4ed2d6bcda9d440",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--217577.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "16"
+     ]
+    },
+    "detall": "Ordenanca municipal de la venda ambulant"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c97a28",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca per la verificacio d us anomal habitatge desocupat",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/20-ordenanca-per-la-verificacio-d-us-anomal-habitatge-desocupat.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/20-ordenanca-per-la-verificacio-d-us-anomal-habitatge-desocupat.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 715,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d5bedb1e4dc1def30d83a1b6c4411827eff8331d2a3a420db031a81e2e6cf36e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c97a28.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "20"
+     ]
+    },
+    "detall": "Ordenanca per la verificacio d us anomal habitatge desocupat"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--50a9e5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca reguladora verificacio habitatges buits",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/19-ordenanca-reguladora-verificacio-habitatges-buits.pdf",
+   "data": "2025",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/2025-reguladores/19-ordenanca-reguladora-verificacio-habitatges-buits.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2080,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ab729b9a09b7727272cc37045d80b8f5054536d1cc80ef339a716adbd5ee9f0d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--50a9e5.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca reguladora verificacio habitatges buits"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da1cab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca reguladora cessio espais municipals",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/21-ordenanca-reguladora-cessio-espais-municipals.pdf",
+   "data": null,
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/21-ordenanca-reguladora-cessio-espais-municipals.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1698,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "6b6b2d38c38214fc2e5edd7a1150cd87285398bef68164bd29d2521449ea90bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da1cab.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "21"
+     ]
+    },
+    "detall": "Ordenanca reguladora cessio espais municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab1db9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca reguladora de les barraques de vinya",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/23-ordenanca-reguladora-de-les-barraques-de-vinya.pdf",
+   "data": null,
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/23-ordenanca-reguladora-de-les-barraques-de-vinya.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1713,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c403b4a82d7b98f08552da0bb492dff706e29d9dc079a11e1e364e748a9465ed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab1db9.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca reguladora de les barraques de vinya"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3eeaf2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca reguladora de les construccions auxiliars",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/24-ordenanca-reguladora-de-les-construccions-auxiliars.pdf",
+   "data": null,
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/24-ordenanca-reguladora-de-les-construccions-auxiliars.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1909,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "28751d269c0bdd3a2ca4e02fa3c9951f1bf13feaf4f73c8faca675ace59640c4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3eeaf2.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca reguladora de les construccions auxiliars"
+   }
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--039422",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17009",
+   "titol": "Edicte d’aprovació definitiva del Pressupost General i plantilla orgànica del personal de l’Ajuntament d’Arbúcies per l’exercici 2023",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/pressupost-municipal-arbucies-2020/eaa0b5f1-3893-4b05-9611-e98778598b66.pdf",
+   "data": "2023",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/pressupost-municipal-arbucies-2020/eaa0b5f1-3893-4b05-9611-e98778598b66.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/pressupost-municipal.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1394,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "74edfd20d0445ff6900146be73168e5fc30c51b4816dc90ab6e44875f32748cd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--039422.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--0ba475",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17009",
+   "titol": "Edicte d’aprovació definitiva del Pressupost de l’organisme autònom de l’Ajuntament d’Arbúcies, el Patronat del Museu Etnològic del Montseny, La Gabella, per l’exercici 2023",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/pressupost-municipal-arbucies-2020/5491491f-e564-4406-8f1b-3e213512a128.pdf",
+   "data": "2023",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/pressupost-municipal-arbucies-2020/5491491f-e564-4406-8f1b-3e213512a128.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/pressupost-municipal.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 350,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7f55b9b621766a9b896f4ab90afd5389cae06d6a18b77500f20c2026b9ab2341",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0ba475.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d5d4f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17009",
+   "titol": "Ordenanca reguladora de la biblioteca municipal",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/22-ordenanca-reguladora-de-la-biblioteca-municipal.pdf",
+   "data": null,
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/ordenances-i-taxes-municipals/22-ordenanca-reguladora-de-la-biblioteca-municipal.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/ordenances-i-taxes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9910,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "10eab32e3641a843f098c3aca0ac5ed12576359c7fdd8139a250958bed21d656",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d5d4f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenanca reguladora de la biblioteca municipal"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39d31a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17009",
+   "titol": "Acte",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/sessio-extraordinaria-ple-municipal-24-07-2019/acta-ple-24-07-19.pdf",
+   "data": "2019-07-24",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/sessio-extraordinaria-ple-municipal-24-07-2019/acta-ple-24-07-19.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/sessio-extraordinaria-ple-municipal-24-07-2019.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4540,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "22450659abb7794987520a8f53f3dd5e15a2a6d4e1f7b081b3a035b87a64620b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39d31a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f2dc0a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17009",
+   "titol": "Acta",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/sessio-extraordinaria-ple-municipal-08-01-2020/acta-ple-08-01-20.pdf",
+   "data": "2020-01-08",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/sessio-extraordinaria-ple-municipal-08-01-2020/acta-ple-08-01-20.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/sessio-extraordinaria-ple-municipal-08-01-2020.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1158,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "98fbdf68f8168d161eec6b1b00f27e3ef009fef730729204a02dd6e9341606f5",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f2dc0a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--19013a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "17009",
+   "titol": "Joves en pràctiques 2026",
+   "url": "https://www.arbucies.cat/uploads/files/entradas/joves-en-practiques/oferta-web-jnp-26.pdf",
+   "data": "2026",
+   "pdf": "https://www.arbucies.cat/uploads/files/entradas/joves-en-practiques/oferta-web-jnp-26.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/arees-i-regidories/promocio-economica/programes/joves-en-practiques.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 199,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e7c483902a2eab3871e82058a340b082f0c79d5462bdce483bcdf53b3fb4d161",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--19013a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--31f144",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "17009",
+   "titol": "Oferta Plans d'Ocupació 2026",
+   "url": "https://www.arbucies.cat/uploads/files/entradas/treball-als-barris/oferta-plans-web.docx",
+   "data": "2026",
+   "pdf": "https://www.arbucies.cat/uploads/files/entradas/treball-als-barris/oferta-plans-web.docx",
+   "dins_de": "https://www.arbucies.cat/ca/arees-i-regidories/promocio-economica/programes/treball-als-barris.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 180,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "6d927c504834b454ff594fdac2ffa93c5d12dfbf5ddcd92b229c92479c2874ef",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--31f144.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a4fe5c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17009",
+   "titol": "Acta",
+   "url": "https://www.arbucies.cat/uploads/files/paginas/sessio-ordinaria-ple-municipal-24-02-2020/acta-ple-24-02-20.pdf",
+   "data": "2020-02-24",
+   "pdf": "https://www.arbucies.cat/uploads/files/paginas/sessio-ordinaria-ple-municipal-24-02-2020/acta-ple-24-02-20.pdf",
+   "dins_de": "https://www.arbucies.cat/ca/sessio-ordinaria-ple-municipal-24-02-2020.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4886,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "7b97b0c5d6dd4432602732f72df496a76e2f661e6085670a4fcf5aec977846ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a4fe5c.md"
   }
  ],
- "pendents": 47,
- "en_curs": true
+ "pendents": 0
 }
