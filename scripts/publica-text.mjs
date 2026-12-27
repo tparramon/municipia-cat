@@ -387,9 +387,8 @@ const linies = [
   '- Els documents originals són sempre al portal oficial del municipi; aquí no',
   '  se n\'allotja cap còpia binària.',
   '- Si una peticio automatica rep un 403 amb `error code: 1010`, es la',
-  '  proteccio anti-bot del domini `pages.dev` (no pas el corpus): posa un',
-  '  `User-Agent` identificatiu (`MunicipIA/0.1 (+https://github.com/tparramon/municipia-cat)`)',
-  '  o llegeix el mateix text a https://raw.githubusercontent.com/tparramon/municipia-cat/main/dades/',
+  '  proteccio anti-bot del domini `pages.dev` (no pas el corpus): torna-ho a',
+  '  demanar al domini municipia.cat amb un `User-Agent` identificatiu',
   '',
   '## Planejament urbanístic',
   '',
@@ -426,7 +425,7 @@ const linies = [
   `- Web: ${SITE}/`,
   `- Ús per a agents d'IA: ${SITE}/agents`,
   `- Descobriment d'endpoints i llicència: ${SITE}/.well-known/municipia.json`,
-  `- Codi i dades: https://github.com/tparramon/municipia-cat`,
+  `- Contacte: ${SITE}/contacte`,
   '',
   'El text és una transcripció automàtica i pot contenir errors d\'OCR. La font',
   'de veritat és el document oficial enllaçat a cada entrada.',
@@ -556,16 +555,24 @@ await writeFile(resolve(PUBLIC, 'sitemap-index.xml'), indexSitemap, 'utf8')
 await writeFile(resolve(PUBLIC, 'sitemap.xml'), indexSitemap, 'utf8')
 // Robots amb els rastrejadors i cercadors d'IA nomenats un a un (decisio 75):
 // ja cauen dins de `*`, pero explicitar-los fa clar que hi són benvinguts.
+// Cercadors i assistents d'IA que citen la font: benvinguts. Els que només
+// entrenen models: fora (2026-12-26). El corpus continua sent obert, però no és
+// matèria primera gratuïta i il·limitada: a Cloudflare hi ha a més el bloqueig
+// d'aquests mateixos rastrejadors (bot_management.ai_training = block) i un
+// topall de 60 peticions per 10 s i IP a /text/ i /dades/.
 const AGENTS_IA = [
-  'GPTBot',
   'OAI-SearchBot',
   'ChatGPT-User',
-  'ClaudeBot',
   'Claude-SearchBot',
   'Claude-User',
-  'anthropic-ai',
   'PerplexityBot',
   'Perplexity-User',
+  'DuckAssistBot',
+]
+const RASTREJADORS_ENTRENAMENT = [
+  'GPTBot',
+  'ClaudeBot',
+  'anthropic-ai',
   'Google-Extended',
   'Applebot-Extended',
   'CCBot',
@@ -573,16 +580,24 @@ const AGENTS_IA = [
   'Amazonbot',
   'cohere-ai',
   'MistralAI-User',
-  'DuckAssistBot',
+  'Bytespider',
+  'ImagesiftBot',
+  'Omgilibot',
+  'Diffbot',
 ]
 const robots = [
-  '# MunicipIA: text public, sense autenticació. Els agents hi són benvinguts.',
+  '# MunicipIA: text public, sense autenticació. Els cercadors i els assistents',
+  '# que citen la font hi són benvinguts; els que només entrenen models, no.',
   'User-agent: *',
   'Allow: /',
   '',
-  '# Rastrejadors i cercadors d\'IA: el corpus és obert i es pot citar.',
+  '# Cercadors i assistents d\'IA: benvinguts, poden citar la font.',
   ...AGENTS_IA.map((agent) => `User-agent: ${agent}`),
   'Allow: /',
+  '',
+  '# Rastrejadors d\'entrenament de models: fora.',
+  ...RASTREJADORS_ENTRENAMENT.map((agent) => `User-agent: ${agent}`),
+  'Disallow: /',
   '',
   `Sitemap: ${SITE}/sitemap-index.xml`,
   '',
@@ -602,7 +617,7 @@ const manifestAgents = {
   generat: AVUI,
   autenticacio: null,
   cors: '*',
-  contacte: 'https://github.com/tparramon/municipia-cat',
+  contacte: 'https://municipia.cat/contacte',
   llicencia: {
     dades: 'CC-BY-4.0',
     url: 'https://creativecommons.org/licenses/by/4.0/',
@@ -613,6 +628,8 @@ const manifestAgents = {
     url: `${SITE}/robots.txt`,
     agents_benvinguts: true,
     usuaris: ['*', ...AGENTS_IA],
+    entrenament: 'no',
+    rastrejadors_entrenament: RASTREJADORS_ENTRENAMENT,
   },
   corpus: {
     municipis: resumMunicipis.length,

@@ -33,7 +33,7 @@ const preguntes = [
 <template>
   <div class="marc">
     <section class="presentacio">
-      <p class="eyebrow">Dades obertes · llegibles per la IA</p>
+      <p class="eyebrow">Per a agents d’IA i cercadors</p>
       <h1 class="titular">Les dades dels ajuntaments, a punt per a la intel·ligència artificial</h1>
       <p class="entradeta">
         MunicipIA recull el que publiquen els 947 ajuntaments de Catalunya i ho
@@ -227,7 +227,9 @@ const preguntes = [
   padding: var(--e-3) var(--e-4);
   border-left: 4px solid var(--groc);
   color: var(--ink);
-  overflow-wrap: anywhere;
+  font-size: var(--t-s);
+  line-height: 1.5;
+  overflow-x: auto;
 }
 
 .targeta p {

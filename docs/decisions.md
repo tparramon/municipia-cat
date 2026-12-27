@@ -1888,3 +1888,142 @@ robots i manifest), `npm run build`, `npm test`, `wrangler pages dev` i
 que el bot management no bloqueja res: `fight_mode: false`, `ai_bots_protection:
 disabled`, `ai_training: disabled`, WAF apagat i `robots.txt` no gestionat per
 Cloudflare, o sigui que mana el nostre.
+
+## 76. Rastrejadors d'IA: cerca sí, entrenament no
+
+La 75 va obrir la porta a tots els rastrejadors d'IA per igual. El 2026-12-26
+es parteix en dos: els que **cerquen i citen** (benvinguts) i els que **només
+entrenen models** (fora). El corpus continua sent obert i gratuït per llegir-lo
+i citar-lo, però no és matèria primera il·limitada.
+
+- **`robots.txt`** (`publica-text`): el grup `*` permet tot; `OAI-SearchBot`,
+  `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`,
+  `Perplexity-User` i `DuckAssistBot` tenen grup propi amb `Allow: /`;
+  `GPTBot`, `ClaudeBot`, `anthropic-ai`, `Google-Extended`, `Applebot-Extended`,
+  `CCBot`, `meta-externalagent`, `Amazonbot`, `cohere-ai`, `MistralAI-User`,
+  `Bytespider`, `ImagesiftBot`, `Omgilibot` i `Diffbot` tenen `Disallow: /`.
+- **Cloudflare** (zona `municipia.cat`, pla gratuït):
+  `bot_management.ai_training = block` (els mateixos rastrejadors reben 403
+  sense passar pel robots.txt), `crawler_protection = enabled` (laberint de
+  pàgines enllaçades falses per als scrapers d'IA) i una regla de *rate
+  limiting* a `/text/*` i `/dades/*` de 60 peticions per 10 s i IP (una regla,
+  la del pla gratuït; `mitigation_timeout` ha de ser 10).
+- **Canvia** un punt de la 75: el manifest `.well-known/municipia.json` ja no
+  diu que tots els agents d'IA són benvinguts; nomena els de cerca i hi afegeix
+  `entrenament: "no"` amb la llista.
+- **S'hi podrà afegir** quan arribi la monetització: API amb clau i quotes,
+  comptes d'usuari i plans per àmbit territorial (issue #85).
+
+
+## 77. Frontend: menys xifres per pantalla, cerca a la portada i pàgines legals
+
+El 2026-12-26 es fa una passada de disseny i de producte a tota la web. No és
+un canvi de paleta ni de tipografia (la identitat no es toca) sinó de
+jerarquia: cada pàgina ha de dir una sola cosa i les dades que no ajuden a
+decidir fora.
+
+- **Portada**: el cercador és l'acció principal i és a dalt de tot (formulari
+  → `/cerca?q=`); l'entradeta i el cercador comparteixen fila. Les 3
+  «portes» en targeta es queden en una línia de cerques freqüents i el bloc
+  «Què mesura cada fitxa» marxa a `/dades`, que ja és el seu lloc. El
+  directori passa de 8 columnes (codi, nom, comarca, població, documents,
+  cobertura, frescor, lectura) a 4 (municipi, comarca, població, documents):
+  les dimensions es miren a la fitxa i als rànquings, no en una taula de 947
+  files. `?ordre=` antic (`codi`, `cob`, `fres`, `lect`) es llegeix com a ordre
+  desconegut i no error.
+- **Capçalera**: el símbol amb el nom i el lema («El que publiquen els
+  ajuntaments»), la navegació amb Contacte com a botó, i a la pantalla petita
+  la capçalera deixa d'enganxar-se (dues files sticky menjaven massa finestra).
+- **Fitxa del municipi**: el codi INE baixa al peu; la comarca i la província
+  són el sobretítol i la població no es repeteix (surt un sol cop, amb l'any).
+- **Document**: les adreces del peu de procedència ja no es mostren senceres
+  amb `overflow-wrap: anywhere` (feien manyoc): es veu l'amfitrió i el camí
+  escapçat, amb l'adreça completa a l'enllaç i al `title`. La barra del
+  verificador deixa lloc al peu (`body:has(.verificador)`).
+- **Títols, dates i etiquetes**: fora el mono en majúscules
+  (`text-transform: uppercase` + `letter-spacing`) que hi havia a les
+  capçaleres de taula, als sobretítols i a les etiquetes: eren el tic que més
+  feia llegir la web com una plantilla. El sobretítol (`eyebrow`) és una frase
+  amb la barra groga al davant, i les dates de les llistes tenen amplada fixa
+  perquè no es parteixin en dues línies.
+- **Pàgines noves**: `/contacte`, `/avis-legal` i `/privacitat` (vistes
+  mandroses, amb metadades a `seo.js`). L'avís legal diu que MunicipIA és un
+  agregador, que la responsabilitat del tractament de les dades és de cada
+  ajuntament, que les transcripcions són automàtiques i que cada document
+  enllaça la font oficial; també com demanar la supressió d'una dada. La
+  privacitat diu què es tracta (registres tècnics de Cloudflare, correus
+  rebuts, `localStorage` dels visitats) i els drets. Els textos els ha de
+  revisar el propietari abans de donar-los per tancats (issue #86).
+- **Correus ofuscats**: `Correu.vue` munta l'adreça al navegador
+  (`onMounted`) i els comptes són dins del component, partits; l'HTML del
+  servidor només porta la paraula «contacte». Els comptes són
+  `nexus@municipia.cat` (incidències i supressió de dades) i
+  `info@municipia.cat` (general i col·laboració), i falten per crear a
+  Cloudflare Email Routing.
+- **Peu**: tres columnes (projecte i llicència CC BY 4.0, explora, contacte i
+  legal) amb la procedència del directori (`meta.json`) a sota.
+- **Textos de la interfície**: es retallen les explicacions que repetien el
+  que ja diu el títol; les notes de secció es queden en una frase.
+
+Es verifica amb `npm run build`, `npm test`, i una passada de captures en
+escriptori i mòbil (portada, fitxa, secció, document, cerca, contacte, avís
+legal, privacitat) amb `agent-browser` sobre `vite preview`.
+
+
+## 78. La web no enllaça el repositori i els correus no es poden copiar
+
+La 77 va publicar el contacte amb el correu muntat al navegador, però el text
+de l'adreça encara es podia seleccionar i copiar, i la web enllaçava el
+repositori de GitHub des del peu, des de la pàgina de contacte, des de l'avís
+legal i des del `sameAs` del JSON-LD. El 2026-12-26 es treu tot rastre del
+repositori de la part pública i es tanca del tot la porta als correus.
+
+- **Fora GitHub de tot el que serveix la web**: peu, pàgines de contacte, avís
+  legal i privacitat, `sameAs` del JSON-LD de `index.html`, el manifest
+  `.well-known/municipia.json` (es queda només `contacte: /contacte`) i
+  `llms.txt` (on el 403 del `pages.dev` ja no remet a cap altra adreça). Els
+  `User-Agent` que la web envia als portals oficials diuen
+  `MunicipIA/0.1 (+https://municipia.cat)`. El repositori continua sent públic
+  i la Pages Function de `/text/` continua llegint el corpus d'allà: és codi de
+  servidor, no surt a cap pàgina.
+- **Fora el pla B de desenvolupament cap a `raw.githubusercontent.com`**:
+  `web/src/lib/text-fetch.js` ja no coneix cap adreça externa. El text en
+  desenvolupament el serveix un middleware de `vite.config.js` que fa la mateixa
+  feina que la Function de producció llegint el corpus local.
+- **`Correu.vue` ja no pinta l'adreça**: és un botó que construeix el `mailto:`
+  en el moment del clic, amb els comptes guardats com a codis de caràcter i
+  partits. No hi ha text amb l'adreça ni cap `href` al DOM, i el bundle no
+  conté l'adreça en clar. A la pàgina de contacte els botons són l'acció
+  («Escriu-nos sobre una incidència» i «Escriu-nos un correu»); a la privacitat
+  i al peu són enllaços-botó. Els textos legals ja no nomenen les adreces: hi
+  apunten la pàgina de contacte.
+- **Cost**: qui faci servir un webmail sense programa de correu configurat no
+  tindrà el botó resolt; el text de la pàgina de contacte ho diu clarament («els
+  botons obren el teu programa de correu amb l'adreça ja posada»). És el preu de
+  no deixar l'adreça a la vista, i s'accepta.
+
+
+## 79. Fora el trencament de paraules forçat a tota la web
+
+El disseny de la 77 va deixar propietats que trenquen el text a mig mot o que
+retallen les línies per quadrar-les: `text-wrap: balance` als títols,
+`text-wrap: pretty` a les entradetes i notes, `overflow-wrap: anywhere` a la
+fitxa, al detall de fonts i a la citació, i `overflow-wrap: break-word` a les
+taules dels documents. El 2026-12-26 es treuen totes. El text torna a fer el
+salt de línia natural, només entre paraules.
+
+- **Cap propietat de trencament a `web/src`**: ni `text-wrap`, ni
+  `overflow-wrap`, ni `word-wrap`, ni `word-break`. També es corregeix el
+  `white-space: normal ch` invàlid de la matriu d'ordenances, que era un valor
+  que el navegador descartava.
+- **Els contenidors s'adapten al contingut, no al revés**: les fitxes de
+  dades generals (amb adreces senceres de MUNICAT, visors i seus) van dins d'un
+  marc que es desplaça horitzontalment si no hi cap; la citació de `/agents`
+  baixa de cos i també té desplaçament horitzontal de reserva. Les taules
+  grans ja tenien el seu marc amb `overflow-x: auto`.
+- **Els documents transcrits** mantenen el seu format de lectura, però tampoc
+  no cal forçar-hi el trencament: les taules ja es desplacen dins del marc.
+- Es verifica amb `rg` (cap declaració a `web/src`), `npm run build`,
+  `node --test tests/seo.test.js tests/publica.test.js` i una passada de
+  captures en escriptori i mòbil comprovant que no hi hagi desbordament
+  horitzontal de pàgina.

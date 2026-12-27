@@ -385,14 +385,16 @@ function indentacio(fila) {
 
 <template>
   <div class="taula-bloc">
-    <table v-if="esFitxa" class="fitxa">
-      <tbody>
-        <tr v-for="col in columnesFitxa" :key="col">
-          <th scope="row">{{ etiquetaCol(col) }}</th>
-          <td :class="{ num: esImport(col) }">{{ celula(files[0], col) }}</td>
-        </tr>
-      </tbody>
-    </table>
+    <div v-if="esFitxa" class="fitxa-capsa">
+      <table class="fitxa">
+        <tbody>
+          <tr v-for="col in columnesFitxa" :key="col">
+            <th scope="row">{{ etiquetaCol(col) }}</th>
+            <td :class="{ num: esImport(col) }">{{ celula(files[0], col) }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
     <template v-else>
     <div class="barra-eines">
@@ -470,6 +472,12 @@ function indentacio(fila) {
 </template>
 
 <style scoped>
+/* Les fitxes porten adreces senceres (MUNICAT, visors, seu): la taula no
+   parteix paraules; si no hi cap, es desplaça dins d'aquest marc. */
+.fitxa-capsa {
+  overflow-x: auto;
+}
+
 .fitxa {
   width: 100%;
   border-collapse: collapse;
@@ -480,12 +488,9 @@ function indentacio(fila) {
 .fitxa th {
   text-align: left;
   vertical-align: top;
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-  font-weight: 400;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  color: var(--ink-soft);
   padding: 0.45rem 1rem 0.45rem 0;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 55%, transparent);
   width: 14rem;
@@ -495,7 +500,6 @@ function indentacio(fila) {
 .fitxa td {
   padding: 0.45rem 0;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 55%, transparent);
-  overflow-wrap: anywhere;
 }
 
 .fitxa td.num {
@@ -576,12 +580,9 @@ function indentacio(fila) {
 
 .taula th {
   text-align: left;
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-  font-weight: 400;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  color: var(--ink-soft);
   padding: 0.5rem 0.6rem;
   border-bottom: var(--vora);
   white-space: nowrap;

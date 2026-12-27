@@ -71,12 +71,17 @@ test('cada municipi té el seu resum per a models', opcions, () => {
   }
 })
 
-test('robots.txt obre el lloc als rastrejadors d IA', opcions, () => {
+test('robots.txt obre el lloc als cercadors d IA i tanca l entrenament', opcions, () => {
   const robots = readFileSync(new URL('robots.txt', ARREL), 'utf8')
   assert.match(robots, /^User-agent: \*/m)
-  for (const agent of ['GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'CCBot']) {
+  for (const agent of ['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'ChatGPT-User']) {
     assert.ok(robots.includes(`User-agent: ${agent}`), `falta ${agent}`)
   }
+  const entrenament = robots.split('entrenament de models')[1] || ''
+  for (const agent of ['GPTBot', 'ClaudeBot', 'Google-Extended', 'CCBot']) {
+    assert.ok(entrenament.includes(`User-agent: ${agent}`), `falta ${agent} a l entrenament`)
+  }
+  assert.match(entrenament, /Disallow: \//)
   assert.match(robots, /Sitemap: .*sitemap-index\.xml/)
 })
 

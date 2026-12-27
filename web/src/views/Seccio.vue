@@ -184,7 +184,7 @@ function externUrl(d) {
     <div v-if="carregant" class="carregant">Carregant…</div>
 
     <template v-else-if="seccio">
-      <nav class="engrunes mono" aria-label="Ubicació">
+      <nav class="engrunes" aria-label="Ubicació">
         <RouterLink :to="`/municipi/${ine}`">Municipi</RouterLink>
         <span>/</span>
         <span>{{ seccio.familia.nom }}</span>
@@ -194,7 +194,7 @@ function externUrl(d) {
 
       <header class="cap-pagina">
         <h1 class="titular">{{ seccio.nom }}</h1>
-        <p class="meta mono">
+        <p class="meta">
           <span v-if="compteSeccio">{{ compteSeccio }}</span>
           <span v-if="seccio.resum?.pagines">{{ formataNombre(seccio.resum.pagines) }} pàgines</span>
           <!-- Nomes si la secció té contingut: la data del peu del portal
@@ -242,7 +242,7 @@ function externUrl(d) {
           <div v-if="anysDocuments.length > 1" class="anys" role="tablist" aria-label="Any">
             <button
               type="button"
-              class="any-boto mono"
+              class="any-boto"
               :class="{ actiu: filtreAny === null }"
               @click="filtreAny = null"
             >
@@ -252,7 +252,7 @@ function externUrl(d) {
               v-for="any in anysDocuments"
               :key="any"
               type="button"
-              class="any-boto mono"
+              class="any-boto"
               :class="{ actiu: filtreAny === any }"
               @click="filtreAny = any"
             >
@@ -265,7 +265,7 @@ function externUrl(d) {
           </label>
         </div>
 
-        <p class="recompte mono" aria-live="polite">
+        <p class="recompte" aria-live="polite">
           <template v-if="documentsVisibles.length === documents.length">
             {{ formataNombre(documents.length) }} documents
           </template>
@@ -278,7 +278,7 @@ function externUrl(d) {
         <section v-for="grup in grupsVisibles" :key="grup.nom" class="grup-docs">
           <h2 v-if="grupsVisibles.length > 1" class="subtitular">
             {{ grup.nom }}
-            <span class="mono recompte-grup">{{ formataNombre(grup.documents.length) }}</span>
+            <span class="recompte-grup">{{ formataNombre(grup.documents.length) }}</span>
           </h2>
         <ul class="docs">
           <li v-for="d in grup.documents" :key="d.id" class="doc">
@@ -287,9 +287,9 @@ function externUrl(d) {
               class="doc-enllac"
               :to="`/municipi/${ine}/document/${d.id}`"
             >
-              <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
+              <span class="doc-data">{{ formataData(d.data ?? d.any) }}</span>
               <span class="doc-titol">{{ d.titol ?? d.id }}</span>
-              <span class="doc-meta mono">
+              <span class="doc-meta">
                 {{ d.pagines ? `${d.pagines} p.` : '' }}
                 <template v-if="d.extraccio === 'ocr'">· OCR</template>
                 <template v-else-if="d.extraccio === 'mixt'">· OCR parcial</template>
@@ -297,7 +297,7 @@ function externUrl(d) {
             </RouterLink>
             <EnllacExtern
               v-if="potObrir(d) && externUrl(d)"
-              class="doc-pdf mono"
+              class="doc-pdf"
               :href="externUrl(d)"
               :title="`Obre el document oficial de ${d.titol ?? d.id}`"
               >PDF</EnllacExtern
@@ -308,15 +308,15 @@ function externUrl(d) {
               class="doc-enllac extern"
               :href="externUrl(d)"
             >
-              <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
+              <span class="doc-data">{{ formataData(d.data ?? d.any) }}</span>
               <span class="doc-titol">{{ d.titol ?? d.id }}</span>
-              <span class="doc-meta mono">{{ d.extern ? 'Fitxa oficial' : 'PDF' }}</span>
+              <span class="doc-meta">{{ d.extern ? 'Fitxa oficial' : 'PDF' }}</span>
             </EnllacExtern>
 
             <div v-else class="doc-enllac pendent">
-              <span class="doc-data mono">{{ formataData(d.data ?? d.any) }}</span>
+              <span class="doc-data">{{ formataData(d.data ?? d.any) }}</span>
               <span class="doc-titol">{{ d.titol ?? d.id }}</span>
-              <span class="doc-meta mono">{{ d.estat }}</span>
+              <span class="doc-meta">{{ d.estat }}</span>
             </div>
           </li>
         </ul>
@@ -369,12 +369,13 @@ function externUrl(d) {
 /* No es diu `.cap-seccio`: aquest nom és el patró global de títol+nota en dues
    columnes i aquí el que hi ha és la capçalera de la pàgina. */
 .cap-pagina {
-  padding: var(--e-5) 0 var(--e-6);
+  padding: var(--e-5) 0 var(--e-5);
   border-bottom: 2px solid var(--ink);
 }
 
 .cap-pagina .titular {
   font-size: clamp(1.8rem, 4vw, 2.6rem);
+  max-width: 42ch;
   margin: 0;
 }
 
@@ -399,7 +400,7 @@ function externUrl(d) {
 }
 
 .bloc {
-  padding: 2rem 0;
+  padding: var(--e-4) 0 var(--e-5);
 }
 
 
@@ -413,8 +414,7 @@ function externUrl(d) {
 
 .any-boto {
   font: inherit;
-  font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: var(--t-xs);
   cursor: pointer;
   background: transparent;
   border: 1px solid var(--rule);
@@ -506,9 +506,8 @@ function externUrl(d) {
 .doc-pdf {
   flex: 0 0 auto;
   padding: 0.6rem 0.5rem 0.6rem 0;
-  font-size: 0.68rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: var(--t-xs);
+  font-weight: 600;
   color: var(--ink-faint);
   text-decoration: none;
   white-space: nowrap;

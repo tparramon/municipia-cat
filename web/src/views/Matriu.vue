@@ -265,7 +265,6 @@ const filesFiltrades = computed(() => {
   z-index: 2;
   min-width: 11rem;
   font-weight: 400;
-  white-space: normal ch;
 }
 
 .matriu thead .col-municipi {
