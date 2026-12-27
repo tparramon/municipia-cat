@@ -314,7 +314,7 @@ const activitat = computed(() =>
 <template>
   <div class="marc">
     <header class="cap-dades">
-      <p class="eyebrow">Dades · estat del corpus</p>
+      <p class="eyebrow">Estat del corpus</p>
       <h1 class="titular">Com està el corpus, sense adornos</h1>
       <p class="entradeta">
         Què s’ha pogut transcriure dels portals de transparència dels

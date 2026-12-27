@@ -78,6 +78,9 @@ test('cada ruta té el seu títol i cap deixa la descripció buida', () => {
     'seccio',
     'document',
     'plens',
+    'contacte',
+    'avis-legal',
+    'privacitat',
     'desconeguda',
   ]) {
     const m = metadadesRuta({ name: nom, params: {} })
