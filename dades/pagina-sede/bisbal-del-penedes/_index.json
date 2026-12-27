@@ -1308,21 +1308,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 430,
+  "total": 431,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 430,
-  "documents_text": 422,
+  "documents": 431,
+  "documents_text": 423,
   "sense_text": 1,
   "errors": 4,
-  "paraules": 2540086,
+  "paraules": 2608368,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 6335
+  "pagines_pdf": 6560
  },
  "documents": [
   {
@@ -9996,9 +9996,29 @@
    "avisos": "1 de 264 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1f0337.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dc7cad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43028",
+   "titol": "1_MEMÒRIA EXECUTIU FASE 1.2_revisió 7-18",
+   "url": "https://bisbalpenedes.eadministracio.cat/preview-document/dc053c5c-ff1f-4771-880b-4b45ea4ec0ce",
+   "data": null,
+   "dins_de": "https://bisbalpenedes.eadministracio.cat/transparency/b0fcffb5-0e10-4faa-b410-71f91489d83b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 68282,
+   "pagines": 225,
+   "extraccio": "mixt",
+   "sha256": "b47557b293958a1bc6e7b8a3c174ee485b43ea683ff5c067f1019e39bf128bb0",
+   "format": "pdf",
+   "avisos": "45 de 225 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dc7cad.md"
   }
  ],
- "pendents": 2376,
+ "pendents": 2375,
  "avisos": [
   "bisbal-del-penedes: 2356 dels 2416 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
