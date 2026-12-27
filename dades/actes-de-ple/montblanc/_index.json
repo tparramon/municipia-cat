@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 230,
-  "amb_text": 182,
+  "total": 231,
+  "amb_text": 183,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 48,
   "errors": 0,
   "pagines": 13517,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-eff95a",
@@ -4389,6 +4389,25 @@
    "pagines": null,
    "paraules": 5635,
    "sha256": "5aeb9aa87ea9f71e",
+   "extraccio": "odt",
+   "estat": "extret",
+   "error": null,
+   "format": "odt",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-3966fc",
+   "titol": "Acta del Ple extraordinària del 6 de setembre de 2010",
+   "data": "2010-09-06",
+   "url": "https://media.seu-e.cat/acteca/4308620002/2010/0ab85d3e-37eb-42be-9032-a884f50c616a/6_9_2010.odt",
+   "pdf": "https://media.seu-e.cat/acteca/4308620002/2010/0ab85d3e-37eb-42be-9032-a884f50c616a/6_9_2010.odt",
+   "fitxer": "documents/AP-2010-3966fc.md",
+   "pagines": null,
+   "paraules": 2682,
+   "sha256": "6b9be9a45b564b4c",
    "extraccio": "odt",
    "estat": "extret",
    "error": null,
