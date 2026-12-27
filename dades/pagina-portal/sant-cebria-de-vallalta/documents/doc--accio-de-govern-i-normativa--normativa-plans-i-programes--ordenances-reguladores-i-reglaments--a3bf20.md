@@ -1,0 +1,38 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a3bf20"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08203"
+titol: "Reglament del registre municipal d'entitats i associacions veïnals — Aprovació inicial (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3583860"
+data: "2024-02-09"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3583860"
+fitxa: "https://cido.diba.cat/normativa_local/16861450"
+pagines: 1
+paraules: 301
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+# **_SUMARI_** 
+
+_Acord del Ple ordinari  de data 25 de gener de 2024 de l'Ajuntament de Sant Cebrià de Vallalta pel qual s'aprova inicialment la creació del  Reglament del registre municipal d’entitats i associacions veïnals del municipi_ 
+
+# **_TEXT_** 
+
+Aprovat inicialment per Acord del Ple de data 25 de gener de 2024, la creació del “Reglament del registre municipal d’entitats i associacions veïnals del municipi” se sotmet l'expedient a informació pública pel termini de trenta dies  a comptar des de l'endemà de la seva publicació mitjançant anunci en el _Butlletí Oficial de la Província_ i en el tauler d'anuncis de la Corporació, perquè els interessats puguin examinar l'expedient i formular les reclamacions i els suggeriments que estimin pertinents. El termini d’informació pública començarà a comptar des de l’endemà de la publicació de l’anunci al BOPB. 
+
+Durant aquest termini podrà ser examinat per qualsevol interessat en les dependències municipals perquè es formulin les al·legacions que s'estimin pertinents. Així mateix, estarà a la disposició dels interessats a la seu electrònica d'aquest Ajuntament _[ http://santcebriadevallalta.eadministracio.cat]._ 
+
+En el cas que no es presentin reclamacions o suggeriments contra l'aprovació inicial d'aquest Ordenança en el termini d'informació pública i audiència dels interessats, s'entendrà aprovat definitivament aquest Acord. 
+
+El que es fa públic per a general coneixement, en compliment del preceptuat en els articles 178 del Text Refós de la Llei Municipal i de Règim Local de Catalunya aprovat per Decret Legislatiu 2/2003, de 28 d'abril, i 63 del Reglament d'Obres, Activitats i Serveis de les Entitats Locals aprovat per Decret 179/1995, de 13 de juny. 
+
+Albert Pla i Besolí Alcalde 
+
+Sant Cebrià de Vallalta, a 1 de febrer de 2024
+
