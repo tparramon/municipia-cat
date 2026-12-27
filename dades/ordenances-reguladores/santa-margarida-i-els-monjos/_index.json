@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 190,
+  "total": 246,
   "amb_text": 146,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 2,
-  "errors": 39,
+  "errors": 95,
   "pagines": 1182,
   "ocr": 0,
-  "pendents": 56
+  "pendents": 0
  },
- "pendents": 56,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-f23c00",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-ce8fe1",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19024738"
+   "fitxa": "https://cido.diba.cat/normativa_local/19024738",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-46eccf",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22601917"
+   "fitxa": "https://cido.diba.cat/normativa_local/22601917",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2e1e03",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22601917"
+   "fitxa": "https://cido.diba.cat/normativa_local/22601917",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-0cb252",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2358b6",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 24,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21523486"
+   "fitxa": "https://cido.diba.cat/normativa_local/21523486",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-51fe51",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21662382"
+   "fitxa": "https://cido.diba.cat/normativa_local/21662382",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-258fe7",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21662405"
+   "fitxa": "https://cido.diba.cat/normativa_local/21662405",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9e3323",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21662382"
+   "fitxa": "https://cido.diba.cat/normativa_local/21662382",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-7118d7",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21662382"
+   "fitxa": "https://cido.diba.cat/normativa_local/21662382",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-c3dd06",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 127,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21662405"
+   "fitxa": "https://cido.diba.cat/normativa_local/21662405",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f68861",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-cf834b",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-838d48",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21523486"
+   "fitxa": "https://cido.diba.cat/normativa_local/21523486",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9f5879",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-226ae5",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-60a87d",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7107001"
+   "fitxa": "https://cido.diba.cat/normativa_local/7107001",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-70c0d9",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-783281",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-a0c112",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-12d319",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21068793"
+   "fitxa": "https://cido.diba.cat/normativa_local/21068793",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-0966b5",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-b1764f",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1721"
+   "fitxa": "https://cido.diba.cat/normativa_local/1721",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-3745bb",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-5a4bab",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20767367"
+   "fitxa": "https://cido.diba.cat/normativa_local/20767367",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-9a8387",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19024738"
+   "fitxa": "https://cido.diba.cat/normativa_local/19024738",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-1b36bb",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1721"
+   "fitxa": "https://cido.diba.cat/normativa_local/1721",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-b14c46",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1721"
+   "fitxa": "https://cido.diba.cat/normativa_local/1721",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-d9aa28",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-c40b16",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-4aba4a",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19439950"
+   "fitxa": "https://cido.diba.cat/normativa_local/19439950",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-5c1c8e",
@@ -634,7 +665,8 @@
    "finestra": "1–2, 8–11, 13–14, 31–32",
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152534"
+   "fitxa": "https://cido.diba.cat/normativa_local/152534",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-7cc5bb",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 22,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19196045"
+   "fitxa": "https://cido.diba.cat/normativa_local/19196045",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-4ff45f",
@@ -672,7 +705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152534"
+   "fitxa": "https://cido.diba.cat/normativa_local/152534",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-4c6a5e",
@@ -691,7 +725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19439950"
+   "fitxa": "https://cido.diba.cat/normativa_local/19439950",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-4f682a",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152534"
+   "fitxa": "https://cido.diba.cat/normativa_local/152534",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-bec174",
@@ -729,7 +765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19196045"
+   "fitxa": "https://cido.diba.cat/normativa_local/19196045",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-775f9e",
@@ -748,7 +785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19196045"
+   "fitxa": "https://cido.diba.cat/normativa_local/19196045",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-cf1de4",
@@ -767,7 +805,8 @@
    "finestra": "1–6, 16–20, 22–25, 41–43, 45–46",
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18579905"
+   "fitxa": "https://cido.diba.cat/normativa_local/18579905",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-51e762",
@@ -786,7 +825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-223236",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-7b0146",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-49e675",
@@ -843,7 +885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18579905"
+   "fitxa": "https://cido.diba.cat/normativa_local/18579905",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-b03410",
@@ -862,7 +905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-da830d",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337681"
+   "fitxa": "https://cido.diba.cat/normativa_local/337681",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-3ca251",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-bcdaac",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19024738"
+   "fitxa": "https://cido.diba.cat/normativa_local/19024738",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-6df356",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17967101"
+   "fitxa": "https://cido.diba.cat/normativa_local/17967101",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-551ec1",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17967096"
+   "fitxa": "https://cido.diba.cat/normativa_local/17967096",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-30a09f",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17967096"
+   "fitxa": "https://cido.diba.cat/normativa_local/17967096",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-0cdf9d",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17967096"
+   "fitxa": "https://cido.diba.cat/normativa_local/17967096",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-3166eb",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17430293"
+   "fitxa": "https://cido.diba.cat/normativa_local/17430293",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-7fde5d",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17430288"
+   "fitxa": "https://cido.diba.cat/normativa_local/17430288",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-a5f0f8",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17430293"
+   "fitxa": "https://cido.diba.cat/normativa_local/17430293",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-82a6cd",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17430293"
+   "fitxa": "https://cido.diba.cat/normativa_local/17430293",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-78a4c1",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-4e8a3d",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/83376"
+   "fitxa": "https://cido.diba.cat/normativa_local/83376",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-384918",
@@ -1128,7 +1185,8 @@
    "finestra": "1, 89–90",
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16477513"
+   "fitxa": "https://cido.diba.cat/normativa_local/16477513",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-2a29f3",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-abed5f",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/83376"
+   "fitxa": "https://cido.diba.cat/normativa_local/83376",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-aed6d6",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/83376"
+   "fitxa": "https://cido.diba.cat/normativa_local/83376",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-d3d25b",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-337bd0",
@@ -1223,7 +1285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-61f1d2",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15228459"
+   "fitxa": "https://cido.diba.cat/normativa_local/15228459",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-9b4b16",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-7dc0bb",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426055"
+   "fitxa": "https://cido.diba.cat/normativa_local/426055",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-56a56d",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14827086"
+   "fitxa": "https://cido.diba.cat/normativa_local/14827086",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-882fd5",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426055"
+   "fitxa": "https://cido.diba.cat/normativa_local/426055",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-599a27",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426055"
+   "fitxa": "https://cido.diba.cat/normativa_local/426055",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-b61cf5",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14827086"
+   "fitxa": "https://cido.diba.cat/normativa_local/14827086",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-6bda52",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-50c4ae",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-fa82a3",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-273bf8",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-a8af51",
@@ -1451,7 +1525,8 @@
    "finestra": "1–32",
    "pagines_text": 32,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13136591"
+   "fitxa": "https://cido.diba.cat/normativa_local/13136591",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-5f2824",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1562925"
+   "fitxa": "https://cido.diba.cat/normativa_local/1562925",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-a25281",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13136591"
+   "fitxa": "https://cido.diba.cat/normativa_local/13136591",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-dda977",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1562925"
+   "fitxa": "https://cido.diba.cat/normativa_local/1562925",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-de508f",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13136591"
+   "fitxa": "https://cido.diba.cat/normativa_local/13136591",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-fc7f39",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1562925"
+   "fitxa": "https://cido.diba.cat/normativa_local/1562925",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-8d50c0",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-0ecb72",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13090841"
+   "fitxa": "https://cido.diba.cat/normativa_local/13090841",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-7f55b0",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-88b093",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-8453a2",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-ce3ad2",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11355765"
+   "fitxa": "https://cido.diba.cat/normativa_local/11355765",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-1b17fd",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11355765"
+   "fitxa": "https://cido.diba.cat/normativa_local/11355765",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-4dddb2",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11355765"
+   "fitxa": "https://cido.diba.cat/normativa_local/11355765",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-bcc29b",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-d4be3b",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10315189"
+   "fitxa": "https://cido.diba.cat/normativa_local/10315189",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-ea354e",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10315159"
+   "fitxa": "https://cido.diba.cat/normativa_local/10315159",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-4e8c95",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10315174"
+   "fitxa": "https://cido.diba.cat/normativa_local/10315174",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-358b90",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10315159"
+   "fitxa": "https://cido.diba.cat/normativa_local/10315159",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-483f02",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10315159"
+   "fitxa": "https://cido.diba.cat/normativa_local/10315159",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-1f2a1f",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9975147"
+   "fitxa": "https://cido.diba.cat/normativa_local/9975147",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-75c199",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337681"
+   "fitxa": "https://cido.diba.cat/normativa_local/337681",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-95176f",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9975147"
+   "fitxa": "https://cido.diba.cat/normativa_local/9975147",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-d083da",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-f99f90",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-8784b4",
@@ -1926,7 +2025,8 @@
    "finestra": "1–46",
    "pagines_text": 46,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/137342"
+   "fitxa": "https://cido.diba.cat/normativa_local/137342",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-259113",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-2e5098",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9401906"
+   "fitxa": "https://cido.diba.cat/normativa_local/9401906",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-6adf79",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/137342"
+   "fitxa": "https://cido.diba.cat/normativa_local/137342",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-be95e8",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/137342"
+   "fitxa": "https://cido.diba.cat/normativa_local/137342",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-c74175",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-a80403",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337681"
+   "fitxa": "https://cido.diba.cat/normativa_local/337681",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-26bef2",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8710884"
+   "fitxa": "https://cido.diba.cat/normativa_local/8710884",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-985f75",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8710884"
+   "fitxa": "https://cido.diba.cat/normativa_local/8710884",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-2be7e0",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8500794"
+   "fitxa": "https://cido.diba.cat/normativa_local/8500794",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-8a13de",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7107001"
+   "fitxa": "https://cido.diba.cat/normativa_local/7107001",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-ef200c",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7107001"
+   "fitxa": "https://cido.diba.cat/normativa_local/7107001",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-b35eb8",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73350"
+   "fitxa": "https://cido.diba.cat/normativa_local/73350",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2019-00d3cd",
@@ -2173,7 +2285,8 @@
    "finestra": null,
    "pagines_text": 24,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8225031"
+   "fitxa": "https://cido.diba.cat/normativa_local/8225031",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-f75757",
@@ -2192,7 +2305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73350"
+   "fitxa": "https://cido.diba.cat/normativa_local/73350",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-580f4d",
@@ -2211,7 +2325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8225031"
+   "fitxa": "https://cido.diba.cat/normativa_local/8225031",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-912f7d",
@@ -2230,7 +2345,8 @@
    "finestra": null,
    "pagines_text": 395,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-1d7cd3",
@@ -2249,7 +2365,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7106986"
+   "fitxa": "https://cido.diba.cat/normativa_local/7106986",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-2e4007",
@@ -2268,7 +2385,8 @@
    "finestra": "1–31",
    "pagines_text": 31,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7107001"
+   "fitxa": "https://cido.diba.cat/normativa_local/7107001",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-54043f",
@@ -2287,7 +2405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-bac6b2",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7107001"
+   "fitxa": "https://cido.diba.cat/normativa_local/7107001",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-ba87ed",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7107001"
+   "fitxa": "https://cido.diba.cat/normativa_local/7107001",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-3afc01",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-6bbdfc",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834410"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834410",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-bca76b",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6506043"
+   "fitxa": "https://cido.diba.cat/normativa_local/6506043",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-78e09f",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6296828"
+   "fitxa": "https://cido.diba.cat/normativa_local/6296828",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-a37a35",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6296828"
+   "fitxa": "https://cido.diba.cat/normativa_local/6296828",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-04fa76",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6296828"
+   "fitxa": "https://cido.diba.cat/normativa_local/6296828",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-2aa8ab",
@@ -2458,7 +2585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6296828"
+   "fitxa": "https://cido.diba.cat/normativa_local/6296828",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-664d3d",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1721470"
+   "fitxa": "https://cido.diba.cat/normativa_local/1721470",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-ccf3a2",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1721470"
+   "fitxa": "https://cido.diba.cat/normativa_local/1721470",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2015-ce8c62",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1721470"
+   "fitxa": "https://cido.diba.cat/normativa_local/1721470",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-975f70",
@@ -2534,7 +2665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76039"
+   "fitxa": "https://cido.diba.cat/normativa_local/76039",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-9be790",
@@ -2553,7 +2685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1617113"
+   "fitxa": "https://cido.diba.cat/normativa_local/1617113",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-402d0f",
@@ -2572,7 +2705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/411863"
+   "fitxa": "https://cido.diba.cat/normativa_local/411863",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-d796a3",
@@ -2591,7 +2725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/411863"
+   "fitxa": "https://cido.diba.cat/normativa_local/411863",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-4d5624",
@@ -2610,7 +2745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2628"
+   "fitxa": "https://cido.diba.cat/normativa_local/2628",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-1cb3d5",
@@ -2629,7 +2765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/411863"
+   "fitxa": "https://cido.diba.cat/normativa_local/411863",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-d6803b",
@@ -2648,7 +2785,8 @@
    "finestra": "1, 33–34",
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2628"
+   "fitxa": "https://cido.diba.cat/normativa_local/2628",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-b4c0a5",
@@ -2667,7 +2805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1562925"
+   "fitxa": "https://cido.diba.cat/normativa_local/1562925",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-251eda",
@@ -2686,7 +2825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/411863"
+   "fitxa": "https://cido.diba.cat/normativa_local/411863",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-80099c",
@@ -2705,7 +2845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1562925"
+   "fitxa": "https://cido.diba.cat/normativa_local/1562925",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2014-de67ef",
@@ -2724,7 +2865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1562925"
+   "fitxa": "https://cido.diba.cat/normativa_local/1562925",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-f60fb4",
@@ -2743,7 +2885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/389924"
+   "fitxa": "https://cido.diba.cat/normativa_local/389924",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-cba458",
@@ -2762,7 +2905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/389924"
+   "fitxa": "https://cido.diba.cat/normativa_local/389924",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-02e57c",
@@ -2781,7 +2925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/389924"
+   "fitxa": "https://cido.diba.cat/normativa_local/389924",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-2b1a06",
@@ -2800,7 +2945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/389924"
+   "fitxa": "https://cido.diba.cat/normativa_local/389924",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-042898",
@@ -2819,7 +2965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426055"
+   "fitxa": "https://cido.diba.cat/normativa_local/426055",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-115c7a",
@@ -2838,7 +2985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/426055"
+   "fitxa": "https://cido.diba.cat/normativa_local/426055",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-bcd58c",
@@ -2857,7 +3005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73350"
+   "fitxa": "https://cido.diba.cat/normativa_local/73350",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-182b3e",
@@ -2876,7 +3025,8 @@
    "finestra": null,
    "pagines_text": 22,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73350"
+   "fitxa": "https://cido.diba.cat/normativa_local/73350",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-0e129a",
@@ -2895,7 +3045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73350"
+   "fitxa": "https://cido.diba.cat/normativa_local/73350",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-e6e56a",
@@ -2914,7 +3065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73350"
+   "fitxa": "https://cido.diba.cat/normativa_local/73350",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2012-7e226c",
@@ -2933,7 +3085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76039"
+   "fitxa": "https://cido.diba.cat/normativa_local/76039",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-9edd3e",
@@ -2952,7 +3105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-5185ce",
@@ -2971,7 +3125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-d06b4a",
@@ -2990,7 +3145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/70085"
+   "fitxa": "https://cido.diba.cat/normativa_local/70085",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-3e1e1a",
@@ -3009,7 +3165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/389924"
+   "fitxa": "https://cido.diba.cat/normativa_local/389924",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-84ed47",
@@ -3028,7 +3185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152534"
+   "fitxa": "https://cido.diba.cat/normativa_local/152534",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-d125f3",
@@ -3047,7 +3205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/389924"
+   "fitxa": "https://cido.diba.cat/normativa_local/389924",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-313a57",
@@ -3066,7 +3225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-a6ad47",
@@ -3085,7 +3245,8 @@
    "finestra": null,
    "pagines_text": 24,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/380707"
+   "fitxa": "https://cido.diba.cat/normativa_local/380707",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-f7898a",
@@ -3104,7 +3265,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152534"
+   "fitxa": "https://cido.diba.cat/normativa_local/152534",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-412774",
@@ -3123,7 +3285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152534"
+   "fitxa": "https://cido.diba.cat/normativa_local/152534",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-b8ce8c",
@@ -3142,7 +3305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-d3f491",
@@ -3161,7 +3325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-93d0b1",
@@ -3180,7 +3345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152534"
+   "fitxa": "https://cido.diba.cat/normativa_local/152534",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-c6e18c",
@@ -3199,7 +3365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-f838c4",
@@ -3218,7 +3385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152534"
+   "fitxa": "https://cido.diba.cat/normativa_local/152534",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-b08f8d",
@@ -3237,7 +3405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-03f8a4",
@@ -3256,7 +3425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350716"
+   "fitxa": "https://cido.diba.cat/normativa_local/350716",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-7750c1",
@@ -3275,7 +3445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-c7fa22",
@@ -3294,7 +3465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/341552"
+   "fitxa": "https://cido.diba.cat/normativa_local/341552",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-893821",
@@ -3313,7 +3485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-aeb89a",
@@ -3332,7 +3505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-12193d",
@@ -3351,7 +3525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-a2799b",
@@ -3370,7 +3545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2010-0ee367",
@@ -3389,7 +3565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-a0376e",
@@ -3408,7 +3585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-8cfc02",
@@ -3427,7 +3605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-4b1d4b",
@@ -3446,7 +3625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-20608b",
@@ -3465,7 +3645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-33510d",
@@ -3484,7 +3665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-811fb9",
@@ -3503,7 +3685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-07196c",
@@ -3522,7 +3705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-c0c9da",
@@ -3541,7 +3725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-b3b635",
@@ -3560,7 +3745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-6c9ad5",
@@ -3579,7 +3765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-de2960",
@@ -3598,7 +3785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-a76f3d",
@@ -3617,7 +3805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-d7c315",
@@ -3636,7 +3825,1128 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2009-bd592c",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació inicial de modificació (DOGC 5358)",
+   "data": "2009-04-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/04/20090414/09093099.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/04/20090414/09093099.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/04/20090414/09093099.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2009-b6345f",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació inicial de modificació (BOPB 84)",
+   "data": "2009-04-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090408/BOPB_20090408_076_076.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090408/BOPB_20090408_076_076.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090408/BOPB_20090408_076_076.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2008-33d55c",
+   "titol": "Reglament de l'atorgament de llicències per a l'ocupació i ús temporal dels horts, instal·lacions i serveis del Parc d'Horta Pública — Aprovació definitiva (BOPB 307)",
+   "data": "2008-12-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081223/BOPB_20081223_096_103.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081223/BOPB_20081223_096_103.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081223/BOPB_20081223_096_103.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2008-f155b3",
+   "titol": "Reglament de l'atorgament de llicències per a l'ocupació i ús temporal dels horts, instal·lacions i serveis del Parc d'Horta Pública — Aprovació inicial (DOGC 5252)",
+   "data": "2008-11-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/11/20081106/08304081.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/11/20081106/08304081.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/11/20081106/08304081.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2008-24471c",
+   "titol": "Ordenança municipal reguladora del soroll i les vibracions — Aprovació definitiva de modificació (BOPB 266)",
+   "data": "2008-11-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081105/BOPB_20081105_102_103.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081105/BOPB_20081105_102_103.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081105/BOPB_20081105_102_103.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2008-446b19",
+   "titol": "Ordenança municipal reguladora del soroll i les vibracions — Aprovació inicial de modificació (DOGC 5170)",
+   "data": "2008-07-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080710/08185071.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080710/08185071.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080710/08185071.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2008-e5377a",
+   "titol": "Ordenança municipal reguladora del soroll i les vibracions — Aprovació inicial de modificació (BOPB 163)",
+   "data": "2008-07-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080708/BOPB_20080708_098_098.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080708/BOPB_20080708_098_098.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/07/20080708/BOPB_20080708_098_098.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2008-e8cc23",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació definitiva de modificació (BOPB 4)",
+   "data": "2008-01-04",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/01/20080104/BOPB_20080104_050_050.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/01/20080104/BOPB_20080104_050_050.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/01/20080104/BOPB_20080104_050_050.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-3f1db2",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació inicial de modificació (DOGC 5010)",
+   "data": "2007-11-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071116/DOGC_20071116_375_375.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071116/DOGC_20071116_375_375.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/11/20071116/DOGC_20071116_375_375.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-0b0943",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació inicial de modificació (BOPB 273)",
+   "data": "2007-11-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071114/BOPB_20071114_099_099.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071114/BOPB_20071114_099_099.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071114/BOPB_20071114_099_099.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-e30d96",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Anunci de referència (DOGC 4932)",
+   "data": "2007-07-24",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070724/DOGC_20070724_133_133.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070724/DOGC_20070724_133_133.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070724/DOGC_20070724_133_133.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violat",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-2051e0",
+   "titol": "Reglament regulador dels serveis de proveïment i sanejament d'aigua",
+   "data": "2007-07-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070717/DOGC_20070717_089_089.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070717/DOGC_20070717_089_089.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070717/DOGC_20070717_089_089.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violat",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-d06b1d",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions",
+   "data": "2007-07-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070713/BOPB_20070713_073_073.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070713/BOPB_20070713_073_073.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070713/BOPB_20070713_073_073.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violat",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-be351b",
+   "titol": "Reglament regulador dels serveis de proveïment i sanejament d'aigua — Aprovació definitiva (BOPB 157)",
+   "data": "2007-07-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070702/BOPB_20070702_064_071.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070702/BOPB_20070702_064_071.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070702/BOPB_20070702_064_071.pdf: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violat",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-2a4236",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació definitiva de modificació (BOPB 151)",
+   "data": "2007-06-25",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070625/BOPB_20070625_068_068.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070625/BOPB_20070625_068_068.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070625/BOPB_20070625_068_068.pdf: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-ed3dc0",
+   "titol": "Ordenança municipal reguladora dels usos de les instal·lacions municipals per a casaments, enllaços civils i altres actes socials",
+   "data": "2007-06-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/06/20070619/DOGC_20070619_148_149.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/06/20070619/DOGC_20070619_148_149.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/06/20070619/DOGC_20070619_148_149.pdf: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-2aceba",
+   "titol": "Ordenança municipal reguladora dels usos de les instal·lacions municipals per a casaments, enllaços civils i altres actes socials — Aprovació definitiva (BOPB 134)",
+   "data": "2007-06-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070605/BOPB_20070605_066_067.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070605/BOPB_20070605_066_067.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070605/BOPB_20070605_066_067.pdf: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-aff196",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació inicial de modificació (DOGC 4881)",
+   "data": "2007-05-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070511/DOGC_20070511_274_274.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070511/DOGC_20070511_274_274.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070511/DOGC_20070511_274_274.pdf: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-79b49b",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació inicial de modificació (BOPB 108)",
+   "data": "2007-05-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070505/BOPB_20070505_052_053.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070505/BOPB_20070505_052_053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070505/BOPB_20070505_052_053.pdf: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-a38fdc",
+   "titol": "Ordenança municipal reguladora dels usos de les instal·lacions municipals per a casaments, enllaços civils i altres actes socials — Aprovació inicial (DOGC 4858)",
+   "data": "2007-04-10",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/04/20070410/DOGC_20070410_110_110.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/04/20070410/DOGC_20070410_110_110.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/04/20070410/DOGC_20070410_110_110.pdf: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-d0ee74",
+   "titol": "Ordenança municipal reguladora dels usos de les instal·lacions municipals per a casaments, enllaços civils i altres actes socials — Aprovació inicial (BOPB 82)",
+   "data": "2007-04-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070405/B904_20070405_069_069.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070405/B904_20070405_069_069.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070405/B904_20070405_069_069.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-8c923e",
+   "titol": "Reglament de règim intern i funcionament de les escoles bressol municipals",
+   "data": "2007-03-15",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070315/DOGC_20070315_129_129.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070315/DOGC_20070315_129_129.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070315/DOGC_20070315_129_129.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-83d68a",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació definitiva (BOPB 45)",
+   "data": "2007-02-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070221/B901_20070221_080_107.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070221/B901_20070221_080_107.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070221/B901_20070221_080_107.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2007-ed1867",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació inicial (DOGC 4794)",
+   "data": "2007-01-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070108/DOGC_20070108_096_097.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070108/DOGC_20070108_096_097.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070108/DOGC_20070108_096_097.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2006-e535c9",
+   "titol": "Ordenança municipal de la circulació de vehicles a motor i seguretat vial i quadre de sancions — Aprovació inicial (BOPB 308)",
+   "data": "2006-12-26",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061226/BOPB_20061226_049_049.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061226/BOPB_20061226_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061226/BOPB_20061226_049_049.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2006-30a9e1",
+   "titol": "Ordenança reguladora dels establiments de serveis telefònics i informàtics per a ús públic",
+   "data": "2006-08-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/08/20060814/DOGC_20060814_072_072.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/08/20060814/DOGC_20060814_072_072.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/08/20060814/DOGC_20060814_072_072.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2006-bba9b5",
+   "titol": "Ordenança reguladora dels establiments de serveis telefònics i informàtics per a ús públic — Aprovació definitiva (BOPB 171)",
+   "data": "2006-07-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/07/20060719/BOPB_20060719_063_065.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/07/20060719/BOPB_20060719_063_065.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/07/20060719/BOPB_20060719_063_065.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2006-959d76",
+   "titol": "Ordenança reguladora dels establiments de serveis telefònics i informàtics per a ús públic — Aprovació inicial (DOGC 4638)",
+   "data": "2006-05-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/05/20060522/DOGC_20060522_707_707.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/05/20060522/DOGC_20060522_707_707.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/05/20060522/DOGC_20060522_707_707.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2006-340c2e",
+   "titol": "Ordenança reguladora dels establiments de serveis telefònics i informàtics per a ús públic — Aprovació inicial (BOPB 104)",
+   "data": "2006-05-02",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060502/BOPB_20060502_040_040.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060502/BOPB_20060502_040_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060502/BOPB_20060502_040_040.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2005-67bee6",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial de modificació (BOPB 311)",
+   "data": "2005-12-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_111_112.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_111_112.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_111_112.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2005-d92ce5",
+   "titol": "Ordenança municipal sobre la convivència ciutadana i la protecció de l'entorn — Anunci de referència (DOGC 4414)",
+   "data": "2005-06-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/06/20050628/DOGC_20050628_386_386.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/06/20050628/DOGC_20050628_386_386.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/06/20050628/DOGC_20050628_386_386.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2005-3ab025",
+   "titol": "Ordenança municipal sobre la convivència ciutadana i la protecció de l'entorn — Aprovació definitiva (BOPB 140)",
+   "data": "2005-06-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/06/20050613/BOPB_20050613_042_057.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/06/20050613/BOPB_20050613_042_057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/06/20050613/BOPB_20050613_042_057.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2005-320269",
+   "titol": "Ordenança municipal sobre la convivència ciutadana i la protecció de l'entorn — Aprovació inicial (DOGC 4346)",
+   "data": "2005-03-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050318/DOGC_20050318_187_187.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050318/DOGC_20050318_187_187.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050318/DOGC_20050318_187_187.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2005-6bd401",
+   "titol": "Ordenança general de subvencions — Anunci de referència (DOGC 4346)",
+   "data": "2005-03-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050318/DOGC_20050318_186_187.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050318/DOGC_20050318_186_187.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050318/DOGC_20050318_186_187.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2005-b582bf",
+   "titol": "Ordenança municipal sobre la convivència ciutadana i la protecció de l'entorn — Aprovació inicial (BOPB 58)",
+   "data": "2005-03-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050309/BOPB_20050309_084_084.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050309/BOPB_20050309_084_084.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050309/BOPB_20050309_084_084.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2005-300d6b",
+   "titol": "Ordenança general de subvencions — Aprovació definitiva (BOPB 43)",
+   "data": "2005-02-19",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/02/20050219/BOPB_20050219_064_069.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/02/20050219/BOPB_20050219_064_069.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/02/20050219/BOPB_20050219_064_069.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2004-4eb69b",
+   "titol": "Ordenança general de subvencions — Aprovació inicial (DOGC 4291)",
+   "data": "2004-12-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041230/DOGC_20041230_134_134.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041230/DOGC_20041230_134_134.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041230/DOGC_20041230_134_134.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2004-41a4b7",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva de modificació (BOPB 299)",
+   "data": "2004-12-14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041214/BOPB_20041214_105_106.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041214/BOPB_20041214_105_106.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041214/BOPB_20041214_105_106.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2004-df75ba",
+   "titol": "Reglament general de circulació i quadre de multes",
+   "data": "2004-05-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/05/20040511/BOPB_20040511_087_087.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/05/20040511/BOPB_20040511_087_087.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/05/20040511/BOPB_20040511_087_087.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2004-613d07",
+   "titol": "Reglament del servei del cementiri municipal — Anunci de referència (DOGC 4092)",
+   "data": "2004-03-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/03/20040316/DOGC_20040316_051_051.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/03/20040316/DOGC_20040316_051_051.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/03/20040316/DOGC_20040316_051_051.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2004-a130e0",
+   "titol": "Reglament del servei del cementiri municipal — Aprovació definitiva (BOPB 54)",
+   "data": "2004-03-03",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040303/BOPB_20040303_072_077.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040303/BOPB_20040303_072_077.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040303/BOPB_20040303_072_077.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2003-f06105",
+   "titol": "Reglament del servei del cementiri municipal — Aprovació inicial (BOPB 276)",
+   "data": "2003-11-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031118/BOPB_20031118_078_078.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031118/BOPB_20031118_078_078.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031118/BOPB_20031118_078_078.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2003-945df9",
+   "titol": "Reglament del servei del cementiri municipal — Aprovació inicial (DOGC 4009)",
+   "data": "2003-11-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/11/20031113/DOGC_20031113_052_052.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/11/20031113/DOGC_20031113_052_052.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/11/20031113/DOGC_20031113_052_052.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2003-b0b66d",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva de modificació (BOPB 234)",
+   "data": "2003-09-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/09/20030930/BOPB_20030930_112_112.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/09/20030930/BOPB_20030930_112_112.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/09/20030930/BOPB_20030930_112_112.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2003-601b25",
+   "titol": "Reglament del Registre municipal d'unions estables de parella — Aprovació definitiva (BOPB 108)",
+   "data": "2003-05-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/05/20030506/BOPB_20030506_069_069.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/05/20030506/BOPB_20030506_069_069.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/05/20030506/BOPB_20030506_069_069.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2003-179a9b",
+   "titol": "Reglament del Registre municipal d'unions estables de parella — Aprovació inicial (DOGC 3848)",
+   "data": "2003-03-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/03/20030321/DOGC_20030321_131_131.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/03/20030321/DOGC_20030321_131_131.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/03/20030321/DOGC_20030321_131_131.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2003-eb7190",
+   "titol": "Reglament del Registre municipal d'unions estables de parella — Aprovació inicial (BOPB 60)",
+   "data": "2003-03-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/03/20030311/BOPB_20030311_065_065.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/03/20030311/BOPB_20030311_065_065.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/03/20030311/BOPB_20030311_065_065.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2001-6edc1c",
+   "titol": "Ordenança reguladora de la intervenció de l'Administració municipal en l'activitat de publicitat dinàmica — Aprovació definitiva (BOPB 59)",
+   "data": "2001-03-09",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/03/20010309/BOPB_20010309_062_067.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/03/20010309/BOPB_20010309_062_067.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/03/20010309/BOPB_20010309_062_067.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2000-611eb7",
+   "titol": "Ordenança reguladora de la intervenció de l'Administració municipal en l'activitat de publicitat dinàmica — Aprovació inicial (BOPB 278)",
+   "data": "2000-11-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/11/20001120/BOPB_20001120_066_066.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/11/20001120/BOPB_20001120_066_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/11/20001120/BOPB_20001120_066_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2000-d20f2f",
+   "titol": "Ordenança municipal reguladora del soroll i les vibracions — Aprovació definitiva d'adhesió (BOPB 250)",
+   "data": "2000-10-18",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/10/20001018/BOPB_20001018_035_039.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/10/20001018/BOPB_20001018_035_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/10/20001018/BOPB_20001018_035_039.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2000-b05471",
+   "titol": "Reglament de serveis funeraris",
+   "data": "2000-07-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000722/BOPB_20000722_059_059.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000722/BOPB_20000722_059_059.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000722/BOPB_20000722_059_059.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2000-b3b2f4",
+   "titol": "Ordenança municipal reguladora del soroll i les vibracions — Aprovació inicial d'adhesió (BOPB 122)",
+   "data": "2000-05-22",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/05/20000522/BOPB_20000522_058_058.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/05/20000522/BOPB_20000522_058_058.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/05/20000522/BOPB_20000522_058_058.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1999-d26937",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació definitiva (BOPB 143)",
+   "data": "1999-06-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990616/BOPB_19990616_041_042.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990616/BOPB_19990616_041_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990616/BOPB_19990616_041_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1999-063ee3",
+   "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial (BOPB 88)",
+   "data": "1999-04-13",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/04/19990413/BOPB_19990413_070_070.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/04/19990413/BOPB_19990413_070_070.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/04/19990413/BOPB_19990413_070_070.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1998-aa27dd",
+   "titol": "Ordenança municipal sobre tinença i control d'animals — Aprovació definitiva (BOPB 123)",
+   "data": "1998-05-23",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/05/19980523/BOPB_19980523_059_061.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/05/19980523/BOPB_19980523_059_061.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/05/19980523/BOPB_19980523_059_061.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-1997-f47d29",
+   "titol": "Ordenança d'abocament a les xarxes d'aigües residuals",
+   "data": "1997-04-30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970430/BOPB_19970430_050_050.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970430/BOPB_19970430_050_050.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/04/19970430/BOPB_19970430_050_050.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -1,0 +1,115 @@
+---
+id: "CP-2022-6bcabd"
+tipus: "convocatories-personal"
+municipi: "08244"
+titol: "1 plaça de Tècnic d'administració general (TAG) (lloc d'adscripció SSTT) — Modificació. Ampliació de termini — Rectificació de la Base 3.1.b) (DOGC 8722)"
+data: "2022-08-02"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=935222&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=935222&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 2
+  pagines: 2
+  sha256: "07d5b61627b0efb8"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/11067166"
+---
+
+<!-- pàgina 1 -->
+
+1/2 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8722 - 2.8.2022 
+
+CVE-DOGC-A-22206090-2022 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE SANTA COLOMA DE CERVELLÓ** 
+
+**ANUNCI sobre modificació de les bases reguladores del procés selectiu d'una plaça de tècnic superior, de l'escala d'administració general, titulat superior A1.** 
+
+Per Decret de l'Alcaldia núm. 1033/2022 de data 22 de juliol, s'ha pres la següent resolució: 
+
+#### “ I. Dades de l'expedient 
+
+Objecte.- Processos selectius de personal. Estimació recurs de reposició. Modificació bases procés de selecció Concurs oposició plaça tècnic/a Serveis Territorials (A1) 
+
+Tràmit.- Resolució 
+
+Interessat.- FLORIANEB 
+
+NIF.- XXX9235XX RE.- 5905/22, de 18 de juliol Exp.- e-520/2022 
+
+QGCF.- Personal > Selecció de personal > Processos selectius de personal 
+
+Unitat administrativa.- GESTIÓ DEL PERSONAL- D100 
+
+#### II.- Antecedents 
+
+Per acord de junta de govern de data 16 de juny d'enguany, es van aprovar les bases reguladores de procés selectiu mitjançant el sistema de concurs oposició lliure d'una plaça de tècnic superior, de l'escala d'administració general, titulat superior (A1), i per Decret de l'Alcaldia núm. 848/2022 de data 21 de juny es va aprovar la seva convocatòria. 
+
+Vista l'al·legació presentada en data 18/07/2022 i RE_5905, per la interessada identificada en l'apartat I. 
+
+Vist l'informe de la tècnica de RRHH que informa favorablement l'admissió del recurs de reposició i proposa la modificació de la base 3.1.b) de els bases reguladores del procés de selecció de referència, en el sentit que el requisit de titulació sigui estar en possessió dels títols acadèmics de Llicenciat, Enginyer, Arquitecte o Grau. Vista la nota de conformitat de la secretaria a l'esmentat informe. 
+
+#### III.- Règim jurídic 
+
+- Article 76 del Reial Decret Legislatiu 5/2015, de 30 d'octubre, pel que s'aprova el text refós de la Llei de l'estatut bàsic de l'empleat públic. 
+
+- Per Decret d'Alcaldia núm. 808/2021, de data 21 de juny es van delegar en la Junta de Govern Local, entre d'altres l'aprovació de les bases de les proves de selecció de personal i per als concursos de provisió de llocs de treball. No obstant, l'article 9.2.C) de la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic assenyala que en cap cas poden ser objecte de delegació les competències relatives a la resolució de recursos en els òrgans administratius que hagin dictat els actes objecte de recurs. Per tant, malgrat que l'aprovació de bases de concessió de llicències estigui delegada a la Junta de Govern Local, la competència per resoldre els recursos que s'hi interposin correspon a l'alcaldia. 
+
+En exercici de les meves facultats originàries, 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
+<!-- pàgina 2 -->
+
+2/2 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8722 - 2.8.2022 
+
+CVE-DOGC-A-22206090-2022 
+
+#### RESOLC 
+
+Primer.- Estimar el recurs de reposició interposat per la interessada identificada a l'apartat I, d'acord amb l'informe de la Tècnica de Recursos Humans que figura en l'expedient. 
+
+Segon.- Rectificar la base 3.1.b) de les bases aprovades en la junta de govern de data 16 de juny d'enguany, quedant redactada de la següent forma: 
+
+Base 3a.- REQUISITS DELS ASPIRANTS 
+
+3.1 Per prendre part en aquesta convocatòria, les persones aspirants han de complir els requisits següents: 
+
+.../... 
+
+b) Estar en possessió dels títols acadèmics de Llicenciat, Enginyer, Arquitecte o Grau. Cas de presentar una titulació equivalent a les exigides, s'haurà d'adjuntar un certificat emès pel Ministeri d'Educació que n'acrediti l'equivalència. En cas d'aspirants que invoquin una titulació obtinguda a l'estranger n'hauran d'acreditar la corresponent homologació. 
+
+Tercer.- Publicar la present rectificació en el BOP Barcelona, en el DOGC i en l'E-TAULER de la corporació per al general coneixement. Obrint un nou termini de 20 dies de presentació d'instàncies, a comptar des de l'endemà de la darrera publicació de la present esmena en el BOPB i el DOGC 
+
+Quart.- Donar trasllat del present decret a la interessada. **”** 
+
+Santa Coloma de Cervelló, 26 de juliol de 2022 
+
+Joan Sàbat i Olivé 
+
+Secretari accidental 
+
+(22.206.090) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc

@@ -1,0 +1,2717 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fe52bd"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43028"
+titol: "220731_PAE MF-AI_Documentació Gràfica S"
+url: "https://bisbalpenedes.eadministracio.cat/preview-document/8011d3de-ab28-4af0-8bf0-3635ccf49bc9"
+pdf: "https://bisbalpenedes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmmfsFqVoh_Yc84pi0MAy9RIrSludWAp7MacOAYNt5C3CKARl2DyAvESztN9HA6132xBcahb6P1Bdm4H3A-xDMwsz9gl8gdIZURvCaPNuVeiA_KBlaLQq4jxAwgveUeKBy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 49
+paraules: 6377
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+100%
+Arquitectura
+www.data.ad
+Avda Princep Benlloch 38
+AD500 Andorra la Vella
+T. +376 800 901
+projectes@data.ad
+DATA: Juliol 2022
+TÍTOL DEL PROJECTE 
+PROJECTE D’ACTUACIÓ ESPECÍFICA
+PER A L’AMPLIACIÓ I LA REHABILITACIÓ DE LA 
+MASIA FREIÉ I ENTORNS
+DOCUMENTACIÓ GRÀFICA
+FASE
+APROVACIÓ INICIAL
+AJUNTAMENT DE
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 3 -->
+
+Promotor: 
+MASIA FREYE, S.L.U 
+c/ Major 30-32, 2º 1ª 
+08221 Terrassa 
+NIF: B-67514356 
+ 
+Equip redactor: 
+                       DATA Arquitectura 
+Mario Blanco Alba, arquitecte 
+Marta Ruiz Gimenez, arquitecta  
+Carlota García de la Iglesia, arquitecta 
+Col·laboradors: 
+Estudi d’Impacte i Integració Paisatgística 
+TRAÇA Estudi de Serveis Ambientals 
+Enric de Bargas Sellarés, ambientòleg 
+Carles E. Casabona Ferré, ambientòleg 
+MARIO BLANCO 
+ALBA / 
+num:59344-3
+Firmado digitalmente 
+por MARIO BLANCO 
+ALBA / num:59344-3 
+Fecha: 2022.08.09 
+14:22:03 +02'00'
+
+<!-- pàgina 4 -->
+
+PROJECTE D’ACTUACIÓ ESPECÍFICA 
+PER A L’AMPLIACIÓ I LA REHABILITACIÓ DE LA MASIA FREIÉ I ENTORNS 
+LA BISBAL DEL PENEDÈS 
+ 
+ 
+3 DOCUMENTACIÓ GRÀFICA 
+ 
+3.1 PLÀNOLS D’INFORMACIÓ 
+ 
+i01 – Emmarcament territorial. E1/50.000 
+i02 – Situació. E1/20.000 
+i03 – Emplaçament. E1/10.000 
+i04 – Ortofotomapa. E1/10.000 
+i05 – Planejament vigent. PTCT. E1/50.000 
+i06 – Planejament vigent. NNSS La Bisbal del Penedès. E1/20.000 
+i07 – Emmarcament territorial. E1/2.500 
+i08 – Aptitud vinícola dels sòls. E1/2.500 
+i09 – Estructura de la propietat. E1/2.500 
+i10 – Fotografies. 
+i11 – Preexistències. E1/2.500 
+i12 – Preexistències. Estat Actual. E1/750 
+i13 – Avantprojecte d’arquitectura. Estat actual. Planta Baixa. E1/300 
+i14 – Avantprojecte d’arquitectura. Estat actual. Planta Primera E1/300 
+i15 – Avantprojecte d’arquitectura. Estat actual. Planta Segona. E1/300 
+i16 – Avantprojecte d’arquitectura. Estat actual. Planta Coberta. E1/300 
+i17 – Avantprojecte d’arquitectura. Estat actual. Alçats Sud i Est. E1/300 
+i18 – Avantprojecte d’arquitectura. Estat actual. Alçats Nord i Oest. E1/300 
+i19 – Avantprojecte d’arquitectura. Estat actual. Vegetació i arbrat. E1/300 
+ 
+3.2 PLÀNOLS D’ORDENACIÓ 
+ 
+o01 – Usos i zones d’activitat. E1/2.500 
+o02 – Condicions d’edificació. E1/750 
+o03 – Plànol imatge. E1/750 
+o04 – Urbanització. E1/750 
+o05 – Avantprojecte d’arquitectura. Enderrocs. Planta Baixa. E1/300 
+o06 – Avantprojecte d’arquitectura. Enderrocs. Planta Primera. E1/300
+
+<!-- pàgina 5 -->
+
+o07 – Avantprojecte d’arquitectura. Enderrocs. Planta Segona. E1/300 
+o08 – Avantprojecte d’arquitectura. Enderrocs. Planta Coberta. E1/300 
+o09 – Avantprojecte d’arquitectura. Enderrocs. Alçats Sud i Est. E1/300 
+o10 – Avantprojecte d’arquitectura. Enderrocs. Alçats Nord i Oest. E1/300 
+o11 – Avantprojecte d’arquitectura. Proposta. Programa. E1/300 
+o12 – Avantprojecte d’arquitectura. Proposta. Planta Baixa. E1/300 
+o13 – Avantprojecte d’arquitectura. Proposta. Planta Primera. E1/300 
+o14 – Avantprojecte d’arquitectura. Proposta. Planta Segona. E1/300 
+o15 – Avantprojecte d’arquitectura. Proposta. Planta Coberta. E1/300 
+o16 – Avantprojecte d’arquitectura. Proposta. Alçats Sud i Est. E1/300 
+o17 – Avantprojecte d’arquitectura. Proposta. Alçats Nord i Oest. E1/300 
+o18 – Avantprojecte d’arquitectura. Proposta. Planta Baixa Masovers. E1/300 
+o19 – Avantprojecte d’arquitectura. Proposta. Planta Coberta Masovers. E1/300 
+o20 – Imatges del projecte 
+ 
+3.3 PLÀNOLS D’INSTAL·LACIONS 
+ 
+SI.01 – Situació 
+SI.02 – Emplaçament 
+SI.03 – Estat Actual. Escomeses 
+SI.04 – Estat Proposat. Escomeses 
+SI.05 – Estat proposat. Escomeses
+
+<!-- pàgina 7 -->
+
+LÍMIT TERME MUNICIPAL
+LÍMIT PEIN I XARXA NATURA 2000
+LÍMIT ÀMBIT PAE
+i.02
+EMPLAÇAMENT
+175
+175
+175
+175
+175
+175
+175
+175
+225
+225
+150
+150
+150
+150
+150
+200
+200
+200
+200
+200
+200
+250
+250
+250
+175
+200
+225
+275
+225
+225
+225
+275
+275
+275
+275
+275
+275
+275
+275
+275
+275
+325
+325
+325
+325
+325
+325
+325
+325
+325
+325
+325
+325
+325
+325
+375
+375
+375
+375
+375
+375
+375
+375
+375
+375
+375
+425
+425
+425
+475
+250
+250
+250
+250
+250
+250
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+350
+350
+350
+350
+350
+350
+350
+350
+350
+350
+350
+350
+350
+350
+400
+400
+400
+400
+400
+400
+400
+450
+300
+325
+250
+225
+250
+300
+350
+325
+325
+375
+375
+375
+375
+425
+425
+425
+425
+425
+475
+525
+350
+350
+350
+400
+400
+400
+450
+450
+450
+500
+400
+175
+175
+175
+175
+175
+225
+225
+225
+200
+200
+200
+200
+200
+250
+250
+200
+250
+200
+225
+250
+225
+275
+250
+275
+275
+325
+325
+325
+325
+325
+325
+375
+375
+375
+375
+375
+375
+425
+425
+425
+425
+475
+475
+300
+300
+300
+300
+350
+350
+350
+350
+350
+350
+350
+400
+400
+400
+400
+450
+450
+500
+500
+400
+425
+475
+525
+525
+575
+400
+450
+450
+550
+550
+600
+125
+125
+125
+125
+125
+125
+125
+175
+175
+175
+150
+150
+150
+200
+150
+275
+275
+275
+275
+325
+375
+200
+200
+200
+250
+250
+250
+250
+300
+300
+350
+350
+350
+200
+225
+225
+225
+375
+325
+350
+375
+400
+400
+375
+325
+300
+225
+325
+300
+275
+325
+325
+325
+375
+375
+250
+300
+300
+350
+350
+350
+375
+175
+150
+150
+125
+XN2000-Montmell-Marmellar
+PEIN
+PLÀNOL
+ESCALA
+TÍTOL
+LOCALITZACIÓ
+DATA
+PENEDES (TARRAGONA)
+ALTS DE FREIE. 43717 LA BISBAL DEL 
+PD MAS FREIE 6 Polígono 6 Parcela 148
+MASIA FREIÉ
+REHABILITACIÓ I AMPLIACIÓ DE LA 
+EN SÒL  NO URBANITZABLE PER A LA 
+PROJECTE D'ACTUACIÓ ESPECÍFICA 
+EQUIP REDACTOR
+No.PLÀNOL
+LA BISBAL DEL PENEDÈS
+N
+JULIOL 2022
+A3 1:20.000
+
+<!-- pàgina 16 -->
+
+i.11
+LÍMIT ÀMBIT PAE
+PREEXISTÈNCIES
+Boscos i zones arbrades
+Cultius
+Camí rural
+Aparcament
+Camí asfaltat
+Talús
+Jardí
+Murs 
+225
+225
+250
+PLÀNOL
+ESCALA
+TÍTOL
+LOCALITZACIÓ
+DATA
+PENEDES (TARRAGONA)
+ALTS DE FREIE. 43717 LA BISBAL DEL 
+PD MAS FREIE 6 Polígono 6 Parcela 148
+MASIA FREIÉ
+REHABILITACIÓ I AMPLIACIÓ DE LA 
+EN SÒL  NO URBANITZABLE PER A LA 
+PROJECTE D'ACTUACIÓ ESPECÍFICA 
+EQUIP REDACTOR
+No.PLÀNOL
+LA BISBAL DEL PENEDÈS
+N
+A3 1:2.500
+JULIOL 2022
+
+<!-- pàgina 18 -->
+
+SUP CONSTRUÏDA  V.PRINCIPAL
+m²
+924,0
+SUP CONSTRUÏDA  V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL
+m²
+1128,0
+SUPERFÍCIE CONSTRUÏDA TOTAL
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+461,8
+VOLUM PRINCIPAL
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+186,8
+VOLUM  SECUNDARI
+SUPERFÍCIE CONSTRUÏDA PER PLANTA
+Porxos
+m²
+87,9*50% = 43,95
+Porxos
+34,4*50% = 17,2 m²
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Aixecament Estat Actual
+observacions v01.dwg
+i.13
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ESTAT ACTUAL. PLANTA BAIXA
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 19 -->
+
+SUP CONSTRUÏDA  V.PRINCIPAL
+m²
+924,0
+SUP CONSTRUÏDA  V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL
+m²
+1128,0
+SUPERFÍCIE CONSTRUÏDA TOTAL
+m²
+361,90
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+VOLUM PRINCIPAL
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+VOLUM  SECUNDARI
+SUPERFÍCIE CONSTRUÏDA PER PLANTA
+Porxos
+Porxos
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Aixecament Estat Actual
+observacions v01.dwg
+i.14
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ESTAT ACTUAL. PLANTA PRIMERA
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+Z:\4 BASES\4_DP_Documentacio Projecte\4_DP_1 Bases Autocad\4_DP_BA_Caràtules CAD\04 DATA_Caratula logo.jpg
+
+<!-- pàgina 20 -->
+
+SUP CONSTRUÏDA  V.PRINCIPAL
+m²
+924,0
+SUP CONSTRUÏDA  V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL
+m²
+1128,0
+SUPERFÍCIE CONSTRUÏDA TOTAL
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+VOLUM PRINCIPAL
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+VOLUM  SECUNDARI
+SUPERFÍCIE CONSTRUÏDA PER PLANTA
+Porxos
+Porxos
+m²
+56,30
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Aixecament Estat Actual
+observacions v01.dwg
+i.15
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ESTAT ACTUAL. PLANTA SEGONA
+Z:\4 BASES\4_DP_Documentacio Projecte\4_DP_1 Bases Autocad\4_DP_BA_Caràtules CAD\04 DATA_Caratula logo.jpg
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 21 -->
+
+SUP CONSTRUÏDA  V.PRINCIPAL
+m²
+924,0
+SUP CONSTRUÏDA  V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL
+m²
+1128,0
+SUPERFÍCIE CONSTRUÏDA TOTAL
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Aixecament Estat Actual
+observacions v01.dwg
+i.16
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ESTAT ACTUAL. PLANTA COBERTA
+Z:\4 BASES\4_DP_Documentacio Projecte\4_DP_1 Bases Autocad\4_DP_BA_Caràtules CAD\04 DATA_Caratula logo.jpg
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 22 -->
+
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Aixecament Estat Actual
+observacions v01.dwg
+i.17
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ESTAT ACTUAL. ALÇATS SUD I EST
+Z:\4 BASES\4_DP_Documentacio Projecte\4_DP_1 Bases Autocad\4_DP_BA_Caràtules CAD\04 DATA_Caratula logo.jpg
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 23 -->
+
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Aixecament Estat Actual
+observacions v01.dwg
+i.18
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ESTAT ACTUAL. ALÇATS NORD I OEST
+Z:\4 BASES\4_DP_Documentacio Projecte\4_DP_1 Bases Autocad\4_DP_BA_Caràtules CAD\04 DATA_Caratula logo.jpg
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 24 -->
+
+c
+27639
+e
+3452
+d
+127
+0
+3004
+0
+3004
+Cs
+Ln
+Ms
+Ms
+Ms
+Cs
+Cs
+Cs
+Cs
+Oe
+Oe
+Oe
+Oe
+Sm
+Sm
+Pg
+Sm
+Oe
+Cat
+To
+Oe
+To
+Cs
+Cau
+Cs
+Cs Cs
+CsCs
+Pc Cs
+Sm
+Cs
+xCl
+xCl
+CaCa
+Cs
+Eg
+Ma
+OePav
+Oe OeOeOeOe
+Ma
+Ma
+MaPg
+Pg
+Pg
+No
+Cs
+Oe
+Mg
+Pce
+Qs
+Par
+Ch
+Pc
+Pc
+Pc
+Pc
+Cs
+Oe
+Csi
+Cas
+Cs
+Ph
+Ph
+Ph
+Ph
+Ph
+Ph
+Ph
+Ph
+Ph
+Pl
+To
+Pg
+Oe
+Cs
+Cm
+Cs
+Ca
+Fc
+xCl
+Ca
+Ca
+Ca
+Ca
+Ca
+Ca
+CaCs
+Cs
+Cs
+Pc
+Cs
+Cs
+Cs
+Cs
+Cs
+Cs
+Cs
+Cs
+Cs
+Cs
+Cs
+Cs
+Cs
+Ec
+Ec
+Ec
+Ec
+Cs
+Ca
+Pc
+Oe
+Sm
+Ca
+Cs
+Cs
+CaEc
+Cs
+Oe
+Pc
+Cs
+Pl
+Cs
+Cat
+Cedrus atlantica
+Cau
+Celtis australis
+Ch
+Chamaerops humilis
+Csi
+Citrus sinensis
+Cas
+Cordyline australis
+Ca
+Cupressus arizonica
+Cm
+Cupressus macrocarpa 'Goldcres
+Cs
+Cupressus sempervirens
+Ec
+Eucalyptus camaldulensis
+Eg
+Eucalyptus globulus
+Fc
+Ficus carica
+Ln
+Laurus nobilis
+Ms
+Malus sp.
+Ma
+Morus alba
+No
+Nerium oleander
+Oe
+Olea europaea
+Pc
+Phoenix canariensis
+Pl
+Pistacia lentiscus
+Ph 
+Platanus hispanica
+Par
+Prunus armeniaca
+Pav
+Prunus avium
+Pce
+Prunus cerasifera
+Pg
+Punica granatum
+Sm
+Schinus molle
+To
+Thuya orientalis
+xCl
+x Cupressocyparis leylandii
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:750
+2018MFP-A-GC_Aixecament Estat Actual
+observacions v01.dwg
+i.19
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ESTAT ACTUAL. ARBRAT
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 25 -->
+
+o.01
+LÍMIT ÀMBIT PAE
+Boscos i zones arbrades
+Cultius
+Aparcament
+Camí permeable
+Talús
+Jardí
+Murs 
+Camí rural - sorra
+Piscina
+USOS I ZONES D'ACTIVITAT
+PROPOSTA
+Instal·lació plaques fotovoltaiques
+225
+225
+250
+PLÀNOL
+ESCALA
+TÍTOL
+LOCALITZACIÓ
+DATA
+PENEDES (TARRAGONA)
+ALTS DE FREIE. 43717 LA BISBAL DEL 
+PD MAS FREIE 6 Polígono 6 Parcela 148
+MASIA FREIÉ
+REHABILITACIÓ I AMPLIACIÓ DE LA 
+EN SÒL  NO URBANITZABLE PER A LA 
+PROJECTE D'ACTUACIÓ ESPECÍFICA 
+EQUIP REDACTOR
+No.PLÀNOL
+LA BISBAL DEL PENEDÈS
+N
+A3 1:2.500
+JULIOL 2022
+
+<!-- pàgina 29 -->
+
+SUP ENDERROCADA
+m²
+-8,9
+SUP CONSTRUÏDA EXISTENT V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+195,1
+SUPERFÍCIE ENDERROCADA VOLUM SECUNDARI
+SUP ENDERROCADA V. PRINCIPAL
+m²
+-31,10
+SUP CONSTRUÏDA EXISTENT V.PRINCIPAL
+m²
+924,0
+VOLUM PRINCIPAL
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.348,10
+683(5)Ì&,(6727$/6
+SUP ENDERROCADA TOTAL RESULTANT
+m²
+40,0
+SUPERFÍCIE ENDERROCADA
+SUPERFÍCIE ENDERROCADA TOTAL
+-8,9
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+VOLUM PRINCIPAL
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+VOLUM  SECUNDARI
+SUPERFÍCIE ENDERROCADA PER PLANTA
+Porxos
+Porxos
+-27,6
+m²
+0
+m²
+0
+m²
+-3,5
+m²
+0
+1R3/­12/
+3/­12/
+ESCALA
+5()(5Ë1&,$,17(51$
+7Ì72/
+/2&$/,7=$&,Ð
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Enderroc observacions
+v01_modificado 220720.dwg
+o.05
+2022-07-20
+AVANTPROJECTE_ARQUITECTURA
+3'0$6)5(,(3ROtJRQR3DUFHOD
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ENDERROC. PLANTA BAIXA
+N
+EQUIP REDACTOR
+FASE
+PROJECTE D'ACTUACIÓ ESPECÍFICA EN
+SÒL  NO URBANITZABLE PER A LA
+REHABILITACIÓ I AMPLIACIÓ DE LA
+MASIA FREIÉ
+/$%,6%$/'(/3(1('Ë6
+Z:\ARQUITECTURA\20.10MFP\01 Redacció\01.II DOCUMENTACIÓ GRÀFICA (DG)\00 Genèric (GC)\01 Situació (ST)\cropped-sombra2.jpg
+ENDERROC
+$03/,$&,Ð2%(5785(6
+
+<!-- pàgina 30 -->
+
+SUP ENDERROCADA
+m²
+-8,9
+SUP CONSTRUÏDA EXISTENT V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+195,1
+SUPERFÍCIE ENDERROCADA VOLUM SECUNDARI
+SUP ENDERROCADA V. PRINCIPAL
+m²
+-31,10
+SUP CONSTRUÏDA EXISTENT V.PRINCIPAL
+m²
+924,0
+VOLUM PRINCIPAL
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.348,10
+683(5)Ì&,(6727$/6
+SUP ENDERROCADA TOTAL RESULTANT
+m²
+40,0
+SUPERFÍCIE ENDERROCADA
+SUPERFÍCIE ENDERROCADA TOTAL
+-8,9
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+VOLUM PRINCIPAL
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+VOLUM  SECUNDARI
+SUPERFÍCIE ENDERROCADA PER PLANTA
+Porxos
+Porxos
+-27,6
+m²
+0
+m²
+0
+m²
+-3,5
+m²
+0
+1R3/­12/
+3/­12/
+ESCALA
+5()(5Ë1&,$,17(51$
+7Ì72/
+/2&$/,7=$&,Ð
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Enderroc observacions
+v01_modificado 220720.dwg
+o.06
+2022-07-20
+AVANTPROJECTE_ARQUITECTURA
+3'0$6)5(,(3ROtJRQR3DUFHOD
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ENDERROC. PLANTA PRIMERA
+N
+EQUIP REDACTOR
+FASE
+PROJECTE D'ACTUACIÓ ESPECÍFICA EN
+SÒL  NO URBANITZABLE PER A LA
+REHABILITACIÓ I AMPLIACIÓ DE LA
+MASIA FREIÉ
+/$%,6%$/'(/3(1('Ë6
+Z:\ARQUITECTURA\20.10MFP\01 Redacció\01.II DOCUMENTACIÓ GRÀFICA (DG)\00 Genèric (GC)\01 Situació (ST)\cropped-sombra2.jpg
+ENDERROC
+$03/,$&,Ð2%(5785(6
+..\..\00 Genèric (GC)\01 Situació (ST)\cropped-sombra2.png
+
+<!-- pàgina 31 -->
+
+SUP ENDERROCADA
+m²
+-8,9
+SUP CONSTRUÏDA EXISTENT V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+195,1
+SUPERFÍCIE ENDERROCADA VOLUM SECUNDARI
+SUP ENDERROCADA V. PRINCIPAL
+m²
+-31,10
+SUP CONSTRUÏDA EXISTENT V.PRINCIPAL
+m²
+924,0
+VOLUM PRINCIPAL
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.348,10
+683(5)Ì&,(6727$/6
+SUP ENDERROCADA TOTAL RESULTANT
+m²
+40,0
+SUPERFÍCIE ENDERROCADA
+SUPERFÍCIE ENDERROCADA TOTAL
+-8,9
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+VOLUM PRINCIPAL
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+VOLUM  SECUNDARI
+SUPERFÍCIE ENDERROCADA PER PLANTA
+Porxos
+Porxos
+-27,6
+m²
+0
+m²
+0
+m²
+-3,5
+m²
+0
+1R3/­12/
+3/­12/
+ESCALA
+5()(5Ë1&,$,17(51$
+7Ì72/
+/2&$/,7=$&,Ð
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Enderroc observacions
+v01_modificado 220720.dwg
+o.07
+2022-07-20
+AVANTPROJECTE_ARQUITECTURA
+3'0$6)5(,(3ROtJRQR3DUFHOD
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ENDERROC. PLANTA SEGONA
+N
+EQUIP REDACTOR
+FASE
+PROJECTE D'ACTUACIÓ ESPECÍFICA EN
+SÒL  NO URBANITZABLE PER A LA
+REHABILITACIÓ I AMPLIACIÓ DE LA
+MASIA FREIÉ
+/$%,6%$/'(/3(1('Ë6
+Y:\ARQUITECTURA\20.10MFP\01 Redacció\01.II DOCUMENTACIÓ GRÀFICA (DG)\00 Genèric (GC)\01 Situació (ST)\cropped-sombra2.jpg
+Y:\ARQUITECTURA\20.10MFP\01 Redacció\01.II DOCUMENTACIÓ GRÀFICA (DG)\00 Genèric (GC)\01 Situació (ST)\cropped-sombra2.jpg
+Z:\ARQUITECTURA\20.10MFP\01 Redacció\01.II DOCUMENTACIÓ GRÀFICA (DG)\00 Genèric (GC)\01 Situació (ST)\cropped-sombra2.jpg
+ENDERROC
+$03/,$&,Ð2%(5785(6
+
+<!-- pàgina 32 -->
+
+SUP ENDERROCADA
+m²
+-8,9
+SUP CONSTRUÏDA EXISTENT V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+195,1
+SUPERFÍCIE ENDERROCADA VOLUM SECUNDARI
+SUP ENDERROCADA V. PRINCIPAL
+m²
+-31,10
+SUP CONSTRUÏDA EXISTENT V.PRINCIPAL
+m²
+924,0
+VOLUM PRINCIPAL
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.348,10
+683(5)Ì&,(6727$/6
+SUP ENDERROCADA TOTAL RESULTANT
+m²
+40,0
+SUPERFÍCIE ENDERROCADA
+SUPERFÍCIE ENDERROCADA TOTAL
+-8,9
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+VOLUM PRINCIPAL
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+VOLUM  SECUNDARI
+SUPERFÍCIE ENDERROCADA PER PLANTA
+Porxos
+Porxos
+-27,6
+m²
+0
+m²
+0
+m²
+-3,5
+m²
+0
+1R3/­12/
+3/­12/
+ESCALA
+5()(5Ë1&,$,17(51$
+7Ì72/
+/2&$/,7=$&,Ð
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Enderroc observacions
+v01_modificado 220720.dwg
+o.08
+2022-07-20
+AVANTPROJECTE_ARQUITECTURA
+3'0$6)5(,(3ROtJRQR3DUFHOD
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+ENDERROC. PLANTA COBERTA
+N
+EQUIP REDACTOR
+FASE
+PROJECTE D'ACTUACIÓ ESPECÍFICA EN
+SÒL  NO URBANITZABLE PER A LA
+REHABILITACIÓ I AMPLIACIÓ DE LA
+MASIA FREIÉ
+/$%,6%$/'(/3(1('Ë6
+ENDERROC
+$03/,$&,Ð2%(5785(6
+
+<!-- pàgina 33 -->
+
+1R3/­12/
+3/­12/
+ESCALA
+5()(5Ë1&,$,17(51$
+7Ì72/
+/2&$/,7=$&,Ð
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Enderroc observacions
+v01_modificado 220720.dwg
+o.09
+2022-07-20
+AVANTPROJECTE_ARQUITECTURA
+3'0$6)5(,(3ROtJRQR3DUFHOD
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+(1'(552&$/d$7668',(67
+EQUIP REDACTOR
+FASE
+PROJECTE D'ACTUACIÓ ESPECÍFICA EN
+SÒL  NO URBANITZABLE PER A LA
+REHABILITACIÓ I AMPLIACIÓ DE LA
+MASIA FREIÉ
+/$%,6%$/'(/3(1('Ë6
+Z:\ARQUITECTURA\20.10MFP\01 Redacció\01.II DOCUMENTACIÓ GRÀFICA (DG)\00 Genèric (GC)\01 Situació (ST)\cropped-sombra2.jpg
+ENDERROC
+$03/,$&,Ð2%(5785(6
+
+<!-- pàgina 34 -->
+
+1R3/­12/
+3/­12/
+ESCALA
+5()(5Ë1&,$,17(51$
+7Ì72/
+/2&$/,7=$&,Ð
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Enderroc observacions
+v01_modificado 220720.dwg
+o.10
+2022-07-20
+AVANTPROJECTE_ARQUITECTURA
+3'0$6)5(,(3ROtJRQR3DUFHOD
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+(1'(552&$/d$76125',2(67
+EQUIP REDACTOR
+FASE
+PROJECTE D'ACTUACIÓ ESPECÍFICA EN
+SÒL  NO URBANITZABLE PER A LA
+REHABILITACIÓ I AMPLIACIÓ DE LA
+MASIA FREIÉ
+/$%,6%$/'(/3(1('Ë6
+Z:\ARQUITECTURA\20.10MFP\01 Redacció\01.II DOCUMENTACIÓ GRÀFICA (DG)\00 Genèric (GC)\01 Situació (ST)\cropped-sombra2.jpg
+ENDERROC
+$03/,$&,Ð2%(5785(6
+
+<!-- pàgina 35 -->
+
+#5
+#4
+#2
+#3
+#1
+2
+1
+1
+2
+2
+1
+1
+2
+1
+1
+2
+3
+0.00
++0.45
++0.45
++0.20
+-0.15
++0.20
++0.20
+0.00
+-0.60
+-0.60
+-0.60
++0.20
++0.20
++0.45
++0.20
+piscina
+1
+2
+3
+4
++0.20
++0.80
+SUPERFÍCIE CONSTRUÏDA PER PLANTA
+PLANTA BAIXA
+PLANTA PRIMERA
+SUPERFÍCIE CONST.
+m²
+127,0
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+HABITATGE PRINCIPAL
+m²
+56,30
+m²
+361,90
+m²
+1025,8
+MASOVERS
+SUPERFÍCIE CONSTRUÏDA PER PLANTA
+PLANTA BAIXA
+99,20
+Porxos
+m²
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:750
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01.dwg
+o.11
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. PROGRAMA
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+VOLUM EXISTENT_ÚS HABITATGE PRINCIPAL
+VOLUM EXISTENT_ÚS HABITATGE MASOVERS
+VOLUM NOU_ÚS HABITATGE PRINCIPAL
+2021-09-16
+
+<!-- pàgina 36 -->
+
+#5
+#4
+#2
+#3
+#1
+2
+1
+1
+2
+2
+1
+1
+2
+1
+1
+2
+3
+0.00
++0.45
++0.45
++0.20
+-0.15
++0.20
++0.20
+0.00
+-0.60
+-0.60
+-0.60
++0.20
++0.20
++0.45
++0.20
+piscina
+1
+2
+3
+4
++0.20
++0.80
+SUPERFÍCIES NORMATIVES
+SUPERFÍCIE CONSTRUÏDA EXISTENT
+VOLUM PRINCIPAL
+m²
+924,0
+50% AMPLIACIÓ *
+m²
+462,0
+^hWZ&1/dKd>WZD^
+Pð
+1.386,0
+SUP ENDERROCADA V. PRINCIPAL
+m²
+-31,10
+SUP CONSTRUÏDA EXISTENT V.PRINCIPAL
+m²
+924,0
+92/8035,1&,3$/,$03/,$&,Ð
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.348,1
+SUP CONSTRUÏDA NOVA AMPLIACIÓ
+m²
+455,20
+SUP ENDERROCADA
+m²
+-8,8
+SUP CONSTRUÏDA EXISTENT V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+195,1
+SUP CONSTRUÏDA NOVA
+m²
+0
+SUPERFÍCIES  TOTALS
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.543,2
+683(5)Ì&,(&216758Î'$
+683(5)Ì&,(&216758Î'$92/806(&81'$5,
+683(5)Ì&,(&216758Î'$727$/
+*
+5HYLVLy del Text 5HIyV de les NNSS de La Bisbal del 3HQHGqV
+PDUo
+$UWLFOH3URWHFFLyGHPDVRVLPDVLHV
+3.    S'admeten les obres de FRQVHUYDFLy UHKDELOLWDFLy i
+UHVWDXUDFLy DL[t com les de increment de volum sempre i
+quan no superi el 50% del volum existent ni malmeti les
+FDUDFWHUtVWLTXHVDUTXLWHFWzQLTXHVGHO
+HGLILFL
+Per DL[z SUqYLDPHQW a la VROăOLFLWXG de OOLFqQFLD FDOGUj
+presentar un avantprojecte que defineixi les obres que es
+pretenen fer, incorporant SOjQROV de l'estat actual i fotografies,
+LQGLFDQWHOVPDWHULDOVLWqFQLTXHVDXWLOLW]DU
+164*50% = 82
+177,9
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+VOLUM PRINCIPAL + AMPLIACIÓ
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+VOLUM  SECUNDARI
+683(5)Ì&,(&216758Î'$3(53/$17$
+Porxos
+m²
+Porxos
+34,4*50% = 17,2 m²
+847,9
+m²
+361,90
+m²
+56,30
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01.dwg
+o.12
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. PLANTA BAIXA
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+VOLUM PRINCIPAL
+AMPLIACIÓ
+VOLUM SECUNDARI
+
+<!-- pàgina 37 -->
+
+SUPERFÍCIES NORMATIVES
+SUPERFÍCIE CONSTRUÏDA EXISTENT
+VOLUM PRINCIPAL
+m²
+924,0
+50% AMPLIACIÓ *
+m²
+462,0
+^hWZ&1/dKd>WZD^
+Pð
+1.386,0
+SUP ENDERROCADA V. PRINCIPAL
+m²
+-31,10
+SUP CONSTRUÏDA EXISTENT V.PRINCIPAL
+m²
+924,0
+92/8035,1&,3$/,$03/,$&,Ð
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.348,1
+SUP CONSTRUÏDA NOVA AMPLIACIÓ
+m²
+455,20
+SUP ENDERROCADA
+m²
+-8,8
+SUP CONSTRUÏDA EXISTENT V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+195,1
+SUP CONSTRUÏDA NOVA
+m²
+0
+SUPERFÍCIES  TOTALS
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.543,2
+683(5)Ì&,(&216758Î'$
+683(5)Ì&,(&216758Î'$92/806(&81'$5,
+683(5)Ì&,(&216758Î'$727$/
+*
+5HYLVLy del Text 5HIyV de les NNSS de La Bisbal del 3HQHGqV
+PDUo
+$UWLFOH3URWHFFLyGHPDVRVLPDVLHV
+3.    S'admeten les obres de FRQVHUYDFLy UHKDELOLWDFLy i
+UHVWDXUDFLy DL[t com les de increment de volum sempre i
+quan no superi el 50% del volum existent ni malmeti les
+FDUDFWHUtVWLTXHVDUTXLWHFWzQLTXHVGHO
+HGLILFL
+Per DL[z SUqYLDPHQW a la VROăOLFLWXG de OOLFqQFLD FDOGUj
+presentar un avantprojecte que defineixi les obres que es
+pretenen fer, incorporant SOjQROV de l'estat actual i fotografies,
+LQGLFDQWHOVPDWHULDOVLWqFQLTXHVDXWLOLW]DU
+164*50% = 82
+177,9
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+VOLUM PRINCIPAL + AMPLIACIÓ
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+VOLUM  SECUNDARI
+683(5)Ì&,(&216758Î'$3(53/$17$
+Porxos
+m²
+Porxos
+34,4*50% = 17,2 m²
+847,9
+m²
+361,90
+m²
+56,30
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01.dwg
+o.13
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. PLANTA PRIMERA
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+VOLUM PRINCIPAL
+AMPLIACIÓ
+VOLUM SECUNDARI
+
+<!-- pàgina 38 -->
+
+SUPERFÍCIES NORMATIVES
+SUPERFÍCIE CONSTRUÏDA EXISTENT
+VOLUM PRINCIPAL
+m²
+924,0
+50% AMPLIACIÓ *
+m²
+462,0
+^hWZ&1/dKd>WZD^
+Pð
+1.386,0
+SUP ENDERROCADA V. PRINCIPAL
+m²
+-31,10
+SUP CONSTRUÏDA EXISTENT V.PRINCIPAL
+m²
+924,0
+92/8035,1&,3$/,$03/,$&,Ð
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.348,1
+SUP CONSTRUÏDA NOVA AMPLIACIÓ
+m²
+455,20
+SUP ENDERROCADA
+m²
+-8,8
+SUP CONSTRUÏDA EXISTENT V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+195,1
+SUP CONSTRUÏDA NOVA
+m²
+0
+SUPERFÍCIES  TOTALS
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.543,2
+683(5)Ì&,(&216758Î'$
+683(5)Ì&,(&216758Î'$92/806(&81'$5,
+683(5)Ì&,(&216758Î'$727$/
+*
+5HYLVLy del Text 5HIyV de les NNSS de La Bisbal del 3HQHGqV
+PDUo
+$UWLFOH3URWHFFLyGHPDVRVLPDVLHV
+3.    S'admeten les obres de FRQVHUYDFLy UHKDELOLWDFLy i
+UHVWDXUDFLy DL[t com les de increment de volum sempre i
+quan no superi el 50% del volum existent ni malmeti les
+FDUDFWHUtVWLTXHVDUTXLWHFWzQLTXHVGHO
+HGLILFL
+Per DL[z SUqYLDPHQW a la VROăOLFLWXG de OOLFqQFLD FDOGUj
+presentar un avantprojecte que defineixi les obres que es
+pretenen fer, incorporant SOjQROV de l'estat actual i fotografies,
+LQGLFDQWHOVPDWHULDOVLWqFQLTXHVDXWLOLW]DU
+164*50% = 82
+177,9
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+VOLUM PRINCIPAL + AMPLIACIÓ
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+VOLUM  SECUNDARI
+683(5)Ì&,(&216758Î'$3(53/$17$
+Porxos
+m²
+Porxos
+34,4*50% = 17,2 m²
+847,9
+m²
+361,90
+m²
+56,30
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01.dwg
+o.14
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. PLANTA SEGONA
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+VOLUM PRINCIPAL
+AMPLIACIÓ
+VOLUM SECUNDARI
+
+<!-- pàgina 39 -->
+
+ACCÉS 1
+JARDÍ 01
++229,59
+APARCAMENT
+ED.PRINCIPAL
+VOLUM 1
+ED.PRINCIPAL
+VOLUM 2
+SUPERFÍCIES NORMATIVES
+SUPERFÍCIE CONSTRUÏDA EXISTENT
+VOLUM PRINCIPAL
+m²
+924,0
+50% AMPLIACIÓ *
+m²
+462,0
+^hWZ&1/dKd>WZD^
+Pð
+1.386,0
+SUP ENDERROCADA V. PRINCIPAL
+m²
+-31,10
+SUP CONSTRUÏDA EXISTENT V.PRINCIPAL
+m²
+924,0
+92/8035,1&,3$/,$03/,$&,Ð
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.348,1
+SUP CONSTRUÏDA NOVA AMPLIACIÓ
+m²
+455,20
+SUP ENDERROCADA
+m²
+-8,8
+SUP CONSTRUÏDA EXISTENT V.SECUNDARI
+m²
+204,0
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+195,1
+SUP CONSTRUÏDA NOVA
+m²
+0
+SUPERFÍCIES  TOTALS
+SUP CONSTRUÏDA TOTAL RESULTANT
+m²
+1.543,2
+683(5)Ì&,(&216758Î'$
+683(5)Ì&,(&216758Î'$92/806(&81'$5,
+683(5)Ì&,(&216758Î'$727$/
+*
+5HYLVLy del Text 5HIyV de les NNSS de La Bisbal del 3HQHGqV
+PDUo
+$UWLFOH3URWHFFLyGHPDVRVLPDVLHV
+3.    S'admeten les obres de FRQVHUYDFLy UHKDELOLWDFLy i
+UHVWDXUDFLy DL[t com les de increment de volum sempre i
+quan no superi el 50% del volum existent ni malmeti les
+FDUDFWHUtVWLTXHVDUTXLWHFWzQLTXHVGHO
+HGLILFL
+Per DL[z SUqYLDPHQW a la VROăOLFLWXG de OOLFqQFLD FDOGUj
+presentar un avantprojecte que defineixi les obres que es
+pretenen fer, incorporant SOjQROV de l'estat actual i fotografies,
+LQGLFDQWHOVPDWHULDOVLWqFQLTXHVDXWLOLW]DU
+164*50% = 82
+177,9
+PLANTA BAIXA
+PLANTA PRIMERA
+PLANTA SEGONA
+SUPERFÍCIE CONST.
+m²
+VOLUM PRINCIPAL + AMPLIACIÓ
+PLANTA BAIXA
+SUPERFÍCIE CONST.
+m²
+VOLUM  SECUNDARI
+683(5)Ì&,(&216758Î'$3(53/$17$
+Porxos
+m²
+Porxos
+34,4*50% = 17,2 m²
+847,9
+m²
+361,90
+m²
+56,30
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01.dwg
+o.15
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. PLANTA COBERTA
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+VOLUM PRINCIPAL
+AMPLIACIÓ
+VOLUM SECUNDARI
+
+<!-- pàgina 40 -->
+
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01.dwg
+o.16
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. ALÇATS SUD I EST
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 41 -->
+
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01_modificado 220720.dwg
+o.17
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. ALÇATS NORD I OEST
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 42 -->
+
+SUP CONSTRUÏDA ESTAT ACTUAL
+m²
+127,00
+m²
+0,00
+SUPERFÍCIES GENERALS
+SUPERFÍCIE CONSTRUÏDA TOTAL
+m²
+127,00
+SUP CONSTRUÏDA NOVA
+SUPERFÍCIES GENERALS (ESTAT ORIGINAL)
+SUPERFÍCIE CONSTRUÏDA TOTAL
+m²
+127,00
+683(5)Ì&,(&216758Î'$0$629(56
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01.dwg
+o.18
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. PLANTA BAIXA MASOVERS
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 43 -->
+
+SUP CONSTRUÏDA ESTAT ACTUAL
+m²
+127,00
+m²
+0,00
+SUPERFÍCIES GENERALS
+SUPERFÍCIE CONSTRUÏDA TOTAL
+m²
+127,00
+SUP CONSTRUÏDA NOVA
+SUPERFÍCIES GENERALS (ESTAT ORIGINAL)
+SUPERFÍCIE CONSTRUÏDA TOTAL
+m²
+127,00
+683(5)Ì&,(&216758Î'$0$629(56
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA
+A3 1:300
+2018MFP-A-GC_Proposta PAE v01 observacions
+v01.dwg
+o.19
+2022-07-06
+AVANTPROJECTE_ARQUITECTURA
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE I ENTORN
+MASIA FREYE, S.L.U
+PROPOSTA. PLANTA COBERTA MASOVERS
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+
+<!-- pàgina 45 -->
+
+BO
+BO
+BO
+BO
+AA
+AA
+AA
+D
+D
+D
+D
+D
+D
+D
+DR
+Ca
+mí d
+e
+S
+a
+gr
+a
+ment
+s
+T o
+rr
+e
+n
+t de Ma
+s
+Barto
+m
+eu
+T o r
+re n
+t d
+e
+F
+r
+e i e
+r
+T
+o
+r
+r
+e n
+t
+M
+a
+l
+e l s
+A lt s
+d e
+F r e i e r
+CE
+BO
+ZE
+CE
+BO
+BO
+BO
+BO
+AA
+AA
+AA
+AA
+AA
+AA
+AA
+AA
+AA
+AA
+AA
+DI
+DI
+DI
+DI
+DIDI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+DI
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+DR
+DR
+DR
+DR
+DR
+DR
+DR
+DR
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+PG
+PR
+PR
+PR
+PR
+PR
+PR
+PR
+PR
+PR
+I
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+RA
+R
+R
+RC
+RC
+ZE
+T
+V-2
+401
+C a l
+R o t l l a t
+T o
+r r
+e
+n
+t
+M
+nyets
+Cam
+í del Cem
+en
+ti
+ri
+Rotllat
+el Pujolet
+C al Flesa
+l
+a
+V
+i
+n
+e
+l l
+a
+els Garrofers del Po m a
+Cal Vinella
+la Masieta
+F
+r
+e
+i
+e
+r
+T-240
+Ca
+m
+í de
+le
+s
+Pl
+anes
+l a
+C o r n
+Freier
+Celler
+Cooperatiu
+Cementiri de
+la Bisbal del Penedès
+la Penyora de Freier
+Mas 
+les P
+MAS FREIE
+E (x) 374.709 m
+N (y) 4.572.178 m
+N
+11 de Maig de 2021 - V0
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA I VERSIÓ
+20059 Situació V0.dwg
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE ESCOMESES
+MASIA FREYE, S.L.U
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+ENGINYERIA
+T:+34 93 218 49 18
+c\ Marià Cubí, núm. 4, 2n 2a. 08006. Barcelona
+E-mail: tescor@tescor.es
+Eduard Parera
+Eng. Industrial
+ Col. 12.573
+ESCALA 1:10.000
+SITUACIÓ
+Segons detall
+SI.01
+
+<!-- pàgina 46 -->
+
+D
+P
+l
+a
+n
+a
+d
+BO
+BO
+AA
+AA
+D
+D
+D
+D
+F
+r
+e
+i
+e
+r
+el Fondo de Freier
+Freier
+N
+11 de Maig de 2021 - V0
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA I VERSIÓ
+20059 Situació V0.dwg
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE ESCOMESES
+MASIA FREYE, S.L.U
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+ENGINYERIA
+T:+34 93 218 49 18
+c\ Marià Cubí, núm. 4, 2n 2a. 08006. Barcelona
+E-mail: tescor@tescor.es
+Eduard Parera
+Eng. Industrial
+ Col. 12.573
+MAS FREIE
+E (x) 374.709 m
+N (y) 4.572.178 m
+EMPLAÇAMENT
+A3 - 1:2.000
+SI.02
+
+<!-- pàgina 47 -->
+
+D
+D
+D
+D
+F
+r
+e
+i
+e
+r
+Freier
+FOSSA SÈPTICA
+Línia MT existent a retirar
+LLEGENDA MITJA TENSIÓ
+Línia elèctrica aèria MT
+Suport línia aèria
+Línia elèctrica soterrada BT
+Línia elèctrica aèria MT a retirar
+11 de Maig de 2021 - V0
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA I VERSIÓ
+20059 Estudi Escomeses V0.dwg
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE ESCOMESES
+MASIA FREYE, S.L.U
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+ENGINYERIA
+T:+34 93 218 49 18
+c\ Marià Cubí, núm. 4, 2n 2a. 08006. Barcelona
+E-mail: tescor@tescor.es
+Eduard Parera
+Eng. Industrial
+ Col. 12.573
+ESTAT ACTUAL. ESCOMESES
+A3 1/1.000
+3 EE-1
+
+<!-- pàgina 48 -->
+
+D
+D
+D
+D
+F
+r
+e
+i
+e
+r
+Freier
+Suport per conversió aèria-soterrada
+FOSSA SÈPTICA
+Centre de Transformació Rural
+Línia BT soterrada
+LLEGENDA MITJA TENSIÓ
+Línia elèctrica aèria MT
+Suport línia aèria
+Línia elèctrica soterrada BT
+Línia elèctrica aèria MT a retirar
+11 de Maig de 2021 - V0
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA I VERSIÓ
+20059 Estudi Escomeses V0.dwg
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MAS FREYE ESCOMESES
+MASIA FREYE, S.L.U
+N
+EQUIP REDACTOR
+FASE
+352-(&7('
+$&78$&,Ð(63(&Ì),&$(1
+6Ó/1285%$1,7=$%/(3(5$/$
+5(+$%,/,7$&,Ð,$03/,$&,Ð'(/$
+0$6,$)5(,e
+LA BISBAL DEL PENEDÈS
+ENGINYERIA
+T:+34 93 218 49 18
+c\ Marià Cubí, núm. 4, 2n 2a. 08006. Barcelona
+E-mail: tescor@tescor.es
+Eduard Parera
+Eng. Industrial
+ Col. 12.573
+ESTAT PROPOSAT. ESCOMESES
+A3 1/1.000
+4 EE-2
+
+<!-- pàgina 49 -->
+
+D
+D
+D
+Freier
+FOSSA SÈPTICA
+INSTAL·LACIÓ SOLAR
+FOTOVOLTAICA
+Superfície per 37 kW aprox.
+Línia BT soterrada
+Superfície per 22 kW aprox.
+LLEGENDA MITJA TENSIÓ
+Línia elèctrica aèria MT
+Suport línia aèria
+Línia elèctrica soterrada BT
+Línia elèctrica aèria MT a retirar
+06 de Juliol de 2022 - V1_2
+No.PLÀNOL
+PLÀNOL
+ESCALA
+REFERÈNCIA INTERNA
+TÍTOL
+LOCALITZACIÓ
+CLIENT
+DATA I VERSIÓ
+20059 Estudi Escomeses V1_2.dwg
+PD MAS FREIE 6 Polígono 6 Parcela 148
+ALTS DE FREIE. 43717 LA BISBAL DEL
+PENEDES (TARRAGONA)
+MASIA FREYE, S.L.U
+N
+EQUIP REDACTOR
+FASE
+PROJECTE D'ACTUACIÓ ESPECÍFICA EN
+SÒL NO URBANITZABLE PER A LA
+REHABILITACIÓ I AMPLIACIÓ DE LA
+MASIA FREIÉ
+LA BISBAL DEL PENEDÈS
+ENGINYERIA
+T:+34 93 218 49 18
+c\ Marià Cubí, núm. 4, 2n 2a. 08006. Barcelona
+E-mail: tescor@tescor.es
+Eduard Parera
+Eng. Industrial
+ Col. 12.573
+5 EE-3
+ESTAT PROPOSAT. ESCOMESES
+A3 1/1.000
+

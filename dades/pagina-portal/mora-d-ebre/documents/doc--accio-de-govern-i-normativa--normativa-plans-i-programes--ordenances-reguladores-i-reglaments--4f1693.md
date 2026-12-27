@@ -1,0 +1,36 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f1693"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43093"
+titol: "Pla de gestió ètica de colònies felines — Aprovació inicial (BOPT 0)"
+url: "https://www.dipta.cat/bopt/web/anunci/345032"
+data: "2025-04-17"
+pdf: "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345032"
+fitxa: "https://cido.diba.cat/normativa_local/19303373"
+pagines: 1
+paraules: 177
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE MÓRA D’EBRE** 
+
+
+# **ANUNCI** 
+
+La Junta de Govern Local, en sessió de data 14 d’abril de 2025, va acordar l’aprovació inicial i sotmetre a informació pública el Pla municipal de gestió ètica de colònies felines del municipi de Móra d’Ebre. 
+
+
+El projecte es pot consultar per qualsevol interessat a les oficines municipals tots els dies feiners en horari d’oficina, durant els quinze dies hàbils subsegüents a la darrera publicació del present anunci al BOPT i al <mark>Tauler electrònic de l</mark> ' <mark>Ajuntament de Móra d</mark> ' <mark>Ebre.</mark> Durant aquest mateix termini es poden formalitzar, davant l’Ajuntament, les al·legacions que es considerin pertinents. Cas que no es presenti cap al·legació ni reclamació, l’acord inicial esdevindrà definitiu. 
+
+Rubén Miquel Biarnés Renedo, Alcalde-President 
+
+
+# **Móra d’Ebre, document signat electrònicament** 
+
+
+**Plaça de Baix, 1      43740 Móra d’Ebre      Tel.  977 40 00 12       Fax 977 40 09 55      Cif núm. P 4309400 B e-mail  ajuntament@moradebre.cat** **<u>http://www.moradebre.cat</u>**
+

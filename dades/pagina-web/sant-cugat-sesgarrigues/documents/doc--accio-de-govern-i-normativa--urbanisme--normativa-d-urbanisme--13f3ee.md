@@ -1,0 +1,173 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--13f3ee"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+municipi: "08206"
+titol: "Plànol de qualificació i ordenació del sòl (centre)"
+url: "https://www.santcugatsesgarrigues.cat/media/repository/documents_oficials/normativa_urbanistica/Planol_de_qualificacio_i_ordenacio_del_sol.centre.pdf"
+pdf: "https://www.santcugatsesgarrigues.cat/media/repository/documents_oficials/normativa_urbanistica/Planol_de_qualificacio_i_ordenacio_del_sol.centre.pdf"
+pagines: 1
+paraules: 439
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ovam
+
+NU—2
+
+Cumeremat
+
+0 4
+
+P25
+
+LIMITS
+TERME MUNICIPAL
+SÒL URBÀ CONSOLIDAT
+SÒL URBÀ NO CONSOLIDAT,
+POLÍGON ACTUACIÓ URBANÍSTICA (PAU)
+
+- SÒL URBANITZABLE DELIMITAT (SUD)
+
+RS — SÒL URBANITZABLE NO DELIMITAT (SUND)
+SISTEMES
+
+C SISTEMA VIARI
+
+ST SERVEIS TÈCNICS
+
+V ESPAIS LLIURES PÚBLICS
+
+H SISTEMA HIDRÀULIC
+
+E EQUIPAMENTS I DOTACIONS PÚBLICS
+
+P PROTECCIÓ DE SISTEMES
+
+El
+El
+Ei
+LD
+el
+
+Pe
+
+edi,
+
+PROTECCIÓ CREUS DE TERNE £ Zom.
+
+3a) XY ò
+1431
+
+te NUCLI VELL AUINERF AD CARRER
+SUD-3 NÚ-2 ES Mal Vet, NO MENT da GaREES
+x 2 CREIXEMENT TRADICIONAL
+46.157 8a EDIFICACIONS ALINEADES
+Ob ADSGaDIS . PARCELA 80 dé
+
+Se ADOSSADES - PARCELA 200 M2
+
+4a EDIFICACIÓ AILLADA
+
+4b AILLADA 400 M2
+
+40 AILLADA 800 M2
+
+Sa INDUSTRIAL
+
+Sb INDUSTRIAL AILLADA
+
+Se INDUSTRIAL ENTREMITGERES
+
+6 ESPAIS LLIURES PRIVATS
+
+7 SERVEIS I DOTACIONS PRIVADES
+
+HABITATGE DE PROTECCIÓ OFICIAL
+SÒL NO URBANITZABLE
+
+mu
+
+5
+
+z
+El
+8
+
+NU-1 SÒL N.U. VALOR AGRÍCOLA
+
+NU-2 SÒL PROTECCIÓ PAISATGÍSTICA
+NU-3 SÒL PROTECCIÓ DEL NUCLI URBÀ
+NU-4 SÒL PROTEGIT D'INTERÉS AMBIENTAL
+
+DI
+
+ESPAIS D'INTERÈS CEÒLOCIC
+
+NU—Z ÀREES D'EXTRACCIÓ D'ARGILES
+ELEMENTS DE PROTECCI
+EI qu. P9 Mas us
+P 2 ANNA qz PD US AN aa
+P 3 LA IORE OE GL ds P 2 OMSPQ EDAT El
+P 4 ACS MERS RESTÒNCA 04 P 22 ON SIROL DE BM LE
+PS SNC RE EES P 23 OLHESC as
+PGOINASTAA ES PM GLRGS qu
+PTURUSBNUR IO PB UCSA aus
+PER GURCLORLNS Es PD SSMEUOSA qua
+P 9 CA CPRUES dus P2 99004 vn an
+9 PDR RNA RO OAL LD PB AM an
+o P 1 ADE Gen P 28 RNE CA MR EE
+d P2 un ue PY qe ax
+P5 a ms d5 PJ AO ORUS LE)
+x PV Em Mt PR EMAUS — ELS
+6480/7 L 9 : 6 8 Ò P 5 CAUSA BS PS SS — XS
+$ : P 8 COMA BUS P SE CNS OE RO LE
+7 7 1/3 S i : P1 a FE Cl
+3596 x Ú fe 7 P 18. FONT OE OBÓ LE)
+6000 BÉNS CULTURALS INTERÈS NACIONAL
+0:30 ME am
+Y N2 GUEUSU LE)
+
+JACIMENTS ARQUEGLOGICS
+Àrea d'espectotiva arqueològica de protecció
+
+CI dd ML OSÓ
+
+2 MN FE SR 35 MO ACR
+
+J3 AB A ADE CA CPRLUOS J6 CAN
+em
+
+1830
+
+AJUNTAMENT DE
+
+SANT CUGAT
+SESGARRIGUES
+
+DESEMBRE 2006
+
+PLA D'ORDENACIÓ
+URBANÍSTICA MUNICIPAL
+ds ( SANT CUGAT SESGARRIGUES
+
+TEXT REFÓS
+
+AVANÇ PROVINCIAL PROU PROVISIONAL APROV, DERIITIVA
+Onda os "282008 De Be zote ao zo0e,
+
+a,
+
+I
+
+NU—2
+
+PLÀNOL 0.4b I ESCALA 1:1000
+QUALIFICACIÓ, ZONIFICACIÓ
+
+l ORDENACIÓ DEL SOL
+CENTRE
+

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 259,
-  "amb_text": 224,
-  "sense_document": 0,
+  "total": 409,
+  "amb_text": 347,
+  "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 15,
-  "errors": 20,
-  "pagines": 864,
+  "pendent_ocr": 27,
+  "errors": 34,
+  "pagines": 1358,
   "ocr": 0,
-  "pendents": 169
+  "pendents": 19
  },
- "pendents": 169,
+ "pendents": 19,
  "documents": [
   {
    "id": "RP-2026-d85a22",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740258"
+   "fitxa": "https://cido.diba.cat/oposicions/21740258",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-8c8a68",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740197"
+   "fitxa": "https://cido.diba.cat/oposicions/21740197",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-390902",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740295"
+   "fitxa": "https://cido.diba.cat/oposicions/21740295",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-69c311",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740258"
+   "fitxa": "https://cido.diba.cat/oposicions/21740258",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-ca3732",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740197"
+   "fitxa": "https://cido.diba.cat/oposicions/21740197",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-02431a",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740295"
+   "fitxa": "https://cido.diba.cat/oposicions/21740295",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-a697b9",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360052"
+   "fitxa": "https://cido.diba.cat/oposicions/21360052",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-a0006e",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740197"
+   "fitxa": "https://cido.diba.cat/oposicions/21740197",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-322f9b",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740258"
+   "fitxa": "https://cido.diba.cat/oposicions/21740258",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-75a583",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740197"
+   "fitxa": "https://cido.diba.cat/oposicions/21740197",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-bc5b80",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740295"
+   "fitxa": "https://cido.diba.cat/oposicions/21740295",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-837c56",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21135825"
+   "fitxa": "https://cido.diba.cat/oposicions/21135825",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-b3720b",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360059"
+   "fitxa": "https://cido.diba.cat/oposicions/21360059",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-2fb71d",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360052"
+   "fitxa": "https://cido.diba.cat/oposicions/21360052",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-ef4fb3",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16170700"
+   "fitxa": "https://cido.diba.cat/oposicions/16170700",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-fb1f5a",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21681663"
+   "fitxa": "https://cido.diba.cat/oposicions/21681663",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-8568c0",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21681663"
+   "fitxa": "https://cido.diba.cat/oposicions/21681663",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-e03911",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-40aba4",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-dc62a3",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-fb1bf2",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740197"
+   "fitxa": "https://cido.diba.cat/oposicions/21740197",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-aec816",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740258"
+   "fitxa": "https://cido.diba.cat/oposicions/21740258",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-204a06",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740197"
+   "fitxa": "https://cido.diba.cat/oposicions/21740197",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-f75c01",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21740295"
+   "fitxa": "https://cido.diba.cat/oposicions/21740295",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-d5b4dc",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360052"
+   "fitxa": "https://cido.diba.cat/oposicions/21360052",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-4df3f0",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-e2f98d",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-86d70d",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-edb5c1",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360059"
+   "fitxa": "https://cido.diba.cat/oposicions/21360059",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-1f5abb",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21681663"
+   "fitxa": "https://cido.diba.cat/oposicions/21681663",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-8b4fde",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21135825"
+   "fitxa": "https://cido.diba.cat/oposicions/21135825",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-517103",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360052"
+   "fitxa": "https://cido.diba.cat/oposicions/21360052",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-934f01",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360059"
+   "fitxa": "https://cido.diba.cat/oposicions/21360059",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-6912aa",
@@ -672,7 +705,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21135825"
+   "fitxa": "https://cido.diba.cat/oposicions/21135825",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-17ebc7",
@@ -691,7 +725,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21203633"
+   "fitxa": "https://cido.diba.cat/oposicions/21203633",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-6378c2",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20907984"
+   "fitxa": "https://cido.diba.cat/oposicions/20907984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-776042",
@@ -729,7 +765,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16170700"
+   "fitxa": "https://cido.diba.cat/oposicions/16170700",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-a00d3b",
@@ -748,7 +785,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21203633"
+   "fitxa": "https://cido.diba.cat/oposicions/21203633",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-70d8ea",
@@ -767,7 +805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360059"
+   "fitxa": "https://cido.diba.cat/oposicions/21360059",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-56791e",
@@ -786,7 +825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21360052"
+   "fitxa": "https://cido.diba.cat/oposicions/21360052",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-94e0d0",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21203633"
+   "fitxa": "https://cido.diba.cat/oposicions/21203633",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-952d08",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-a99c60",
@@ -843,7 +885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-aa3055",
@@ -862,7 +905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-cfc29e",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21203633"
+   "fitxa": "https://cido.diba.cat/oposicions/21203633",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-6ec53d",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20907984"
+   "fitxa": "https://cido.diba.cat/oposicions/20907984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-05cf16",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21135825"
+   "fitxa": "https://cido.diba.cat/oposicions/21135825",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-d90c78",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-650714",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16170700"
+   "fitxa": "https://cido.diba.cat/oposicions/16170700",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-e8459a",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-1d23ec",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20907984"
+   "fitxa": "https://cido.diba.cat/oposicions/20907984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-3a524f",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20381909"
+   "fitxa": "https://cido.diba.cat/oposicions/20381909",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-7e8cf8",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": 21,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20907984"
+   "fitxa": "https://cido.diba.cat/oposicions/20907984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-32c5ab",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-ef4dee",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20381909"
+   "fitxa": "https://cido.diba.cat/oposicions/20381909",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-2ad904",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20381909"
+   "fitxa": "https://cido.diba.cat/oposicions/20381909",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-3aa772",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20044809"
+   "fitxa": "https://cido.diba.cat/oposicions/20044809",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-cc7312",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20446172"
+   "fitxa": "https://cido.diba.cat/oposicions/20446172",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-2ff417",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20044809"
+   "fitxa": "https://cido.diba.cat/oposicions/20044809",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-6c99c2",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20446172"
+   "fitxa": "https://cido.diba.cat/oposicions/20446172",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-4d2b28",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20446172"
+   "fitxa": "https://cido.diba.cat/oposicions/20446172",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-54bbd6",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20446172"
+   "fitxa": "https://cido.diba.cat/oposicions/20446172",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-4a2080",
@@ -1223,7 +1285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20381909"
+   "fitxa": "https://cido.diba.cat/oposicions/20381909",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-ce0ed4",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20044809"
+   "fitxa": "https://cido.diba.cat/oposicions/20044809",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-e662ee",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-adbf3c",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20044809"
+   "fitxa": "https://cido.diba.cat/oposicions/20044809",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-6cf192",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-05d2a0",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310601"
+   "fitxa": "https://cido.diba.cat/oposicions/19310601",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-3b41a4",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310601"
+   "fitxa": "https://cido.diba.cat/oposicions/19310601",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-a49f82",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310601"
+   "fitxa": "https://cido.diba.cat/oposicions/19310601",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-c5294b",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19479106"
+   "fitxa": "https://cido.diba.cat/oposicions/19479106",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-ba3851",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19479106"
+   "fitxa": "https://cido.diba.cat/oposicions/19479106",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-2d91ce",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310601"
+   "fitxa": "https://cido.diba.cat/oposicions/19310601",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-2d8d89",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19223954"
+   "fitxa": "https://cido.diba.cat/oposicions/19223954",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-3752e3",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310598"
+   "fitxa": "https://cido.diba.cat/oposicions/19310598",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-c069fa",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19479106"
+   "fitxa": "https://cido.diba.cat/oposicions/19479106",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-81cf5b",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19223954"
+   "fitxa": "https://cido.diba.cat/oposicions/19223954",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-ddde2c",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310601"
+   "fitxa": "https://cido.diba.cat/oposicions/19310601",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-bd85e6",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310598"
+   "fitxa": "https://cido.diba.cat/oposicions/19310598",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-c352f3",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19479106"
+   "fitxa": "https://cido.diba.cat/oposicions/19479106",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-ab42f4",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19223954"
+   "fitxa": "https://cido.diba.cat/oposicions/19223954",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-bdb29f",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310598"
+   "fitxa": "https://cido.diba.cat/oposicions/19310598",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-151aa0",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19179733"
+   "fitxa": "https://cido.diba.cat/oposicions/19179733",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-d5007e",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19179765"
+   "fitxa": "https://cido.diba.cat/oposicions/19179765",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-cb056d",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20907984"
+   "fitxa": "https://cido.diba.cat/oposicions/20907984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-6a3ad6",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19179733"
+   "fitxa": "https://cido.diba.cat/oposicions/19179733",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-649be4",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20907984"
+   "fitxa": "https://cido.diba.cat/oposicions/20907984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-f2d3fc",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310601"
+   "fitxa": "https://cido.diba.cat/oposicions/19310601",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-dbcd52",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310598"
+   "fitxa": "https://cido.diba.cat/oposicions/19310598",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-90f512",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19179733"
+   "fitxa": "https://cido.diba.cat/oposicions/19179733",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-443171",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310601"
+   "fitxa": "https://cido.diba.cat/oposicions/19310601",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-8cdfae",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19310598"
+   "fitxa": "https://cido.diba.cat/oposicions/19310598",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-6197dc",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-6abff6",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19223954"
+   "fitxa": "https://cido.diba.cat/oposicions/19223954",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-d75084",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-038c99",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19179733"
+   "fitxa": "https://cido.diba.cat/oposicions/19179733",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-d886d3",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18356061"
+   "fitxa": "https://cido.diba.cat/oposicions/18356061",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-f5095b",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18356061"
+   "fitxa": "https://cido.diba.cat/oposicions/18356061",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-11e010",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18356061"
+   "fitxa": "https://cido.diba.cat/oposicions/18356061",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-9128ad",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13582546"
+   "fitxa": "https://cido.diba.cat/oposicions/13582546",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-3e2cc0",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654996"
+   "fitxa": "https://cido.diba.cat/oposicions/13654996",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-946df7",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654984"
+   "fitxa": "https://cido.diba.cat/oposicions/13654984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-027ceb",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654992"
+   "fitxa": "https://cido.diba.cat/oposicions/13654992",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-03e79e",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13582546"
+   "fitxa": "https://cido.diba.cat/oposicions/13582546",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-655117",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17952034"
+   "fitxa": "https://cido.diba.cat/oposicions/17952034",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-46f4d1",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654996"
+   "fitxa": "https://cido.diba.cat/oposicions/13654996",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-769320",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654984"
+   "fitxa": "https://cido.diba.cat/oposicions/13654984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-12350f",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654992"
+   "fitxa": "https://cido.diba.cat/oposicions/13654992",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-757fb2",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13582546"
+   "fitxa": "https://cido.diba.cat/oposicions/13582546",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7d06cd",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654996"
+   "fitxa": "https://cido.diba.cat/oposicions/13654996",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-09a699",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654984"
+   "fitxa": "https://cido.diba.cat/oposicions/13654984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-3e5314",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654992"
+   "fitxa": "https://cido.diba.cat/oposicions/13654992",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7a68a1",
@@ -2173,7 +2285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18356061"
+   "fitxa": "https://cido.diba.cat/oposicions/18356061",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-dfeb66",
@@ -2192,7 +2305,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14235827"
+   "fitxa": "https://cido.diba.cat/oposicions/14235827",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-72fcf9",
@@ -2211,7 +2325,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18356061"
+   "fitxa": "https://cido.diba.cat/oposicions/18356061",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-71cbba",
@@ -2230,7 +2345,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17952034"
+   "fitxa": "https://cido.diba.cat/oposicions/17952034",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-085691",
@@ -2249,7 +2365,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13582546"
+   "fitxa": "https://cido.diba.cat/oposicions/13582546",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7a2bf2",
@@ -2268,7 +2385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13582546"
+   "fitxa": "https://cido.diba.cat/oposicions/13582546",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-a94b84",
@@ -2287,7 +2405,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654996"
+   "fitxa": "https://cido.diba.cat/oposicions/13654996",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-79756d",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654984"
+   "fitxa": "https://cido.diba.cat/oposicions/13654984",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-d5347b",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654992"
+   "fitxa": "https://cido.diba.cat/oposicions/13654992",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7bfb33",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17952034"
+   "fitxa": "https://cido.diba.cat/oposicions/17952034",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-04a841",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14235827"
+   "fitxa": "https://cido.diba.cat/oposicions/14235827",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-55a233",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17952034"
+   "fitxa": "https://cido.diba.cat/oposicions/17952034",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-bd23ac",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14235827"
+   "fitxa": "https://cido.diba.cat/oposicions/14235827",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-88cde7",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17952034"
+   "fitxa": "https://cido.diba.cat/oposicions/17952034",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-153999",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14235827"
+   "fitxa": "https://cido.diba.cat/oposicions/14235827",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-43ec14",
@@ -2458,7 +2585,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13655004"
+   "fitxa": "https://cido.diba.cat/oposicions/13655004",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-69dda9",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654988"
+   "fitxa": "https://cido.diba.cat/oposicions/13654988",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-63ef0d",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17330047"
+   "fitxa": "https://cido.diba.cat/oposicions/17330047",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-856219",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13655004"
+   "fitxa": "https://cido.diba.cat/oposicions/13655004",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-0a0146",
@@ -2534,7 +2665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654988"
+   "fitxa": "https://cido.diba.cat/oposicions/13654988",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-0c8cab",
@@ -2553,7 +2685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14235827"
+   "fitxa": "https://cido.diba.cat/oposicions/14235827",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-bcf4d1",
@@ -2572,7 +2705,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13655004"
+   "fitxa": "https://cido.diba.cat/oposicions/13655004",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-ea7e88",
@@ -2591,7 +2725,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654988"
+   "fitxa": "https://cido.diba.cat/oposicions/13654988",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-52c723",
@@ -2610,7 +2745,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17462690"
+   "fitxa": "https://cido.diba.cat/oposicions/17462690",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-46dd4a",
@@ -2629,7 +2765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14235827"
+   "fitxa": "https://cido.diba.cat/oposicions/14235827",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-d92154",
@@ -2648,7 +2785,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17350256"
+   "fitxa": "https://cido.diba.cat/oposicions/17350256",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-52645d",
@@ -2667,7 +2805,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17330047"
+   "fitxa": "https://cido.diba.cat/oposicions/17330047",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-deb6ea",
@@ -2686,7 +2825,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17462690"
+   "fitxa": "https://cido.diba.cat/oposicions/17462690",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-8d8bca",
@@ -2705,7 +2845,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17350256"
+   "fitxa": "https://cido.diba.cat/oposicions/17350256",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-5515b8",
@@ -2724,7 +2865,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17330047"
+   "fitxa": "https://cido.diba.cat/oposicions/17330047",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-414196",
@@ -2743,7 +2885,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14235827"
+   "fitxa": "https://cido.diba.cat/oposicions/14235827",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-50f299",
@@ -2762,7 +2905,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13655004"
+   "fitxa": "https://cido.diba.cat/oposicions/13655004",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-f29c1a",
@@ -2781,7 +2925,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654988"
+   "fitxa": "https://cido.diba.cat/oposicions/13654988",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-f1b270",
@@ -2800,7 +2945,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17350256"
+   "fitxa": "https://cido.diba.cat/oposicions/17350256",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-ad87d3",
@@ -2819,7 +2965,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17330047"
+   "fitxa": "https://cido.diba.cat/oposicions/17330047",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-fa95ea",
@@ -2838,7 +2985,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17462690"
+   "fitxa": "https://cido.diba.cat/oposicions/17462690",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-3226d6",
@@ -2857,7 +3005,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16844645"
+   "fitxa": "https://cido.diba.cat/oposicions/16844645",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-01b442",
@@ -2876,7 +3025,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17030634"
+   "fitxa": "https://cido.diba.cat/oposicions/17030634",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-38239a",
@@ -2895,7 +3045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17350256"
+   "fitxa": "https://cido.diba.cat/oposicions/17350256",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-c63120",
@@ -2914,7 +3065,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17350256"
+   "fitxa": "https://cido.diba.cat/oposicions/17350256",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-24c7dc",
@@ -2933,7 +3085,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17330047"
+   "fitxa": "https://cido.diba.cat/oposicions/17330047",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-38b93c",
@@ -2952,7 +3105,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17330047"
+   "fitxa": "https://cido.diba.cat/oposicions/17330047",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-e69154",
@@ -2971,7 +3125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17030634"
+   "fitxa": "https://cido.diba.cat/oposicions/17030634",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-4b05dc",
@@ -2990,7 +3145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17030634"
+   "fitxa": "https://cido.diba.cat/oposicions/17030634",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-52fdcc",
@@ -3009,7 +3165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16844645"
+   "fitxa": "https://cido.diba.cat/oposicions/16844645",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-7a2b29",
@@ -3028,7 +3185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16844645"
+   "fitxa": "https://cido.diba.cat/oposicions/16844645",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-613f6a",
@@ -3047,7 +3205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17030634"
+   "fitxa": "https://cido.diba.cat/oposicions/17030634",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-48f2ad",
@@ -3066,7 +3225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16844645"
+   "fitxa": "https://cido.diba.cat/oposicions/16844645",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-bc5b22",
@@ -3085,7 +3245,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17030634"
+   "fitxa": "https://cido.diba.cat/oposicions/17030634",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-36ca3c",
@@ -3104,7 +3265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17030634"
+   "fitxa": "https://cido.diba.cat/oposicions/17030634",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-c5b22c",
@@ -3123,7 +3285,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17030634"
+   "fitxa": "https://cido.diba.cat/oposicions/17030634",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-9e3132",
@@ -3142,7 +3305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16844645"
+   "fitxa": "https://cido.diba.cat/oposicions/16844645",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-dae1ad",
@@ -3161,7 +3325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16411345"
+   "fitxa": "https://cido.diba.cat/oposicions/16411345",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-437099",
@@ -3180,7 +3345,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16844645"
+   "fitxa": "https://cido.diba.cat/oposicions/16844645",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-528099",
@@ -3199,7 +3365,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654960"
+   "fitxa": "https://cido.diba.cat/oposicions/13654960",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-887252",
@@ -3218,7 +3385,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16411345"
+   "fitxa": "https://cido.diba.cat/oposicions/16411345",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-f34836",
@@ -3237,7 +3405,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16411345"
+   "fitxa": "https://cido.diba.cat/oposicions/16411345",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-3e0869",
@@ -3256,7 +3425,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654960"
+   "fitxa": "https://cido.diba.cat/oposicions/13654960",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-a6d749",
@@ -3275,7 +3445,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16411345"
+   "fitxa": "https://cido.diba.cat/oposicions/16411345",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b1ba86",
@@ -3294,7 +3465,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654960"
+   "fitxa": "https://cido.diba.cat/oposicions/13654960",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-1f064a",
@@ -3313,7 +3485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16411345"
+   "fitxa": "https://cido.diba.cat/oposicions/16411345",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-dddb22",
@@ -3332,7 +3505,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16411345"
+   "fitxa": "https://cido.diba.cat/oposicions/16411345",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-91fdff",
@@ -3351,7 +3525,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654960"
+   "fitxa": "https://cido.diba.cat/oposicions/13654960",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-d1677a",
@@ -3370,7 +3545,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654968"
+   "fitxa": "https://cido.diba.cat/oposicions/13654968",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-479edc",
@@ -3389,7 +3565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654960"
+   "fitxa": "https://cido.diba.cat/oposicions/13654960",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-2a0fc0",
@@ -3408,7 +3585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16170700"
+   "fitxa": "https://cido.diba.cat/oposicions/16170700",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-037490",
@@ -3427,7 +3605,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16170700"
+   "fitxa": "https://cido.diba.cat/oposicions/16170700",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f8d33c",
@@ -3446,7 +3625,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654956"
+   "fitxa": "https://cido.diba.cat/oposicions/13654956",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-21178e",
@@ -3465,7 +3645,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13655000"
+   "fitxa": "https://cido.diba.cat/oposicions/13655000",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-fcaa33",
@@ -3484,7 +3665,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654972"
+   "fitxa": "https://cido.diba.cat/oposicions/13654972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f95483",
@@ -3503,7 +3685,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15322413"
+   "fitxa": "https://cido.diba.cat/oposicions/15322413",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-489412",
@@ -3522,7 +3705,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13655000"
+   "fitxa": "https://cido.diba.cat/oposicions/13655000",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-4d9b9d",
@@ -3541,7 +3725,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15322413"
+   "fitxa": "https://cido.diba.cat/oposicions/15322413",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-15dcde",
@@ -3560,7 +3745,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654956"
+   "fitxa": "https://cido.diba.cat/oposicions/13654956",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-087d4f",
@@ -3579,7 +3765,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654972"
+   "fitxa": "https://cido.diba.cat/oposicions/13654972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-e6645c",
@@ -3598,7 +3785,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15491964"
+   "fitxa": "https://cido.diba.cat/oposicions/15491964",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-a12bc0",
@@ -3617,7 +3805,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13655000"
+   "fitxa": "https://cido.diba.cat/oposicions/13655000",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-842f36",
@@ -3636,7 +3825,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15322413"
+   "fitxa": "https://cido.diba.cat/oposicions/15322413",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-63ba7d",
@@ -3655,7 +3845,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654956"
+   "fitxa": "https://cido.diba.cat/oposicions/13654956",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-2fdba1",
@@ -3674,7 +3865,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654972"
+   "fitxa": "https://cido.diba.cat/oposicions/13654972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b152d6",
@@ -3693,7 +3885,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11793269"
+   "fitxa": "https://cido.diba.cat/oposicions/11793269",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-74d8bb",
@@ -3712,7 +3905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15322413"
+   "fitxa": "https://cido.diba.cat/oposicions/15322413",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-eb65bb",
@@ -3731,7 +3925,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15491964"
+   "fitxa": "https://cido.diba.cat/oposicions/15491964",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-df555e",
@@ -3750,7 +3945,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15207038"
+   "fitxa": "https://cido.diba.cat/oposicions/15207038",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-7de341",
@@ -3769,7 +3965,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654956"
+   "fitxa": "https://cido.diba.cat/oposicions/13654956",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-e61535",
@@ -3788,7 +3985,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11793269"
+   "fitxa": "https://cido.diba.cat/oposicions/11793269",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-8cbef2",
@@ -3807,7 +4005,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15476193"
+   "fitxa": "https://cido.diba.cat/oposicions/15476193",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-c274f1",
@@ -3826,7 +4025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654956"
+   "fitxa": "https://cido.diba.cat/oposicions/13654956",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b432bd",
@@ -3845,7 +4045,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13655000"
+   "fitxa": "https://cido.diba.cat/oposicions/13655000",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-5e28ec",
@@ -3864,7 +4065,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15491964"
+   "fitxa": "https://cido.diba.cat/oposicions/15491964",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-02686a",
@@ -3883,7 +4085,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654972"
+   "fitxa": "https://cido.diba.cat/oposicions/13654972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-00b9bc",
@@ -3902,7 +4105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11793269"
+   "fitxa": "https://cido.diba.cat/oposicions/11793269",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-9f5a44",
@@ -3921,7 +4125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15476193"
+   "fitxa": "https://cido.diba.cat/oposicions/15476193",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-129425",
@@ -3940,7 +4145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15476193"
+   "fitxa": "https://cido.diba.cat/oposicions/15476193",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-6b3a35",
@@ -3959,7 +4165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15207038"
+   "fitxa": "https://cido.diba.cat/oposicions/15207038",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-7ad5d7",
@@ -3978,7 +4185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15314925"
+   "fitxa": "https://cido.diba.cat/oposicions/15314925",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ecb233",
@@ -3997,7 +4205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15314925"
+   "fitxa": "https://cido.diba.cat/oposicions/15314925",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f34197",
@@ -4016,7 +4225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11793269"
+   "fitxa": "https://cido.diba.cat/oposicions/11793269",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-cc52e8",
@@ -4035,7 +4245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15491964"
+   "fitxa": "https://cido.diba.cat/oposicions/15491964",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-67b393",
@@ -4054,7 +4265,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15491964"
+   "fitxa": "https://cido.diba.cat/oposicions/15491964",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-778a38",
@@ -4073,7 +4285,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654952"
+   "fitxa": "https://cido.diba.cat/oposicions/13654952",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-7a50a9",
@@ -4092,7 +4305,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15476193"
+   "fitxa": "https://cido.diba.cat/oposicions/15476193",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-3247e7",
@@ -4111,7 +4325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15207038"
+   "fitxa": "https://cido.diba.cat/oposicions/15207038",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-812648",
@@ -4130,7 +4345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14863246"
+   "fitxa": "https://cido.diba.cat/oposicions/14863246",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f6927f",
@@ -4149,7 +4365,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15314925"
+   "fitxa": "https://cido.diba.cat/oposicions/15314925",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f91d41",
@@ -4168,7 +4385,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14699655"
+   "fitxa": "https://cido.diba.cat/oposicions/14699655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-5fe6e9",
@@ -4187,7 +4405,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654964"
+   "fitxa": "https://cido.diba.cat/oposicions/13654964",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-bd700d",
@@ -4206,7 +4425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654968"
+   "fitxa": "https://cido.diba.cat/oposicions/13654968",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-e834e1",
@@ -4225,7 +4445,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654952"
+   "fitxa": "https://cido.diba.cat/oposicions/13654952",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-75fdf1",
@@ -4244,7 +4465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15314925"
+   "fitxa": "https://cido.diba.cat/oposicions/15314925",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b4c6c0",
@@ -4263,7 +4485,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15322413"
+   "fitxa": "https://cido.diba.cat/oposicions/15322413",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-30da92",
@@ -4282,7 +4505,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14937444"
+   "fitxa": "https://cido.diba.cat/oposicions/14937444",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-4df7d9",
@@ -4301,7 +4525,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654968"
+   "fitxa": "https://cido.diba.cat/oposicions/13654968",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-cbad1f",
@@ -4320,7 +4545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654952"
+   "fitxa": "https://cido.diba.cat/oposicions/13654952",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-cb087b",
@@ -4339,7 +4565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15207038"
+   "fitxa": "https://cido.diba.cat/oposicions/15207038",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-da1741",
@@ -4358,7 +4585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11793269"
+   "fitxa": "https://cido.diba.cat/oposicions/11793269",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-df8dd0",
@@ -4377,7 +4605,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14863246"
+   "fitxa": "https://cido.diba.cat/oposicions/14863246",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-fb41cf",
@@ -4396,7 +4625,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14902140"
+   "fitxa": "https://cido.diba.cat/oposicions/14902140",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-c652bb",
@@ -4415,7 +4645,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14902140"
+   "fitxa": "https://cido.diba.cat/oposicions/14902140",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-94a2ca",
@@ -4434,7 +4665,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15207038"
+   "fitxa": "https://cido.diba.cat/oposicions/15207038",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-21a1f4",
@@ -4453,7 +4685,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11793269"
+   "fitxa": "https://cido.diba.cat/oposicions/11793269",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-d84116",
@@ -4472,7 +4705,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14863246"
+   "fitxa": "https://cido.diba.cat/oposicions/14863246",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-a44e16",
@@ -4491,7 +4725,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14937444"
+   "fitxa": "https://cido.diba.cat/oposicions/14937444",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-05c1e9",
@@ -4510,7 +4745,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14902140"
+   "fitxa": "https://cido.diba.cat/oposicions/14902140",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-c7f1cc",
@@ -4529,7 +4765,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14699655"
+   "fitxa": "https://cido.diba.cat/oposicions/14699655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-900ddd",
@@ -4548,7 +4785,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14937444"
+   "fitxa": "https://cido.diba.cat/oposicions/14937444",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-d55527",
@@ -4567,7 +4805,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654952"
+   "fitxa": "https://cido.diba.cat/oposicions/13654952",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-e4439c",
@@ -4586,7 +4825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654952"
+   "fitxa": "https://cido.diba.cat/oposicions/13654952",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-1c7c6d",
@@ -4605,7 +4845,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14699655"
+   "fitxa": "https://cido.diba.cat/oposicions/14699655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-025ca7",
@@ -4624,7 +4865,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654968"
+   "fitxa": "https://cido.diba.cat/oposicions/13654968",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-9580f8",
@@ -4643,7 +4885,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654964"
+   "fitxa": "https://cido.diba.cat/oposicions/13654964",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-3e1485",
@@ -4662,7 +4905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14937444"
+   "fitxa": "https://cido.diba.cat/oposicions/14937444",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-78f95d",
@@ -4681,7 +4925,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14937444"
+   "fitxa": "https://cido.diba.cat/oposicions/14937444",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-dc1a57",
@@ -4700,7 +4945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14902140"
+   "fitxa": "https://cido.diba.cat/oposicions/14902140",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-2bad72",
@@ -4719,7 +4965,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14902140"
+   "fitxa": "https://cido.diba.cat/oposicions/14902140",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-4cbd8d",
@@ -4738,7 +4985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14863246"
+   "fitxa": "https://cido.diba.cat/oposicions/14863246",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-dbbbf9",
@@ -4757,7 +5005,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14863246"
+   "fitxa": "https://cido.diba.cat/oposicions/14863246",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-3458c2",
@@ -4776,7 +5025,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14699655"
+   "fitxa": "https://cido.diba.cat/oposicions/14699655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-8c3b30",
@@ -4795,7 +5045,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13654964"
+   "fitxa": "https://cido.diba.cat/oposicions/13654964",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-46b34d",
@@ -4814,7 +5065,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13356239"
+   "fitxa": "https://cido.diba.cat/oposicions/13356239",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-624ee8",
@@ -4833,7 +5085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-548d0c",
@@ -4852,7 +5105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-5da612",
@@ -4871,7 +5125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-8eee4c",
@@ -4890,7 +5145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/14235827"
+   "fitxa": "https://cido.diba.cat/oposicions/14235827",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-fc545e",
@@ -4909,7 +5165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-7b5478",
@@ -4928,7 +5185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13514468"
+   "fitxa": "https://cido.diba.cat/oposicions/13514468",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-7ae983",
@@ -4947,7 +5205,3008 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13514468"
+   "fitxa": "https://cido.diba.cat/oposicions/13514468",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-b333c1",
+   "titol": "2 places de Dinamitzador de l'Espai Cívic El Safareig. Pla d'ocupació local 2022-2 — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-07-12",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2022_2362_Dinamit_PlaOcupac/1459_2022_2362_Pla_Ocupac_Dinamit_Llista_Provisional.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2022_2362_Dinamit_PlaOcupac/1459_2022_2362_Pla_Ocupac_Dinamit_Llista_Provisional.pdf",
+   "fitxer": "documents/RP-2022-b333c1.md",
+   "pagines": 3,
+   "paraules": 950,
+   "sha256": "388659d0188661f3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13514468",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-bf81b8",
+   "titol": "Borsa de treball de places d'Administratiu",
+   "data": "2022-07-11",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=371253&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/828b0c71-ff98-43a5-8777-03dc2f6c41c7/info?ens=811540003",
+   "fitxer": "documents/RP-2022-bf81b8.md",
+   "pagines": 3,
+   "paraules": 944,
+   "sha256": "c61d09cdfd266b4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13375507",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-05e0e9",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-06-29",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=368982&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/733b7736-3c88-47dc-8daf-88091c9bfb94/info?ens=811540003",
+   "fitxer": "documents/RP-2022-05e0e9.md",
+   "pagines": 3,
+   "paraules": 937,
+   "sha256": "8ff51accd81dac87",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13375507",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-0ee0aa",
+   "titol": "Borsa de treball de places d'Operador d'OAC",
+   "data": "2022-06-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=367132&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/d29f2a99-6b9b-4368-b3ee-9aca360aeb86/info?ens=811540003",
+   "fitxer": "documents/RP-2022-0ee0aa.md",
+   "pagines": 2,
+   "paraules": 596,
+   "sha256": "4d4963bb883fae77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13172499",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-c97579",
+   "titol": "2 places de Dinamitzador de l'Espai Cívic El Safareig. Pla d'ocupació local 2022-2 — Bases específiques. Convocatòria (TA 0)",
+   "data": "2022-06-14",
+   "url": "https://desal-pro-download-bucket.s3.eu-west-1.amazonaws.com/9355fab1-7891-4636-a9f3-fd92791b97d2?response-content-disposition=inline%3B%20name%3D%222cef713a-876c-4c6c-97f1-8eed2bf0ee4e%22%3B%20filename%3D%22adjunt2.pdf%22&response-content-type=application%2Fpdf&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEJX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJIMEYCIQCawAURmcsIjeLw8KDrxPxnXl9z%2Bn8aw58IheZk%2",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://desal-pro-download-bucket.s3.eu-west-1.amazonaws.com/9355fab1-7891-4636-a9f3-fd92791b97d2?response-content-disposition=inline%3B%20name%3D%222cef713a-876c-4c6c-97f1-8eed2bf0ee4e%22%3B%20filename%3D%22adjunt2.pdf%22&response-content-type=application%2Fpdf&X-Amz-Security-T",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-64c0f4",
+   "titol": "2 places de Dinamitzador de l'Espai Cívic El Safareig. Pla d'ocupació local 2022-2 — Convocatòria (BOPB 0)",
+   "data": "2022-06-13",
+   "url": "http://bop.diba.cat/anunci/3257341",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-3dca31",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-06-10",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=365567&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/df0bbdfc-f160-430c-a73b-fdde555c35a8/info?ens=811540003",
+   "fitxer": "documents/RP-2022-3dca31.md",
+   "pagines": 3,
+   "paraules": 994,
+   "sha256": "05a6dbefe59eb5e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13375507",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-361d44",
+   "titol": "8 places de Peó de brigada. Brigada Jove 2022 — Llista d'admesos i exclosos (TA 0)",
+   "data": "2022-06-10",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2022_1889_Jard_Joves/1458_2022_1889_JovesEstiu_Contractact_Llista_Provis.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2022_1889_Jard_Joves/1458_2022_1889_JovesEstiu_Contractact_Llista_Provis.pdf",
+   "fitxer": "documents/RP-2022-361d44.md",
+   "pagines": 2,
+   "paraules": 648,
+   "sha256": "3463e27e43f6eedb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13356239",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-1752be",
+   "titol": "1 plaça d'Arquitecte — Oferta pública (DOGC 8679)",
+   "data": "2022-05-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=930076&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=930076&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-1752be.md",
+   "pagines": 2,
+   "paraules": 562,
+   "sha256": "63dd7952e0ab91da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13582546",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-2fe107",
+   "titol": "1 plaça d'Arquitecte — Oferta pública (BOPB 0)",
+   "data": "2022-05-31",
+   "url": "http://bop.diba.cat/anunci/3248495",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-8d1f66",
+   "titol": "Borsa de treball de places de Treballador social",
+   "data": "2022-05-27",
+   "url": "http://www.martorelles.cat/ajuntament/administracio-i-economia/convocatories-de-personal/concurs-borsa-de-treball-treballadora-social.html",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2022_Treball_991/1461_2022_991_Treballad_Social_Acta_Final.pdf",
+   "fitxer": "documents/RP-2022-8d1f66.md",
+   "pagines": 2,
+   "paraules": 331,
+   "sha256": "8cde9c60d1040a3c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13053140",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-79c292",
+   "titol": "Borsa de treball de places d'Administratiu — Convocatòria (DOGC 8677)",
+   "data": "2022-05-27",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929411&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=929411&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-79c292.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "14db9e003b63a537",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13375507",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-22ec8f",
+   "titol": "1 plaça de Conserge i suport logístic de serveis personals",
+   "data": "2022-05-27",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=362816&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/560a7fe9-b79f-44e4-9dc0-389857afb4b1/info?ens=811540003",
+   "fitxer": "documents/RP-2022-22ec8f.md",
+   "pagines": 3,
+   "paraules": 1079,
+   "sha256": "10f3e198fff1121c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13208264",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-cf43ea",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2022-05-27",
+   "url": "http://www.martorelles.cat/ajuntament/administracio-i-economia/convocatories-de-personal/6940-concurs-oposicio-personal-administratiu.html",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Administ_3799/1461_3799_Administ_Acta_Final.pdf",
+   "fitxer": "documents/RP-2022-cf43ea.md",
+   "pagines": 3,
+   "paraules": 755,
+   "sha256": "b498e8aed0a1f50c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424484",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-e644c5",
+   "titol": "Borsa de treball de places d'Administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2022-05-23",
+   "url": "http://bop.diba.cat/anunci/3243330",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-37affb",
+   "titol": "1 plaça de Conserge i suport logístic de serveis personals — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-05-23",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=361587&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b5c9bacb-660b-4367-822b-c60c9519ed27/info?ens=811540003",
+   "fitxer": "documents/RP-2022-37affb.md",
+   "pagines": 3,
+   "paraules": 1064,
+   "sha256": "5d9d8663e40d3145",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13208264",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-3a674a",
+   "titol": "8 places de Peó de brigada. Brigada Jove 2022 — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2022-05-19",
+   "url": "http://bop.diba.cat/anunci/3239841",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-ed98b3",
+   "titol": "1 plaça d'Oficial 2a de jardineria",
+   "data": "2022-05-19",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=360910&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b474413c-522e-4ce3-89a8-a4d26d75d4d6/info?ens=811540003",
+   "fitxer": "documents/RP-2022-ed98b3.md",
+   "pagines": 3,
+   "paraules": 794,
+   "sha256": "82bc36739400156a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12962404",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-1bf391",
+   "titol": "1 plaça d'Oficial 2a de jardineria — Resolució de la convocatòria (TA 0)",
+   "data": "2022-05-18",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2022_577_Jardineria/1458_2022_577_Jardiner_Acta_Final.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2022_577_Jardineria/1458_2022_577_Jardiner_Acta_Final.pdf",
+   "fitxer": "documents/RP-2022-1bf391.md",
+   "pagines": 3,
+   "paraules": 794,
+   "sha256": "6d9fff8c4e4309c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12962404",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-b8b77e",
+   "titol": "Borsa de treball de places d'Operador d'OAC — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-05-17",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=360489&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b67f2d77-bc3e-4a9c-95c6-e5559465ec6e/info?ens=811540003",
+   "fitxer": "documents/RP-2022-b8b77e.md",
+   "pagines": 3,
+   "paraules": 880,
+   "sha256": "91de2814c0d3263d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13172499",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-ba8cc2",
+   "titol": "Borsa de treball de places de Treballador social — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2022-05-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=358219&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/83f8d7e3-ba8d-4e94-966e-f9cb9f2ba1d9/info?ens=811540003",
+   "fitxer": "documents/RP-2022-ba8cc2.md",
+   "pagines": 3,
+   "paraules": 998,
+   "sha256": "cfa60760d1c2c16a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13053140",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-f476b4",
+   "titol": "1 plaça de Conserge i suport logístic de serveis personals — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-05-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=358122&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/ffe36c43-bb51-4535-aea3-78216dd660ea/info?ens=811540003",
+   "fitxer": "documents/RP-2022-f476b4.md",
+   "pagines": 3,
+   "paraules": 1143,
+   "sha256": "871fc8ad9f2c368d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13208264",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-a8d398",
+   "titol": "Borsa de treball de places de Treballador social — Modificació — Llista d'admesos i exclosos (TA 0)",
+   "data": "2022-05-02",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=357558&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a4fc9838-e668-4b0d-9f5d-3e3f728b2f60/info?ens=811540003",
+   "fitxer": "documents/RP-2022-a8d398.md",
+   "pagines": 1,
+   "paraules": 478,
+   "sha256": "09c1596e110eea19",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13053140",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-ddd333",
+   "titol": "Borsa de treball de places de Treballador social — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2022-04-29",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=357369&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/7e7c7fb7-0f63-4545-a4e1-97e9d1cd6064/info?ens=811540003",
+   "fitxer": "documents/RP-2022-ddd333.md",
+   "pagines": 3,
+   "paraules": 927,
+   "sha256": "847e686505d3fa96",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13053140",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-2dd3da",
+   "titol": "1 plaça d'Administratiu — Resolució de la convocatòria (TA 0)",
+   "data": "2022-04-29",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=357366&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6f7756c0-5f29-42b4-b040-8499d912242f/info?ens=811540003",
+   "fitxer": "documents/RP-2022-2dd3da.md",
+   "pagines": 3,
+   "paraules": 755,
+   "sha256": "84ba2203a4a75228",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424484",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-c34292",
+   "titol": "1 plaça d'Oficial 2a de jardineria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-04-27",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2022_577_Jardineria/1458_2022_577_Jardineria_Admes_Definitiu.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2022_577_Jardineria/1458_2022_577_Jardineria_Admes_Definitiu.pdf",
+   "fitxer": "documents/RP-2022-c34292.md",
+   "pagines": 3,
+   "paraules": 873,
+   "sha256": "0773e5b21ffb360a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12962404",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-d0b07a",
+   "titol": "Borsa de treball de places d'Operador d'OAC — Convocatòria (DOGC 8654)",
+   "data": "2022-04-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=926172&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=926172&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-d0b07a.md",
+   "pagines": 1,
+   "paraules": 210,
+   "sha256": "447ccf64c8cc61e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13172499",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-623c69",
+   "titol": "1 plaça d'Oficial 2a de jardineria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-04-25",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=356301&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/51ecccf8-29c8-486d-a14a-4565ec74a7e9/info?ens=811540003",
+   "fitxer": "documents/RP-2022-623c69.md",
+   "pagines": 3,
+   "paraules": 873,
+   "sha256": "2f72928a94b96ef2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12962404",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-476933",
+   "titol": "1 plaça de Conserge i suport logístic de serveis personals — Bases específiques. Convocatòria (TA 0)",
+   "data": "2022-04-19",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/3011_2022_1327_Consergeria/3011_2022_1327_Plans_Ocupacio_Bases.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/3011_2022_1327_Consergeria/3011_2022_1327_Plans_Ocupacio_Bases.pdf",
+   "fitxer": "documents/RP-2022-476933.md",
+   "pagines": 7,
+   "paraules": 3465,
+   "sha256": "859fd1d77ab83e31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13208264",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-aa2b56",
+   "titol": "Borsa de treball de places de Treballador social — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2022-04-12",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=354738&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/f993a3f9-5fb1-4114-9e17-c55a791f601c/info?ens=811540003",
+   "fitxer": "documents/RP-2022-aa2b56.md",
+   "pagines": 3,
+   "paraules": 1029,
+   "sha256": "23e7b64a830b1984",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13053140",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-5614c2",
+   "titol": "Borsa de treball de places d'Operador d'OAC — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2022-04-11",
+   "url": "http://bop.diba.cat/anunci/3221183",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-192827",
+   "titol": "1 plaça de Conserge i suport logístic de serveis personals — Convocatòria (BOPB 0)",
+   "data": "2022-04-11",
+   "url": "http://bop.diba.cat/anunci/3221203",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3221203",
+   "fitxer": "documents/RP-2022-192827.md",
+   "pagines": 1,
+   "paraules": 131,
+   "sha256": "33cf8406eb4337f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13208264",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-c45bc4",
+   "titol": "1 plaça d'Oficial 2a de jardineria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-04-07",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2022_577_Jardineria/1458_2022_577_Jardineria_Llista_Provi.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2022_577_Jardineria/1458_2022_577_Jardineria_Llista_Provi.pdf",
+   "fitxer": "documents/RP-2022-c45bc4.md",
+   "pagines": 3,
+   "paraules": 910,
+   "sha256": "4707ca3296a52246",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12962404",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-ed8fc5",
+   "titol": "1 plaça d'Enginyer tècnic",
+   "data": "2022-03-25",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Enginyer_a/1461_2022_3713_Enginyer_Acta_Final.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Enginyer_a/1461_2022_3713_Enginyer_Acta_Final.pdf",
+   "fitxer": "documents/RP-2022-ed8fc5.md",
+   "pagines": 3,
+   "paraules": 787,
+   "sha256": "2205588481f18eb3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793249",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-09f905",
+   "titol": "Borsa de treball de places de Treballador social — Convocatòria (DOGC 8631)",
+   "data": "2022-03-22",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=923442&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=923442&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-09f905.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "1eceb94c38fe3877",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13053140",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-b53855",
+   "titol": "Borsa de treball de places de Treballador social — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2022-03-16",
+   "url": "http://bop.diba.cat/anunci/3206228",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3206228",
+   "fitxer": "documents/RP-2022-b53855.md",
+   "pagines": 9,
+   "paraules": 3894,
+   "sha256": "5a132d3361fac2ba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13053140",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-6bad63",
+   "titol": "1 plaça d'Oficial 2a de jardineria — Convocatòria (DOGC 8621)",
+   "data": "2022-03-08",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=922008&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=922008&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2022-6bad63.md",
+   "pagines": 1,
+   "paraules": 202,
+   "sha256": "930e96e7d542d1c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12962404",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-e49398",
+   "titol": "1 plaça d'Oficial 2a de jardineria — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2022-02-25",
+   "url": "http://bop.diba.cat/anunci/3194964",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3194964",
+   "fitxer": "documents/RP-2022-e49398.md",
+   "pagines": 8,
+   "paraules": 3640,
+   "sha256": "a94afb34c5c94d3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12962404",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-4534da",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-02-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=343475&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b7e7c79f-5d43-4680-907c-cebaedcbd4c2/info?ens=811540003",
+   "fitxer": "documents/RP-2022-4534da.md",
+   "pagines": 3,
+   "paraules": 1055,
+   "sha256": "0e39c38f3f5de40b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424484",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-96d9ff",
+   "titol": "1 plaça d'Enginyer tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-01-17",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Enginyer_a/1461_2021_3713_Enginy_Llista_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Enginyer_a/1461_2021_3713_Enginy_Llista_Definitiva.pdf",
+   "fitxer": "documents/RP-2022-96d9ff.md",
+   "pagines": 3,
+   "paraules": 880,
+   "sha256": "7798590c6627dddd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793249",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-439d3c",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-01-17",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Administ_3799/1461_2021_3799_Administ_Llista_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Administ_3799/1461_2021_3799_Administ_Llista_Provisional.pdf",
+   "fitxer": "documents/RP-2022-439d3c.md",
+   "pagines": 4,
+   "paraules": 1262,
+   "sha256": "e233cfe76dd607b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424484",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2022-aa187a",
+   "titol": "1 plaça d'Enginyer tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2022-01-13",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Enginyer_a/1461_2021_3713_Enginyer_Llista_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Enginyer_a/1461_2021_3713_Enginyer_Llista_Provisional.pdf",
+   "fitxer": "documents/RP-2022-aa187a.md",
+   "pagines": 3,
+   "paraules": 1026,
+   "sha256": "fdce23b5c715aada",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793249",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-863622",
+   "titol": "1 plaça d'Administratiu — Convocatòria (DOGC 8562)",
+   "data": "2021-12-14",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=916085&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=916085&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-863622.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "7ac86e1fce699179",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424484",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-3cb6b0",
+   "titol": "1 plaça d'Administratiu — Convocatòria (BOE 288)",
+   "data": "2021-12-02",
+   "url": "https://www.boe.es/boe/dias/2021/12/02/pdfs/BOE-A-2021-19949.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2021/12/02/pdfs/BOE-A-2021-19949.pdf",
+   "fitxer": "documents/RP-2021-3cb6b0.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "57e4e3291646e1f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424484",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-2a4302",
+   "titol": "1 plaça d'Enginyer tècnic — Convocatòria (DOGC 8554)",
+   "data": "2021-11-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=915331&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=915331&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-2a4302.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "af9fd402b14b5d61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793249",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-bb8b6d",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-11-24",
+   "url": "http://bop.diba.cat/anunci/3154583",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3154583",
+   "fitxer": "documents/RP-2021-bb8b6d.md",
+   "pagines": 14,
+   "paraules": 5817,
+   "sha256": "14a1d7d133557d26",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424484",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-bd5dc8",
+   "titol": "1 plaça d'Enginyer tècnic — Convocatòria (BOE 279)",
+   "data": "2021-11-22",
+   "url": "https://www.boe.es/boe/dias/2021/11/22/pdfs/BOE-A-2021-19150.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2021/11/22/pdfs/BOE-A-2021-19150.pdf",
+   "fitxer": "documents/RP-2021-bd5dc8.md",
+   "pagines": 1,
+   "paraules": 196,
+   "sha256": "ef74327e2105f1a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793249",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-008d58",
+   "titol": "1 plaça d'Enginyer tècnic — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-11-15",
+   "url": "http://bop.diba.cat/anunci/3150875",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3150875",
+   "fitxer": "documents/RP-2021-008d58.md",
+   "pagines": 17,
+   "paraules": 7162,
+   "sha256": "35d75fa96114b85c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793249",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-515f4d",
+   "titol": "Borsa de treball de places de Conserge d'instal·lacions municipals",
+   "data": "2021-10-20",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=325393&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/dcc4a9f2-baa6-4e6c-8030-917c7e5cf26f/info?ens=811540003",
+   "fitxer": "documents/RP-2021-515f4d.md",
+   "pagines": 3,
+   "paraules": 911,
+   "sha256": "fd605fac2db5aea5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12091226",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-82c0c1",
+   "titol": "Borsa de treball de places de Conserge d'instal·lacions municipals — Resolució de la convocatòria (TA 0)",
+   "data": "2021-10-18",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2021_Consergeria/1458_2021_2411_Consergeria_Acta_Final.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2021_Consergeria/1458_2021_2411_Consergeria_Acta_Final.pdf",
+   "fitxer": "documents/RP-2021-82c0c1.md",
+   "pagines": 3,
+   "paraules": 911,
+   "sha256": "1a3b24d0d72b18be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12091226",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-665243",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local",
+   "data": "2021-10-15",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=324773&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/34440992-99c2-41fe-a36b-5886a4703eda/info?ens=811540003",
+   "fitxer": "documents/RP-2021-665243.md",
+   "pagines": 3,
+   "paraules": 874,
+   "sha256": "284cb48bca033fc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11791732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-336ca5",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Resolució de la convocatòria (TA 0)",
+   "data": "2021-10-14",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Policia/1461_2021_1515_Policia_Acta_Final.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Policia/1461_2021_1515_Policia_Acta_Final.pdf",
+   "fitxer": "documents/RP-2021-336ca5.md",
+   "pagines": 3,
+   "paraules": 874,
+   "sha256": "64316254c5c977c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11791732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-64f2b4",
+   "titol": "Borsa de treball de places de Conserge d'instal·lacions municipals — Data de la prova (TA 0)",
+   "data": "2021-10-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=324001&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/d49bab5c-4bd6-4f8c-a202-99c76105ba7d/info?ens=811540003",
+   "fitxer": "documents/RP-2021-64f2b4.md",
+   "pagines": 3,
+   "paraules": 953,
+   "sha256": "95488aa6f13dbf1b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12091226",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-e09db1",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament",
+   "data": "2021-10-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=323017&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6b1d1fd4-732d-4566-85f5-734857d5f802/info?ens=811540003",
+   "fitxer": "documents/RP-2021-e09db1.md",
+   "pagines": 4,
+   "paraules": 1266,
+   "sha256": "ec687d7f00474584",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-c2dbc3",
+   "titol": "Borsa de treball de places de Conserge d'instal·lacions municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-10-01",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2021_Consergeria/1458_2021_2411_Consergeria_Llista_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2021_Consergeria/1458_2021_2411_Consergeria_Llista_Definitiva.pdf",
+   "fitxer": "documents/RP-2021-c2dbc3.md",
+   "pagines": 3,
+   "paraules": 1017,
+   "sha256": "56ef8936fce07fd8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12091226",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-fe54f0",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-09-29",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Policia/1461_2021_1515_Borsa_Polica_Prova_Fisica_Resultats.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Policia/1461_2021_1515_Borsa_Polica_Prova_Fisica_Resultats.pdf",
+   "fitxer": "documents/RP-2021-fe54f0.md",
+   "pagines": 3,
+   "paraules": 962,
+   "sha256": "b444d6e830da1cc8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11791732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-dcbd79",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament — Modificació — Tribunal (TA 0)",
+   "data": "2021-09-16",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tec_Ensenyament/1461_2021_1587_TecnicMig_Ensenyament_Bases_Modificacio.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tec_Ensenyament/1461_2021_1587_TecnicMig_Ensenyament_Bases_Modificacio.pdf",
+   "fitxer": "documents/RP-2021-dcbd79.md",
+   "pagines": 2,
+   "paraules": 542,
+   "sha256": "900122df3eadcf8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-329920",
+   "titol": "Borsa de treball de places de Conserge d'instal·lacions municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-09-15",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2021_Consergeria/1458_2021_2411_Conserge_Llista_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2021_Consergeria/1458_2021_2411_Conserge_Llista_Provisional.pdf",
+   "fitxer": "documents/RP-2021-329920.md",
+   "pagines": 4,
+   "paraules": 1204,
+   "sha256": "7aa9b173605366f8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12091226",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-6ad10c",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament — Modificació — Tribunal (TA 0)",
+   "data": "2021-09-15",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=319864&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/321201ae-a3e1-44d0-9a2e-8fe15ce79887/info?ens=811540003",
+   "fitxer": "documents/RP-2021-6ad10c.md",
+   "pagines": 2,
+   "paraules": 542,
+   "sha256": "ee30e2c03ae00e73",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-439b73",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-09-13",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tec_Ensenyament/1461_2021_1587_TecnicMig_Enseny_Llista_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tec_Ensenyament/1461_2021_1587_TecnicMig_Enseny_Llista_Definitiva.pdf",
+   "fitxer": "documents/RP-2021-439b73.md",
+   "pagines": 3,
+   "paraules": 891,
+   "sha256": "b2a80605cc5a8d74",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-6cb227",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-08-17",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=316942&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a100d119-be0c-486f-8a5e-d145eff0d9f5/info?ens=811540003",
+   "fitxer": "documents/RP-2021-6cb227.md",
+   "pagines": 3,
+   "paraules": 891,
+   "sha256": "85b3b5cef701a421",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-f12a02",
+   "titol": "Borsa de treball de places de Conserge d'instal·lacions municipals — Convocatòria (DOGC 8474)",
+   "data": "2021-08-06",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=908335&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=908335&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-f12a02.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "8711f7ae153c76d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12091226",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-8476d7",
+   "titol": "3 places d'Auxiliar administratiu",
+   "data": "2021-08-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=315716&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/dbe742dd-5ede-4e65-a85e-6449ba28488b/info?ens=811540003",
+   "fitxer": "documents/RP-2021-8476d7.md",
+   "pagines": 3,
+   "paraules": 947,
+   "sha256": "712ac75386e48042",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8794829",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-5661d5",
+   "titol": "Borsa de treball de places de Conserge d'instal·lacions municipals — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-07-29",
+   "url": "http://bop.diba.cat/anunci/3106995",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3106995",
+   "fitxer": "documents/RP-2021-5661d5.md",
+   "pagines": 7,
+   "paraules": 3452,
+   "sha256": "a932b19023398079",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12091226",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-6e15b1",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO)",
+   "data": "2021-07-29",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Operar_Brigada/1459_2021_1791_Operari_Brigada_Resultats_Definitius.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Operar_Brigada/1459_2021_1791_Operari_Brigada_Resultats_Definitius.pdf",
+   "fitxer": "documents/RP-2021-6e15b1.md",
+   "pagines": 3,
+   "paraules": 866,
+   "sha256": "43296df1b6b048aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11913681",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-962435",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-07-28",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Policia/1461_2021_1515_Policia_Borsa_Llistat_Definitiu.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Policia/1461_2021_1515_Policia_Borsa_Llistat_Definitiu.pdf",
+   "fitxer": "documents/RP-2021-962435.md",
+   "pagines": 6,
+   "paraules": 2241,
+   "sha256": "43ef3a2e5bcdb180",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11791732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-9f1157",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-07-28",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tec_Ensenyament/1461_2021_1587_TecnicMig_Ensenyament_Llista_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tec_Ensenyament/1461_2021_1587_TecnicMig_Ensenyament_Llista_Provisional.pdf",
+   "fitxer": "documents/RP-2021-9f1157.md",
+   "pagines": 3,
+   "paraules": 964,
+   "sha256": "62a44f8d97afe5c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-30282e",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-07-27",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Operar_Brigada/1459_2021_1791_Operari_Brigada_Llista_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Operar_Brigada/1459_2021_1791_Operari_Brigada_Llista_Definitiva.pdf",
+   "fitxer": "documents/RP-2021-30282e.md",
+   "pagines": 3,
+   "paraules": 907,
+   "sha256": "1c7a5a8db357bd2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11913681",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-96ac01",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-07-14",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Policia/1461_2021_1515_Policia_Borsa_Llistat_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Policia/1461_2021_1515_Policia_Borsa_Llistat_Provisional.pdf",
+   "fitxer": "documents/RP-2021-96ac01.md",
+   "pagines": 7,
+   "paraules": 2448,
+   "sha256": "281a2722da51690f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11791732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-bdd562",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-07-13",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Operar_Brigada/1459_2021_1791_Operari_Brigada_Llista_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Operar_Brigada/1459_2021_1791_Operari_Brigada_Llista_Provisional.pdf",
+   "fitxer": "documents/RP-2021-bdd562.md",
+   "pagines": 3,
+   "paraules": 991,
+   "sha256": "a5695e7973b8edbb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11913681",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-e373d3",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament — Convocatòria (DOGC 8447)",
+   "data": "2021-07-01",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=905117&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=905117&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-e373d3.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "5fb8e65804bdb1a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-2125e0",
+   "titol": "8 places de Peó al Projecte Brigada Jove 2021",
+   "data": "2021-06-29",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2021_BrigadaJove/1458_2021_1641_BrigadaJove_Sorteig_Resultat.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1458_2021_BrigadaJove/1458_2021_1641_BrigadaJove_Sorteig_Resultat.pdf",
+   "fitxer": "documents/RP-2021-2125e0.md",
+   "pagines": 1,
+   "paraules": 173,
+   "sha256": "539b9efc1bd34ddd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11847419",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-50a057",
+   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-06-29",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxAdminist/1461_2021_AuxAdminist_Llista_Definitiva.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxAdminist/1461_2021_AuxAdminist_Llista_Definitiva.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxAdminist/1461_2021_Au",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-d4a667",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament — Convocatòria (BOE 150)",
+   "data": "2021-06-24",
+   "url": "https://www.boe.es/boe/dias/2021/06/24/pdfs/BOE-A-2021-10529.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2021/06/24/pdfs/BOE-A-2021-10529.pdf",
+   "fitxer": "documents/RP-2021-d4a667.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "ba27e5469261ceeb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-af01e6",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Apartat j) de la base tercera (BOPB 0)",
+   "data": "2021-06-23",
+   "url": "http://bop.diba.cat/anunci/3091091",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3091091",
+   "fitxer": "documents/RP-2021-af01e6.md",
+   "pagines": 2,
+   "paraules": 644,
+   "sha256": "15f730703cd1e09b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11791732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-ed3b64",
+   "titol": "8 places de Peó al Projecte Brigada Jove 2021 — Llista d'admesos i exclosos (TA 0)",
+   "data": "2021-06-22",
+   "url": "http://www.martorelles.cat/media/repository/tramits/1458_2021_1641_BrigadaJove_Llista_Provi_Admesos.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/tramits/1458_2021_1641_BrigadaJove_Llista_Provi_Admesos.pdf",
+   "fitxer": "documents/RP-2021-ed3b64.md",
+   "pagines": 2,
+   "paraules": 565,
+   "sha256": "05c443daa7b646b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11847419",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-efce76",
+   "titol": "Borsa de treball de places de Tècnic auxiliar de cultura, joventut i gent gran",
+   "data": "2021-06-18",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=307420&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/aafec123-cd75-4e93-8a2a-cc341578da02/info?ens=811540003",
+   "fitxer": "documents/RP-2021-efce76.md",
+   "pagines": 3,
+   "paraules": 757,
+   "sha256": "ae925c76a8b21925",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11524788",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-7e621a",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "data": "2021-06-18",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Operar_Brigada/1459_2021_1791_Operari_Brigada_Bases.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Operar_Brigada/1459_2021_1791_Operari_Brigada_Bases.pdf",
+   "fitxer": "documents/RP-2021-7e621a.md",
+   "pagines": 6,
+   "paraules": 3225,
+   "sha256": "5ebd1be6aaae51ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11913681",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-da702f",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO) — Convocatòria (BOPB 0)",
+   "data": "2021-06-17",
+   "url": "http://bop.diba.cat/anunci/3086545",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3086545",
+   "fitxer": "documents/RP-2021-da702f.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "022590856d796db4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11913681",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-8bba3c",
+   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-06-10",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxAdminist/1461_2021_AuxAdminist_Llista_Provisional.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxAdminist/1461_2021_AuxAdminist_Llista_Provisional.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxAdminist/1461_2021_A",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-3f0128",
+   "titol": "8 places de Peó al Projecte Brigada Jove 2021 — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2021-06-08",
+   "url": "http://bop.diba.cat/anunci/3082671",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3082671",
+   "fitxer": "documents/RP-2021-3f0128.md",
+   "pagines": 4,
+   "paraules": 1910,
+   "sha256": "4d028e666c902c46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11847419",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-0719b6",
+   "titol": "1 plaça de Tècnic mitjà de serveis personals - Ensenyament — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-06-08",
+   "url": "http://bop.diba.cat/anunci/3082677",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3082677",
+   "fitxer": "documents/RP-2021-0719b6.md",
+   "pagines": 11,
+   "paraules": 6039,
+   "sha256": "dda592218476221b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793222",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-ff9a76",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Convocatòria (DOGC 8425)",
+   "data": "2021-06-04",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=902881&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=902881&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-ff9a76.md",
+   "pagines": 1,
+   "paraules": 183,
+   "sha256": "51734123912fe496",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11791732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-4706c9",
+   "titol": "1 plaça d'Auxiliar de serveis socials - conductor — Oferta pública (DOGC 8421)",
+   "data": "2021-05-31",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=902178&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=902178&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-4706c9.md",
+   "pagines": 3,
+   "paraules": 1080,
+   "sha256": "5a7755d80849a572",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793269",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-20ce29",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-05-28",
+   "url": "http://bop.diba.cat/anunci/3073003",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3073003",
+   "fitxer": "documents/RP-2021-20ce29.md",
+   "pagines": 15,
+   "paraules": 8075,
+   "sha256": "04a55d6b29c24a2f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11791732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-78101d",
+   "titol": "1 plaça d'Auxiliar de serveis socials - conductor — Oferta pública (BOPB 0)",
+   "data": "2021-05-28",
+   "url": "http://bop.diba.cat/anunci/3072963",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3072963",
+   "fitxer": "documents/RP-2021-78101d.md",
+   "pagines": 2,
+   "paraules": 978,
+   "sha256": "273233305d90d5b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11793269",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-3961c2",
+   "titol": "Borsa de treball de places de Tècnic auxiliar de cultura, joventut i gent gran — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-05-25",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Cult_Jovent_GentGr/1461_2021_TecnicAux_Cultura_Borsa_Llista_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Cult_Jovent_GentGr/1461_2021_TecnicAux_Cultura_Borsa_Llista_Definitiva.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 1147,
+   "sha256": "9aa4ae366a4a9e12",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11524788",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-23575a",
+   "titol": "3 places d'Auxiliar administratiu — Convocatòria (DOGC 8409)",
+   "data": "2021-05-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=900620&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=900620&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-23575a.md",
+   "pagines": 1,
+   "paraules": 212,
+   "sha256": "ec7a7418cf5a554c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8794829",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-12c681",
+   "titol": "Borsa de treball de places de Tècnic auxiliar de cultura, joventut i gent gran — Modificació — Llista d'admesos i exclosos (TA 0)",
+   "data": "2021-05-12",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Cult_Jovent_GentGr/1461_2021_TecnicAux_Cultura_Borsa_Llista_Provi_Esmena.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Cult_Jovent_GentGr/1461_2021_TecnicAux_Cultura_Borsa_Llista_Provi_Esmena.pdf",
+   "fitxer": "documents/RP-2021-12c681.md",
+   "pagines": 2,
+   "paraules": 594,
+   "sha256": "6feac8fd1f413b56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11524788",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-d0f622",
+   "titol": "Borsa de treball de places de Tècnic auxiliar de cultura, joventut i gent gran — Modificació — Llista d'admesos i exclosos (TA 0)",
+   "data": "2021-05-11",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=300113&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a2b175d4-df85-423b-88c9-bf9b4d0a3996/info?ens=811540003",
+   "fitxer": "documents/RP-2021-d0f622.md",
+   "pagines": 2,
+   "paraules": 594,
+   "sha256": "e7f36eb6fc160e8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11524788",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-6b321d",
+   "titol": "1 plaça de Treballador social",
+   "data": "2021-05-07",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Treballad_Social/1461_2021_TreballSocial_ConcursOpos_Acta_final.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Treballad_Social/1461_2021_TreballSocial_ConcursOpos_Acta_final.pdf",
+   "fitxer": "documents/RP-2021-6b321d.md",
+   "pagines": 3,
+   "paraules": 741,
+   "sha256": "cd68cbd7ad471d61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424499",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-a77ec4",
+   "titol": "1 plaça de Conserge i suport logístic (PFO)",
+   "data": "2021-05-07",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2020_PlaOcupacio_Acta_Final.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2020_PlaOcupacio_Acta_Final.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2020_PlaOcup",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-c11319",
+   "titol": "Borsa de treball de places de Tècnic auxiliar de cultura, joventut i gent gran — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-05-05",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=298868&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/865d3f1b-4eb6-440c-af80-8f3a178dbe23/info?ens=811540003",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 1198,
+   "sha256": "8bf0049d18dc50a4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11524788",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-a4c97c",
+   "titol": "Borsa de treball de places de Tècnic auxiliar de cultura, joventut i gent gran — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-05-04",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Cult_Jovent_GentGr/1461_2021_TecnicAux_Cultura_Borsa_Llista_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Cult_Jovent_GentGr/1461_2021_TecnicAux_Cultura_Borsa_Llista_Provisional.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 1198,
+   "sha256": "26a97a654f8603b6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11524788",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-ad15b5",
+   "titol": "3 places d'Auxiliar administratiu — Convocatòria (BOE 105)",
+   "data": "2021-05-03",
+   "url": "https://www.boe.es/boe/dias/2021/05/03/pdfs/BOE-A-2021-7260.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2021/05/03/pdfs/BOE-A-2021-7260.pdf",
+   "fitxer": "documents/RP-2021-ad15b5.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "0a970feb7777aafd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8794829",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-c5df30",
+   "titol": "3 places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-04-26",
+   "url": "http://bop.diba.cat/anunci/3048644",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3048644",
+   "fitxer": "documents/RP-2021-c5df30.md",
+   "pagines": 11,
+   "paraules": 5957,
+   "sha256": "cccf6e23b4b3cfd5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8794829",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-bdc24f",
+   "titol": "Borsa de treball de places de Tècnic sociosanitari",
+   "data": "2021-04-16",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Sociosanit/1461_2021_0348_Tecnic_Sociosanit_Prova_Resultats.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Sociosanit/1461_2021_0348_Tecnic_Sociosanit_Prova_Resultats.pdf",
+   "fitxer": "documents/RP-2021-bdc24f.md",
+   "pagines": 3,
+   "paraules": 923,
+   "sha256": "47abe54946d5fde9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295869",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-e4852e",
+   "titol": "Borsa de treball de places d'Auxiliar de serveis socials - conductor",
+   "data": "2021-04-13",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Conductor_a/1461_2021_Conduct_Acta_Final.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Conductor_a/1461_2021_Conduct_Acta_Final.pdf",
+   "fitxer": "documents/RP-2021-e4852e.md",
+   "pagines": 3,
+   "paraules": 863,
+   "sha256": "078825593445f9f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295895",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-d0e09b",
+   "titol": "1 plaça de Conserge i suport logístic (PFO) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-04-13",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2021_PlaOcupa_Admesos_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2021_PlaOcupa_Admesos_Definitiva.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 1069,
+   "sha256": "fb90f5520c53139b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11371178",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-e38d91",
+   "titol": "Borsa de treball de places de Tècnic auxiliar de cultura, joventut i gent gran — Convocatòria (DOGC 8383)",
+   "data": "2021-04-09",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=897754&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=897754&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-e38d91.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "2a55a3285bd1d173",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11524788",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-870ef2",
+   "titol": "Borsa de treball de places de Tècnic sociosanitari — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-04-08",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Sociosanit/1461_2021_0348_Tecnic_Sociosanit_Llista_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Tecnic_Sociosanit/1461_2021_0348_Tecnic_Sociosanit_Llista_Definitiva.pdf",
+   "fitxer": "documents/RP-2021-870ef2.md",
+   "pagines": 2,
+   "paraules": 705,
+   "sha256": "741a5555894090aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295869",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-7a563e",
+   "titol": "Borsa de treball de places d'Auxiliar de serveis socials - conductor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-04-07",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Conductor_a/1461_2021_0423_Conductor_LlistaAdmesos_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Conductor_a/1461_2021_0423_Conductor_LlistaAdmesos_Definitiva.pdf",
+   "fitxer": "documents/RP-2021-7a563e.md",
+   "pagines": 3,
+   "paraules": 827,
+   "sha256": "e7fa85723fe2e8da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295895",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-12df71",
+   "titol": "Borsa de treball de places de Tècnic auxiliar de cultura, joventut i gent gran — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-04-06",
+   "url": "http://bop.diba.cat/anunci/3033927",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3033927",
+   "fitxer": "documents/RP-2021-12df71.md",
+   "pagines": 9,
+   "paraules": 4254,
+   "sha256": "ac8d68538548aafd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11524788",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-d08d36",
+   "titol": "1 plaça de Tècnic de comunicació",
+   "data": "2021-04-06",
+   "url": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Comunicacio/1461_2021_Comunic_ConcursOpos_Acta_Final.pdf",
+   "pdf": "https://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Comunicacio/1461_2021_Comunic_ConcursOpos_Acta_Final.pdf",
+   "fitxer": "documents/RP-2021-d08d36.md",
+   "pagines": 2,
+   "paraules": 731,
+   "sha256": "64a6bfbaf0c7df37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9953601",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-077e68",
+   "titol": "Borsa de treball de places d'Auxiliar de serveis socials - conductor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-03-30",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Conductor_a/1461_2021_0423_Conductor_LlistaAdmesos_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_Conductor_a/1461_2021_0423_Conductor_LlistaAdmesos_Provisional.pdf",
+   "fitxer": "documents/RP-2021-077e68.md",
+   "pagines": 3,
+   "paraules": 1004,
+   "sha256": "4f50862ed24e913a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295895",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-a941a0",
+   "titol": "1 plaça de Treballador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-03-30",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Treballad_Social/ANUNCI_-_Llista_DEFINITIVA_adm_excl_-_TREBALLADOR-A_SOCIAL.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Treballad_Social/ANUNCI_-_Llista_DEFINITIVA_adm_excl_-_TREBALLADOR-A_SOCIAL.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 1090,
+   "sha256": "bfab50809638b0a9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424499",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-ea00ad",
+   "titol": "Borsa de treball de places d'Auxiliar de suport a Geriatria",
+   "data": "2021-03-26",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxGeriatria/Acta_proces_selectiu_23_03_21_diligenciada.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxGeriatria/Acta_proces_selectiu_23_03_21_diligenciada.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxGeriatria/Acta_pr",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-d9a43c",
+   "titol": "1 plaça de Conserge i suport logístic (PFO) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-03-23",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2020_PlaOcupacio_Admesos_Provisional.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2020_PlaOcupacio_Admesos_Provisional.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_202",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-c0eaf0",
+   "titol": "Borsa de treball de places de Tècnic sociosanitari — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-03-19",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=291611&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/3199f257-f8f5-4c79-acbe-df9793e5e983/info?ens=811540003",
+   "fitxer": "documents/RP-2021-c0eaf0.md",
+   "pagines": 3,
+   "paraules": 835,
+   "sha256": "424754d82a59d7bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295869",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-3fcede",
+   "titol": "Borsa de treball de places d'Auxiliar de suport a Geriatria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-03-16",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxGeriatria/1461_2021_Geriatria_Admesos_Definitiva.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxGeriatria/1461_2021_Geriatria_Admesos_Definitiva.pdf",
+   "fitxer": "documents/RP-2021-3fcede.md",
+   "pagines": 3,
+   "paraules": 885,
+   "sha256": "29a0df79614e25c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11229378",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-788ae3",
+   "titol": "1 plaça de Tècnic auxiliar d'informàtica",
+   "data": "2021-03-10",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_2021_Informat/1461_2021_Informat_ConcursOpos_Acta_Final.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_2021_Informat/1461_2021_Informat_ConcursOpos_Acta_Final.pdf",
+   "fitxer": "documents/RP-2021-788ae3.md",
+   "pagines": 3,
+   "paraules": 775,
+   "sha256": "70cc409f90aca7fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10760065",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-4ae0fe",
+   "titol": "Borsa de treball de places d'Auxiliar de suport a Geriatria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-03-02",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxGeriatria/1461_2021_Geriatria_Admesos_provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2021_AuxGeriatria/1461_2021_Geriatria_Admesos_provisional.pdf",
+   "fitxer": "documents/RP-2021-4ae0fe.md",
+   "pagines": 3,
+   "paraules": 875,
+   "sha256": "6f11bea7bdaba89b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11229378",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-23e5e4",
+   "titol": "1 plaça de Conserge i suport logístic (PFO) — Convocatòria (BOPB 0)",
+   "data": "2021-02-26",
+   "url": "http://bop.diba.cat/anunci/3010478",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3010478",
+   "fitxer": "documents/RP-2021-23e5e4.md",
+   "pagines": 1,
+   "paraules": 130,
+   "sha256": "30a73005667843ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11371178",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-b7aa28",
+   "titol": "1 plaça de Conserge i suport logístic (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "data": "2021-02-26",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2021_Pla_Ocupacio_Bases.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2021_Pla_Ocupacio/1459_2021_Pla_Ocupacio_Bases.pdf",
+   "fitxer": "documents/RP-2021-b7aa28.md",
+   "pagines": 7,
+   "paraules": 3260,
+   "sha256": "0f99b74fa9e8e3d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11371178",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-95f1b5",
+   "titol": "1 plaça de Tècnic de comunicació — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-02-22",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Comunicacio/1461_2021_Comunic_ConcursOpos_Admesos_Definitiu.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Comunicacio/1461_2021_Comunic_ConcursOpos_Admesos_Definitiu.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 1089,
+   "sha256": "7050a7b650649ab0",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9953601",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-de3383",
+   "titol": "1 plaça de Tècnic auxiliar d'informàtica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-02-22",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_2021_Informat/1461_2021_Informat_ConcursOpos_Admesos_Definitiv.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_2021_Informat/1461_2021_Informat_ConcursOpos_Admesos_Definitiv.pdf",
+   "fitxer": "documents/RP-2021-de3383.md",
+   "pagines": 3,
+   "paraules": 1020,
+   "sha256": "3e5982fe24836c43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10760065",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-fd361f",
+   "titol": "Borsa de treball de places de Tècnic sociosanitari — Convocatòria (DOGC 8344)",
+   "data": "2021-02-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=893765&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=893765&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-fd361f.md",
+   "pagines": 1,
+   "paraules": 182,
+   "sha256": "335ae076e553c00f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295869",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-d1ad37",
+   "titol": "Borsa de treball de places d'Auxiliar de serveis socials - conductor — Convocatòria (DOGC 8344)",
+   "data": "2021-02-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=893742&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=893742&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-d1ad37.md",
+   "pagines": 1,
+   "paraules": 185,
+   "sha256": "ac1622242ca2c792",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295895",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-1c5e48",
+   "titol": "Borsa de treball de places d'Auxiliar de serveis socials - conductor — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-02-18",
+   "url": "http://bop.diba.cat/anunci/3003034",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3003034",
+   "fitxer": "documents/RP-2021-1c5e48.md",
+   "pagines": 7,
+   "paraules": 3502,
+   "sha256": "49e06588742b1053",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295895",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-232541",
+   "titol": "Borsa de treball de places de Tècnic sociosanitari — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2021-02-17",
+   "url": "http://bop.diba.cat/anunci/3003021",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3003021",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 4080,
+   "sha256": "71be7f9fb7cc29cc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295869",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-b3620f",
+   "titol": "Borsa de treball de places de Tècnic sociosanitari — Bases específiques. Convocatòria. Temari (TA 0)",
+   "data": "2021-02-12",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=286251&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6b701ca9-fa0f-47e0-9e9a-712a389d93f6/info?ens=811540003",
+   "fitxer": "documents/RP-2021-b3620f.md",
+   "pagines": 8,
+   "paraules": 4104,
+   "sha256": "a5d9faaee5edc2fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295869",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-bf3251",
+   "titol": "Borsa de treball de places d'Auxiliar de serveis socials - conductor — Bases específiques. Convocatòria. Temari (TA 0)",
+   "data": "2021-02-12",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=286250&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/7e23f462-47e7-4734-87b8-89c2c487c3c5/info?ens=811540003",
+   "fitxer": "documents/RP-2021-bf3251.md",
+   "pagines": 7,
+   "paraules": 3486,
+   "sha256": "480211dfd3efedd4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11295895",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-e7018a",
+   "titol": "Borsa de treball de places d'Auxiliar de suport a Geriatria — Convocatòria (DOGC 8332)",
+   "data": "2021-02-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=892287&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=892287&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2021-e7018a.md",
+   "pagines": 1,
+   "paraules": 180,
+   "sha256": "35fd23bcf55b19ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11229378",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-867ba5",
+   "titol": "Borsa de treball de places d'Auxiliar de suport a Geriatria — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2021-02-01",
+   "url": "https://bop.diba.cat/anunci/2984729",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/2984729",
+   "fitxer": "documents/RP-2021-867ba5.md",
+   "pagines": 5,
+   "paraules": 2571,
+   "sha256": "ce68daa2388253ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11229378",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-ccc5a6",
+   "titol": "1 plaça de Treballador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-01-29",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=283942&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/16c287a9-a684-4aad-9143-e97d20f03d68/info?ens=811540003",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "f466d0f7223351e1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424499",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-1e3a1a",
+   "titol": "1 plaça de Tècnic auxiliar d'informàtica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-01-28",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_2021_Informat/1461_2021_Informat_ConcursOpos_Llistat_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_2021_Informat/1461_2021_Informat_ConcursOpos_Llistat_Provisional.pdf",
+   "fitxer": "documents/RP-2021-1e3a1a.md",
+   "pagines": 3,
+   "paraules": 1063,
+   "sha256": "174d14aa206da01b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10760065",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2021-669c34",
+   "titol": "1 plaça de Tècnic de comunicació — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2021-01-27",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Comunicacio/1461_2021_Comunic_ConcursOpos_Llista_Provisional.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Comunicacio/1461_2021_Comunic_ConcursOpos_Llista_Provisional.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 1233,
+   "sha256": "8cdc2ab981ac45ed",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9953601",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-641f54",
+   "titol": "1 plaça de Tècnic de comunicació — Convocatòria (DOGC 8291)",
+   "data": "2020-12-10",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=888527&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=888527&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2020-641f54.md",
+   "pagines": 1,
+   "paraules": 192,
+   "sha256": "2603a6f067f448c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9953601",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-4ada93",
+   "titol": "1 plaça de Tècnic auxiliar d'informàtica — Convocatòria (DOGC 8291)",
+   "data": "2020-12-10",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=888525&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=888525&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2020-4ada93.md",
+   "pagines": 1,
+   "paraules": 194,
+   "sha256": "46bacb1bd7897732",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10760065",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-32b1b3",
+   "titol": "1 plaça de Treballador social — Convocatòria (DOGC 8291)",
+   "data": "2020-12-10",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=888560&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=888560&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2020-32b1b3.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "d4249df0b6c688d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424499",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-f102de",
+   "titol": "1 plaça de Tècnic de comunicació — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2020-11-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018505.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018505.pdf&1",
+   "fitxer": "documents/RP-2020-f102de.md",
+   "pagines": 15,
+   "paraules": 7170,
+   "sha256": "4f79e2db1c7a2935",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9953601",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-552c10",
+   "titol": "1 plaça de Tècnic auxiliar d'informàtica — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2020-11-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018516.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018516.pdf&1",
+   "fitxer": null,
+   "pagines": 14,
+   "paraules": 6677,
+   "sha256": "d51accb786f2e64e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10760065",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-bdc949",
+   "titol": "1 plaça de Treballador social — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2020-11-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018515.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018515.pdf&1",
+   "fitxer": "documents/RP-2020-bdc949.md",
+   "pagines": 13,
+   "paraules": 6894,
+   "sha256": "34672d97bdb5916f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/8424499",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-ef4668",
+   "titol": "1 plaça de Tècnic auxiliar d'informàtica — Oferta pública (DOGC 8249)",
+   "data": "2020-10-19",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=884337&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=884337&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2020-ef4668.md",
+   "pagines": 2,
+   "paraules": 831,
+   "sha256": "6dbb2ec7d827d5fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10760065",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-a74205",
+   "titol": "1 plaça de Tècnic auxiliar d'informàtica — Oferta pública (BOPB 0)",
+   "data": "2020-10-16",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015549.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015549.pdf&1",
+   "fitxer": "documents/RP-2020-a74205.md",
+   "pagines": 2,
+   "paraules": 740,
+   "sha256": "413fa9cfdbb2ea46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10760065",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-09df7f",
+   "titol": "1 plaça d'Administratiu",
+   "data": "2020-07-30",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Administ_ConcursOposicio/1461_20200729_Administ_ConcursOposicio_ActaFinal.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1461_2020_Administ_ConcursOposicio/1461_20200729_Administ_ConcursOposicio_ActaFinal.pdf",
+   "fitxer": "documents/RP-2020-09df7f.md",
+   "pagines": 3,
+   "paraules": 926,
+   "sha256": "e941dc69f41ecff8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10144655",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-489e15",
+   "titol": "1 plaça d'Administratiu — Modificació — Admesos i exclosos (TA 0)",
+   "data": "2020-07-21",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ANUNCI_-_ESMENA_LLISTA_DEFINITIVA_ADM_EXCL_-_ADMINISTRATIU-VA.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ANUNCI_-_ESMENA_LLISTA_DEFINITIVA_ADM_EXCL_-_ADMINISTRATIU-VA.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ANUNCI_-_ESMENA_LLISTA_DEFINITIVA_",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-540855",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2020-07-17",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=256519&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b033cd93-b8f8-4958-8cdd-cd9b9445cb76/info?ens=811540003",
+   "fitxer": "documents/RP-2020-540855.md",
+   "pagines": 4,
+   "paraules": 1013,
+   "sha256": "11f523539071a6ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10144655",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-337bc0",
+   "titol": "2 places d'Agent de la Policia Local",
+   "data": "2020-07-14",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=255991&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/892f5269-a379-43f1-b428-0529700e2f14/info?ens=811540003",
+   "fitxer": "documents/RP-2020-337bc0.md",
+   "pagines": 3,
+   "paraules": 133,
+   "sha256": "6cdad811b0514baf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6825880",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-2958f8",
+   "titol": "1 plaça d'Inspector de la Policia Local",
+   "data": "2020-07-14",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=255993&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/ffbc4a16-48ad-479d-945b-55c64dee1b92/info?ens=811540003",
+   "fitxer": "documents/RP-2020-2958f8.md",
+   "pagines": 4,
+   "paraules": 174,
+   "sha256": "a2dd98c81745f462",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6825877",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-d0d15f",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO)",
+   "data": "2020-07-13",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2020_PlansOcupacio/Acta_final_proces_selectiu_P.O__2020.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2020_PlansOcupacio/Acta_final_proces_selectiu_P.O__2020.pdf",
+   "fitxer": "documents/RP-2020-d0d15f.md",
+   "pagines": 3,
+   "paraules": 133,
+   "sha256": "ff91b446ac79f024",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10219425",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-14c24d",
+   "titol": "1 plaça d'Auxiliar administratiu",
+   "data": "2020-07-03",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ACTA_FINAL_-_merits_i_final_diligenciada.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ACTA_FINAL_-_merits_i_final_diligenciada.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ACTA_FINAL_-_merits_i_final_diligenciada.pdf: HTTP Erro",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-7670ab",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2020-07-03",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ANUNCI_-_Aprovacio_llista_PROVISIONAL_adm_excl___ADMINISTRATIU-_VA.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ANUNCI_-_Aprovacio_llista_PROVISIONAL_adm_excl___ADMINISTRATIU-_VA.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/ANUNCI_-_Aprovacio_llista_PRO",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-282343",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO) — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2020-07-02",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2020_PlansOcupacio/ANUNCI_-_Aprovacio_llista_DEFINITIVA_admesos_exclosos_-_P.O._LOCAL_2020.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/1459_2020_PlansOcupacio/ANUNCI_-_Aprovacio_llista_DEFINITIVA_admesos_exclosos_-_P.O._LOCAL_2020.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "bd289eca756450d4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10219425",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-ea7b4c",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2020-06-22",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=252892&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4dd3e157-73f1-43ae-9f32-e497e68390e3/info?ens=811540003",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "13849919e28facfb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10219425",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-27b214",
+   "titol": "1 plaça d'Auxiliar administratiu — Data de la prova — Nova data de la prova (TA 0)",
+   "data": "2020-06-19",
+   "url": "http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/2020_AuxAdminist_Concurs/ACTA_convocatoria_PROVA_DE_CONEIXEMENTS_25-06-2020_Diligenciada.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/2020_AuxAdminist_Concurs/ACTA_convocatoria_PROVA_DE_CONEIXEMENTS_25-06-2020_Diligenciada.pdf (http://www.martorelles.cat/media/repository/documents_oficials/CONVOCATORIES_DE_PERSONAL/2020_Au",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-d1792d",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2020-06-12",
+   "url": "http://www.martorelles.cat/media/repository/documents_generics/ANUNCI_-_Aprovacio_llista_provisional_adm-excl_AUX_ADMIN.pdf",
+   "pdf": "http://www.martorelles.cat/media/repository/documents_generics/ANUNCI_-_Aprovacio_llista_provisional_adm-excl_AUX_ADMIN.pdf",
+   "fitxer": "documents/RP-2020-d1792d.md",
+   "pagines": 4,
+   "paraules": 842,
+   "sha256": "359ba85a6046cbe2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9904246",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-02d59c",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2020-06-11",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=251364&idens=811540003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a6395115-b428-4705-9c4e-658128f263bc/info?ens=811540003",
+   "fitxer": "documents/RP-2020-02d59c.md",
+   "pagines": 4,
+   "paraules": 842,
+   "sha256": "ab563df250647ab2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/9904246",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-401aef",
+   "titol": "1 plaça d'Operari de brigades municipals (PFO) — Convocatòria (BOPB 0)",
+   "data": "2020-06-03",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020006968.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020006968.pdf&1",
+   "fitxer": "documents/RP-2020-401aef.md",
+   "pagines": 1,
+   "paraules": 51,
+   "sha256": "cbc97169d9fec7e2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10219425",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2020-20daf4",
+   "titol": "1 plaça d'Administratiu — Convocatòria (DOGC 8146)",
+   "data": "2020-06-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=874267&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=874267&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2020-20daf4.md",
+   "pagines": 1,
+   "paraules": 180,
+   "sha256": "783099eadb188479",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/10144655",
+   "revisat_obsolet": null
   }
  ]
 }

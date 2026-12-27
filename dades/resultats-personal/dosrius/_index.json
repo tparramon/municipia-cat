@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/dosrius/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-26",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 163,
-  "amb_text": 143,
-  "sense_document": 6,
+  "amb_text": 146,
+  "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 2,
+  "pendent_ocr": 4,
   "errors": 12,
-  "pagines": 714,
+  "pagines": 759,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,76 +33,80 @@
    "titol": "3 places d'Administratiu - auxiliar de biblioteca",
    "data": "2026-08-21",
    "url": "https://tauler.seu-e.cat/detall?idEns=807520002&idEdicte=644616",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/506b491a-1b22-4749-9700-ea107fc219e7/info?ens=807520002",
+   "fitxer": "documents/RP-2026-247506.md",
+   "pagines": 14,
+   "paraules": 5918,
+   "sha256": "39f3bf575da7fd56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-24774a",
    "titol": "3 places d'Administratiu - auxiliar de biblioteca — Resolució de la convocatòria (TA 0)",
    "data": "2026-07-31",
    "url": "https://tauler.seu-e.cat/detall?idEns=807520002&idEdicte=642757",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/31200a2f-1c50-4045-822e-3aeb2b124588/info?ens=807520002",
+   "fitxer": "documents/RP-2026-24774a.md",
+   "pagines": 20,
+   "paraules": 7809,
+   "sha256": "e53a9bc88c1962a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 20,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-d30bdb",
    "titol": "3 places d'Administratiu - auxiliar de biblioteca — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "data": "2026-05-28",
    "url": "https://tauler.seu-e.cat/detall?idEns=807520002&idEdicte=630215",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/0918f105-5eed-48a5-99da-ca61f7b49db6/info?ens=807520002",
    "fitxer": null,
-   "pagines": null,
+   "pagines": 5,
    "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "sha256": "69ea902b3dab70e9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-07886a",
    "titol": "3 places d'Administratiu - auxiliar de biblioteca — Llista d'admesos i exclosos (TA 0)",
    "data": "2026-05-07",
    "url": "https://tauler.seu-e.cat/detall?idEns=807520002&idEdicte=626300",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/97d6a8f5-91aa-43c9-80c7-c87f40df9383/info?ens=807520002",
    "fitxer": null,
-   "pagines": null,
+   "pagines": 5,
    "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "sha256": "7b910f157c931087",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-873ac2",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21154242"
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-8d8443",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21154242"
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-b39b1a",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21154242"
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-58e89f",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21154242"
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-39a4d2",
@@ -197,26 +205,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21154242"
+   "fitxa": "https://cido.diba.cat/oposicions/21154242",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-66ebf0",
    "titol": "2 places d'Agent de la Policia Local",
    "data": "2025-12-15",
    "url": "https://tauler.seu-e.cat/detall?idEns=807520002&idEdicte=603386",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/2fe4a167-ba25-4a88-9b42-635943dcd924/info?ens=807520002",
+   "fitxer": "documents/RP-2025-66ebf0.md",
+   "pagines": 1,
+   "paraules": 148,
+   "sha256": "77282b06c7ba79d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-b4a312",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-3dc893",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-97a3f3",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-4d68c8",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-cd01b2",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-fc7795",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-8f3cce",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-cbaebe",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-5e80c0",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-cecd6c",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-6daad5",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19381726"
+   "fitxa": "https://cido.diba.cat/oposicions/19381726",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-bf6787",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19235357"
+   "fitxa": "https://cido.diba.cat/oposicions/19235357",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-a94582",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19235357"
+   "fitxa": "https://cido.diba.cat/oposicions/19235357",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-efc8a5",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19235357"
+   "fitxa": "https://cido.diba.cat/oposicions/19235357",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-8d414b",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19381726"
+   "fitxa": "https://cido.diba.cat/oposicions/19381726",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-55a03b",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19235357"
+   "fitxa": "https://cido.diba.cat/oposicions/19235357",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-029905",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-3b91ed",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-f40eeb",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19235357"
+   "fitxa": "https://cido.diba.cat/oposicions/19235357",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-a8bf1d",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-4783fa",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002433"
+   "fitxa": "https://cido.diba.cat/oposicions/13002433",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-ff1d8e",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002433"
+   "fitxa": "https://cido.diba.cat/oposicions/13002433",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-bdea35",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002416"
+   "fitxa": "https://cido.diba.cat/oposicions/13002416",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-eebeee",
@@ -672,7 +705,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002433"
+   "fitxa": "https://cido.diba.cat/oposicions/13002433",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-ac5c55",
@@ -691,7 +725,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002416"
+   "fitxa": "https://cido.diba.cat/oposicions/13002416",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-6aeb22",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002416"
+   "fitxa": "https://cido.diba.cat/oposicions/13002416",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-efba3c",
@@ -729,7 +765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-2a32ce",
@@ -748,7 +785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-eff0ca",
@@ -767,7 +805,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17671883"
+   "fitxa": "https://cido.diba.cat/oposicions/17671883",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-3bd16d",
@@ -786,7 +825,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002416"
+   "fitxa": "https://cido.diba.cat/oposicions/13002416",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-ef2524",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686463"
+   "fitxa": "https://cido.diba.cat/oposicions/15686463",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-401acd",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686497"
+   "fitxa": "https://cido.diba.cat/oposicions/15686497",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-58dec2",
@@ -843,7 +885,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686497"
+   "fitxa": "https://cido.diba.cat/oposicions/15686497",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-5c9910",
@@ -862,7 +905,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686463"
+   "fitxa": "https://cido.diba.cat/oposicions/15686463",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-e3961a",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-4ff6a5",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-a80bf0",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686497"
+   "fitxa": "https://cido.diba.cat/oposicions/15686497",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-6b8fe5",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531510"
+   "fitxa": "https://cido.diba.cat/oposicions/13531510",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-d1f668",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15939655"
+   "fitxa": "https://cido.diba.cat/oposicions/15939655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-8e5fb2",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686463"
+   "fitxa": "https://cido.diba.cat/oposicions/15686463",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-347f8e",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686497"
+   "fitxa": "https://cido.diba.cat/oposicions/15686497",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-6c588b",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531603"
+   "fitxa": "https://cido.diba.cat/oposicions/13531603",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-775a4c",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15939655"
+   "fitxa": "https://cido.diba.cat/oposicions/15939655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-2cd3c1",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531603"
+   "fitxa": "https://cido.diba.cat/oposicions/13531603",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ef7910",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15939655"
+   "fitxa": "https://cido.diba.cat/oposicions/15939655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-7d117b",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531518"
+   "fitxa": "https://cido.diba.cat/oposicions/13531518",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-552d7d",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531530"
+   "fitxa": "https://cido.diba.cat/oposicions/13531530",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-9ac2a1",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531518"
+   "fitxa": "https://cido.diba.cat/oposicions/13531518",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f97a43",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531538"
+   "fitxa": "https://cido.diba.cat/oposicions/13531538",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-45e8c5",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15939655"
+   "fitxa": "https://cido.diba.cat/oposicions/15939655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b8373e",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686463"
+   "fitxa": "https://cido.diba.cat/oposicions/15686463",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-9ab50e",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686463"
+   "fitxa": "https://cido.diba.cat/oposicions/15686463",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-521eff",
@@ -1223,7 +1285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531530"
+   "fitxa": "https://cido.diba.cat/oposicions/13531530",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-e46baa",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531538"
+   "fitxa": "https://cido.diba.cat/oposicions/13531538",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-89a6e6",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15939655"
+   "fitxa": "https://cido.diba.cat/oposicions/15939655",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f112ae",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686463"
+   "fitxa": "https://cido.diba.cat/oposicions/15686463",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-62538a",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686463"
+   "fitxa": "https://cido.diba.cat/oposicions/15686463",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-209d61",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531510"
+   "fitxa": "https://cido.diba.cat/oposicions/13531510",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-8afb08",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531514"
+   "fitxa": "https://cido.diba.cat/oposicions/13531514",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-ab5aec",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531510"
+   "fitxa": "https://cido.diba.cat/oposicions/13531510",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-3234f9",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-5941b4",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531514"
+   "fitxa": "https://cido.diba.cat/oposicions/13531514",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-1118a5",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531510"
+   "fitxa": "https://cido.diba.cat/oposicions/13531510",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f5e6e8",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15686463"
+   "fitxa": "https://cido.diba.cat/oposicions/15686463",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-17a031",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531493"
+   "fitxa": "https://cido.diba.cat/oposicions/13531493",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-8d6b8a",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531510"
+   "fitxa": "https://cido.diba.cat/oposicions/13531510",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-0a4737",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531493"
+   "fitxa": "https://cido.diba.cat/oposicions/13531493",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-0b214b",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531603"
+   "fitxa": "https://cido.diba.cat/oposicions/13531603",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-a7277b",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531522"
+   "fitxa": "https://cido.diba.cat/oposicions/13531522",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-2f11ce",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-3ad901",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531522"
+   "fitxa": "https://cido.diba.cat/oposicions/13531522",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b0ac32",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531526"
+   "fitxa": "https://cido.diba.cat/oposicions/13531526",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-b790dc",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-b2f56d",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531603"
+   "fitxa": "https://cido.diba.cat/oposicions/13531603",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-7c2147",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531603"
+   "fitxa": "https://cido.diba.cat/oposicions/13531603",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-44b614",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531518"
+   "fitxa": "https://cido.diba.cat/oposicions/13531518",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-da8832",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": 22,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531518"
+   "fitxa": "https://cido.diba.cat/oposicions/13531518",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-81feab",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13948550"
+   "fitxa": "https://cido.diba.cat/oposicions/13948550",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-a6a1f8",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13948550"
+   "fitxa": "https://cido.diba.cat/oposicions/13948550",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-057a10",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13948550"
+   "fitxa": "https://cido.diba.cat/oposicions/13948550",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-87e180",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13948550"
+   "fitxa": "https://cido.diba.cat/oposicions/13948550",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-163164",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002425"
+   "fitxa": "https://cido.diba.cat/oposicions/13002425",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-e1a7be",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531510"
+   "fitxa": "https://cido.diba.cat/oposicions/13531510",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-c2ba33",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531510"
+   "fitxa": "https://cido.diba.cat/oposicions/13531510",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-3428e2",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002425"
+   "fitxa": "https://cido.diba.cat/oposicions/13002425",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-4b3d42",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-e7fa86",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12942498"
+   "fitxa": "https://cido.diba.cat/oposicions/12942498",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-4f16a2",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002425"
+   "fitxa": "https://cido.diba.cat/oposicions/13002425",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-23d978",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12942498"
+   "fitxa": "https://cido.diba.cat/oposicions/12942498",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-ffa4e6",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002425"
+   "fitxa": "https://cido.diba.cat/oposicions/13002425",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-177d8a",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002425"
+   "fitxa": "https://cido.diba.cat/oposicions/13002425",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-5075fe",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12942498"
+   "fitxa": "https://cido.diba.cat/oposicions/12942498",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-fc9187",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002425"
+   "fitxa": "https://cido.diba.cat/oposicions/13002425",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-28f500",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002425"
+   "fitxa": "https://cido.diba.cat/oposicions/13002425",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-d8203b",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002425"
+   "fitxa": "https://cido.diba.cat/oposicions/13002425",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-b7cb40",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002433"
+   "fitxa": "https://cido.diba.cat/oposicions/13002433",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-e9b370",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13002433"
+   "fitxa": "https://cido.diba.cat/oposicions/13002433",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-54ee32",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12942498"
+   "fitxa": "https://cido.diba.cat/oposicions/12942498",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-761d37",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12942498"
+   "fitxa": "https://cido.diba.cat/oposicions/12942498",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-e23f4e",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13531510"
+   "fitxa": "https://cido.diba.cat/oposicions/13531510",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-145e22",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12194228"
+   "fitxa": "https://cido.diba.cat/oposicions/12194228",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-737b6f",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12194228"
+   "fitxa": "https://cido.diba.cat/oposicions/12194228",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-f62b65",
@@ -2173,7 +2285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12394596"
+   "fitxa": "https://cido.diba.cat/oposicions/12394596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-402a48",
@@ -2192,7 +2305,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12394596"
+   "fitxa": "https://cido.diba.cat/oposicions/12394596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-0eab35",
@@ -2211,7 +2325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12394596"
+   "fitxa": "https://cido.diba.cat/oposicions/12394596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-c840f2",
@@ -2230,7 +2345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12387203"
+   "fitxa": "https://cido.diba.cat/oposicions/12387203",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-cc2cf3",
@@ -2249,7 +2365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12387203"
+   "fitxa": "https://cido.diba.cat/oposicions/12387203",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-4e6c81",
@@ -2268,7 +2385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12394596"
+   "fitxa": "https://cido.diba.cat/oposicions/12394596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-a87d80",
@@ -2287,7 +2405,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12394596"
+   "fitxa": "https://cido.diba.cat/oposicions/12394596",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-97af39",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12194228"
+   "fitxa": "https://cido.diba.cat/oposicions/12194228",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-446052",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12387203"
+   "fitxa": "https://cido.diba.cat/oposicions/12387203",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-5d731a",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/12194228"
+   "fitxa": "https://cido.diba.cat/oposicions/12194228",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-533358",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-b3b219",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11667972"
+   "fitxa": "https://cido.diba.cat/oposicions/11667972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-513164",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11667972"
+   "fitxa": "https://cido.diba.cat/oposicions/11667972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-9c2896",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11667972"
+   "fitxa": "https://cido.diba.cat/oposicions/11667972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-b949a3",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11667972"
+   "fitxa": "https://cido.diba.cat/oposicions/11667972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-80e72e",
@@ -2458,7 +2585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-65e321",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-690486",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11667972"
+   "fitxa": "https://cido.diba.cat/oposicions/11667972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-becdec",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-97fbae",
@@ -2534,7 +2665,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11667972"
+   "fitxa": "https://cido.diba.cat/oposicions/11667972",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-5661a2",
@@ -2553,7 +2685,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-c3d11d",
@@ -2572,7 +2705,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-00b7b1",
@@ -2591,7 +2725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-eb67d1",
@@ -2610,7 +2745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2021-aeb400",
@@ -2629,7 +2765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/11398180"
+   "fitxa": "https://cido.diba.cat/oposicions/11398180",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-f934a1",
@@ -2648,7 +2785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10697039"
+   "fitxa": "https://cido.diba.cat/oposicions/10697039",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-dc445e",
@@ -2667,7 +2805,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10697039"
+   "fitxa": "https://cido.diba.cat/oposicions/10697039",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-c71ee6",
@@ -2686,7 +2825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/10697039"
+   "fitxa": "https://cido.diba.cat/oposicions/10697039",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-7106ba",
@@ -2705,7 +2845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-076164",
@@ -2724,7 +2865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9456123"
+   "fitxa": "https://cido.diba.cat/oposicions/9456123",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-a969a8",
@@ -2743,7 +2885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9456123"
+   "fitxa": "https://cido.diba.cat/oposicions/9456123",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2020-946b60",
@@ -2762,7 +2905,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9456123"
+   "fitxa": "https://cido.diba.cat/oposicions/9456123",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-5a7d0f",
@@ -2781,7 +2925,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-0807fb",
@@ -2800,7 +2945,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9309795"
+   "fitxa": "https://cido.diba.cat/oposicions/9309795",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-91850a",
@@ -2819,7 +2965,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9456123"
+   "fitxa": "https://cido.diba.cat/oposicions/9456123",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-921ec5",
@@ -2838,7 +2985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9456123"
+   "fitxa": "https://cido.diba.cat/oposicions/9456123",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-ae3b7f",
@@ -2857,7 +3005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9309795"
+   "fitxa": "https://cido.diba.cat/oposicions/9309795",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-50afe7",
@@ -2876,7 +3025,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9309795"
+   "fitxa": "https://cido.diba.cat/oposicions/9309795",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-59f777",
@@ -2895,7 +3045,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-b1e3b5",
@@ -2914,7 +3065,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-95112a",
@@ -2933,7 +3085,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-c513fd",
@@ -2952,7 +3105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9309795"
+   "fitxa": "https://cido.diba.cat/oposicions/9309795",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-2c8a78",
@@ -2971,7 +3125,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/9309795"
+   "fitxa": "https://cido.diba.cat/oposicions/9309795",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-7c479f",
@@ -2990,7 +3145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-d8e870",
@@ -3009,7 +3165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-1c6e16",
@@ -3028,7 +3185,8 @@
    "finestra": null,
    "pagines_text": 21,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-d54eda",
@@ -3047,7 +3205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8789416"
+   "fitxa": "https://cido.diba.cat/oposicions/8789416",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-31d5cd",
@@ -3066,7 +3225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8789416"
+   "fitxa": "https://cido.diba.cat/oposicions/8789416",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-1d4b16",
@@ -3085,7 +3245,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8789416"
+   "fitxa": "https://cido.diba.cat/oposicions/8789416",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-41a5a6",
@@ -3104,7 +3265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2019-3bb164",
@@ -3123,7 +3285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8696588"
+   "fitxa": "https://cido.diba.cat/oposicions/8696588",
+   "revisat_obsolet": null
   }
  ]
 }

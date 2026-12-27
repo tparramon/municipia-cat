@@ -1,0 +1,185 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--94ef57"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17181"
+titol: "2025-10 Octubre"
+url: "https://santacristina.cat/wp-content/uploads/Agenda-octubre-2025.pdf"
+data: "2025-09-30"
+pdf: "https://santacristina.cat/wp-content/uploads/Agenda-octubre-2025.pdf"
+pagines: 6
+paraules: 2768
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# l’gdA 
+
+l’agendA **Octubre** de Santa Cristina **2025** d’Aro 
+
+Per més informació i/o descarregarl’agendA vos l’gdA: Taller de panellets 2024 de Santa Ajuntament de Santa Cristina d’Aro https://santacristina.cat/el-municipi/activitats.html Cristina Tel. 972 83 70 10 d’Aro 
+
+l’gdA
+
+<!-- pàgina 2 -->
+
+Dificultat: nivell 4/5– Apte per persones que caminen amb regularitat. 
+
+**<mark>Divendres 10</mark> PRESENTACIÓ DEL LLIBRE “Quan les dones tenien el poder. Lideratge femení a l’antiga Grècia i Roma”.** Lloc: Entrada Espai Ridaura Hora: A les 18.30 h Autores: Marta Oller i Gemma Puigvert. Presentadores: **Marta Oller i Raül Segarra.** 
+
+### **l’gdA** Octubre 2025 
+
+Punt de sortida: Aparcament de Can Llaurador Altitud mínima 59 m Altitud màxima 428 m Preu: 3,00€ majors de 12 anys. Tiquets: <u>https://entradas.codetickets.com/e ntradas/ruta-de-senderisme:-puigde-les-cols-i-pedralta/69742/santacristina-aro-turisme/online</u> 
+
+Activitat gratuïta per a públic adult. No cal inscripció prèvia. 
+
+###### **<mark>Dissabte 11</mark>** 
+
+###### **PATRIMONI EN RUTA!** 
+
+###### **<mark>Dimecres 1</mark>** 
+
+###### **DESCOBRINT MERCÈ RODOREDA: PARLEN ELS MORTS** 
+
+###### **_Jornades Europees del Patrimoni DESCOBERTA DEL PATRIMONI_** 
+
+**INICI DEL CURS DE TEATRE A L’ESPAI RIDAURA** 
+
+Amb motiu de l'aniversari del naixement de Mercè Rodoreda, us convidem a endinsar-vos en aquells textos de caràcter fantàstic en què l'escriptora va fer parlar aquells que ja no ho poden fer. Maria, els habitants del poble dels morts o el protagonista de _La mort i la primavera_ són les veus dels oblidats de la història, però es rebel·len contra el silenci que se'ls ha imposat, els escoltarem per celebrar la vida de qui els va donar veu. Lloc: Cementiri de Romanyà de la Selva Dia: Diumenge 12 d'octubre Hora: 12.00 h Durada: 1 hora Públic: Adult Preu: 3,00€ majors de 12 anys. Tiquets: <u>https://entradas.codetickets.com/e ntradas/rodoreda-2025:-parlen-elsmorts/70032/santa-cristina-aroturisme/online</u> 
+
+Vine a gaudir de la natura i del patrimoni cultural! De la mà de l’arqueòleg Xavier Niell descobrirem els diferents elements prehistòrics i històrics que anirem resseguint amb aquesta ruta. No us ho perdeu, el patrimoni com mai us l’han explicat! Hora de sortida: 09.00h Durada: 3:30h aproximadament (tenint en compte la parada als diferents espais d’interès) Tipus d’activitat: ruta senderisme i visita guiada a espais d'interès Espais/ruta: Can Llaurador, menhir de can Llaurador, cova de Sa Tuna, poblat ibèric de Plana Basarda, riera del Vilar o dels Molinets Recorregut: 6 km aproximadament (300 metres de desnivell aproximadament). Ruta circular Públic: adult. Acostumats a caminar, la ruta passa per camins i corriols. Observacions: cal venir ben calçat, roba còmode, aigua i snacks. Preu: Activitat gratuïta amb reserva obligatòria Reserva: <u>https://entradas.codetickets.com/e ntradas/patrimoni-en-ruta/70105/santa-cristina-aroturisme/online</u> 
+
+Lloc: Espai Ridaura Hora: 18.00 h Més informació: aro@etc.cat 
+
+###### **INICI GRUP FAMÍLIES AMB NADONS** 
+
+Lloc: Escola Bressol Guirigall Hora: De 16.00 a 18.00 h Dirigit a famílies amb infants de fins a 2 anys. Preu: 15 € trimestral Inscripcions i més informació: Servei d’Igualtat – 972 83 70 10 (Ext. 4131) o igualtat@santacristina.cat 
+
+###### **<mark>Dissabte 4</mark> TALLER DE JOCS DE TAULA EN FAMÍLIA** 
+
+A càrrec de Ludus Mundi. Lloc: Pati de la Biblioteca Baldiri Reixac Hora: De 11.00 a 13.00 h Activitat gratuïta i oberta a tothom. No cal inscripció prèvia. 
+
+###### **<mark>Diumenge 5</mark> PAS TROBADA MOTERA** 
+
+###### **<mark>Dilluns 13</mark>** 
+
+Trobada de motos a Sant Feliu de Guíxols, les quals passaran per Santa Cristina d’Aro entre les 11.30 i les 12.30 hores, aproximadament. 
+
+###### **SERVEI D’ORIENTACIÓ FAMILIAR** 
+
+Lloc: Edifici 2 de l’Ajuntament Hora: Matí, hores concertades Servei gratuït dirigit a famílies empadronades a Santa Cristina d’Aro 
+
+**<mark>Dimecres 8</mark> INICI TALLER GESTIÓ DE L’ANSIETAT I L’ESTRÉS** Lloc: Sala formació de l’Ajuntament Hora: De 9.30 a 11.00 h Activitat gratuïta Inscripcions i més informació: Servei d’Igualtat – 972 83 70 10 (Ext 4131) – igualtat@santacristina.cat 
+
+**<mark>Diumenge 12</mark> RUTA GUIADA DE SENDERISME: PUIG DE LES COLS I PEDRALTA** Hora de sortida: 09.00h Temps total: 4 h 30 minuts Desnivell acumulat: 480 m Distància total: 10,5 Km. Tipus de recorregut: Circular 
+
+Cal concertar visita prèviament al Servei d’Igualtat - 972 83 70 10 (Ext. 4131) – igualtat@santacristina.cat 
+
+
+Per més informació i/o descarregarvos l’gdA: <u>https://santacristina.cat/agenda.htm l</u> Tel. 972 83 70 10 
+
+
+l’agendA de Santa Cristina l’gdA d’Aro 
+
+Ajuntament de Santa Cristina d’Aro
+
+<!-- pàgina 3 -->
+
+**<mark>Dissabte 18 Diumenge 26 Dilluns 27</mark> CONFERÈNCIA: LA MÀGIA DEL RUTA GUIADA DE SENDERISME: SESSIÓ PARTICIPACIÓ CIUTADANA FONS MARÍ PUIG D’ARQUES** Inici del procés de participació del A càrrec de Xavier Salvador, biòleg Hora de sortida: 09.00 h Pla d’Infraestructura verda de la Vall marí. Temps total: 3 hores d’Aro i el Ridaura. Lloc: Sala d’Exposicions ‘La Caixa’ Desnivell acumulat: 80 m Lloc: Espai Ridaura Hora: A les 19.00 h Distància total: 5,5 Km. Hora: 19.00 h Organitza: Amics de la Casa Màgica Tipus de recorregut: Circular **<mark>Dijous 30 Diumenge 19</mark>** Dificultat: nivell 1/5– Apte per a **CLUB DE LECTURA: “Incerta Glòria” VISITA GUIADA: UN MATÍ** tota la família. **de Joan Sales. D’IL·LUSIÓ** Punt de sortida: Aparcament de A càrrec de Francesc Montero, Viu l'experiència de la màgia dins Romanyà de la Selva Doctor en Filologia Catalana i del museu més gran del món Altitud mínima 288 m professor de la UdG. dedicat a l'il·lusionisme. Altitud màxima 334 m Lloc: Biblioteca Baldiri Reixac Activitat familiar a càrrec de Preu: 3,00€ majors de 12 anys. Hora: A les 18.30 h l'il·lusionista Xevi amb més de 60 Tiquets: Es pot recollir el llibre a la biblioteca anys de trajectòria que li ha permès <u>https://entradas.codetickets.com/e</u> municipal. realitzar actuacions per tot el món <u>ntradas/ruta-de-senderisme:-</u> Activitat gratuïta per a públic adult. captivant milers d'espectadors. <u>gegants-del-bosc/69708/santa-</u> No cal inscripció prèvia. Hora de trobada: 11.00 h* <u>cristina-aro-turisme/online</u> *Cal ser-hi 10 minuts abans **TALLER: Vols aprendre a fer** Lloc: Gran Museu de la Màgia - **DESCOBERTA DEL PATRIMONI – UN panellets?** Col·lecció Xevi **PASSEIG PER ELS ESGLÉSIES DE** Aprèn com es fan aquests postres Grup reduït a 25 persones **SANTA CRISTINA D’ARO** típics de la Diada de Tots Sants Activitat Gratuïta. Inscripció Descobrirem l’origen del nucli de Lloc: Local de la Gent Gran Lloc de obligatòria: l’actual Santa Cristina d’Aro Trobada (Av. Ridaura, 4) <u>https://entradas.codetickets.com/e</u> mitjançant el jaciment de l’església Horari:  De 17.00 a 19.00 h <u>ntradas/un-mati-d-il-</u> paleocristiana i continuarem el Programa: <u>lusio_1789/66629/santa-cristina-</u> passeig cap a l’edat mitjana i - Dijous 30/10: Fem la massa <u>aro-turisme/online</u> l’actualitat, tot visitant i descobrint - Divendres 31/10: Coem els **<mark>Divendres 24</mark>** l’actual parròquia de Santa Cristina. panellets. **MONSTRE-XEF: CONCURS DE** Amb aquesta visita farem un Preu: 6 € (A satisfer al local de la **CUINA DE HALLOWEEN** recorregut per la població de la Vall Gent Gran en el moment de la Lloc: Zona Jove d’Aro i la formació de l’actual inscripció) Hora: de 17.00 a 20.00 h municipi. La inscripció dona dret a 4 panellets Inscripcions gratuïtes a la Zona Jove <u>La visita acabarà pujant al campanar</u> **Places limitades a 12 persones** (presencialment) o missatge <u>de Santa Cristina d’Aro.</u> (Que no siguin de l’Associació) d’Instagram a la Tipus d’activitat: visita guiada Organitza: Associació de Gent Gran @zonajovesantacristina Espai que es visiten: jaciment de _Lloc de Trobada_ l’església paleocristiana i parròquia + info al 606 46 95 84 (WhatsApp) **<mark>Divendres 31</mark>** de Santa Cristina d’Aro. <u>zonajove@santacristina.cat</u> **XXII EDICIÓ DEL RALLY COSTA** Durada: 1 h 30 minuts Activitat gratuïta per a joves de 12 a **BRAVA** Lloc de trobada: Església 16 anys. Premis a repartir. El Rally Costa Brava Històric és molt paleocristiana de Santa Cristina Places limitades. més que una competició: és una d’Aro (Carrer Pep Ventura, 2, 17246 aventura única i una autèntica Santa Cristina d'Aro, Girona) **XERRADA: LLEGIM L’ÒPERA. Noces** celebració del motor clàssic. Públic: adult, a partir de 12 anys **de Fígaro** Horari de pas per Santa Cristina Grup: fins a 25 persones A càrrec de Meritxell Tena, crítica d’Aro: entre les 15.00 i les 16.30 h Preu: 3,00€ majors de 12 anys. musical. aprox., direcció Llagostera. Tiquets: Lloc: Biblioteca Baldiri Reixac <u>https://entradas.codetickets.com/e</u> Hora: A les 18.30 h **TALLER: Vols aprendre a fer** <u>ntradas/un-passeig-per-les-</u> Activitat gratuïta per a públic adult. **panellets?** <u>esglesies-de-santa-</u> No cal inscripció prèvia. pció prèvia. ció prèvia. prèvia. rèvia. Aprèn com es fan aquests postres <u>cristina/70116/santa-cristina-aro-</u> típics de la Diada de Tots Sants <u>turisme/online</u> 
+
+Lloc: Zona Jove Hora: de 17.00 a 20.00 h Inscripcions gratuïtes a la Zona Jove (presencialment) o missatge d’Instagram a la @zonajovesantacristina + info al 606 46 95 84 (WhatsApp) <u>zonajove@santacristina.cat</u> Activitat gratuïta per a joves de 12 a 16 anys. Premis a repartir. Places limitades. 
+
+###### **XERRADA: LLEGIM L’ÒPERA. Noces de Fígaro** 
+
+A càrrec de Meritxell Tena, crítica musical. Lloc: Biblioteca Baldiri Reixac Hora: A les 18.30 h Activitat gratuïta per a públic adult. No cal inscripció prèvia. pció prèvia. ció prèvia. prèvia. rèvia. 
+
+
+l’agendA de Santa Cristina l’gdA d’Aro 
+
+Ajuntament de Santa Cristina d’Aro
+
+<!-- pàgina 4 -->
+
+Lloc: Local de la Gent Gran Lloc de Trobada (Av. Ridaura, 4) Horari:  De 17.00 a 19.00 h Programa: - Dijous 30/10: Fem la massa - Divendres 31/10: Coem els panellets. Preu: 6 € (A satisfer al local de la Gent Gran en el moment de la inscripció) La inscripció dona dret a 4 panellets **Places limitades a 12 persones** (Que no siguin de l’Associació) Organitza: Associació de Gent Gran _Lloc de Trobada_ 
+
+###### **HORA DEL CONTE** 
+
+###### **Sobre castanyes i panellets.** 
+
+A càrrec d’Albert Estengre, narrador de contes. Lloc: Casal de la Gent Gran Hora: 18.00 h Activitat familiar i gratuïta. No cal inscripció prèvia. 
+
+**<mark>Cada dissabte</mark> MERCAT SETMANAL** Lloc: Plaça del Mercat Hora: De 8.00 a 14.00 h 
+
+**<mark>Tot el mes *</mark> VISITES GUIADES al gran museu de la màgia, col·lecció Xevi** Visites concertades. Cal reserva prèvia al telèfon: 607 23 79 11 **HORARI TURISME** 
+
+De dilluns a diumenge de 10.00 a 14.00 h Festius: de 10.00 a 14.00 h 
+
+
+l’agendA Ajuntament de de Santa Santa Cristina d’Aro Cristina d’Aro 
+
+l’gdA
+
+<!-- pàgina 5 -->
+
+<mark>+ info al pavelló d’esports i a</mark> <u><mark>cpcristinenc@hotmail.com</mark></u> <mark>/ Tel. 606 70 91 30</mark> 
+
+**Instagram @MinyonsdeSC Twitter X @MinyonsdeSC Facebook/ MinyonsdeSantaCristina Tik Tok MinyonsdeSC** 
+
+##### **ACTIVITATS PERIÒDIQUES DE LES ENTITATS SENSE ÀNIM DE LUCRE DEL MUNICIPI** 
+
+**<mark>CLUB ESPORTIU CRISTINENC</mark> ÀNIM DE LUCRE DEL** <mark>Inici d’entrenaments de pretemporada a partir del dia 1</mark> **MUNICIPI** <mark>de setembre al camp municipal d’esports</mark> **<mark>ASSOCIACIÓ DE DONES PER LA</mark>** De dilluns a divendres **<mark>IGUALTAT ERMESSENDA DE</mark>** <mark>+ info al pavelló d’esports i a</mark> **<mark>SANTA CRISTINA D'ARO</mark>** <u><mark>cecristinenc1982@gmail.com</mark></u> Tel. 667 980 085 / <u>associacioermessenda@gmail.com</u> **Ioga Terapèutic:** **<mark>CLUB ATLÈTIC SANTA CRISTINA</mark>** _Dilluns i dijous_ <mark>Inici d’entrenaments de</mark> Hora: De 9.30 a 10.30 h <mark>pretemporada amb l’inici del</mark> Lloc: Pati de la Biblioteca <mark>curs escolar al pavelló d’esports</mark> **Ioga Hatha:** <mark>+ info al pavelló d’esports pavelló d’esports avelló d’esports ports orts</mark> _Dilluns i dimecres_ De 19.00 a 20.15 h **<mark>ASSOCIACIÓ ESPORTIVA</mark>** Lloc: Pati de la Biblioteca **<mark>MATXACUCA</mark> Sardanes:** De dilluns a divendres _Dimecres_ De 20.00 a 21.30 h <mark>+ info al pavelló d’esports i a</mark> <u><mark>secretaria.matxacuca@gmail.co</mark></u> Lloc: Plaça Mn. Baldiri Reixac **Balls de saló:** <u>m</u> _Inici de curs dijous 25 de setembre_ **<mark>CLUB CICLISTA ATARAXIA</mark>** De 19.30 a 20.00 h De dilluns a divendres Lloc: Sala d’exposicions de “la <mark>+ info al pavelló d’esports i a</mark> Caixa” <u><mark>fexpocu@hotmail.com  / Tel. 649   / Tel. 649</mark></u> **Taller d’emocions:** <mark>45 88 97</mark> _Inici de curs dimarts 30 de setembre_ **<mark>CLUB TENNIS TAULA SANTA</mark>** De 18.00 a 20.00 h **<mark>CRISTINA</mark>** Lloc: Espai Polivalent De dilluns a divendres 
+
+**<mark>CLUB ATLÈTIC SANTA CRISTINA</mark>** <mark>Inici d’entrenaments de pretemporada amb l’inici del curs escolar al pavelló d’esports + info al pavelló d’esports pavelló d’esports avelló d’esports ports orts</mark> 
+
+De dilluns a divendres <mark>+ info al pavelló d’esports i a</mark> <u><mark>fexpocu@hotmail.com  / Tel. 649   / Tel. 649</mark></u> <mark>45 88 97</mark> 
+
+De dilluns a divendres <mark>+ info al pavelló d’esports i a</mark> <u><mark>kikotorres2@hotmail.com</mark></u> <mark>/ Tel. 649 62 99 80</mark> 
+
+**<mark>CLUB BÀSQUET CRISTINENC</mark>** <mark>Inici d’entrenaments de pretemporada amb l’inici del curs escolar al pavelló d’esports + info al pavelló d’esports i a</mark> <u><mark>cbcristinenc@gmail.com</mark></u> 
+
+###### **<mark>COLLA CASTELLERA MINYONS DE SANTA CRISTINA</mark>** 
+
+**Assaigs:** Dimecres de 19.15h a 21:30h Divendres de 20: 00 a 22:00h <u>www.minyonsdesantacristina.cat</u> Pont de la Font del Rei, 1, 17246 Santa Cristina d'Aro, Girona 
+
+###### **<mark>CLUB PATI CRISTINENC</mark>** 
+
+<mark>Inici d’entrenaments de pretemporada amb l’inici del curs escolar al pavelló d’esports</mark> 
+
+
+l’agendA Ajuntament de de Santa Santa Cristina d’Aro Cristina l’gdA d’Aro
+
+<!-- pàgina 6 -->
+
+## l’gdA 
+
+Aquest Octubre destaquem... 
+
+#### **Dimecres 1 CURS DE TEATRE** 
+
+El proper 1 d’octubre, a partir de les 6 de la tarda, l’Espai Ridaura tornarà a omplir-se de llum, emoció i creativitat amb l’inici del curs de teatre, a càrrec de l’associació ETC. Aquest curs és una invitació a endinsar-se en el món de les arts escèniques, no només a través de l’actuació, sinó també descobrint tot el que hi ha darrere: la preparació d’un paper, l’expressió corporal, la veu, la improvisació i el treball en equip. Fer teatre és compartir, créixer i viure experiències intenses que sovint van més enllà de l’escenari. 
+
+El teatre és un espai on cadascú pot posar a prova les seves capacitats, perdre la por a expressar-se i gaudir d’una activitat que combina aprenentatge, creativitat i diversió. A més, es crea un ambient de companyonia que converteix cada assaig en una experiència única i cada representació en una festa compartida amb el públic. Si sempre has tingut curiositat pel teatre o si ja en gaudeixes i vols continuar aprenent, aquest és el moment ideal per sumar-t’hi. L’Espai Ridaura t’obre les seves portes perquè puguis viure de prop la màgia que 
+
+neix quan un grup de persones decideix explicar històries junts. Més informació: <u>aro@etc.cat</u> 
+
+#### **Dijous 30 i divendres 31 VOLS APRENDRE A FER PANELLETS?** 
+
+TALLER per aprendre a fer aquests postres típics de la Diada de Tots Sants 
+
+Lloc: Local de la Gent Gran Lloc de Trobada (Av. Ridaura, 4) 
+
+Horari:  De 17.00 a 19.00 h Programa: 
+
+- Dijous 30/10: Fem la massa 
+
+- Divendres 31/10: Coem els panellets Preu: 6 € (A satisfer al local de la Gent Gran en el moment de la inscripció) La inscripció dona dret a 4 panellets Places limitades a 12 persones (que no siguin de l’Associació) Organitza: Associació de Gent Gran Lloc de Trobada 
+
+**Els horaris dels actes poden patir variacions. Consulteu la informació actualitzada a** **<u>www.santacristina.cat</u> i a les nostres xarxes socials** 
+
+l’agendA Ajuntament de de Santa Santa Cristina d’Aro Cristina d’Aro 
+
+
+l’gdA
+

@@ -1,0 +1,143 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f26209"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08171"
+titol: "D1da118d 6 Resum5854229499679950867"
+url: "https://pratsdellucanes.cat/wp-content/uploads/2019/07/4190013_d1da118d_6_Resum5854229499679950867.pdf"
+data: "2019"
+pdf: "https://pratsdellucanes.cat/wp-content/uploads/2019/07/4190013_d1da118d_6_Resum5854229499679950867.pdf"
+pagines: 19
+paraules: 1286
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 1 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 2 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 3 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 4 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 5 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 6 -->
+
+REFERÈNCIA 1046-000012-2019 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 6 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 7 -->
+
+REFERÈNCIA 1046-000012-2019 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 7 de 19 
+
+ÒRGAN 
+
+SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 8 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 8 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 9 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 10 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 11 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 11 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 12 -->
+
+REFERÈNCIA 1046-000012-2019 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 12 de 19 
+
+ÒRGAN 
+
+SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 13 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 13 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 14 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 14 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 15 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 16 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 16 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 17 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 18 -->
+
+REFERÈNCIA 1046-000012-2019 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 18 de 19 
+
+ÒRGAN 
+
+SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 0efdd6ba-d2b1-462f-a231-70116e2a5817 Origen: Administració Identificador document original: ES_L01081000_2019_4190013 Data d'impressió: 03/07/2019 10:40:18 Pàgina 19 de 19 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000012-2019 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 13/06/2019 10:27 2.- TCAT P ISAAC PERAIRE SOLER - DNI 77740247V (Alcalde), 13/06/2019 12:15
+

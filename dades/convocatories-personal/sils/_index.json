@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 215,
+  "total": 216,
   "amb_text": 101,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
-  "errors": 112,
+  "errors": 113,
   "pagines": 787,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-00c18d",
@@ -4107,6 +4107,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir http://www.sils.cat/media/sites/23/Bases-personal-temporal-peons-de-21-a-29-anys.pdf (http://www.sils.cat/media/sites/23/Bases-personal-temporal-peons-de-21-a-29-anys.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2015-3ac77e",
+   "titol": "2 places de Socorrista piscines estiu 2015",
+   "data": "2015-04-16",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/73/20157303979.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/73/20157303979.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/73/20157303979.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

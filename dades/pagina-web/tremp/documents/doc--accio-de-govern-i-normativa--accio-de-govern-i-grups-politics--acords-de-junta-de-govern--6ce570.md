@@ -1,0 +1,71 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6ce570"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "25234"
+titol: "Convocatòria"
+url: "https://www.ajuntamentdetremp.cat/ajuntament/documents/ordre-del-dia-jgl-20250407-07.pdf"
+pdf: "https://www.ajuntamentdetremp.cat/ajuntament/documents/ordre-del-dia-jgl-20250407-07.pdf"
+pagines: 2
+paraules: 566
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Núm. de Decret i Data: 2025DECR000301 02/04/2025** 
+
+
+# **DECRET D’ALCALDIA SRA. ROMERO GALERA** 
+
+# **<u>EXP. X2025000706. JUNTA DE GOVERN LOCAL 07/2025 DE 07.04.2025 ORDINÀRIA</u>** 
+
+Vista la relació de propostes d’acord que consten en l’expedient 1046-000006-2025 (X2025000706) per la seva aprovació per la Junta de Govern Local i fent ús de les atribucions que em confereixen els articles 21.1.c) de la Llei 7/1985, de 2 d’abril, reguladora de les bases de règim local, en relació amb l’article 46.2.b) de la mateixa Llei, i 53.1.c) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei municipal i de règim local de Catalunya, en relació amb els articles 98.b),103.1 i 112.1 del mateix Decret legislatiu 2/2003, resolc convocar: 
+
+**Òrgan: JUNTA DE GOVERN LOCAL Tipus: Sessió Ordinària Data: dilluns, 07 d´abril de 2025 Hora: 08:15 hores Lloc: Ajuntament de Tremp, despatx d’alcaldia** 
+
+**Ordre del dia:** 
+
+# **1.- APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR** 
+
+1.1.- EXP. X2025000588. JUNTA DE GOVERN LOCAL 06/2025 DE 17.03.2025 ORDINÀRIA. APROVACIÓ DE L'ACTA. 
+
+# **2.- SECCIÓ RESOLUTIVA** 
+
+2.1.- EXP. X2025000837. PR.2025/04-021. ACORDAR L’AGRUPACIÓ I SEGREGACIÓ DE LES FINQUES DE TITULARITAT MUNICIPALS SITUADES A LA ZONA DEL BARRANC DEL JUNCAR. 
+
+2.2.- EXP. X2022002322. PR.2025/03-162. LLICÈNCIES URBANÍSTIQUES DE SEGREGACIÓ DE PARCEL.LA RÚSTICA SITUADA AL POLÍGON 30 PARCEL.LA 26 DEL PONT D’ORRIT. RECTIFICACIÓ ERRADES MATERIAL I DEIXAR SENSE EFECTE L’ANOTACIÓ REGISTRAL DE L’AGRUPACIÓ INDIVISIBLE DE LES SUBPARCEL.LES L I P. 
+
+2.3.- EXP. X2025000397. PR.2025/03-161. LLICÈNCIA URBANÍSTICA CARRER SANT JAUME, NUM. 16 DE TREMP. 
+
+2.4.- EXP. X2025000142. PR.2025/03-098. CONVENI 2025-2028 GESTIÓ COLONIES DE GATS - UN MES DEL POBLE. 
+
+2.5.- EXP. X2025000424. PR.2025/03-092. CONVENI DE COL·LABORACIÓ AMB L’ASSOCIACIÓ LO PODALL, ANUALITAT 2025. 
+
+2.6.- EXP. X2025000746. PR.2025/03-138. CESSIÓ D'ÚS TEMPORAL D'ESPAIS A L'EDIFICI EL CUP PER A UN COMPRESSOR DE CÀRREGA D’AMPOLLES PEL BUSSEIG. REVOCACIÓ. 
+
+2.7.- EXP. X2025000822. PR.2025/03-153. BASES ESPECIFIQUES DE SUBVENCIONS
+
+<!-- pàgina 2 -->
+
+PER ACTIVITATS CULTURALS AL MUNICIPI DE TREMP PER A L’ANY 2025 
+
+2.8.- EXP. X2025000823. PR.2025/03-154. BASES ESPECÍFIQUES I CONVOCATÒRIA DE SUBVENCIONS PER A FESTES MAJORS DELS POBLES AGREGATS A TREMP PER A L’ANY 2025 
+
+2.9.- EXP. X2025000824. PR.2025/03-155. BASES ESPECÍFIQUES I CONVOCATÒRIA DE SUBVENCIONS PER ACTIVITATS JUVENILS AL MUNICIPI DE TREMP PER A L’ANY 2025 
+
+2.10.- EXP. X2025000825. PR.2025/03-165. BASES ESPECÍFIQUES I CONVOCATÒRIA DE SUBVENCIONS PER A CENTRES EDUCATIUS, AMPAS I AFAS DEL MUNICIPI DE TREMP PER A L’ANY 2025 
+
+2.11.- EXP. X2025000833. PR.2025/04-004. CONCESSIÓ DE DRETS FUNERARIS. 
+
+2.12.- EXP. X2025000681. PR.2025/03-119. SOL·LICITUD D’UNA TARGETA D’APARCAMENT PER A PERSONES AMB DISCAPACITAT (NO CONDUCTOR). 
+
+2.13.- EXP. X2024001280. PR.2025/03-026. SOL·LICITUD RENOVACIÓ D’UNA TARGETA D’APARCAMENT PER A PERSONES AMB DISCAPACITAT (CONDUCTOR). 
+
+2.14.- EXP. X2025000599. PR.2025/03-039. SOL·LICITUD RENOVACIÓ D’UNA TARGETA D’APARCAMENT PER A PERSONES AMB DISCAPACITAT (NO CONDUCTOR). 
+
+**3.- ASSUMPTES URGENTS** 
+
+- **4.- PRECS I PREGUNTES**
+

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 190,
-  "amb_text": 119,
+  "total": 257,
+  "amb_text": 162,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 71,
+  "pendent_ocr": 95,
   "errors": 0,
-  "pagines": 878,
-  "ocr": 0,
-  "pendents": 67
+  "pagines": 1169,
+  "ocr": 2,
+  "pendents": 0
  },
- "pendents": 67,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-b3b4d6",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-7c8564",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-689dbb",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-e0eff2",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-df5a35",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-fa3dc7",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-517f00",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4132a5",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-fe44ef",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-6e8507",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-5dbe30",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-aa6cf3",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-312193",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-913b51",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-8d44fc",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-de99c9",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-c32780",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-2360ce",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-3809c1",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-5cc0a9",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-1c9ffb",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-35c2e4",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-9c9eb7",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-e0b1df",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-67c403",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-08d03d",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-aa3565",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-b7db99",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-3a3715",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-e66ee3",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-cada56",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-40feb0",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-762d43",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-89e881",
@@ -672,7 +705,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-521e46",
@@ -691,7 +725,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-2e8db7",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-67cd34",
@@ -729,7 +765,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-4e0d52",
@@ -748,7 +785,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-d0b66c",
@@ -767,7 +805,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-c9e766",
@@ -786,7 +825,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-e049c9",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-f64af6",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-71646d",
@@ -843,7 +885,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-7b32db",
@@ -862,7 +905,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-042a5e",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-a512b9",
@@ -900,7 +945,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-0fc1a0",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-3efc5f",
@@ -938,7 +985,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-8e6761",
@@ -957,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-ee41c0",
@@ -976,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-5fd85c",
@@ -995,7 +1045,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-aa9860",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-335bb1",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-f2bfce",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-ed87f4",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-d3e7eb",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-d6a1fc",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-58b00d",
@@ -1128,7 +1185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-132a02",
@@ -1147,7 +1205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-50b050",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-9ddad3",
@@ -1185,7 +1245,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-012412",
@@ -1204,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-2cccdc",
@@ -1223,7 +1285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-af96ad",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-6b04fa",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-b45e37",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-ba2700",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-7ccd68",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-eac384",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-16e409",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-0c30b3",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-54dfe5",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-5f9a8c",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-963b56",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-53c412",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-b76cce",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-5a9127",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-72109c",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-62d21b",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-7a2294",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-6813b7",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-decbe5",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-1327ff",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-bac265",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-63ab52",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-2284c2",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-6328fb",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-9e9de1",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-629d7d",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-970be8",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-19748a",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-6ab604",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-79bd0a",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-237ba3",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-d4374e",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-1f79bd",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-8f2b34",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-33927a",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-d6f2ec",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-66fb8d",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-60ab29",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-806d8a",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-4fb46a",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-054e1b",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-dc87b9",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-98f8a2",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-9791bc",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-61d524",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-6fcd89",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-6f775c",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-01598d",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-b8f2a4",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-038ac6",
@@ -2173,7 +2285,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-21f5ad",
@@ -2192,7 +2305,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-0f4955",
@@ -2211,7 +2325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-3e0e22",
@@ -2230,7 +2345,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-e1c9a9",
@@ -2249,7 +2365,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-858349",
@@ -2268,7 +2385,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-4e65c0",
@@ -2287,7 +2405,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-c36076",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-1afca3",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-e46e57",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-8282f9",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-1104d8",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-9cf3ab",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-bad3b5",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-8e3070",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-065732",
@@ -2458,7 +2585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-fcb0f0",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-e359b6",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-422dd0",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-a3daae",
@@ -2534,7 +2665,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-7dccb1",
@@ -2553,7 +2685,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-07702c",
@@ -2572,7 +2705,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-eacb52",
@@ -2591,7 +2725,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-34ce74",
@@ -2610,7 +2745,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-09e786",
@@ -2629,7 +2765,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-4d4491",
@@ -2648,7 +2785,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-1b5262",
@@ -2667,7 +2805,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-657a1f",
@@ -2686,7 +2825,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-06e54f",
@@ -2705,7 +2845,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-89251c",
@@ -2724,7 +2865,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-eee882",
@@ -2743,7 +2885,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-5088db",
@@ -2762,7 +2905,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-4938a1",
@@ -2781,7 +2925,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-40c623",
@@ -2800,7 +2945,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-0d7e2e",
@@ -2819,7 +2965,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-1e2ca0",
@@ -2838,7 +2985,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-077dea",
@@ -2857,7 +3005,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-f9e6e0",
@@ -2876,7 +3025,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-9fb184",
@@ -2895,7 +3045,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-f8c158",
@@ -2914,7 +3065,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-99873c",
@@ -2933,7 +3085,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-5017ea",
@@ -2952,7 +3105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-d7cb95",
@@ -2971,7 +3125,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-ee2799",
@@ -2990,7 +3145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-cbe430",
@@ -3009,7 +3165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-e79c6e",
@@ -3028,7 +3185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-8f9b63",
@@ -3047,7 +3205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-2d455f",
@@ -3066,7 +3225,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-46abc7",
@@ -3085,7 +3245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-b503e8",
@@ -3104,7 +3265,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-16c372",
@@ -3123,7 +3285,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-8292fc",
@@ -3142,7 +3305,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-031d62",
@@ -3161,7 +3325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-5b4f34",
@@ -3180,7 +3345,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-09aedd",
@@ -3199,7 +3365,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-fcb341",
@@ -3218,7 +3385,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2019-26d7fd",
@@ -3237,7 +3405,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-02c351",
@@ -3256,7 +3425,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-a8574f",
@@ -3275,7 +3445,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-d1e62e",
@@ -3294,7 +3465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-d9a8a2",
@@ -3313,7 +3485,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-10ea6d",
@@ -3332,7 +3505,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-e38892",
@@ -3351,7 +3525,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-0b463e",
@@ -3370,7 +3545,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-21b2bd",
@@ -3389,7 +3565,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-b88d74",
@@ -3408,7 +3585,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-a4f894",
@@ -3427,7 +3605,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-25a895",
@@ -3446,7 +3625,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-5f6505",
@@ -3465,7 +3645,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-7fc729",
@@ -3484,7 +3665,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-60ec40",
@@ -3503,7 +3685,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-f68f34",
@@ -3522,7 +3705,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-e2bda8",
@@ -3541,7 +3725,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-a71c03",
@@ -3560,7 +3745,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-c53c88",
@@ -3579,7 +3765,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-c8f777",
@@ -3598,7 +3785,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-900313",
@@ -3617,7 +3805,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-1018b7",
@@ -3636,7 +3825,1348 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-0f4839",
+   "titol": "Adhesió de l'Ajuntament de Vacarisses al Conveni de col·laboració entre el Departament de Justícia de la Generalitat de Catalunya, la Federació de Municipis de Catalunya (FMC) i l'Associació Catalana de Municipis (ACM).",
+   "data": "2018-07-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0635/2018_11_0635_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0635/2018_11_0635_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "f421db094d860af6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-36d73e",
+   "titol": "Conveni de col·laboració entre l'administració de la Generalitat de Catalunya, mitjançant el Departament d'Ensenyament, i l'Ajuntament de Vacarisses, per desenvolupar, en règim d'alternança i amb formació dual, el cicle formatiu de grau superior d'Administració i Finances i el grau formatiu de grau mitjà de Gestió Administrativa a l'Institut de Terrassa, de Terrassa.",
+   "data": "2018-07-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_5_0027/2018_5_0027_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_5_0027/2018_5_0027_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "fb6e201cf704a879",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-6a34cf",
+   "titol": "Conveni de col·laboració amb la Comissió de Dret Animal de l'Il·lustre Col·legi d'Advocats de Terrassa i l'Ajuntament de Vacarisses.",
+   "data": "2018-06-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0112/2018_11_0112_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0112/2018_11_0112_0.pdf",
+   "fitxer": "documents/CVL-2018-6a34cf.md",
+   "pagines": 2,
+   "paraules": 563,
+   "sha256": "86a7b378ed30f5ee",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-63f530",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació de Grallers de Vacarisses.",
+   "data": "2018-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0102/2018_11_0102_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0102/2018_11_0102_0.pdf",
+   "fitxer": "documents/CVL-2018-63f530.md",
+   "pagines": 2,
+   "paraules": 922,
+   "sha256": "84c761f1e569abf8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-e54faa",
+   "titol": "Conveni a formalitzar amb l'Associació Amics de la Natura de Vacarisses per al finançament de les activitats en matèria de prevenció d'incendis.",
+   "data": "2018-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0070/2018_11_0070_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0070/2018_11_0070_0.pdf",
+   "fitxer": "documents/CVL-2018-e54faa.md",
+   "pagines": 3,
+   "paraules": 1000,
+   "sha256": "31b50260ef14f8f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-d2e14f",
+   "titol": "Conveni a formalitzar amb ADF Vacarisses-Rellinars per al finançament de les activitats en matèria de prevenció d'incendis.",
+   "data": "2018-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0069/2018_11_0069_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0069/2018_11_0069_0.pdf",
+   "fitxer": "documents/CVL-2018-d2e14f.md",
+   "pagines": 3,
+   "paraules": 956,
+   "sha256": "8bf42cb2e650ff3b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-37d269",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Terrassa, i els Ajuntaments de Matadepera, Rellinars, Ullastrell, Vacarisses i Viladecavalls, per a la prestació de serveis a persones emprenedores i empreses.",
+   "data": "2018-05-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1280/2018_11_1280_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1280/2018_11_1280_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "2603da6595ffb65f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-a9b854",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Edengats pel finançament de l'alimentació, vigilància i control de la natalitat en les colònies de gats al municipi de Vacarisses.",
+   "data": "2018-05-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0146/2018_11_0146_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0146/2018_11_0146_0.pdf",
+   "fitxer": "documents/CVL-2018-a9b854.md",
+   "pagines": 4,
+   "paraules": 1568,
+   "sha256": "ad12261cf48f5657",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-10b522",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses per al desenvolupament del Programa ENFEINA'T, convocatòria 2017.",
+   "data": "2018-05-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0065/2018_11_0065_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0065/2018_11_0065_0.pdf",
+   "fitxer": "documents/CVL-2018-10b522.md",
+   "pagines": 5,
+   "paraules": 2115,
+   "sha256": "923c915d1eb5ee13",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-97c8c1",
+   "titol": "Addenda al Conveni de col·laboració regulador del finançament de la contractació del personal destinat a l'EAIA entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses, per a l'any 2017.",
+   "data": "2018-05-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0081/2018_11_0081_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0081/2018_11_0081_0.pdf",
+   "fitxer": "documents/CVL-2018-97c8c1.md",
+   "pagines": 2,
+   "paraules": 810,
+   "sha256": "3ceb8d4e1e36ad8d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-d5905c",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Esbart Dansaire de Vacarisses.",
+   "data": "2018-04-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0076/2018_11_0076_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0076/2018_11_0076_0.pdf",
+   "fitxer": "documents/CVL-2018-d5905c.md",
+   "pagines": 2,
+   "paraules": 924,
+   "sha256": "d0ccc9bf406fdbe7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-ee09f6",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Cor de Vacarisses.",
+   "data": "2018-04-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0030/2018_11_0030_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0030/2018_11_0030_0.pdf",
+   "fitxer": "documents/CVL-2018-ee09f6.md",
+   "pagines": 2,
+   "paraules": 907,
+   "sha256": "7c88759d83081e9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-330d69",
+   "titol": "Conveni marc de col·laboració entre la Diputació de Barcelona i els ajuntaments de Collbató, Castellolí, el Bruc, Sant Salvador de Guardiola, Marganell, Monistrol de Montserrat, Sant Vicenç de Castellet, Castellbell i el Vilar, Vacarisses, Viladecavalls, Ullastrell, Rellinars, Esparreguera, Olesa de Montserrat, Abrera i Castellgalí, pel desenvolupament de les diverses actuacions conduents al desenvolupament del Parc Rural del Montserrat.",
+   "data": "2018-04-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1463/2018_11_1463_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1463/2018_11_1463_0.pdf",
+   "fitxer": "documents/CVL-2018-330d69.md",
+   "pagines": 12,
+   "paraules": 4053,
+   "sha256": "6a9298791ec236e7",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-d05fa7",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses per al desenvolupament del Programa Treball i Formació, convocatòria 2017.",
+   "data": "2018-04-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0067/2018_11_0067_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0067/2018_11_0067_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "5799a0672ffe689f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-fff6a5",
+   "titol": "Conveni  que es formalitza amb l'Associació de la Gent gran de Vacarisses per al finançament de les activitats en matèria de Gent Gran.",
+   "data": "2018-03-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0028/2018_11_0028_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0028/2018_11_0028_0.pdf",
+   "fitxer": "documents/CVL-2018-fff6a5.md",
+   "pagines": 2,
+   "paraules": 886,
+   "sha256": "621a876bc8409dc1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-051607",
+   "titol": "Conveni a formalitzar amb la Fundació Torre del Palau per al finançament de l'ajut a estudiants del tercer món.",
+   "data": "2018-03-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0029/2018_11_0029_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0029/2018_11_0029_0.pdf",
+   "fitxer": "documents/CVL-2018-051607.md",
+   "pagines": 2,
+   "paraules": 861,
+   "sha256": "e10490bb60be12df",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-ee967d",
+   "titol": "Conveni de col·laboració cultural entre la Fundació del Gran Teatre del Liceu, i l'Ajuntament de Vacarisses.",
+   "data": "2018-01-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0078/2018_11_0078_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0078/2018_11_0078_0.pdf",
+   "fitxer": "documents/CVL-2018-ee967d.md",
+   "pagines": 4,
+   "paraules": 1653,
+   "sha256": "6cf3788254c931e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-cf5cf6",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses per al desenvolupament de la Xarxa d'Impulsors del Programa de Garantia Juvenil, que promou el Servei Públic d'Ocupació de Catalunya.",
+   "data": "2018-01-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0442/2018_11_0442_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0442/2018_11_0442_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "a120877555431050",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-96bbc2",
+   "titol": "Conveni de col·laboració amb la Fundació Daina relatiu a la recollida d'animals de companyia en el terme municipal de Vacarisses.",
+   "data": "2018-01-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0075/2018_11_0075_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0075/2018_11_0075_0.pdf",
+   "fitxer": "documents/CVL-2018-96bbc2.md",
+   "pagines": 4,
+   "paraules": 1445,
+   "sha256": "09aa2156b45a8ed6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-7242dc",
+   "titol": "Conveni col·laboració entre el Consell Comarcal del Vallès Occidental i l l'Ajuntament de Vacarisses per al desenvolupament de la Xarxa d'Impulsors que promou el Servei Públic d'Ocupació de Catalunya.",
+   "data": "2018-01-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0064/2018_11_0064_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0064/2018_11_0064_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "e67fe827d6c6c9a3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-e85ad8",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i Marc Roca Verdaguer per a dinamitzar el comerç local i els professionals.",
+   "data": "2017-12-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0427/2017_11_0427_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0427/2017_11_0427_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "7bcd28475f535233",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-aaeeaf",
+   "titol": "Conveni a formalitzar amb l'Associació Amics de la Natura per al finançament de les activitats en matèria de prevenció d'incendis.",
+   "data": "2017-12-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0430/2017_11_0430_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0430/2017_11_0430_0.pdf",
+   "fitxer": "documents/CVL-2017-aaeeaf.md",
+   "pagines": 3,
+   "paraules": 975,
+   "sha256": "8ec1529ed859af60",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-9cfde8",
+   "titol": "Conveni a formalitzar amb l'ADF Vacarisses-Rellinars per al finançament de les activitats en matèria de prevenció d'incendis.",
+   "data": "2017-12-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0426/2017_11_0426_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0426/2017_11_0426_0.pdf",
+   "fitxer": "documents/CVL-2017-9cfde8.md",
+   "pagines": 2,
+   "paraules": 870,
+   "sha256": "25023e6fddd6bfb8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-6033d3",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses per al finançament anual del pla local de joventut com estableix la fitxa 43 del contracte programa 2017.",
+   "data": "2017-12-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0429/2017_11_0429_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0429/2017_11_0429_0.pdf",
+   "fitxer": "documents/CVL-2017-6033d3.md",
+   "pagines": 5,
+   "paraules": 2293,
+   "sha256": "d5b1a5c5bdf84e78",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-cb23bb",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses en matèria de transport escolar no obligatori, curs 2017-2018.",
+   "data": "2017-11-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0335/2017_11_0335_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0335/2017_11_0335_0.pdf",
+   "fitxer": "documents/CVL-2017-cb23bb.md",
+   "pagines": 4,
+   "paraules": 1437,
+   "sha256": "4e969d1eb1c8bcd7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-12e027",
+   "titol": "Conveni a formalitzar amb l'Associació de la Gent Gran de Vacarisses per al finançament de les activitats en matèria de Gent Gran.",
+   "data": "2017-11-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0269/2017_11_0269_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0269/2017_11_0269_0.pdf",
+   "fitxer": "documents/CVL-2017-12e027.md",
+   "pagines": 3,
+   "paraules": 852,
+   "sha256": "09fe3f0220dc344b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-b06625",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Vacarisses amb la Marató.",
+   "data": "2017-11-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0310/2017_11_0310_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0310/2017_11_0310_0.pdf",
+   "fitxer": "documents/CVL-2017-b06625.md",
+   "pagines": 4,
+   "paraules": 1120,
+   "sha256": "a8b3a2b7b7e62852",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-afa6bb",
+   "titol": "Conveni col.laboració entre l'Ajuntament de Vacarisses i  Amics Solidaris de Vacarisses.",
+   "data": "2017-10-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0215/2017_11_0215_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0215/2017_11_0215_0.pdf",
+   "fitxer": "documents/CVL-2017-afa6bb.md",
+   "pagines": 3,
+   "paraules": 1061,
+   "sha256": "03fd7e94a1550216",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-b2335c",
+   "titol": "Annex 1 al Conveni marc referit a la col·laboració per a la redacció d'un Pla Local de Seguretat Viària per a l'Ajuntament de Vacarisses.",
+   "data": "2017-10-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0066/2017_5_0066_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0066/2017_5_0066_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "dc6fdcfee007efdd",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-499575",
+   "titol": "Conveni de col·laboració de la Regidoria d'Esports amb el Club Esportiu Vacarisses.",
+   "data": "2017-09-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0200/2017_11_0200_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0200/2017_11_0200_0.pdf",
+   "fitxer": "documents/CVL-2017-499575.md",
+   "pagines": 9,
+   "paraules": 4695,
+   "sha256": "85345a6a3abc1b8f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-6de6ba",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Edengats pel finançament de l'alimentació, vigilància i control de la natalitat en les colònies de gats del municipi de Vacarisses.",
+   "data": "2017-09-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0214/2017_11_0214_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0214/2017_11_0214_0.pdf",
+   "fitxer": "documents/CVL-2017-6de6ba.md",
+   "pagines": 3,
+   "paraules": 916,
+   "sha256": "db1d57b786cf6d90",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-362561",
+   "titol": "Conveni de col·laboració entre l'Associació El Llibre de la Vida i l'Ajuntament de Vacarisses.",
+   "data": "2017-07-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0071/2017_11_0071_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0071/2017_11_0071_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 1054,
+   "sha256": "81f26d43f859dd95",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-be783c",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Ensenyament, i l'Ajuntament de Vacarisses per al projecte Tast d'Oficis, en el marc de les mesures específiques d'atenció a la diversitat dels alumnes de l'educació secundària obligatòria del municipi.",
+   "data": "2017-06-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0155/2017_5_0155_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0155/2017_5_0155_0.pdf",
+   "fitxer": "documents/CVL-2017-be783c.md",
+   "pagines": 5,
+   "paraules": 2095,
+   "sha256": "b9f1bc23902423d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-3b6d35",
+   "titol": "Conveni de col·laboració entre l'Agència Catalana de l'Aigua i l'Ajuntament de Vacarisses d'ampliació de trams del cànon de l'aigua d'acord amb l'article 16 del Decret 103/2000, de 6 de març.",
+   "data": "2017-05-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0019/2017_5_0019_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0019/2017_5_0019_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "29586b3202b894c6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-1c6f20",
+   "titol": "Conveni d'encàrrec de gestió de prestació de serveis mínims de salut pública de competència municipal entre el Departament de Salut i l'Ajuntament de Vacarisses.",
+   "data": "2017-05-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0020/2017_5_0020_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0020/2017_5_0020_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "b5e31cfbe2559aa4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-4ceaa8",
+   "titol": "Model de Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses per al desenvolupament del Programa Treball i Formació, convocatòria 2016.",
+   "data": "2017-03-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0039/2017_11_0039_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0039/2017_11_0039_0.pdf",
+   "fitxer": "documents/CVL-2017-4ceaa8.md",
+   "pagines": 5,
+   "paraules": 1998,
+   "sha256": "2f0225cb2edaef58",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-cae4de",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Terrassa, Ajuntament de Matadepera, Rellinars, Ullastrell, Vacarisses i Viladecavalls, per la prestació de serveis a persones emprenedores i empreses.",
+   "data": "2017-02-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0201/2017_11_0201_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0201/2017_11_0201_0.pdf",
+   "fitxer": "documents/CVL-2017-cae4de.md",
+   "pagines": 5,
+   "paraules": 1426,
+   "sha256": "59604e3ddeb65ff2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-3cd731",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses per al desenvolupament de la Xarxa d'Impulsor del Programa de Garantia Juvenil, que promou el Servei Públic d'Ocupació de Catalunya",
+   "data": "2017-02-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0424/2017_11_0424_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0424/2017_11_0424_0.pdf",
+   "fitxer": "documents/CVL-2017-3cd731.md",
+   "pagines": 4,
+   "paraules": 1373,
+   "sha256": "415b1575ca2c4dae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-7cf99f",
+   "titol": "Conveni de col.laboració entre la Diputació de Barcelona i l'Ajuntament de Vacarisses, per a la posada a disposició i utilització de la Plataforma Telemàtica XALOC.",
+   "data": "2017-02-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0069/2017_11_0069_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0069/2017_11_0069_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 0,
+   "sha256": "a513e721e6e5e81e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-8311fd",
+   "titol": "Primera addenda de pròrroga de vigència i de revisió de pressupost al Conveni formalitzat el 5 de febrer de 2016 entre el Departament de Territori i Sostenibilitat de l'Administració de la Generalitat de Catalunya, l'Autoritat del Transport Metropolità, l'Ajuntament de Vacarisses i l'empresa Transports Generals d'Olesa, SAU per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera a Vacarisses.",
+   "data": "2017-01-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0018/2017_5_0018_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_5_0018/2017_5_0018_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "7aa34f8640f2fe33",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-3ff35f",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Vacarisses, en matèria de transport escolar no obligatori, curs 2016-2017.",
+   "data": "2017-01-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1273/2017_11_1273_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_1273/2017_11_1273_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "bc0fc668894fc395",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2017-f8d890",
+   "titol": "Conveni de col·laboració cultural entre la Fundació del Gran Teatre del Liceu i l'Ajuntament de Vacarisses.",
+   "data": "2017-01-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0212/2017_11_0212_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2017/2017_11_0212/2017_11_0212_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "d5760f70ffa855f1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-e18425",
+   "titol": "Acta del Conveni de  cooperació i col·laboració entre la Diputació de Barcelona i l'Ajuntament de Vacarisses per a la realització de serveis d'informació al Parc Natural de Sant Llorenç del Munt i l'Obac.",
+   "data": "2016-12-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0217/2016_11_0217_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0217/2016_11_0217_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "b76e1f9506b45efa",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-df27d1",
+   "titol": "Conveni Marc de col·laboració entre el Servei Català de Trànsit i l'Ajuntament de Vacarisses en matèria de Seguretat Viària.",
+   "data": "2016-11-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0607/2016_5_0607_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0607/2016_5_0607_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "b68514e908c2d69a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-1e8e3c",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament de Vacarisses, per a la cessió d'un vehicle policial.",
+   "data": "2016-11-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0261/2016_5_0261_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0261/2016_5_0261_0.pdf",
+   "fitxer": "documents/CVL-2016-1e8e3c.md",
+   "pagines": 2,
+   "paraules": 124,
+   "sha256": "76afc79ec5c9872d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-aab1fc",
+   "titol": "Conveni de col·laboració de la Regidoria d'Esports amb el Club Esportiu Vacarisses, 2016.",
+   "data": "2016-09-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0165/2016_11_0165_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0165/2016_11_0165_0.pdf",
+   "fitxer": "documents/CVL-2016-aab1fc.md",
+   "pagines": 9,
+   "paraules": 4607,
+   "sha256": "d8079681648ddba1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-549906",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Edengats pel finançament de l'alimentació, vigilància i control de la natalitat en les colònies de gats del municipi de Vacarisses.",
+   "data": "2016-08-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0135/2016_11_0135_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0135/2016_11_0135_0.pdf",
+   "fitxer": "documents/CVL-2016-549906.md",
+   "pagines": 3,
+   "paraules": 958,
+   "sha256": "7e700b51b422da1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-a1028b",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i la Colla Geganters de Vacarisses.",
+   "data": "2016-07-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0132/2016_11_0132_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0132/2016_11_0132_0.pdf",
+   "fitxer": "documents/CVL-2016-a1028b.md",
+   "pagines": 3,
+   "paraules": 1102,
+   "sha256": "8e4d27dad03c64a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-e36c62",
+   "titol": "Conveni a formalitzar amb l'Associació de la Gent gran de Vacarisses per al finançament de les activitats en matèria de Gent Gran.",
+   "data": "2016-07-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0134/2016_11_0134_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0134/2016_11_0134_0.pdf",
+   "fitxer": "documents/CVL-2016-e36c62.md",
+   "pagines": 2,
+   "paraules": 862,
+   "sha256": "31827ef2dd6535cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-ecae98",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació de Joves del Ventaiol.",
+   "data": "2016-06-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0163/2016_11_0163_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0163/2016_11_0163_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "cdfeaeaf0579b0f6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-2d7e71",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i la Coordinadora d'Entitats de Vacarisses per la Baixada de la Vaca.",
+   "data": "2016-05-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0133/2016_11_0133_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0133/2016_11_0133_0.pdf",
+   "fitxer": "documents/CVL-2016-2d7e71.md",
+   "pagines": 3,
+   "paraules": 998,
+   "sha256": "13797eea838578f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-955261",
+   "titol": "Conveni específic entre la Universitat Autònoma de Barcelona i l'Ajuntament de Vacarisses.",
+   "data": "2016-05-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0160/2016_11_0160_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0160/2016_11_0160_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "0f8aa84f18204c51",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-72352c",
+   "titol": "Conveni de col·laboració entre el Consorci per a la Gestió de Residus del Vallès Occidental i l'Ajuntament de Vacarisses per la prestació del servei de deixalleria mòbil.",
+   "data": "2016-05-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0339/2016_11_0339_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0339/2016_11_0339_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "6a71c89ce6290f25",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-e7f123",
+   "titol": "Conveni a formalitzar amb l'Associació Amics de la Natura per al finançament de les activitats en matèria de prevenció d'incendis.",
+   "data": "2016-04-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0164/2016_11_0164_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0164/2016_11_0164_0.pdf",
+   "fitxer": "documents/CVL-2016-e7f123.md",
+   "pagines": 3,
+   "paraules": 975,
+   "sha256": "ecb6ddb7d42d6ac1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-c066af",
+   "titol": "Conveni a formalitzar amb l'ADF Vacarisses-Rellinars per al finançament de les activitats en matèria de prevenció d'incendis.",
+   "data": "2016-04-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0340/2016_11_0340_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0340/2016_11_0340_0.pdf",
+   "fitxer": "documents/CVL-2016-c066af.md",
+   "pagines": 2,
+   "paraules": 868,
+   "sha256": "026cf7a835312eab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-bf38a5",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Cor de Vacarisses.",
+   "data": "2016-04-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0338/2016_11_0338_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0338/2016_11_0338_0.pdf",
+   "fitxer": "documents/CVL-2016-bf38a5.md",
+   "pagines": 3,
+   "paraules": 926,
+   "sha256": "90eccfc5739df412",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-30094e",
+   "titol": "Conveni entre el Departament de Territori i Sostenibilitat de l'Administració de la Generalitat de Catalunya, l'Autoritat del Transport Metropolità (ATM), l'Ajuntament de Vacarisses i l'empresa Transports Generals d'Olesa, SAU per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera a Vacarisses.",
+   "data": "2016-02-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0167/2016_5_0167_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_5_0167/2016_5_0167_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "7522d5cef0c0037e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-805177",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i Televida Serveis Sociosanitaris SLU per a la custòdia de claus.",
+   "data": "2016-01-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0161/2016_11_0161_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0161/2016_11_0161_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "91fb135ee1f02ac9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2016-660fe1",
+   "titol": "Conveni de col·laboració amb la Fundació Daina per la defensa dels animals i la natura i l'Ajuntament de Vacarisses relatiu a la recollida d'animals de companyia en el terme municipal.",
+   "data": "2016-01-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0357/2016_11_0357_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2016/2016_11_0357/2016_11_0357_0.pdf",
+   "fitxer": "documents/CVL-2016-660fe1.md",
+   "pagines": 3,
+   "paraules": 1007,
+   "sha256": "adf77768f7fa193d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2015-4a530a",
+   "titol": "Conveni a formalitzar amb l'Associació Amics de la Natura de Vacarisses per al finançament de les activitats en matèria de prevenció d'incendis",
+   "data": "2015-11-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0011/2015_11_0011_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0011/2015_11_0011_0.pdf",
+   "fitxer": "documents/CVL-2015-4a530a.md",
+   "pagines": 3,
+   "paraules": 983,
+   "sha256": "1a953f169e2886fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2015-37a1e4",
+   "titol": "Conveni de col·laboració per Càritas Parroquial-Rebost Solidari entre l'Ajuntament de Vacarisses i la Parròquia de Sant Pere de Vacarisses.",
+   "data": "2015-10-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0012/2015_11_0012_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0012/2015_11_0012_0.pdf",
+   "fitxer": "documents/CVL-2015-37a1e4.md",
+   "pagines": 3,
+   "paraules": 1046,
+   "sha256": "21b5f79e8dcba1c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2015-750795",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Vacarisses amb la Marató.",
+   "data": "2015-10-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0014/2015_11_0014_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0014/2015_11_0014_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "1c94469a6210a4fe",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2015-239f76",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Colla Gegantera de Vacarisses.",
+   "data": "2015-07-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0010/2015_11_0010_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0010/2015_11_0010_0.pdf",
+   "fitxer": "documents/CVL-2015-239f76.md",
+   "pagines": 3,
+   "paraules": 970,
+   "sha256": "e1fed07445be8d37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2015-696773",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vacarisses i l'Associació Edengats pel finançament de l'alimentació, vigilància i control de la natalitat en les colònies de gats del municipi de Vacarisses.",
+   "data": "2015-06-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0005/2015_11_0005_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0005/2015_11_0005_0.pdf",
+   "fitxer": "documents/CVL-2015-696773.md",
+   "pagines": 3,
+   "paraules": 964,
+   "sha256": "129840d3b0c3996e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2015-639ead",
+   "titol": "Conveni a formalitzar amb l'ADF Vacarisses-Rellinars per al finançament de les activitats en matèria de prevenció d'incendis.",
+   "data": "2015-05-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0013/2015_11_0013_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2015/2015_11_0013/2015_11_0013_0.pdf",
+   "fitxer": "documents/CVL-2015-639ead.md",
+   "pagines": 2,
+   "paraules": 907,
+   "sha256": "4792afe17f3ba1ff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2012-df0be1",
+   "titol": "Conveni cooperació i col·laboració amb la Diputació de Barcelona, per a la realització de serveis d'informació al Parc Natural de Sant Llorenç del Munt i l'Obac.",
+   "data": "2012-05-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2012/2012_11_0001/2012_11_0001_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2012/2012_11_0001/2012_11_0001_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "898e93083d9f8807",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-1998-2bca68",
+   "titol": "Conveni de col·laboració regulador del finançament de la contractació del personal destinat a l'EAIA.",
+   "data": "1998-03-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/1998/1998_11_0001/1998_11_0001_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/1998/1998_11_0001/1998_11_0001_0.pdf",
+   "fitxer": "documents/CVL-1998-2bca68.md",
+   "pagines": 9,
+   "paraules": 2450,
+   "sha256": "5eb543232ee23498",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
