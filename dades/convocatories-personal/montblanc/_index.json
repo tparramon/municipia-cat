@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 391,
-  "amb_text": 358,
+  "total": 393,
+  "amb_text": 359,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 17,
-  "errors": 9,
-  "pagines": 1938,
+  "errors": 10,
+  "pagines": 1946,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-632245",
@@ -7846,6 +7846,46 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/128619",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2014-a4b2f6",
+   "titol": "2 places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPT 214)",
+   "data": "2014-09-17",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140917&anyp=2014&num=09546&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140917&anyp=2014&num=09546&v=i",
+   "fitxer": "documents/CP-2014-a4b2f6.md",
+   "pagines": 8,
+   "paraules": 6663,
+   "sha256": "c564bc75f6bdc0ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/128619",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2011-4033b9",
+   "titol": "2 places d'Auxiliar administratiu — Oferta pública (BOPT 215)",
+   "data": "2011-09-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/09/20110917/BOPT_20110917_006_006.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/09/20110917/BOPT_20110917_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/09/20110917/BOPT_20110917_006_006.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   }
  ]
