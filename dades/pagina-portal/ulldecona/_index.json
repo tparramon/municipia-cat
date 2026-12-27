@@ -14,21 +14,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 147,
+  "total": 148,
   "pagines": 135,
   "pagines_text": 50,
-  "documents": 12,
-  "documents_text": 12,
+  "documents": 13,
+  "documents_text": 13,
   "sense_text": 85,
   "errors": 0,
-  "paraules": 928545,
+  "paraules": 1327782,
   "actualitzat": "2026-12-26",
   "seccions_amb_data": 42,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-12-14",
   "seccions_propies_amb_data": 14,
   "actualitzat_extern": "2026-12-26",
-  "pagines_pdf": 1870
+  "pagines_pdf": 2924
  },
  "documents": [
   {
@@ -2406,8 +2406,27 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e9257c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a0e109",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43156",
+   "titol": "Actes de les Juntes de Govern Local mandat 2019/2023",
+   "url": "http://ulldecona.cat/transparencia2019_2023/30_JuntesGovernLocal/JuntesGovernLocal_Mandat2019-2023.pdf",
+   "data": "2019",
+   "pdf": "http://ulldecona.cat/transparencia2019_2023/30_JuntesGovernLocal/JuntesGovernLocal_Mandat2019-2023.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 399237,
+   "pagines": 1054,
+   "extraccio": "text-natiu",
+   "sha256": "bc391e5eb35288d52da4893c71168946b77a79b46e6983f5b8f369df51e375ed",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 21 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a0e109.md"
   }
  ],
- "pendents": 1038,
+ "pendents": 1037,
  "en_curs": true
 }
