@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/in
 data: "2026-06-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 123
+paraules: 120
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Com es poden exercir o defensar els drets?
 
@@ -30,5 +30,3 @@ Els drets que acabem d’enumerar es poden exercir adreçant una sol·licitud a 
 - [Exercici del dret a la portabilitat de les dades](https://seu-e.cat/ca/web/latalladademporda/tramits-i-gestions/-/tramits/tramit/14978140?p_auth=9LOMI13k)
 
 Si no s’ha obtingut resposta satisfactòria en l’exercici dels drets és possible presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades, per mitjà dels formularis o altres canals accessibles des de la seva web ([www.apdcat.gencat.cat](https://apdcat.gencat.cat/ca/inici)).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

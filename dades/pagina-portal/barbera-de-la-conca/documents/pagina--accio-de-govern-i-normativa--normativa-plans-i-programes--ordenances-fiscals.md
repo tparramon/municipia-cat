@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/barberadelaconca/govern-obert-i-transparencia/acc
 data: "2026-12-10"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 255
+paraules: 315
 extraccio: "html"
 motor: "6"
 ---
@@ -52,3 +52,9 @@ Ordenança fiscal número 25.- [Impost sobre activitats econòmiques](https://se
 [Ordenança reguladora fiscal i d’ús funcional de la pista de pàdel de Barberà de la Conca](https://seu-e.cat/documents/653289/8643368/Ordenan%C3%A7a+reguladora+fiscal+i+d%E2%80%99%C3%BAs+funcional+de+la+pista+de+p%C3%A0del+de+Barber%C3%A0+de+la+Conca.pdf/8f0c6519-6212-4875-9251-650b2c4952c7)
 
 [Ordenança general reguladora dels preus públics](https://seu-e.cat/documents/653289/8643368/ORDENAN%C3%87A+GENERAL+PREUS+P%C3%9ABLICS+05-06-2014.pdf/81fbbd21-faec-4ceb-ac4e-bd8643296cd2)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22337689) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20556519) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18359976) | True |

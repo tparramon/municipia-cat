@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/ge
 data: "2026-10-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 47
+paraules: 44
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Any 2026
 
@@ -28,5 +28,3 @@ Any 2025
 - [Execució pressupostària 3r trimestre 2025. ](https://seu-e.cat/documents/2039753/21506034/Execuci%C3%B3+pressupost%C3%A0ria+3r+trimestre+2025.pdf/8a1c33df-aa58-4b45-8390-af6cf95ba71b)
 
 - [Execució pressupostària 4t trimestre 2025. ](https://seu-e.cat/documents/2039753/21506034/Execuci%C3%B3+pressupost%C3%A0ria+4t+trimestre+2025.pdf/e6d58318-4b11-46f9-adc8-3b2ea62e5874)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/montoliudelleida/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -115,46 +115,6 @@
    }
   },
   {
-   "id": "OF-2024-727649",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 20, a taxa per la prestació del servei de recollida, transport i tractament de residus domèstics (BOPL 249)",
-   "data": "2024-12-30",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010963.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010963.pdf",
-   "fitxer": "documents/OF-2024-727649.md",
-   "pagines": 6,
-   "paraules": 3106,
-   "sha256": "a3dd2379af6df690",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 6,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18339664",
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-RESIDUS": [
-      "20"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "definitiva",
-    "detall": "OF núm. 20, a taxa per la prestació del servei de recollida, transport i tractament de residus domèstics",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 249
-    }
-   }
-  },
-  {
    "id": "OF-2024-1771ab",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm.13, taxa d'aigua (BOPL 249)",
    "data": "2024-12-30",
@@ -189,6 +149,46 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm.13, taxa d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 249
+    }
+   }
+  },
+  {
+   "id": "OF-2024-727649",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 20, a taxa per la prestació del servei de recollida, transport i tractament de residus domèstics (BOPL 249)",
+   "data": "2024-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010963.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/249/2024249010963.pdf",
+   "fitxer": "documents/OF-2024-727649.md",
+   "pagines": 6,
+   "paraules": 3106,
+   "sha256": "a3dd2379af6df690",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18339664",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 20, a taxa per la prestació del servei de recollida, transport i tractament de residus domèstics",
     "butlleti": {
      "nom": "BOPL",
      "num": 249
@@ -355,6 +355,46 @@
    }
   },
   {
+   "id": "OF-2025-f17294",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la prestació de serveis i la realització d'activitats esportives (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010997.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010997.pdf",
+   "fitxer": "documents/OF-2025-f17294.md",
+   "pagines": 3,
+   "paraules": 1098,
+   "sha256": "1e54e68285c03d81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20592735",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESPORTS": [
+      "21"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Taxa per la prestació de serveis i la realització d'activitats esportives",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
    "id": "OF-2025-e57bbe",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 13, taxa de subministrament d'aigua. Article 6 (BOPL 247)",
    "data": "2025-12-30",
@@ -430,46 +470,6 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 13, taxa de subministrament d'aigua. Article 8",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 247
-    }
-   }
-  },
-  {
-   "id": "OF-2025-f17294",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la prestació de serveis i la realització d'activitats esportives (BOPL 247)",
-   "data": "2025-12-30",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010997.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010997.pdf",
-   "fitxer": "documents/OF-2025-f17294.md",
-   "pagines": 3,
-   "paraules": 1098,
-   "sha256": "1e54e68285c03d81",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 3,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20592735",
-   "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-ESPORTS": [
-      "21"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "Taxa per la prestació de serveis i la realització d'activitats esportives",
     "butlleti": {
      "nom": "BOPL",
      "num": 247

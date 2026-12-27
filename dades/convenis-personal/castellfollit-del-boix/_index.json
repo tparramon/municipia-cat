@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "08059",
+  "nom": "Castellfollit del Boix",
+  "comarca": "Bages",
+  "provincia": "Barcelona",
+  "web": "https://www.castellfollitdelboix.cat",
+  "slug_portal": "castellfollitdelboix"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/castellfollitdelboix/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 30,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2018-fa5595",
+   "titol": "Ajuntament de Castellfollit del Boix, personal laboral",
+   "data": "2018-06-13",
+   "url": "https://cido.diba.cat/convenis_collectius/7885546",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&06/062018000199.pdf&1&9d3d1ba8442e037c465f2391dd38bd6c6597b6058017775766ed36afda32234c",
+   "fitxer": "documents/CV-2018-fa5595.md",
+   "pagines": 30,
+   "paraules": 16134,
+   "sha256": "e6367396df2de0bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

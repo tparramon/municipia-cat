@@ -20,7 +20,7 @@
    "exercici": 2025
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 161,
-  "publicacions": 6,
-  "publicacions_text": 6,
-  "amb_text": 6
+  "pagines": 176,
+  "publicacions": 7,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2024,
@@ -253,6 +253,51 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i OF núm. 13, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-057f15",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i OF núm. 13, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPB 0)",
+   "data": "2026-12-21",
+   "url": "http://bop.diba.cat/anunci/4028020",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028020",
+   "fitxer": "documents/OF-2026-057f15.md",
+   "pagines": 15,
+   "paraules": 7302,
+   "sha256": "4bbe4bf86346a0e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22360335",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 7, taxa per la prestació del servei de gestió de residus municipals i OF núm. 13, taxa per la prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local",
     "butlleti": {

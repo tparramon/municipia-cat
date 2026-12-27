@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/pa
 data: "2026-07-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 150
+paraules: 147
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Sí. El lloguer de la barbacoa s'ha de sol·licitar mitjançant una[ instància genèrica](https://seu-e.cat/ca/web/latalladademporda/tramits-i-gestions/-/tramits/tramit/13856723?p_auth=BEmP4afh) i té un cost de 15€.
 
@@ -30,5 +30,3 @@ L'horari d'atenció de l'arquitecte és els dijous al matí. Per concertar una c
 - Quan es cobrarà el rebut de l'IBI/IVTM?
 
 Per consultar el calendari de cobrament de l'IBI i l'IVTM, podeu clicar [aquí](https://www.baixemporda.cat/ca/arees/recaptacio/calendari-del-contribuent/). Per canviar el número de compte, podeu consultar la informació [aquí](https://www.baixemporda.cat/ca/arees/recaptacio/impresos-i-models/).
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

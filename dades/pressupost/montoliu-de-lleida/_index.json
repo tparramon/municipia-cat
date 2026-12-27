@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/montoliudelleida/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-26",
  "resum": {
   "total": 182,
   "amb_text": 180,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 234,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-591af6",
@@ -2649,10 +2651,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/296277"
   },
   {
-   "id": "PR-2007-2cb154",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 1/07 (BOPL 148)",
+   "id": "PR-2007-b53d9d",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de suplement de crèdit — 1/07 (BOPL 148)",
    "data": "2007-10-18",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_026_026.pdf&519111da9023069cda6b839faaa1281e77adcde0bca27cfd83e644cf9516087f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_026_026.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2660,7 +2662,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_026_026.pdf&519111da9023069cda6b839faaa1281e77adcde0bca27cfd83e644cf9516087f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/10/20071018/BOPL_20071018_026_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2687,10 +2689,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/197513"
   },
   {
-   "id": "PR-2007-84e34c",
+   "id": "PR-2007-cb05dd",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de modificació de crèdit — 2/06 (BOPL 113)",
    "data": "2007-08-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_035_036.pdf&1769311521ac201ad4a5976b839db667756797f02213afaa41fad05a231a1045",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_035_036.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2698,7 +2700,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_035_036.pdf&1769311521ac201ad4a5976b839db667756797f02213afaa41fad05a231a1045 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_035_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070807/BOPL_20070807_035_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

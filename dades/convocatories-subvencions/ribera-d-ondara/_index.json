@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25905",
+  "nom": "Ribera d'Ondara",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://www.ajriberaondara.net",
+  "slug_portal": "riberadondara"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/riberadondara/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-26",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 3,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2026-7d1fe3",
+   "titol": "Ajuts per als cursos acadèmics 2024-2025 i 2025-2026",
+   "data": "2026-05-19",
+   "url": "https://cido.diba.cat/subvencions/21606376",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/93/20269303966.pdf",
+   "fitxer": "documents/CS-2026-7d1fe3.md",
+   "pagines": 2,
+   "paraules": 682,
+   "sha256": "2c60ad37ac74acad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2024-3d7fa8",
+   "titol": "Ajut de transport escolar per a l'alumnat d'ensenyaments postobligatoris, curs 2023-2024",
+   "data": "2024-09-13",
+   "url": "https://cido.diba.cat/subvencions/18054590",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/178/202417807408.pdf",
+   "fitxer": "documents/CS-2024-3d7fa8.md",
+   "pagines": 1,
+   "paraules": 327,
+   "sha256": "30214157e4b711fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2023-c23987",
+   "titol": "Ajuts econòmics adreçats a l'alumnat d'ensenyaments postobligatoris, curs 2022-2023",
+   "data": "2023-05-04",
+   "url": "https://cido.diba.cat/subvencions/15072122",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

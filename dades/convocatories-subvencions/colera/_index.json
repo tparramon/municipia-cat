@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "17054",
+  "nom": "Colera",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.colera.cat",
+  "slug_portal": "colera"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/colera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 1,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2020-f795e7",
+   "titol": "Ajuts escolars als alumnes d'educació secundària obligatòria del municipi, curs 2020-2021",
+   "data": "2020-12-04",
+   "url": "https://cido.diba.cat/subvencions/10789429",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/10789429 (https://ssl4.ddgi.cat/bopV1/pdf/2020/205/202020507592.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2019-f290fc",
+   "titol": "Ajuts escolars als alumnes d'educació secundària obligatòria del municipi, curs 2019-2020",
+   "data": "2019-11-19",
+   "url": "https://cido.diba.cat/subvencions/9309944",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=859557&type=01&language=ca_ES",
+   "fitxer": "documents/CS-2019-f290fc.md",
+   "pagines": 1,
+   "paraules": 176,
+   "sha256": "e4b24e941e80d3af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

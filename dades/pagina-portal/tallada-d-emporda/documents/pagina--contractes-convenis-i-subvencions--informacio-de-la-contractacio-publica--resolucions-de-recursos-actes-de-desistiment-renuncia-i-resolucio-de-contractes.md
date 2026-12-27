@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/latalladademporda/govern-obert-i-transparencia/co
 data: "2026-06-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 86
+paraules: 83
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de la Tallada no disposa de resolucions dels recursos presentats en relació als procediments de contractació, tal com estableix l’article 13.1.i de la LTC , i que poden ser especials, qüestions de nul·litat, resolucions judicials, o actes de desistiment, renúncia i resolució dels contractes.
 
@@ -22,5 +22,3 @@ Podeu consultar la informació aquí:
 - [Plataforma de serveis de Contractació Públic de Catalunya](https://contractaciopublica.gencat.cat/ecofin_pscp/AppJava/search.pscp?reqCode=start&set-locale=ca_ES) - Actes de Desestiment i Renúncia.
 
 - [Registre Públic de Contractes de Catalunya](https://governobert.gencat.cat/ca/transparencia/Contractacio/registre-public-de-contractes/).- Resolucions de Contractes.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)

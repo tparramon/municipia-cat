@@ -11,11 +11,15 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 183
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+2026
+
 L'Ajuntament de la Tallada d'Empordà no disposa de càrrecs de confiança ni personal eventual.
 
 Retribucions dels regidors
+
+Legislatura 2023-2027
 
 Aquí pots consultar els[ anuncis d’establiment del règim de dedicacions, retribucions, assistències i indemnitzacions dels regidors](http://ssl4.ddgi.cat/bopV1/pdf/2023/151/202315106606.pdf)[.](https://ssl4.ddgi.cat/bopV1/pdf/2023/151/202315106606.pdf)
 
@@ -32,5 +36,3 @@ La resta de regidors de l'Ajuntament, seran retribuïts si assisteixen a les ses
 • Per assistència a la Comissió Especial de Comptes: 100€, amb un llindar anual màxim de 100€ l’any per regidor.
 
 Els grups polítics municipals no tenen una retribució econòmica anual.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/latalladademporda/indicadors-de-transparencia)
