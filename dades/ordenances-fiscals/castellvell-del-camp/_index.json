@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/castellvelldelcamp/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -82,6 +82,63 @@
     },
     "exercici": 2025,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i 2 sobre taxes",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-4d7c33",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 2 sobre taxes (BOPT 0)",
+   "data": "2024-12-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11761&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11761&v=i",
+   "fitxer": "documents/OF-2024-4d7c33.md",
+   "pagines": 47,
+   "paraules": 15246,
+   "sha256": "d6285ffe7b880d8f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 47,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18333325",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "21"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "3 ordenances fiscals sobre impostos i 2 sobre taxes",
     "butlleti": {
@@ -165,63 +222,6 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 1, impost sobre Béns Immobles",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
-   "id": "OF-2024-4d7c33",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 2 sobre taxes (BOPT 0)",
-   "data": "2024-12-19",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11761&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11761&v=i",
-   "fitxer": "documents/OF-2024-4d7c33.md",
-   "pagines": 47,
-   "paraules": 15246,
-   "sha256": "d6285ffe7b880d8f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 47,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18333325",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "10"
-     ],
-     "TX-CEMENTIRI": [
-      "21"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "3 ordenances fiscals sobre impostos i 2 sobre taxes",
     "butlleti": {
      "nom": "BOPT",
      "num": 0

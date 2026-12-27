@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 423,
   "pagines": 135,
   "pagines_text": 15,
   "documents": 288,
-  "documents_text": 260,
+  "documents_text": 272,
   "sense_text": 120,
-  "errors": 23,
-  "paraules": 2205234,
+  "errors": 11,
+  "paraules": 2302430,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 15,
   "seccions_antigues": 3,
@@ -2192,22 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c34698",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "43042",
-   "titol": "Acta Junta de Govern Local 10.09.2019",
-   "url": "https://seu-e.cat/documents/529187/0/Acta+Junta+de+Govern+Local+10.09.2019/c328cd01-e135-44e4-a96e-5fad71e0a2ac",
-   "pagines": 29,
-   "paraules": 10390,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c34698.md",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/529187/0/Acta+Junta+de+Govern+Local+10.09.2019/c328cd01-e135-44e4-a96e-5fad71e0a2ac"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9b83eb",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2224,19 +2208,20 @@
    "pdf": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+24.09.2019/f197d9a2-deb4-49eb-8140-97b09bc0d0e7"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--781c9e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c34698",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "43042",
-   "titol": "Acta JGL 08.10.19",
-   "url": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+08.10.19/569552a9-6e91-4de0-9444-d2adbc395b77",
-   "pagines": 40,
-   "paraules": 17315,
+   "titol": "Acta Junta de Govern Local 10.09.2019",
+   "url": "https://seu-e.cat/documents/529187/0/Acta+Junta+de+Govern+Local+10.09.2019/c328cd01-e135-44e4-a96e-5fad71e0a2ac",
+   "pagines": 29,
+   "paraules": 10390,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--781c9e.md",
-   "pdf": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+08.10.19/569552a9-6e91-4de0-9444-d2adbc395b77"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c34698.md",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/529187/0/Acta+Junta+de+Govern+Local+10.09.2019/c328cd01-e135-44e4-a96e-5fad71e0a2ac"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--10b7c1",
@@ -2253,6 +2238,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--10b7c1.md",
    "data": "2019",
    "pdf": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+22.10.2019/b04aac5f-3b82-4418-8b93-19bf73257276"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--781c9e",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43042",
+   "titol": "Acta JGL 08.10.19",
+   "url": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+08.10.19/569552a9-6e91-4de0-9444-d2adbc395b77",
+   "pagines": 40,
+   "paraules": 17315,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--781c9e.md",
+   "pdf": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+08.10.19/569552a9-6e91-4de0-9444-d2adbc395b77"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--052283",
@@ -2286,6 +2286,21 @@
    "pdf": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+19.11.19/33837e7a-7c33-4dc7-9331-50373df2809b"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--290329",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43042",
+   "titol": "Acta JGL 19.12.19",
+   "url": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+19.12.19/07fc747c-66af-4c07-ab32-a4a73865e186",
+   "pagines": 27,
+   "paraules": 8935,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--290329.md",
+   "pdf": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+19.12.19/07fc747c-66af-4c07-ab32-a4a73865e186"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--25ea41",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2300,21 +2315,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--25ea41.md",
    "data": "2019",
    "pdf": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+03.12.2019/6a6edaef-a3c5-44c2-b41a-30de23a85699"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--290329",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "43042",
-   "titol": "Acta JGL 19.12.19",
-   "url": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+19.12.19/07fc747c-66af-4c07-ab32-a4a73865e186",
-   "pagines": 27,
-   "paraules": 8935,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--290329.md",
-   "pdf": "https://seu-e.cat/documents/529187/9963506/Acta+JGL+19.12.19/07fc747c-66af-4c07-ab32-a4a73865e186"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ee3146",
@@ -2589,22 +2589,6 @@
    "pdf": "https://seu-e.cat/documents/529187/10268752/Acta+JGL+8.09.2020/bb84fdbf-b439-496a-a86c-bcc62a52c12d"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--36e020",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "43042",
-   "titol": "Acta JGL 21.09.2020",
-   "url": "https://seu-e.cat/documents/529187/10268752/Acta+JGL+21.09.2020/fbc107a0-beaf-49cb-9f0a-ea903bff7998",
-   "pagines": 14,
-   "paraules": 5574,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--36e020.md",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/529187/10268752/Acta+JGL+21.09.2020/fbc107a0-beaf-49cb-9f0a-ea903bff7998"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--c581c4",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2651,6 +2635,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--07d183.md",
    "data": "2020",
    "pdf": "https://seu-e.cat/documents/529187/10268752/Acta+JGL+03.11.2020/3bca1c0e-3d63-45f0-a8f5-6e70bb7965d5"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--36e020",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43042",
+   "titol": "Acta JGL 21.09.2020",
+   "url": "https://seu-e.cat/documents/529187/10268752/Acta+JGL+21.09.2020/fbc107a0-beaf-49cb-9f0a-ea903bff7998",
+   "pagines": 14,
+   "paraules": 5574,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--36e020.md",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/529187/10268752/Acta+JGL+21.09.2020/fbc107a0-beaf-49cb-9f0a-ea903bff7998"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a3ce54",
@@ -2861,22 +2861,6 @@
    "pdf": "https://seu-e.cat/documents/529187/11316468/Acta+JGL+26.05.2021/0a57db04-90e6-4a7c-98a9-3b8b6b47cd4f"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--730f49",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "43042",
-   "titol": "Acta JGL 08.06.2021",
-   "url": "https://seu-e.cat/documents/529187/11316468/Acta+JGL+08.06.2021/8334a7a3-b839-4030-b1ab-2c8e04bd8198",
-   "pagines": 39,
-   "paraules": 15066,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--730f49.md",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/529187/11316468/Acta+JGL+08.06.2021/8334a7a3-b839-4030-b1ab-2c8e04bd8198"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--01d810",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2891,6 +2875,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--01d810.md",
    "data": "2021",
    "pdf": "https://seu-e.cat/documents/529187/11316468/Acta+JGL+21.06.2021/3c30b5ef-0d40-4a19-94c5-9e5e3e916b20"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--730f49",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43042",
+   "titol": "Acta JGL 08.06.2021",
+   "url": "https://seu-e.cat/documents/529187/11316468/Acta+JGL+08.06.2021/8334a7a3-b839-4030-b1ab-2c8e04bd8198",
+   "pagines": 39,
+   "paraules": 15066,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--730f49.md",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/529187/11316468/Acta+JGL+08.06.2021/8334a7a3-b839-4030-b1ab-2c8e04bd8198"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6c8cbc",
@@ -3169,24 +3169,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--953203.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--92a83e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "43042",
-   "titol": "Acta JGL 17.03.2022",
-   "url": "https://seu-e.cat/documents/529187/13103918/Acta+JGL+17.03.2022/80a467ff-21ea-401f-a793-38daddbf42b4",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/529187/13103918/Acta+JGL+17.03.2022/80a467ff-21ea-401f-a793-38daddbf42b4",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 10517,
-   "pagines": 29,
-   "extraccio": "text-natiu",
-   "sha256": "3cb81a4d01d4dc0873d412f09298e562e61f3df3ff4b4e61548c72630e9b2f5c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--92a83e.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--93860c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3203,6 +3185,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--93860c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--92a83e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43042",
+   "titol": "Acta JGL 17.03.2022",
+   "url": "https://seu-e.cat/documents/529187/13103918/Acta+JGL+17.03.2022/80a467ff-21ea-401f-a793-38daddbf42b4",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/529187/13103918/Acta+JGL+17.03.2022/80a467ff-21ea-401f-a793-38daddbf42b4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 10517,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "3cb81a4d01d4dc0873d412f09298e562e61f3df3ff4b4e61548c72630e9b2f5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--92a83e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--edabc5",
@@ -3259,24 +3259,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1e770e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2b8e8d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "43042",
-   "titol": "Acta JGL 08.06.2022",
-   "url": "https://seu-e.cat/documents/529187/13103918/Acta+JGL+08.06.2022/425eaec8-84d4-41e0-863d-30be88469724",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/529187/13103918/Acta+JGL+08.06.2022/425eaec8-84d4-41e0-863d-30be88469724",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 23785,
-   "pagines": 54,
-   "extraccio": "text-natiu",
-   "sha256": "a47d8593c6397ae9835fa242e305c56d87da631d26f55df4e45610c653929230",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2b8e8d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e65758",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3293,6 +3275,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e65758.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2b8e8d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "43042",
+   "titol": "Acta JGL 08.06.2022",
+   "url": "https://seu-e.cat/documents/529187/13103918/Acta+JGL+08.06.2022/425eaec8-84d4-41e0-863d-30be88469724",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/529187/13103918/Acta+JGL+08.06.2022/425eaec8-84d4-41e0-863d-30be88469724",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 23785,
+   "pagines": 54,
+   "extraccio": "text-natiu",
+   "sha256": "a47d8593c6397ae9835fa242e305c56d87da631d26f55df4e45610c653929230",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2b8e8d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0452a0",
@@ -3817,20 +3817,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a4a665.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ef32c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43042",
-   "titol": "Bases reguladores per a la concessió dels premis de concursos",
-   "url": "https://seu-e.cat/documents/529187/11402238/Bases+reguladores+per+a+la+concessi%C3%B3+dels+premis+de+concursos/8b0e3acf-e088-4217-95a2-ea0d31b82678",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/529187/11402238/Bases+reguladores+per+a+la+concessi%C3%B3+dels+premis+de+concursos/8b0e3acf-e088-4217-95a2-ea0d31b82678"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eb5775",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -4230,24 +4216,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--328999.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dbb79b",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "43042",
-   "titol": "Aprovació conveni col·laboració amb CCBC per a la gestió del servei de menjador escolar de l’escola Santa Anna curs 2022-2023",
-   "url": "https://seu-e.cat/documents/529187/13612248/Aprovaci%C3%B3+conveni+col%C2%B7laboraci%C3%B3+amb+CCBC+per+a+la+gesti%C3%B3+del+servei+de+menjador+escolar+de+l%E2%80%99escola+Santa+Anna+curs+2022-2023/59b8f934-3496-4129-b165-59ee5be1d8d3",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/529187/13612248/Aprovaci%C3%B3+conveni+col%C2%B7laboraci%C3%B3+amb+CCBC+per+a+la+gesti%C3%B3+del+servei+de+menjador+escolar+de+l%E2%80%99escola+Santa+Anna+curs+2022-2023/59b8f934-3496-4129-b165-59ee5be1d8d3",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49e9b9",
-   "paraules": 4333,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "9d17c4d039c4da5cfc80067ee970dec2a4fb3c38c9c087aa988cad95431362d8",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49e9b9)."
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49e9b9",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -4264,6 +4232,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49e9b9.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dbb79b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43042",
+   "titol": "Aprovació conveni col·laboració amb CCBC per a la gestió del servei de menjador escolar de l’escola Santa Anna curs 2022-2023",
+   "url": "https://seu-e.cat/documents/529187/13612248/Aprovaci%C3%B3+conveni+col%C2%B7laboraci%C3%B3+amb+CCBC+per+a+la+gesti%C3%B3+del+servei+de+menjador+escolar+de+l%E2%80%99escola+Santa+Anna+curs+2022-2023/59b8f934-3496-4129-b165-59ee5be1d8d3",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/529187/13612248/Aprovaci%C3%B3+conveni+col%C2%B7laboraci%C3%B3+amb+CCBC+per+a+la+gesti%C3%B3+del+servei+de+menjador+escolar+de+l%E2%80%99escola+Santa+Anna+curs+2022-2023/59b8f934-3496-4129-b165-59ee5be1d8d3",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49e9b9",
+   "paraules": 4333,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "9d17c4d039c4da5cfc80067ee970dec2a4fb3c38c9c087aa988cad95431362d8",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--49e9b9)."
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--35196e",
@@ -4559,6 +4545,38 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7b3a41.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--29a5b1",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43042",
+   "titol": "Conveni concertació Pla ImpulsDipta 2024-2027",
+   "url": "https://seu-e.cat/documents/529187/17203549/Conveni+concertaci%C3%B3+Pla+ImpulsDipta+2024-2027/f8f54cde-6c70-4451-a2da-0b0856876775",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/529187/17203549/Conveni+concertaci%C3%B3+Pla+ImpulsDipta+2024-2027/f8f54cde-6c70-4451-a2da-0b0856876775",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
+   "paraules": 5585,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "2560e7434c1444968bad49bc6afc2cd4004784c6a034ac6eca2b4db5440759a5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--29a5b1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ef32c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43042",
+   "titol": "Bases reguladores per a la concessió dels premis de concursos",
+   "url": "https://seu-e.cat/documents/529187/11402238/Bases+reguladores+per+a+la+concessi%C3%B3+dels+premis+de+concursos/8b0e3acf-e088-4217-95a2-ea0d31b82678",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/529187/11402238/Bases+reguladores+per+a+la+concessi%C3%B3+dels+premis+de+concursos/8b0e3acf-e088-4217-95a2-ea0d31b82678"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment--0cf3a2",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment",
@@ -4566,11 +4584,15 @@
    "titol": "Relació Contractes 2016",
    "url": "https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+2016/4b026492-86dc-44e4-ace3-46a0ebe85a1b",
    "data": "2016",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+2016/4b026492-86dc-44e4-ace3-46a0ebe85a1b",
    "dins_de": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+2016/4b026492-86dc-44e4-ace3-46a0ebe85a1b (https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+2016/4b026492-86dc-44e4-ace3-46a0ebe85a1b: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+2016/4b026492-86dc-44e4-ace3-46a0)"
+   "paraules": 965,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "5e0b96fe6732aa3ac0ca9d40c987ec679ddb7361282bfd0952867b2b4a632586",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment--0cf3a2.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--e58863",
@@ -4580,11 +4602,15 @@
    "titol": "Contractes menors any 2019",
    "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2019/390e55cd-e820-4895-b244-897dbae4cfaf",
    "data": "2019",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2019/390e55cd-e820-4895-b244-897dbae4cfaf",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2019/390e55cd-e820-4895-b244-897dbae4cfaf (https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2019/390e55cd-e820-4895-b244-897dbae4cfaf: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2019/390e55cd-e820-4895-b244)"
+   "paraules": 883,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "5dcfa4426f43000be8c0e77b5f384bec065063404b8bf4780eafe2b9bf59b7a2",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--e58863.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--d45ca4",
@@ -4594,25 +4620,15 @@
    "titol": "Contractes menors any 2020",
    "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2020/188186b2-3105-49a2-9d57-40016d606f18",
    "data": "2020",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2020/188186b2-3105-49a2-9d57-40016d606f18",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2020/188186b2-3105-49a2-9d57-40016d606f18 (https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2020/188186b2-3105-49a2-9d57-40016d606f18: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2020/188186b2-3105-49a2-9d57)"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--8549d9",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Contractes menors any 2021",
-   "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2021/3a5f9667-6bad-45de-a0d7-7fc82cd955fd",
-   "data": "2021",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2021/3a5f9667-6bad-45de-a0d7-7fc82cd955fd (https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2021/3a5f9667-6bad-45de-a0d7-7fc82cd955fd: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2021/3a5f9667-6bad-45de-a0d7)"
+   "paraules": 1836,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "3ca3763236806a8de815cb5c75f51f667adb7d9cfe549e30f70a34103bdf844a",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--d45ca4.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cce390",
@@ -4622,11 +4638,15 @@
    "titol": "Contractes menors any 2022",
    "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2022/23c6bec4-0fc1-4a22-a9e8-944e7e555078",
    "data": "2022",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2022/23c6bec4-0fc1-4a22-a9e8-944e7e555078",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2022/23c6bec4-0fc1-4a22-a9e8-944e7e555078 (https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2022/23c6bec4-0fc1-4a22-a9e8-944e7e555078: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2022/23c6bec4-0fc1-4a22-a9e8)"
+   "paraules": 3315,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "5a53c6ee1ad39602ff1491fc753ea0b115872f9dd8d45d4e00836b76b9e917e0",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cce390.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--2b25b3",
@@ -4636,11 +4656,33 @@
    "titol": "Contractes menors 1r trimestre 2023",
    "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2023/85683326-2e19-43d1-b469-753b26027e77",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2023/85683326-2e19-43d1-b469-753b26027e77",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2023/85683326-2e19-43d1-b469-753b26027e77 (https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2023/85683326-2e19-43d1-b469-753b26027e77: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2023/85683326-2e19-)"
+   "paraules": 744,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0fc9d74bde3957d07009d171f2e3c1fa7fb1cc8a9bc49d9aa417b0900727407e",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--2b25b3.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--8549d9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Contractes menors any 2021",
+   "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2021/3a5f9667-6bad-45de-a0d7-7fc82cd955fd",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+any+2021/3a5f9667-6bad-45de-a0d7-7fc82cd955fd",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 2142,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "5396070a0659a529e32ab56f65b766c87ef60af659c67ca73b09b4cc471f8665",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--8549d9.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b2ae11",
@@ -4720,11 +4762,15 @@
    "titol": "Contractes menors 3r trimestre 2024",
    "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2024/9e23ec77-42e8-4974-88e1-25420a80e592",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2024/9e23ec77-42e8-4974-88e1-25420a80e592",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2024/9e23ec77-42e8-4974-88e1-25420a80e592 (https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2024/9e23ec77-42e8-4974-88e1-25420a80e592: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2024/9e23ec77-42e8-)"
+   "paraules": 867,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "693ff2d55a05b24326b0b0b94ae421119e80772985b9bb559a6f9730baa92e4d",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--7a6c41.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f70886",
@@ -4748,11 +4794,15 @@
    "titol": "Contractes menors 1r trimestre 2025",
    "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2025/7e648a23-4d2b-4fdf-9de8-80a2dc9af008",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2025/7e648a23-4d2b-4fdf-9de8-80a2dc9af008",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2025/7e648a23-4d2b-4fdf-9de8-80a2dc9af008 (https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2025/7e648a23-4d2b-4fdf-9de8-80a2dc9af008: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+1r+trimestre+2025/7e648a23-4d2b-)"
+   "paraules": 2541,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "cb872ae1141362adb7460c9dc1d6f0e1b7da0c185680525b41e6562c34359e2e",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--844e1d.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f710b5",
@@ -4762,11 +4812,15 @@
    "titol": "Contractes menors 2n trimestre 2025",
    "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+2n+trimestre+2025/70a43bd7-fde9-4438-925f-6a4e1065e7e6",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+2n+trimestre+2025/70a43bd7-fde9-4438-925f-6a4e1065e7e6",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+2n+trimestre+2025/70a43bd7-fde9-4438-925f-6a4e1065e7e6 (https://seu-e.cat/documents/529187/21247999/Contractes+menors+2n+trimestre+2025/70a43bd7-fde9-4438-925f-6a4e1065e7e6: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+2n+trimestre+2025/70a43bd7-fde9-)"
+   "paraules": 1440,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "f61ff5ee475603577091318bc516220753ffc28225cf442182c751b3e3ccd425",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f710b5.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f084e9",
@@ -4776,11 +4830,15 @@
    "titol": "Contractes menors 3r trimestre 2025",
    "url": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2025/abd7d3c0-ba0c-4df1-be3e-ffb92b68ffae",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2025/abd7d3c0-ba0c-4df1-be3e-ffb92b68ffae",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2025/abd7d3c0-ba0c-4df1-be3e-ffb92b68ffae (https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2025/abd7d3c0-ba0c-4df1-be3e-ffb92b68ffae: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247999/Contractes+menors+3r+trimestre+2025/abd7d3c0-ba0c-)"
+   "paraules": 27040,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "3f34d3a66021ecdf0681163c4b7d4245a3c069fb51f0e9276f952ab8517f09dd",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f084e9.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--1cf234",
@@ -4790,43 +4848,15 @@
    "titol": "Contractes menors 2n trimestre 2026",
    "url": "https://seu-e.cat/documents/529187/20884326/Contractes+menors+2n+trimestre+2026/e34847e1-00f4-4c5e-971b-7fda90abaef2",
    "data": "2026",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/529187/20884326/Contractes+menors+2n+trimestre+2026/e34847e1-00f4-4c5e-971b-7fda90abaef2",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/20884326/Contractes+menors+2n+trimestre+2026/e34847e1-00f4-4c5e-971b-7fda90abaef2 (https://seu-e.cat/documents/529187/20884326/Contractes+menors+2n+trimestre+2026/e34847e1-00f4-4c5e-971b-7fda90abaef2: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/20884326/Contractes+menors+2n+trimestre+2026/e34847e1-00f4-)"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b18f8c",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Contractes menors 3r trimestre 2026",
-   "url": "https://seu-e.cat/documents/529187/21247693/Contractes+menors+3r+trimestre+2026/296cb80c-4ab9-4aa2-b01f-a4b710bf6624",
-   "data": "2026",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/529187/21247693/Contractes+menors+3r+trimestre+2026/296cb80c-4ab9-4aa2-b01f-a4b710bf6624 (https://seu-e.cat/documents/529187/21247693/Contractes+menors+3r+trimestre+2026/296cb80c-4ab9-4aa2-b01f-a4b710bf6624: ZIP que no sabem llegir a https://seu-e.cat/documents/529187/21247693/Contractes+menors+3r+trimestre+2026/296cb80c-4ab9-)"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--29a5b1",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "43042",
-   "titol": "Conveni concertació Pla ImpulsDipta 2024-2027",
-   "url": "https://seu-e.cat/documents/529187/17203549/Conveni+concertaci%C3%B3+Pla+ImpulsDipta+2024-2027/f8f54cde-6c70-4451-a2da-0b0856876775",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/529187/17203549/Conveni+concertaci%C3%B3+Pla+ImpulsDipta+2024-2027/f8f54cde-6c70-4451-a2da-0b0856876775",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "paraules": 5585,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "2560e7434c1444968bad49bc6afc2cd4004784c6a034ac6eca2b4db5440759a5",
-   "format": "pdf",
+   "paraules": 27687,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "9d72dea6785bc6d598ee59e8485aa7711ef3549a9c566297ccae3c8604a9b9eb",
+   "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--29a5b1.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--1cf234.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--833704",
@@ -4901,24 +4931,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--6d9e0e.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--17c229",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Acord_casal joves",
-   "url": "https://seu-e.cat/documents/529187/11543974/Acord_casal+joves/2fd7f2f8-6978-4ece-8b5f-dc3a694c01f5",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/11543974/Acord_casal+joves/2fd7f2f8-6978-4ece-8b5f-dc3a694c01f5",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "paraules": 803,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "84d41568529ec5d78a7e05ade4d760d96279581a36c66ac4833c9c7bc376ab65",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--17c229.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--dc3839",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -4935,6 +4947,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--dc3839.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--17c229",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Acord_casal joves",
+   "url": "https://seu-e.cat/documents/529187/11543974/Acord_casal+joves/2fd7f2f8-6978-4ece-8b5f-dc3a694c01f5",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/11543974/Acord_casal+joves/2fd7f2f8-6978-4ece-8b5f-dc3a694c01f5",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 803,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "84d41568529ec5d78a7e05ade4d760d96279581a36c66ac4833c9c7bc376ab65",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--17c229.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--168148",
@@ -5261,24 +5291,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--82aca8.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--7e6863",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Acord_urb. Castellmoster",
-   "url": "https://seu-e.cat/documents/529187/10582468/Acord_urb.+Castellmoster/4f1f3340-b654-4a8b-9de8-ab970dddac3e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord_urb.+Castellmoster/4f1f3340-b654-4a8b-9de8-ab970dddac3e",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "paraules": 615,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "b7abcba9b781951f3f6474a671e7c7f6ac2ada7bf640a938eaf87686dc410010",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--7e6863.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--153122",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -5295,6 +5307,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--153122.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--7e6863",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Acord_urb. Castellmoster",
+   "url": "https://seu-e.cat/documents/529187/10582468/Acord_urb.+Castellmoster/4f1f3340-b654-4a8b-9de8-ab970dddac3e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord_urb.+Castellmoster/4f1f3340-b654-4a8b-9de8-ab970dddac3e",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 615,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b7abcba9b781951f3f6474a671e7c7f6ac2ada7bf640a938eaf87686dc410010",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--7e6863.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--d57bc3",
@@ -5333,24 +5363,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--ce88c5.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--1c00c9",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Acord_càmeres",
-   "url": "https://seu-e.cat/documents/529187/10582468/Acord_c%C3%A0meres/9782fe1c-dd65-45d9-b579-a361b1d5d3ea",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord_c%C3%A0meres/9782fe1c-dd65-45d9-b579-a361b1d5d3ea",
-   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--de183c",
-   "paraules": 812,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "835be5d7841d86eadecfdab7eb0e1bb03310744d96773cd6501e8224418281bb",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--de183c)."
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--de183c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -5367,6 +5379,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--de183c.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--1c00c9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Acord_càmeres",
+   "url": "https://seu-e.cat/documents/529187/10582468/Acord_c%C3%A0meres/9782fe1c-dd65-45d9-b579-a361b1d5d3ea",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord_c%C3%A0meres/9782fe1c-dd65-45d9-b579-a361b1d5d3ea",
+   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--de183c",
+   "paraules": 812,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "835be5d7841d86eadecfdab7eb0e1bb03310744d96773cd6501e8224418281bb",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--de183c)."
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--28d5ea",
@@ -5729,24 +5759,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--906275.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--2ef03e",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Acord_Mina del Tarragoní",
-   "url": "https://seu-e.cat/documents/529187/10582468/Acord_Mina+del+Tarragon%C3%AD/d9078179-35f5-442c-960b-01bcc0f459a1",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord_Mina+del+Tarragon%C3%AD/d9078179-35f5-442c-960b-01bcc0f459a1",
-   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--a28830",
-   "paraules": 619,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "d0b38d1637b1b6da7889e4f80812ae278dfb3c3c894b6d7f1f8398c2b392972e",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--a28830)."
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--a28830",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -5763,6 +5775,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--a28830.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--2ef03e",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Acord_Mina del Tarragoní",
+   "url": "https://seu-e.cat/documents/529187/10582468/Acord_Mina+del+Tarragon%C3%AD/d9078179-35f5-442c-960b-01bcc0f459a1",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord_Mina+del+Tarragon%C3%AD/d9078179-35f5-442c-960b-01bcc0f459a1",
+   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--a28830",
+   "paraules": 619,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d0b38d1637b1b6da7889e4f80812ae278dfb3c3c894b6d7f1f8398c2b392972e",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--a28830)."
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--08c279",
@@ -5945,24 +5975,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--e2c66d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--06fc5a",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Acord_sauló parc infantil",
-   "url": "https://seu-e.cat/documents/529187/10582468/Acord_saul%C3%B3+parc+infantil/13a82468-7ee9-4e16-958d-93db7dd7013f",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord_saul%C3%B3+parc+infantil/13a82468-7ee9-4e16-958d-93db7dd7013f",
-   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c7e6d4",
-   "paraules": 668,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3b1a8acd2b066e5b30c5e87c8c641cf4c9f31d52dd7745df0b1581548be256f6",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c7e6d4)."
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c7e6d4",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -5979,6 +5991,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c7e6d4.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--06fc5a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Acord_sauló parc infantil",
+   "url": "https://seu-e.cat/documents/529187/10582468/Acord_saul%C3%B3+parc+infantil/13a82468-7ee9-4e16-958d-93db7dd7013f",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord_saul%C3%B3+parc+infantil/13a82468-7ee9-4e16-958d-93db7dd7013f",
+   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c7e6d4",
+   "paraules": 668,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3b1a8acd2b066e5b30c5e87c8c641cf4c9f31d52dd7745df0b1581548be256f6",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c7e6d4)."
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--be5c94",
@@ -6089,6 +6119,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--0c2f41.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cca551",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Acord.alarma",
+   "url": "https://seu-e.cat/documents/529187/10582468/Acord.alarma/3096a7b6-bcc9-4582-bb84-35f7a74410a0",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord.alarma/3096a7b6-bcc9-4582-bb84-35f7a74410a0",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 724,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9c10e760241de6fb0711576a959a9cbafacdfe5505109005ecc3bf2f4c96cc64",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cca551.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cb736f",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -6123,24 +6171,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--ea0e6e.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cca551",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Acord.alarma",
-   "url": "https://seu-e.cat/documents/529187/10582468/Acord.alarma/3096a7b6-bcc9-4582-bb84-35f7a74410a0",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord.alarma/3096a7b6-bcc9-4582-bb84-35f7a74410a0",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "paraules": 724,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "9c10e760241de6fb0711576a959a9cbafacdfe5505109005ecc3bf2f4c96cc64",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cca551.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--050209",
@@ -6179,6 +6209,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--dbcf53.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c813cc",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Acord.lloguer.vehicle",
+   "url": "https://seu-e.cat/documents/529187/10582468/Acord.lloguer.vehicle/888d361d-841d-48b3-887c-c828acdc689f",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord.lloguer.vehicle/888d361d-841d-48b3-887c-c828acdc689f",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 646,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "33a0542772e5316365de020915523bf0e7041e915487b8a2445e1e3ea2937a24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c813cc.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--447701",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -6213,24 +6261,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--893dcf.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c813cc",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Acord.lloguer.vehicle",
-   "url": "https://seu-e.cat/documents/529187/10582468/Acord.lloguer.vehicle/888d361d-841d-48b3-887c-c828acdc689f",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/10582468/Acord.lloguer.vehicle/888d361d-841d-48b3-887c-c828acdc689f",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "paraules": 646,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "33a0542772e5316365de020915523bf0e7041e915487b8a2445e1e3ea2937a24",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--c813cc.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--36a991",
@@ -6287,24 +6317,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--ceb572.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--722a86",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "acord.tarragona.digital",
-   "url": "https://seu-e.cat/documents/529187/10582468/acord.tarragona.digital/a55366bf-4c5f-4a5f-9cea-66ec3b8ba00c",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/10582468/acord.tarragona.digital/a55366bf-4c5f-4a5f-9cea-66ec3b8ba00c",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "paraules": 475,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "ee36678bfed6579fc040ba7c7db515e64249e3b2e3b1cafdc39a4ec374990fd4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--722a86.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--1d0a9d",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -6321,6 +6333,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--1d0a9d.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--722a86",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "acord.tarragona.digital",
+   "url": "https://seu-e.cat/documents/529187/10582468/acord.tarragona.digital/a55366bf-4c5f-4a5f-9cea-66ec3b8ba00c",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/10582468/acord.tarragona.digital/a55366bf-4c5f-4a5f-9cea-66ec3b8ba00c",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 475,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ee36678bfed6579fc040ba7c7db515e64249e3b2e3b1cafdc39a4ec374990fd4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--722a86.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--00bcef",
@@ -6467,20 +6497,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--852262.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--0f9847",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "43042",
-   "titol": "Relació Contractes menors 2016",
-   "url": "https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+menors+2016/5af96431-6ee2-4a07-95d1-433279ae6675",
-   "data": "2016",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+menors+2016/5af96431-6ee2-4a07-95d1-433279ae6675"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b5698c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -6497,6 +6513,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b5698c.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--0f9847",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "43042",
+   "titol": "Relació Contractes menors 2016",
+   "url": "https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+menors+2016/5af96431-6ee2-4a07-95d1-433279ae6675",
+   "data": "2016",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/529187/0/Relaci%C3%B3+Contractes+menors+2016/5af96431-6ee2-4a07-95d1-433279ae6675"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--762d18",
@@ -6589,20 +6619,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--686920.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee04cc",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43042",
-   "titol": "Decret admesos exclosos procés selectiu auxiliar administratiu",
-   "url": "https://seu-e.cat/documents/529187/18247536/Decret+admesos+exclosos+proc%C3%A9s+selectiu+auxiliar+administratiu/b1ca6509-9a35-4e77-8ef5-32c450783c7d",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/529187/18247536/Decret+admesos+exclosos+proc%C3%A9s+selectiu+auxiliar+administratiu/b1ca6509-9a35-4e77-8ef5-32c450783c7d"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e0568a",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6619,6 +6635,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e0568a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee04cc",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43042",
+   "titol": "Decret admesos exclosos procés selectiu auxiliar administratiu",
+   "url": "https://seu-e.cat/documents/529187/18247536/Decret+admesos+exclosos+proc%C3%A9s+selectiu+auxiliar+administratiu/b1ca6509-9a35-4e77-8ef5-32c450783c7d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/529187/18247536/Decret+admesos+exclosos+proc%C3%A9s+selectiu+auxiliar+administratiu/b1ca6509-9a35-4e77-8ef5-32c450783c7d"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--630342",
@@ -6657,6 +6687,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--64c568.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f7f80e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43042",
+   "titol": "Decret aprovació provisional llista peó - 2026",
+   "url": "https://seu-e.cat/documents/529187/18247536/Decret+aprovaci%C3%B3+provisional+llista+pe%C3%B3+-+2026/31372593-3a27-4c4b-aa81-f70a4e021d52",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/529187/18247536/Decret+aprovaci%C3%B3+provisional+llista+pe%C3%B3+-+2026/31372593-3a27-4c4b-aa81-f70a4e021d52",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 954,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8d320b14b1d2bbf7c76163de2e1145198a5be96d7bdced21db5188848789dd31",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f7f80e.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e27672",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6689,24 +6737,6 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/529187/21849489/Resoluci%C3%B3+modificaci%C3%B3+bases+t%C3%A8cnic+biblioteca/fcf8728a-0a9f-4ca2-bed9-ad962d8d62bd"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f7f80e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43042",
-   "titol": "Decret aprovació provisional llista peó - 2026",
-   "url": "https://seu-e.cat/documents/529187/18247536/Decret+aprovaci%C3%B3+provisional+llista+pe%C3%B3+-+2026/31372593-3a27-4c4b-aa81-f70a4e021d52",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/529187/18247536/Decret+aprovaci%C3%B3+provisional+llista+pe%C3%B3+-+2026/31372593-3a27-4c4b-aa81-f70a4e021d52",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 954,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "8d320b14b1d2bbf7c76163de2e1145198a5be96d7bdced21db5188848789dd31",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f7f80e.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8feffb",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6723,6 +6753,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8feffb.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c4a9d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43042",
+   "titol": "Decret llista provisional biblioteca",
+   "url": "https://seu-e.cat/documents/529187/21849489/Decret+llista+provisional+biblioteca/43ebd3a9-6d1a-47df-9147-92bad3301aae",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/529187/21849489/Decret+llista+provisional+biblioteca/43ebd3a9-6d1a-47df-9147-92bad3301aae",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 1292,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3b0656f713d254dd16452b907d6724dfdbb98d4c4640cac11791d5bff4e41b12",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c4a9d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--506e4e",
@@ -6793,22 +6841,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4a8cfe.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c4a9d",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--213264",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43042",
-   "titol": "Decret llista provisional biblioteca",
-   "url": "https://seu-e.cat/documents/529187/21849489/Decret+llista+provisional+biblioteca/43ebd3a9-6d1a-47df-9147-92bad3301aae",
+   "titol": "llistat admesos i exlosos",
+   "url": "https://seu-e.cat/documents/529187/10186418/llistat+admesos+i+exlosos/32fa289c-76a7-43ea-9361-78f5c614ad6e",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/21849489/Decret+llista+provisional+biblioteca/43ebd3a9-6d1a-47df-9147-92bad3301aae",
+   "pdf": "https://seu-e.cat/documents/529187/10186418/llistat+admesos+i+exlosos/32fa289c-76a7-43ea-9361-78f5c614ad6e",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 1292,
-   "pagines": 5,
+   "paraules": 1318,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "3b0656f713d254dd16452b907d6724dfdbb98d4c4640cac11791d5bff4e41b12",
+   "sha256": "4c4e6727df5bce39d56456f7ad92f358f783b1b6600a16b8c7013ff5bad6082e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c4a9d.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--213264.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ba317f",
@@ -6829,22 +6877,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ba317f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--213264",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a9e6f9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43042",
-   "titol": "llistat admesos i exlosos",
-   "url": "https://seu-e.cat/documents/529187/10186418/llistat+admesos+i+exlosos/32fa289c-76a7-43ea-9361-78f5c614ad6e",
+   "titol": "Resolució admesos i exlosos Plaça Administratiu",
+   "url": "https://seu-e.cat/documents/529187/0/Resoluci%C3%B3+admesos+i+exlosos+Pla%C3%A7a+Administratiu/114e9490-dd5b-47b4-bc0d-27a8c9225f06",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/10186418/llistat+admesos+i+exlosos/32fa289c-76a7-43ea-9361-78f5c614ad6e",
+   "pdf": "https://seu-e.cat/documents/529187/0/Resoluci%C3%B3+admesos+i+exlosos+Pla%C3%A7a+Administratiu/114e9490-dd5b-47b4-bc0d-27a8c9225f06",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 1318,
+   "paraules": 1296,
    "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "4c4e6727df5bce39d56456f7ad92f358f783b1b6600a16b8c7013ff5bad6082e",
+   "extraccio": "ocr",
+   "sha256": "16a6b0badc62ccd8b47ffe8f0c7fec48644682760e9aa9b7a9a775aada8c5e84",
    "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--213264.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a9e6f9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--04c282",
@@ -6973,23 +7022,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--af2d2a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a9e6f9",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--e1e5f4",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
    "ine": "43042",
-   "titol": "Resolució admesos i exlosos Plaça Administratiu",
-   "url": "https://seu-e.cat/documents/529187/0/Resoluci%C3%B3+admesos+i+exlosos+Pla%C3%A7a+Administratiu/114e9490-dd5b-47b4-bc0d-27a8c9225f06",
+   "titol": "Règim de dedicacions i retribucions càrrecs electes",
+   "url": "https://seu-e.cat/documents/529187/0/R%C3%A8gim+de+dedicacions+i+retribucions+c%C3%A0rrecs+electes/31e75e97-ea63-4603-bc8c-e981d8a56d30",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/0/Resoluci%C3%B3+admesos+i+exlosos+Pla%C3%A7a+Administratiu/114e9490-dd5b-47b4-bc0d-27a8c9225f06",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 1296,
+   "pdf": "https://seu-e.cat/documents/529187/0/R%C3%A8gim+de+dedicacions+i+retribucions+c%C3%A0rrecs+electes/31e75e97-ea63-4603-bc8c-e981d8a56d30",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "paraules": 2156,
    "pagines": 4,
    "extraccio": "ocr",
-   "sha256": "16a6b0badc62ccd8b47ffe8f0c7fec48644682760e9aa9b7a9a775aada8c5e84",
+   "sha256": "527d57f6807b96b602b06cc0181d0faed4fde31ef0fb49332216e3bb6b1b6dde",
    "format": "pdf",
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a9e6f9.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--e1e5f4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--017811",
@@ -7154,24 +7203,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--d25d01.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--e1e5f4",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b18f8c",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
    "ine": "43042",
-   "titol": "Règim de dedicacions i retribucions càrrecs electes",
-   "url": "https://seu-e.cat/documents/529187/0/R%C3%A8gim+de+dedicacions+i+retribucions+c%C3%A0rrecs+electes/31e75e97-ea63-4603-bc8c-e981d8a56d30",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/529187/0/R%C3%A8gim+de+dedicacions+i+retribucions+c%C3%A0rrecs+electes/31e75e97-ea63-4603-bc8c-e981d8a56d30",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals",
-   "paraules": 2156,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "527d57f6807b96b602b06cc0181d0faed4fde31ef0fb49332216e3bb6b1b6dde",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "titol": "Contractes menors 3r trimestre 2026",
+   "url": "https://seu-e.cat/documents/529187/21247693/Contractes+menors+3r+trimestre+2026/296cb80c-4ab9-4aa2-b01f-a4b710bf6624",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/529187/21247693/Contractes+menors+3r+trimestre+2026/296cb80c-4ab9-4aa2-b01f-a4b710bf6624",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 27736,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "5739325e67a5b933d4535ace71bd36862729fd69cc3ff53df0ef05ebb3a68e3e",
+   "format": "xlsx",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--e1e5f4.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b18f8c.md"
   }
  ],
- "pendents": 23
+ "pendents": 11
 }
