@@ -108,6 +108,18 @@ export function normalitzaOrgan(organ) {
   return 'altre'
 }
 
+// Si una sessió del Ple té acta publicada. L'índex de plens aplega les actes
+// (origen `actes`, sense secció, o la taula d'actes) i les convocatòries (la
+// secció `convocatories-de-sessions-del-ple`): una convocatòria no és una
+// sessió celebrada i no pot comptar per al mínim legal de l'article 46.2.a.
+// Una sessió fusionada (convocatòria i acta el mateix dia) porta el document
+// de l'acta a dins i sí que compta.
+export function teActa(sessio) {
+  const docs = sessio?.documents ?? []
+  if (docs.some((d) => String(d.id ?? '').includes('actes-de-ple'))) return true
+  return !String(sessio?.seccio ?? '').endsWith('/convocatories-de-sessions-del-ple')
+}
+
 export const NOMS_ORGAN = {
   ple: 'Ple',
   'junta-govern': 'Junta de Govern',

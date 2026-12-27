@@ -6,10 +6,63 @@
 // puguin comprovar les funcions soles amb documents de mostra.
 
 import {
+  dataIso,
   dataPlausible,
   minimLegalPlens,
   normalitzaOrgan,
+  teActa,
 } from '../../web/src/lib/estat.js'
+
+// Els portals daten moltes convocatòries només amb l'any (el camp `data` és
+// «2026») i la data de la sessió és al títol: «Convocatòria Ple 27 de juliol
+// 2026», «Ordre del dia de la sessió ordinària del Ple de 23-01-26». Sense
+// llegir-la del títol, mitja convocatòria no tindria data i el forat entre
+// convocatòria i acta no es veuria.
+const MESOS_TITOL = [
+  'gener',
+  'febrer',
+  'marc',
+  'abril',
+  'maig',
+  'juny',
+  'juliol',
+  'agost',
+  'setembre',
+  'octubre',
+  'novembre',
+  'desembre',
+]
+
+export function dataDeTitol(titol) {
+  const t = String(titol ?? '')
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .toLowerCase()
+  const ambMes = t.match(
+    /(\d{1,2})\s+de\s+(gener|febrer|marc|abril|maig|juny|juliol|agost|setembre|octubre|novembre|desembre)(?:\s+de)?\s+(\d{4})/
+  )
+  if (ambMes) {
+    const [, dia, mes, any] = ambMes
+    return dataIso(`${any}-${String(MESOS_TITOL.indexOf(mes) + 1).padStart(2, '0')}-${dia.padStart(2, '0')}`)
+  }
+  const numeric = t.match(/\b(\d{1,2})[/\-.](\d{1,2})[/\-.](\d{2,4})\b/)
+  if (numeric) {
+    const [, dia, mes, anyCurta] = numeric
+    const any = anyCurta.length === 2 ? `20${anyCurta}` : anyCurta
+    return dataIso(`${any}-${mes.padStart(2, '0')}-${dia.padStart(2, '0')}`)
+  }
+  return null
+}
+
+// La data d'una convocatòria: la que declara el portal si és completa i, si
+// només diu l'any o res, la que porta el títol.
+export function dataDeConvocatoria(doc, { avui, max = null } = {}) {
+  const delCamp = dataPlausible(doc?.data, { avui, max })
+  if (delCamp) return delCamp
+  const delTitol = dataDeTitol(doc?.titol)
+  if (!delTitol) return null
+  return dataPlausible(delTitol, { avui, max })
+}
 
 export const SITE = process.env.SITE_URL ?? 'https://municipia.cat'
 
@@ -552,6 +605,7 @@ export function construeixEstat({
   fonts,
   seccions,
   plensIndex,
+  convocatories = [],
   població,
   revisat,
   avui,
@@ -606,10 +660,12 @@ export function construeixEstat({
   const ultimDocument = ultims.at(-1) ?? null
 
   // El mínim legal de l'article 46.2.a LBRL compta sessions ordinàries: les
-  // extraordinàries i les urgents no hi sumen.
+  // extraordinàries i les urgents no hi sumen. I només les que tenen acta: una
+  // convocatòria no és una sessió celebrada (l'índex de plens porta les dues).
   const sessionsPle = (plensIndex?.sessions ?? []).filter(
     (s) =>
       (s.organ_normalitzat ?? normalitzaOrgan(s.organ)) === 'ple' &&
+      teActa(s) &&
       !/extraord|urgent/i.test(String(s.tipus ?? ''))
   )
   const datesPle = sessionsPle
@@ -622,6 +678,28 @@ export function construeixEstat({
     perAnyPle.set(any, (perAnyPle.get(any) ?? 0) + 1)
   }
 
+  // El senyal que faltava: l'ajuntament convoca el Ple però l'acta no arriba.
+  // L'acta de cada sessió s'aprova a la sessió següent, així que una
+  // convocatòria posterior a l'última acta vol dir que hi ha hagut una sessió
+  // de la qual encara no consta l'acta. La llista es queda les sis últimes:
+  // més enllà ja és un patró, no un retard.
+  const datesConvocatoria = convocatories
+    .map((d) => dataPlausible(d, { avui, max: revisat }))
+    .filter(Boolean)
+    .sort()
+  const ultimaConvocatoria = datesConvocatoria.at(-1) ?? null
+  // Es compara amb l'última acta de Ple de qualsevol tipus (també les
+  // extraordinàries): una extraordinària amb acta no és cap forat.
+  const datesActaPle = (plensIndex?.sessions ?? [])
+    .filter(
+      (s) => (s.organ_normalitzat ?? normalitzaOrgan(s.organ)) === 'ple' && teActa(s)
+    )
+    .map((s) => dataPlausible(s.data, { avui, max: revisat }))
+    .filter(Boolean)
+    .sort()
+  const ultimaActa = datesActaPle.at(-1) ?? null
+  const senseActa = datesConvocatoria.filter((d) => !ultimaActa || d > ultimaActa)
+
   const estat = {
     esquema: 1,
     ine,
@@ -633,6 +711,10 @@ export function construeixEstat({
         ultim_document: ultimDocument,
         plens: {
           ultima_sessio: datesPle.at(-1) ?? null,
+          ultima_acta: ultimaActa,
+          ultima_convocatoria: ultimaConvocatoria,
+          convocatoria_sense_acta: senseActa.length > 0,
+          convocatories_sense_acta: senseActa.slice(-6),
           minim_legal_any: minimLegalPlens(població),
           per_any: [...perAnyPle.entries()]
             .sort((a, b) => a[0] - b[0])
