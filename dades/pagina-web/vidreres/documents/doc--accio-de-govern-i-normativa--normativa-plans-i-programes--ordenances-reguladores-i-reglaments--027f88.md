@@ -1,0 +1,230 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--027f88"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17213"
+titol: "resultats policia"
+url: "https://vidreres.cat/wp-content/uploads/2024/07/resultats-policia.xlsx"
+data: "2024-07-16"
+pdf: "https://vidreres.cat/wp-content/uploads/2024/07/resultats-policia.xlsx"
+pagines: 1
+paraules: 696
+extraccio: "xlsx"
+motor: "6"
+---
+EXERCICI TEÒRIC / TEST
+
+IDENTIFICACIÓ ASPIRANTS | | | NOTA FINAL
+
+NÚM ASPIRANT | REGISTRE | DNI
+
+1 | E2024004731 | 45541536H | 9.1999999999999993 | No aprovat
+
+2 | E2024006074 | 43692747S | 14.6 | Aprovat
+
+3 | E2024004897 | 39416464F | 14 | Aprovat
+
+4 | E2024004577 | 40360085F | 9.5 | No aprovat
+
+5 | E2024005819 | 45834984D | 9.1999999999999993 | No aprovat
+
+6 | E2024004780 | 41549249W | 15.3 | Aprovat
+
+7 | E2024004739 | 45963835Z | 10.5 | Aprovat
+
+8 | E2024004932 | 41598606R | 13.6 | Aprovat
+
+9 | E2024004702 | 45825576P | 16.2 | Aprovat
+
+10 | E2024006069 | 78101329E | 9.8000000000000007 | No aprovat
+
+11 | E2024005964 | 45827588L | 12.1 | Aprovat
+
+12 | E2024004375 | 41646348H | 17.8 | Aprovat
+
+13 | E2024006073 | 02394396G | 6.9 | No aprovat
+
+14 | E2024004835 | 41575584W | NP
+
+15 | E2024005820 | 46285125V | 12.2 | Aprovat
+
+16 | E2024004530 | 41576094Y | 12.2 | Aprovat
+
+17 | E2024004811 | 45549320M | NP
+
+18 | E2024004917 | 39915866X | NP
+
+19 | E2024004410 | 45833349F | 5.4 | No aprovat
+
+20 | E2024004931 | 40452638P | 14.6 | Aprovat
+
+21 | E2024006042 | 20577177C | 10.5 | Aprovat
+
+22 | E2024006080 | 20577794Q | 11.1 | Aprovat
+
+23 | E2024004934 | 45964251Q | 14.4 | Aprovat
+
+24 | E2024004672 | 41528153C | 17.8 | Aprovat
+
+25 | E2024004616 | 45834634G | NP
+
+26 | E2024005943 | 39431072X | 16.2 | Aprovat
+
+27 | E2024004926 | 20579183W | 13.5 | Aprovat
+
+28 | E2024005831 | 47329781J | 11.7 | Aprovat
+
+29 | E2024006013 | 41628186A | NP
+
+30 | E2024004898 | 39414393Y | NP
+
+31 | E2024004928 | 43629710K | 15 | Aprovat
+
+32 | E2024006051 | 40463410Q | 11.9 | Aprovat
+
+33 | E2024004861 | 45966507H | 11.3 | Aprovat
+
+34 | E2024004724 | 45825923X | 12.8 | Aprovat
+
+35 | E2024004924 | 53285971P | NP
+
+36 | E2024004744 | 47870970N | 12 | Aprovat
+
+37 | E2024005988 | 41603704Q | NP
+
+38 | E2024006085 | 42325977C | 13.5 | Aprovat
+
+39 | E2024006015 | 46259360N | NP
+
+40 | E2024004863 | 46257095R | 8.4 | No aprovat
+
+41 | E2024005277 | 46284649R | 10.8 | Aprovat
+
+42 | E2024004921 | 20572050E | 9.6 | No aprovat
+
+43 | E2024004670 | 41563035B | 12.9 | Aprovat
+
+44 | E2024004920 | 41672099D | 13.6 | Aprovat
+
+45 | E2024006084 | 45830819F | 6.1 | No aprovat
+
+46 | E2024006082 | 41577603C | 14.5 | Aprovat
+
+47 | E2024006083 | 43676757X | 12.2 | Aprovat
+
+48 | E2024004922 | 40533281J | NP
+
+49 | E2024004533 | 46740608P | 7.2 | No aprovat
+
+NP: No presentat
+
+EXERCICI PRÀCTIC
+
+NÚM ASPIRANT | REGISTRE | DNI | NOTA | MITJANA
+
+2 | E2024006074 | 43692747S | 21.5 | Aprovat
+
+3 | E2024004897 | 39416464F | 19.5 | Aprovat
+
+6 | E2024004780 | 41549249W | 21 | Aprovat
+
+7 | E2024004739 | 45963835Z | 15 | Aprovat
+
+8 | E2024004932 | 41598606R | 15 | Aprovat
+
+9 | E2024004702 | 45825576P | 28.5 | Aprovat
+
+11 | E2024005964 | 45827588L | 18 | Aprovat
+
+12 | E2024004375 | 41646348H | 26.5 | Aprovat
+
+15 | E2024005820 | 46285125V | 12 | No Aprovat
+
+16 | E2024004530 | 41576094Y | 19.5 | Aprovat
+
+20 | E2024004931 | 40452638P | 18 | Aprovat
+
+21 | E2024006042 | 20577177C | 10.5 | No Aprovat
+
+22 | E2024006080 | 20577794Q | 21.5 | Aprovat
+
+23 | E2024004934 | 45964251Q | 13 | No Aprovat
+
+24 | E2024004672 | 41528153C | 27 | Aprovat
+
+26 | E2024005943 | 39431072X | 24 | Aprovat
+
+27 | E2024004926 | 20579183W | 13 | No Aprovat
+
+28 | E2024005831 | 47329781J | 13 | No Aprovat
+
+31 | E2024004928 | 43629710K | 20 | Aprovat
+
+32 | E2024006051 | 40463410Q | 14 | No Aprovat
+
+33 | E2024004861 | 45966507H | 12 | No Aprovat
+
+34 | E2024004724 | 45825923X | 22 | Aprovat
+
+36 | E2024004744 | 47870970N | 22.5 | Aprovat
+
+38 | E2024006085 | 42325977C | 10.5 | No Aprovat
+
+41 | E2024005277 | 46284649R | 16 | Aprovat
+
+43 | E2024004670 | 41563035B | 16 | Aprovat
+
+44 | E2024004920 | 41672099D | 20 | Aprovat
+
+46 | E2024006082 | 41577603C | 19 | Aprovat
+
+47 | E2024006083 | 43676757X | 18 | Aprovat
+
+PUNTUACIÓ FINAL EXERCICI TEÒRIC + EXERCICI PRÀCTIC
+
+NÚM ASPIRANT | REGISTRE | DNI | NOTA TEST | NOTA CAS | TOTAL
+
+2 | E2024006074 | 43692747S | 14.6 | 21.5 | 36.1
+
+3 | E2024004897 | 39416464F | 14 | 19.5 | 33.5
+
+6 | E2024004780 | 41549249W | 15.3 | 21 | 36.299999999999997
+
+7 | E2024004739 | 45963835Z | 10.5 | 15 | 25.5
+
+8 | E2024004932 | 41598606R | 13.6 | 15 | 28.6
+
+9 | E2024004702 | 45825576P | 16.2 | 28.5 | 44.7
+
+11 | E2024005964 | 45827588L | 12.1 | 18 | 30.1
+
+12 | E2024004375 | 41646348H | 17.8 | 26.5 | 44.3
+
+16 | E2024004530 | 41576094Y | 12.2 | 19.5 | 31.7
+
+20 | E2024004931 | 40452638P | 14.6 | 18 | 32.6
+
+22 | E2024006080 | 20577794Q | 11.1 | 21.5 | 32.6
+
+24 | E2024004672 | 41528153C | 17.8 | 27 | 44.8
+
+26 | E2024005943 | 39431072X | 16.2 | 24 | 40.200000000000003
+
+31 | E2024004928 | 43629710K | 15 | 20 | 35
+
+34 | E2024004724 | 45825923X | 12.8 | 22 | 34.799999999999997
+
+36 | E2024004744 | 47870970N | 12 | 22.5 | 34.5
+
+41 | E2024005277 | 46284649R | 10.8 | 16 | 26.8
+
+43 | E2024004670 | 41563035B | 12.9 | 16 | 28.9
+
+44 | E2024004920 | 41672099D | 13.6 | 20 | 33.6
+
+46 | E2024006082 | 41577603C | 14.5 | 19 | 33.5
+
+47 | E2024006083 | 43676757X | 12.2 | 18 | 30.2
+
+Els aspirants que han superat l'exercici teòric i l'exercici pràctic, i que per tant figuren en aquesta taula, s'han de presentar demà dimecres, 17 de juliol de 2024, a les 8:00, al camp de futbol municipal, per realitzar les proves físiques.
