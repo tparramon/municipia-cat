@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/quart/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 147,
   "amb_text": 146,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 1681,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2023-20a881",
@@ -654,25 +656,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2021-16d888",
-   "titol": "Acta del Ple ordinària del 18 de gener de 2021",
-   "data": "2021-01-18",
-   "url": "https://media.seu-e.cat/acteca/1714260009/2021/4aed139b-951b-486b-af31-e1f79b0a6a48/Ple%201%202020%20de%2015%20gener.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1714260009/2021/4aed139b-951b-486b-af31-e1f79b0a6a48/Ple%201%202020%20de%2015%20gener.pdf",
-   "fitxer": "documents/AP-2021-16d888.md",
-   "pagines": 16,
-   "paraules": 5988,
-   "sha256": "e9fd2f379e781f08",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 16,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2021-470444",
    "titol": "Acta del Ple ordinària del 18 de gener de 2021",
    "data": "2021-01-18",
@@ -688,6 +671,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2021-16d888",
+   "titol": "Acta del Ple ordinària del 18 de gener de 2021",
+   "data": "2021-01-18",
+   "url": "https://media.seu-e.cat/acteca/1714260009/2021/4aed139b-951b-486b-af31-e1f79b0a6a48/Ple%201%202020%20de%2015%20gener.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714260009/2021/4aed139b-951b-486b-af31-e1f79b0a6a48/Ple%201%202020%20de%2015%20gener.pdf",
+   "fitxer": "documents/AP-2021-16d888.md",
+   "pagines": 16,
+   "paraules": 5988,
+   "sha256": "e9fd2f379e781f08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
    "motor": "3",
    "fitxa": null
   },
@@ -996,25 +998,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2019-ab180c",
-   "titol": "Acta del Ple extraordinària del 1 de juliol de 2019",
-   "data": "2019-07-01",
-   "url": "https://media.seu-e.cat/acteca/1714260009/2019/990b64fd-de91-40af-bee8-9c378d6e027f/Acta%20Ple%20Extraorrdinari%2001%2007%202019.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1714260009/2019/990b64fd-de91-40af-bee8-9c378d6e027f/Acta%20Ple%20Extraorrdinari%2001%2007%202019.pdf",
-   "fitxer": "documents/AP-2019-ab180c.md",
-   "pagines": 15,
-   "paraules": 4877,
-   "sha256": "3a924a4d9a1c34e5",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 15,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2019-9fa8ba",
    "titol": "Acta del Ple extraordinària del 1 de juliol de 2019",
    "data": "2019-07-01",
@@ -1030,6 +1013,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-ab180c",
+   "titol": "Acta del Ple extraordinària del 1 de juliol de 2019",
+   "data": "2019-07-01",
+   "url": "https://media.seu-e.cat/acteca/1714260009/2019/990b64fd-de91-40af-bee8-9c378d6e027f/Acta%20Ple%20Extraorrdinari%2001%2007%202019.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1714260009/2019/990b64fd-de91-40af-bee8-9c378d6e027f/Acta%20Ple%20Extraorrdinari%2001%2007%202019.pdf",
+   "fitxer": "documents/AP-2019-ab180c.md",
+   "pagines": 15,
+   "paraules": 4877,
+   "sha256": "3a924a4d9a1c34e5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
    "motor": "3",
    "fitxa": null
   },
