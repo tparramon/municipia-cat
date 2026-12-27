@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 159
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 En data 16 de febrer de 2017 es va publicar al DOGC el [Decret llei 1/2017, de 14 de febrer, pel qual es crea i regula el Registre de grups d'interès de Catalunya](http://portaldogc.gencat.cat/utilsEADOP/PDF/7310/1589568.pdf). El Govern va aprovar aquest Decret llei per transformar el Registre de grups d'interès de l'Administració de la Generalitat en un de nou vàlid per a totes les institucions, ajuntaments i altres organismes públics obligats a tenir-ne per la Llei de transparència.
 

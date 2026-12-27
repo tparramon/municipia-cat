@@ -61,13 +61,13 @@ Identificació del responsable
 
 | Responsable | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Ajuntament de Font-rubí | Plaça de l’Ajuntament núm. 1 – 08736 Font-rubí | 938979212 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0e6861607a7c7b6c674e6861607a7c7b6c67206d6f7a) |
+| Ajuntament de Font-rubí | Plaça de l’Ajuntament núm. 1 – 08736 Font-rubí | 938979212 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#43252c2d373136212a03252c2d373136212a6d202237) |
 
 Identificació del delegat de protecció de dades (DPD)
 
 | Delegat | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4d293d29632c272b2223393f382f240d29242f2c632e2c39) |
+| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d6b2a6b2f8b7bcb0b9b8a2a4a3b4bf96b2bfb4b7f8b5b7a2) |
 
 Relació de les activats de tractament en qualitat de responsable:
 
@@ -91,11 +91,11 @@ Relació de les activats de tractament en qualitat de responsable:
 
 | Responsable | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Ajuntament de Font-rubí | Plaça de l’Ajuntament núm. 1 – 08736 Font-rubí | 938979212 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0e6861607a7c7b6c674e6861607a7c7b6c67206d6f7a) |
+| Ajuntament de Font-rubí | Plaça de l’Ajuntament núm. 1 – 08736 Font-rubí | 938979212 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#43252c2d373136212a03252c2d373136212a6d202237) |
 
 | Delegat | Adreça | Telèfon | Correu electrònic |
 | --- | --- | --- | --- |
-| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4d293d29632c272b2223393f382f240d29242f2c632e2c39) |
+| Diputació de Barcelona | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona | 934 726 500 | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d6b2a6b2f8b7bcb0b9b8a2a4a3b4bf96b2bfb4b7f8b5b7a2) |
 
 | ACTIVITATS DE TRACTAMENT | Data d’aprovació o de darrera modificació |
 | --- | --- |

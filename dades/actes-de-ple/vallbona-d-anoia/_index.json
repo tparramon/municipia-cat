@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/vallbonadanoia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 111,
   "amb_text": 111,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 96,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-9d5b1f",
@@ -1300,12 +1302,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2017-0dfafb",
+   "id": "AP-2017-a598c1",
    "titol": "Acta del Ple ordinària del 2 de gener de 2017",
    "data": "2017-01-02",
-   "url": "https://media.seu-e.cat/acteca/829220002/2017/d3b2cba0-f66d-4d4c-9b69-b50f92e35b0b/2017%2001%2002%20PLE.docx",
-   "pdf": "https://media.seu-e.cat/acteca/829220002/2017/d3b2cba0-f66d-4d4c-9b69-b50f92e35b0b/2017%2001%2002%20PLE.docx",
-   "fitxer": "documents/AP-2017-0dfafb.md",
+   "url": "https://media.seu-e.cat/acteca/829220002/2017/8d3338e9-de40-4a84-924a-cddd4e31d971/2017%2001%2002%20PLE.docx",
+   "pdf": "https://media.seu-e.cat/acteca/829220002/2017/8d3338e9-de40-4a84-924a-cddd4e31d971/2017%2001%2002%20PLE.docx",
+   "fitxer": "documents/AP-2017-a598c1.md",
    "pagines": null,
    "paraules": 8563,
    "sha256": "568a97c9682eff8e",
@@ -1319,12 +1321,12 @@
    "fitxa": null
   },
   {
-   "id": "AP-2017-a598c1",
+   "id": "AP-2017-0dfafb",
    "titol": "Acta del Ple ordinària del 2 de gener de 2017",
    "data": "2017-01-02",
-   "url": "https://media.seu-e.cat/acteca/829220002/2017/8d3338e9-de40-4a84-924a-cddd4e31d971/2017%2001%2002%20PLE.docx",
-   "pdf": "https://media.seu-e.cat/acteca/829220002/2017/8d3338e9-de40-4a84-924a-cddd4e31d971/2017%2001%2002%20PLE.docx",
-   "fitxer": "documents/AP-2017-a598c1.md",
+   "url": "https://media.seu-e.cat/acteca/829220002/2017/d3b2cba0-f66d-4d4c-9b69-b50f92e35b0b/2017%2001%2002%20PLE.docx",
+   "pdf": "https://media.seu-e.cat/acteca/829220002/2017/d3b2cba0-f66d-4d4c-9b69-b50f92e35b0b/2017%2001%2002%20PLE.docx",
+   "fitxer": "documents/AP-2017-0dfafb.md",
    "pagines": null,
    "paraules": 8563,
    "sha256": "568a97c9682eff8e",
@@ -1414,15 +1416,15 @@
    "fitxa": null
   },
   {
-   "id": "AP-2016-277e86",
+   "id": "AP-2016-0ef89a",
    "titol": "Acta del Ple extraordinària del 30 de maig de 2016",
    "data": "2016-05-30",
-   "url": "https://media.seu-e.cat/acteca/829220002/2016/e3d6210c-91cc-4109-8f80-0ee1c07853ea/2016%2005%2030%20sorteig%20meses.doc",
-   "pdf": "https://media.seu-e.cat/acteca/829220002/2016/e3d6210c-91cc-4109-8f80-0ee1c07853ea/2016%2005%2030%20sorteig%20meses.doc",
-   "fitxer": "documents/AP-2016-277e86.md",
+   "url": "https://media.seu-e.cat/acteca/829220002/2016/9eb812ad-7e26-424c-a376-b54dd64b7eed/2016%2005%2030%20moci%f2%20de%20censura.doc",
+   "pdf": "https://media.seu-e.cat/acteca/829220002/2016/9eb812ad-7e26-424c-a376-b54dd64b7eed/2016%2005%2030%20moci%f2%20de%20censura.doc",
+   "fitxer": "documents/AP-2016-0ef89a.md",
    "pagines": null,
-   "paraules": 340,
-   "sha256": "7a7b7e93f1370b4f",
+   "paraules": 5251,
+   "sha256": "7577f29cc1d7a33d",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",
@@ -1433,15 +1435,15 @@
    "fitxa": null
   },
   {
-   "id": "AP-2016-0ef89a",
+   "id": "AP-2016-277e86",
    "titol": "Acta del Ple extraordinària del 30 de maig de 2016",
    "data": "2016-05-30",
-   "url": "https://media.seu-e.cat/acteca/829220002/2016/9eb812ad-7e26-424c-a376-b54dd64b7eed/2016%2005%2030%20moci%f2%20de%20censura.doc",
-   "pdf": "https://media.seu-e.cat/acteca/829220002/2016/9eb812ad-7e26-424c-a376-b54dd64b7eed/2016%2005%2030%20moci%f2%20de%20censura.doc",
-   "fitxer": "documents/AP-2016-0ef89a.md",
+   "url": "https://media.seu-e.cat/acteca/829220002/2016/e3d6210c-91cc-4109-8f80-0ee1c07853ea/2016%2005%2030%20sorteig%20meses.doc",
+   "pdf": "https://media.seu-e.cat/acteca/829220002/2016/e3d6210c-91cc-4109-8f80-0ee1c07853ea/2016%2005%2030%20sorteig%20meses.doc",
+   "fitxer": "documents/AP-2016-277e86.md",
    "pagines": null,
-   "paraules": 5251,
-   "sha256": "7577f29cc1d7a33d",
+   "paraules": 340,
+   "sha256": "7a7b7e93f1370b4f",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",

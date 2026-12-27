@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 52
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 A la actualitat, no hi ha actiu cap procès per formació i/o promoció a l'Ajuntament del Pla del Penedès.
 

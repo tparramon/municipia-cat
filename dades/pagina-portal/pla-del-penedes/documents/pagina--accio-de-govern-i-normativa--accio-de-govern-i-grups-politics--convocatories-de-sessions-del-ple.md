@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 75
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els Plens Ordinàris Municipals es celebraran amb caràcter bimensual el darrer dimarts dels mesos de gener, març, maig, juliol, setembre i novembre de l'any, a la sala de Plens de l'Ajuntament del Pla del Penedès a les 21:30 hores.
 

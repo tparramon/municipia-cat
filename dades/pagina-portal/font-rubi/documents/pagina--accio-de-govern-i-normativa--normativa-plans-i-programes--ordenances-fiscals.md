@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08085"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/font-rubi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 39
+paraules: 99
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,9 @@ motor: "6"
 [ORDENANCES FISCALS 2024](https://seu-e.cat/documents/1630551/4142936/RECULL+OOFF+2024.pdf/44ec0c90-e0c4-404c-a8aa-10de28508625)
 
 [ORDENANCES FISCALS 2025](https://seu-e.cat/documents/1630551/4142936/RECULL+OOFF+2025.pdf/e66aeb84-8060-4d9f-94ab-58cec7731494)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22421609) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20557538) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18350058) | True |

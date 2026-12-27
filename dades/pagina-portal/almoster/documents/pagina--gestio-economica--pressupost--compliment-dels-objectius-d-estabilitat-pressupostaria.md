@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/almoster/govern-obert-i-transparencia/gestio-econ
 data: "2026-11-05"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 141
+paraules: 294
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,17 @@ Remissió de la informació identifica com a "SI" aquelles entitats locals que h
 -
 
 Data de la remissió, en els casos que hagin remès la informació, informa de la data en que s'ha signat.
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | No compleix | -182508.82 | Sí | 2025-03-25T00:00:00 |
+| 2023 | Necessitat de finançament | -225270.51 | Sí | 2024-04-09T00:00:00 |
+| 2022 | Necessitat de finançament | -130932.82 | Sí | 2023-08-01T00:00:00 |
+| 2021 | Capacitat de finançament | 243528.91 | Sí | 2022-05-30T00:00:00 |
+| 2020 | Necessitat de finançament | -757427.5 | Sí | 2021-05-27T00:00:00 |
+| 2019 | No compleix | -86255.54 | Sí | 2020-05-15T00:00:00 |
+| 2018 | Compleix | 458586.21 | Sí | 2019-05-17T00:00:00 |
+| 2017 | Compleix | 128630.58 | Sí | 2018-10-04T00:00:00 |
+| 2016 | Compleix | 903251.97 | Sí | 2017-04-28T00:00:00 |
+| 2015 | Compleix | 28785.41 | Sí | 2016-06-10T00:00:00 |
+| 2025 | Compleix | 231263.34 | Sí | 2026-04-28T00:00:00 |

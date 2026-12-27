@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/vila-rodona/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 120,
-  "amb_text": 120,
+  "total": 121,
+  "amb_text": 121,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 163,
-  "ocr": 0
+  "pagines": 164,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-afa289",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 8/26 (BOPT 0)",
+   "data": "2026-12-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367768",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367768",
+   "fitxer": "documents/PR-2026-afa289.md",
+   "pagines": 1,
+   "paraules": 416,
+   "sha256": "204ee82bb0119f88",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21292934"
+  },
   {
    "id": "PR-2026-53e77a",
    "titol": "Pressupost i plantilla per a l'any 2025",

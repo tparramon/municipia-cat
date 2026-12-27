@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu accedir a les consultes més freqüents sobre contractació accedint a aquest enllaç de la [Junta Consultiva de Contractació Administrativa de la Generalitat de Catalunya.](http://economia.gencat.cat/ca/70_ambits_actuacio/contractacio_publica/junta_consultiva_de_contractacio_administrativa/)

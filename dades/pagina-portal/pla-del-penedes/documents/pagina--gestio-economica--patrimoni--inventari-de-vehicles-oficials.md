@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 36
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 VEHICLES PROPIETAT DE L'AJUNTAMENT DEL PLA DEL PENEDÈS
 

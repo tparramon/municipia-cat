@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 123
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L' Ajuntament és la institució local que té per funció el govern i l'administració dels interessos dels veïns del Pla del Penedès.
 

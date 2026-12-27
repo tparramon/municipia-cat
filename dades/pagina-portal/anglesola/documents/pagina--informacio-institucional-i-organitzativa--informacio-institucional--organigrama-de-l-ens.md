@@ -17,10 +17,10 @@ Regidories
 
 | Àrea | Reponsable | Correu-e |
 | --- | --- | --- |
-| Alcaldia | Carme Miró Solé | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#53323f30323f373a3213323d343f36203c3f327d303227) |
+| Alcaldia | Carme Miró Solé | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7b1a17181a171f121a3b1a151c171e0814171a55181a0f) |
 | 1r tinent d’Alcalde Obres i serveis Urbanisme | Enric Valls Casteràs | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 | Regidor Joventut Agricultura Esports | Josep Vidal Amenós |  |
-| Regidora Medi Ambient Cultura i festes | Mireia Oromí Marín | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0d7f686a236b687e79687e236c636a61687e62616c4d6a606c6461236e6260) |
+| Regidora Medi Ambient Cultura i festes | Mireia Oromí Marín | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fd8f989ad39b988e89988ed39c939a91988e92919cbd9a909c9491d39e9290) |
 | Regidora Ensenyament Serveis Socials | M. Teresa Vidal Melà | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 Tècnica
@@ -56,10 +56,10 @@ Llar d’infants
 
 | Àrea | Reponsable | Correu-e |
 | --- | --- | --- |
-| Alcaldia | Carme Miró Solé | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#53323f30323f373a3213323d343f36203c3f327d303227) |
+| Alcaldia | Carme Miró Solé | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7b1a17181a171f121a3b1a151c171e0814171a55181a0f) |
 | 1r tinent d’Alcalde Obres i serveis Urbanisme | Enric Valls Casteràs | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 | Regidor Joventut Agricultura Esports | Josep Vidal Amenós |  |
-| Regidora Medi Ambient Cultura i festes | Mireia Oromí Marín | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0d7f686a236b687e79687e236c636a61687e62616c4d6a606c6461236e6260) |
+| Regidora Medi Ambient Cultura i festes | Mireia Oromí Marín | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#fd8f989ad39b988e89988ed39c939a91988e92919cbd9a909c9491d39e9290) |
 | Regidora Ensenyament Serveis Socials | M. Teresa Vidal Melà | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 
 | Nom | Funcions | Correu-e |

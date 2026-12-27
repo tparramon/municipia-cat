@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 83
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament del Pla del Penedès disposa d'un gestor de notificacions electròniques per a tots aquells tràmits que es poden realitzar telemàticament a través de la seu electrònica.
 

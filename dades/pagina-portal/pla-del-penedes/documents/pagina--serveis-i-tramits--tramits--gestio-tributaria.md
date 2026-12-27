@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 74
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Organisme de Gestió Tributària de la Diputació de Barcelona (ORGT) és un organisme autònom local de la Diputació de Barcelona que te la finalitat de dur a terme la gestió i recaptació dels ingressos de dret públic de les entitas locals i altres organismes de la provincia que així ho sol.licitin.
 

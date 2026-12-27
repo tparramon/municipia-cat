@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 63
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El Mapa InfoParticipa és un producte del Laboratori de Periodisme i Comunicació per a la Ciutadania Plural (LPCCP) de la Universitat Autònoma de Barcelona. Aquest atorga una puntuació a cada ajuntament de l'Estat, analitzant els seus webs a partir d'un seguit d'indicadors adaptats a les Lleis de Transparència.
 

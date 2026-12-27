@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 68
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 De conformitat amb l'article 15.2 de la LLei 19/2014, de 29 de desembre de Transparència, accés a la informació pública i bon govern, les persones jurídiques beneficiàries de subvencions per un import superior a 10.000€ hauran de comunicar la informació relativa a les retribucions de llurs òrgans de direcció o administració, a l'efecte de fer-els públiques.
 

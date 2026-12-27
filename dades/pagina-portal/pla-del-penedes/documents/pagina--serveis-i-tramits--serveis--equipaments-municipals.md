@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 214
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament del Pla del Penedès disposa d'un edifici anomenat Centre Cívic on s'ubiquen diverses sales i una pista poliesportiva per a la realització d'activitats per part de les Entitats i Associacions del municipi, dels veïns i veïnes del Pla del Penedès i a disposició del públic en general .
 
