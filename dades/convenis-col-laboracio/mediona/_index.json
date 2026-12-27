@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/mediona/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 19,
   "amb_text": 19,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 177,
-  "ocr": 4
+  "ocr": 4,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2025-1e6762",
@@ -103,15 +105,15 @@
    "fitxa": null
   },
   {
-   "id": "CVL-2022-9d4b2c",
+   "id": "CVL-2022-9f051a",
    "titol": "Conveni Caixa de Crèdit entre Diputació de Barcelona i l'Ajuntament de Mediona.",
    "data": "2022-11-15",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1863/2022_11_1863_0.pdf",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1863/2022_11_1863_0.pdf",
-   "fitxer": "documents/CVL-2022-9d4b2c.md",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1864/2022_11_1864_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1864/2022_11_1864_0.pdf",
+   "fitxer": "documents/CVL-2022-9f051a.md",
    "pagines": 2,
-   "paraules": 765,
-   "sha256": "fca4408c53c999be",
+   "paraules": 764,
+   "sha256": "f061379511d28548",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -122,15 +124,15 @@
    "fitxa": null
   },
   {
-   "id": "CVL-2022-9f051a",
+   "id": "CVL-2022-9d4b2c",
    "titol": "Conveni Caixa de Crèdit entre Diputació de Barcelona i l'Ajuntament de Mediona.",
    "data": "2022-11-15",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1864/2022_11_1864_0.pdf",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1864/2022_11_1864_0.pdf",
-   "fitxer": "documents/CVL-2022-9f051a.md",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1863/2022_11_1863_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1863/2022_11_1863_0.pdf",
+   "fitxer": "documents/CVL-2022-9d4b2c.md",
    "pagines": 2,
-   "paraules": 764,
-   "sha256": "f061379511d28548",
+   "paraules": 765,
+   "sha256": "fca4408c53c999be",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43139"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/santacolomadequeralt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-15"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 2978
+paraules: 3590
 extraccio: "html"
 motor: "6"
 ---
@@ -484,3 +484,39 @@ POTS DECARREGAR TOTS AQUETS APARTATS MÉS AVALL
 - [Descarrega 23.3-ANUNCI DE LA PROPOSTA DE CONTRACTACIÓ DEL TRIBUNAL QUALIFICADOR. TREB. SOCIAL. CON.pdf](https://seu-e.cat/documents/1482146/15791263/23.3-ANUNCI+DE+LA+PROPOSTA+DE+CONTRACTACI%C3%93+DEL+TRIBUNAL+QUALIFICADOR.+TREB.+SOCIAL.+CON.pdf/b953ef2d-7754-450a-b435-11b42f7cf462)
 
 - [Descarrega 23.4-DECRET DE PRESIDÈNCIA. DECLARACIÓ DESERT PLAÇA TREBALLADORA SOCIAL. CONSORCI. ESTABILITZACIÓ.pdf](https://seu-e.cat/documents/1482146/15791263/23.4-DECRET+DE+PRESID%C3%88NCIA.+DECLARACI%C3%93+DESERT+PLA%C3%87A+TREBALLADORA+SOCIAL.+CONSORCI.+ESTABILITZACI%C3%93.pdf/9e1ea29e-ff61-4f61-8be8-994f0bda0d77)
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| 2 places de Peó de brigada municipal d'obres, serveis i manteniment | 2026-01-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20371563) | 2026-01-20T00:00:00 | 2025-11-14T00:00:00 |
+| Borsa de treball de places d'Operari de jardineria | 2025-10-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19864263) | 2025-10-08T00:00:00 | 2025-08-13T00:00:00 |
+| 1 plaça de Vigilant municipal | 2025-06-26T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19107226) | 2025-06-26T00:00:00 | 2025-04-15T00:00:00 |
+| 1 plaça de Tècnic mitjà en comptabilitat, intervenció i tresoreria | 2025-03-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18146285) | 2025-03-21T00:00:00 | 2025-01-23T00:00:00 |
+| 1 plaça d'Auxiliar administratiu en comptabilitat, intervenció i tresoreria | 2024-10-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18146374) | 2024-10-02T00:00:00 |  |
+| 1 plaça de Tècnic auxiliar del servei d'aigües, obres, manteniment i enllumenat | 2024-06-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17231449) | 2024-06-21T00:00:00 |  |
+| Borsa de treball de places d'Agent cívic polivalent | 2024-06-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17135412) | 2024-06-17T00:00:00 | 2024-04-25T00:00:00 |
+| 2 places de Vigilant municipal | 2023-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364915) | 2023-09-20T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça de Conserge | 2023-04-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364940) | 2023-04-28T00:00:00 | 2023-01-27T00:00:00 |
+| 4 places de Netejador d'edificis i equipaments municipals | 2023-04-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364943) | 2023-04-28T00:00:00 | 2023-01-27T00:00:00 |
+| 5 places de Peó de la brigada municipal | 2023-04-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364946) | 2023-04-28T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça d'Auxiliar de turisme | 2023-04-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364949) | 2023-04-28T00:00:00 | 2023-01-27T00:00:00 |
+| 2 places d'Auxiliar administratiu | 2023-04-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364952) | 2023-04-28T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça d'Educador social | 2023-04-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364955) | 2023-04-21T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça d'Enginyer tècnic municipal | 2023-04-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364958) | 2023-04-21T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça d'Arquitecte municipal | 2023-03-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13364961) | 2023-03-16T00:00:00 | 2022-12-23T00:00:00 |
+| 1 plaça de Vigilant municipal | 2021-11-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12187076) | 2021-11-16T00:00:00 | 2021-10-04T00:00:00 |
+| Borsa de treball de places de Peó de brigada d'obres i serveis | 2021-06-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11856305) | 2021-06-09T00:00:00 | 2021-06-29T00:00:00 |
+| Borsa de treball de places de personal de serveis de neteja d'instal·lacions municipals | 2019-10-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9340561) | 2019-10-25T00:00:00 | 2019-11-14T00:00:00 |
+| Borsa de treball de places de Peó de brigada d'obres i serveis | 2019-10-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9310044) | 2019-10-16T00:00:00 | 2019-11-05T00:00:00 |
+| Borsa de treball de places de Peó de brigada d'obres i serveis | 2017-11-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7389411) | 2017-11-20T00:00:00 | 2017-12-10T00:00:00 |
+| 1 plaça de Cap de brigada municipal | 2017-03-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6884080) | 2017-03-06T00:00:00 | 2017-03-27T00:00:00 |
+| 1 plaça de Vigilant municipal | 2016-05-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6347503) | 2016-05-27T00:00:00 | 2016-05-02T00:00:00 |
+| Borsa de treball de places de Peó de brigada | 2024-06-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17207110) | 2024-06-18T00:00:00 | 2024-04-30T00:00:00 |
+| 2 places d'Auxiliar administratiu | 2023-10-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13365136) | 2023-10-25T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça de Professor de música, especialitat flauta travessera | 2023-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13365066) | 2023-10-19T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça d'Assistent de professor de música, especialitat violoncel | 2023-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13365118) | 2023-10-19T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça de Professor de música, especialitat piano | 2023-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14408254) | 2023-10-19T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça de Professor de música, especialitat trompeta | 2023-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14408261) | 2023-10-19T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça de Professor de música, especialitat cant | 2023-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14408268) | 2023-10-19T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça de Professor de música, especialitat clarinet, saxofon i tenora | 2023-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14408275) | 2023-10-19T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça de Professor de música, especialitat guitarra clàssica, elèctrica i baix | 2023-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14408282) | 2023-10-19T00:00:00 | 2023-01-27T00:00:00 |
+| 1 plaça de Professor de música, especialitat bateria | 2023-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14408289) | 2023-10-19T00:00:00 | 2023-01-27T00:00:00 |

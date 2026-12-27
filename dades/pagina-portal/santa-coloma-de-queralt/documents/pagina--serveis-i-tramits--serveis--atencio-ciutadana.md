@@ -1,0 +1,21 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "43139"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/santacolomadequeralt/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2017-11-30"
+pagines: 1
+paraules: 413
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Major, 1 | Santa Coloma de Queralt | 977-880088 | 977-881463 | P4314100A | Conca de Barberà | 8101670005 | Tarragona | 8004330008 | N | 2025 | 2795 | 2 | 3.405 |  | Municipis | 43420 |  | N | CB | 674 | H | Santa Coloma de Queralt | aj.stacqueralt@altanet.org | aj.stacqueralt@altanet.org | [enllaç](http://www.stacqueralt.altanet.org) | Valls | Valls | colomins | Santa Coloma de Queralt | Tarragona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=4313970005) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=365130.915&lat=4599121.1746) | [enllaç](https://goo.gl/maps/KvcoMVFdKDUhruGF9) |  | Benvolgut Alcalde President | 2025-07-27 | Ajuntament de Santa Coloma de Queralt | Ajuntament de Santa Coloma de Queralt | L01431397 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.stacqueralt.altanet.org) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4313970005) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4313970005) | [enllaç](https://www.seu-e.cat/mygov/4313970005) | [enllaç](https://www.seu.cat/santacolomadequeralt/index) | [enllaç](https://tauler.seu.cat/inici.do?idens=4313970005) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/8557660) | Amb seguretat i publicació d'evidències | [enllaç](https://www.google.es/maps?hl=es&tab=wl&q=Santa+Coloma+de+Queralt) |  | [enllaç](https://usuari.enotum.cat/webCiutada/login?codiOrganisme=4313970005&codiDepartament=4313970005) | [enllaç](https://efact.aoc.cat/bustia/home.htm?siteLanguage=ca) | SÍ | SÍ | SÍ | NO | NO | NO |  | [enllaç](https://actio.dipta.cat/catalegserveis/id/4313970005) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4313970005) | [enllaç](https://actio.dipta.cat/catalegserveis/id/4313970005) |

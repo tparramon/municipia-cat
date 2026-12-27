@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08223"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/santllorencsavall/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 397
+paraules: 457
 extraccio: "html"
 motor: "6"
 ---
@@ -72,3 +72,9 @@ Si voleu consultar les dades automàtiques facilitades a l'espai CIDO de la Dipu
 - [Descarrega 29. Taxa pel Subministrament d'Aigua](https://seu-e.cat/documents/3032463/18531713/29.+Taxa+pel+Subministrament+d%27Aigua/7775c517-6dca-4229-8d39-52ca61d28333)
 
 - [Descarrega 30. Ús del servei de recàrrega de vehicles elèctrics i-o híbrits endollables al municipi](https://seu-e.cat/documents/3032463/16825748/30.+%C3%9As+del+servei+de+rec%C3%A0rrega+de+vehicles+el%C3%A8ctrics+i-o+h%C3%ADbrits+endollables+al+municipi/ff0a5610-d7bb-4e5c-893d-8d895a89a285)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22433747) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20573203) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-05-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18360449) | True |
