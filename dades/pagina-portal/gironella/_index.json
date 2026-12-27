@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 1144,
   "pagines": 135,
   "pagines_text": 48,
   "documents": 1009,
-  "documents_text": 934,
+  "documents_text": 972,
   "sense_text": 87,
-  "errors": 75,
-  "paraules": 4075771,
+  "errors": 37,
+  "paraules": 4116547,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 40,
   "seccions_antigues": 3,
   "actualitzat_propi": "2026-12-10",
   "seccions_propies_amb_data": 14,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 8630
+  "pagines_pdf": 8740
  },
  "documents": [
   {
@@ -12510,7 +12510,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/11348159",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anuncio/3228863"
+   "motiu": "HostBloquejat: bop.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f21c1c",
@@ -14867,11 +14867,15 @@
    "titol": "Contractes menors 2025",
    "url": "https://seu-e.cat/documents/2875785/20864315/Menors+2025.xlsx/1dd3b4a4-118e-4e6f-9ae2-b3704d114e3b",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/2875785/20864315/Menors+2025.xlsx/1dd3b4a4-118e-4e6f-9ae2-b3704d114e3b",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2875785/20864315/Menors+2025.xlsx/1dd3b4a4-118e-4e6f-9ae2-b3704d114e3b (https://seu-e.cat/documents/2875785/20864315/Menors+2025.xlsx/1dd3b4a4-118e-4e6f-9ae2-b3704d114e3b: ZIP que no sabem llegir a https://seu-e.cat/documents/2875785/20864315/Menors+2025.xlsx/1dd3b4a4-118e-4e6f-9ae2-b3704d11)"
+   "paraules": 4528,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "8382ee0f71e1c40dd3f8b0541cdc5373bffaa37dca5c462a54bf45f8d2ddeca2",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--63a0a2.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b40b7c",
@@ -14881,11 +14885,15 @@
    "titol": "Contractes menors 2024",
    "url": "https://seu-e.cat/documents/2875785/20864315/Menors+2024.xlsx/fbbeac50-e951-4104-b379-8e4703f8be8a",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/2875785/20864315/Menors+2024.xlsx/fbbeac50-e951-4104-b379-8e4703f8be8a",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2875785/20864315/Menors+2024.xlsx/fbbeac50-e951-4104-b379-8e4703f8be8a (https://seu-e.cat/documents/2875785/20864315/Menors+2024.xlsx/fbbeac50-e951-4104-b379-8e4703f8be8a: ZIP que no sabem llegir a https://seu-e.cat/documents/2875785/20864315/Menors+2024.xlsx/fbbeac50-e951-4104-b379-8e4703f8)"
+   "paraules": 2542,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "7d6a7c348cc4bcf2ad0779b61330db166353981d50a0b57d60f41cb70f293a1c",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b40b7c.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--endeutament--3ea663",
@@ -17872,7 +17880,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/22345062",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://gironella.eadministracio.cat/preview-document/eb007995-d86b-4c4c-ac22-84f0b615d52f/ (https://gironella.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqQr2UI6ICSNBqXMmy-qo7Hh3NCgQYs_lsoQnUGlxvmfu06YXundsV3tBnQIYvwbymxBcahb6P1Bdm4H3A-xDMxrHxFbY9CrRuJDZ9IddSsn-YM_UPXSNOqcR5s7P5mYHi8Mw-H0CjB4Ak1SYLjEBz0.pdf: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: Cap document a https://gironella.eadministracio.cat/preview-document/eb007995-d86b-4c4c-ac22-84f0b615d52f/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9b52e0",
@@ -19176,16 +19184,20 @@
    "titol": "3 places de Vigilant municipal — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=465728&idens=809240003",
    "data": "2023-11-24",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/ef0105df-640a-469d-b7f0-55c8bf976282/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16188225",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=465728&idens=809240003"
+   "paraules": 1097,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "2676192e039d0c653e0d9acff077c2b57610a52ecf2692616c6684546e0b9458",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6490e9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d26b62",
@@ -19826,7 +19838,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/11870214",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=311277&idens=809240003"
+   "motiu": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6647cc",
@@ -19836,16 +19848,20 @@
    "titol": "1 plaça de Tècnic de treball social, adscrit a l'Àrea d'Atenció a les Persones — Llista d'admesos i exclosos. Data de la prova — Esmena (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=311278&idens=809240003",
    "data": "2021-07-09",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/ee355ffa-1a47-4f02-aca4-82e553067180/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11870214",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=311278&idens=809240003"
+   "paraules": 838,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6226a4e27929fcfded6f45b6d6fd27d934bb9a101d8ec84c3ea91e7165afc211",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6647cc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--55097e",
@@ -19878,16 +19894,20 @@
    "titol": "1 plaça de Treballador familiar del Servei de SAD municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=308563&idens=809240003",
    "data": "2021-06-23",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/7311f062-663d-482e-869c-80091b9ca913/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11870129",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=308563&idens=809240003"
+   "paraules": 767,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "45d890d14bd00172a9e665da506e07af6cfea9ef412cc2ca44e096efce64da5a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c2f0c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dddc99",
@@ -19897,16 +19917,20 @@
    "titol": "1 plaça de Treballador familiar del Servei de SAD municipal — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=309485&idens=809240003",
    "data": "2021-06-30",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/343eabad-684d-4cf3-9420-62f2a8fb4923/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11870129",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=309485&idens=809240003"
+   "paraules": 771,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "caa8ef64329b83ffeba78ec83111815ced72d9f8870fd6426f0e04e77613a22f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dddc99.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--791798",
@@ -19939,16 +19963,20 @@
    "titol": "2 places d'Auxiliar de la llar — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=308603&idens=809240003",
    "data": "2021-06-25",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/f51e39dd-3098-48ec-8693-34f98f16847d/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11870172",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=308603&idens=809240003"
+   "paraules": 753,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b3d7779844baebb628055e6fd325e98954ff95c503b315dd71cb44deb6944390",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--731c53.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3f8bb9",
@@ -19958,16 +19986,20 @@
    "titol": "2 places d'Auxiliar de la llar — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=309484&idens=809240003",
    "data": "2021-06-30",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/b39dfb3f-2901-4278-bf2a-1a05c9b45c9f/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11870172",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=309484&idens=809240003"
+   "paraules": 777,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9cd1752fe015be8c4cecd1186e3868f3438e3601eff30f1eca38a7f6b97b30bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3f8bb9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c48a0",
@@ -19977,16 +20009,20 @@
    "titol": "2 places de Taquiller a la piscina municipal, estiu 2021 — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=294535&idens=809240003",
    "data": "2021-04-08",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/5e230d43-d9b2-4022-ab5d-3ff44fb2beaf/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11544361",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=294535&idens=809240003"
+   "paraules": 1362,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "cb8ad91be1fdb8387499e2badfe5d3b952964062bc7f7eac6119bc4b008a77b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c48a0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7255f1",
@@ -19996,16 +20032,20 @@
    "titol": "2 places de Taquiller a la piscina municipal, estiu 2021 — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=301072&idens=809240003",
    "data": "2021-05-17",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/356854e5-463f-43e6-b005-ab66ff97a3eb/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11544361",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=301072&idens=809240003"
+   "paraules": 699,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a63e0369a280500a0e5b697b53b615f979970f7700f86a12bf1dbb42e42439cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7255f1.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9d9a46",
@@ -20015,16 +20055,20 @@
    "titol": "2 places de Taquiller a la piscina municipal, estiu 2021 — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=303033&idens=809240003",
    "data": "2021-05-27",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/66cc37d9-6ab0-4ba6-84fa-436f9b91652b/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/11544361",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=303033&idens=809240003"
+   "paraules": 355,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6c04978443db36f7f5839f1ed09b4d59399d8dbc2cd2c3f8a5825fa38a9af9e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9d9a46.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--31a913",
@@ -20057,16 +20101,20 @@
    "titol": "1 plaça de Treballador familiar — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=272510&idens=809240003",
    "data": "2020-12-11",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/a8cc99d9-1ec6-4112-b5f3-f507be240445/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/10748999",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=272510&idens=809240003"
+   "paraules": 512,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bfdb0bf7e00c3261b883a1b9a842d0109b613b5a4b168d3c713cea286b7a63fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--357b31.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b5c05c",
@@ -20099,16 +20147,20 @@
    "titol": "1 plaça d'Oficial 1a electricista — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=260313&idens=809240003",
    "data": "2020-08-05",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/e405420b-97df-4917-b092-e951c4c9a7ac/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/10419272",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=260313&idens=809240003"
+   "paraules": 484,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8f616117df3257cf8806ac258e10d40303293ab2419e2c1752ed00688cc5f448",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d33959.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3fc547",
@@ -20118,16 +20170,20 @@
    "titol": "1 plaça d'Oficial 1a electricista — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=261973&idens=809240003",
    "data": "2020-09-03",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/1176b81d-a655-4074-b40b-6a88037cbc45/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/10419272",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=261973&idens=809240003"
+   "paraules": 226,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2b22aa489a77eb17fed94156af6b02eea4ba33a4a0771476d7a1e28c5c6b6e44",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3fc547.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--307b0d",
@@ -20137,16 +20193,20 @@
    "titol": "2 places de Taquiller a la piscina municipal, estiu 2020 — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=241569&idens=809240003",
    "data": "2020-03-02",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/e570be3a-b23e-4473-b56b-36cfc7703d89/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9880245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=241569&idens=809240003"
+   "paraules": 1439,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ac78d953db5e2f96fb31bbff35c3c7b43cefee2b8ed2005dade0b7a1a5b42ea0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--307b0d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83aa3d",
@@ -20156,16 +20216,20 @@
    "titol": "2 places de Taquiller a la piscina municipal, estiu 2020 — Suspensió (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=243789&idens=809240003",
    "data": "2020-03-17",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/c1139675-1ab0-41a8-954c-c3f547c2d22f/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9880245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=243789&idens=809240003"
+   "paraules": 540,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "75e4294b6bd6e64f9fc4664575dadd33615d6379253d45a36216d3a6e5fdea3c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--83aa3d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ac5683",
@@ -20175,16 +20239,20 @@
    "titol": "2 places de Taquiller a la piscina municipal, estiu 2020 — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=251185&idens=809240003",
    "data": "2020-06-11",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/0c3f5fe4-fc92-4a19-82d0-4aa532f2f67c/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9880245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=251185&idens=809240003"
+   "paraules": 1063,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "81fee83953a7696a815ec6606c271ccc3796cb168c74138bc7a0dab45f80fbec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ac5683.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bdebf3",
@@ -20194,16 +20262,20 @@
    "titol": "2 places de Taquiller a la piscina municipal, estiu 2020 — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=252115&idens=809240003",
    "data": "2020-06-17",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/7472de87-98c7-4b01-afde-8021d357157e/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9880245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=252115&idens=809240003"
+   "paraules": 487,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7a1a23e832c2da17adf5bf277a841f225fab23a0f4bd191fbeccbf0844c1e7db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bdebf3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7552bb",
@@ -20213,16 +20285,20 @@
    "titol": "2 places de Taquiller a la piscina municipal, estiu 2020 — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=252282&idens=809240003",
    "data": "2020-06-18",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/f2b2d48e-0040-48bc-b532-8045514e8c3f/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9880245",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=252282&idens=809240003"
+   "paraules": 369,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "df8d8e0bc20fd533d2f0953038eafbe2df8f4b2b2bed217039f4528837c79e88",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7552bb.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--549d95",
@@ -20232,16 +20308,20 @@
    "titol": "1 plaça de Personal de manteniment a la piscina municipal, estiu 2020 — Deserta (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=247830&idens=809240003",
    "data": "2020-05-20",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/c2b611d9-541d-4542-8de4-13dac2852ae5/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9880249",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=247830&idens=809240003"
+   "paraules": 454,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5f3636e3fb928ed76d812c45d5a49e1f2e72cf05613ab4c22cc6e9d5937587d5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--549d95.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a1d105",
@@ -20251,16 +20331,20 @@
    "titol": "1 plaça de Tècnic dinamitzador del casal de gent gran — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=241197&idens=809240003",
    "data": "2020-02-26",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/9d017518-45e5-4ca2-8229-bd90a0d41e7a/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9823081",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=241197&idens=809240003"
+   "paraules": 4956,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "0f37bfcd24b617b61903ee634ef8cf16e2f1434da52105438043cedaec326ad6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a1d105.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f44fc",
@@ -20270,16 +20354,20 @@
    "titol": "1 plaça de Tècnic dinamitzador del casal de gent gran — Suspensió (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=243786&idens=809240003",
    "data": "2020-03-17",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/21189c6a-41ad-4ea8-9598-3add2d612c4e/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9823081",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=243786&idens=809240003"
+   "paraules": 519,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "784f957a7435f7ed9e45c0f71f253457230a032ba0fea1ecee2b0a4ac13faa62",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f44fc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5e19f9",
@@ -20289,16 +20377,20 @@
    "titol": "1 plaça de Tècnic dinamitzador del casal de gent gran — Deserta (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=247096&idens=809240003",
    "data": "2020-05-11",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/b10c735a-346a-4985-b1a2-4ca3e8ea12e2/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9823081",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=247096&idens=809240003"
+   "paraules": 473,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1abbb6f84fc1437ebf462446f980eb0acf815f8515fb1706c9909c3767fe25f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5e19f9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--64bbf7",
@@ -20331,16 +20423,20 @@
    "titol": "1 plaça de Vigilant municipal — Llista d'admesos i exclosos (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=231587&idens=809240003",
    "data": "2019-12-04",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/5648b8c3-f519-4230-8404-b44fcaadbf9d/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9405625",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=231587&idens=809240003"
+   "paraules": 475,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1b0dcbd97a20cacb1589ecd20328b2d0b5907839cc72ae2af24983dd5710d73b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--51bee7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--26293e",
@@ -20350,16 +20446,20 @@
    "titol": "1 plaça de Vigilant municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=232901&idens=809240003",
    "data": "2019-12-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/fe20bb98-23aa-407a-ba52-6313a39e60cd/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9405625",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=232901&idens=809240003"
+   "paraules": 1065,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4384f92ec574f23d29a2f595fb7fff4515932233451faed5c26da0bc3206e71f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--26293e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--21dfef",
@@ -20369,16 +20469,20 @@
    "titol": "1 plaça de Vigilant municipal — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=233991&idens=809240003",
    "data": "2019-12-19",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/b901d82e-78ca-4e9d-8d04-7ae6a20ddc71/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9405625",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=233991&idens=809240003"
+   "paraules": 103,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b7d95cd7c4dd5309626c72d33b586cab63b0822a7caabcfddbc9d2d61232c4b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--21dfef.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--571505",
@@ -20388,16 +20492,20 @@
    "titol": "1 plaça de Vigilant municipal — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=235366&idens=809240003",
    "data": "2020-01-09",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/9ed2f03e-15ea-4190-b2e1-894031be649b/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9405625",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=235366&idens=809240003"
+   "paraules": 243,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ac1c19f5c507b71fc40be2ff4731810389b153b4b7751adbba7fd22cc96355d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--571505.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2da201",
@@ -20407,16 +20515,20 @@
    "titol": "2 places d'Oficial 2a de la brigada d'obres municipal (PFO) — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=214799&idens=809240003",
    "data": "2019-07-17",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/2c7fc816-35ad-4cda-8b0f-e67a2b2ef199/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9055832",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=214799&idens=809240003"
+   "paraules": 1702,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7489e88ee0978d40b876011538b20f06aa8b7d64c37e706c44a974dc211e7759",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2da201.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aff757",
@@ -20426,16 +20538,20 @@
    "titol": "2 places d'Oficial 2a de la brigada d'obres municipal (PFO) — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=218886&idens=809240003",
    "data": "2019-08-21",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/5f0c8d00-a0bd-4524-8751-a828129ee55f/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9055832",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=218886&idens=809240003"
+   "paraules": 708,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "49ebb214b644d63c945cd8882439c47d7548de23f58b8b0ae57684f839bc7efd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--aff757.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--74840e",
@@ -20445,16 +20561,20 @@
    "titol": "2 places d'Oficial 2a de la brigada d'obres municipal (PFO) — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=219150&idens=809240003",
    "data": "2019-08-26",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/67f60e28-eaea-4aaa-bafa-eab7b0adeba4/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9055832",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=219150&idens=809240003"
+   "paraules": 468,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c1f42b4d6655cef519c2607498573b7010cb234a053990157f6086698469b0f6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--74840e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a804dd",
@@ -20464,16 +20584,20 @@
    "titol": "1 plaça d'Auxiliar de la biblioteca municipal — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=213632&idens=809240003",
    "data": "2019-07-11",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/42961620-129c-4ade-a744-7b91bc2a71c7/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9036793",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=213632&idens=809240003"
+   "paraules": 2016,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "eec4ee7d2679c8c4d9a3eb23c2cfb06a877f5e6fe9a8aa10afbb8f5a71fbc3e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a804dd.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5c754f",
@@ -20492,7 +20616,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/9036793",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=216531&idens=809240003"
+   "motiu": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--41d37d",
@@ -20502,16 +20626,20 @@
    "titol": "1 plaça d'Auxiliar de la biblioteca municipal — Resolució de la convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=217222&idens=809240003",
    "data": "2019-08-01",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/92332fcd-1d29-489d-a981-d19effe95d2c/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/9036793",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=217222&idens=809240003"
+   "paraules": 602,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "30a3ddab30b62657a18b1707c87fee82ec59923b93df067d7d49b09f6918fa80",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--41d37d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b87708",
@@ -20544,16 +20672,20 @@
    "titol": "1 plaça de Vigilant municipal — Oferta pública (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=188295&idens=809240003",
    "data": "2019-01-23",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/f9faaedf-b771-469f-a4f5-6025dd5cfffa/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/8447630",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=188295&idens=809240003"
+   "paraules": 269,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f1ed5485bcda6a94e43db32e6441daa5bd8120f80de0db1773d47c851f952c11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--31dd5b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a55a2e",
@@ -20632,16 +20764,20 @@
    "titol": "1 plaça de Vigilant municipal — Llista d'admesos i exclosos. Tribunal (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=208511&idens=809240003",
    "data": "2019-06-05",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/dec1c023-62a4-47df-a9d3-f081a4f4d09b/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/8447630",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=208511&idens=809240003"
+   "paraules": 552,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f2117a58f60cef4fd5ea78c2bc4ae576de6ab74f3d3ad0cd7ca35cce7c135e7a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8cfb9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7a1822",
@@ -20651,16 +20787,20 @@
    "titol": "1 plaça de Vigilant municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=210964&idens=809240003",
    "data": "2019-06-21",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/adf7bf7a-646c-47dd-afcd-aeda0a3fa91b/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/8447630",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=210964&idens=809240003"
+   "paraules": 983,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "820931df3755fbc26296d470568f04c6d270793a318391d6116fcda6ac5d2e87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7a1822.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d28ac2",
@@ -20670,16 +20810,20 @@
    "titol": "3 places de Taquiller — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=201745&idens=809240003",
    "data": "2019-04-16",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/55887410-14d9-4e20-8e1e-e85d33fbec96/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/8765908",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=201745&idens=809240003"
+   "paraules": 1646,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f0b5798b8a7a1bcb9e4af6c16f90adb3efa33177edd8bd71b83edf2c37a9f4b4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d28ac2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--249838",
@@ -20689,16 +20833,20 @@
    "titol": "3 places de Taquiller — Llista d'admesos i exclosos. Data de la prova (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=204826&idens=809240003",
    "data": "2019-05-13",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/db401ef7-40b2-47e3-9a1e-89927f1f9b1e/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/8765908",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=204826&idens=809240003"
+   "paraules": 449,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "22842d96531877bfe16f8b411f2e183fdeb92545b45275cdb0b030c1816849e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--249838.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1e7971",
@@ -20731,16 +20879,20 @@
    "titol": "1 plaça de Tècnic de treball social, adscrit a l'Àrea d'Atenció a les Persones — Bases específiques. Convocatòria (TA 0)",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=188816&idens=809240003",
    "data": "2019-01-25",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/5ce4747d-6e17-487b-97ba-cee6ecfe8d48/info?ens=809240003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/8459281",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://tauler.seu.cat/pagDetall.do?idEdicte=188816&idens=809240003"
+   "paraules": 3484,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1d8e63d370ace91e1c2d3d63206e01ca554fa97f05912d08a1a132117db831e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b47a9e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2e1315",
@@ -22378,5 +22530,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--delegat-da-de-proteccio-de-dades--2c3596.md"
   }
  ],
- "pendents": 75
+ "pendents": 77,
+ "en_curs": true
 }

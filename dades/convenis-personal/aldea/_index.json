@@ -14,25 +14,27 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/aldea/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 3,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
-  "ocr": 0
+  "pagines": 25,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2022-1e2f93",
+   "id": "CV-2022-796d2b",
    "titol": "Ajuntament de l'Aldea, empleats públics",
    "data": "2022-08-02",
-   "url": "https://cido.diba.cat/convenis_collectius/7718025",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=935259&type=01&language=ca_ES",
    "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=935259&type=01&language=ca_ES",
-   "fitxer": "documents/CV-2022-1e2f93.md",
+   "fitxer": "documents/CV-2022-796d2b.md",
    "pagines": 1,
    "paraules": 230,
    "sha256": "ad3ded77f281335d",
@@ -43,7 +45,45 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7718025"
+  },
+  {
+   "id": "CV-2019-abe59c",
+   "titol": "Ajuntament de l'Aldea, empleats públics — Modificació — Article 29 (BOPT 0)",
+   "data": "2019-05-07",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190507&anyp=2019&num=04055&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190507&anyp=2019&num=04055&v=i",
+   "fitxer": "documents/CV-2019-abe59c.md",
+   "pagines": 3,
+   "paraules": 1436,
+   "sha256": "bdebb892e6eb5580",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7718025"
+  },
+  {
+   "id": "CV-2018-dfc421",
+   "titol": "Ajuntament de l'Aldea, empleats públics — Acord o pacte — 01/01/2016 - 31/12/2018 (BOPT 67)",
+   "data": "2018-04-06",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180406&anyp=2018&num=02799&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180406&anyp=2018&num=02799&v=i",
+   "fitxer": "documents/CV-2018-dfc421.md",
+   "pagines": 21,
+   "paraules": 16068,
+   "sha256": "b23efe1e82f89df2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7718025"
   }
  ]
 }

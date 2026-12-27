@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 460,
   "pagines": 135,
   "pagines_text": 53,
   "documents": 325,
-  "documents_text": 312,
+  "documents_text": 314,
   "sense_text": 82,
-  "errors": 11,
-  "paraules": 3418969,
+  "errors": 9,
+  "paraules": 3419356,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 46,
   "seccions_antigues": 1,
@@ -2354,24 +2354,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--056ea5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dac9ca",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08069",
-   "titol": "ACTA_JGL_10_03_2026",
-   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_10_03_2026/6728e41e-56b8-4b4c-a740-6b67c3c12e88",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_10_03_2026/6728e41e-56b8-4b4c-a740-6b67c3c12e88",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 11871,
-   "pagines": 26,
-   "extraccio": "text-natiu",
-   "sha256": "aa3d867afe323fccbc98850416a68d762e8b7d9ba8d54f9da62834255f7f3442",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dac9ca.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8636fa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2388,6 +2370,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8636fa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dac9ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08069",
+   "titol": "ACTA_JGL_10_03_2026",
+   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_10_03_2026/6728e41e-56b8-4b4c-a740-6b67c3c12e88",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_10_03_2026/6728e41e-56b8-4b4c-a740-6b67c3c12e88",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 11871,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "aa3d867afe323fccbc98850416a68d762e8b7d9ba8d54f9da62834255f7f3442",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dac9ca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--483638",
@@ -2930,24 +2930,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--866871.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb0215",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2026/8350edbb-1d71-4c5b-8f08-9955beaeb186/ACTA_PLE_26_03_2026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2026/8350edbb-1d71-4c5b-8f08-9955beaeb186/ACTA_PLE_26_03_2026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7139,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "da571f7cb48f4d48647089744b292d385b20d08f2a64060a23b4e2f7f16b734a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb0215.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a5ec24",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2964,6 +2946,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a5ec24.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb0215",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2026/8350edbb-1d71-4c5b-8f08-9955beaeb186/ACTA_PLE_26_03_2026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2026/8350edbb-1d71-4c5b-8f08-9955beaeb186/ACTA_PLE_26_03_2026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 7139,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "da571f7cb48f4d48647089744b292d385b20d08f2a64060a23b4e2f7f16b734a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bb0215.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--51b76b",
@@ -3453,24 +3453,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--66b1bb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e6ad12",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2023/3b2e17f4-2b78-45a5-a579-6c2b6d9ac214/ACTA%20SESSI%d3%20N%daMERO%207%20DEL%20PLE%20EXTRAORDINARI%2028-06-2023.pdf",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2023/3b2e17f4-2b78-45a5-a579-6c2b6d9ac214/ACTA%20SESSI%d3%20N%daMERO%207%20DEL%20PLE%20EXTRAORDINARI%2028-06-2023.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 11539,
-   "pagines": 27,
-   "extraccio": "text-natiu",
-   "sha256": "fa6fae361b3e3906bfc5a2a720c50f42fb7d11b81600bb3a8ba39c46df3e636a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e6ad12.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab3f96",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3487,6 +3469,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ab3f96.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e6ad12",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2023/3b2e17f4-2b78-45a5-a579-6c2b6d9ac214/ACTA%20SESSI%d3%20N%daMERO%207%20DEL%20PLE%20EXTRAORDINARI%2028-06-2023.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2023/3b2e17f4-2b78-45a5-a579-6c2b6d9ac214/ACTA%20SESSI%d3%20N%daMERO%207%20DEL%20PLE%20EXTRAORDINARI%2028-06-2023.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 11539,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "fa6fae361b3e3906bfc5a2a720c50f42fb7d11b81600bb3a8ba39c46df3e636a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e6ad12.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8da318",
@@ -4026,24 +4026,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c9ef65.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0c2304",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2020/ab356296-59f3-4e45-ba8a-db9899ab9c8c/PLE_ACTA%202.pdf",
-   "data": "2020",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2020/ab356296-59f3-4e45-ba8a-db9899ab9c8c/PLE_ACTA%202.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 29698,
-   "pagines": 68,
-   "extraccio": "text-natiu",
-   "sha256": "59113ad2bf6e650680335c4e24f7556a1bf5ead70b0d2c78b4d27976620af52a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0c2304.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--38ea22",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4060,6 +4042,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--38ea22.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0c2304",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2020/ab356296-59f3-4e45-ba8a-db9899ab9c8c/PLE_ACTA%202.pdf",
+   "data": "2020",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2020/ab356296-59f3-4e45-ba8a-db9899ab9c8c/PLE_ACTA%202.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 29698,
+   "pagines": 68,
+   "extraccio": "text-natiu",
+   "sha256": "59113ad2bf6e650680335c4e24f7556a1bf5ead70b0d2c78b4d27976620af52a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0c2304.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9751e1",
@@ -5764,34 +5764,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0fe008.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d35a42",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "08069",
-   "titol": "ORDENANCA REGULADORA DE LA RECOLLIDA I TRANSPORT DE RESIDUS MUNICIPALS A COLLBATO",
-   "url": "https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+RECOLLIDA+I+TRANSPORT+DE+RESIDUS+MUNICIPALS+A+COLLBATO/98a33f89-7c7c-490a-80d9-a46ba048c4eb",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+RECOLLIDA+I+TRANSPORT+DE+RESIDUS+MUNICIPALS+A+COLLBATO/98a33f89-7c7c-490a-80d9-a46ba048c4eb"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--554674",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "08069",
-   "titol": "ORDENANCA REGULADORA DE LA TINENCA D'ANIMALS DOMESTICS",
-   "url": "https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+TINENCA+D%27ANIMALS+DOMESTICS/a61ac8e4-c2f0-4638-9ed7-943dfdfdd18f",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+TINENCA+D%27ANIMALS+DOMESTICS/a61ac8e4-c2f0-4638-9ed7-943dfdfdd18f"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a988d1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5808,6 +5780,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a988d1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--d35a42",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "08069",
+   "titol": "ORDENANCA REGULADORA DE LA RECOLLIDA I TRANSPORT DE RESIDUS MUNICIPALS A COLLBATO",
+   "url": "https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+RECOLLIDA+I+TRANSPORT+DE+RESIDUS+MUNICIPALS+A+COLLBATO/98a33f89-7c7c-490a-80d9-a46ba048c4eb",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+RECOLLIDA+I+TRANSPORT+DE+RESIDUS+MUNICIPALS+A+COLLBATO/98a33f89-7c7c-490a-80d9-a46ba048c4eb"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--71b79c",
@@ -5880,6 +5866,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--241327.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--017935",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "08069",
+   "titol": "REGLAMENT",
+   "url": "https://seu-e.cat/documents/2011258/11352339/REGLAMENT/fd58c742-4d9c-4211-8cea-ed38951f619e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/11352339/REGLAMENT/fd58c742-4d9c-4211-8cea-ed38951f619e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 7327,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "be8adb4e77c2b1bc45bed71d470801bc1168fd964a42e10252c3506de642e04f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--017935.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--4bac0a",
@@ -6062,24 +6066,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--4adc12.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--017935",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "08069",
-   "titol": "REGLAMENT",
-   "url": "https://seu-e.cat/documents/2011258/11352339/REGLAMENT/fd58c742-4d9c-4211-8cea-ed38951f619e",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/11352339/REGLAMENT/fd58c742-4d9c-4211-8cea-ed38951f619e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 7327,
-   "pagines": 21,
-   "extraccio": "text-natiu",
-   "sha256": "be8adb4e77c2b1bc45bed71d470801bc1168fd964a42e10252c3506de642e04f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--017935.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--77bd24",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
@@ -6133,6 +6119,29 @@
    "avisos": "Document gran (126 pàgines, plànols o imatges): 17 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--548440.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--16ba66",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://bop.diba.cat/anunci/3589778/aprovacio-definitiva-de-les-bases-reguladores-per-a-la-concessio-de-subvencions-en-materia-de-foment-de-la-cultura-educacio-esports-igualtat-i-diversitat-per-a-l-exercici-2024-2025-2026-i-2027-ajuntament-de-collbato",
+   "data": "2024",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3589778",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+   ],
+   "paraules": 17330,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "94c7fc01eb7dbbc467433869bb28aec13be657bfecdf423de6ce79090bac68d7",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (44 pàgines). S'ha transcrit el que fa referència a Collbató (pàg. 1–44); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--16ba66.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--62e723",
@@ -6725,29 +6734,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--5bad6b.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--16ba66",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://bop.diba.cat/anunci/3589778/aprovacio-definitiva-de-les-bases-reguladores-per-a-la-concessio-de-subvencions-en-materia-de-foment-de-la-cultura-educacio-esports-igualtat-i-diversitat-per-a-l-exercici-2024-2025-2026-i-2027-ajuntament-de-collbato",
-   "data": "2024",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3589778",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats",
-   "seccions": [
-    "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats",
-    "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
-   ],
-   "paraules": 17330,
-   "pagines": 44,
-   "extraccio": "text-natiu",
-   "sha256": "94c7fc01eb7dbbc467433869bb28aec13be657bfecdf423de6ce79090bac68d7",
-   "format": "pdf",
-   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (44 pàgines). S'ha transcrit el que fa referència a Collbató (pàg. 1–44); la resta del número són altres anuncis.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--16ba66.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--084bab",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
@@ -6766,24 +6752,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--084bab.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--bab42d",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
-   "ine": "08069",
-   "titol": "INFORME ANUAL DE RECTIFICACIÓ DE L´INVENTARI PER COMPTES 2",
-   "url": "https://seu-e.cat/documents/2011258/0/INFORME+ANUAL+DE+RECTIFICACI%C3%93+DE+L%C2%B4INVENTARI+PER+COMPTES+2.pdf/dac59289-f3ba-4548-b740-5b9d3fc8efe3",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/0/INFORME+ANUAL+DE+RECTIFICACI%C3%93+DE+L%C2%B4INVENTARI+PER+COMPTES+2.pdf/dac59289-f3ba-4548-b740-5b9d3fc8efe3",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "paraules": 636,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "b4f0169e8b8586cdb7624d769176ed596114274dbbdb32d2b2f5eb5cac4cb2a5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--bab42d.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--c27956",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
@@ -6800,6 +6768,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--c27956.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--bab42d",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "08069",
+   "titol": "INFORME ANUAL DE RECTIFICACIÓ DE L´INVENTARI PER COMPTES 2",
+   "url": "https://seu-e.cat/documents/2011258/0/INFORME+ANUAL+DE+RECTIFICACI%C3%93+DE+L%C2%B4INVENTARI+PER+COMPTES+2.pdf/dac59289-f3ba-4548-b740-5b9d3fc8efe3",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/0/INFORME+ANUAL+DE+RECTIFICACI%C3%93+DE+L%C2%B4INVENTARI+PER+COMPTES+2.pdf/dac59289-f3ba-4548-b740-5b9d3fc8efe3",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
+   "paraules": 636,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b4f0169e8b8586cdb7624d769176ed596114274dbbdb32d2b2f5eb5cac4cb2a5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--bab42d.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--03690a",
@@ -6930,24 +6916,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--25f36d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--cf5a7e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "08069",
-   "titol": "EXECUCIÓ PRESSUPOSTÀRIA 4T TRIMESTRE 2022",
-   "url": "https://seu-e.cat/documents/2011258/14487904/EXECUCI%C3%93+PRESSUPOST%C3%80RIA+4T+TRIMESTRE+2022/1521eee1-013d-4a0c-b531-4e88803e65d5",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/2011258/14487904/EXECUCI%C3%93+PRESSUPOST%C3%80RIA+4T+TRIMESTRE+2022/1521eee1-013d-4a0c-b531-4e88803e65d5",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 1160,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "ec71d8066f3cba5eb9d7a0f68c670376deeacfd78270542dab72a4faef40a15e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--cf5a7e.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--2c5d21",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -6965,6 +6933,24 @@
    "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--2c5d21.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--cf5a7e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08069",
+   "titol": "EXECUCIÓ PRESSUPOSTÀRIA 4T TRIMESTRE 2022",
+   "url": "https://seu-e.cat/documents/2011258/14487904/EXECUCI%C3%93+PRESSUPOST%C3%80RIA+4T+TRIMESTRE+2022/1521eee1-013d-4a0c-b531-4e88803e65d5",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/2011258/14487904/EXECUCI%C3%93+PRESSUPOST%C3%80RIA+4T+TRIMESTRE+2022/1521eee1-013d-4a0c-b531-4e88803e65d5",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 1160,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ec71d8066f3cba5eb9d7a0f68c670376deeacfd78270542dab72a4faef40a15e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--cf5a7e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c4e757",
@@ -6986,24 +6972,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c4e757.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--96a23f",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "08069",
-   "titol": "EXECUCIÓ PRESSUPOSTÀRIA 3R TRIMESTRE 2023",
-   "url": "https://seu-e.cat/documents/2011258/14487904/EXECUCI%C3%93+PRESSUPOST%C3%80RIA+3R+TRIMESTRE+2023/6e1c344a-2d75-42c4-8562-59268a7900cb",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/2011258/14487904/EXECUCI%C3%93+PRESSUPOST%C3%80RIA+3R+TRIMESTRE+2023/6e1c344a-2d75-42c4-8562-59268a7900cb",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 48,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f519450d3b9509ae320f0bddb0d592e875df57d40071ec698c67e436334f7be6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--96a23f.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--bd50b6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -7021,6 +6989,24 @@
    "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--bd50b6.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--96a23f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08069",
+   "titol": "EXECUCIÓ PRESSUPOSTÀRIA 3R TRIMESTRE 2023",
+   "url": "https://seu-e.cat/documents/2011258/14487904/EXECUCI%C3%93+PRESSUPOST%C3%80RIA+3R+TRIMESTRE+2023/6e1c344a-2d75-42c4-8562-59268a7900cb",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/2011258/14487904/EXECUCI%C3%93+PRESSUPOST%C3%80RIA+3R+TRIMESTRE+2023/6e1c344a-2d75-42c4-8562-59268a7900cb",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 48,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f519450d3b9509ae320f0bddb0d592e875df57d40071ec698c67e436334f7be6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--96a23f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--02a90f",
@@ -7117,6 +7103,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d1de99.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--75e9e5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08069",
+   "titol": "EXECUCIO PRESSUPOSTÀRIA 1r TRIMESTRE 2025",
+   "url": "https://seu-e.cat/documents/2011258/0/EXECUCIO+PRESSUPOST%C3%80RIA+1r+TRIMESTRE+2025/9ddce58d-cd5c-4cd0-a35b-05d2df97ce2d",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/2011258/0/EXECUCIO+PRESSUPOST%C3%80RIA+1r+TRIMESTRE+2025/9ddce58d-cd5c-4cd0-a35b-05d2df97ce2d",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 3402,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "37fb08c9274d2773d1d4ef74621faa1cedb5342e46672ebb5800e4f43d67445a",
+   "format": "pdf",
+   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--75e9e5.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--953064",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -7154,23 +7159,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6b1478.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--75e9e5",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3ac246",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08069",
-   "titol": "EXECUCIO PRESSUPOSTÀRIA 1r TRIMESTRE 2025",
-   "url": "https://seu-e.cat/documents/2011258/0/EXECUCIO+PRESSUPOST%C3%80RIA+1r+TRIMESTRE+2025/9ddce58d-cd5c-4cd0-a35b-05d2df97ce2d",
+   "titol": "EXECUCIO PRESSUPOSTARIA 4RT TRIMESTRE 2025",
+   "url": "https://seu-e.cat/documents/2011258/0/EXECUCIO+PRESSUPOSTARIA+4RT+TRIMESTRE+2025/1262fede-79c9-4c18-b7c6-a69cb50a0383",
    "data": "2025",
-   "pdf": "https://seu-e.cat/documents/2011258/0/EXECUCIO+PRESSUPOST%C3%80RIA+1r+TRIMESTRE+2025/9ddce58d-cd5c-4cd0-a35b-05d2df97ce2d",
+   "pdf": "https://seu-e.cat/documents/2011258/0/EXECUCIO+PRESSUPOSTARIA+4RT+TRIMESTRE+2025/1262fede-79c9-4c18-b7c6-a69cb50a0383",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 3402,
-   "pagines": 8,
+   "paraules": 3242,
+   "pagines": 13,
    "extraccio": "mixt",
-   "sha256": "37fb08c9274d2773d1d4ef74621faa1cedb5342e46672ebb5800e4f43d67445a",
+   "sha256": "b1cd8d7a63912f64d94c86d8ae1315153b88e6379e8bb2313abda5408db1c86c",
    "format": "pdf",
-   "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "8 de 13 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--75e9e5.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3ac246.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--223834",
@@ -7192,23 +7197,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--223834.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3ac246",
+   "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--22ea71",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "seccio": "gestio-economica/pressupost/liquidacio-del-pressupost",
    "ine": "08069",
-   "titol": "EXECUCIO PRESSUPOSTARIA 4RT TRIMESTRE 2025",
-   "url": "https://seu-e.cat/documents/2011258/0/EXECUCIO+PRESSUPOSTARIA+4RT+TRIMESTRE+2025/1262fede-79c9-4c18-b7c6-a69cb50a0383",
-   "data": "2025",
-   "pdf": "https://seu-e.cat/documents/2011258/0/EXECUCIO+PRESSUPOSTARIA+4RT+TRIMESTRE+2025/1262fede-79c9-4c18-b7c6-a69cb50a0383",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 3242,
-   "pagines": 13,
-   "extraccio": "mixt",
-   "sha256": "b1cd8d7a63912f64d94c86d8ae1315153b88e6379e8bb2313abda5408db1c86c",
+   "titol": "Liquidació pressupost 2019",
+   "url": "https://seu-e.cat/documents/2011258/0/Liquidaci%C3%B3+pressupost+2019/e2d18995-47d2-455f-81ff-49ab99dcfea7",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/2011258/0/Liquidaci%C3%B3+pressupost+2019/e2d18995-47d2-455f-81ff-49ab99dcfea7",
+   "dins_de": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost",
+   "paraules": 74688,
+   "pagines": 188,
+   "extraccio": "text-natiu",
+   "sha256": "272a09f09c938be3aa641632bedeeb5a6c6660fb0a60e9558a86228e17028f2e",
    "format": "pdf",
-   "avisos": "8 de 13 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3ac246.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--liquidacio-del-pressupost--22ea71.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--ad9459",
@@ -7463,24 +7467,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4cdf73.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--22ea71",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/liquidacio-del-pressupost",
-   "ine": "08069",
-   "titol": "Liquidació pressupost 2019",
-   "url": "https://seu-e.cat/documents/2011258/0/Liquidaci%C3%B3+pressupost+2019/e2d18995-47d2-455f-81ff-49ab99dcfea7",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/2011258/0/Liquidaci%C3%B3+pressupost+2019/e2d18995-47d2-455f-81ff-49ab99dcfea7",
-   "dins_de": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost",
-   "paraules": 74688,
-   "pagines": 188,
-   "extraccio": "text-natiu",
-   "sha256": "272a09f09c938be3aa641632bedeeb5a6c6660fb0a60e9558a86228e17028f2e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--liquidacio-del-pressupost--22ea71.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--fdb6ee",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -7497,6 +7483,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fdb6ee.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--74fbc3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08069",
+   "titol": "LÍNIES FONAMENTALS DEL PRESSUPOST 2024",
+   "url": "https://seu-e.cat/documents/2011258/0/L%C3%8DNIES+FONAMENTALS+DEL+PRESSUPOST+2024/2037cf13-4458-413a-92b6-646a3a0e23f6",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2011258/0/L%C3%8DNIES+FONAMENTALS+DEL+PRESSUPOST+2024/2037cf13-4458-413a-92b6-646a3a0e23f6",
+   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
+   "paraules": 1041,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "4421a823a0e6052ce96b9d7a64424fd677a9c1fdc6c9209344a58e68a4c826c9",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--74fbc3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--b5fea8",
@@ -7578,11 +7583,15 @@
    "titol": "Relació contractes temporals 2019",
    "url": "https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+2019/e3ed4d64-bbe1-445f-8ab7-39c4847ed5b6",
    "data": "2019",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+2019/e3ed4d64-bbe1-445f-8ab7-39c4847ed5b6",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+2019/e3ed4d64-bbe1-445f-8ab7-39c4847ed5b6 (https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+2019/e3ed4d64-bbe1-445f-8ab7-39c4847ed5b6: ZIP que no sabem llegir a https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+2019/e3ed4d64-bbe1-445)"
+   "paraules": 231,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "6c591d3622a15af25b4e6d47c83b302aa93b95ed3c25cacfa4defe22c5fe3700",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--cd0603.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--8de36b",
@@ -7603,18 +7612,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--8de36b.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--772708",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--554674",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
    "ine": "08069",
-   "titol": "Relació contractes temporals any 2021",
-   "url": "https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+any+2021/71f06fb1-201f-4e3e-a416-f45515f7e914",
-   "data": "2021",
+   "titol": "ORDENANCA REGULADORA DE LA TINENCA D'ANIMALS DOMESTICS",
+   "url": "https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+TINENCA+D%27ANIMALS+DOMESTICS/a61ac8e4-c2f0-4638-9ed7-943dfdfdd18f",
+   "data": null,
    "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+any+2021/71f06fb1-201f-4e3e-a416-f45515f7e914 (https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+any+2021/71f06fb1-201f-4e3e-a416-f45515f7e914: ZIP que no sabem llegir a https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+any+2021/71f06fb1-201f)"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+TINENCA+D%27ANIMALS+DOMESTICS/a61ac8e4-c2f0-4638-9ed7-943dfdfdd18f"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--1a50bc",
@@ -7637,25 +7646,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--1a50bc.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--74fbc3",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08069",
-   "titol": "LÍNIES FONAMENTALS DEL PRESSUPOST 2024",
-   "url": "https://seu-e.cat/documents/2011258/0/L%C3%8DNIES+FONAMENTALS+DEL+PRESSUPOST+2024/2037cf13-4458-413a-92b6-646a3a0e23f6",
-   "data": "2024",
-   "pdf": "https://seu-e.cat/documents/2011258/0/L%C3%8DNIES+FONAMENTALS+DEL+PRESSUPOST+2024/2037cf13-4458-413a-92b6-646a3a0e23f6",
-   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
-   "paraules": 1041,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "4421a823a0e6052ce96b9d7a64424fd677a9c1fdc6c9209344a58e68a4c826c9",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--74fbc3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--2a5ba3",
@@ -7694,6 +7684,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics--ac5aa9.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics--4bec5f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
+   "ine": "08069",
+   "titol": "Resolució sobre incompatibilitats",
+   "url": "https://seu-e.cat/documents/2011258/0/Resoluci%C3%B3+sobre+incompatibilitats/17cf0fc9-e0fa-4406-af39-9e903a5e1cbf",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/0/Resoluci%C3%B3+sobre+incompatibilitats/17cf0fc9-e0fa-4406-af39-9e903a5e1cbf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
+   "paraules": 879,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "473c26a2a6f909e40c9a7d69f3c80e824e5385d6926ec92326123033dca8f2e7",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics--4bec5f.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a2e57f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -7713,23 +7722,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a2e57f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics--4bec5f",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aaaab9",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08069",
-   "titol": "Resolució sobre incompatibilitats",
-   "url": "https://seu-e.cat/documents/2011258/0/Resoluci%C3%B3+sobre+incompatibilitats/17cf0fc9-e0fa-4406-af39-9e903a5e1cbf",
+   "titol": "REGLAMENT ORGÀNIC MUNICIPAL DE L’AJUNTAMENT DE COLLBATÓ",
+   "url": "https://seu-e.cat/documents/2011258/0/REGLAMENT+ORG%C3%80NIC+MUNICIPAL+DE+L%E2%80%99AJUNTAMENT+DE+COLLBAT%C3%93/50efc589-193e-41c6-952f-f8b8f5cec258",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/0/Resoluci%C3%B3+sobre+incompatibilitats/17cf0fc9-e0fa-4406-af39-9e903a5e1cbf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics",
-   "paraules": 879,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "473c26a2a6f909e40c9a7d69f3c80e824e5385d6926ec92326123033dca8f2e7",
+   "pdf": "https://seu-e.cat/documents/2011258/0/REGLAMENT+ORG%C3%80NIC+MUNICIPAL+DE+L%E2%80%99AJUNTAMENT+DE+COLLBAT%C3%93/50efc589-193e-41c6-952f-f8b8f5cec258",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
+   "paraules": 24533,
+   "pagines": 65,
+   "extraccio": "text-natiu",
+   "sha256": "3076fa4ebe66fb73b3a379a1f473a41c277f3afba9122d1555f0720a726f6cab",
    "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics--4bec5f.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aaaab9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--dades-estadistiques--df8276",
@@ -8075,24 +8083,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--560c89.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aaaab9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08069",
-   "titol": "REGLAMENT ORGÀNIC MUNICIPAL DE L’AJUNTAMENT DE COLLBATÓ",
-   "url": "https://seu-e.cat/documents/2011258/0/REGLAMENT+ORG%C3%80NIC+MUNICIPAL+DE+L%E2%80%99AJUNTAMENT+DE+COLLBAT%C3%93/50efc589-193e-41c6-952f-f8b8f5cec258",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/0/REGLAMENT+ORG%C3%80NIC+MUNICIPAL+DE+L%E2%80%99AJUNTAMENT+DE+COLLBAT%C3%93/50efc589-193e-41c6-952f-f8b8f5cec258",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions",
-   "paraules": 24533,
-   "pagines": 65,
-   "extraccio": "text-natiu",
-   "sha256": "3076fa4ebe66fb73b3a379a1f473a41c277f3afba9122d1555f0720a726f6cab",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--aaaab9.md"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--c1ac03",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
@@ -8109,7 +8099,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--c1ac03.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--772708",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
+   "ine": "08069",
+   "titol": "Relació contractes temporals any 2021",
+   "url": "https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+any+2021/71f06fb1-201f-4e3e-a416-f45515f7e914",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/2011258/0/Relaci%C3%B3+contractes+temporals+any+2021/71f06fb1-201f-4e3e-a416-f45515f7e914",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
+   "paraules": 156,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "e9c485643002008f4bd83a03b2e4a707af0d1b069fa42b0bdc602cfb4632a510",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--772708.md"
   }
  ],
- "pendents": 11
+ "pendents": 9
 }

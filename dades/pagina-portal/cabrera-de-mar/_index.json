@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 484,
   "pagines": 135,
   "pagines_text": 51,
   "documents": 349,
-  "documents_text": 332,
+  "documents_text": 335,
   "sense_text": 85,
-  "errors": 16,
-  "paraules": 3525006,
+  "errors": 10,
+  "paraules": 3535636,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 50,
   "seccions_antigues": 4,
@@ -2208,20 +2208,6 @@
    "pdf": "https://seu-e.cat/documents/3343497/11352834/Acords+de+la+Junta+de+Govern+Local+1er+trimestre+2020/2a2d2147-ff03-4c9f-a6c8-ba5a7d25751d"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ea84ba",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08029",
-   "titol": "Acords JGL 2on trimestre 2020",
-   "url": "https://seu-e.cat/documents/3343497/11352834/Acords+JGL+2on+trimestre+2020/c04ee5a7-135d-4b2c-95e9-7e7059629d4a",
-   "data": "2020",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3343497/11352834/Acords+JGL+2on+trimestre+2020/c04ee5a7-135d-4b2c-95e9-7e7059629d4a"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--edfae1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -3172,22 +3158,6 @@
    "pdf": "https://media.seu-e.cat/acteca/802910007/2023/80a52e25-fe99-485e-b419-e1d86759bc1e/Acta%20Ple%2027.06.2023.pdf"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c12bfa",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08029",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/802910007/2023/9f520164-389d-4845-bd60-ad7c57f78204/Acta%20Ple%2009.05.2023.pdf",
-   "pagines": 38,
-   "paraules": 15048,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c12bfa.md",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/802910007/2023/9f520164-389d-4845-bd60-ad7c57f78204/Acta%20Ple%2009.05.2023.pdf"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f7fcc7",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -3204,6 +3174,22 @@
    "pdf": "https://media.seu-e.cat/acteca/802910007/2023/f605e38e-e0f4-4f04-9671-7eefd501027a/Acta%20Ple%2017.06.2023.pdf"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c12bfa",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08029",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/802910007/2023/9f520164-389d-4845-bd60-ad7c57f78204/Acta%20Ple%2009.05.2023.pdf",
+   "pagines": 38,
+   "paraules": 15048,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c12bfa.md",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/802910007/2023/9f520164-389d-4845-bd60-ad7c57f78204/Acta%20Ple%2009.05.2023.pdf"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--404460",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -3218,6 +3204,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--404460.md",
    "data": "2023",
    "pdf": "https://media.seu-e.cat/acteca/802910007/2023/8c5ff534-1ec2-4c0e-83b3-9d16c4c24aac/Acta%20Ple%2002.05.2023.pdf"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--051398",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08029",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/802910007/2023/c41a7539-0dc4-427d-aaa4-e098c7975080/Acta%20Ple%2027.04.2023.pdf",
+   "pagines": 31,
+   "paraules": 8121,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--051398.md",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/802910007/2023/c41a7539-0dc4-427d-aaa4-e098c7975080/Acta%20Ple%2027.04.2023.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--63047a",
@@ -3268,22 +3270,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b58b66.md",
    "data": "2023",
    "pdf": "https://media.seu-e.cat/acteca/802910007/2023/923b8b0d-d6de-43e3-a0c2-7bdc1c68a9f5/Acta%20Ple%2016.03.2023.pdf"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--051398",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08029",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/802910007/2023/c41a7539-0dc4-427d-aaa4-e098c7975080/Acta%20Ple%2027.04.2023.pdf",
-   "pagines": 31,
-   "paraules": 8121,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--051398.md",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/802910007/2023/c41a7539-0dc4-427d-aaa4-e098c7975080/Acta%20Ple%2027.04.2023.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c7a56c",
@@ -4330,20 +4316,6 @@
    "pdf": "https://seu-e.cat/documents/3343497/12316130/2on+trimestre+2021/fdbb2250-fe02-4f48-9abf-d43ec0f4aea1"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7b290c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08029",
-   "titol": "Resolucions 4rt trimestre 2021",
-   "url": "https://seu-e.cat/documents/3343497/12316130/Resolucions+4rt+trimestre+2021/55dd96fe-1457-428f-96c9-7f4c24ef527a",
-   "data": "2021",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3343497/12316130/Resolucions+4rt+trimestre+2021/55dd96fe-1457-428f-96c9-7f4c24ef527a"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9279de",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -4358,6 +4330,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9279de.md",
    "data": "2021",
    "pdf": "https://seu-e.cat/documents/3343497/12316130/Resolucions+3er+trimestre+2021/9a7485ff-1b82-44ed-b8f3-31afe237a9a3"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ea84ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08029",
+   "titol": "Acords JGL 2on trimestre 2020",
+   "url": "https://seu-e.cat/documents/3343497/11352834/Acords+JGL+2on+trimestre+2020/c04ee5a7-135d-4b2c-95e9-7e7059629d4a",
+   "data": "2020",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3343497/11352834/Acords+JGL+2on+trimestre+2020/c04ee5a7-135d-4b2c-95e9-7e7059629d4a"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--fe20b3",
@@ -4502,22 +4488,6 @@
    "pdf": "https://seu-e.cat/documents/3343497/0/Certificat+subvenci%C3%B3+2017+Grillats/1635f005-7ea5-40bb-a035-047c0c6c5757"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--6fc996",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "08029",
-   "titol": "Subvencions atorgades 2018",
-   "url": "https://seu-e.cat/documents/3343497/0/Subvencions+atorgades+2018/735cc405-4c98-462f-a4ec-8cee53686613",
-   "pagines": 4,
-   "paraules": 890,
-   "extraccio": "ocr",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--6fc996.md",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/3343497/0/Subvencions+atorgades+2018/735cc405-4c98-462f-a4ec-8cee53686613"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--8ac0e9",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -4532,6 +4502,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--8ac0e9.md",
    "data": "2017",
    "pdf": "https://seu-e.cat/documents/3343497/0/Certificat+subvenci%C3%B3+2017+Ass.+Protectora+d%27animals+de+Cabrera+APAC/2d6c8b4f-c422-43c1-99cf-21885dc8a1cd"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--6fc996",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "08029",
+   "titol": "Subvencions atorgades 2018",
+   "url": "https://seu-e.cat/documents/3343497/0/Subvencions+atorgades+2018/735cc405-4c98-462f-a4ec-8cee53686613",
+   "pagines": 4,
+   "paraules": 890,
+   "extraccio": "ocr",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--6fc996.md",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/3343497/0/Subvencions+atorgades+2018/735cc405-4c98-462f-a4ec-8cee53686613"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--100f63",
@@ -5136,6 +5122,22 @@
    "pdf": "https://seu-e.cat/documents/3343497/8929966/36.+Relaci%C3%B3+de+despeses+del+4+al+8+de+juny+de+2018/afadf73a-d779-4ba3-a1f8-ff66dc6c4626"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--0219df",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "08029",
+   "titol": "37. Relació de despeses del 18 al 22 de juny de 2018",
+   "url": "https://seu-e.cat/documents/3343497/8929966/37.+Relaci%C3%B3+de+despeses+del+18+al+22+de+juny+de+2018/456705d6-c1bb-45d1-a163-7c7d529ffc29",
+   "pagines": 2,
+   "paraules": 468,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--0219df.md",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/3343497/8929966/37.+Relaci%C3%B3+de+despeses+del+18+al+22+de+juny+de+2018/456705d6-c1bb-45d1-a163-7c7d529ffc29"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--23e0e5",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
@@ -5153,22 +5155,6 @@
    "avisos": "El document no te text llegible.",
    "estat": "sense-text",
    "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--0219df",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "08029",
-   "titol": "37. Relació de despeses del 18 al 22 de juny de 2018",
-   "url": "https://seu-e.cat/documents/3343497/8929966/37.+Relaci%C3%B3+de+despeses+del+18+al+22+de+juny+de+2018/456705d6-c1bb-45d1-a163-7c7d529ffc29",
-   "pagines": 2,
-   "paraules": 468,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--0219df.md",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/3343497/8929966/37.+Relaci%C3%B3+de+despeses+del+18+al+22+de+juny+de+2018/456705d6-c1bb-45d1-a163-7c7d529ffc29"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--17a5bd",
@@ -6047,24 +6033,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--3e1be2.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--8c1ad5",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "08029",
-   "titol": "89. Pagament a Gicsa 23.04.2019",
-   "url": "https://seu-e.cat/documents/3343497/10063938/89.+Pagament+a+Gicsa+23.04.2019.pdf/1438f83d-9193-4326-931a-13c2beb6709a",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/3343497/10063938/89.+Pagament+a+Gicsa+23.04.2019.pdf/1438f83d-9193-4326-931a-13c2beb6709a",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "paraules": 306,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d2a349fa21b99021ccc067f47c2a0aae0ddb7b6932285c2d3c5504db15c9b9be",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--8c1ad5.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--ff082e",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
@@ -6082,6 +6050,24 @@
    "avisos": "6 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--ff082e.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--8c1ad5",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "08029",
+   "titol": "89. Pagament a Gicsa 23.04.2019",
+   "url": "https://seu-e.cat/documents/3343497/10063938/89.+Pagament+a+Gicsa+23.04.2019.pdf/1438f83d-9193-4326-931a-13c2beb6709a",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/3343497/10063938/89.+Pagament+a+Gicsa+23.04.2019.pdf/1438f83d-9193-4326-931a-13c2beb6709a",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 306,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d2a349fa21b99021ccc067f47c2a0aae0ddb7b6932285c2d3c5504db15c9b9be",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--8c1ad5.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--0a72f5",
@@ -6102,25 +6088,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--0a72f5.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5afcb4",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "08029",
-   "titol": "92. Pagament de factures 12.04.2019",
-   "url": "https://seu-e.cat/documents/3343497/10063938/92.+Pagament+de+factures+12.04.2019.pdf/418357c9-ac4e-4255-be48-fffd6c8200e4",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/3343497/10063938/92.+Pagament+de+factures+12.04.2019.pdf/418357c9-ac4e-4255-be48-fffd6c8200e4",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "paraules": 846,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "9ac139cc33ac40d195d9196260310e54f3985f1a1ff54a8fd1747c8b7141be05",
-   "format": "pdf",
-   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5afcb4.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--b6b3a1",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
@@ -6138,6 +6105,25 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--b6b3a1.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5afcb4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "08029",
+   "titol": "92. Pagament de factures 12.04.2019",
+   "url": "https://seu-e.cat/documents/3343497/10063938/92.+Pagament+de+factures+12.04.2019.pdf/418357c9-ac4e-4255-be48-fffd6c8200e4",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/3343497/10063938/92.+Pagament+de+factures+12.04.2019.pdf/418357c9-ac4e-4255-be48-fffd6c8200e4",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 846,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "9ac139cc33ac40d195d9196260310e54f3985f1a1ff54a8fd1747c8b7141be05",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5afcb4.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--43a5d5",
@@ -7352,6 +7338,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--ae3de4.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5ab83d",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "08029",
+   "titol": "Factures 4rt trimestre 2021",
+   "url": "https://seu-e.cat/documents/3343497/11581562/Factures+4rt+trimestre+2021/130ffbb2-27a6-4933-ae2b-6ff8c4470b74",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/3343497/11581562/Factures+4rt+trimestre+2021/130ffbb2-27a6-4933-ae2b-6ff8c4470b74",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 34302,
+   "pagines": 40,
+   "extraccio": "text-natiu",
+   "sha256": "412f91508841b0d179204a4431988bb23a20ecfa69e9d9d04c3ca4076692cbb3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5ab83d.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics--5aae5c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics",
@@ -7359,11 +7363,29 @@
    "titol": "Llistat contractes Obert i contractes Negociat sense publicitat_2016",
    "url": "https://seu-e.cat/documents/3343497/0/Llistat+contractes+Obert+i+contractes+Negociat+sense+publicitat_2016/0fab7367-0ff4-4604-bba5-496787d401c3",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/3343497/0/Llistat+contractes+Obert+i+contractes+Negociat+sense+publicitat_2016/0fab7367-0ff4-4604-bba5-496787d401c3",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics",
+   "paraules": 255,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "eb6bae8c73d08a49321418ea8bac558fca405d8aae278009f22dd952e767c797",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics--5aae5c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--7b290c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08029",
+   "titol": "Resolucions 4rt trimestre 2021",
+   "url": "https://seu-e.cat/documents/3343497/12316130/Resolucions+4rt+trimestre+2021/55dd96fe-1457-428f-96c9-7f4c24ef527a",
+   "data": "2021",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3343497/0/Llistat+contractes+Obert+i+contractes+Negociat+sense+publicitat_2016/0fab7367-0ff4-4604-bba5-496787d401c3 (https://seu-e.cat/documents/3343497/0/Llistat+contractes+Obert+i+contractes+Negociat+sense+publicitat_2016/0fab7367-0ff4-4604-bba5-496787d401c3: ZIP que no sabem llegir a https://seu-e.cat/documents/3343497/0/Llistat+contractes+Obert+i+contractes+Negociat+sense+pub)"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3343497/12316130/Resolucions+4rt+trimestre+2021/55dd96fe-1457-428f-96c9-7f4c24ef527a"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--0d7ddf",
@@ -7373,11 +7395,15 @@
    "titol": "Contractes menors 2016",
    "url": "https://seu-e.cat/documents/3343497/0/Contractes+menors+2016/79628fe5-97a8-4e24-b7ed-b40846c9993c",
    "data": "2016",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/3343497/0/Contractes+menors+2016/79628fe5-97a8-4e24-b7ed-b40846c9993c",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3343497/0/Contractes+menors+2016/79628fe5-97a8-4e24-b7ed-b40846c9993c (https://seu-e.cat/documents/3343497/0/Contractes+menors+2016/79628fe5-97a8-4e24-b7ed-b40846c9993c: ZIP que no sabem llegir a https://seu-e.cat/documents/3343497/0/Contractes+menors+2016/79628fe5-97a8-4e24-b7ed-b40846c99)"
+   "paraules": 282,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "329e3755660a9a8ba247b2aab660552baa8f43b595eb7e5c2415c22a1b1ef057",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--0d7ddf.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--endeutament--b36c55",
@@ -7436,38 +7462,6 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3343497/15239382/P-MP+3ER+TRIMESTRE+2021.PNG/56788cea-ff56-45a6-8b1c-c704e37d3db4"
   },
   {
-   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--a88f33",
-   "classe": "document",
-   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
-   "ine": "08029",
-   "titol": "P-MP 4RT TRIMESTRE 2021.PNG",
-   "url": "https://seu-e.cat/documents/3343497/15239382/P-MP+4RT+TRIMESTRE+2021.PNG/4980bd4e-4497-4dea-9e0a-67d728222fa1",
-   "data": "2021",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3343497/15239382/P-MP+4RT+TRIMESTRE+2021.PNG/4980bd4e-4497-4dea-9e0a-67d728222fa1"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5ab83d",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "08029",
-   "titol": "Factures 4rt trimestre 2021",
-   "url": "https://seu-e.cat/documents/3343497/11581562/Factures+4rt+trimestre+2021/130ffbb2-27a6-4933-ae2b-6ff8c4470b74",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/3343497/11581562/Factures+4rt+trimestre+2021/130ffbb2-27a6-4933-ae2b-6ff8c4470b74",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "paraules": 34302,
-   "pagines": 40,
-   "extraccio": "text-natiu",
-   "sha256": "412f91508841b0d179204a4431988bb23a20ecfa69e9d9d04c3ca4076692cbb3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--5ab83d.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--03c756",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
@@ -7486,24 +7480,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--03c756.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--40b9f0",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
-   "ine": "08029",
-   "titol": "Inventari general 31.12.2021",
-   "url": "https://seu-e.cat/documents/3343497/14763761/Inventari+general+31.12.2021/5fd584da-50c7-466f-af9e-f499ccf8fdd1",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/3343497/14763761/Inventari+general+31.12.2021/5fd584da-50c7-466f-af9e-f499ccf8fdd1",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "paraules": 27195,
-   "pagines": 76,
-   "extraccio": "text-natiu",
-   "sha256": "19784f99a6220f123fa95d3080ec9a6ca41054b415e649cfc8f317d7eadefb54",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--40b9f0.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--b17ae0",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
@@ -7520,6 +7496,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--b17ae0.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--40b9f0",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "08029",
+   "titol": "Inventari general 31.12.2021",
+   "url": "https://seu-e.cat/documents/3343497/14763761/Inventari+general+31.12.2021/5fd584da-50c7-466f-af9e-f499ccf8fdd1",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/3343497/14763761/Inventari+general+31.12.2021/5fd584da-50c7-466f-af9e-f499ccf8fdd1",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
+   "paraules": 27195,
+   "pagines": 76,
+   "extraccio": "text-natiu",
+   "sha256": "19784f99a6220f123fa95d3080ec9a6ca41054b415e649cfc8f317d7eadefb54",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--40b9f0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4ef72a",
@@ -7576,6 +7570,38 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b97f60.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1c2eea",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08029",
+   "titol": "Execucions pressupostàries 2on. trim. 2022 despeses",
+   "url": "https://seu-e.cat/documents/3343497/13736142/Execucions+pressupost%C3%A0ries+2on.+trimestre+2022+despeses.pdf/3a84f0e5-4e23-471f-a7d9-7d274bfec6a4",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/3343497/13736142/Execucions+pressupost%C3%A0ries+2on.+trimestre+2022+despeses.pdf/3a84f0e5-4e23-471f-a7d9-7d274bfec6a4",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 13243,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "898579995457233ab60982c77ded07997c9ed04c4c3b74ff9d334a22f9fac663",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1c2eea.md"
+  },
+  {
+   "id": "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--a88f33",
+   "classe": "document",
+   "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+   "ine": "08029",
+   "titol": "P-MP 4RT TRIMESTRE 2021.PNG",
+   "url": "https://seu-e.cat/documents/3343497/15239382/P-MP+4RT+TRIMESTRE+2021.PNG/4980bd4e-4497-4dea-9e0a-67d728222fa1",
+   "data": "2021",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3343497/15239382/P-MP+4RT+TRIMESTRE+2021.PNG/4980bd4e-4497-4dea-9e0a-67d728222fa1"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--17d4f1",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -7597,15 +7623,19 @@
    "titol": "Pressupost 2017",
    "url": "https://seu-e.cat/documents/3343497/0/Pressupost+2017/2361ed9f-5dd9-4c61-8190-8e88258fd7f1",
    "data": "2017",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
+   "pdf": "https://seu-e.cat/documents/3343497/0/Pressupost+2017/2361ed9f-5dd9-4c61-8190-8e88258fd7f1",
+   "dins_de": "doc--gestio-economica--pressupost--pressupost--561108",
    "seccions": [
     "gestio-economica/pressupost/pressupost",
     "gestio-economica/pressupost/pressupost/despeses-per-programa"
    ],
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3343497/0/Pressupost+2017/2361ed9f-5dd9-4c61-8190-8e88258fd7f1 (https://seu-e.cat/documents/3343497/0/Pressupost+2017/2361ed9f-5dd9-4c61-8190-8e88258fd7f1: ZIP que no sabem llegir a https://seu-e.cat/documents/3343497/0/Pressupost+2017/2361ed9f-5dd9-4c61-8190-8e88258fd7f1)"
+   "paraules": 1970,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0ff9d75a78a442b72dca9bd14401adc6c6762512f68050c80d7519a2a87cdde6",
+   "format": "xlsx",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--gestio-economica--pressupost--pressupost--561108)."
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--5db8d1",
@@ -7615,15 +7645,19 @@
    "titol": "Pressupost 2018",
    "url": "https://seu-e.cat/documents/3343497/0/Pressupost+2018/ace0a3ba-2751-47bf-a314-62f1477a8b95",
    "data": "2018",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
+   "pdf": "https://seu-e.cat/documents/3343497/0/Pressupost+2018/ace0a3ba-2751-47bf-a314-62f1477a8b95",
+   "dins_de": "doc--gestio-economica--pressupost--pressupost--a6906d",
    "seccions": [
     "gestio-economica/pressupost/pressupost",
     "gestio-economica/pressupost/pressupost/despeses-per-programa"
    ],
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3343497/0/Pressupost+2018/ace0a3ba-2751-47bf-a314-62f1477a8b95 (https://seu-e.cat/documents/3343497/0/Pressupost+2018/ace0a3ba-2751-47bf-a314-62f1477a8b95: ZIP que no sabem llegir a https://seu-e.cat/documents/3343497/0/Pressupost+2018/ace0a3ba-2751-47bf-a314-62f1477a8b95)"
+   "paraules": 2573,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "51753a48fea9ed91a99774f289d0a99e9a67fa4df4a5101c43281640611c365b",
+   "format": "xlsx",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--gestio-economica--pressupost--pressupost--a6906d)."
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--36e061",
@@ -7633,51 +7667,19 @@
    "titol": "Pressupost 2019",
    "url": "https://seu-e.cat/documents/3343497/0/Pressupost+2019/8bf61ec6-cc60-4f21-a566-2cf27c6d57b9",
    "data": "2019",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
+   "pdf": "https://seu-e.cat/documents/3343497/0/Pressupost+2019/8bf61ec6-cc60-4f21-a566-2cf27c6d57b9",
+   "dins_de": "doc--gestio-economica--pressupost--pressupost--4c3a65",
    "seccions": [
     "gestio-economica/pressupost/pressupost",
     "gestio-economica/pressupost/pressupost/despeses-per-programa"
    ],
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3343497/0/Pressupost+2019/8bf61ec6-cc60-4f21-a566-2cf27c6d57b9 (https://seu-e.cat/documents/3343497/0/Pressupost+2019/8bf61ec6-cc60-4f21-a566-2cf27c6d57b9: ZIP que no sabem llegir a https://seu-e.cat/documents/3343497/0/Pressupost+2019/8bf61ec6-cc60-4f21-a566-2cf27c6d57b9)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--9906ce",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08029",
-   "titol": "Pressupost 2020",
-   "url": "https://seu-e.cat/documents/3343497/10500840/Pressupost+2020/d1f0ab1e-a335-4c3a-99f4-be8da5c15610",
-   "data": "2020",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
-   "seccions": [
-    "gestio-economica/pressupost/pressupost",
-    "gestio-economica/pressupost/pressupost/despeses-per-programa"
-   ],
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3343497/10500840/Pressupost+2020/d1f0ab1e-a335-4c3a-99f4-be8da5c15610 (https://seu-e.cat/documents/3343497/10500840/Pressupost+2020/d1f0ab1e-a335-4c3a-99f4-be8da5c15610: ZIP que no sabem llegir a https://seu-e.cat/documents/3343497/10500840/Pressupost+2020/d1f0ab1e-a335-4c3a-99f4-be8da5c15)"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1c2eea",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "08029",
-   "titol": "Execucions pressupostàries 2on. trim. 2022 despeses",
-   "url": "https://seu-e.cat/documents/3343497/13736142/Execucions+pressupost%C3%A0ries+2on.+trimestre+2022+despeses.pdf/3a84f0e5-4e23-471f-a7d9-7d274bfec6a4",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/3343497/13736142/Execucions+pressupost%C3%A0ries+2on.+trimestre+2022+despeses.pdf/3a84f0e5-4e23-471f-a7d9-7d274bfec6a4",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 13243,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "898579995457233ab60982c77ded07997c9ed04c4c3b74ff9d334a22f9fac663",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1c2eea.md"
+   "paraules": 2522,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "d5994de643afb6d5351772c0493ece2d8944817761ff6d03ff388690e17bf782",
+   "format": "xlsx",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--gestio-economica--pressupost--pressupost--4c3a65)."
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--0b7232",
@@ -8085,7 +8087,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--595474.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--9906ce",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08029",
+   "titol": "Pressupost 2020",
+   "url": "https://seu-e.cat/documents/3343497/10500840/Pressupost+2020/d1f0ab1e-a335-4c3a-99f4-be8da5c15610",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/3343497/10500840/Pressupost+2020/d1f0ab1e-a335-4c3a-99f4-be8da5c15610",
+   "dins_de": "pagina--gestio-economica--pressupost--pressupost",
+   "seccions": [
+    "gestio-economica/pressupost/pressupost",
+    "gestio-economica/pressupost/pressupost/despeses-per-programa"
+   ],
+   "paraules": 3028,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "c6a5a6695a609fedf79182fb86ccb39d439483e7cb8b4fb63aab0716b955c890",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9906ce.md"
   }
  ],
- "pendents": 16
+ "pendents": 10
 }
