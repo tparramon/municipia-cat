@@ -1,0 +1,813 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--e7e4d6"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08214"
+titol: "F 1 1 5 Despeses de capital"
+url: "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_5_Despeses_de_capital.pdf"
+pdf: "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_5_Despeses_de_capital.pdf"
+pagines: 5
+paraules: 1553
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+09-08-214-AA-000 - Vilassar de Dalt
+Entidad seleccionada: 09-08-214-AA-000 - Vilassar de Dalt
+
+Trimestre 2
+
+Unidad: euros
+
+Nombre Usuario: POU COLOMER, MERCÈ
+
+Ejercicio: 2023
+
+Periodo:
+
+P. A.:
+
+E Ayuda
+
+Cambio ejercicio/periodo
+
+Enviar Incidencia
+
+Salir
+
+F.1.1.5 - Desglose de Operaciones de capital y financieras
+
+Ejercicio Corriente Ejercicios cerrados
+Desglose de los gastos de operaciones de capital Estimación Créditos
+: 5 Créditos iniciales LL. Obligaciones Reconocidas o. , o. ,
+y financieras definitivos , Pagos Líquidos 2) Pagos Líquidos ( )
+Presupuesto 2023 . eareieia (1) Netas (2)
+al final de ejercicio
+6 INVERSIONES REALES 1.074.060,00 2.969.422,23 826.262,06 764.199,41 349.766,38
+Inversión nueva en
+60 infraestructuras y bienes
+destinados al uso general
+600 Inversiones en terrenos
+Otras inversiones nuevas
+en infraestructuras y
+609
+bienes destinados al uso
+general
+Inversiones de reposición
+61 de infraestructuras y bienes 293.000,00 763.613,13 182.942,06 162.433,17 118.540,79
+destinados al uso general
+610 Inversiones en terrenos
+Otras inversiones de
+reposición en
+619 293.000,00 763.613,13 182.942,06 162.433,17 118.540,79
+infraestructuras y bienes
+destinados al uso general
+Inversión nueva asociada al
+62 funcionamiento operativo 303.550,00 576.203,13 77.928,79 62.630,79 34.106,07
+de los servicios
+Terrenos y bienes
+621
+naturales
+Edificios y otras
+622 . 166.000,00 365.288,26 52.936,48 37.936,48 24.892,20
+construcciones
+Maquinaria, instalaciones
+623 o. o. 10.000,00 0,00 0,00 0,00
+técnicas y utillaje
+624 Elementos de transporte 50.000,00 0,00 0,00 0,00
+625 Mobiliario 30.550,00 31.914,87 19.295,50 19.295,50 3.532,46
+Equipos para procesos de
+626 . . 107.000,00 119.000,00 5.696,81 5.398,81 5.681,41
+información
+627 Proyectos complejos
+Otras inversiones nuevas
+asociadas al
+629 . . .
+funcionamiento operativo
+de los servicios
+Inversión de reposición
+63 asociada al funcionamiento 477.510,00 1.629.605,97 565.391,21 539.135,45 197.119,52
+operativo de los servicios
+Terrenos y bienes
+631 170.000,00 551.320,09 330.291,62 313.268,16 41.657,40
+naturales
+Edificios y otras
+632 . 76.000,00 796.786,08 210.262,04 201.029,74 47.369,31
+construcciones
+Maquinaria, instalaciones
+633 o. o. 206.510,00 236.499,80 24.837,55 24.837,55 108.092,81
+técnicas y utillaje
+634 Elementos de transporte 25.000,00 45.000,00 0,00 0,00 0,00
+635 Mobiliario
+Equipos para procesos de
+636 . 4,
+información
+637 Proyectos complejos
+
+NI
+
+XHTML MO DONNALRA NT
+
+<!-- pàgina 2 -->
+
+Desglose de los gastos de operaciones de capital
+
+Yy financieras
+
+Ejercicio Corriente
+
+Ejercicios cerrados
+
+Créditos iniciales
+
+Presupuesto 2023
+
+Estimación Créditos
+definitivos
+al final de ejercicio (D
+
+Obligaciones Reconocidas
+Netas (2)
+
+Pagos Líquidos (2)
+
+Pagos Líquidos 2)
+
+64
+
+Gastos en inversiones de
+
+caràcter inmaterial
+
+640
+
+Gastos en inversiones de
+caràcter inmaterial
+
+641
+
+Gastos en aplicaciones
+
+informàticas
+
+648
+
+Cuotas netas de intereses
+por operaciones de
+arrendamiento financiero
+
+(leasing)
+
+65
+
+Inversiones gestionadas
+
+para otros entes públicos
+
+650
+
+Gastos en inversiones
+gestionadas para otros
+
+entes públicos
+
+68
+
+Gastos en inversiones de
+
+bienes patrimoniales
+
+681
+
+Terrenos y bienes
+naturales
+
+682
+
+Edificios y otras
+
+construcciones
+
+689
+
+Otros gastos en
+inversiones de bienes
+
+patrimoniales
+
+69
+
+Inversiones en bienes
+
+comunales
+
+690
+
+Terrenos y bienes
+
+naturales
+
+692
+
+Inversión en
+
+infraestructuras
+
+TRANSFERENCIAS DE
+CAPITAL
+
+43.800,00
+
+43.800,00
+
+1.200,00
+
+1.200,00
+
+3.750,00
+
+70
+
+A la Administración General
+de la Entidad Local
+
+1
+
+A Organismos Autónomos
+de la Entidad Local
+
+11.800,00
+
+11.800,00
+
+0,00
+
+0,00
+
+0,00
+
+72
+
+A la Administración del
+Estado
+
+720
+
+A la Administración
+
+General del Estado
+
+721
+
+A Organismos Autónomos
+
+y agencias
+
+721.00
+
+Al Servicio Público de
+
+Empleo Estatal
+
+721.09
+
+A otros organismos
+
+autónomos
+
+722
+
+A fundaciones estatales
+
+723
+
+A sociedades mercantiles
+estatales, entidades
+públicas empresariales y
+otros organismos públicos
+
+73
+
+A la Seguridad Social
+
+74
+
+A entes públicos y
+sociedades mercantiles de la
+Entidad local
+
+75
+
+A Comunidades
+Autónomas
+
+750
+
+A la Administración
+General de las
+Comunidades Autónomas
+
+751
+
+A Organismos Autónomos
+y agencias de las
+
+<!-- pàgina 3 -->
+
+Ejercicios cerrados
+
+Créditos iniciales
+
+Presupuesto 2023
+
+Estimación Créditos
+definitivos
+al final de ejercicio (D
+
+Obligaciones Reconocidas
+Netas (2)
+
+Pagos Líquidos (2)
+
+Pagos Líquidos 2)
+
+753
+
+A sociedades mercantiles,
+entidades públicas
+empresariales y otros
+organismos públicos
+dependientes de las
+
+Comunidades Autónomas
+
+76
+
+A Entidades Locales
+
+30.000,00
+
+30.000,00
+
+0,00
+
+0,00
+
+3.750,00
+
+761
+
+A Diputaciones, Consejos
+o Cabildos
+
+762
+
+A Ayuntamientos
+
+763
+
+A Mancomunidades
+
+764
+
+A Àreas Metropolitanas
+
+765
+
+A Comarcas
+
+706
+
+A Entidades que agrupen
+Municipios
+
+767
+
+A Consorcios
+
+30.000,00
+
+30.000,00
+
+0,00
+
+0,00
+
+3.750,00
+
+768
+
+A Entidades Locales
+Menores
+
+77
+
+A empresas privadas
+
+78
+
+A familias e instituciones
+sin fines de lucro
+
+2.000,00
+
+2.000,00
+
+1.200,00
+
+1.200,00
+
+0,00
+
+79
+
+Al exterior
+
+ACTIVOS FINANCIEROS
+
+40.000,00
+
+40.000,00
+
+18.000,00
+
+18.000,00
+
+0,00
+
+80
+
+Adquisición de deuda del
+sector público
+
+800
+
+Adquisición de deuda del
+sector público a corto
+
+plazo
+
+800.00
+
+Al Estado
+
+800.10
+
+A Comunidades
+Autónomas
+
+800.20
+
+A Entidades locales
+
+800.90
+
+A otros subsectores
+
+801
+
+Adquisición de deuda del
+sector público a largo
+
+plazo
+
+801.00
+
+Al Estado
+
+801.10
+
+A Comunidades
+
+Autónomas
+
+801.20
+
+A Entidades locales
+
+801.90
+
+A otros subsectores
+
+81
+
+Adquisición de
+Obligaciones y Bonos fuera
+del sector público
+
+810
+
+Adquisición de
+obligaciones y bonos fuera
+del sector público a corto
+plazo. Desarrollo por
+sectores
+
+811
+
+Adquisición de
+obligaciones y bonos fuera
+del sector público a largo
+plazo. Desarrollo por
+sectores
+
+82
+
+Concesión préstamos al
+
+sector público
+
+820
+
+Préstamos a corto plazo
+
+<!-- pàgina 4 -->
+
+Ejercicios cerrados
+
+Créditos iniciales
+
+Estimación Créditos
+
+definitivos
+
+Obligaciones Reconocidas
+
+Pagos Líquidos (2)
+
+Pagos Líquidos 2)
+
+Presupuesto 2023 . eerteta (U) Netas (2)
+al final de ejercicio
+820.20 A Entidades locales
+820.90 A otros subsectores
+821 Préstamos a largo plazo
+821.00 Al Estado
+A Comunidades
+821.10 ,
+Autónomas
+821.20 A Entidades locales
+821.90 A otros subsectores
+Concesión de préstamos
+83 o. 40.000,00 40.000,00 18.000,00 18.000,00 0,00
+fuera del sector público
+Préstamos a corto plazo.
+830 40.000,00 40.000,00 18.000,00 18.000,00 0,00
+Desarrollo por sectores
+Préstamos a largo plazo.
+831
+Desarrollo por sectores
+84 Constitución de depósitos y
+fianzas
+840 Depósitos
+840.00 A corto plazo
+840.10 A largo plazo
+841 Fianzas
+841.00 A corto plazo
+841.10 A largo plazo
+Adquisición de acciones y
+85 participaciones del sector
+público
+Adquisición de acciones y
+850 participaciones del sector
+público
+Adquisición de acciones
+850.10 V participaciones para
+compensar pérdidas
+Adquisición de acciones
+articipaciones para
+850.20 P P P
+financiar inversiones no
+rentables
+Resto de adquisiciones
+850.90 de acciones dentro del
+sector público
+Adquisición de acciones y
+86 participaciones fuera del
+sector público
+Adquisición de acciones y
+860 participaciones fuera del
+sector público
+De empresas
+860.10 .
+nacionales
+De empresas de la
+860.20 4.
+Unión Europea
+860.90 De otras empresas
+Aportaciones
+87 . .
+patrimoniales
+Aportaciones a
+870
+fundaciones
+Aportaciones a
+871 .
+consorcios
+Aportaciones a otros
+872
+entes
+Aportaciones para
+27210 P P
+
+<!-- pàgina 5 -->
+
+Ejercicios cerrados
+
+Créditos iniciales
+
+Presupuesto 2023
+
+Estimación Créditos
+definitivos
+al final de ejercicio (D
+
+Obligaciones Reconocidas
+Netas (2)
+
+Pagos Líquidos (2)
+
+Pagos Líquidos 2)
+
+872.90
+
+Resto de aportaciones
+
+PASIVOS FINANCIEROS
+
+786.000,00
+
+816.653,16
+
+264.261,/5
+
+264.261,7/5
+
+0,00
+
+90
+
+Amortización de Deuda
+
+Pública en euros
+
+900
+
+Amortización de Deuda
+Pública en euros a corto
+
+plazo
+
+901
+
+Amortización de Deuda
+Pública en euros a largo
+
+plazo
+
+91
+
+Amortización de préstamos
+
+y de operaciones en euros
+
+786.000,00
+
+816.653,16
+
+264.261,/5
+
+264.261,7/5
+
+0,00
+
+910
+
+Amortización de
+
+préstamos a corto plazo de
+
+entes del sector público
+
+911
+
+Amortización de
+
+préstamos a largo plazo de
+
+entes del sector público
+
+95.000,00
+
+95.000,00
+
+0,00
+
+0,00
+
+0,00
+
+912
+
+Amortización de
+
+préstamos a corto plazo de
+
+entes de fuera del sector
+Público
+
+913
+
+Amortización de
+
+préstamos a largo plazo de
+
+entes de fuera del sector
+público
+
+691.000,00
+
+721.653,16
+
+264.261,/5
+
+264.261,/5
+
+0,00
+
+92
+
+Amortización de Deuda
+Pública en moneda distinta
+del euro
+
+920
+
+Amortización de Deuda
+Pública en moneda
+distinta del euro a corto
+
+plazo
+
+921
+
+Amortización de Deuda
+Pública en moneda
+distinta del euro a largo
+
+plazo
+
+93
+
+Amortización de préstamos
+en moneda distinta del
+
+euro
+
+930
+
+Amortización de
+préstamos en moneda
+distinta del euro a corto
+plazo
+
+931
+
+Amortización de
+préstamos en moneda
+distinta del euro a largo
+
+plazo
+
+94
+
+Devolución de depósitos y
+fianzas
+
+940
+
+Devolución de depósitos
+
+941
+
+Devolución de fianzas
+
+Total Gastos de Capital y
+Financieros
+
+1.943.860,00
+
+3.869.875,39
+
+1.109.723,81
+
+1.047.661,16
+
+353.516,38
+
+(1) Estimación Creditos definitivos al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio.
+
+(2) Datos de ejecución acumulados a final del trimestre vencido
+
