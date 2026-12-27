@@ -1,0 +1,67 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9330bd"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08222"
+titol: "Sessió Extraordinària de Ple 12/05/2025 (Sessió ajornada del 7/05/2025)"
+url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ANUNCI_PLE_03_EXTRAORD_I_URG_12052025.pdf"
+data: "2025-05-12"
+pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/ANUNCI_PLE_03_EXTRAORD_I_URG_12052025.pdf"
+pagines: 2
+paraules: 572
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- Jordi Catalan Julià (TCAT) (Alcalde), 07/05/2025 11:59 
+
+DOCUMENT ANUNCI Codi Segur de Verificació: a13cb8c5-1c01-4fff-b544-88e61a830a40 Origen: Administració Identificador document original: ES_L01081000_2025_24019421 Data d'impressió: 07/05/2025 12:28:36 Pàgina 1 de 2 
+
+EXPEDIENT 1032-000003-2025 
+
+
+# **ANUNCI** 
+
+# **Convocatòria de Ple per al dia 12 de maig de 2025** 
+
+Per Decret d’alcaldia núm. 274 de data 5 de maig de 2025 es va convocar Ple extraordinari i urgent per al dia 7 de maig de 2025, amb l’Ordre del dia que es detalla tot seguit. 
+
+Per temes interns, no es podrà entregar als membres del Ple tota la documentació prèvia a temps, de manera que per Decret d’alcaldia núm. 284 de data 6 de maig de 2025 s’ajorna la sessió **al dilluns 12 de maig de 2025** , a la mateixa hora. 
+
+# Ordre del dia: 
+
+1. APROVACIÓ DE LA URGÈNCIA DEL PRESENT PLE EXTRAORDINARI 
+
+2. DONAR COMPTE AL PLE DEL DECRET D'ALCALDIA DE 5 DE MAIG DE 2025 D'APROVACIÓ DE LA LIQUIDACIÓ DEL PRESSUPOST GENERAL DE L'AJUNTAMENT DE SANT LLORENÇ D'HORTONS DE L'EXERCICI 2024 (X2025000235) 
+
+3. DONAR COMPTE AL PLE DEL DECRET D'ALCALDIA DE DATA 5 DE MAIG D'APROVACIÓ DE LA MODIFICACIÓ DE CRÈDIT 1/2025 (INCORPORACIÓ DE ROMANENTS)(X2025000495) 
+
+4. DONAR COMPTE DE L'INFORME D'INTERVENCIÓ D'AVALUACIÓ DEL COMPLIMENT DE LES REGLES FISCALS (X2025000235) 
+
+5. DONAR COMPTE DE L’INFORME ANUAL EMÈS PER LA INTERVENCIÓ DE L’AJUNTAMENT DE SANT LLORENÇ D’HORTONS RELATIU A LES RESOLUCIONS ADOPTADES PEL PRESIDENT/ALCALDE DE L’ENTITAT LOCAL CONTRÀRIES A LES OBJECCIONS EFECTUADES O, SI S’ESCAU, A L’OPINIÓ DE LA INTERVENCIÓ GENERAL DE LA GENERALITAT DE CATALUNYA, LES PRINCIPALS ANOMALIES EN MATÈRIA D’INGRESSOS, ELS INFORMES D’OMISSIÓ DE LA FUNCIÓ INTERVENTORA I ELS RESULTATS DEL CONTROL DELS COMPTES A JUSTIFICAR I DE LES BESTRETES DE CAIXA FIXA, DE L’EXERCICI 2024 (X2025000235) 
+
+6. DONAR COMPTE AL PLE DELS INFORMES TRIMESTRALS DE TRESORERIA I D’INTERVENCIÓ DE L’ART 4.3 I 5.4 DE LA LLEI 15/2010 DE 5 DE JULIOL, LLEI DE MESURES CONTRA LA MOROSITAT DE LES OPERACIONS COMERCIALS, SOBRE EL COMPLIMENT DELS TERMINIS LEGALS DE PAGAMENTS ALS PROVEÏDORS.DONAR COMPTE AL PLE DE L’INFORME DELS QUATRE TRIMESTRES DE 2024 
+
+7. DONAR COMPTE AL PLE DELS INFORMES TRIMESTRALS DE TRESORERIA I D’INTERVENCIÓ DE L’ART 4.3 I 5.4 DE LA LLEI 15 / 2010 DE 5 DE JULIOL, LLEI DE MESURES CONTRA LA MOROSITAT DE LES OPERACIONS COMERCIALS, SOBRE EL COMPLIMENT DELS TERMINIS LEGALS DE PAGAMENTS ALS
+
+<!-- pàgina 2 -->
+
+ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- Jordi Catalan Julià (TCAT) (Alcalde), 07/05/2025 11:59 
+
+EXPEDIENT 1032-000003-2025 
+
+DOCUMENT ANUNCI Codi Segur de Verificació: a13cb8c5-1c01-4fff-b544-88e61a830a40 Origen: Administració Identificador document original: ES_L01081000_2025_24019421 Data d'impressió: 07/05/2025 12:28:36 Pàgina 2 de 2 
+
+
+PROVEÏDORS.DONAR COMPTE AL PLE DE L’INFORME DEL PRIMER TRIMESTRE DE 2025 
+
+8. PROPOSTA D’ACORD MODIFICACIÓ DE CRÈDIT NÚM. 2 DEL PRESSUPOST MUNICIPAL DE 2025 
+
+9. PROPOSTA D’ACORD DE LA MODIFICACIÒ DEL PLA DE CONTRACTACIÓ DE L’AJUNTAMENT DE SANT LLORENÇ D’HORTONS PER A L’ANY 2025 (X2024000765) 
+
+La qual cosa es publica, per al vostre coneixement, en l’e-tauler i web municipals. L’alcalde, Jordi Catalan Julià 
+
+_Signat electrònicament_
+

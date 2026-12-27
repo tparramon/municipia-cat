@@ -4,7 +4,8 @@
   "nom": "Palau-sator",
   "comarca": "Baix Empordà",
   "provincia": "Girona",
-  "web": "http://www.palau-sator.cat"
+  "web": "http://www.palau-sator.cat",
+  "slug_portal": "palau-sator"
  },
  "font": {
   "datasets": [
@@ -13,18 +14,839 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/palau-sator/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 0
+  "pagines": 0,
+  "publicacions": 20,
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2024,
   2025
  ],
- "documents": []
+ "documents": [
+  {
+   "id": "OF-2024-9fb5e3",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — Text refós de l'OF núm. 2, impost sobre béns immobles (BOPG 59)",
+   "data": "2024-03-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/59/20245902200.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/59/20245902200.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/59/20245902200.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Text refós de l'OF núm. 2, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 59
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8ec178",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial — OF núm. 7, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 101)",
+   "data": "2024-05-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104346.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104346.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104346.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "OF núm. 7, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 101
+    }
+   }
+  },
+  {
+   "id": "OF-2024-a1a6a7",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 9, impost sobre activitats econòmiques (BOPG 101)",
+   "data": "2024-05-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104344.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104344.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/101/202410104344.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "9"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 101
+    }
+   }
+  },
+  {
+   "id": "OF-2024-5b6eca",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 8, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 104)",
+   "data": "2024-05-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/104/202410404460.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/104/202410404460.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/104/202410404460.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 8, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 104
+    }
+   }
+  },
+  {
+   "id": "OF-2024-c9b2e6",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 5, contribucions especials (BOPG 104)",
+   "data": "2024-05-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/104/202410404462.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/104/202410404462.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/104/202410404462.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 5, contribucions especials",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 104
+    }
+   }
+  },
+  {
+   "id": "OF-2024-7fbb1b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva — Text refós de l'OF núm.2, impost sobre béns immobles (BOPG 109)",
+   "data": "2024-06-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/109/202410904667.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/109/202410904667.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/109/202410904667.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Text refós de l'OF núm.2, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 109
+    }
+   }
+  },
+  {
+   "id": "OF-2024-569058",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 4, impost sobre construccions, instal·lacions i obres (BOPG 109)",
+   "data": "2024-06-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/109/202410904696.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/109/202410904696.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/109/202410904696.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 109
+    }
+   }
+  },
+  {
+   "id": "OF-2024-9278b9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 7, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 145)",
+   "data": "2024-07-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/145/202414506474.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/145/202414506474.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/145/202414506474.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 145
+    }
+   }
+  },
+  {
+   "id": "OF-2024-f3c062",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 9, impost sobre activitats econòmiques (BOPG 145)",
+   "data": "2024-07-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/145/202414506461.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/145/202414506461.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/145/202414506461.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "9"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 145
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6e4afb",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 8, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPG 152)",
+   "data": "2024-08-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206878.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206878.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206878.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 152
+    }
+   }
+  },
+  {
+   "id": "OF-2024-8bf85b",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 5, contribucions especials (BOPG 152)",
+   "data": "2024-08-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206877.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206877.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415206877.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "CE": [
+      "5"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, contribucions especials",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 152
+    }
+   }
+  },
+  {
+   "id": "OF-2024-b05dc8",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 4, impost sobre construccions, instal·lacions i obres (BOPG 162)",
+   "data": "2024-08-22",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/162/202416207370.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/162/202416207370.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/162/202416207370.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 4, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 162
+    }
+   }
+  },
+  {
+   "id": "OF-2024-50dec0",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 6.06, taxa per la prestació del servei de recollida d'escombraries (BOPG 187)",
+   "data": "2024-09-27",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708198.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708198.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/187/202418708198.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6.06"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 6.06, taxa per la prestació del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 187
+    }
+   }
+  },
+  {
+   "id": "OF-2024-d682e3",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 6.06, taxa per la prestació del servei de recollida d'escombraries (BOPG 223)",
+   "data": "2024-11-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/223/202422309935.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/223/202422309935.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/223/202422309935.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6.06"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6.06, taxa per la prestació del servei de recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 223
+    }
+   }
+  },
+  {
+   "id": "OF-2025-76abb9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 10, utilitzacions i aprofitaments privatius del domini públic local del municipi (BOPG 16)",
+   "data": "2025-01-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160363.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160363.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160363.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, utilitzacions i aprofitaments privatius del domini públic local del municipi",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 16
+    }
+   }
+  },
+  {
+   "id": "OF-2025-91fbd3",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, impost sobre activitats econòmiques (BOPG 59)",
+   "data": "2025-03-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/59/20255902366.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/59/20255902366.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/59/20255902366.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 9, impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 59
+    }
+   }
+  },
+  {
+   "id": "OF-2025-09ba6a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 10, utilitzacions i aprofitaments privatius del domini públic local del municipi / Text refós (BOPG 62)",
+   "data": "2025-03-31",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202487.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202487.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/62/20256202487.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 10, utilitzacions i aprofitaments privatius del domini públic local del municipi / Text refós",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 62
+    }
+   }
+  },
+  {
+   "id": "OF-2025-d541b5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, l'impost sobre activitats econòmiques (BOPG 111)",
+   "data": "2025-06-11",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/111/202511105139.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/111/202511105139.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/111/202511105139.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 9, l'impost sobre activitats econòmiques",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 111
+    }
+   }
+  },
+  {
+   "id": "OF-2025-b03914",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 148)",
+   "data": "2025-08-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514806982.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514806982.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/148/202514806982.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 148
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3cce8e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general (BOPG 188)",
+   "data": "2026-09-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808312.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808312.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808312.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per aprofitament especial del domini públic local a favor d'empreses explotadores de serveis de subministraments d'interès general",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 188
+    }
+   }
+  }
+ ]
 }

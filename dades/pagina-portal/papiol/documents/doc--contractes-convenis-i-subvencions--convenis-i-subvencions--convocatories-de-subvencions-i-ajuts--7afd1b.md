@@ -1,0 +1,515 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7afd1b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "08158"
+titol: "Beques complementàries de menjador escolar, curs 2022-2023 — Bases — Text en català (TA 0)"
+url: "http://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2023/L01_BEQUES_MENJADOR_2022_2023/PUBLICACIO_BASES_MENJADOR_ESCOLAR_2022_2023_CATALA.pdf"
+data: "2023-05-03"
+pdf: "http://www.elpapiol.cat/media/repository/ajuntament/informaciopublicaoficial/subvencions/2023/L01_BEQUES_MENJADOR_2022_2023/PUBLICACIO_BASES_MENJADOR_ESCOLAR_2022_2023_CATALA.pdf"
+fitxa: "https://cido.diba.cat/subvencions/15357934"
+pagines: 10
+paraules: 4982
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+IDENTIFICADORS 
+
+**DOCUMENT** EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+SIGNATURES 
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS Pàgina 1 de 10** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+# <u><mark>P</mark> UBLICACIÓ</u> 
+
+L’Ajuntament del Papiol ha adoptat en data 25.04.2023 (EXP.E: 2023_119) l’acord de Junta de Govern Local núm. 1008J23, pel qual s’aproven les <u>BASES REGULADORES DE SUBVENCIONS PER A L’ATORGAMENT DE BEQUES COMPLEMENTÀRIES DE MENJADOR ESCOLAR PEL CURS ACADÈMIC 2022-2023 (CODI:L01/2023/A) amb el contingut següent:</u> 
+
+**EXP. E: 2023_119: CONDICIONS REGULADORES DE SUBVENCIONS D’AJUTS PER A L’ATORGAMENT DE BEQUES COMPLEMENTÀRIES DE MENJADOR ESCOLAR PEL CURS ACADÈMIC 2022-2023, (CODI: L01/2023/A),I INICIACIÓ DE PROCEDIMENT DE CONCESSIÓ PER AL 2023.** 
+
+## **(...)   ES RESOL** 
+
+## **Primer.- (...)** 
+
+**Segon.-** Aprovar les condicions i requisits que regulen la convocatòria aprovada i procediment de concessió, les quals s’insereixen a continuació: 
+
+**<u>I) BASES REGULADORES DE LA SUBVENCIÓ.</u>** Constitueixen les <u>Bases reguladores generals i específiques d’aquesta convocatòria, en tot allò que sigui aplicable, el contingut</u> dels articles 47è a 57è de les Bases d’Execució del Pressupost 2023. 
+
+**<u>II) CONDICIONS GENERALS DE LA SUBVENCIÓ.</u>** De conformitat amb l’art. 55 de les Bases Reguladores Específiques a la present convocatòria, seran d’aplicació les següents condicions generals: 
+
+### **<mark>01.- Objecte.</mark>** 
+
+Establir les bases de convocatòria per l’atorgament d’ajuts individuals de menjador adreçats a alumnat d’ensenyaments obligatoris i de segon cicle d’educació infantil de centres educatius sufragats amb fons públics per al curs 2022-2023, del municipi del Papiol. 
+
+### **<mark>02.- Beneficiaris i requisits generals.</mark>** 
+
+Podrà sol·licitar aquests ajuts els pares, mares, tutors legals o persona encarregada de la guarda i protecció de l’alumnat al qual es refereix a l’article anterior i que reuneixi els següents requisits: 
+
+- Estar matriculat o pre-matriculat en un centre educatiu sostingut amb fons públics de la Comarcal del Baix Llobregat en qualsevol dels cursos dels ensenyaments de segon cicle d’educació infantil i ensenyaments  obligatoris durant el curs corresponent a la convocatòria. 
+
+- No tenir el servei de menjador amb caràcter preceptiu i per tant, gratuït. 
+
+- No estar en acolliment residencial. Es considerarà acolliment residencial qualsevol alumne/a que estigui residint en un centre d’acolliment per a infants i adolescents (CRAE). En canvi, podran participar en la convocatòria els infants que estiguin en acolliment en família extensa o aliena. 
+
+- Fer ús del servei de menjador escolar. 
+
+MD2133 Pàg. 1 / 10
+
+<!-- pàgina 2 -->
+
+**DOCUMENT** EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS Pàgina 2 de 10** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+### **<mark>03.- Procediment i terminis de sol·licitud.</mark>** 
+
+Es tenen per presentades i/o aportades d’ofici, les sol·licituds presentades a la convocatòria del Consell Comarcal del Baix Llobregat i que han estat informades pels serveis socials de l’Ajuntament del Papiol, sempre i quan no hagin variat els paràmetres mínims des del moment de la presentació. 
+
+La presentació i/o manteniment de la sol·licitud de subvenció comporta l’autorització de tots i cadascun dels membres de la unitat familiar, per tal que l’Ajuntament del Papiol, el Consell Comarcal del Baix Llobregat i/o el Departament d’Ensenyament pugin sol·licitar a l’Agencia Tributària les dades relatives a la renda i patrimoni familiar. 
+
+La documentació aportada i vàlida per part dels sol·licitants, a efectes de les presents ajudes serà la següent: 
+
+Aquells membres que formin part de la unitat familiar i que no s’hagin inclòs a la sol·licitud, però que són rellevants per considerar-se components de la unitat familiar, s’inclouran d’ofici per poder sol·licitar a l’Agència Tributària les dades relatives a la renda i patrimoni familiar, i efectuar les consultes a d’altres administracions públiques, per a la resolució de la sol·licitud de l’ajut de menjador. 
+
+### **<mark>04.- Documentació que cal presentar.</mark>** 
+
+Els ajuts es tramitaran prèvia presentació i/o incorporació d’ofici de la següent documentació bàsica de caràcter obligatori: 
+
+### Documentació obligatòria: 
+
+- Model normalitzat de sol·licitud. 
+
+- Volant de convivència actual. 
+
+- Relació de membres de la unitat familiar que conviuen en el mateix domicili. 
+
+- NIF/NIE o en el cas de menors de 14 anys que no disposin: llibre de família. 
+
+- A la sol·licitud s’haurà d’informar de l’IDALU (és el codi identificador únic que s’assigna a cada alumne, dins el registre d’alumnes- RALC creat pel Departament d’Educació a tots els alumnes matriculats en centres educatius públics i privats d’ensenyament reglats i no universitaris de Catalunya). 
+
+### Documentació complementària: 
+
+- En cas d’Infants en acolliment, s’acreditarà mitjançant la resolució d’acolliment de la Direcció General d’Atenció a la infància i l’Adolescència. 
+
+- En cas de separació, indicar l’import de la pensió d’aliments, custòdia compartida i adjuntar el conveni regulador, sentencia de divorci o l’acta final de mediació del Departament de Justícia. 
+
+- - En el cas de viduïtat del progenitor/a, certificat de defunció. 
+
+- Document acreditatiu de prestacions econòmiques d’urgència social atorgades per les administracions públiques: urgències bàsiques, alimentació i vestit, allotjament, ajut d’habitatge,... 
+
+En cas que la documentació relacionada en el punt 3.2 d’aquest article, no hagi variat respecte de la presentada en l’anterior convocatòria (2021-2022) **no caldrà aportar-la novament,** ja que s’entendrà vàlida i vigent la documentació que ja disposa el Consell Comarcal del Baix Llobregat, si l’interessat/da declara que no ha sofert cap canvi. 
+
+El Consell Comarcal del Baix Llobregat pot requerir, en qualsevol moment de la tramitació, la
+
+<!-- pàgina 3 -->
+
+**DOCUMENT** 
+
+EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS Pàgina 3 de 10** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+documentació que consideri necessària per acreditar la concurrència dels requisits. La manca d’aportació de la documentació requerida en el termini legal té les conseqüències que preveu la normativa vigent. 
+
+### **<mark>05.- Criteris per a l’atorgament dels ajuts.</mark>** 
+
+5.1  Llindar de renda, tram garantit d’ajut del 70%. 
+
+- El llindar es calcularà en funció dels membres computables de la unitat familiar i per l’agregació de les unitats de consum que es detallen a continuació: 
+
+- Primer adult ( sustentador/a principal): 11.365,60€ (pare/mare, tutor/a, parella de fet...). 
+
+- Segon adult (sustentador/a principal): 5.682,80€ (pare/mare, tutor/a, parella de fet...). 
+
+- Altres adults que integren la unitat familiar diferents als sustentadors principals: 3409,70€ (Avi/a ....) 
+
+- Per cada nen/a de la unitat familiar: 3.409,70€ (germans i sol·licitant) 
+
+Si la renda familiar anual, calculada d’acord amb el que estableixen les bases, no supera a quest llindar, es concedirà un ajut del 70% del cost del servei de menjador, que no podrà superar el preu màxim establert pel Departament d’Educació de la Generalitat de Catalunya. Cal fixar aquest llindar coma a requisit d’accés a la convocatòria. Aquelles sol·licituds que estiguin per sobre d’aquest llindar, constaran com a denegades, a excepció d’aquelles en que hi hagi una valoració d’alt risc social, i que es decideixin aprovar prèvia valoració conjunta en comitè consultiu. 
+
+5.2  Llindar de renda, tram garantit d’ajut del 100%. 
+
+El llindar de renda és el 60% de l’establert per a l’obtenció d’un ajut del tram garantit del 70% i acreditar una puntuació superior o igual a 15 punts en els àmbits b i c. 
+
+Si la renda familiar anual, calculada d’acord amb el que estableixen les bases, no supera aquest llindar i s’assoleix la puntuació mínima establerta en els àmbits socials (b i c), s’atorgarà un ajut del 100% del cost del servei de menjador, que no podrà superar en cap cas el preu màxim establert pel Departament d’Educació de la Generalitat de Catalunya. 
+
+5.3. Llindar de renda, tram garantí d’ajut del 100% per a alumnat amb una discapacitat acreditada superior o igual al 60%. 
+
+El llindar de renda és de 2,5 vegades a l’establert per a l’obtenció d’un ajut del tram garantit del 70% i acreditar una discapacitat superior o igual a 60%. Aquesta discapacitat haurà de ser acreditada mitjançant la corresponent certificació de l’òrgan competent. 
+
+El cost de l’ajut no podrà superar en cap cas el preu màxim establert pel Departament d’Educació de la Generalitat de Catalunya, tret dels casos específicament autoritzats pels Serveis Territorials d’Ensenyament al Baix Llobregat i pel dies establerts a la prestació del servei de menjador escolar amb caràcter obligatori aprovats pel Departament d’Educació de la Generalitat de Catalunya. 
+
+El cost de l’ajut no podrà superar en cap cas el preu màxim establert pel Departament d’Ensenyament de la Generalitat de Catalunya, trets dels casos específicament autoritzats. 
+
+### 5.4. Llindar de volum de negoci. 
+
+Podran optar als ajuts, les unitats familiars amb uns ingressos dels tipus que s’indiquen a continuació obtinguts pels membres computables de la unitat familiar que no superin la quantitat de 155.000,00 €: 
+
+- Ingressos procedents d’activitats econòmiques en estimació directa o en estimació objectiva. 
+
+- - Ingressos procedents d’una participació del conjunt dels membres computables igual o superior al cinquanta per cent en activitats econòmiques desenvolupades a través d’entitats sense
+
+<!-- pàgina 4 -->
+
+**DOCUMENT** EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+**Pàgina 4 de 10** 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+personalitat jurídica o en qualsevol altra classe d’entitat jurídica, un cop aplicats als ingressos totals de les activitats el percentatge de participació d’aquestes. 
+
+### 5.5. Llindar de rendiments patrimonials. 
+
+Podran optar als ajuts les unitats familiars en què la suma de tots els rendiments nets reduïts del capital mobiliari, més el saldo net positiu de tots els guanys i pèrdues patrimonials pertanyents als membres computables de la família, excloent les subvencions rebudes per a l’adquisició o rehabilitació de l’habitatge habitual i, en el seu cas, la renda bàsica d’emancipació, no superi 1.700,00€. 
+
+No es tindran en compte als efectes previstos en aquest apartat els primers 1.500,00€ dels premis, en metàl·lic o en espècie, obtinguts per la participació en jocs, concursos, rifes o combinacions aleatòries. 
+
+Així mateix, tampoc es tindran en compte aquelles prestacions econòmiques d’urgència social, atorgades per administracions públiques, que tinguin per finalitat atendre situacions de necessitats puntuals, urgents i bàsiques, de subsistència, com per exemple l’alimentació, el vestit i l’allotjament i que hagin estat degudament acreditades. 
+
+Els elements indicatius de patrimoni es computaran de conformitat amb el que disposa la normativa de l’impost de renda de les persones físiques pel seu valor a 31 de desembre de 2021. 
+
+5.6. Llindar de valors cadastrals de finques urbanes. 
+
+Podran optar als ajuts les unitats familiars en què la suma dels valors cadastrals de les finques urbanes dels membres computables que componen la unitat familiar, exclòs l’habitatge habitual, no superi els 42.900,00 euros. 
+
+En el cas d’immobles en què la data efecte de la darrera revisió cadastral estigui compres entre l’1 de gener de 1990 i el 31 de desembre de 2002, es multipliquen els valors cadastrals per 0,49. En el cas de que la data de revisió sigui posterior al 31 de desembre de 2002, els valors cadastrals es multipliquen pels coeficients següents: 
+
+Per 0,43 els revisats en 2003. Per 0,37 els revisats en 2004. Per 0,30 els revisats en 2005. Per 0,26 els revisats en 2006. Per 0,25 els revisats en 2007. Per 0,25 els revisats en 2008. Per 0,26 els revisats en 2009. Per 0,28 els revisats en 2010. Per 0,30 els revisats en 2011. Per 0,32 els revisats en 2012. Per 0,34 els revisats en 2013. Per 0,36 els revisats entre 2014 i fins el 2021, ambdós inclosos. 
+
+### 5.7. Llindar de valors cadastrals en finques rústiques. 
+
+Podran optar als ajuts les unitats familiars en què la suma dels valors cadastrals de les finques rústiques, exclòs l’habitatge habitual, que pertanyin als membres computables de la unitat familiar, no superi la quantitat de 10,130,00 euros per cada membre computable. 
+
+### **<mark>06.- Càlcul de la renda unitat familiar.</mark>**
+
+<!-- pàgina 5 -->
+
+**DOCUMENT** EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS Pàgina 5 de 10** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+El Departament d’Educació de la Generalitat de Catalunya o el Consell Comarcal del Baix Llobregat, calcularà la renda familiar per l’agregació de les rendes corresponents a l’exercici del 2021 de cada un dels membres computables de la unitat familiar que obtingui ingressos de qualsevol naturalesa, segons s’indica en els paràgrafs següents i de conformitat amb la normativa reguladora de l’impost sobre la renda de les persones físiques. 
+
+a.1) Per a la determinació de la renda dels membres computables que hagin presentat declaració per l’impost sobre la renda de les persones físiques, es procedirà de la manera següent: 
+
+**Primer:** se sumarà la base imposable general amb la base imposable de l’estalvi, excloent-ne els saldos nets negatius de guanys i pèrdues patrimonials corresponents de 2017 a 2020, i el saldo net negatiu de rendiments de capital mobiliari de 2017 a 2020 a integrar a la base imposable de l’estalvi. 
+
+**Segon:** a aquest resultat es restarà la quota resultant de l’autoliquidació. 
+
+Per a la determinació de la renda dels membres computables que obtinguin ingressos propis i no han presentat la declaració per l’impost sobre la renda de les persones físiques, se seguirà el procediment descrit i del resultat obtingut es restaran els pagaments a compte efectuats. 
+
+En el cas en que algun dels membres de la unitat familiar rebi qualsevol tipus d’ingrés corresponents a rendiments no tributables o exempts, caldrà aportar la documentació especificada en funció de la font, o fonts d’ingressos: 
+
+- Original i fotocòpia de l’informe de vida laboral actualitzat, emès per la Seguretat Social. 
+
+- Les persones que percebin la Renda Garantida de Ciutadania: certificat acreditatiu actualitzat. 
+
+- Les persones que percebin prestacions econòmiques per ajuts al lloguer de l’habitatge: resolució o certificació de l’Agència de l’Habitatge de Catalunya. 
+
+- Les persones que estiguin donades d’alta al sistema especial de treballadors de la llar de la Seguretat social, caldrà aportar el certificat de cotitzacions corresponent a l’any 2021. 
+
+En la resta de situacions no previstes anteriorment, el nivell de renda s’haurà d’acreditar mitjançant qualsevol altra documentació fefaent que serà valorada per la Comissió d’adjudicació. 
+
+En el cas d’unitats familiars que estiguin en seguiment i/o intervenció social, i que mitjançant els creuaments de renda o aportacions d’acreditacions no s’hagin obtingut recursos, serà necessari disposar del corresponent informe de Serveis socials en el qual s’haurà de fer constar els recursos econòmics. 
+
+### **Deduccions familiars.** 
+
+El cinquanta per cent dels ingressos aportats per qualsevol dels membres computables de la família diferents dels sustentadors principals. 
+
+La quantia de 500,00€ per motius de durada del desplaçaments i distància quan concorrin les situacions següents: 
+
+Que l’alumne es desplaci en vehicle un mínim de 3km o el seu desplaçament tingui una durada superior a 25 minuts des del seu domicili familiar i on te la seva residència habitual fins al centre on està escolaritzat. 
+
+Que l’alumne estigui escolaritzat en el centre determinat pel Departament d’Ensenyament o el més proper al seu domicili familiar. Es aquest sentit, en el cas de que l’educació primària es consideraran
+
+<!-- pàgina 6 -->
+
+**DOCUMENT** 
+
+EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+**Pàgina 6 de 10** 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+centres proposats pel departament els inclosos en l’àrea d’influència determinada i pel que fa a l’educació secundària obligatòria, es considerarà com a centre proposat, aquell que li correspon, per la resolució d’adscripció. En el cas que el Departament hagi derivat l’alumne a un centre diferent, per manca d’oferta formativa, també s’entendrà que aquest centre és el proposat pel Departament. No tenir el servei de transport escolar amb caràcter preceptiu, i per tant, gratuït. 
+
+La quantitat de 800,00 per cada germà o germana, incloent-hi la persona sol·licitant que convisqui en el domicili familiar, quan acrediti la condició de família monoparental. 
+
+La quantitat de 800,00 €, quan acreditin l’existència d’infants en acolliment en la unitat familiar extensa o aliena. 
+
+**Unitat familiar.** Es consideren membres computables per al càlcul de la renda familiar: Els progenitors, si escau, el/la tutora o persona encarregada de la guarda i protecció del menor, el sol·licitant, els germans solters menors de vint-i-cinc anys i que convisquin en el domicili familiar a 31 de desembre de l’any utilitzat en el càlcul de la renda familiar o els de més edat, quan es tracti de persones amb discapacitat física, psíquica o sensorial, així com els ascendents dels pares que justifiquin la seva residència al mateix domicili que els anteriors amb el certificat municipal corresponent. 
+
+En cas de divorci o separació legal dels pares, no es considerarà membre computable aquell que no convisqui amb el sol·licitant de la beca. No obstant això, tindrà la consideració de membre computable, si escau, el nou cònjuge o persona unida per anàloga relació, la renda de la qual s’inclourà dins del còmput de la renda familiar. 
+
+En el cas de que algun membre de la unitat familiar no convisqui en el domicili i estigui al volant de convivència, caldrà adjuntar còpia de la corresponent sol·licitud de baixa, a la sol·licitud d’ajut de menjador. 
+
+En els casos de violència masclista caldrà actuar atenent al que s’estableixen en els articles 33, en relació a la identificació de situacions de violència masclista, i 48, en relació al tractament d’ajuts escolars, de la Llei 5/2008, del 24 d’abril, de dret de les dones a erradicar la violència masclista, (DOGC Núm. 5123-2.5.2008) 
+
+En els casos de custodia compartida: 
+
+En el cas que només sol·liciti l’ajut un/a dels progenitors/es, es podrà valorar la renda del progenitor/a sol·licitant amb la unitat familiar amb la que convisqui i en cas d’atorgament només li correspondrà un ajut pels dies de custòdia que estableixi el conveni regulador. 
+
+En el cas de que sol·licitin els dos progenitors/es. 
+
+Es consideraran membres de la unitat familiar els dos progenitors/es, encara que no convisquin, i els fills/es comuns d’aquests. 
+
+En el cas que posteriorment a la tramitació de l’ajut amb un sol progenitor/a, l’altre progenitor/a també el sol·liciti, es farà una nova valoració atenint-nos amb el que s’estableixi en el paràgraf anterior. Aquesta revisió pot comportar canviar el resultat de l’ajut que s’havia obtingut amb la valoració d’un únic progenitor/a. 
+
+### **<mark>07.- .- Barem de puntuació i valoració de situacions específiques de la unitat familiar.</mark>** 
+
+Per aquest concepte, s’estableix un barem de fins a 15 punts. La baremació s’establirà d’acord amb
+
+<!-- pàgina 7 -->
+
+**DOCUMENT** EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+**Pàgina 7 de 10** 
+
+
+el següent: 
+
+- Qualificació de família nombrosa general, li correspon 1,5 punts. 
+
+- Qualificació de família nombrosa especial, li correspon 3 punts. 
+
+- Condició de familiar monoparental general, li correspon 1,5 punts. 
+
+- Condició de familiar monoparental especial, li correspon 3 punts. 
+
+- Existència d’infants en acolliment en la unitat familiar, li correspon 3 punts. 
+
+- Condició de discapacitat de l’alumne o germans fins a un 33%, li correspon 1,5 punts. 
+
+- Condició de discapacitat de l’alumne o germans de més d’un 33%, li correspon 3 punts. 
+
+- Redistribució equilibrada de l’alumnat amb necessitats educatives específiques, li correspon 3 punts. (Aquesta puntuació serà facilitada pel Serveis territorials d’ensenyament del Baix Llobregat al Consell Comarcal). 
+
+### **<mark>08.- Valoració per part dels serveis socials per necessitat social.</mark>** 
+
+Per aquest concepte s’estableix un barem de fins a 15 punts. En aquest cas serà preceptiu que l’alumne estigui en seguiment per part dels serveis socials, mitjançant el qual s’acreditarà l’existència d’una necessitat social d’aquesta família. Es necessari que l’alumne estigui inclòs en un pla d’intervenció o de treball per risc d’exclusió social. 
+
+Als efectes de determinar la puntuació corresponent en aquest àmbit, es tindrà en compte les següents circumstàncies: 
+
+- **Situació de risc social, 10 punts** 
+
+- **Situació de risc social greu, 15 punts** 
+
+### **<mark>09.- Sol·licituds fora del termini inicial.</mark>** 
+
+Finalitzat el termini indicat les famílies podran demanar l’ajut de menjador en els següents casos: 
+
+- a) Alumnat de nova matricula. Mitjançant el centre escolar i aportant la documentació indicada a l’article 3 anterior. 
+
+- b) Alumnat amb situacions sobrevingudes derivats de serveis socials amb la documentació de sol·licituds, baremació, informe social i dades econòmiques derivada de la situació sobrevinguda. 
+
+- c) Unitats familiars que la seva situació econòmica s’hagi vist greument afectada per causa de força major i degudament justificada. Caldrà exposar i acreditar documentalment els fets causants de la nova situació i la documentació econòmica. 
+
+- d) Alumnat sol·licitant de la beca del Consell Comarcal, amb seguiment per part de Serveis socials del Papiol, que tinguin la beca denegada per tenir únicament passaport com a documentació legal. 
+
+### **<mark>10.- Compactació de l’ajut.</mark>** 
+
+En casos de situacions socioeconòmiques valorades com situacions de risc social i de manera excepcional, es podrà compactar l’ajut perquè l’alumne assisteixi al menjador alguns dies a la setmana durant tot el curs escolar. 
+
+En aquest cas, s’ha de fer de forma distribuïda, és a dir, es pot compactar en períodes setmanals com a mínim tres dies a la setmana i no al llarg d’uns mesos, amb la finalitat, de no desequilibrar el número de comensals de menjador i per prevenir que l’alumne pugui quedar desatès la resta de mesos.
+
+<!-- pàgina 8 -->
+
+**DOCUMENT** EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS Pàgina 8 de 10** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+Les compactacions es comunicaran a Serveis socials de l’Ajuntament del Papiol. 
+
+### **<mark>11.- .- Forma de pagament.</mark>** 
+
+El pagament de l’import de la subvenció concedida s’efectuarà al compte o destinatari que s’indiqui a la resolució que atorga l’ajut, a proposta del Departament d’Acció Social. 
+
+L’Ajuntament del Papiol realitzarà el lliurament de l’import a l’entitat gestora del menjador escolar, mitjançant els mecanismes compensatoris o de facturació que es determinin. 
+
+### **<mark>12.- Acceptació de la subvenció.</mark>** 
+
+Els/ les beneficiaris/es, una vegada se'ls hagi comunicat l’acord, hauran d’acceptar sense reserves la subvenció així com les condicions imposades en la concessió. 
+
+Sense perjudici de l’acceptació expressa, la fermesa de la resolució administrativa de concessió de l’ajut tindrà tàcitament efectes d’acceptació. 
+
+### **<mark>13.- Revocació, revisió, reintegrament i/o renúncia.</mark>** 
+
+La resolució de l’atorgament pot ser modificada per l’Ajuntament, en el supòsit que es produeixi un canvi de la situació que va motivar la seva petició. 
+
+En qualsevol moment anterior i/o posterior es pot verificar la veracitat de les dades facilitades o si s’han produït canvis rellevants en la situació socioeconòmica. 
+
+Estan obligats a reintegrar el/la beneficiari/a que hagi percebut la subvenció falsejant les condicions exigides o amagant aquelles que haguessin impedit la seva concessió. L’Ajuntament es reserva el dret de retirar parcial o totalment l’ajut quan es detecti que hi va haver ocultació o falsedat de les dades i si és el cas, a requerir el reingrés de les quantitats indegudament percebudes. Amb posterioritat a l’acord de concessió i abans de la finalització del curs, es podrà modificar d’ofici o prèvia sol·licitud del beneficiari l’import total o parcial de la subvenció, si es donen alguns dels supòsits següents: 
+
+- Si l’infant es dona de baixa del servei 
+
+- Si es detecta una modificació substancial de la situació econòmica de la família que es posi en coneixement de l’Ajuntament (a través del SSAP o entrant per instància documentació acreditativa del canvi de situació). 
+
+- Si es detectat frau en les condicions al·legades. 
+
+Els centres escolars han de comunicar a l’Ajuntament quan es produeixi una baixa o renuncia (expressa o tàcita) d’un alumne. 
+
+### **<mark>14.- Compatibilitat amb altres subvencions.</mark>** 
+
+La subvenció atorgada podrà ser compatible amb qualsevol ajut puntual que des dels SSAP es determini a favor dels beneficiaris en cas de necessitat. 
+
+### **<mark>15.- Justificació dels ajuts o subvenció</mark>** 
+
+La justificació es verificarà de conformitat amb l’article 30.7 de la Llei General de Subvencions 38/2003 que diu: “Les subvencions que es concedeixin en atenció a la concurrència d’una
+
+<!-- pàgina 9 -->
+
+**DOCUMENT** EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS Pàgina 9 de 10** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+determinada situació en el perceptor no requeriran altra justificació que l’acreditació per qualsevol mitjà admissible en dret de la situació esmentada prèviament a la concessió, sense perjudici dels controls que es puguin establir per verificar la seva existència”. 
+
+### **15.- Instrucció i resolució dels procediments.** 
+
+Els procediments d’atorgament d’ajuts s’instruiran per la Regidoria Delegada en matèria de Serveis Socials, seran tramitats pel Departament d’Acció  Social i inclouran en tot cas **l’acta o document final** de valoració de la Comissió o Comitè d’avaluació. La resolució dels procediments correspondrà a la Junta de Govern Local; tot això però, sense perjudici dels mecanismes jurídics d’avocació previstos a la Llei. 
+
+Per tractar-se d’una convocatòria en règim de concurrència competitiva el Comitè de Consultiu de Subvencions i Ajuts (CCS) previst a l’article 50.1 lletra b) actuarà de forma preceptiva en l’emissió de dictamen; la seva composició serà la següent: 
+
+|**PRESIDENT/A**|L’ALCALDE/SSA O UN/A REGIDOR/A EN REPRESENTANT D’AQUEST/A**(1)**.|
+|---|---|
+|**VOCAL VICEPRESIDENT/A**|UN/A REGIDOR/A DE L’ÀMBIT COMPETENCIAL QUE GESTIONARÀ LA SUBVENCIÓ**(1)**.|
+|**VOCAL TÈCNIC/A**|UN/A TÈCNIC/A MUNICIPAL DEL DEPART. D’ACCIÓ SOCIAL (CAP DEPARTAMENT).|
+|**VOCAL TÈCNIC/A**|UN/A TÈCNIC/A MUNICIPAL DEL DEPART. D’ACCIÓ SOCIAL (EDUCADORA SOCIAL).|
+|**SECRETARI/A**|UN EMPLEAT/DA MUNICIPAL RESPONSABLE DE TRAMITACIÓ.|
+
+
+**(1)** El CCS serà presidit (per delegació de l’Alcaldia) per part de la regidora de l’Àrea de Govern de Benestar social, joventut, comerç i participació ciutadana i serà vocal-vicepresidenta la regidora de l’Àrea de Govern d’Educació i infància, turisme i cooperació. 
+
+El comitè (CCS) avaluarà les sol·licituds, les funcions els qual serà _baremar definitivament_ i ordenar les sol·licituds de les famílies que participin en la convocatòria de concurs públic, sempre que no superin els llindars econòmics esmentats, en funció dels criteris i barems d’aquestes bases. 
+
+Prèviament a la reunió/ns del CCS s’emetrà/n el/s informe/s tècnic/s corresponent/ amb la _baremació provisional_ de les sol·licituds del incloses al tram temporal de concessió. 
+
+### **17.- Publicació i convocatòria.** 
+
+La convocatòria es publicarà com a mínim i de forma perceptiva, a la Base de Dades Nacional de Subvencions (BDNS) tal com determina l’article 23.2 de Llei 38/2003, de 17 de novembre, General de Subvencions. 
+
+### **18.- Protecció de dades de caràcter personal.** 
+
+Serà d’aplicació la Llei Orgànica 3/2018 de 5 de desembre, de Protecció de Dades Personals i garantia de drets digitals ( **LOPDGDD** ) i Reglament (UE) 2016/679 del Parlament Europeo i del Consell de 27 d’abril, relatiu a la protecció de las persones físiques en allò que respecta al tractament de dades personals i la lliure circulació d’aquestes dades i pel qual es deroga la Directiva 95/46/CE ( **RGPD** ). 
+
+**<u>III) CONDICIONS ESPECIALS DE LA SUBVENCIÓ.</u>** D’acord amb el precitat art. 55 seran les que estableixi l’òrgan concedent. 
+
+## **Tercer.- (...)**
+
+<!-- pàgina 10 -->
+
+**DOCUMENT** EDICTE, BAN (TD08-012): **EDI_PUBLICACIO_BASES_MENJADOR_ESCOLAR _2022_2023_CATALA_02052023** 
+
+
+ESTAT 
+
+ALTRES DADES 
+
+**SIGNAT** 02/05/2023 23:45 
+
+Codi per a validació: **OFML3-Q40CT-MGGBS Pàgina 10 de 10** 
+
+1.- Diaz Rodríguez, Alfonso C., Secretari general i Interventor, de Ajuntament del Papiol. Signat 02/05/2023 23:45 
+
+
+Nota: Aquest anunci es publicarà en el tauler d’anuncis del Papiol (seu electrònica) i en la Base de Dades Nacional de Subvencions (BDNS). 
+
+Alfons Díaz Rodríguez SECRETARI 
+
+**El Papiol,** **_data i signatura electrònica_**
+

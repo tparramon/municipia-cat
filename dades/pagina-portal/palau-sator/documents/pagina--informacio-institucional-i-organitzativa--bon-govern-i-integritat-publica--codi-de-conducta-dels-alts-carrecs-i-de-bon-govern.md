@@ -11,7 +11,7 @@ font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 88
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 La Llei 19/2014 de 29 de desembre del Parlament de Catalunya de transparència, accés a la informació pública i bon govern, estableix en els seus articles 54 i 55, els principis ètics i les regles de conducta que han de seguir els alts càrrecs, entre altres, de l’administració local.
 

@@ -1,0 +1,89 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--01c765"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08222"
+titol: "Anunci de la convocatòria"
+url: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/edicte__6_.pdf"
+data: "2025"
+pdf: "https://www.ajhortons.cat/media/repository/documents_oficials/Plens/2025/edicte__6_.pdf"
+pagines: 2
+paraules: 662
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- Jordi Catalan Julià (TCAT) (Alcalde), 29/09/2025 15:59 
+
+DOCUMENT ANUNCI Codi Segur de Verificació: f9075973-d757-4cc4-9861-32788e91a560 Origen: Administració Identificador document original: ES_L01081000_2025_25292014 Data d'impressió: 30/09/2025 09:06:25 Pàgina 1 de 2 
+
+EXPEDIENT 1032-000007-2025 
+
+
+# **ANUNCI** 
+
+# **CONVOCATÒRIA DE PLE** 
+
+Per Decret d’Alcaldia núm. 602/2025 del dia 26 de setembre de 2025, es convoquen els Regidors i Regidores de l’Ajuntament per assistir al Ple de l’Ajuntament, en SESSIÓ ORDINÀRIA, que tindrà lloc el proper **1 D´OCTUBRE DE 2025, a  les 18:30 hores** a la **Sala de Plens** per tractar els assumptes anotats a continuació: 
+
+# **ORDRE DEL DIA** 
+
+# **Actes** 
+
+1.- APROVACIÓ DE L’ACTA DE LA SESSIÓ ANTERIOR DE DATA 06.08.2025 
+
+# **Dictàmens** 
+
+**Regidoria de Governació, Atenció ciutadana, Obres i serveis i Participació ciutadana** 
+
+2.- PROPOSTA D’ACORD PER L’APROVACIO DE L’ADHESIÓ DE L’AJUNTAMENT DE SANT LLORENÇ D’HORTONS A LA CENTRAL DE COMPRES DE LA MANCOMUNITAT PENEDÈS-GARRAF (X2025000897) 
+
+- 3.- PROPOSTA D’ACORD PER RATIFICAR EL DECRET D’ALCALDIA NÚM. 592/2025 PEL QUAL ES RESOL INTERPOSAR RECURS CONTENCIÓS ADMINISTRATIU CONTRA LA FALTA DE PAGAMENT DEL DEUTE PENDENT RELATIU A DESPESES DEL NUCLI DE LA BEGUDA ALTA PER PART DE L'AJUNTAMENT DE MASQUEFA (X2025000926) 
+
+# **Regidoria d’Hisenda, Urbanisme i Nuclis** 
+
+- 4.- PROPOSTA D'ACORD QUE PRESENTA LA REGIDORIA D'URBANISME PER RESOLDRE AL·LEGACIONS PRESENTADES I APROVAR DEFINITIVAMENT EL PROJECTE EXECUTIU DE LA CONVERSIÓ A PLATAFORMA ÚNICA DELS CARRERS CANALS, GENERALITAT FINS A RONDA DE LES ESCOLES I DIPUTACIÓ FINS AL CARRER MAJOR AL MUNICIPI DE SANT LLORENÇ D’HORTONS (X2025000558) 
+
+# **Regidoria de Promoció econòmica, Medi ambient i Noves tecnologies** 
+
+- 5.- PROPOSTA D’ACORD QUE PRESENTA LA REGIDORIA DE MEDI AMBIENT PER L’APROVACIÓ, SI ESCAU, DE L’ADHESIÓ AL CONVENI MARC ENTRE L’AGÈNCIA DE RESIDUS DE CATALUNYA I ECOEMBALAJES ESPAÑA, S.A. (ECOEMBES) 2024-2028 (X2025000917) 
+
+# **Mocions** 
+
+- 6.- MOCIÓ QUE PRESENTEN ELS GRUPS MUNICIPALS “MÉS x HORTONS-AM”,
+
+<!-- pàgina 2 -->
+
+ÒRGAN SERVEIS DE SUPORT A SECRETARIA SIGNATURES 1.- Jordi Catalan Julià (TCAT) (Alcalde), 29/09/2025 15:59 
+
+DOCUMENT ANUNCI Codi Segur de Verificació: f9075973-d757-4cc4-9861-32788e91a560 Origen: Administració Identificador document original: ES_L01081000_2025_25292014 Data d'impressió: 30/09/2025 09:06:25 Pàgina 2 de 2 
+
+EXPEDIENT 1032-000007-2025 
+
+
+“AVANCEM-CP” i “POBLE 2.0 – IMPULSEM PENEDÈS – CM” DE L’AJUNTAMENT DE SANT LLORENÇ D’HORTONS PER ADHERIR-SE AL PACTE NACIONAL PER LA LLENGUA (X2025000903) 
+
+7.- MOCIÓ QUE PRESENTEN ELS GRUPS MUNICIPALS “MÉS x HORTONS-AM”, “AVANCEM-CP” i i “POBLE 2.0 – IMPULSEM PENEDÈS – CM” DE L’AJUNTAMENT DE SANT LLORENÇ D’HORTONS PER DONAR SUPORT ALS AJUNTAMENTS DE LA CATALUNYA NORD (X2025000913) 
+
+**Control dels Òrgans de la Corporació** 
+
+(Article 46.2 e) de la Llei 7/1985, de 2 d’abril) 
+
+8.- PROPOSTA D’ACORD PER DONAR COMPTE DEL DECRET D’ALCALDIA NUM. 525/2025 PEL QUAL ES DECLARA LA SITUACIÓ D'EMERGÈNCIA MUNICIPAL DERIVADA DE LES PLUGES TORRENCIALS QUE HAN AFECTAT LES INFRAESTRUCTURES VIÀRIES I URBANES DEL MUNICIPI DURANT EL MES DE MARÇ I AMB LA DANA DE JULIOL DEL 2025 (X2025000836) 
+
+9.- DONAR COMPTE AL PLE DE LA CORPORACIÓ DELS INFORMES TRIMESTRALS DEL PERÍODE MIG DE PAGAMENT QUE L’AJUNTAMENT TRAMET AL MINISTERI D’ECONOMIA I HISENDA DEL 2T-2025 (X2025000539) 
+
+10.- DONAR COMPTE DELS DECRETS NÚMERO 503 AL 598 DICTATS PER L'ALCALDE - PRESIDENT, LLEVAT DELS QUE HAN ESTAT PRESENTATS ANTERIORMENT A LA RATIFICACIÓ EXPLÍCITA O PER AL CONEIXEMENT DE L'AJUNTAMENT EN PLE DE LA CORPORACIÓ 
+
+11.- DONAR COMPTE DE LES ACTES DE LA JUNTA DE GOVERN, DE LA SESSIÓ NÚM. 31 DE DATA 30 DE JULIOL DE 2025 A LA NÚM. 36 DE DATA 10 DE SETEMBRE DE 2025 
+
+12.- Despatx d'alcaldia 
+
+13.-Precs i preguntes 
+
+La qual cosa es publica, per al vostre coneixement, en l’e-tauler i web municipals. 
+
+L’alcalde, Jordi Catalan Julià _Signat electrònicament_
+
