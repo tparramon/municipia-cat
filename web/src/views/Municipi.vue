@@ -161,9 +161,13 @@ const frasePlens = computed(() => {
   if (!p?.ultima_sessio) return null
   const any = p.per_any?.find((x) => x.any === anyActual)
   const sessions = any?.sessions ?? 0
-  return `L’últim ple publicat és del ${formataData(p.ultima_sessio)} · ${sessions} ${
+  const text = `L’últim ple publicat és del ${formataData(p.ultima_sessio)} · ${sessions} ${
     sessions === 1 ? 'sessió ordinària' : 'sessions ordinàries'
   } el ${anyActual} (mínim legal: ${p.minim_legal_any}).`
+  if (p.convocatoria_sense_acta && p.ultima_convocatoria) {
+    return `${text} Després s’ha convocat el Ple del ${formataData(p.ultima_convocatoria)} i l’acta encara no consta publicada al portal.`
+  }
+  return text
 })
 
 const fraseLectura = computed(() => {
