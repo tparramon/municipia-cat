@@ -1,0 +1,579 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--4966f2"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "17202"
+titol: "ex. 2022 - estat de liquidació del pressupost d´ingressos - resum per classificació econòmica"
+url: "https://tossademar.eadministracio.cat/preview-document/a4a394d2-f5b0-4490-a48d-21dfbe06a945"
+pdf: "https://tossademar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmHcrBdIuzQs4La65cBeub2L8jWlrFUY_E30c8oqN8jsSb-jcfFqqLuBhYwOwAMvNmxBcahb6P1Bdm4H3A-xDMzWo2VV-fiN5bqFvOXQA_xnx3AxysTUtQwbc53rH-mwHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 18
+paraules: 6104
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció_ 
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 1_ 
+
+# **(2022)** 
+
+|**Capítol:**|**1**<br>**IMPOSTOS DIRECTES**<br>CONCEPTE|PREVI|IONS PRESSUPOST|ÀRIES||||DRETS||DRETS|EXCÉS / DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|SUBCONCEPTE|<br>INICIALS|<br>MODIFICACIONS|<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|11|Impostos sobre el capital|||||||||||
+||112<br>Impost sobre Béns Immobles.<br>Béns Immobles de Natural|||||||||||
+||11200 IMPTO SOBRE BÉNS<br>IMMOBLES. BÉNS INMUEB DE<br>NAT RÚSTICA|2.289,38||2.289,38|2.347,18|||2.347,18|2.207,65|139,53|57,80|
+||Total Concepte|2.289,38||2.289,38|2.347,18|||2.347,18|2.207,65|139,53|57,80|
+||113<br>Impost sobre Béns Immobles.<br>Béns Immobles de Natural|||||||||||
+||11300 IMPTO SOBRI BÉNS<br>IMMOBLES. BÉNS IMMOBLES<br>DE NAT URBANA|4.810.000,00||4.810.000,00|4.956.806,94|94.038,20||4.862.768,74|4.502.940,89|359.827,85|52.768,74|
+||Total Concepte|4.810.000,00||4.810.000,00|4.956.806,94|94.038,20||4.862.768,74|4.502.940,89|359.827,85|52.768,74|
+||115<br>Impost sobre Vehicles de<br>Tracció|||||||||||
+||11500 IMPUESTO SOBRE<br>VEHICULOS TRACCION<br>MECAN.|336.509,06||336.509,06|338.162,06|3.814,47|169,12|334.178,47|282.340,83|51.837,64|-2.330,59|
+||Total Concepte|336.509,06||336.509,06|338.162,06|3.814,47|169,12|334.178,47|282.340,83|51.837,64|-2.330,59|
+||116<br>Impost sobre l'Increment del<br>Valor dels Terrenys de Na|||||||||||
+||11600 IMPUESTO INCREMENTO<br>VALOR TERRENOS|325.000,00||325.000,00|703.823,10|57.215,06||646.608,04|592.896,42|53.711,62|321.608,04|
+||Total Concepte|325.000,00||325.000,00|703.823,10|57.215,06||646.608,04|592.896,42|53.711,62|321.608,04|
+||Total Article|5.473.798,44||5.473.798,44|6.001.139,28|155.067,73|169,12|5.845.902,43|5.380.385,79|465.516,64|372.103,99|
+|13|Impost sobre les Activitats<br>Econòmiques|||||||||||
+||130<br>Impost sobre Activitats<br>Econòmiques|||||||||||
+||13000 Actividades Empresariales|142.000,00||142.000,00|122.072,96|2.318,43||119.754,53|116.760,80|2.993,73|-22.245,47|
+||Total Concepte|142.000,00||142.000,00|122.072,96|2.318,43||119.754,53|116.760,80|2.993,73|-22.245,47|
+||Total Article|142.000,00||142.000,00|122.072,96|2.318,43||119.754,53|116.760,80|2.993,73|-22.245,47|
+
+<!-- pàgina 2 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 2_ 
+
+# **(2022)** 
+
+## **Capítol: 1 IMPOSTOS DIRECTES** 
+
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|ÀRIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||Total Capítol|5.615.798,44||5.615.798,44|6.123.212,24|157.386,16|169,12|5.965.656,96|5.497.146,59|468.510,37|349.858,52|
+
+<!-- pàgina 3 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_Pàg. 3_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2022)** 
+
+|**Capítol:**|**2**<br>**IMPOSTOS INDIRECTES**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|ÀRIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|29|Altres impostos indirectes|||||||||||
+||290<br>Impost sobre construccions,<br>instal·lacions i obres|||||||||||
+||29000 IMPTO.S/CONSTRUCCIONES,<br>INSTALAC. Y OBRA|220.000,00||220.000,00|432.186,57|4.035,10||428.151,47|347.623,68|80.527,79|208.151,47|
+||Total Concepte|220.000,00||220.000,00|432.186,57|4.035,10||428.151,47|347.623,68|80.527,79|208.151,47|
+||Total Article|220.000,00||220.000,00|432.186,57|4.035,10||428.151,47|347.623,68|80.527,79|208.151,47|
+||Total Capítol|220.000,00||220.000,00|432.186,57|4.035,10||428.151,47|347.623,68|80.527,79|208.151,47|
+
+<!-- pàgina 4 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_4_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2022)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+|30|Taxes per la prestació de serveis<br>públics bàsics|||||||||||
+||302<br>Servei de recollida<br>d'escombraries|||||||||||
+||30200 RECOLLIDA ESCOMBRERIES|1.156.820,69||1.156.820,69|1.147.341,22|1.552,53||1.145.788,69|1.081.801,48|63.987,21|-11.032,00|
+||Total Concepte|1.156.820,69||1.156.820,69|1.147.341,22|1.552,53||1.145.788,69|1.081.801,48|63.987,21|-11.032,00|
+||309<br>Altres taxes per prestació de<br>serveis bàsics realització|||||||||||
+||30900 DRETS CONEXIO<br>CLAVAGUERAM|230,00||230,00|||||||-230,00|
+||Total Concepte|230,00||230,00|||||||-230,00|
+||Total Article|1.157.050,69||1.157.050,69|1.147.341,22|1.552,53||1.145.788,69|1.081.801,48|63.987,21|-11.262,00|
+|32|Taxes per la realització d'activitats de<br>competència local|||||||||||
+||321<br>Llicències urbanístiques|||||||||||
+||32100 TAXA LLICENCIES<br>URBANISTIQUES|50.200,00||50.200,00|142.096,37|211,64||141.884,73|104.971,36|36.913,37|91.684,73|
+||Total Concepte|50.200,00||50.200,00|142.096,37|211,64||141.884,73|104.971,36|36.913,37|91.684,73|
+||322<br>Cèdules d'habitabilitat i<br>llicències deprimera ocupació|||||||||||
+||32200 LLICENCIES 1ª OCUPACIÓ|52.000,00||52.000,00|8.403,57|||8.403,57|8.403,57||-43.596,43|
+||Total Concepte|52.000,00||52.000,00|8.403,57|||8.403,57|8.403,57||-43.596,43|
+||323<br>Taxes per altres serveis<br>urbanístics|||||||||||
+||32300 TAXA A/ SERVEIS<br>URBANISME / LLICENCIES<br>OBERTURA|50.000,00||50.000,00|75.516,60|918,00||74.598,60|67.794,52|6.804,08|24.598,60|
+||Total Concepte|50.000,00||50.000,00|75.516,60|918,00||74.598,60|67.794,52|6.804,08|24.598,60|
+||325<br>Taxa per expedició de<br>documents|||||||||||
+||32500 EXPEDICIO DE DOCUMENTS|4.200,00||4.200,00|8.199,41|||8.199,41|8.046,41|153,00|3.999,41|
+
+<!-- pàgina 5 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_5_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2022)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||Total Concepte|4.200,00||4.200,00|8.199,41|||8.199,41|8.046,41|153,00|3.999,41|
+||326<br>Taxa per retirada de vehicles|||||||||||
+||32600 RETIRADA VEHICLES|15.000,00||15.000,00|18.903,00|||18.903,00|18.903,00||3.903,00|
+||Total Concepte|15.000,00||15.000,00|18.903,00|||18.903,00|18.903,00||3.903,00|
+||329<br>Altres taxes per la realització<br>d'activitats de competència|||||||||||
+||32900 TAXA EXPEDICIÓ DE<br>LLICÈNCIES TAXIS I<br>VEHICLES LLOGUER|900,00||900,00|716,00|||716,00|716,00||-184,00|
+||32901 TAXA EXPEDICIÓ DE<br>PLAQUES I PATENTS|250,00||250,00|332,50|||332,50|285,00|47,50|82,50|
+||32902 TAXA SERVEIS CEMENTIRI|29.470,34||29.470,34|25.182,97|104,05||25.078,92|23.206,02|1.872,90|-4.391,42|
+||32903 TAXA SERVEI VISITES<br>MUSEUS|14.500,00||14.500,00|13.584,08|||13.584,08|13.584,08||-915,92|
+||32904 TAXA VISITES CENTRE<br>INTERPRETACIÓ FARS|5.200,00||5.200,00|6.761,40|||6.761,40|6.761,40||1.561,40|
+||Total Concepte|50.320,34||50.320,34|46.576,95|104,05||46.472,90|44.552,50|1.920,40|-3.847,44|
+||Total Article|221.720,34||221.720,34|299.695,90|1.233,69||298.462,21|252.671,36|45.790,85|76.741,87|
+|33|Taxes per la utilització privativa o<br>l'aprofitament especial|||||||||||
+||331<br>Taxa per entrada de vehicles|||||||||||
+||33100 TAXA ENTRADA DE<br>VEHICLES|92.750,00||92.750,00|94.674,72|432,12||94.242,60|88.762,08|5.480,52|1.492,60|
+||Total Concepte|92.750,00||92.750,00|94.674,72|432,12||94.242,60|88.762,08|5.480,52|1.492,60|
+||332<br>Taxa per utilització privativa o<br>aprofitament especialpo|||||||||||
+||33200 TAXA D'OCUPACIÓ SOL,<br>SUBSOL I VOL EMPRESES<br>SUBM.|104.640,00||104.640,00|||||||-104.640,00|
+||Total Concepte|104.640,00||104.640,00|||||||-104.640,00|
+
+<!-- pàgina 6 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_Pàg. 6_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2022)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|CONCEPTE<br>ARTICLE|PREV|ISIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|
+|SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|335<br>Taxa per ocupació de la via<br>pública amb terrasses|||||||||||
+|33500 TAXA D'OCUPACIÓ VÍA<br>PÚBLICA: TAULES I CADIRES|315.000,00||315.000,00|318.885,76|37.442,83||281.442,93|250.196,69|31.246,24|-33.557,07|
+|Total Concepte|315.000,00||315.000,00|318.885,76|37.442,83||281.442,93|250.196,69|31.246,24|-33.557,07|
+|337<br>Taxes per aprofitament del vol|||||||||||
+|33700 TAXA D'OCUPACIÓ VIA<br>PÚBLICA AMB TENDALS,<br>PARASOLS I ALTRES|48.000,00||48.000,00|198.228,91|1.913,79||196.315,12|191.000,48|5.314,64|148.315,12|
+|33701 TAXA D'OCUPACIÓ VÍA<br>PÚBLICA: RÈTOLS|28.510,00||28.510,00|27.794,81|1.258,40||26.536,41|22.442,73|4.093,68|-1.973,59|
+|Total Concepte|76.510,00||76.510,00|226.023,72|3.172,19||222.851,53|213.443,21|9.408,32|146.341,53|
+|338<br>Compensació de Telefónica de<br>España S.A.|||||||||||
+|33800 COMPENSACIÓ "TELEFÒNICA<br>ESPANYA S. A."|24.800,00||24.800,00|17.873,36|||17.873,36|17.873,36||-6.926,64|
+|Total Concepte|24.800,00||24.800,00|17.873,36|||17.873,36|17.873,36||-6.926,64|
+|339<br>Altres taxes per utilització<br>privativa del dominipúblic|||||||||||
+|33900 TAXA MERCAT SETMANAL|79.740,00||79.740,00|84.025,08|50,00||83.975,08|75.729,97|8.245,11|4.235,08|
+|33901 TAXA PER ACTIVITATS<br>AMBULANTS|4.010,00||4.010,00|3.642,00|714,00||2.928,00|1.459,20|1.468,80|-1.082,00|
+|33902 TAXA PER L'OCUPACIÓ AMB<br>MATERIALS I RUNES|1.000,00||1.000,00|2.240,53|19,77||2.220,76|2.181,22|39,54|1.220,76|
+|33903 TAXA D'OCUPACIÓ VÍA<br>PÚBLICA: MERCADERIES|15.000,00||15.000,00|14.530,98|||14.530,98|14.530,98||-469,02|
+|33904 TAXA D'OCUPACIÓ VÍA<br>PÚBLICA: CAIXERS<br>AUTOMÀTICS|12.000,00||12.000,00|12.293,04|878,22||11.414,82|10.537,62|877,20|-585,18|
+|33905 TAXA D'OCUPACIÓ VÍA<br>PÚBLICA: VITRINES|2.200,00||2.200,00|2.215,06|||2.215,06|1.726,10|488,96|15,06|
+|33906 TAXA D'OCUPACIÓ VÍA<br>PÚBLICA: PARADA TAXIS|2.250,00||2.250,00|2.250,00|||2.250,00|2.100,00|150,00||
+
+<!-- pàgina 7 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_7_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2022)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||33907 TAXA D'OCUPACIÓ VÍA<br>PÚBLICA: CAVALLITOS I<br>ALTRES|4.600,00||4.600,00|||||||-4.600,00|
+||Total Concepte|120.800,00||120.800,00|121.196,69|1.661,99||119.534,70|108.265,09|11.269,61|-1.265,30|
+||Total Article|734.500,00||734.500,00|778.654,25|42.709,13||735.945,12|678.540,43|57.404,69|1.445,12|
+|34|Preus públics|||||||||||
+||342<br>Serveis educatius|||||||||||
+||34200 PREU PÚBLIC SERVEI DE<br>LLAR D'INFANTS|87.500,00||87.500,00|70.730,10|140,00||70.590,10|69.900,10|690,00|-16.909,90|
+||34201 PREU PÚBLIC SERVEI<br>ESCOLA DE MÚSICA|24.300,00||24.300,00|28.781,20|||28.781,20|28.713,20|68,00|4.481,20|
+||Total Concepte|111.800,00||111.800,00|99.511,30|140,00||99.371,30|98.613,30|758,00|-12.428,70|
+||349<br>Altres preus públics|||||||||||
+||34900 PREU PÚBLIC SERVEIS<br>DEIXALLERIES|1.000,00||1.000,00|2.843,28|||2.843,28|2.843,28||1.843,28|
+||34901 PREU PÚBLIC SERVEIS DE<br>RECOLLIDA I TRACTAMENT<br>D'ESCOMBRARIES<br>34902 PREU PÚBLIC: CASAL JOVE<br>ESTIU|575.073,00<br>8.500,00||575.073,00<br>8.500,00|580.482,19<br>11.955,00|25.538,82<br>120,00||554.943,37<br>11.835,00|522.972,40<br>11.835,00|31.970,97|-20.129,63<br>3.335,00|
+||34903 Altres preus públics||||30.766,25|829,90||29.936,35|29.936,35||29.936,35|
+||Total Concepte|584.573,00||584.573,00|626.046,72|26.488,72||599.558,00|567.587,03|31.970,97|14.985,00|
+||Total Article|696.373,00||696.373,00|725.558,02|26.628,72||698.929,30|666.200,33|32.728,97|2.556,30|
+|36|Vendes|||||||||||
+||360<br>Vendes|||||||||||
+||36000 VENDA PUBLICACIONS I<br>VENDA DE LLIBRES|140,00||140,00|3.023,46|||3.023,46|3.023,46||2.883,46|
+||Total Concepte|140,00||140,00|3.023,46|||3.023,46|3.023,46||2.883,46|
+||Total Article|140,00||140,00|3.023,46|||3.023,46|3.023,46||2.883,46|
+
+<!-- pàgina 8 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_8_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2022)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|38|Reintegraments d'operacions corrents|||||||||||
+||389<br>Altres reintegraments<br>d'operacions corrents|||||||||||
+||38900 ALTRES REINTEGRAMENTS<br>D'OPERACIONS CORRENTS|1.000,00||1.000,00|||||||-1.000,00|
+||38901 REINTEGRAMENT DE<br>PRESSUPOSTOS TANCATS|100,00||100,00|26,94|||26,94|26,94||-73,06|
+||Total Concepte|1.100,00||1.100,00|26,94|||26,94|26,94||-1.073,06|
+||Total Article|1.100,00||1.100,00|26,94|||26,94|26,94||-1.073,06|
+|39|Altres ingressos|||||||||||
+||391<br>Multes|||||||||||
+||39100 Multes per infraccions<br>urbanístiques|250,00||250,00|300,00|||300,00|300,00||50,00|
+||39120 Multes per infraccions de<br>l'Ordenança de circulació|139.500,00||139.500,00|170.863,25|12.455,00|200,00|158.208,25|88.563,35|69.644,90|18.708,25|
+||39190 Altres multes i sancions|2.500,00||2.500,00|85.305,84|1.529,39||83.776,45|17.481,28|66.295,17|81.276,45|
+||Total Concepte|142.250,00||142.250,00|256.469,09|13.984,39|200,00|242.284,70|106.344,63|135.940,07|100.034,70|
+||392<br>Recàrrecs del període executiu i<br>per declaració extemporàne|||||||||||
+||39200 Recàrrecs per declaració<br>extemporània sense requeriment<br>prev|1.000,00||1.000,00|492,15|57,48||434,67|407,66|27,01|-565,33|
+||39210 Recàrrec executiu|108.000,00||108.000,00|||||||-108.000,00|
+||39211 Recàrrec de constrenyiment|5.000,00||5.000,00|145.441,16|6.850,69||138.590,47|138.567,56|22,91|133.590,47|
+||Total Concepte|114.000,00||114.000,00|145.933,31|6.908,17||139.025,14|138.975,22|49,92|25.025,14|
+||393<br>Interessos de demora|||||||||||
+||39300 INTERESSOS DE DEMORA|29.300,00||29.300,00|38.404,33|4.529,67||33.874,66|32.957,09|917,57|4.574,66|
+||Total Concepte|29.300,00||29.300,00|38.404,33|4.529,67||33.874,66|32.957,09|917,57|4.574,66|
+
+<!-- pàgina 9 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_Pàg. 9_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2022)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>RECONEGUTS|DRETS<br>ANULLATS|DRETS<br>CANCELLATS|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES||·|·|NETS||<br>31 DE||
+||396<br>Ingressos per actuacions<br>d'urbanització|||||||||||
+||39610 Quotes d'urbanització||||460.202,02|||460.202,02||460.202,02|460.202,02|
+||Total Concepte||||460.202,02|||460.202,02||460.202,02|460.202,02|
+||398<br>Indemnitzacions d'assegurances<br>de no vida|||||||||||
+||39800 Indemnitzacions d'assegurances<br>de no vida|100,00||100,00|||||||-100,00|
+||Total Concepte|100,00||100,00|||||||-100,00|
+||399<br>Altres ingressos diversos|||||||||||
+||39900 ALTRES INGRESSOS<br>DIVERSOS.|3.200,00||3.200,00|63.626,75|||63.626,75|61.496,88|2.129,87|60.426,75|
+||39901 ALTRES INGRESSOS<br>DIVERSOS.|4.100,00||4.100,00|9.588,41|1.843,01||7.745,40|6.315,48|1.429,92|3.645,40|
+||39902 Altres ingressos diversos||||28.831,70|||28.831,70|19.633,19|9.198,51|28.831,70|
+||Total Concepte|7.300,00||7.300,00|102.046,86|1.843,01||100.203,85|87.445,55|12.758,30|92.903,85|
+||Total Article|292.950,00||292.950,00|1.003.055,61|27.265,24|200,00|975.590,37|365.722,49|609.867,88|682.640,37|
+||Total Capítol|3.103.834,03||3.103.834,03|3.957.355,40|99.389,31|200,00|3.857.766,09|3.047.986,49|809.779,60|753.932,06|
+
+<!-- pàgina 10 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_10_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2022)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**<br>|**RENTS**<br>||||||||DRETS||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+|42|De l'Administració de l'Estat|||||||||||
+||420<br>De l'Administració Gral de<br>l'Estat|||||||||||
+||42000 Participació en Tributs de l'Estat|1.453.293,36||1.453.293,36|1.650.954,32|35.861,37||1.615.092,95|1.615.092,95||161.799,59|
+||42090 Altres transferències corrents de<br>l'Administració General|2.047,24||2.047,24|40.615,13|||40.615,13|40.615,13||38.567,89|
+||Total Concepte|1.455.340,60||1.455.340,60|1.691.569,45|35.861,37||1.655.708,08|1.655.708,08||200.367,48|
+||Total Article|1.455.340,60||1.455.340,60|1.691.569,45|35.861,37||1.655.708,08|1.655.708,08||200.367,48|
+|45|De Comunitats Autònomes|||||||||||
+||450<br>De l'administració general de les<br>comunitats autònomes|||||||||||
+||45000 Participació en els tributs de la<br>Comunitat Autònoma|122.959,38||122.959,38|183.936,23|||183.936,23|183.936,23||60.976,85|
+||45001 Altres transferències<br>incondicionades|113.306,01||113.306,01|155.099,35|||155.099,35|155.099,35||41.793,34|
+||45030 Transferències corrents en<br>compliment de convenis subsc<br>45050 Transferències corrents en<br>compliment de convenis subsc||||10.869,59<br>2.200,00|||10.869,59<br>2.200,00|7.151,23<br>2.200,00|3.718,36|10.869,59<br>2.200,00|
+||45080 Altres subvencions corrents de<br>l'Administració General d'|75.475,00||75.475,00|174.644,76|15.000,00||159.644,76|151.094,76|8.550,00|84.169,76|
+||Total Concepte|311.740,39||311.740,39|526.749,93|15.000,00||511.749,93|499.481,57|12.268,36|200.009,54|
+||451<br>D'organismes autònoms i<br>agències de les comunitats<br>autònomes|||||||||||
+||45100 D'OO AA i agències de les<br>CCAA - Agència Residus<br>Catalunya|6.000,00||6.000,00|15.852,31|||15.852,31|15.772,31|80,00|9.852,31|
+||Total Concepte|6.000,00||6.000,00|15.852,31|||15.852,31|15.772,31|80,00|9.852,31|
+|46|Total Article<br>D'entitats locals|317.740,39||317.740,39|542.602,24|15.000,00||527.602,24|515.253,88|12.348,36|209.861,85|
+
+<!-- pàgina 11 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_Pàg. 11_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2022)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES CORR**<br>|**ENTS**<br>||||||||DRETS||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||461<br>De Diputacions, Consells o<br>Cabildos|||||||||||
+||46100 De Diputacions, Consells o<br>Cabildos|154.295,00||154.295,00|166.084,22|||166.084,22|166.084,22||11.789,22|
+||46101 De Diputacions, Consells o<br>Cabildos|57.546,29||57.546,29|74.277,62|||74.277,62|74.277,62||16.731,33|
+||46102 De Diputacions, Consells o<br>Cabildos||5.319,00|5.319,00|||||||-5.319,00|
+||46103 De Diputacions, Consells o<br>Cabildos||||1.300,00|||1.300,00|1.300,00||1.300,00|
+||Total Concepte|211.841,29|5.319,00|217.160,29|241.661,84|||241.661,84|241.661,84||24.501,55|
+||465<br>De Comarques|||||||||||
+||46500 De Comarques|261.200,00||261.200,00|154.919,21|||154.919,21|82.600,69|72.318,52|-106.280,79|
+||Total Concepte|261.200,00||261.200,00|154.919,21|||154.919,21|82.600,69|72.318,52|-106.280,79|
+||Total Article|473.041,29|5.319,00|478.360,29|396.581,05|||396.581,05|324.262,53|72.318,52|-81.779,24|
+|47|D'empreses privades|||||||||||
+||470<br>D'empreses privades|||||||||||
+||47000 APORTACIO D'EMPRESES<br>PRIVADES||17.510,95|17.510,95|18.010,95|||18.010,95|18.010,95||500,00|
+||Total Concepte||17.510,95|17.510,95|18.010,95|||18.010,95|18.010,95||500,00|
+||Total Article||17.510,95|17.510,95|18.010,95|||18.010,95|18.010,95||500,00|
+|48|De famílies i institucions sense ànim de<br>lucre|||||||||||
+||480<br>De famílies i institucions sense<br>ànim de lucre|||||||||||
+||48000 De famílies i institucions sense<br>ànim de lucre|100,00||100,00|||||||-100,00|
+||Total Concepte|100,00||100,00|||||||-100,00|
+||Total Article|100,00||100,00|||||||-100,00|
+
+<!-- pàgina 12 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 12_ 
+
+# **(2022)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**|**RENTS**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+||Total Capítol|2.246.222,28|22.829,95|2.269.052,23|2.648.763,69|50.861,37||2.597.902,32|2.513.235,44|84.666,88|328.850,09|
+
+<!-- pàgina 13 -->
+
+_Data obtenció 13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_Pàg. 13_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2022)** 
+
+|**Capítol:**|**5**<br>**INGRESSOS PATRIMONI**<br>CONCEPTE|**ALS**<br>PREVI|IONS PRESSUPOST|ÀRIES||||DRETS||DRETS|EXCÉS / DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|SUBCONCEPTE|<br>INICIALS|<br>MODIFICACIONS|<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|52|Interessos de dipòsits|||||||||||
+||520<br>Interessos de dipòsits|||||||||||
+||52000 INTERESSOS DE DIPÒSITS|110,00||110,00|||||||-110,00|
+||Total Concepte|110,00||110,00|||||||-110,00|
+||Total Article|110,00||110,00|||||||-110,00|
+|54|Rendes de béns immobles|||||||||||
+||540<br>Arrendament de finques<br>urbanes|||||||||||
+||54000 Arrendament de finques urbanes<br>- PARQUING EDIF. ANCORA|6.000,00||6.000,00|||||||-6.000,00|
+||Total Concepte|6.000,00||6.000,00|||||||-6.000,00|
+||541<br>Arrendaments de finques<br>urbanes|||||||||||
+||54100 Arrendaments de finques<br>urbanes||||326,40|||326,40|326,40||326,40|
+||Total Concepte||||326,40|||326,40|326,40||326,40|
+||542<br>Arrendaments de finques<br>rústiques|||||||||||
+||54200 Arrendaments de finques<br>rústiques|4.785,96||4.785,96|4.785,96|||4.785,96|4.785,96|||
+||Total Concepte|4.785,96||4.785,96|4.785,96|||4.785,96|4.785,96|||
+||Total Article|10.785,96||10.785,96|5.112,36|||5.112,36|5.112,36||-5.673,60|
+|55|Productes d'explotacions forestals|||||||||||
+||550<br>Productes de concessions i<br>aprofitaments especials|||||||||||
+||55000 CÀNON BAR INSTAL.LACIONS<br>ESPORTIVES|2.500,00||2.500,00|||||||-2.500,00|
+||55001 CÀNON CONCESSIÓ<br>APARCAMENTS|91.310,00||91.310,00|91.142,08|||91.142,08|19.000,00|72.142,08|-167,92|
+||55002 CÀNON CONCESSIÓ BAR FAR|32.100,00||32.100,00|32.100,00|||32.100,00|32.100,00|||
+
+<!-- pàgina 14 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_Pàg. 14_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2022)** 
+
+|**Capítol:**|**5**<br>**INGRESSOS PATRIMONI**|**ALS**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|ÀRIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+||55003 CÀNON BAR TERMINAL BUS|32.500,00||32.500,00|32.426,40|||32.426,40|32.426,40||-73,60|
+||55004 CÀNON TRENS TURÍSTICS|500,00||500,00|17.697,48|||17.697,48|17.697,48||17.197,48|
+||55005 CANON PISCINA MUNICIPAL|10.000,00||10.000,00|11.000,00|||11.000,00||11.000,00|1.000,00|
+||Total Concepte|168.910,00||168.910,00|184.365,96|||184.365,96|101.223,88|83.142,08|15.455,96|
+||551<br>De concessions administratives<br>amb contraprestació noperiòd|||||||||||
+||55101 AUTORITZACIONS<br>APROFITAMENTS PLATGES|400.000,00||400.000,00|351.958,11|3.256,31||348.701,80|330.220,13|18.481,67|-51.298,20|
+||55102 AGBAR: CONCESSIÓ<br>AIGUA-CLAVEGUERAM|223.410,00||223.410,00|217.078,61|||217.078,61|190.533,18|26.545,43|-6.331,39|
+||Total Concepte|623.410,00||623.410,00|569.036,72|3.256,31||565.780,41|520.753,31|45.027,10|-57.629,59|
+||Total Article|792.320,00||792.320,00|753.402,68|3.256,31||750.146,37|621.977,19|128.169,18|-42.173,63|
+||Total Capítol|803.215,96||803.215,96|758.515,04|3.256,31||755.258,73|627.089,55|128.169,18|-47.957,23|
+
+<!-- pàgina 15 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_15_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2022)** 
+
+|**Capítol:**|**7**<br>**TRANSFERÈNCIES DE C**<br>|**APITAL**<br>||||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE|EXCS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|75|De Comunitats Autònomes|||||||||||
+||750<br>De l'administració general de les<br>comunitats autònomes|||||||||||
+||75080 SUBVENCIÓ DE LA<br>GENERALITAT<br>75081 De l'administració general de les<br>comunitats autònomes||||58.644,00|||58.644,00|36.652,50|21.991,50|58.644,00|
+||Total Concepte||||58.644,00|||58.644,00|36.652,50|21.991,50|58.644,00|
+||751<br>D'organismes autònoms i<br>agències de les comunitats<br>autònomes|||||||||||
+||75100 SUBVENCIONS DE LA<br>GENERALITAT||5.000,00|5.000,00|10.225,00|2.400,00||7.825,00|7.485,00|340,00|2.825,00|
+||Total Concepte||5.000,00|5.000,00|10.225,00|2.400,00||7.825,00|7.485,00|340,00|2.825,00|
+||753<br>De societats mercantils, entitats<br>públiques empresarials|||||||||||
+||75300 De societats mercantils, entitats<br>públiques empresarials||184.403,00|184.403,00|1.403,00|||1.403,00|1.122,40|280,60|-183.000,00|
+||Total Concepte||184.403,00|184.403,00|1.403,00|||1.403,00|1.122,40|280,60|-183.000,00|
+||Total Article||189.403,00|189.403,00|70.272,00|2.400,00||67.872,00|45.259,90|22.612,10|-121.531,00|
+|76|D'entitats locals|||||||||||
+||761<br>De Diputacions, Consells o<br>Cabildos|||||||||||
+||76100 SUBVENCIONS DE LA<br>DIPUTACIÓ DE GIRONA<br>76101 De Diputacions, Consells o<br>Cabildos|6.000,00|123.653,00<br>1.363,63|129.653,00<br>1.363,63|37.793,48<br>1.363,63|||37.793,48<br>1.363,63|37.793,48<br>1.363,63||-91.859,52|
+||Total Concepte|6.000,00|125.016,63|131.016,63|39.157,11|||39.157,11|39.157,11||-91.859,52|
+||Total Article|6.000,00|125.016,63|131.016,63|39.157,11|||39.157,11|39.157,11||-91.859,52|
+|77|D'empreses privades|||||||||||
+||770<br>D'empreses privades|||||||||||
+
+<!-- pàgina 16 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_Pàg. 16_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2022)** 
+
+|**Capítol:**|**7**<br>**TRANSFERÈNCIES DE C**|**APITAL**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||770<br>D'empreses privades||||41.933,74|||41.933,74|41.933,74||41.933,74|
+||Total Concepte||||41.933,74|||41.933,74|41.933,74||41.933,74|
+||Total Article||||41.933,74|||41.933,74|41.933,74||41.933,74|
+|79|De l'exterior|||||||||||
+||791<br>Del Fons de Desenvolupament<br>Regional|||||||||||
+||791<br>Del Fons de Desenvolupament<br>Regional||||3.002,01|||3.002,01|3.002,01||3.002,01|
+||Total Concepte||||3.002,01|||3.002,01|3.002,01||3.002,01|
+||Total Article||||3.002,01|||3.002,01|3.002,01||3.002,01|
+||Total Capítol|6.000,00|314.419,63|320.419,63|154.364,86|2.400,00||151.964,86|129.352,76|22.612,10|-168.454,77|
+
+<!-- pàgina 17 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+**ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 17_ 
+
+# **(2022)** 
+
+|**Capítol:**|**8**<br>**ACTIUS FINANCERS**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||||||||||DRETS||
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PRE<br>INICIALS|VISIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|87|Romanent de tresoreria|||||||||||
+||870<br>Romanent de tresoreria|||||||||||
+||87000 ROMANENT LIQUID DE<br>TRESORERIA PER<br>DESPESES GENERALS||3.973.462,89|3.973.462,89|||||||-3.973.462,89|
+||87010 ROMANENT DE TRESORERIA<br>PER DESPESES AMB<br>FINANÇAMENT AFECTAT||99.081,82|99.081,82|||||||-99.081,82|
+||Total Concepte||4.072.544,71|4.072.544,71|||||||-4.072.544,71|
+||Total Article||4.072.544,71|4.072.544,71|||||||-4.072.544,71|
+||Total Capítol||4.072.544,71|4.072.544,71|||||||-4.072.544,71|
+
+<!-- pàgina 18 -->
+
+_13:25:41 15/02/2023_ 
+
+**AJUNTAMENT DE TOSSA DE MAR** 
+
+_Pàg. 18_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2022)** 
+
+|**Capítol:**|**9**<br>**PASSIUS FINANCERS**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|91|Préstecs rebuts en euros|||||||||||
+||913<br>Préstecs rebuts a llarg termini<br>d'ens de fora del sect|||||||||||
+||91300 PRÉSTECS REBUTS A/L P<br>D'ENS DE FORA DEL SECTOR<br>PÚBLIC|2.848.864,05||2.848.864,05|907.500,00|||907.500,00|907.500,00||-1.941.364,05|
+||Total Concepte|2.848.864,05||2.848.864,05|907.500,00|||907.500,00|907.500,00||-1.941.364,05|
+||Total Article|2.848.864,05||2.848.864,05|907.500,00|||907.500,00|907.500,00||-1.941.364,05|
+||Total Capítol|2.848.864,05||2.848.864,05|907.500,00|||907.500,00|907.500,00||-1.941.364,05|
+||Total|14.843.934,76|4.409.794,29|19.253.729,05|14.981.897,80|317.328,25|369,12|14.664.200,43|13.069.934,51|1.594.265,92|-4.589.528,62|
+
