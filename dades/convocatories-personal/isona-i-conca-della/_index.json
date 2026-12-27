@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/isonaiconcadella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 21,
   "amb_text": 19,
-  "sense_document": 1,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 0,
   "pagines": 107,
   "ocr": 0,
   "pendents": 0
@@ -381,8 +381,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://tauler.seu.cat/descarregaAnnex?id=3557&idEdicte=108412&idens=2511550006 (https://tauler.seu.cat/descarregaAnnex?id=3557&idEdicte=108412&idens=2511550006: Format desconegut a https://tauler.seu.cat/descarregaAnnex?id=3557&idEdicte=108412&idens=2511550006)",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

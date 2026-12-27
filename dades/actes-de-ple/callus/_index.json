@@ -4,7 +4,7 @@
   "nom": "Callús",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.callus.cat",
+  "web": "https://www.callus.cat",
   "slug_portal": "callus"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/callus/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 228,
   "amb_text": 228,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 2576,
-  "ocr": 26
+  "ocr": 26,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-301edb",
@@ -1262,25 +1264,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2022-4fdffe",
-   "titol": "Acta del Ple ordinària del 7 de setembre de 2022",
-   "data": "2022-09-07",
-   "url": "https://media.seu-e.cat/acteca/803860009/2022/da627faa-8b91-441b-9deb-37d46081e937/36%202022-09-07.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/803860009/2022/da627faa-8b91-441b-9deb-37d46081e937/36%202022-09-07.pdf",
-   "fitxer": "documents/AP-2022-4fdffe.md",
-   "pagines": 2,
-   "paraules": 527,
-   "sha256": "c422f2b9e67f1cb4",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2022-aa57bf",
    "titol": "Acta del Ple ordinària del 7 de setembre de 2022",
    "data": "2022-09-07",
@@ -1296,6 +1279,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2022-4fdffe",
+   "titol": "Acta del Ple ordinària del 7 de setembre de 2022",
+   "data": "2022-09-07",
+   "url": "https://media.seu-e.cat/acteca/803860009/2022/da627faa-8b91-441b-9deb-37d46081e937/36%202022-09-07.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/803860009/2022/da627faa-8b91-441b-9deb-37d46081e937/36%202022-09-07.pdf",
+   "fitxer": "documents/AP-2022-4fdffe.md",
+   "pagines": 2,
+   "paraules": 527,
+   "sha256": "c422f2b9e67f1cb4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   },

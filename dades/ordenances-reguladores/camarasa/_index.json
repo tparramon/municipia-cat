@@ -4,7 +4,7 @@
   "nom": "Camarasa",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.camarasa.cat",
+  "web": "https://www.camarasa.cat",
   "slug_portal": "camarasa"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/camarasa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 80,
   "amb_text": 79,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 481,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2025-b77a21",
@@ -426,31 +428,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/13147884"
   },
   {
-   "id": "OR-2022-f9b274",
-   "titol": "Pla de mesures antifrau — Aprovació definitiva — Conté 10 annexos (TA 0)",
-   "data": "2022-12-23",
-   "url": "https://camarasa.eadministracio.cat/preview-document/ac654a1e-7ab1-4bce-9761-d862e316e2ad/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://camarasa.eadministracio.cat/preview-document/ac654a1e-7ab1-4bce-9761-d862e316e2ad/ (https://camarasa.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsjnhLItqCWORlDZligA6j2sHVzlTlIVfrMZb0LEWBgPt3yUtV2-3rl5PC5jA5MaIWxBcahb6P1Bdm4H3A-xDMzW39rTuDubyUbXvNrb08BKP9Y7IckNrpG",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "OR-2022-469412",
-   "titol": "Pla de mesures antifrau",
+   "id": "OR-2022-140f25",
+   "titol": "Pla de mesures antifrau — Aprovació definitiva (BOPL 245)",
    "data": "2022-12-23",
    "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_245_10523",
    "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_245_10523",
-   "fitxer": "documents/OR-2022-469412.md",
+   "fitxer": "documents/OR-2022-140f25.md",
    "pagines": 1,
    "paraules": 189,
    "sha256": "4de5cc90fdfb1473",
@@ -462,6 +445,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/14516777"
+  },
+  {
+   "id": "OR-2022-42ef6b",
+   "titol": "Pla de mesures antifrau",
+   "data": "2022-12-23",
+   "url": "https://camarasa.eadministracio.cat/preview-document/ac654a1e-7ab1-4bce-9761-d862e316e2ad/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://camarasa.eadministracio.cat/preview-document/ac654a1e-7ab1-4bce-9761-d862e316e2ad/ (https://camarasa.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuImbskYVsexWUxQOHwJCT0_81qmIrE87Q12qeFr1Niy2pTq1RROS4GlxjLDExhCUmxBcahb6P1Bdm4H3A-xDMzKjUvj6TM2zSkGwZvqAf7lgH7NhF6udQx",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "OR-2022-211346",

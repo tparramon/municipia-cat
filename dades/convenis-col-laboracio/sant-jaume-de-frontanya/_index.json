@@ -4,7 +4,7 @@
   "nom": "Sant Jaume de Frontanyà",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.santjaumedefrontanya.cat",
+  "web": "https://www.santjaumedefrontanya.cat",
   "slug_portal": "santjaumedefrontanya"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santjaumedefrontanya/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 17,
   "amb_text": 17,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 127,
-  "ocr": 11
+  "ocr": 11,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2024-b2e211",
@@ -42,7 +44,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2024-214de1",
@@ -60,7 +63,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2023-8a7d20",
@@ -78,7 +82,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-c1889c",
@@ -96,7 +101,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-7dfdc4",
@@ -114,7 +120,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-1c6090",
@@ -132,7 +139,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2022-cc02fd",
@@ -150,7 +158,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 6,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-ad3173",
@@ -168,7 +177,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2021-5c3655",
@@ -186,7 +196,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-59cce4",
@@ -204,7 +215,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-3f3d54",
@@ -222,7 +234,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-c984a3",
@@ -240,7 +253,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-8f5480",
@@ -258,7 +272,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2020-f9fec2",
@@ -276,7 +291,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 3,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-c9f877",
@@ -294,7 +310,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 5,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2019-35eb2e",
@@ -312,7 +329,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CVL-2018-425728",
@@ -330,7 +348,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 17,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

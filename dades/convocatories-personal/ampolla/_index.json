@@ -14,18 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/ampolla/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 42,
+  "total": 43,
   "amb_text": 29,
   "sense_document": 13,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 203,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "CP-2026-dc54c7",
+   "titol": "Borsa de treball de places d'Enginyer tècnic municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-12-21",
+   "url": "https://ampolla.eadministracio.cat/preview-document/2b43fe0f-6073-4b8c-be48-1bc5baa4b525/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ampolla.eadministracio.cat/preview-document/2b43fe0f-6073-4b8c-be48-1bc5baa4b525/ (https://ampolla.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtcCxB9ihF50G52u7XtuNWgvRcNVfHiCauKLPi66RdMGB0LK4ync32GKyzGBWidEcmxBcahb6P1Bdm4H3A-xDMyBgn5QYud6gzu6DGBAORDwgeF2LNylymLLw",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
   {
    "id": "CP-2026-09ca58",
    "titol": "Borsa de treball de places de Monitor-netejador de menjador escolar",

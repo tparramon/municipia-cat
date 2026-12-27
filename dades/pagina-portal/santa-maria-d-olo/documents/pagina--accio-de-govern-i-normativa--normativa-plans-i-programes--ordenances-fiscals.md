@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08258"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/santamariadolo/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 313
+paraules: 373
 extraccio: "html"
 motor: "6"
 ---
@@ -72,3 +72,9 @@ L'Ajuntament de Santa Maria d'Oló, en sessió plenària a dia 7 de novembre de 
 - [Calendari Fiscal de Santa Maria d'Oló 2024](https://www.olo.cat/actualitat/avisos/aprovat-el-calendari-fiscal-per-a-2024.html)
 
 - [Descarrega Ordenances Fiscals 2024](https://seu-e.cat/documents/1971550/0/Ordenances+Fiscals+2024/2f2538c2-9cb3-481a-90f2-235766eb0c67)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22482207) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-07-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20401227) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18343282) | True |

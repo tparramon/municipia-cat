@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -149,7 +149,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309684.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309684.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309684.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309684.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -429,46 +429,6 @@
    }
   },
   {
-   "id": "OF-2025-9edd40",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
-   "data": "2025-12-30",
-   "url": "http://bop.diba.cat/anunci/3882160",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882160",
-   "fitxer": "documents/OF-2025-9edd40.md",
-   "pagines": 56,
-   "paraules": 7929,
-   "sha256": "12be7088050c1519",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (56 pàgines). S'ha transcrit el que fa referència a Sant Martí Sarroca (pàg. 7–8, 13–14, 20–21, 27–30, 54–56); la resta del número són altres anuncis.",
-   "format": "pdf",
-   "finestra": "7–8, 13–14, 20–21, 27–30, 54–56",
-   "pagines_text": 13,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "numeros": {
-     "TX-AIGUA": [
-      "19"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "OF-2025-8e06c0",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 15, taxa per recollida d'escombraries (BOPB 0)",
    "data": "2025-12-30",
@@ -503,6 +463,46 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 15, taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-9edd40",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — 2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-30",
+   "url": "http://bop.diba.cat/anunci/3882160",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882160",
+   "fitxer": "documents/OF-2025-9edd40.md",
+   "pagines": 56,
+   "paraules": 7929,
+   "sha256": "12be7088050c1519",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (56 pàgines). S'ha transcrit el que fa referència a Sant Martí Sarroca (pàg. 7–8, 13–14, 20–21, 27–30, 54–56); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "7–8, 13–14, 20–21, 27–30, 54–56",
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20586218",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "19"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "2 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/pau/govern-obert-i-transparencia/informacio-insti
 data: "2023-04-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 123
+paraules: 206
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,7 @@ Les dades del delegat/da de Protecció de Dades són les següents:
 | Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
 | Telèfon | 972.18.52.05 |
 | Adreça | Pujada de Sant Martí, 4-5. CP: 17004 (Girona) |
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

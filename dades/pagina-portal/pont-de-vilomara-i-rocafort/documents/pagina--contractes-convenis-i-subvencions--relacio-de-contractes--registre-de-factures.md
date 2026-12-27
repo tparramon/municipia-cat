@@ -11,7 +11,7 @@ font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 40
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Es poden consultar la relació anual de factures aprovades.
 

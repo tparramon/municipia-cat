@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17065"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/esponella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 105
+paraules: 165
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,9 @@ motor: "6"
 [OOFF NÚM. 23 - TAXA PER LA UTILITZACIÓ PRIVATIVA O L’APROFITAMENT ESPECIAL DEL DOMINI PÚBLIC LOCAL](https://www.seu-e.cat/documents/794345/19703193/OF+N.23+REGULADORA+DE+LA+TAXA+UTILITZ.PRIV.APROF.ESPECIAL+DOMINI+P%C3%9ABLIC+LOCAL.pdf/4589fb36-a9e9-4c1a-90f1-bf0da4d52e4e)
 
 [ORDENANÇA REGULADORA DELS HABITATGES D’ÚS TURÍSTIC DEL MUNICIPI D’ESPONELLÀ](https://www.seu-e.cat/documents/794345/19703193/O.R.HABITATGES+D.%C3%9AS+TUR%C3%8DSTIC+ESPONELL%C3%80_OK.pdf/7394f263-d783-4fb2-87f3-e598a3a2f1c2)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22389914) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20508383) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-07-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18332882) | True |

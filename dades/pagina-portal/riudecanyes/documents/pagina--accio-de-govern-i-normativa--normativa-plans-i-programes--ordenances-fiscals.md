@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43127"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/riudecanyes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 351
+paraules: 397
 extraccio: "html"
 motor: "6"
 ---
@@ -60,3 +60,8 @@ motor: "6"
 - [Descarrega 17. Taxa per expedició de documents administratius (derogada)](https://seu-e.cat/documents/2276272/5782888/17.+Taxa+per+expedici%C3%B3+de+documents+administratius+%28derogada%29/b0eb49dd-d6d8-4e24-b35c-7823132246d0)
 
 - [Descarrega 17.1 Taxa per expedició de documents administratius](https://seu-e.cat/documents/2276272/5782888/17.1+Taxa+per+expedici%C3%B3+de+documents+administratius/9d168a40-3168-447b-b57e-63b2f561880a)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-06-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20763453) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-07-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19447062) | True |

@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17046"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/castellfollitdelaroca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 29
+paraules: 89
 extraccio: "html"
 motor: "6"
 ---
@@ -30,3 +30,9 @@ Llibret detallat de les ordenances fiscals de l'Ajuntament de Castellfollit de l
 - [Ordenances-2020](https://www.seu-e.cat/documents/2158228/17939371/Ordenances-2020.pdf/840cc240-d697-419f-9814-cd2d027b6a9c)
 
 - [Ordenances-2019](https://www.seu-e.cat/documents/2158228/17939371/Ordenances-2019.pdf/466a1d94-598e-4177-9594-fa61e0ec786c)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22444418) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-06-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20525580) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-12-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18342734) | True |

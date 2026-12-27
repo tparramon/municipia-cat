@@ -23,7 +23,7 @@ Els suggeriments o observacions que es vulguin aportar al respecte s'hauran d'en
 
 Caldrà que les propostes es facin arribar a l'Ajuntament d'Esponellà de la següent manera:
 
-Enviant-nos un correu electrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6112040213041500130800210017080f180e0f041505041114080617040f150e124f020015) indicant el vostre nom i cognoms o entitat a la que representeu i el vostre DNI o NIF de l’entitat.
+Enviant-nos un correu electrònic a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bfccdadccddacbdecdd6deffdec9d6d1c6d0d1dacbdbdacfcad6d8c9dad1cbd0cc91dcdecb) indicant el vostre nom i cognoms o entitat a la que representeu i el vostre DNI o NIF de l’entitat.
 
 Per tal de donar compliment a l'article citat anteriorment, es publica la proposta de regulació següent:
 

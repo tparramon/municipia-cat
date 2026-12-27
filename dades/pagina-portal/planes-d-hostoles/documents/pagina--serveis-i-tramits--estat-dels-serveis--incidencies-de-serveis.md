@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/s
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 125
+paraules: 122
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 📢 Canal oficial de WhatsApp de l'Ajuntament de Les Planes d'Hostoles! 📢
 
@@ -28,5 +28,3 @@ Amb aquest servei, rebràs informació de manera ràpida i directa. No et perdis
 ℹ️ Aquest canal és unidireccional, només per a la recepció d'informació. Per a consultes, podeu utilitzar els canals habituals de contacte amb l'ajuntament.
 
 Ajuntament de Les Planes d'Hostoles
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

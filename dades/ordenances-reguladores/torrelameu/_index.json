@@ -4,7 +4,7 @@
   "nom": "Torrelameu",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.torrelameu.cat",
+  "web": "https://www.torrelameu.cat",
   "slug_portal": "torrelameu"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/torrelameu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 41,
   "amb_text": 40,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 103,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-f46f6f",
@@ -654,10 +656,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/254406"
   },
   {
-   "id": "OR-2007-ba195d",
+   "id": "OR-2007-33087e",
    "titol": "Ordenança municipal reguladora de les llicències d'activitats i l'obertura d'establiments (activitats de l'annex III de la Llei 3/1998, de 27 de febrer)",
    "data": "2007-01-23",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070123/BOPL_20070123_020_021.pdf&5fdbced60d2ef10f81e8f0a2571d8d7582ba7ce39db2660f94e112945a135ff0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070123/BOPL_20070123_020_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -665,7 +667,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070123/BOPL_20070123_020_021.pdf&5fdbced60d2ef10f81e8f0a2571d8d7582ba7ce39db2660f94e112945a135ff0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070123/BOPL_20070123_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070123/BOPL_20070123_020_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

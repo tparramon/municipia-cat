@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43062"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/freginals/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 705
+paraules: 1012
 extraccio: "html"
 motor: "6"
 ---
@@ -39,3 +39,21 @@ CONVOCATÒRIA BORSA DE TREBALL PEÓ/OPERARI NETEJA
 | ANUNCI CONVOCATÒRIA PROCÉS SELECCIÓ PERSONAL LABORAL TEMPORAL PEÓ NETEJA EDIFICIS MUNICIPALS | 1 |  |  |  | [Anunci de la convocatòria](https://seu-e.cat/documents/1374640/0/Anunci+de+la+convocat%C3%B2ria/0a4e8515-74e2-4680-9911-b93b8f80ff4e) [Base de la convocatòria](https://seu-e.cat/documents/1374640/0/Base+de+la+convocat%C3%B2ria/0b06b914-e60c-4b02-a12c-b798f4c3ade9) | Concurs valoració de mèrits | Personal laboral temporal | AP |  |  |  |  |  |  |  |
 | ACTA DEL RESULTAT DE BAREMACIÓ DE LES PROVES FUNCIONARITZACIÓ AGUTZIL | 1 |  |  | 4306290004-2020-0000119 | [s_Acta_proves_funcionaritzacio_agutzil.pdf](https://seu-e.cat/documents/1374640/0/s_Acta_proves_funcionaritzacio_agutzil.pdf/0b392453-fff8-4147-b3e7-ccab7f20d5af) |  |  |  |  |  |  | 14-01-2021 |  |  |  |
 | ACTA DE LA CONSTITUCIÓ DEL TRIBUNAL I DE REALITZACIÓ DE LES PROVES D'UNA PLAÇA D'AGUTZIL | 1 |  |  | 4306290004-2020-0000119 | [ACTA](https://seu-e.cat/documents/1374640/0/ACTA/d0c3f537-5f47-4b37-b8d8-1349a6128054) |  |  |  |  |  |  |  |  |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places de Peó - operari de neteja | 2026-07-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21626624) | 2026-07-09T00:00:00 | 2026-06-02T00:00:00 |
+| 1 plaça de Peó de manteniment i suport a la brigada. Programa treball i formació 2025 | 2025-10-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20110234) | 2025-10-20T00:00:00 | 2025-09-25T00:00:00 |
+| Borsa de treball de places de Peó de serveis múltiples | 2025-06-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19612000) | 2025-06-30T00:00:00 | 2025-06-16T00:00:00 |
+| 1 plaça d'Oficial 2a | 2024-11-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13583604) | 2024-11-27T00:00:00 | 2024-03-07T00:00:00 |
+| Borsa de treball de places de Peó taquiller entrada piscina | 2024-06-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17591768) | 2024-06-27T00:00:00 | 2024-06-20T00:00:00 |
+| Borsa de treball de places de Peó Taquiller entrada piscina | 2023-08-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15834319) | 2023-08-10T00:00:00 | 2023-08-02T00:00:00 |
+| Borsa de treball de places d'Operari de neteja | 2023-07-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12401639) | 2023-07-13T00:00:00 | 2021-10-28T00:00:00 |
+| Borsa de treball de places de Peó - operari de neteja | 2023-07-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15667861) | 2023-07-11T00:00:00 | 2023-07-03T00:00:00 |
+| 1 plaça d'Agutzil | 2020-10-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8385043) | 2020-10-22T00:00:00 | 2020-09-23T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2019-10-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8385040) | 2019-10-15T00:00:00 | 2019-08-08T00:00:00 |
+| Borsa de treball de places de Socorrista de la piscina municipal | 2018-05-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7781126) | 2018-05-03T00:00:00 | 2018-05-23T00:00:00 |
+| Borsa de treball de places de Socorrista de la piscina municipal | 2018-03-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7671182) | 2018-03-23T00:00:00 | 2018-04-04T00:00:00 |
+| Borsa de treball de places d'Ordenança agutzil | 2016-06-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6427826) | 2016-06-08T00:00:00 | 2016-06-28T00:00:00 |
+| Borsa de treball de places d'Oficial de manteniment d'obres i serveis | 2016-06-08T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6427921) | 2016-06-08T00:00:00 | 2016-06-28T00:00:00 |
+| Borsa de treball de places de Socorrista aquàtic | 2016-05-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6397963) | 2016-05-18T00:00:00 | 2016-06-07T00:00:00 |

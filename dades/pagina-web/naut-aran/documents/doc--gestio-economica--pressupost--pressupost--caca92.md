@@ -1,0 +1,824 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--caca92"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "25025"
+titol: "DOC A 02 PLANOLS PAE Jesus Serra SGT"
+url: "https://www.nautaran.org/wp-content/uploads/2025/11/DOC_A_02_PLANOLS_PAE_Jesus_Serra_SGT-1DILIGENCIAT.pdf"
+data: "2025-11-05"
+pdf: "https://www.nautaran.org/wp-content/uploads/2025/11/DOC_A_02_PLANOLS_PAE_Jesus_Serra_SGT-1DILIGENCIAT.pdf"
+pagines: 26
+paraules: 2604
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<!-- Start of picture text -->
+Mariano Capdevila Noguero<br>Secretari - Interventor<br>Ajuntament de Naut Aran<br><!-- End of picture text -->
+
+Per fer constar que es va aprovar l’inici del tràmit ambiental per a l’atorgament de la llicència d'obres majors per a la substitució del TSD Jesús Serra a l’estació de Baqueira Beret; al Ple, en sessió Ordinària, de data 18 de setembre de 2025. 2025.09.26 14:00:28 +02'00' 
+
+
+GRAU ROCA IGNASI - 46117363V 2024.11.13 12:26:09 +01'00'
+
+<!-- pàgina 2 -->
+
+LLEGENDA
+
+Lee LÍMIT MUNICIPAL
+—— TELECADIRA JESUS SERRA
+0 500 1.000 1.500 m
+IGREMAP ... l — 1.A iomreneroga.
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) (3 BAQUEIRA BERET TOREMAT: tgrasi Grau Roca l Enginyer Agrònom Novembre 2024 150000 1Í N TOPOGRAFIA
+Projecte Promotor Autors Data Escales
+
+N' Plànol. — Plànol
+
+<!-- pàgina 3 -->
+
+LLEGENDA
+ee LÍMIT MUNICIPAL
+
+TELECADIRA JESUS SERRA
+
+——l
+
+ls
+
+ent
+
+Peix
+
+Pen
+
+,
+De
+Ri
+ex
+
+44
+
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN)
+
+BAQUEIRA/BERET
+
+Novembre 2024 1 "
+
+500 1.000
+
+ENCAIX TERRITORIAL
+1:50.000
+
+ORTOFOTOMAPA
+
+<!-- pàgina 4 -->
+
+LLEGENDA
+ce LÍMIT MUNICIPAL
+
+Renpiral MENU: :
+3 Sl em ES /
+
+Le EL vi yd
+
+,, Li Na,
+
+có RX DES Bei a Ra aa eateateSa : EREEECL - RE SÍ: S : xes —— TELECADIRA JESUS SERRA
+ee NN ES : En: - —— —— CL —— XARXA NATURA 2000
+A. PEIN
+
+GEOZONA
+
+dd. ZONES HUMIDES
+
+1-1
+
+Cort dà Pont
+
+nm
+
+Es
+
+0 s00 1.000 1.500 m
+, —— 1 ENCAIX TERRITORIAL
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) ÉS BAQUEIRA/BERET IGREMAP ionasi Grau Roca Enginyer Agrònom Novembre 2024 150000 . ( h ESPAIS NATURALS PROTEGITS
+
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 5 -->
+
+LLEGENDA
+ee LÍMIT MUNICIPAL
+
+UR
+
+0 500 1.000 1.500m
+OD ————— 1 D ENCAIX TERRITORIAL
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA/BERET IGREMAP Ignasi Grau Roca l Enginyer Agrònom Novembre 2024 1:50.000 " INFRAESTRUCTURES
+Promotor Autors Data Escales N' Plànol. — Plànol
+
+Projecte
+
+<!-- pàgina 6 -->
+
+LLEGENDA
+—— TELECADIRA JESUS SERRA
+
+I ON
+
+del A Vè: Vet es RS )
+DNS No sp
+o (A sap a :
+
+0 100 200 300m DESCRIPCIÓ DE L'ÀMBIT
+
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) Gi BAQUEIÍ RET IGREMAP Sa It aeig a NENS A OD — —— , 2 . A. 1 Sl
+
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 7 -->
+
+LLEGENDA
+
+—— TELECADIRA JESUS SERRA
+
+ni
+
+RE
+
+Bru
+
+de
+
+DESCRIPCIÓ DE L'ÀMBIT
+
+0
+, , EMPLAÇAMENT
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA/BERET IGREMAP ionasi Grau Roca i Enginyer Agrònom Novembre 2024 D 1:10.000 2 . A . ECAA APA
+
+<!-- pàgina 8 -->
+
+x oC ml TT , TV — — 3
+de, SS Ui i —e dl LLEGENDA
+IN NA LM ÚS mm NS: —— TELECADIRA JESUS SERRA
+AIGUES CONTINENTALS
+
+BOSCOS CADUCIFOLIS
+
+i BOSCOS DE CONÍFERES
+
+MATOLLAR
+
+PRATS I HERBASSARS
+
+Ll EE vousRes
+
+ROQUISSARS I TARTERES
+
+NN pel CNS (7
+LS ON / A
+
+Y RLT i 7) 4
+
+AN i a I
+DN rers
+Zn e
+y ri qe:
+
+II VEGETACIÓ DE RIBERA
+
+VIALS l APARCAMENTS
+ZONES URBANES
+duo
+DE Do De DESCRIPCIÓ DE L'ÀMBIT
+OD ——— 2 R 1 MEDI NATURAL
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA/BERET IGREM IAP Igrasi Grau Roca j Enginyer Agrònom Novembre 2024 110000 . i CEA SL
+
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 9 -->
+
+£ 1 LLEGENDA
+
+I 4 de
+
+ie
+
+x EV SE
+
+Garona
+
+0 100 200 300m
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA/BERET IGREMAP tonasi Grau Roca Enginyer Agrònom Novembre 2024 OD 1a 2 : B : 2
+
+—— TELECADIRA JESUS SERRA
+
+EE. FORMACIONS MUNTANYENQUES DE BÀLEC
+(GENISTA BALANSAE SUBSP. EUROPAEA
+s CYTISUS PURGANS)
+
+(1 GESPETS TANCATS, SILICÍCOLES, DELS PIRINEUS
+
+MATOLLARS ALPINS I BOREALS
+
+El TARTERES DE L'EUROPA MERIDIONAL AMB
+VEGETACIÓ POC O MOLT TERMÒFILA
+
+84 TJ cosreRS ROCOSOS CALCARS AMB
+
+h —. VEGETACIÓ RUPÍCOLA
+
+CJ PRATS DE PÈL CANÍ (NARDUS STRICTA), RICS
+FLORÍSTICAMENT, DELS TERRENYS
+SILICIS DE LA MUNTANYA MITJANA
+ATLÀNTICA O SUBATLÀNTICA
+
+(I 808008 DE Pl NEGRE (PINUS UNCINATA) ACIDÒFILS
+
+DESCRIPCIÓ DE L'ÀMBIT
+MEDI NATURAL
+HÀBITATS D'INTERÉS COMUNITARI
+
+Projecte Promotor Autors Data Escales NP Plànol
+
+Plànol
+
+<!-- pàgina 10 -->
+
+LLEGENDA
+———. LÍMIT MUNICIPAL
+
+—— TELECADIRA JESUS SERRA
+(El ENTITAT MUNICIPAL DESCENTRALITZADA
+
+.. GENERALITAT DE CATALUNYA
+
+0 o 1000 DESCRIPCIÓ DE L'ÀMBIT
+i e——b— 2 El 3 MEDI NATURAL
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA BERET IGREMAP totas Oms IEsgiieAgónon NOS 3324 LS Da) ES
+
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 11 -->
+
+LLEGENDA
+—— TELECADIRA JESUS SERRA
+El RXN GE0z0mA
+1 EEEE) MOMENT ARQUEOLÒGIC
+1- PÈIRA DETH UELH DETH GARONA
+2- TÚMUL Í DEL PLA DE BAQUEIRA
+3- ESTRUCTURES TUMULARS DEL PLA DE BAQUEIRA
+4- BÚNQUER EN EL PLA DE BAQUEIRA
+- La)
+0 20 30m DESCRIPCIÓ DE L'ÀMBIT
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA BERET IGREMAP Ignasi Grau Roca l Enginyer Agrònom Novembre 2024 OD — ss l 2 LI C Ll 1 a / ARQUITECTÒNIC
+
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 12 -->
+
+Bàsc Nerg —
+
+—nl
+
+ia des Clòsoe
+
+Bòsc Nore:
+
+MS)
+M
+
+LL
+
+RAL
+
+j A -—
+NN Con degena —
+
+Mars dei Vcih deth Gefona/
+Pes /
+
+Tuc de Maria Castells, A ls
+
+Es
+
+st
+oret dE Polar"
+R,
+
+: M
+ss an,
+
+dni — hagi Toèeini de Bèsfa Arroja 9
+
+/
+
+ans SERBAECOMALADY
+
+Blmbeuar
+
+/ /
+GA
+
+- — ue" -
+Sa a
+" — — i ( SS Q ES
+Z S N : NN
+—y yi ji AN a MONTANHA DE SERDROSA
+UNITATS DE PAISATGE PAES ESTRUCTURA TERRITORIAL ITINERARIS I MIRADORS VALORS NATURALS I ECOLÒGICS
+LL CIMS l'ESTANYS D'AIGUESTORTES I ST MAURICI El PAE ESQUÍ AGRÍCOLA FORESTAL —— GR-211 CIRCUIT DE LA VALL D'ARAN — XARXA NATURA 200 NÒ GEOZONA
+ERA NAUTA VAL D'ARAN AIGUES URBÀ e —e PEDALS DE FOC et PEIN (ES ZONES HUMIDES
+— (TNERARI MOTORITZAT (De l'Alt Àneu al Naut Aran)
+I i a dia DESCRIPCIÓ DE L'ÀMBIT
+OD NY 2 D 1 PAISATGE
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA/BERET IG Ri EMA P Ignasi Grau Roca / Enginyer Agrònom Novembre 2024 1:50.000 -" hi CATÀLEG DE PAISATGE
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 13 -->
+
+EC PP PP ES CEE Ci I No
+ds El Dl CES /
+Ras, SS a/e
+
+Es
+
+i, J
+IN
+
+(
+
+RR
+
+CA P
+
+ee,
+
+Noel
+
+b
+
+VALORS PRODUCTIUS
+
+Cd 4 PASTURES
+4 EXPLOTACIÓ FORESTAL
+
+RS ESTÈTICS. PATRONS
+
+—— PEDRA SECA XX. AFLORAMENT ROCA ol CONREU HISTÒRIC
+
+(CJ llet SOLANA/OBAGA ee VALL NATURAL CED VIA ROMANA
+
+— CONTRAST PRAT/BOSC
+
+RN OI NN
+
+DINÀMIQUES DEL PAISATGE
+NN INESTABILITAT
+(3 ESTACIÓ D'ESQUÍ
+
+ms ALTA TENSIÓ
+
+À ANTENA TELECOMUNICACIÓ
+
+RISC D'INCENDI RISC ALLAUS
+BAIX ll ZONA DE CIRCULACIÓ PREFERENT
+
+MITJA i ZONA DE DIFÍCIL INDIVIDUALITZACIÓ
+
+0 so — 100 —/ 1500m o Ó DE L'ÀMBIT
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA /BERET IGREN IAP Igrasi Grau Roca j Enginyer Agrònom Novembre 2024 OD 150000 2 : D i 1 NO DE CASNCE
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 14 -->
+
+LLEGENDA
+
+TELECADIRA JESUS SERRA
+
+DESCRIPCIÓ DE L'ÀMBIT
+
+2 D PAISATGE
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA BERET IGREMAP iorosi Grau Roca l Enginyer Agrònom Novembre 2024 125000 eL 4 ls CONCA VISUAL PILONES
+
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 15 -->
+
+ra E i 5 EIs — El LLEGENDA
+SS Do QS RS
+: - R ee A —— TELECADIRA JESUS SERRA
+— — GI SISTEMA ASSENTAMENTS
+EE Es ÚS COMERCIAL I ALTRES TERCIARIS
+T a en —— a Éi—— ha - —— — ra ls
+a TE SL — I : el IS D'
+a — a re —— — NY —I lo 08 D'EQUIPAMENTS
+P4 ns ma Es — EL . — Ç
+I , —— rs a ——él ll ÚS INDUSTRIAL i/o LOGÍSTIC
+SS Ya L ç TL ó
+X i RSS — ÚS RESIDENCIAL
+Aus LL dd ons SEUS DI) EI A
+: AA ps — a EX X 5 T ra 1 SISTEMA D'ESPAIS OBERTS
+3 y — L ie - PES
+3 Ens RC Tren manat ns — SÒL DE PROTECCIÓ PREVENTIU
+sa 1 STA TT 7 — —
+3 ret er TT TT — SÒL DE PROTECCIÓ TERRITORIAL
+ies — FL EÈSIE SÒL DE VALOR NATURAL I DE CONNEXIÓ
+NS la NN id ad USA LL Me)
+mo, LL LL — XARXA NATURA 2000 PEIN
+T 3 NUM EI Vi ETS LL ,
+AE 1 EI Dn VE li -
+- LL :
+PL, / SI 5
+74 Le LL :
+Drac EI LE) TR 3 Que de Es
+X UE s —s
+La — x jj h. 34 h
+SI EL LI
+els ea tu
+. a TAE SS z -
+IS 887 i — ll RS Ra
+id ns Na À
+de —— i I DL
+Li l A
+- si TL L -
+-: MANS TES , à EC
+— DNI PS PR 4 Es RNE
+z ANA : — é s -
+ES Ll S S Ras i
+- EE NN Ú el
+Em LS —
+a 7 " ei —
+ET J ART PYÍ —
+ps d— RES)
+: ee S —
+- rZ L ES Pa EE — -— N N
+DE L i - i
+Ei l Jim: s LI a
+NI 7 Ves: es D as ST
+EE i — —— ò —
+BEN TI rr i
+— AVE es : dron 8 h Mas de Pea - SL —
+N EES —S : FS
+: T ae SE SN SS US —L nn Ji SN e—
+7 - RQ ) 1 è i an : A Y J
+0 i 300 — in PLANEJAMENT
+D'—— 3 A.1 vine rearona
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) É3 BAQUEIRA BERET IGREMAP tonasi Grau Roca Enginyer Agrònom Novembre 2024 1:50.000 nf Na El PLA TYERRITORIAL PARCIAL ALT PIRINEU
+Escales N' Plànol. — Plànol
+
+Projecte
+
+<!-- pàgina 16 -->
+
+Lo
+
+Ra
+
+AN
+
+Al
+
+is
+
+———
+
+P
+
+et
+
+LLEGENDA
+—— TELECADIRA JESUS SERRA
+
+(o 1 SÒL NO URBANITZABLE
+
+s 35 — PLANEJAMENT
+P 3 B 1 PLANEJAMENT LOCAL
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA/BERET IGREMAP Ignasi Grau Roca j Enginyer Agrònom Novembre 2024 1:10.000 hi " CLASSIFICACIÓ DEL SÒL
+Projecte Promotor Autors Data Escales NP Plànol
+
+Plànol
+
+<!-- pàgina 17 -->
+
+LU
+LLEGENDA
+—— TELECADIRA JESUS SERRA
+
+LI
+Ne l E1 NG. PROTECCIÓ SECTORIAL
+
+eo i Sx vaRI
+EO 1 SH HIDROGRÀFIC
+lo) SC. COSTANER
+
+L
+
+PLANEJAMENT
+3 8) 2 PLANEJAMENT LOCAL
+"Let em QUALIFICACIÓ DEL SÒL
+
+00 200 300
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) BAQUEIRA BERET IGREMAP onasi Grau Roca Enginyer Agrònom Novembre 2024 D 110.000
+Promotor Autors Data Escales N' Plànol. — Plànol
+
+Projecte
+
+<!-- pàgina 18 -->
+
+TT
+
+:
+ss
+
+ee PP 9 Adell t
+
+BE, Ce
+
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN)
+
+Projecte
+
+Promotor
+
+À DNS ES
+
+IGREMAP tri Gras Roca Enginyer Agòron
+
+Autors
+
+Novembre 2024
+Data
+
+1:10.000
+
+Escales
+
+LLEGENDA
+———. LÍMIT MUNICIPAL
+
+—— TELECADIRA JESUS SERRA
+
+LL) um CADASTRAL
+
+PARCEL-LES AFECTADES
+1-25233A01003486
+2-25233A01002863
+3-25233A01009255
+4-25233A01000863
+5-25233A01009079
+
+4 ESTRUCTURA DE LA PROPIETAT
+N' Plànol. — Plànol
+
+<!-- pàgina 19 -->
+
+el RE LLEGENDA
+Dg A) —— TELECADIRA JESUS SERRA
+ç MA a
+
+La
+- RN
+, S : : ES 1 dis: A MITJA
+
+am Nom
+
+0 500 1.000 1500m
+——— B, A siscos
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) ES BAQUEIRA BERET IGREMAP tras Grau Roca i Enginyer Arònom Novembre 2024 150000 AS ON EORESIA
+
+Projecte Promotor Autors Data Escales Ne Plànol.— Plànol
+
+<!-- pàgina 20 -->
+
+ON
+AQU
+4 —— TELECADIRA JESUS SERRA
+
+5 L. LS ZONA DE CIRCULACIÓ PREFERENT
+
+ZONA DE DIFÍCIL INDIVIDUALITZACIÓ
+
+0 500 1.000 1.500
+OD ———A—" 5 RISCOS
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) E) BAQUEIRA /BERET IGREMAP ori Grau Roca l Enginyer Agrònom Novembre 2024 150.000 DD ALlAUS
+
+Projecte Promotor Autors Data Escales N: Plànol. — Plànol
+
+<!-- pàgina 21 -->
+
+él L Ú TU Pre V 1 à rs
+
+—— TELECADIRA JESUS SERRA
+4. PILONES
+
+El GÀUIB PÀRQUING CADIRES
+
+pr CT)
+Es
+
+0 100 200 300m
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) 1 BAQUEIRA/BERET I GREM AP CRISI ent ps OD - 6 —-
+
+a team donas me Pat
+
+Projecte Promotor Autors Data Escales Ne Plànol.— Plànol
+
+<!-- pàgina 22 -->
+
+ACCÉS PRINCIPAL RODAT.
+EL MATEIX QUE ES VA UTILITZAR EN EL TELECADIRA ANTIC
+
+DEMOLICIÓ DE DESCIMENTACIÓ DE LES PILONES DEL
+TELECADIRA ANTIC
+
+ZONA HUMIDA ENTRE LES PILONES 121 13
+
+ACCÉS A LES PILONES.
+S'UTILITZARAN ELS MATEIXOS CAMINS QUE ES VAN OBRIR PER
+FER EL TELECADIRA ANTIC.
+
+ver
+
+ma
+
+ACCÉS PRINCIPAL RODAT
+
+ZONA DE MOLLERES I ZONA HUMIDA PROTEGIDA
+
+ra perdues ZONA ACOPI DE MATERIAL
+A 3 S'APROFITARÀ L'APARCAMENT ACTUAL COM A PARC DE LLEGENDA
+MAQUINÀRIA I ABASSEGAMENT DE MATERIAL (UE zones pcuusió
+menmenen. ACCÉS PRINCIPAL
+- - - ACCÉS PILONES
+ss MN Mo Se MESURES CORRECTORES
+o ——— / A 1 MESURES DURANT LA CONSTRUCCIÓ
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) ÉS BAQUEIRA /BERET IGREMAP 'grasi Grau Roca lEngiryer Agrònom Novembre 2024 1:10.000 1£ Na l IMPLANTACIÓ DE L'OBRA
+Projecte Promotor Autors Data Escales N' Plànol. — Plànol
+
+<!-- pàgina 23 -->
+
+me ess"
+
+2.0464
+
+mem
+
+21573
+Exams ACCÉS PRINCIPAL dm ds e — ACCÉS PILONES Ll PILONES i j GÀLIB PÀRQUING CADIRES
+0 50 100 150m MESURES CORRECTORES
+Gi) L—— / A MESURES DURANT LA CONSTRUCCIÓ
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) ÉS BAQUEIRA /BERET IGREMAP Ignasi Grau Roca l Enginyer Agrònom Novembre 2024 1:3.000 Na ls ACCESSOS
+Projecte Promotor
+
+Autors Data Escales N: Plànol. — Plànol
+
+<!-- pàgina 24 -->
+
+TANCAMENT PERIMETRAL
+
+SUPERFICIE PAVIMENTADA O ESTABILITZADA
+
+6
+
+Ei SS ES
+El as Jr Je)
+a EJGS ss)
+
+44 SS SS Ta
+
+E5 1) (NETEJA cuBES DE FORMIGÓ Glle
+
+GESTIÓ DE RESIDUS
+
+CONTENIDORS INDIVIDUALS
+
+(LxAn xAl en mm) 600 x 660 x 980 Capacitat (litres) 190.
+
+(DJ MATERIALS NOUS
+
+CUBETA COLECTORA DE MAGATZEMATGE f
+4 BIDONS 200 LITRES
+(Altura x Base en mm). 2200 x 1340 x 1340.
+
+Novembre 2024
+
+MESURES CORRECTORES
+MESURES DURANT LA CONSTRUCCIÓ
+INSTAL:LACIONS
+
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) ÉS BAQUEIRA/BERET
+
+IGREMAP Ignasi Grau Roca / Enginyer Agrònom
+
+(A.
+
+Plàr
+
+<!-- pàgina 25 -->
+
+ACABAT CORONACIO DO RESTAURACIÓ DE CAMINS D'OBRA
+TALUSSOS
+
+RETIRADA DE LA TERRA VEGETAL I
+ABASSEGAMENT EN CORDONS DE
+
+nit MENYS DE 2 M D'ALÇADA
+
+tint
+
+cs AM APORTACIÓ DE LA TERRA VEGETAL I
+AMUNT DEL PUNT D'INTERSECCIÓ DEL HIDROSEMBRA, O SEMBRA MANUAL
+
+TALÚS AMB EL PENDENT NATURAL
+/ REPERFILAT DE LA CORONACIÓ DEIXANT
+/ APORTACIÓ Í ESTESA DE TERRA VEGETAL
+
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN) 4) BAQUEIRA/BERET IGREM. AP nsiSitiecioueAg ton ienbeZ: / i el —
+
+Projecte Promotor Autors Data Escales N: Plànol. — Plànol
+
+<!-- pàgina 26 -->
+
+O RESTAURACIÓ NOVES PILONES
+
+RESTAURACIÓ BASE ANTIGUES
+PILONES
+
+0. ESTAT ACTUAL
+
+-
+
+mnnnnnne HIDROSEMBRA
+
+poooeee-. APORTACIÓ DE TERRA VEGETAL 15-30 CM
+
+REPICAT DE LA PILONA A UNA
+
+FONDÀRIA MÍNIMA DE 30 CM. SOTA
+LA RASANT FINAL DEL TERRENY.
+
+ASSEGURAR-SE DE RETIRAR/TALLAR
+
+ELS RODONS ROSCATS D'ANCORATGE
+
+JA anar C,
+
+A y
+- 4
+
+-
+
+ESTABILITZACIÓ DE SÒL EN
+PENDENTS AMB MALLA ORGÀNICA
+REFORÇAR UMITS AMB PLANTACION REFORÇAR LIMITS AMB PLANTACIONS
+,
+v l
+
+--t
+
+2. REPICAT DE BASE PILONA
+
+Desar tat
+
+- Í MIDROSEMBRA.
+NN I APORTACIÓ DE TERRA VEGETAL 15-50 CM
+
+po HIDROSEMBRA
+5 i APORTACIÓ DE TERRA VEGETAL FINS A CORONACIÓO.
+i
+Y
+/ RETIRADA DE TERRA VEGETAL 1 M MES
+AMUNT DEL PUNT DINTERSECCIÓ DEL
+TALUS AMB EL PENDENT NATURAL
+/ REPERFILAT DE LA CORONACIÓ DEIXANT
+UN PERFIL SSMODEU
+
+l APORTACIÓ i ESTESA DE TERRA VEGETAL
+
+3. RESTAURACIO DEL SÒL
+
+VARIABLE
+
+I VEHICLES DE
+MANTENIMENT ESTIU
+
+SUBSTITUCIÓ DEL TSD JESÚS SERRA, UBICAT A BAQUEIRA-BERET (NAUT ARAN)
+Projecte
+
+ES BAQUEIRA BERET
+
+Promotor
+
+IGREMAP Ignasi Grau Roca / Enginyer Agrònom
+
+Novembre 2024
+Autors
+
+/ " B MESURES DE RESTAURACIÓ
+Data Escales
+
+F2
+N' Plànol. — Plànol
+

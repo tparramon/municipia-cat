@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/asco/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 53,
-  "publicacions": 20,
-  "publicacions_text": 20,
-  "amb_text": 20
+  "pagines": 63,
+  "publicacions": 21,
+  "publicacions_text": 21,
+  "amb_text": 21
  },
  "exercicis": [
   2025,
@@ -821,6 +821,46 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
+    "detall": "OF núm. 8, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7c91bc",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — OF núm. 8, taxa per la prestació del servei de gestió de residus municipals (BOPT 0)",
+   "data": "2026-12-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368196",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368196",
+   "fitxer": "documents/OF-2026-7c91bc.md",
+   "pagines": 10,
+   "paraules": 4477,
+   "sha256": "39fae724600a786f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22452708",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "detall": "OF núm. 8, taxa per la prestació del servei de gestió de residus municipals",
     "butlleti": {
      "nom": "BOPT",

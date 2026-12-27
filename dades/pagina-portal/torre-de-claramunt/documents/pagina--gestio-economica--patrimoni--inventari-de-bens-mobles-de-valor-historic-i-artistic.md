@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 39
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 A l'inventari general del patrimoni de l'Ajuntament de La Torre de Claramunt no figura cap bé moble de valor històric i artístic. En cas que hi constés algun bé moble amb aquestes característiques, es publicaria en aquest apartat
 

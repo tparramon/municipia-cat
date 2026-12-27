@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/torrefarrera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 93,
   "amb_text": 92,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 427,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-de9f68",
@@ -1737,10 +1739,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/310781"
   },
   {
-   "id": "OR-2007-cb0158",
+   "id": "OR-2007-702cf2",
    "titol": "Ordenança núm. 25, reguladora de la tinença d'animals de companyia",
    "data": "2007-08-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_017_020.pdf&2c1e9adcd8d9f6ca3787fe2b6b924452b693baea7757b630edb9f8baf1d2eece",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_017_020.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1748,7 +1750,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_017_020.pdf&2c1e9adcd8d9f6ca3787fe2b6b924452b693baea7757b630edb9f8baf1d2eece (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_017_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_017_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

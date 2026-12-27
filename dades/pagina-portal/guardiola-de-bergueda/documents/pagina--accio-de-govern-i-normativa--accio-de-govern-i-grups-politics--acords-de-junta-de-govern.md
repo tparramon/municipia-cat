@@ -6,16 +6,26 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08099"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/guardioladebergueda/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-11-11"
+data: "2026-12-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 813
+paraules: 873
 extraccio: "html"
 motor: "6"
 ---
 Els documents publicats per aquest ens han sigut degudament anonimitzats per la seva publicació al portal de transparència.
 
 Actes Junta Govern Local any 2026
+
+- [ACTA DE JUNTA DE GOVERN 2026-0033](https://transparencia.bergueda.cat/guardiola/junta_govern/2026/ACTA DE JUNTA DE GOVERN 2026-0033.pdf)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0032](https://transparencia.bergueda.cat/guardiola/junta_govern/2026/ACTA DE JUNTA DE GOVERN 2026-0032.pdf)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0031](https://transparencia.bergueda.cat/guardiola/junta_govern/2026/ACTA DE JUNTA DE GOVERN 2026-0031.pdf)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0030](https://transparencia.bergueda.cat/guardiola/junta_govern/2026/ACTA DE JUNTA DE GOVERN 2026-0030.pdf)
+
+- [ACTA DE JUNTA DE GOVERN 2026-0029](https://transparencia.bergueda.cat/guardiola/junta_govern/2026/ACTA DE JUNTA DE GOVERN 2026-0029.pdf)
 
 - [ACTA DE JUNTA DE GOVERN 2026-0028](https://transparencia.bergueda.cat/guardiola/junta_govern/2026/ACTA DE JUNTA DE GOVERN 2026-0028.pdf)
 

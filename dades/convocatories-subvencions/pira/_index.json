@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "43107",
+  "nom": "Pira",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://pira.altanet.org",
+  "slug_portal": "pira"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/pira/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 12,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2021-02b1fb",
+   "titol": "Ajuts a persones treballadores autònomes i petites empreses, famílies vulnerables i establiments de restauració (COVID-19)",
+   "data": "2021-03-23",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210323&anyp=2021&num=02417&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210323&anyp=2021&num=02417&v=i",
+   "fitxer": "documents/CS-2021-02b1fb.md",
+   "pagines": 11,
+   "paraules": 3952,
+   "sha256": "56c6763293e75ee3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/11242529"
+  },
+  {
+   "id": "CS-2021-0f0f2a",
+   "titol": "Ajuts a persones treballadores autònomes i petites empreses, famílies vulnerables i establiments de restauració (COVID-19) — Aprovació inicial (BOPT 0)",
+   "data": "2021-02-03",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210203&anyp=2021&num=00651&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210203&anyp=2021&num=00651&v=i",
+   "fitxer": "documents/CS-2021-0f0f2a.md",
+   "pagines": 1,
+   "paraules": 228,
+   "sha256": "c4bc7426a0d638dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/11242529"
+  }
+ ]
+}

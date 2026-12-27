@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17166"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/santjordidesvalls/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 449
+paraules: 509
 extraccio: "html"
 motor: "6"
 ---
@@ -56,3 +56,9 @@ Consulta a continuació el [text íntegre de les ordenances fiscals aprovades](h
 - [Ordenança Fiscal número 20. Reguladora de la tinença d’animals de companyia de Sant Jordi Desvalls.](https://seu-e.cat/documents/3859387/20332017/OF20.pdf/6b69dcad-a8e3-460d-acad-8f4f0ee36048)
 
 - [Ordenança Fiscal número 21 Reguladora de la taxa per la cessió temporal de quotes de participació de les instal·lacions solars fotovoltaiques municipals.](https://seu-e.cat/documents/3859387/20332017/OF21.pdf/75d96ebe-395e-4d49-ae60-c3239aaca65e)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22597214) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-10-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20399272) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-10-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18383956) | True |

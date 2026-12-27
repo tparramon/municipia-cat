@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/camarles/govern-obert-i-transparencia/gestio-econ
 data: "2024-03-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 29
+paraules: 162
 extraccio: "html"
 motor: "6"
 ---
@@ -24,3 +24,17 @@ motor: "6"
 MES INFORMACIÓ AL SEGÜENT ENLLAÇ:
 
 - [Tribunal de Cuentas](http://www.rendiciondecuentas.es/es/consultadeentidadesycuentas/buscarCuentas/index.html)
+
+| ANY | COMPLIMENT_OBJECTIUS | IMPORT_BALANC_NO_FINANCER | REMISSIO_INFORMACIO | DATA_REMISSIO |
+| --- | --- | --- | --- | --- |
+| 2024 | Compleix | 1095946.05 | Sí | 2025-10-16T00:00:00 |
+| 2023 | Capacitat de finançament | 303473.39 | Sí | 2024-11-05T00:00:00 |
+| 2022 | Capacitat de finançament | 188677.42 | Sí | 2023-11-07T00:00:00 |
+| 2021 | Necessitat de finançament |  | No |  |
+| 2020 | Desconegut |  | No |  |
+| 2019 | Desconegut |  | No |  |
+| 2018 | Desconegut |  | No |  |
+| 2017 | Desconegut |  | No |  |
+| 2016 | Desconegut |  | No |  |
+| 2015 | Desconegut |  | No |  |
+| 2025 | Desconegut |  | No |  |

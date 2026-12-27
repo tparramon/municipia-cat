@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/castellfollitderiubregos/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 5,
   "amb_text": 4,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 22,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CS-2026-d9db1d",
@@ -42,7 +44,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2025-c896fb",
@@ -60,7 +63,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2022-8c5e58",
@@ -78,7 +82,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2020-74188b",
@@ -96,7 +101,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   },
   {
    "id": "CS-2020-852cd7",
@@ -114,7 +120,8 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
-   "motor": "3"
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

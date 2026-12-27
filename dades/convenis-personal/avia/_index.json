@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "08011",
+  "nom": "Avià",
+  "comarca": "Berguedà",
+  "provincia": "Barcelona",
+  "web": "https://www.avia.cat",
+  "slug_portal": "avia"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/avia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2024-094197",
+   "titol": "Ajuntament d'Avià, empleats públics",
+   "data": "2024-12-11",
+   "url": "http://bop.diba.cat/anunci/3705422",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3705422",
+   "fitxer": "documents/CV-2024-094197.md",
+   "pagines": 8,
+   "paraules": 4069,
+   "sha256": "edf578faf0cefb18",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18557735"
+  }
+ ]
+}

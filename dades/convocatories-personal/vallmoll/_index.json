@@ -14,18 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vallmoll/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 61,
-  "amb_text": 57,
+  "total": 62,
+  "amb_text": 58,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 188,
-  "ocr": 1
+  "pagines": 206,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "CP-2026-c75279",
+   "titol": "1 plaça d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-12-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368023",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368023",
+   "fitxer": "documents/CP-2026-c75279.md",
+   "pagines": 18,
+   "paraules": 7648,
+   "sha256": "a287fa528358f3e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22085820"
+  },
   {
    "id": "CP-2026-4d8176",
    "titol": "1 plaça d'Arquitecte",

@@ -29,7 +29,7 @@
    }
   ]
  },
- "revisat": "2026-12-26",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 8,
@@ -49,25 +49,6 @@
   "pagines_pdf": 126
  },
  "documents": [
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--14e379",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17188",
-   "titol": "Edicte projecte de reparcel",
-   "url": "https://laselvademar.eadministracio.cat/preview-document/16f3c871-63ad-4d52-b6d4-4f700690214b",
-   "data": null,
-   "dins_de": "https://laselvademar.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 145,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "0f951a8b0fad7c8383587a0a3799278b2b4e44fc41871804a62730d77be647c5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--14e379.md"
-  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--89364f",
    "classe": "document",
@@ -107,23 +88,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--972f68.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--569d0a",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--14e379",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "17188",
-   "titol": "20251218_Uns altres_614-3c_PAU Carrer de Baix_rsd_compressed",
-   "url": "https://laselvademar.eadministracio.cat/preview-document/9034b545-b23c-4893-9e1a-f849cbdad74f",
+   "titol": "Edicte projecte de reparcel",
+   "url": "https://laselvademar.eadministracio.cat/preview-document/16f3c871-63ad-4d52-b6d4-4f700690214b",
    "data": null,
    "dins_de": "https://laselvademar.eadministracio.cat/transparency/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 28834,
-   "pagines": 98,
+   "paraules": 145,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "72f4fbc617fa95e21deea4981860245effde3841be37b029a3d3011729210058",
+   "sha256": "0f951a8b0fad7c8383587a0a3799278b2b4e44fc41871804a62730d77be647c5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--569d0a.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--14e379.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--547ad1",
@@ -164,6 +145,44 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ad4f65.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--83bbe1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17188",
+   "titol": "edicte projecte urbanització",
+   "url": "https://laselvademar.eadministracio.cat/preview-document/f0d77392-8015-4a4a-81dd-dda829df9467",
+   "data": null,
+   "dins_de": "https://laselvademar.eadministracio.cat/transparency/64eddcbd-ad20-47fb-86dc-9bd97292e814/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 172,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a19c32c3a7dada76aec919b03837737fb8ee29bde1dd218fc9b78a51cdcc4676",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--83bbe1.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--569d0a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17188",
+   "titol": "20251218_Uns altres_614-3c_PAU Carrer de Baix_rsd_compressed",
+   "url": "https://laselvademar.eadministracio.cat/preview-document/9034b545-b23c-4893-9e1a-f849cbdad74f",
+   "data": null,
+   "dins_de": "https://laselvademar.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 28834,
+   "pagines": 98,
+   "extraccio": "text-natiu",
+   "sha256": "72f4fbc617fa95e21deea4981860245effde3841be37b029a3d3011729210058",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--569d0a.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9df408",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -182,25 +201,6 @@
    "avisos": "1 de 13 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9df408.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--83bbe1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "17188",
-   "titol": "edicte projecte urbanització",
-   "url": "https://laselvademar.eadministracio.cat/preview-document/f0d77392-8015-4a4a-81dd-dda829df9467",
-   "data": null,
-   "dins_de": "https://laselvademar.eadministracio.cat/transparency/64eddcbd-ad20-47fb-86dc-9bd97292e814/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 172,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a19c32c3a7dada76aec919b03837737fb8ee29bde1dd218fc9b78a51cdcc4676",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--83bbe1.md"
   }
  ],
  "pendents": 0

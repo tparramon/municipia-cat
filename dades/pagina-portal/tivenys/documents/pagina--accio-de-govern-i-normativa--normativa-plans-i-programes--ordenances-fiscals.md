@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43149"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/tivenys/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 14329
+paraules: 14389
 extraccio: "html"
 motor: "6"
 ---
@@ -1160,3 +1160,9 @@ Pel que respecta a les infraccions i sancions tributàries que, en relació a la
 DISPOSICIÓ FINAL.
 
 La present Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió celebrada el 13 de març de 2003 i que regirà des del dia 1 de gener de 2003.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22709213) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-05-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20402615) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-07-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18891990) | True |

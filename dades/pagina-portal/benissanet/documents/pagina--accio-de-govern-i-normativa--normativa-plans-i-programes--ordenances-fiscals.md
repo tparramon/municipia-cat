@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43026"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/benissanet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 453
+paraules: 513
 extraccio: "html"
 motor: "6"
 ---
@@ -76,3 +76,9 @@ motor: "6"
 - [Descarrega REGULADORA DE LA TAXA PER RETIRADA DE VEHICLES ABANDONATS O ESTACIONATS DEFECTUOSAMENT O ABUSIVAMENT EN UN ESPAI DE LA VIA PÚBLICA DESTINAT A GUAL Article 1r](https://seu-e.cat/documents/28931/0/REGULADORA+DE+LA+TAXA+PER+RETIRADA+DE+VEHICLES+ABANDONATS+O+ESTACIONATS+DEFECTUOSAMENT+O+ABUSIVAMENT+EN+UN+ESPAI+DE+LA+VIA+P%C3%9ABLICA+DESTINAT+A+GUAL+Article+1r/456a5bca-0d1a-49ed-848a-e3c12cc6c70b)
 
 - [Descarrega ORDENANÇA FISCAL NUMERO 39](https://seu-e.cat/documents/28931/0/ORDENAN%C3%87A+FISCAL+NUMERO+39/e0ef46db-f163-4e40-a178-33c0d966b9fe)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22322362) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-05-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21385635) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-10-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18359993) | True |

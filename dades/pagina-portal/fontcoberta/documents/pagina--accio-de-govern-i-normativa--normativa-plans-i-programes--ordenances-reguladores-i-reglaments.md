@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17071"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/fontcoberta/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-14"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 331
+paraules: 691
 extraccio: "html"
 motor: "6"
 ---
@@ -52,3 +52,28 @@ motor: "6"
 - [Ordenança núm. 20](https://seu-e.cat/documents/977808/5170371/N%C3%BAm+20+Llar+d%27infants+2020.docx.pdf/57f58fb7-7df3-46b0-8538-1cab9e2e17c3)[ ](https://seu-e.cat/documents/977808/5170371/N%C3%BAm.+13+Preus+P%C3%BAblics.docx/6264c3c3-4e7f-4a33-bfbb-ff26bafbcc92)- Reguladora de la taxa derivada de la prestació del servei municipal de la llar d'infants (en vigor del 01/09/2019)
 
 - [Ordenança núm. 21](https://seu-e.cat/documents/977808/5170371/ORDENAN%C3%87A+REGULADORA+DE+LA+NETEJA+DE+SOLARS+I+TERRENYS.docx.pdf/150231d1-bab3-4985-91f6-436021a8bbb6) - Ordenança 21
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Planejament urbanístic | 2026-02-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7267155) | True |
+| Pla director del servei municipal d'abastament d'aigua | 2024-07-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17820733) | True |
+| Reglament d'ús de la zona esportiva, pavelló i camp de futbol | 2024-02-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11544190) | True |
+| Reglament del correcte ús i funcionament de la piscina municipal | 2022-03-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9609759) | True |
+| Ordenança reguladora de la neteja de solars i terrenys | 2021-01-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11162253) | True |
+| Reglament del cementiri municipal | 2019-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/325209) | True |
+| Reglament per al bon funcionament del casal de la gent gran | 2016-06-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6357749) | True |
+| Reglament d'ús del local social Escola Vella de Fontcoberta i Vilavenut | 2015-11-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6219429) | True |
+| Reglament del mercat setmanal | 2014-03-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/451060) | True |
+| Reglament del mercat de segona mà | 2014-03-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/451061) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2013-08-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/110203) | True |
+| Reglament del registre municipal d'unions estables de parelles de fet | 2010-08-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/360479) | True |
+| Pla de protecció civil per a inundacions (INUNCAT) | 2010-04-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/354569) | True |
+| Reglament de l'escola vella de Fontcoberta i Vilavenut | 2008-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/325213) | True |
+| Pla de protecció civil per a nevades (NEUCAT) | 2008-11-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/318951) | True |
+| Reglament d'usos del local polivalent (pavelló) | 2008-08-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/306388) | True |
+| Ordenança sobre els locals de pública concurrència on s'exerceix la prostitució | 2005-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/77081) | True |
+| Pla de protecció civil municipal | 2005-08-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/164547) | True |
+| Reglament per a l'ús de la llengua catalana | 2005-07-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/163343) | True |
+| Ordenança reguladora de l'aplicació de fems i purins | 2004-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/139188) | True |
+| Ordenança de policia, bon govern i circulació | 2004-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/139189) | True |
+| Ordenança municipal de tinença d'animals | 2002-07-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/31675) | True |

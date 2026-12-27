@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 434
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Detall dels Decrets de personal de l'Ajuntament del Pla del Penedès.
 

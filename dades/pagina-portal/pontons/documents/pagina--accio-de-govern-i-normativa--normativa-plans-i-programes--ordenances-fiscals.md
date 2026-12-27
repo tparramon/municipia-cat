@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08168"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/pontons/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 92
+paraules: 152
 extraccio: "html"
 motor: "6"
 ---
@@ -50,3 +50,9 @@ motor: "6"
 [Ordenanca nº 18 TAXA CEMENTIRI](https://seu-e.cat/documents/2942637/0/ORDENAN%C3%87A+18+TAXA+CEMENTIRI.pdf/3d2da1ef-545c-40b1-b16d-3490259700e5)
 
 [Ordenança nº 19 MATERIAL AJUNTAMENT](https://seu-e.cat/documents/2942637/0/ORDENAN%C3%87A+19+MATERIAL+AJUNTAMENT.pdf/f7b0bfa9-3fb0-4373-b349-5b422a928861)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22489254) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20508147) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18364205) | True |

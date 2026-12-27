@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/esterrianeu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2025,
    2027
   ],
-  "pagines": 13,
-  "publicacions": 7,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "pagines": 22,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2024,
@@ -312,6 +312,88 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ee65ef",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 65, taxa per aprofitament especial pels particulars dels serveis, materials i béns de propietat municipal (BOPL 245)",
+   "data": "2026-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010986.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010986.pdf",
+   "fitxer": "documents/OF-2026-ee65ef.md",
+   "pagines": 5,
+   "paraules": 1971,
+   "sha256": "834c38a36ba804fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22445005",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "65"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 65, taxa per aprofitament especial pels particulars dels serveis, materials i béns de propietat municipal",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6917ad",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 12, taxa pel servei de llar d'infants (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011065.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011065.pdf",
+   "fitxer": "documents/OF-2026-6917ad.md",
+   "pagines": 4,
+   "paraules": 1196,
+   "sha256": "9a132ee13d4a19c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22445005",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa pel servei de llar d'infants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
     }
    }
   }

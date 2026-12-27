@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santguimdefreixenet/govern-obert-i-transparencia/
 data: "2019-03-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 6220
+paraules: 6290
 extraccio: "html"
 motor: "6"
 ---
@@ -43,6 +43,7 @@ ALCALDE-PRESIDENT
 
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ple | 8 | 17-12-2026 | 19:30 | Ajuntament de Sant Guim de Freixenet | Extraordinària | A) PART RESOLUTIVA Expedient 266/2024. Aprovació provisional de modificacions puntuals de les NNSS de SantGuim de Freixenet en els àmbits de les unitats d'actuació UA-4 i UA-9 mitjançant text refós Expedient 326/2026. Pressupost 2027 B) ACTIVITAT DE CONTROL No hi ha assumptes C) PRECS I PREGUNTES No hi ha assumptes |  |
 | Ple | 7 | 02-11-2026 | 14:00 | Ajuntament de Sant Guim de Freixenet | Extraordinària | A) PART RESOLUTIVA Sorteig membres mesa electoral eleccions a les Corts Generals B) ACTIVITAT DE CONTROL No hi ha assumptes C) PRECS I PREGUNTES No hi ha assumptes |  |
 | Ple | 6 | 29-10-2026 | 20:30 | Ajuntament de Sant Guim de Freixenet | Ordinària | A) PART RESOLUTIVA 1. Presa possessió del Sr. Josep Ninot com a regidor 2. APROVACIÓ DE LES ACTES ANTERIORS 3. Expedient 375/2026. Modificació de Crèdits 5/2026 4. Expedient 324/2026. PROPOSTA DE MODIFICACIÓ D’ORDENANCES FISCALS EXERCICI 2027 5. Expedient 276/2026. Acceptació cessió gratuïta d'un immoble per part l'Entitat local menor deFreixenet 6. Expedient 199/2026. Acceptacció la cessió d’ús a precari per part de la Diputació de Lleida de l’objecte de l’obra d’adequació d’itineraris pedalables i millora del ferm Sant Guim de Freixenet, Estaràs i les Oluges 7. Expedient 259/2026. Rectificar i actualitzar l’inventari municipal de béns i drets a 31 de desembre de 2025 8. Expedient 21/2026. Aprovació del Pla local de joventut 2027-2031 del municipi de Sant Guim de Freixenet 9. Expedient 351/2025. Aprovació inicial del Pla de delimitació per la prevenció d'incendis del municipi de Sant Guim de Freixenet 10. Expedient 378/2026. Moció per a l'impuls d'un pacte d'estat per la dependència i les cures 11. Manifest del mil·lenari de les assemblees de Pau i Treva 12. Resolució mesures prevenció incendis zones de muntanya B) ACTIVITAT DE CONTROL 13. Expedient 339/2026. Informe 13/2026, Compte general de les corporacions locals, exercici 2024- Sindicatura de Comptes 14. Decrets d'Alcaldia 15. Informes de l'Alcaldia C) PRECS I PREGUNTES No hi ha assumptes |  |
 | 5 | 5 | 14-09-2026 | 14.30 | Ajuntament de Sant Guim de Freixenet | Extraordinària | A) PART RESOLUTIVA Expedient 312/2026. Presa conneixement defunció del Regidor Josep Mercadé Mateu Expedient 328/2026. Denominació la sala d'exposicions del Sindicat com a Josep Mercadé Mateu Expedient 327/2026. Modificació de Crèdits 4/2026 B) ACTIVITAT DE CONTROL No hi ha assumptes C) PRECS I PREGUNTES No hi ha assumptes |  |

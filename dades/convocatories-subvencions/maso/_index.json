@@ -14,38 +14,38 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/lamaso/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-26",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 1,
-  "amb_text": 0,
-  "sense_document": 1,
+  "amb_text": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 0,
+  "pagines": 9,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2026-24e992",
+   "id": "CS-2026-2aeb61",
    "titol": "Pla estratègic de subvencions",
    "data": "2026-02-23",
-   "url": "https://cido.diba.cat/subvencions/21131325",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356792",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356792",
+   "fitxer": "documents/CS-2026-2aeb61.md",
+   "pagines": 9,
+   "paraules": 2943,
+   "sha256": "5c047b2c03cc3853",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/21131325"
   }
  ]
 }

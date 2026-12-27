@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 1429
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Les primeres dades que tenim ens fa pensar que aquests indrets foren ja poblats en la prehistòria; aquestes dades són petites eines de sílex, forns rudimentaris, etc.
 

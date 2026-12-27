@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/riberadurgellet/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 218,
-  "amb_text": 218,
+  "amb_text": 217,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 245,
-  "ocr": 2
+  "errors": 1,
+  "pagines": 244,
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-52de16",
@@ -3580,23 +3582,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326757"
   },
   {
-   "id": "PR-2009-dafb5d",
-   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de modificació pressupostària — 1/08 (BOPL 10)",
+   "id": "PR-2009-cb4fbe",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de romanent de crèdit — 1/08 (BOPL 10)",
    "data": "2009-01-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090120/BOPL_20090120_037_037.pdf&6d3dc39b377cbcd2b5245fc50519191ef1a695e38361a575d93cd2007b1a5be8",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_01_20090120_BOPL_20090120_037_037.pdf",
-   "fitxer": "documents/PR-2009-dafb5d.md",
-   "pagines": 1,
-   "paraules": 1052,
-   "sha256": "668f5089ac7ab711",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090120/BOPL_20090120_037_037.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090120/BOPL_20090120_037_037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/01/20090120/BOPL_20090120_037_037.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/301377"
+   "fitxa": null
   },
   {
    "id": "PR-2008-f7edf7",

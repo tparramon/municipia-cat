@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17101"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/massanes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 124
+paraules: 170
 extraccio: "html"
 motor: "6"
 ---
@@ -46,3 +46,8 @@ motor: "6"
 [ORD. FISCAL NÚM. 16 - PREU PÚBLIC WIFI MUNICIPAL](https://seu-e.cat/documents/4762797/18660089/ORD+FISCAL+16+WIFI/b9cbd1bd-6c29-4917-b39d-4530d25ecb13)
 
 [ORD. FISCAL NÚM. 17 - PREVENCIÓ I CONTROL AMBIENTAL](https://seu-e.cat/documents/4762797/18660089/ORD+FISCAL+17+PREVENCIO+I+CONTROL+AMBIENTAL/510cf206-c3bf-48a2-8510-c93377d4faa2)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22453119) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-06-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18332817) | True |

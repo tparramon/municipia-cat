@@ -73,7 +73,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 114,
@@ -151,25 +151,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5a2232.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b56f13",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43068",
-   "titol": "Ordenança contra la contaminació odorífera",
-   "url": "https://godall.eadministracio.cat/preview-document/312bc15f-74da-4470-8d23-e27e043a4ccd",
-   "data": null,
-   "dins_de": "https://godall.eadministracio.cat/transparency/e3b09c75-45d1-4c2d-a134-ebdc76683f98/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 8237,
-   "pagines": 21,
-   "extraccio": "text-natiu",
-   "sha256": "62cc40f8d043ac120a360a75746f90d577c22254e423c892efe31a94835796d6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b56f13.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ef9605",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -206,6 +187,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ed9313.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b56f13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43068",
+   "titol": "Ordenança contra la contaminació odorífera",
+   "url": "https://godall.eadministracio.cat/preview-document/312bc15f-74da-4470-8d23-e27e043a4ccd",
+   "data": null,
+   "dins_de": "https://godall.eadministracio.cat/transparency/e3b09c75-45d1-4c2d-a134-ebdc76683f98/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8237,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "62cc40f8d043ac120a360a75746f90d577c22254e423c892efe31a94835796d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b56f13.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--32a92e",
@@ -361,26 +361,6 @@
    "avisos": "62 de 525 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4838de.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a58b21",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "43068",
-   "titol": "00_Projecte Casa Abadia 2n pis",
-   "url": "https://godall.eadministracio.cat/preview-document/9ec501a9-6d07-4035-9f72-234521ca2e6a",
-   "data": null,
-   "dins_de": "https://godall.eadministracio.cat/transparency/8678273c-ad9c-4269-935f-e933265753f7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 211229,
-   "pagines": 352,
-   "extraccio": "mixt",
-   "sha256": "7c076e10b8e8dced7400443e5aa6eb1db567d9558eadfdd67bf43956eab79c9b",
-   "format": "pdf",
-   "avisos": "3 de 352 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a58b21.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e0bc70",
@@ -580,6 +560,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7a9518.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a58b21",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43068",
+   "titol": "00_Projecte Casa Abadia 2n pis",
+   "url": "https://godall.eadministracio.cat/preview-document/9ec501a9-6d07-4035-9f72-234521ca2e6a",
+   "data": null,
+   "dins_de": "https://godall.eadministracio.cat/transparency/8678273c-ad9c-4269-935f-e933265753f7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 211229,
+   "pagines": 352,
+   "extraccio": "mixt",
+   "sha256": "7c076e10b8e8dced7400443e5aa6eb1db567d9558eadfdd67bf43956eab79c9b",
+   "format": "pdf",
+   "avisos": "3 de 352 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a58b21.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--71bfc3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -618,25 +618,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5cc49e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--29aa1b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43068",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://godall.eadministracio.cat/preview-document/ade91b31-52a3-4820-b1d8-ff0e2d8f6599",
-   "data": null,
-   "dins_de": "https://godall.eadministracio.cat/transparency/0f82ffbe-b74f-43da-918a-f4a022e8114d/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 225,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "4f99931533a4a237c2ae2bdaf9b83d94fb25c1f4efe57fb55d7d9685a519b72b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--29aa1b.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d368c5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -673,6 +654,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--77d3c5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--29aa1b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43068",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://godall.eadministracio.cat/preview-document/ade91b31-52a3-4820-b1d8-ff0e2d8f6599",
+   "data": null,
+   "dins_de": "https://godall.eadministracio.cat/transparency/0f82ffbe-b74f-43da-918a-f4a022e8114d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 225,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4f99931533a4a237c2ae2bdaf9b83d94fb25c1f4efe57fb55d7d9685a519b72b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--29aa1b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c52912",
@@ -1094,25 +1094,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--928235.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e3d6b3",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43068",
-   "titol": "ACTA DEL PLE 2024-0001 [Esborrany d&#039;acta]",
-   "url": "https://godall.eadministracio.cat/preview-document/1ee472e7-8a34-4cd2-977e-76e0085e7cb4",
-   "data": null,
-   "dins_de": "https://godall.eadministracio.cat/transparency/b7d95d56-e926-47bc-b6e0-e376516313b9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4031,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "4318741b47ebb33ed6d310bfb8655be21bec5cedd571b7cee892763492fa9a96",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e3d6b3.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a104b2",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1246,6 +1227,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cc9192.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e3d6b3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43068",
+   "titol": "ACTA DEL PLE 2024-0001 [Esborrany d&#039;acta]",
+   "url": "https://godall.eadministracio.cat/preview-document/1ee472e7-8a34-4cd2-977e-76e0085e7cb4",
+   "data": null,
+   "dins_de": "https://godall.eadministracio.cat/transparency/b7d95d56-e926-47bc-b6e0-e376516313b9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4031,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "4318741b47ebb33ed6d310bfb8655be21bec5cedd571b7cee892763492fa9a96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e3d6b3.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9f1431",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1322,25 +1322,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a81225.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--87b196",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43068",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://godall.eadministracio.cat/preview-document/c5a853be-039f-4bdb-9520-79043ee4f786",
-   "data": null,
-   "dins_de": "https://godall.eadministracio.cat/transparency/90c810be-3ab8-439b-a99f-025a77af8f73/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 133,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "27f5eadc570809514fd23550e6875dabe0f6ff3e86ea98659bc70b39fd935df2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--87b196.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7e3761",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1360,6 +1341,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7e3761.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--87b196",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43068",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://godall.eadministracio.cat/preview-document/c5a853be-039f-4bdb-9520-79043ee4f786",
+   "data": null,
+   "dins_de": "https://godall.eadministracio.cat/transparency/90c810be-3ab8-439b-a99f-025a77af8f73/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 133,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "27f5eadc570809514fd23550e6875dabe0f6ff3e86ea98659bc70b39fd935df2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--87b196.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--53aac8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -1377,25 +1377,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--53aac8.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--40eeca",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "43068",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://godall.eadministracio.cat/preview-document/2404357b-4714-4173-ae35-345c0be8d40a",
-   "data": null,
-   "dins_de": "https://godall.eadministracio.cat/transparency/90c810be-3ab8-439b-a99f-025a77af8f73/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 162,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "abb47b015a63534a65720ae4b642e61aae16bd7cd50f65b2469d730bc4fd2301",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--40eeca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6947c3",
@@ -1453,6 +1434,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5f70d2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--40eeca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "43068",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://godall.eadministracio.cat/preview-document/2404357b-4714-4173-ae35-345c0be8d40a",
+   "data": null,
+   "dins_de": "https://godall.eadministracio.cat/transparency/90c810be-3ab8-439b-a99f-025a77af8f73/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "abb47b015a63534a65720ae4b642e61aae16bd7cd50f65b2469d730bc4fd2301",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--40eeca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e91e84",
@@ -1702,25 +1702,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--de2fa7.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9d8962",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43068",
-   "titol": "ACTA DE JUNTA DE GOVERN 2023-0010 [Esborrany d&#039;acta]",
-   "url": "https://godall.eadministracio.cat/preview-document/ca1549f8-f9e7-46d1-bcbe-7057e7703857",
-   "data": null,
-   "dins_de": "https://godall.eadministracio.cat/transparency/76733b15-2a43-496a-8d79-50a3f342fc3b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 210,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "44c31934249b7f2a2a8c29f6467906a038bdb820c98bd19a79c4c82b0dfb333a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9d8962.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7d2dd0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1738,6 +1719,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7d2dd0.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9d8962",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43068",
+   "titol": "ACTA DE JUNTA DE GOVERN 2023-0010 [Esborrany d&#039;acta]",
+   "url": "https://godall.eadministracio.cat/preview-document/ca1549f8-f9e7-46d1-bcbe-7057e7703857",
+   "data": null,
+   "dins_de": "https://godall.eadministracio.cat/transparency/76733b15-2a43-496a-8d79-50a3f342fc3b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 210,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "44c31934249b7f2a2a8c29f6467906a038bdb820c98bd19a79c4c82b0dfb333a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9d8962.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--deb3de",
@@ -2026,25 +2026,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--660de3.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5b25fc",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43068",
-   "titol": "ACTA DE JUNTA DE GOVERN 2024-0010 [Esborrany d&#039;acta]",
-   "url": "https://godall.eadministracio.cat/preview-document/f4d4b0bd-b046-47cf-ae85-c4209ed1643f",
-   "data": null,
-   "dins_de": "https://godall.eadministracio.cat/transparency/76733b15-2a43-496a-8d79-50a3f342fc3b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 379,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "374ef454c17184baca66b6c317aeb2d5c3bf8aee5974a2ea19f2a9fa986376cf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5b25fc.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--951727",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -2235,6 +2216,25 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5b25fc",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43068",
+   "titol": "ACTA DE JUNTA DE GOVERN 2024-0010 [Esborrany d&#039;acta]",
+   "url": "https://godall.eadministracio.cat/preview-document/f4d4b0bd-b046-47cf-ae85-c4209ed1643f",
+   "data": null,
+   "dins_de": "https://godall.eadministracio.cat/transparency/76733b15-2a43-496a-8d79-50a3f342fc3b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 379,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "374ef454c17184baca66b6c317aeb2d5c3bf8aee5974a2ea19f2a9fa986376cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5b25fc.md"
   }
  ],
  "pendents": 12

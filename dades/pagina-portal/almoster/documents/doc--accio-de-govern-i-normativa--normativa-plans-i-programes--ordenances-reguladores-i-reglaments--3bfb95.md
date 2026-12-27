@@ -1,0 +1,52 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3bfb95"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "43011"
+titol: "Ordenança reguladora del servei de cementiri — Aprovació inicial (DOGC 8286)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=888036&type=01&language=ca_ES"
+data: "2020-12-03"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=888036&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/normativa_local/10762248"
+pagines: 1
+paraules: 205
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8286 - 3.12.2020 
+
+CVE-DOGC-A-20335051-2020 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT D'ALMOSTER** 
+
+### **ANUNCI sobre aprovació inicial de l'Ordenança reguladora del cementiri municipal.** 
+
+L'Ajuntament, en sessió plenària ordinària de data 1 d'octubre de 2020 , va aprovar inicialment l'acord de l'Ordenança Municipal reguladora del cementiri municipal i, en compliment del que es disposa en els articles 49 i 70.2 de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local, i en l'article 133.2 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques, se sotmet l'expedient a informació pública pel termini de trenta dies, a comptar des de l'endemà de la darrera publicació , perquè pugui ser examinat i, si escau, es formulin les reclamacions o suggeriments que s'estimin convenients. 
+
+Si transcorregut aquest termini no s'haguessin presentat reclamacions o suggeriments al Reglament aprovat provisionalment s'entendrà definitivament aprovat. 
+
+Almoster, 16 d'octubre de 2020 
+
+Àngel Xifré Arroyo 
+
+Alcalde 
+
+(20.335.051) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+

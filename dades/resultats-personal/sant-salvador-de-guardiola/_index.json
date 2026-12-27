@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santsalvadordeguardiola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 59,
-  "amb_text": 28,
-  "sense_document": 4,
+  "amb_text": 29,
+  "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 27,
-  "pagines": 130,
-  "ocr": 6
+  "pagines": 132,
+  "ocr": 6,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2025-c2fe15",
@@ -202,19 +204,19 @@
    "titol": "3 places de Tècnic mitjà - mestre d'educació infantil — Oferta pública (BOPB 0)",
    "data": "2022-05-27",
    "url": "http://bop.diba.cat/anuncio/3246889",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3246889",
+   "fitxer": "documents/RP-2022-01ceac.md",
+   "pagines": 2,
+   "paraules": 823,
+   "sha256": "d7615e04e84ec358",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14109522"
   },
   {
    "id": "RP-2021-77e208",

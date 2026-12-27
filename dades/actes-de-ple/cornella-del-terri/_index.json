@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/cornelladelterri/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 192,
   "amb_text": 192,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 2942,
-  "ocr": 5
+  "ocr": 5,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-525b51",
@@ -369,25 +371,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-b653d5",
-   "titol": "Acta del Ple extraordinària del 7 de novembre de 2023",
-   "data": "2023-11-07",
-   "url": "https://media.seu-e.cat/acteca/1705610007/2023/ca1362f6-80a6-425b-aadb-d66284695c2d/14-2023%20PLE%20EXTRAORDINARI%207%20NOVEMBRE.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1705610007/2023/ca1362f6-80a6-425b-aadb-d66284695c2d/14-2023%20PLE%20EXTRAORDINARI%207%20NOVEMBRE.pdf",
-   "fitxer": "documents/AP-2023-b653d5.md",
-   "pagines": 4,
-   "paraules": 1747,
-   "sha256": "060dd5bbaafd17b7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 4,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2023-1add32",
    "titol": "Acta del Ple extraordinària del 7 de novembre de 2023",
    "data": "2023-11-07",
@@ -403,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-b653d5",
+   "titol": "Acta del Ple extraordinària del 7 de novembre de 2023",
+   "data": "2023-11-07",
+   "url": "https://media.seu-e.cat/acteca/1705610007/2023/ca1362f6-80a6-425b-aadb-d66284695c2d/14-2023%20PLE%20EXTRAORDINARI%207%20NOVEMBRE.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1705610007/2023/ca1362f6-80a6-425b-aadb-d66284695c2d/14-2023%20PLE%20EXTRAORDINARI%207%20NOVEMBRE.pdf",
+   "fitxer": "documents/AP-2023-b653d5.md",
+   "pagines": 4,
+   "paraules": 1747,
+   "sha256": "060dd5bbaafd17b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": null
   },
@@ -1927,25 +1929,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2017-4dcd9a",
-   "titol": "Acta del Ple ordinària del 9 de gener de 2017",
-   "data": "2017-01-09",
-   "url": "https://media.seu-e.cat/acteca/1705610007/2017/ef500fd4-4e03-46e2-b2df-d0000524f415/ACTA%20JGL%209%20gener.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/1705610007/2017/ef500fd4-4e03-46e2-b2df-d0000524f415/ACTA%20JGL%209%20gener.pdf",
-   "fitxer": "documents/AP-2017-4dcd9a.md",
-   "pagines": 5,
-   "paraules": 2050,
-   "sha256": "7f029ba84db51d03",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 5,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2017-2a82b7",
    "titol": "Acta del Ple ordinària del 9 de gener de 2017",
    "data": "2017-01-09",
@@ -1961,6 +1944,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2017-4dcd9a",
+   "titol": "Acta del Ple ordinària del 9 de gener de 2017",
+   "data": "2017-01-09",
+   "url": "https://media.seu-e.cat/acteca/1705610007/2017/ef500fd4-4e03-46e2-b2df-d0000524f415/ACTA%20JGL%209%20gener.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1705610007/2017/ef500fd4-4e03-46e2-b2df-d0000524f415/ACTA%20JGL%209%20gener.pdf",
+   "fitxer": "documents/AP-2017-4dcd9a.md",
+   "pagines": 5,
+   "paraules": 2050,
+   "sha256": "7f029ba84db51d03",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
    "motor": "3",
    "fitxa": null
   },

@@ -1,0 +1,190 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c33466"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+municipi: "08127"
+titol: "Desembre"
+url: "https://seu-e.cat/documents/720124/16266389/export_table_79271345+-+decembre+2022.xlsx/ef390a46-0c62-4e6c-a34e-13e51b8ff27d"
+data: "2022"
+pdf: "https://seu-e.cat/documents/720124/16266389/export_table_79271345+-+decembre+2022.xlsx/ef390a46-0c62-4e6c-a34e-13e51b8ff27d"
+pagines: 1
+paraules: 1367
+extraccio: "xlsx"
+motor: "6"
+---
+Document | Data | Número | Descripció
+
+1. Dec aprovació relació factures f/2022/117 o/2022/117 30122022 | 30/12/2022 | 2022DECR001079 | DEC APROVACIO RELACIO FACTURES F/2022/117 O/2022/117 30122022
+
+2. Dec aprovació relació factures f/2022/107 o/2022/107 27122022 | 29/12/2022 | 2022DECR001078 | DEC APROVACIO RELACIO FACTURES F/2022/107 O/2022/107 27122022
+
+3. Dec aprovació relació factures f/2022/108 o/2022/108 28122022 | 29/12/2022 | 2022DECR001077 | DEC APROVACIO RELACIO FACTURES F/2022/108 O/2022/108 28122022
+
+4. Dec aprovació relació factures f/2022/109 o/2022/109 28122022 | 29/12/2022 | 2022DECR001076 | DEC APROVACIO RELACIO FACTURES F/2022/109 O/2022/109 28122022
+
+5. Dec aprovació relació factures f/2022/112 o/2022/112 29122022 | 29/12/2022 | 2022DECR001075 | DEC APROVACIO RELACIO FACTURES F/2022/112 O/2022/112 29122022
+
+6. Dec aprovació relació factures f/2022/114 o/2022/114 29122022 | 29/12/2022 | 2022DECR001074 | DEC APROVACIO RELACIO FACTURES F/2022/114 O/2022/114 29122022
+
+7. Dec aprovació relació factures f/2022/116 o 2022/116 29122022 | 29/12/2022 | 2022DECR001073 | DEC AROVACIO RELACIO FACTURES F/2022/116 O 2022/116 29122022
+
+8. Dec imposició 2a multa incomplorex 23122022 | 29/12/2022 | 2022DECR001072
+
+9. Dec aprovació hores extres brigada 20122022 | 29/12/2022 | 2022DECR001071
+
+10. Dec aprovació gratificacions vigilants 20122022 | 29/12/2022 | 2022DECR001070
+
+11. Dec aprovació taxa orgt desembre 28122022 | 29/12/2022 | 2022DECR001069
+
+12. Dec ordre del 28122022 | 28/12/2022 | 2022DECR001068
+
+13. Dec incoació exp baixa ii phabitants 23122022 | 23/12/2022 | 2022DECR001067
+
+14. Dec incoació exp baixa ii phabitants 23122022 | 23/12/2022 | 2022DECR001066
+
+15. Dec ordre del dia 23122022 | 23/12/2022 | 2022DECR001065
+
+16. Dec requeriment doc cal perevila 16122022 | 23/12/2022 | 2022DECR001064
+
+17. Dec aprovació definitiva modif 8 pressupost 21122022 | 23/12/2022 | 2022DECR001063
+
+18. Dec aprovació inftec rgtre propietat volum disconf pont22 21122022 | 23/12/2022 | 2022DECR001062
+
+19. Dec concessió vacances 22122022 | 23/12/2022 | 2022DECR001061
+
+20. Dec inici procediment clausura activitat 19122022 | 23/12/2022 | 2022DECR001060 | INICI PROCEDIMENT CLAUSURA ACTIVITAT APARCAMENT CARRER BALMES 10-12
+
+21. Dec adjudicació contracte d'obres 21122022 | 23/12/2022 | 2022DECR001059 | DECRET ADJUDICACIO
+
+22. Dec efectes cp inici activ supermercat 09122022 | 23/12/2022 | 2022DECR001058
+
+23. Dec finalització i arxiu expedient 22122022 | 23/12/2022 | 2022DECR001057 | DECRET DE FINALITZACIÓ I ARXIU EXPEDIENT
+
+24. Dec concessió vacances 23122022 | 23/12/2022 | 2022DECR001056
+
+25. Dec incoació procediment sancionador 19122022 | 22/12/2022 | 2022DECR001055 | DECRET INCOACIO PROCEDIMENT SANCIONADOR
+
+26. Dec resolució devolució ingressos indeguts 19122022 | 22/12/2022 | 2022DECR001054 | DECRET RESOLUCIO PETICIO DEVOLUCIO INGRESSOS INDEGUTS
+
+27. Dec incoació multes relació 22062056 17122022 | 22/12/2022 | 2022DECR001053 | DEC INCOACIOMULTESRELACIO22062056 17122022
+
+28. Dec aprovació def proj calder biomassa 20122022 | 22/12/2022 | 2022DECR001052
+
+29. Dec concessió dies personals 19122022 | 22/12/2022 | 2022DECR001051
+
+30. Dec incoació expedient i redacció bases 20122022 | 22/12/2022 | 2022DECR001050 | DECRET INCOACIO EXPEDIENT I REDACCIO BASES
+
+31. Dec autorització us pavelló fernandao 21122022 | 22/12/2022 | 2022DECR001049
+
+32. Dec nomenament sec acctal 21122022 | 22/12/2022 | 2022DECR001048
+
+33. Dec concessió dies vacances 21122022 | 22/12/2022 | 2022DECR001047
+
+34. Dec declaració caducitat expedient 21122022 | 21/12/2022 | 2022DECR001046
+
+35. Dec aprovació relació factures o/2022/99 sens edrama aixecant objeccions 19122022 | 19/12/2022 | 2022DECR001045 | APROVACIO RELACIO FACTURES O/2022/99 SENSEDRAMA AIXECANT OBJECCIONS
+
+36. Dec concessió dies personals 16122022 | 19/12/2022 | 2022DECR001044
+
+37. Dec acord incoació multes relació 22061799 17122022 | 19/12/2022 | 2022DECR001043 | DEC ACORDINCOACIOMULTESRELACIO22061799 17122022
+
+38. Dec concessió vacances 16122022 | 19/12/2022 | 2022DECR001042
+
+39. Dec efectes cp obres nedgia catalunya 15122022 | 16/12/2022 | 2022DECR001041
+
+40. Dec aprov definitiva ooff2023 29112022 | 16/12/2022 | 2022DECR001040
+
+41. Dec denegació alta padrò 01122022 | 16/12/2022 | 2022DECR001039
+
+42. Dec concessió dies personals 16122022 | 16/12/2022 | 2022DECR001038
+
+43. Dec concessió dies i vacances 16122022 | 16/12/2022 | 2022DECR001037
+
+44. Dec aprovació relació factures f/2022/98 o/2022/98 09122022 | 16/12/2022 | 2022DECR001036 | DEC APROVACIO RELACIO FACTURES F/2022/98 O/2022/98 09122022
+
+45. Dec aprovació relació factures f/2022/104 o/2022/104 14122022 | 16/12/2022 | 2022DECR001035 | DEC APROVACIO RELACIO FACTURES F/2022/104 O/2022/104 14122022
+
+46. Dec aprovació relació factures f/2022/101 o/2022/101 12122022 | 16/12/2022 | 2022DECR001034 | DEC APROVACIO RELACIO FACTURES F/2022/101 O/2022/101 12122022
+
+47. Dec aprovació relació factures f/2022/102 o/2022/102 13122022 | 16/12/2022 | 2022DECR001033 | DEC APROVACIO RELACIO FACTURES F/2022/102 O/2022/102 13122022
+
+48. Dec imposició 1a multa incomplorex 15122022 | 16/12/2022 | 2022DECR001032
+
+49. Dec desistiment sol llic urb cpuig1 15122022 | 16/12/2022 | 2022DECR001031
+
+50. Dec alta padrò 16122022 | 16/12/2022 | 2022DECR001030
+
+51. Dec aprovació inf tec inici obres c pla6 16122022 | 16/12/2022 | 2022DECR001029
+
+52. Dec imposició 1a multa incomplorex 16122022 | 16/12/2022 | 2022DECR001028
+
+53. Dec aprovació memòria i inf activ cap d'any 15122022 | 16/12/2022 | 2022DECR001027
+
+54. Dec aprovació liquidació irpf 2020 agència tributària 15122022 | 16/12/2022 | 2022DECR001026
+
+55. Dec llic div horizontal pça fontgran16 15122022 | 16/12/2022 | 2022DECR001025
+
+56. Dec requeriment doc 30112022 | 15/12/2022 | 2022DECR001024
+
+57. Dec lliurament informació 13122022 | 15/12/2022 | 2022DECR001023 | DEC LLIURAMENT INFORMACIO SOL·LICITADA
+
+58. Dec definitiu admesos i exclosos 13122022 | 15/12/2022 | 2022DECR001022
+
+59. Dec acord incoació multes relació 22061405 13122022 | 15/12/2022 | 2022DECR001021 | DEC ACORDINCOACIOMULTESRELACIO22061405 13122022
+
+60. Dec ordre del 14122022 | 14/12/2022 | 2022DECR001020
+
+61. Dec resolució petició ampliació terminis 12122022 | 13/12/2022 | 2022DECR001019 | DECRET RESOLUCIÓ AMPLIACIÓ TERMINI I PETICIO VISTA DE L'EXPEDIENT (X2022001613)
+
+62. Dec acord incoació multes relació 22060747 09122022 | 13/12/2022 | 2022DECR001018 | DEC ACORDINCOACIOMULTESRELACIO22060747 09122022
+
+63. Dec aprovació relació factures o/2022/95 aixecant objeccions 09122022 | 09/12/2022 | 2022DECR001017 | APROVACIO RELACIO FACTURES O/2022/95 AIXECANT OBJECCIONS
+
+64. Dec aprovació relació factures o/2022/96 consell esportiu aixecant objeccions 09122022 | 09/12/2022 | 2022DECR001016 | APROVACIO RELACIO FACTURES O/2022/96 CONSELL ESPORTIU AIXECANT OBJECCIONS
+
+65. Dec acord incoació multes relació 22059394 01122022 | 09/12/2022 | 2022DECR001015 | DEC ACORDINCOACIOMULTESRELACIO22059394 01122022
+
+66. Dec aprovació pla seguretat i salut 07122022 | 09/12/2022 | 2022DECR001014 | APROVACIO PLA SEGURETAT I SALUT OBRES ADEQUACIO ZONA DE LLEURE CANALETA
+
+67. Dec acord incoació multes relació 22059996 07122022 | 09/12/2022 | 2022DECR001013 | DEC ACORDINCOACIOMULTESRELACIO22059996 07122022
+
+68. Dec aprovació relació factures f/2022/86 o/2022/86 02122022 | 05/12/2022 | 2022DECR001012 | DEC APROVACIO RELACIO FACTURES F/2022/86 O/2022/86 02122022
+
+69. Dec aprovació relació factures f/2022/84 o/2022/84 aixecant objeccions 02122022 | 05/12/2022 | 2022DECR001011 | APROVACIO RELACIO FACTURES F/2022/84 O/2022/84 AIXECANT OBJECCIONS
+
+70. Dec aprovació taxa orgt novembre 05122022 | 05/12/2022 | 2022DECR001010
+
+71. Dec aprovació bases 01122022 | 02/12/2022 | 2022DECR001009 | DEC APROVACIO BASES 01122022
+
+72. Dec aprovació vacances i dies personals 29112022 | 02/12/2022 | 2022DECR001008
+
+73. Dec autorització us sala jcamat 29112022 | 02/12/2022 | 2022DECR001007
+
+74. Dec concessió vacances i dies personals 30112022 | 02/12/2022 | 2022DECR001006
+
+75. Dec sol inf carreteres ctr initat 16 30112022 | 02/12/2022 | 2022DECR001005
+
+76. Dec assab caminada saludable 30112022 | 02/12/2022 | 2022DECR001004
+
+77. Dec efectes cp obres ccamisant antolí 68 01122022 | 02/12/2022 | 2022DECR001003
+
+78. Dec inscripció registre d'entitats 01122022 | 02/12/2022 | 2022DECR001002 | DEC INSCRIPCIO REGISTRE D'ENTITATS 01122022
+
+79. Dec ovp contenidor ccamisantolí68 01122022 | 02/12/2022 | 2022DECR001001
+
+80. Dec baixa ii padrò habitants 02122022 | 02/12/2022 | 2022DECR001000
+
+81. Dec baixa ii padrò habitants 02122022 | 02/12/2022 | 2022DECR000999
+
+82. Dec arxiu exporex cflautats5 02122022 | 02/12/2022 | 2022DECR000998
+
+83. Dec aprovació relació factures f/2022/88 o/2022/88 02122022 | 02/12/2022 | 2022DECR000997 | DEC APROVACIO RELACIO FACTURES F/2022/88 O/2022/88 02122022
+
+84. Dec aprovació relació factures f/2022/91 o/2022/91 28112022 | 02/12/2022 | 2022DECR000996 | DEC APROVACIO RELACIO FACTURES F/2022/91 O/2022/91 28112022
+
+85. Dec aprovació relació factures f/2022/92 o/2022/92 29112022 | 02/12/2022 | 2022DECR000995 | DEC APROVACIO RELACIO FACTURES F/2022/92 O/2022/92 29112022
+
+86. Dec aprovació relació factures f/2022/93 o/2022/93 29112022 | 02/12/2022 | 2022DECR000994 | DEC APROVACIO RELACIO FACTURES F/2022/93 O/2022/93 29112022
+
+87. Dec substitució membre unitat tècnica 01122022 | 01/12/2022 | 2022DECR000993

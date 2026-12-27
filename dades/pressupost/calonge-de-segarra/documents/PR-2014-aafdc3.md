@@ -1,0 +1,69 @@
+---
+id: "PR-2014-aafdc3"
+tipus: "pressupost"
+municipi: "08036"
+titol: "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 4/13 (BOPB 0)"
+data: "2014-04-03"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014007805.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014007805.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "b230ec631b6defa1"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/422159"
+---
+
+<!-- pàgina 1 -->
+
+Dijous, 3 d'abril de 2014 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Calonge de Segarra** 
+
+## _ANUNCI_ 
+
+En compliment de l'article 169.1, per remissió del 177.2 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text refós de la Llei reguladora de les hisendes locals, al no haver-se presentat al·legacions durant el termini d'exposició al públic, queda automàticament elevat a definitiu l'acord plenari de data 29 de gener de 2014, relatiu a l'expedient de modificació de crèdits núm. 4/2013 del pressupost 2013, en la modalitat de suplement de crèdit, finançat amb càrrec al romanent de tresoreria per a despeses generals, i que es fa públic resumit per capítols: 
+
+## Estat de Despeses 
+
+|CAPÍTOL|DESCRIPCIÓ|CONSIGNACIÓ|MODIFICACIÓ|CONSIGNACIÓ|
+|---|---|---|---|---|
+|||INICIAL||DEFINITIVA|
+|1|Despeses de personal|78.098,76|3.975,93|82.074,69|
+|2|Despeses en béns corrents i serveis|165.409,64|8.643,62|174.053,26|
+|3|Despeses financeres|500,00|12,14|512,14|
+|4|Transferències corrents|62.084,57|401,00|62.485,57|
+|6|Inversions reals|351.038,96||351.038,96|
+|7|Transferències de capital|0,00||0,00|
+|9|Passius financers|5.110,81|0,03|5.110,84|
+||TOTAL|662.242,74|13.032,72|675.275,46|
+
+
+## Estat d'Ingressos 
+
+|CAPÍTOL|DESCRIPCIÓ|CONSIGNACIÓ<br>INICIAL|MODIFICACIÓ|CONSIGNACIÓ<br>DEFINITIVA|
+|---|---|---|---|---|
+|1|Impostos directes|90.700,00||90.700,00|
+|2|Impostos indirectes|5.000,00||5.000,00|
+|3|Taxes, p. públics i altres ingressos|102.673,88||102.673,88|
+|4|Transferències corrents|141.502,30||141.502,30|
+|5|Ingressos patrimonials|18.850,00||18.850,00|
+|7|Transferències de capital|289.623,15||289.623,15|
+|8|Actius Financers|13.893,41|13.032,72|26.926,13|
+|9|Passius financers|0,00||0,00|
+||TOTAL|662.242,74|13.032,72|675.275,46|
+
+
+Contra el present Acord, en virtut del que estableix l'article 171 del Reial decret legislatiu 2/2004, de 5 de març, els interessats podran interposar directament recurs contenciós-administratiu en la forma i terminis establerts en els articles 25 a 42 de la Llei 29/1998, de 13 de juliol, reguladora d'aquesta jurisdicció. 
+
+Sens perjudici d'això, a tenor de l'establert en l'article 171.3 del Reial decret legislatiu 2/2004, de 5 de març, la interposició del citat recurs no suspendrà per sí sola l'efectivitat de l'acte o acord impugnat. 
+
+Calonge de Segarra, 20 de març de 2014 L'alcalde, Xavier Nadal Masana 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002

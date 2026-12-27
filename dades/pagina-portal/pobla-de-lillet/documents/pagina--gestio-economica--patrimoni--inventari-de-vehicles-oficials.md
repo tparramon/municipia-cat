@@ -8,12 +8,12 @@ titol: "Inventari de vehicles oficials"
 url: "https://seu-e.cat/ca/web/lapobladelillet/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-de-vehicles-oficials"
 data: "2025-10-15"
 pagines: 1
-paraules: 70
+paraules: 84
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Màquina multiús | Avant | 360 |  | 2022 | 1 |  |
 | Dumper | Ausa E |  |  | 2007 | 1 |  |
 | Furgoneta | Ford | Transit |  | 2008 | 1 |  |

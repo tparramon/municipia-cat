@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/vilalbasasserra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 143,
   "amb_text": 142,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 2391,
-  "ocr": 27
+  "ocr": 27,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2025-784abf",
@@ -369,25 +371,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2023-77fd0e",
-   "titol": "Acta del Ple extraordinària del 6 de juliol de 2023",
-   "data": "2023-07-06",
-   "url": "https://media.seu-e.cat/acteca/830670005/2023/e1994205-0558-487b-97f2-cb5aa0f6fddd/Acta_Ple_cartipas_municipal.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/830670005/2023/e1994205-0558-487b-97f2-cb5aa0f6fddd/Acta_Ple_cartipas_municipal.pdf",
-   "fitxer": "documents/AP-2023-77fd0e.md",
-   "pagines": 9,
-   "paraules": 4123,
-   "sha256": "8cbaa0afbfb6dfd4",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 9,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2023-fc3a63",
    "titol": "Acta del Ple extraordinària del 6 de juliol de 2023",
    "data": "2023-07-06",
@@ -403,6 +386,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 50,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2023-77fd0e",
+   "titol": "Acta del Ple extraordinària del 6 de juliol de 2023",
+   "data": "2023-07-06",
+   "url": "https://media.seu-e.cat/acteca/830670005/2023/e1994205-0558-487b-97f2-cb5aa0f6fddd/Acta_Ple_cartipas_municipal.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/830670005/2023/e1994205-0558-487b-97f2-cb5aa0f6fddd/Acta_Ple_cartipas_municipal.pdf",
+   "fitxer": "documents/AP-2023-77fd0e.md",
+   "pagines": 9,
+   "paraules": 4123,
+   "sha256": "8cbaa0afbfb6dfd4",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": null
   },
@@ -1300,25 +1302,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2019-72266c",
-   "titol": "Acta del Ple extraordinària del 7 de febrer de 2019",
-   "data": "2019-02-07",
-   "url": "https://media.seu-e.cat/acteca/830670005/2019/b99e9482-3bf9-41d7-93f3-0c8eb884d204/20190416_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0003.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/830670005/2019/b99e9482-3bf9-41d7-93f3-0c8eb884d204/20190416_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0003.pdf",
-   "fitxer": "documents/AP-2019-72266c.md",
-   "pagines": 10,
-   "paraules": 4023,
-   "sha256": "5520fa1412ec2c6c",
-   "extraccio": "mixt",
-   "estat": "extret",
-   "error": "3 de 10 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 10,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2019-8dcdf0",
    "titol": "Acta del Ple extraordinària del 7 de febrer de 2019",
    "data": "2019-02-07",
@@ -1334,6 +1317,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 25,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-72266c",
+   "titol": "Acta del Ple extraordinària del 7 de febrer de 2019",
+   "data": "2019-02-07",
+   "url": "https://media.seu-e.cat/acteca/830670005/2019/b99e9482-3bf9-41d7-93f3-0c8eb884d204/20190416_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0003.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/830670005/2019/b99e9482-3bf9-41d7-93f3-0c8eb884d204/20190416_Acta_Acta%20ple_ACTA%20DEL%20PLE%202019-0003.pdf",
+   "fitxer": "documents/AP-2019-72266c.md",
+   "pagines": 10,
+   "paraules": 4023,
+   "sha256": "5520fa1412ec2c6c",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "3 de 10 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
    "motor": "3",
    "fitxa": null
   },

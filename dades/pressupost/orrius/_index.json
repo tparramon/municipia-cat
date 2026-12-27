@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/orrius/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 138,
-  "amb_text": 138,
+  "amb_text": 137,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 293,
-  "ocr": 51
+  "errors": 1,
+  "pagines": 292,
+  "ocr": 50,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-8a9cd7",
@@ -2098,23 +2100,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/257742"
   },
   {
-   "id": "PR-2007-99d29b",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 2/07 (BOPB 238)",
+   "id": "PR-2007-d1ea33",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de suplement de crèdit — 2/07 (BOPB 238)",
    "data": "2007-10-04",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071004/BOPB_20071004_067_067.pdf&04685ff7e858aa475ec82e5da95dd4ba980b63bfb798ff3f2c012070dcf10e64",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_10_20071004_BOPB_20071004_067_067.pdf",
-   "fitxer": "documents/PR-2007-99d29b.md",
-   "pagines": 1,
-   "paraules": 1372,
-   "sha256": "6de4951b61b1043b",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071004/BOPB_20071004_067_067.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071004/BOPB_20071004_067_067.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071004/BOPB_20071004_067_067.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/257742"
+   "fitxa": null
   },
   {
    "id": "PR-2007-69142a",

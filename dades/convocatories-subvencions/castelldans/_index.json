@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25067",
+  "nom": "Castelldans",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.castelldans.cat",
+  "slug_portal": "castelldans"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/castelldans/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 10,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2022-88eebd",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2022-06-28",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=368801&idens=2506740003",
+   "pdf": "https://tauler.seu-e.cat/api/documents/118cdb97-f39f-4ee5-a6a9-f0f9674cb3ff/info?ens=2506740003",
+   "fitxer": "documents/CS-2022-88eebd.md",
+   "pagines": 10,
+   "paraules": 3295,
+   "sha256": "6d826243db80bfef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/13607333"
+  }
+ ]
+}

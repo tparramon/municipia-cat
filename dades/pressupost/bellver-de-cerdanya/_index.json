@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/bellverdecerdanya/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 205,
   "amb_text": 204,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 297,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-0e87af",
@@ -3466,10 +3468,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/152035"
   },
   {
-   "id": "PR-2006-09ec76",
+   "id": "PR-2006-15607f",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva de modificació pressupostària — 1/06 i 2/06 (BOPL 95)",
    "data": "2006-07-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_008_008.pdf&33f16b8c1c05e2fe05075b4b09e414e80671e6a136af298b2e0db93db45ad05b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_008_008.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3477,7 +3479,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_008_008.pdf&33f16b8c1c05e2fe05075b4b09e414e80671e6a136af298b2e0db93db45ad05b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/07/20060711/BOPL_20060711_008_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

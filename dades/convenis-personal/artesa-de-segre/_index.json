@@ -14,25 +14,46 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/artesadesegre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 3,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
-  "ocr": 0
+  "pagines": 36,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2024-2a910e",
+   "id": "CV-2024-2d961b",
    "titol": "Ajuntament d'Artesa de Segre, empleats públics",
    "data": "2024-12-11",
-   "url": "https://cido.diba.cat/convenis_collectius/12974862",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/238/2024238010140.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/238/2024238010140.pdf",
+   "fitxer": "documents/CV-2024-2d961b.md",
+   "pagines": 5,
+   "paraules": 1828,
+   "sha256": "a8a502b006763381",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/12974862"
+  },
+  {
+   "id": "CV-2024-f59033",
+   "titol": "Ajuntament d'Artesa de Segre, empleats públics — Adhesió (BOPL 228)",
+   "data": "2024-11-26",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/228/202422809642.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/228/202422809642.pdf",
-   "fitxer": "documents/CV-2024-2a910e.md",
+   "fitxer": "documents/CV-2024-f59033.md",
    "pagines": 1,
    "paraules": 145,
    "sha256": "275bd29d8137e294",
@@ -43,7 +64,26 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/12974862"
+  },
+  {
+   "id": "CV-2022-d7f607",
+   "titol": "Ajuntament d'Artesa de Segre, empleats públics — Acord o pacte — 01/01/2022 - 31/12/2022 (BOPL 83)",
+   "data": "2022-05-02",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_83_3285",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_83_3285",
+   "fitxer": "documents/CV-2022-d7f607.md",
+   "pagines": 30,
+   "paraules": 14810,
+   "sha256": "74609d752c7d7370",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/12974862"
   }
  ]
 }

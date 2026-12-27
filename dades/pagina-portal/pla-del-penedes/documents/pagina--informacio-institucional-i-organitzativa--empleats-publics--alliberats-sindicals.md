@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 28
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - L'Ajuntament del Pla del Penedès no te personal alliberat sindicalment.
 

@@ -4,7 +4,7 @@
   "nom": "Bellcaire d'Urgell",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://bellcairedurgell.cat",
+  "web": "https://www.bellcairedurgell.cat",
   "slug_portal": "bellcairedurgell"
  },
  "font": {
@@ -57,7 +57,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 58,
@@ -77,25 +77,6 @@
   "pagines_pdf": 925
  },
  "documents": [
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bff343",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25047",
-   "titol": "20190617_DECRET 2019-0175 [19dec175 ELMUN19 Tinents d&#039;Alcalde]",
-   "url": "https://bellcairedurgell.eadministracio.cat/preview-document/307d9002-8650-48d9-9498-762e7f5dfd04",
-   "data": null,
-   "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/ce224e5a-bbce-439d-876b-1ad1e087c5eb/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 612,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "c182971ff47fa7b6f413765fed2db64de87184ff02306466f06e0fb4ecaeb90c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bff343.md"
-  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--65c9cb",
    "classe": "document",
@@ -117,6 +98,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--65c9cb.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bff343",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25047",
+   "titol": "20190617_DECRET 2019-0175 [19dec175 ELMUN19 Tinents d&#039;Alcalde]",
+   "url": "https://bellcairedurgell.eadministracio.cat/preview-document/307d9002-8650-48d9-9498-762e7f5dfd04",
+   "data": null,
+   "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/ce224e5a-bbce-439d-876b-1ad1e087c5eb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 612,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c182971ff47fa7b6f413765fed2db64de87184ff02306466f06e0fb4ecaeb90c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bff343.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1a74ca",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -134,26 +134,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1a74ca.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8701cb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25047",
-   "titol": "00. AVANT PROJECTE DIPÒSTI VELL",
-   "url": "https://bellcairedurgell.eadministracio.cat/preview-document/5ea6b64d-ecac-46df-aeac-bd6bf99bc055",
-   "data": null,
-   "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/11900c7c-d5d8-4a8a-b903-cd553144070d/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1310,
-   "pagines": 11,
-   "extraccio": "mixt",
-   "sha256": "1d222b3e22933e1deec0b52e7f037217189e13c08bec60cd608cdfef5a55ad4e",
-   "format": "pdf",
-   "avisos": "6 de 11 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8701cb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06c432",
@@ -232,6 +212,26 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b6f4af.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8701cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25047",
+   "titol": "00. AVANT PROJECTE DIPÒSTI VELL",
+   "url": "https://bellcairedurgell.eadministracio.cat/preview-document/5ea6b64d-ecac-46df-aeac-bd6bf99bc055",
+   "data": null,
+   "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/11900c7c-d5d8-4a8a-b903-cd553144070d/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1310,
+   "pagines": 11,
+   "extraccio": "mixt",
+   "sha256": "1d222b3e22933e1deec0b52e7f037217189e13c08bec60cd608cdfef5a55ad4e",
+   "format": "pdf",
+   "avisos": "6 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8701cb.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--aeb2fb",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -308,25 +308,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2e38dc.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6713e5",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25047",
-   "titol": "DOGC 9312-17.12.2024",
-   "url": "https://bellcairedurgell.eadministracio.cat/preview-document/f95ca7fe-c2c9-47b2-a583-506d09176f1c",
-   "data": null,
-   "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/26cf1599-29ab-4136-ba6e-341c99815b7a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 269,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e08be74770cfb662609ca63c531a5ab46de8d6367179b2bec2bc72564b50142e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6713e5.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bdbb06",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -346,6 +327,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bdbb06.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6713e5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25047",
+   "titol": "DOGC 9312-17.12.2024",
+   "url": "https://bellcairedurgell.eadministracio.cat/preview-document/f95ca7fe-c2c9-47b2-a583-506d09176f1c",
+   "data": null,
+   "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/26cf1599-29ab-4136-ba6e-341c99815b7a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 269,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e08be74770cfb662609ca63c531a5ab46de8d6367179b2bec2bc72564b50142e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6713e5.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--faad4f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -363,25 +363,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--faad4f.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3368f4",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25047",
-   "titol": "Llista Aspirants Provisionals Plaça 01ADM: BOP LLEIDA 8 (14.01.2025)",
-   "url": "https://bellcairedurgell.eadministracio.cat/preview-document/734ad3e2-fcd8-4bc8-87c5-f40ffa3c44f4",
-   "data": null,
-   "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/26cf1599-29ab-4136-ba6e-341c99815b7a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1453,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "c2a17e0a17dbfd21fb79ca7764decfb9785fcb4d44dbe317ea501d64a49f8c6d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3368f4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--48a6a8",
@@ -1181,6 +1162,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--112c5a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3368f4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25047",
+   "titol": "Llista Aspirants Provisionals Plaça 01ADM: BOP LLEIDA 8 (14.01.2025)",
+   "url": "https://bellcairedurgell.eadministracio.cat/preview-document/734ad3e2-fcd8-4bc8-87c5-f40ffa3c44f4",
+   "data": null,
+   "dins_de": "https://bellcairedurgell.eadministracio.cat/transparency/26cf1599-29ab-4136-ba6e-341c99815b7a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1453,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c2a17e0a17dbfd21fb79ca7764decfb9785fcb4d44dbe317ea501d64a49f8c6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3368f4.md"
   }
  ],
  "pendents": 0

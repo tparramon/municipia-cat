@@ -4,7 +4,7 @@
   "nom": "Palma de Cervelló",
   "comarca": "Baix Llobregat",
   "provincia": "Barcelona",
-  "web": "http://www.lapalmadecervello.cat",
+  "web": "https://www.lapalmadecervello.cat",
   "slug_portal": "lapalmadecervello"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/lapalmadecervello/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 188,
-  "amb_text": 187,
-  "sense_document": 1,
+  "amb_text": 188,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 273,
-  "ocr": 73
+  "pagines": 275,
+  "ocr": 73,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-cb7fe5",
@@ -316,19 +318,19 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 9/24 (BOPB 0)",
    "data": "2024-07-25",
    "url": "http://bop.diba.cat/anuncio/3659122",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3659122",
+   "fitxer": "documents/PR-2024-73b367.md",
+   "pagines": 2,
+   "paraules": 442,
+   "sha256": "bce60c22e1f12d17",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16566950"
   },
   {
    "id": "PR-2024-de11be",

@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "25911",
+  "nom": "Plans de Sió",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://planssio.ddl.net",
+  "slug_portal": "elsplansdesio"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/elsplansdesio/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 9,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CT-2022-4062c4",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2022-01-20",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_13_392",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_13_392",
+   "fitxer": "documents/CT-2022-4062c4.md",
+   "pagines": 2,
+   "paraules": 601,
+   "sha256": "f3215763ec1232c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9011874"
+  },
+  {
+   "id": "CT-2019-7339bb",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegacions en l'Alcaldia (BOPL 22)",
+   "data": "2019-11-20",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_224_7887",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_224_7887",
+   "fitxer": "documents/CT-2019-7339bb.md",
+   "pagines": 1,
+   "paraules": 428,
+   "sha256": "03ef59a14749f069",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9011874"
+  },
+  {
+   "id": "CT-2019-dac59f",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic (BOPL 15)",
+   "data": "2019-08-05",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_150_5481",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_150_5481",
+   "fitxer": "documents/CT-2019-dac59f.md",
+   "pagines": 5,
+   "paraules": 1814,
+   "sha256": "ae4255a5691659b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9011874"
+  },
+  {
+   "id": "CT-2019-c63e2d",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Registre d'interessos (BOPL 11)",
+   "data": "2019-06-19",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_118_4272",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_118_4272",
+   "fitxer": "documents/CT-2019-c63e2d.md",
+   "pagines": 1,
+   "paraules": 319,
+   "sha256": "a47adfd50f6b92e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9011874"
+  }
+ ]
+}

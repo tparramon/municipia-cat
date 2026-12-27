@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/mollo/govern-obert-i-transparencia/informacio-ins
 data: "2020-04-06"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1181
+paraules: 1435
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Molló és un municipi situat al nord-est de la comarca del Ripollès, a la demarcació de Girona. Per la seva configuració física, el municipi forma part de l'anomenada Vall de Camprodon, a la capçalera del riu Ritort, afluent del Ter. El terme limita al nord amb el municipi de Prats de Molló-La Presta (Vallespir, França), a l'est i al sud amb el municipi de Camprodon, i a ponent amb els termes de Llanars i Setcases. El municipi té una extensió de 43 Km2 i està format per nou entitats de població. Els pobles de Molló i Espinavell (de població agrupada), el llogarret de Fabert, i els veïnats de Ginestosa, Els Grells, Can Solà, Moixons, El Riberal i Favars (de població disseminada en masos i cases rurals).
 
@@ -40,3 +40,7 @@ Moixons es troba situat a l'extrem més meridional del terme de Molló, a llevan
 ​Els Grells és un veïnat situat al nord de la carretera de França, des de la Font de les Vernedes i fins a Espinavell. Agrupa les masies de Can Sau, Can Freixa, El Grell de Dalt, El Grell de Baix, ...
 
 Finalment, Ginestosa, és el veïnat situat a l'altra vessant del Ritort, des del desviament de Fabert i fins al Coll d'Ares. És el segon veïnat més poblat del municipi, després de Favars, i hi podem trobar les cases de Roca Salou, Can Pairó Vell, Can Pairó Nou, Can Illa, Can Jana, Can Rodà, Can Bac, Can Sant, Can Bacada, Can Ferrada, L'escorpion,...
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| St. Sebastià, 36 | Molló | 972-740387 | 972-130129 | P1711400J | Ripollès | 8103110007 | Girona | 8001760009 | N | 2025 | 351 | 2 | 4.354 |  | Municipis | 17868 |  | N | RI | 1.182 | H | Molló | info@mollo.cat | info@mollo.cat | [enllaç](http://www.mollo.cat) | Ripoll | Puigcerdà | mollonencs | Molló | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1710770005) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=450926.7257&lat=4688454.6618) | [enllaç](https://goo.gl/maps/VH913f9GhYfnSUWj6) |  | Benvolgut Alcalde President | 2018-01-24 | Ajuntament de Molló | Ajuntament de Molló | L01171077 |

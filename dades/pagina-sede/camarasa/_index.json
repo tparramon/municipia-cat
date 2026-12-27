@@ -4,7 +4,7 @@
   "nom": "Camarasa",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.camarasa.cat",
+  "web": "https://www.camarasa.cat",
   "slug_portal": "camarasa"
  },
  "font": {
@@ -37,7 +37,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 13,
@@ -57,6 +57,25 @@
   "pagines_pdf": 849
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3a0e14",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25062",
+   "titol": "PLA DE MESURES ANTIFRAU DE L&#039;AJUNTAMENT DE CAMARASA",
+   "url": "https://camarasa.eadministracio.cat/preview-document/ac654a1e-7ab1-4bce-9761-d862e316e2ad",
+   "data": null,
+   "dins_de": "https://camarasa.eadministracio.cat/transparency/b4ea0e71-33d4-4ed5-896f-db548efc2b13/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 14428,
+   "pagines": 30,
+   "extraccio": "text-natiu",
+   "sha256": "f85a7f754957278e63556c3f01dbdc3d3d08705ee138c8ebbfbe3ffcd22375b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3a0e14.md"
+  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b15b0",
    "classe": "document",
@@ -96,25 +115,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44d932.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3a0e14",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25062",
-   "titol": "PLA DE MESURES ANTIFRAU DE L&#039;AJUNTAMENT DE CAMARASA",
-   "url": "https://camarasa.eadministracio.cat/preview-document/ac654a1e-7ab1-4bce-9761-d862e316e2ad",
-   "data": null,
-   "dins_de": "https://camarasa.eadministracio.cat/transparency/b4ea0e71-33d4-4ed5-896f-db548efc2b13/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 14428,
-   "pagines": 30,
-   "extraccio": "text-natiu",
-   "sha256": "f85a7f754957278e63556c3f01dbdc3d3d08705ee138c8ebbfbe3ffcd22375b9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3a0e14.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--513bd1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -133,26 +133,6 @@
    "avisos": "8 de 46 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--513bd1.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--344762",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25062",
-   "titol": "APROV INICIAL_MP NNSS CAMARASA_nov 2021",
-   "url": "https://camarasa.eadministracio.cat/preview-document/8f6e43af-6c5d-495c-a20e-3b6b59363caa",
-   "data": null,
-   "dins_de": "https://camarasa.eadministracio.cat/transparency/dda286dd-09bb-42f3-8c7a-27e44d6c80a6/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 127376,
-   "pagines": 345,
-   "extraccio": "mixt",
-   "sha256": "f391f27dd921495700859cf3aa08c682417fd96fbc49747a7343bfdb1f7a0692",
-   "format": "pdf",
-   "avisos": "13 de 345 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--344762.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d13672",
@@ -306,6 +286,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--14d665.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--344762",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25062",
+   "titol": "APROV INICIAL_MP NNSS CAMARASA_nov 2021",
+   "url": "https://camarasa.eadministracio.cat/preview-document/8f6e43af-6c5d-495c-a20e-3b6b59363caa",
+   "data": null,
+   "dins_de": "https://camarasa.eadministracio.cat/transparency/dda286dd-09bb-42f3-8c7a-27e44d6c80a6/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 127376,
+   "pagines": 345,
+   "extraccio": "mixt",
+   "sha256": "f391f27dd921495700859cf3aa08c682417fd96fbc49747a7343bfdb1f7a0692",
+   "format": "pdf",
+   "avisos": "13 de 345 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--344762.md"
   }
  ],
  "pendents": 0

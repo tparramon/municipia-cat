@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43090"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/elmontmell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 227
+paraules: 273
 extraccio: "html"
 motor: "6"
 ---
@@ -46,3 +46,8 @@ motor: "6"
 - [Descarrega Ordenença regulador dels preus públics per prestació de serveis municipals](https://seu-e.cat/documents/613357/12216820/Ordenen%C3%A7a+regulador+dels+preus+p%C3%BAblics+per+prestaci%C3%B3+de+serveis+municipals/b2661a0c-d36c-4bbf-b226-a28630fb5a7c)
 
 - [Descarrega Ordenança fiscal nº 9 - Taxa de recollida d'escombraries](https://seu-e.cat/documents/613357/12216820/Ordenan%C3%A7a+fiscal+n%C2%BA+9+-+Taxa+de+recollida+d%27escombraries/d1429efe-9b0d-4e1d-8beb-82c5c2623e0c)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2025-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20508391) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-05-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18793248) | True |

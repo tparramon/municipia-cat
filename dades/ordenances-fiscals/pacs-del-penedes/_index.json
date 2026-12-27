@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 317,
-  "publicacions": 30,
-  "publicacions_text": 30,
-  "amb_text": 30
+  "pagines": 414,
+  "publicacions": 31,
+  "publicacions_text": 31,
+  "amb_text": 31
  },
  "exercicis": [
   2025,
@@ -524,9 +524,9 @@
      "TX-URBANISME",
      "TX-ENSENYAMENT"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -1070,6 +1070,69 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Preus públics, casal d'hivern i hipopresius",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-61dd50",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4031590",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4031590",
+   "fitxer": "documents/OF-2026-61dd50.md",
+   "pagines": 97,
+   "paraules": 53131,
+   "sha256": "f6435cbb409a4523",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (97 pàgines). S'ha transcrit el que fa referència a Pacs del Penedès (pàg. 1–97); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–97",
+   "pagines_text": 97,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22398625",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2",
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

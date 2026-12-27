@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/garriguella/govern-obert-i-transparencia/informac
 data: "2022-05-03"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 242
+paraules: 325
 extraccio: "html"
 motor: "6"
 ---
@@ -26,3 +26,7 @@ Així doncs, si desitja exercir els seus drets o conèixer més informació sobr
 - Adreça: Pujada de Sant Martí, núm. 4-5, 17004 Girona
 
 L’Autoritat Catalana de Protecció de Dades ([www.apdcat.cat](http://www.apdcat.cat/)) és l’Organisme Supervisor que vetlla pel compliment de la legislació de protecció de dades a l’Administració Pública Catalana, si vostè considera que l’Ajuntament ha incomplert algun dels preceptes establerts en aquesta normativa s’hi pot dirigir per tal d’interposar-hi una reclamació.
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

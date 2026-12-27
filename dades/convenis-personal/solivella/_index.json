@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "43147",
+  "nom": "Solivella",
+  "comarca": "Conca de Barberà",
+  "provincia": "Tarragona",
+  "web": "https://solivella.cat",
+  "slug_portal": "solivella"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/solivella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 4,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2022-d44cf4",
+   "titol": "Ajuntament de Solivella, empleats públics",
+   "data": "2022-11-21",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221121&anyp=2022&num=09937&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221121&anyp=2022&num=09937&v=i",
+   "fitxer": "documents/CV-2022-d44cf4.md",
+   "pagines": 4,
+   "paraules": 2027,
+   "sha256": "da6b9e851157f02a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/14289063"
+  }
+ ]
+}

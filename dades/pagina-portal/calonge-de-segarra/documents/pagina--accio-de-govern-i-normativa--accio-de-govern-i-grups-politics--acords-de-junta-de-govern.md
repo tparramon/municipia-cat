@@ -9,10 +9,8 @@ url: "https://seu-e.cat/ca/web/calongedesegarra/govern-obert-i-transparencia/acc
 data: "2026-03-31"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 30
+paraules: 27
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament de Calonge de Segarra no disposa de Junta de Govern, ja que no està obligat a comptar amb aquest òrgan, i lògicament, no se'n deriven acords.
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/calongedesegarra/indicadors-de-transparencia)

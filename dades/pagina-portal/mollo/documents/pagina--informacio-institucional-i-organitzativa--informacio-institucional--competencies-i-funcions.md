@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 699
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 FUNCIONS: ARTICLE 86. EL MUNICIPI I L'AUTONOMIA MUNICIPAL (Estatut d’Autonomia de Catalunya)
 

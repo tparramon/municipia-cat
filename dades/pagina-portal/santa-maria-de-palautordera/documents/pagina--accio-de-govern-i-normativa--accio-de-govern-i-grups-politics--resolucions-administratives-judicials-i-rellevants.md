@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 131
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Sentència de la sala contenciosa administrativa del TSJC dictada en el RCA 32/2012, interposat per l’Associació d’afectats/ades per la carretera del Temple Moixerigues contra els acords adoptats per la Comissió Territorial d’Urbanisme de Barcelona en data 27 de gener i 22 de setembre de 2011, d’aprovació definitiva del Pla d’ordenació urbanística municipal de Santa Maria de Palautordera. ](https://www.seu-e.cat/documents/1900196/2774198/2015-Sentencia_RCA_POUM_Moixerigues.pdf/15c13653-6c3b-4a55-bc01-5a73a6c1f5a0)
 

@@ -6,14 +6,18 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "43003"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/albiol/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-11-10"
+data: "2026-12-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 57
+paraules: 64
 extraccio: "html"
 motor: "6"
 ---
 ACTES JUNTA DE GOVERN 2026
+
+- [Descarrega acords_junta_govern_2026-12-23_anonimitzats (1).pdf](https://seu-e.cat/documents/1238226/5509627/acords_junta_govern_2026-12-23_anonimitzats+%281%29.pdf/75a36473-fc98-4183-86a7-faa107418e9a)
+
+- [Descarrega Acords_JGL_16-12-2026.pdf](https://seu-e.cat/documents/1238226/5509627/Acords_JGL_16-12-2026.pdf/e2892431-db84-4bf2-b688-195498d4c5a8)
 
 - [Descarrega Acords Junta de Govern 10-11-2026.pdf](https://seu-e.cat/documents/1238226/5509627/Acords+Junta+de+Govern+10-11-2026.pdf/fa734bbf-b7fe-44a3-afa2-6e76bc374578)
 

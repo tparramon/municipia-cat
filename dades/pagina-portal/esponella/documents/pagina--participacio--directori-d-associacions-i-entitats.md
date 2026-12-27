@@ -53,6 +53,6 @@ President: Josep Maria Oliver
 
 Telèfon: 676 116 699
 
-Correu: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#422b2c242d022123252b326c2d3025)
+Correu: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#543d3a323b143735333d247a3b2633)
 
 Web: [www.cagip.cat](http://www.cagip.cat)

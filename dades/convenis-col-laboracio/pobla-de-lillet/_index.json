@@ -4,7 +4,7 @@
   "nom": "Pobla de Lillet",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.poblalillet.cat",
+  "web": "https://www.poblalillet.cat",
   "slug_portal": "lapobladelillet"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/lapobladelillet/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 41,
-  "amb_text": 40,
+  "amb_text": 41,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 239,
-  "ocr": 25
+  "errors": 0,
+  "pagines": 255,
+  "ocr": 25,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-2d02cf",
@@ -734,17 +736,17 @@
    "titol": "Conveni entre la Diputació de Barcelona, l'Ajuntament de La Pobla de Lillet i l'Agrupació de Defensa Forestal La Pobla de Castellar per al desenvolupament de programes territorials del Pla de suport als municipis en matèria de prevenció d'incendis forestals.",
    "data": "2018-07-18",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1227/2018_11_1227_0.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1227/2018_11_1227_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1227/2018_11_1227_0.pdf: Remote end closed connection without response)",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_1227/2018_11_1227_0.pdf",
+   "fitxer": "documents/CVL-2018-dd796a.md",
+   "pagines": 16,
+   "paraules": 6310,
+   "sha256": "514d2268b4c5e30b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 16,
    "motor": "3",
    "fitxa": null
   },

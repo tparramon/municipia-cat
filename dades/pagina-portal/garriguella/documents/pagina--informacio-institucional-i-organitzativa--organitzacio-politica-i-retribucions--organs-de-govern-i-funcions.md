@@ -17,7 +17,7 @@ motor: "6"
 
 #### RAQUEL SALAS VELASCO
 
-ALCALDESSA - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f0919c93919c949991b097918282999785959c9c91de939184)
+ALCALDESSA - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4f2e232c2e232b262e0f282e3d3d26283a2a23232e612c2e3b)
 
 - La gestió de l’àrea d’Urbanisme i Obres.
 
@@ -31,7 +31,7 @@ Representant de la “MANCOMUNITAT INTERMUNICIPAL D’AIGÜES DE GARRIGUELLA, VI
 
 #### MONTSERRAT GARCIA ROSA
 
-1a TINENT DE L’ALCALDIA - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9af7fdfbe8f9f3fbdafdfbe8e8f3fdeffff6f6fbb4f9fbee)
+1a TINENT DE L’ALCALDIA - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f69b919784959f97b6919784849f9183939a9a97d8959782)
 
 - La gestió de l’àrea de Serveis i Equipaments Municipals.
 
@@ -43,7 +43,7 @@ Representant de la “MANCOMUNITAT INTERMUNICIPAL D’AIGÜES DE GARRIGUELLA, VI
 
 #### JORDI VALLEJO RAMAL
 
-2n TINENT DE L’ALCALDIA - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a9c3dfc8c5c5ccc3c6e9cec8dbdbc0cedcccc5c5c887cac8dd)
+2n TINENT DE L’ALCALDIA - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d4bea2b5b8b8b1bebb94b3b5a6a6bdb3a1b1b8b8b5fab7b5a0)
 
 - La gestió de l’àrea de Salut i Serveis Socials.
 
@@ -57,19 +57,19 @@ Representant de la “MANCOMUNITAT INTERMUNICIPAL D’AIGÜES DE GARRIGUELLA, VI
 
 #### ROSA BATLLORI SOLER
 
-REGIDORA - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#84f6e6e5f0e8e8ebf6edc4e3e5f6f6ede3f1e1e8e8e5aae7e5f0)
+REGIDORA - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0b79696a7f67676479624b6c6a7979626c7e6e67676a25686a7f)
 
 - La gestió de l’àrea de Cultura i Festes. (competència compartida amb Jordi Vallejo Ramal i Montserrat Garcia Rosa).
 
 #### DAVID LIAÑO CAPEL
 
-REGIDOR - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bfdbd3d6ded1d0ffd8decdcdd6d8cadad3d3de91dcdecb)
+REGIDOR - [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8febe3e6eee1e0cfe8eefdfde6e8faeae3e3eea1eceefb)
 
 - La gestió de l’àrea d’Esports.
 
 #### MARGAUX DE BROWER
 
-REGIDORA- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4523312a3737202b313605222437372c2230202929246b262431)
+REGIDORA- [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#81e7f5eef3f3e4eff5f2c1e6e0f3f3e8e6f4e4edede0afe2e0f5)
 
 - La gestió de l’àrea Medi Ambient (competència compartida amb Jordi Vallejo Ramal).
 

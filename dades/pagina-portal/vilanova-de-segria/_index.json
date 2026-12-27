@@ -4,14 +4,14 @@
   "nom": "Vilanova de Segrià",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.vilanovasegria.cat",
+  "web": "https://www.vilanovasegria.cat",
   "slug_portal": "vilanovadesegria"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 152,
@@ -2192,20 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--925565",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "25251",
-   "titol": "carrega_contractes_menors_import_reduit. 3R TRIM 2022",
-   "url": "https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+3R+TRIM+2022.xls/94c7bab4-972e-418d-826c-eb0993ccf8d3",
-   "data": "2022",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+3R+TRIM+2022.xls/94c7bab4-972e-418d-826c-eb0993ccf8d3"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--dd88f2",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -2234,18 +2220,18 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors.2N+TRIM+2022xls.xls/8f4fda64-fdb3-4865-a5e6-7f4808436630"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--873c53",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--925565",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
    "ine": "25251",
-   "titol": "carrega_contractes_menors_import_reduit. 1R TRIM 2022",
-   "url": "https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+1R+TRIM+2022.xls/be6f537c-8c5f-4e77-8bfe-1037b0086f99",
+   "titol": "carrega_contractes_menors_import_reduit. 3R TRIM 2022",
+   "url": "https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+3R+TRIM+2022.xls/94c7bab4-972e-418d-826c-eb0993ccf8d3",
    "data": "2022",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+1R+TRIM+2022.xls/be6f537c-8c5f-4e77-8bfe-1037b0086f99"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+3R+TRIM+2022.xls/94c7bab4-972e-418d-826c-eb0993ccf8d3"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--e97f53",
@@ -2402,6 +2388,34 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/menors2019.xls/5d949964-57cb-4a87-a3a9-c9df734fb7d9"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--873c53",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "25251",
+   "titol": "carrega_contractes_menors_import_reduit. 1R TRIM 2022",
+   "url": "https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+1R+TRIM+2022.xls/be6f537c-8c5f-4e77-8bfe-1037b0086f99",
+   "data": "2022",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+1R+TRIM+2022.xls/be6f537c-8c5f-4e77-8bfe-1037b0086f99"
+  },
+  {
+   "id": "doc--serveis-i-tramits--tramits--gestio-tributaria--cc6b50",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/tramits/gestio-tributaria",
+   "ine": "25251",
+   "titol": "20170102122202_00001.jpg",
+   "url": "https://seu-e.cat/documents/2272747/0/20170102122202_00001.jpg/9bd986de-d424-44bf-87e2-76967d63040c",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--serveis-i-tramits--tramits--gestio-tributaria",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/0/20170102122202_00001.jpg/9bd986de-d424-44bf-87e2-76967d63040c"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--fde804",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
@@ -2418,20 +2432,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--fde804.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--tramits--gestio-tributaria--cc6b50",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/tramits/gestio-tributaria",
-   "ine": "25251",
-   "titol": "20170102122202_00001.jpg",
-   "url": "https://seu-e.cat/documents/2272747/0/20170102122202_00001.jpg/9bd986de-d424-44bf-87e2-76967d63040c",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--serveis-i-tramits--tramits--gestio-tributaria",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/0/20170102122202_00001.jpg/9bd986de-d424-44bf-87e2-76967d63040c"
   }
  ],
  "pendents": 16

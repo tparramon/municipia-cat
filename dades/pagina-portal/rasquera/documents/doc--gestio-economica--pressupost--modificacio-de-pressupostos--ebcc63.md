@@ -1,0 +1,37 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ebcc63"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43121"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 8/25 (BOPT 0)"
+url: "https://www.dipta.cat/bopt/web/anunci/345552"
+data: "2025-05-06"
+pdf: "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345552"
+fitxa: "https://cido.diba.cat/normativa_local/18808848"
+pagines: 1
+paraules: 143
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# AJUNTAMENT DE **RASQUERA** 
+
+# **ANUNCI D'APROVACIÓ INICIAL DE LA MODIFICACIÓ DE CRÈDIT 8/2025** 
+
+El Ple de l’Ajuntament celebrat en data 2 de maig de 2025 ha aprovat inicialment l'expedient de modificació de crèdit mitjançant crèdit extraordinari 8/2025 per al pressupost del present exercici, per import de 900 €. 
+
+L’expedient de referència, s'exposa al públic a la Secretaria de l'Ajuntament, durant el termini de quinze dies hàbils des de la publicació al Butlletí Oficial de la Província de Tarragona, durant els quals s'admetran reclamacions davant d'aquesta Corporació. 
+
+En el supòsit que no es presentin reclamacions, l'acord inicial esdevindrà definitiu. 
+
+Rasquera, a data de la signatura electrònica 
+
+L'alcaldessa Mª Àngels Llombart Ferreres 
+
+
+1/1 
+
+SIGNAT ELECTRÒNICAMENT PER: MARÍA ÀNGELES LLOMBART FERRERES - DNI ** (SIG) el dia 05/05/2025 a les 10:20:32
+

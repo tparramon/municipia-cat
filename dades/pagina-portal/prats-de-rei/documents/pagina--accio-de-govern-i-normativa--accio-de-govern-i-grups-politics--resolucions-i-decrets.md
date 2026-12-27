@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 47
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Tot seguit trobareu uns arxius en format excel amb el llistats dels Decrets d'Alcaldia.
 

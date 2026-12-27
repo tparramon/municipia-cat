@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/elbruc/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 88,
-  "amb_text": 87,
-  "sense_document": 1,
+  "amb_text": 88,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 3766,
-  "ocr": 14
+  "pagines": 3768,
+  "ocr": 14,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -278,19 +280,19 @@
    "titol": "Calendari i padrons fiscals per a l'any 2024",
    "data": "2024-07-25",
    "url": "http://bop.diba.cat/anuncio/3658100",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3658100",
+   "fitxer": "documents/CF-2024-aeacde.md",
+   "pagines": 2,
+   "paraules": 1008,
+   "sha256": "8562065bb2573a1f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16513914"
   },
   {
    "id": "CF-2024-c9b884",

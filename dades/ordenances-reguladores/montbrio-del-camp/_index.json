@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/montbriodelcamp/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 103,
   "amb_text": 102,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 467,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-6fe23a",
@@ -407,31 +409,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/7036250"
   },
   {
-   "id": "OR-2025-f4941d",
-   "titol": "Pla de protecció civil — Aprovació definitiva — Document únic de protecció civil municipal (DUPROCIM) (BOPT 0)",
-   "data": "2025-02-27",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250227&anyp=2025&num=01528&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250227&anyp=2025&num=01528&v=i",
-   "fitxer": "documents/OR-2025-f4941d.md",
-   "pagines": 1,
-   "paraules": 174,
-   "sha256": "733c676c3368d0af",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18585873"
-  },
-  {
-   "id": "OR-2025-84d851",
-   "titol": "Pla de protecció civil",
+   "id": "OR-2025-3f8589",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Document únic de protecció civil municipal (DUPROCIM) (TA 0)",
    "data": "2025-02-27",
    "url": "https://www.seu-e.cat/documents/588317/18068844/DUPROCIM/26503baa-98eb-46c4-ae84-8e46184a8290",
    "pdf": "https://www.seu-e.cat/documents/588317/18068844/DUPROCIM/26503baa-98eb-46c4-ae84-8e46184a8290",
-   "fitxer": "documents/OR-2025-84d851.md",
+   "fitxer": "documents/OR-2025-3f8589.md",
    "pagines": 177,
    "paraules": 48599,
    "sha256": "6bba9fca858e3f27",
@@ -441,6 +424,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 177,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18585873"
+  },
+  {
+   "id": "OR-2025-d01773",
+   "titol": "Pla de protecció civil",
+   "data": "2025-02-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250227&anyp=2025&num=01528&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250227&anyp=2025&num=01528&v=i",
+   "fitxer": "documents/OR-2025-d01773.md",
+   "pagines": 1,
+   "paraules": 174,
+   "sha256": "733c676c3368d0af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18585873"
   },

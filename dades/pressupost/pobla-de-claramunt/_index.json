@@ -4,7 +4,7 @@
   "nom": "Pobla de Claramunt",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://www.lapobladeclaramunt.cat",
+  "web": "https://www.lapobladeclaramunt.cat",
   "slug_portal": "lapobladeclaramunt"
  },
  "font": {
@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/lapobladeclaramunt/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 205,
-  "amb_text": 205,
+  "total": 206,
+  "amb_text": 206,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 338,
-  "ocr": 1
+  "pagines": 343,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-cc16cf",
+   "titol": "Pressupost i plantilla per a l'any 2027 — Aprovació definitiva (BOPB 0)",
+   "data": "2026-12-23",
+   "url": "http://bop.diba.cat/anunci/4032156",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032156",
+   "fitxer": "documents/PR-2026-cc16cf.md",
+   "pagines": 5,
+   "paraules": 1307,
+   "sha256": "f9468abcd2b451fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22573819"
+  },
   {
    "id": "PR-2026-e6a4a0",
    "titol": "Pressupost i plantilla per a l'any 2027",

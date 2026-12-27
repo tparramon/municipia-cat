@@ -4,7 +4,7 @@
   "nom": "Palma de Cervelló",
   "comarca": "Baix Llobregat",
   "provincia": "Barcelona",
-  "web": "http://www.lapalmadecervello.cat",
+  "web": "https://www.lapalmadecervello.cat",
   "slug_portal": "lapalmadecervello"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/lapalmadecervello/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 146,
   "amb_text": 146,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1390,
-  "ocr": 55
+  "ocr": 55,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-c690d1",
@@ -141,25 +143,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2025-58d612",
-   "titol": "Acta del Ple ordinària del 10 de octubre de 2025",
-   "data": "2025-10-10",
-   "url": "https://media.seu-e.cat/acteca/890580001/2025/0abef02a-7491-4f86-9d00-064678415e6f/ACTA%20PLE%20ORDINARI%20N%daM.%206-%2010%20OCTUBRE%202025.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/890580001/2025/0abef02a-7491-4f86-9d00-064678415e6f/ACTA%20PLE%20ORDINARI%20N%daM.%206-%2010%20OCTUBRE%202025.pdf",
-   "fitxer": "documents/AP-2025-58d612.md",
-   "pagines": 21,
-   "paraules": 10261,
-   "sha256": "b3cd8ed6a0309ed5",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 21,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2025-da3bc9",
    "titol": "Acta del Ple ordinària del 10 de octubre de 2025",
    "data": "2025-10-10",
@@ -175,6 +158,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 35,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-58d612",
+   "titol": "Acta del Ple ordinària del 10 de octubre de 2025",
+   "data": "2025-10-10",
+   "url": "https://media.seu-e.cat/acteca/890580001/2025/0abef02a-7491-4f86-9d00-064678415e6f/ACTA%20PLE%20ORDINARI%20N%daM.%206-%2010%20OCTUBRE%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/890580001/2025/0abef02a-7491-4f86-9d00-064678415e6f/ACTA%20PLE%20ORDINARI%20N%daM.%206-%2010%20OCTUBRE%202025.pdf",
+   "fitxer": "documents/AP-2025-58d612.md",
+   "pagines": 21,
+   "paraules": 10261,
+   "sha256": "b3cd8ed6a0309ed5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
    "motor": "3",
    "fitxa": null
   },
@@ -939,6 +941,25 @@
    "fitxa": null
   },
   {
+   "id": "AP-2021-c58934",
+   "titol": "Acta del Ple extraordinària del 21 de gener de 2021",
+   "data": "2021-01-21",
+   "url": "https://media.seu-e.cat/acteca/890580001/2021/9daa6b1b-0145-45c7-9723-6864e59be256/ACTA%20N%daM.%202.%2021%20GENER%202021.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/890580001/2021/9daa6b1b-0145-45c7-9723-6864e59be256/ACTA%20N%daM.%202.%2021%20GENER%202021.pdf",
+   "fitxer": "documents/AP-2021-c58934.md",
+   "pagines": 2,
+   "paraules": 353,
+   "sha256": "92f695c676b18cfa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "AP-2021-e62814",
    "titol": "Acta del Ple extraordinària del 21 de gener de 2021",
    "data": "2021-01-21",
@@ -973,25 +994,6 @@
    "format": "docx",
    "finestra": null,
    "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "AP-2021-c58934",
-   "titol": "Acta del Ple extraordinària del 21 de gener de 2021",
-   "data": "2021-01-21",
-   "url": "https://media.seu-e.cat/acteca/890580001/2021/9daa6b1b-0145-45c7-9723-6864e59be256/ACTA%20N%daM.%202.%2021%20GENER%202021.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/890580001/2021/9daa6b1b-0145-45c7-9723-6864e59be256/ACTA%20N%daM.%202.%2021%20GENER%202021.pdf",
-   "fitxer": "documents/AP-2021-c58934.md",
-   "pagines": 2,
-   "paraules": 353,
-   "sha256": "92f695c676b18cfa",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
    "motor": "3",
    "fitxa": null
   },

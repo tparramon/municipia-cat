@@ -1,0 +1,35 @@
+---
+id: "OR-2024-ec7adf"
+tipus: "ordenances-reguladores"
+municipi: "08109"
+titol: "Pla de protecció civil"
+data: "2024-11-05"
+font:
+  url: "http://bop.diba.cat/anunci/3691835"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3691835"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "ce568225f0bc14aa"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/420213"
+---
+
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+L'Ajuntament ha aprovat inicialment en data 28 d’octubre de 2024, la modificació del Document Únic de Protecció Civil Municipal (DUPROCIM). 
+
+L'expedient es sotmet a informació publica pel termini de 30 dies a comptar de la publicació oficial d'aquest anunci al Butlletí Oficial de la Província de Barcelona i el tauler d’anuncis de la corporació. 
+
+En el supòsit que durant el termini d’exposició pública no es presentin al·legacions, s’entendrà aprovat definitivament de forma automàtica, sense necessitat de procedir a adoptar nous acords. 
+
+Lluçà, 29 d’octubre de 2024 
+
+L’alcaldessa Glòria Colom Puigbò 
+
+Document signat electrònicament. 
+
+CODI DE L’EXPEDIENT: 361  NOM DE L’EXPEDIENT: 2021_361_DUPROCIM

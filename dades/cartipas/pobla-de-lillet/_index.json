@@ -4,7 +4,7 @@
   "nom": "Pobla de Lillet",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.poblalillet.cat",
+  "web": "https://www.poblalillet.cat",
   "slug_portal": "lapobladelillet"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/lapobladelillet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 15,
   "amb_text": 15,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 27,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2025-a91d9a",
@@ -46,15 +48,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15730319"
   },
   {
-   "id": "CT-2025-4279e6",
+   "id": "CT-2025-1bacc8",
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPB 0)",
    "data": "2025-06-03",
-   "url": "http://bop.diba.cat/anunci/3778013",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3778013",
-   "fitxer": "documents/CT-2025-4279e6.md",
+   "url": "http://bop.diba.cat/anunci/3778010",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3778010",
+   "fitxer": "documents/CT-2025-1bacc8.md",
    "pagines": 1,
-   "paraules": 339,
-   "sha256": "de2dfbc6be681fbc",
+   "paraules": 335,
+   "sha256": "6f85c850b7d01991",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -65,15 +67,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15730319"
   },
   {
-   "id": "CT-2025-1bacc8",
+   "id": "CT-2025-4279e6",
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPB 0)",
    "data": "2025-06-03",
-   "url": "http://bop.diba.cat/anunci/3778010",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3778010",
-   "fitxer": "documents/CT-2025-1bacc8.md",
+   "url": "http://bop.diba.cat/anunci/3778013",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3778013",
+   "fitxer": "documents/CT-2025-4279e6.md",
    "pagines": 1,
-   "paraules": 335,
-   "sha256": "6f85c850b7d01991",
+   "paraules": 339,
+   "sha256": "de2dfbc6be681fbc",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43089"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/montferri/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 384
+paraules: 430
 extraccio: "html"
 motor: "6"
 ---
@@ -34,3 +34,8 @@ motor: "6"
 | Ordenança Fiscal núm. 4 reguladora de la TAXA DE CLAVEGUERAM |  | [https://www.seu-e.cat/documents/875077/11667163/I_20131204_2013_13087-modificacions%28TdC%29.pdf/f892faf6-f30e-444d-bc4b-2d11ad8a44da](https://www.seu-e.cat/documents/875077/11667163/I_20131204_2013_13087-modificacions%28TdC%29.pdf/f892faf6-f30e-444d-bc4b-2d11ad8a44da) |
 | Ordenança Fiscal núm. 2 reguladora de l’IMPOST SOBRE VEHICLES DE TRACCIÓ MECÀNICA |  | [https://www.seu-e.cat/documents/875077/11667163/Ordenan%C3%A7a-Fiscal-n%C3%BAm.-3-Modificaci%C3%B3-2020%28ivtm%29.pdf/db5cbfed-3b23-43a5-b614-9927e1e36aa7](https://www.seu-e.cat/documents/875077/11667163/Ordenan%C3%A7a-Fiscal-n%C3%BAm.-3-Modificaci%C3%B3-2020%28ivtm%29.pdf/db5cbfed-3b23-43a5-b614-9927e1e36aa7) |
 | Ordenança Fiscal núm. 1 reguladora de l’IMPOST SOBRE BÉNS IMMOBLES |  | [https://www.seu-e.cat/documents/875077/11667163/Ordenan%C3%A7a-Fiscal-n%C3%BAm.-1-Modificaci%C3%B3-2020%28ibi%29.pdf/07cc90c9-7cb5-4458-9395-b9ac37a199d9](https://www.seu-e.cat/documents/875077/11667163/Ordenan%C3%A7a-Fiscal-n%C3%BAm.-1-Modificaci%C3%B3-2020%28ibi%29.pdf/07cc90c9-7cb5-4458-9395-b9ac37a199d9) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-04-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21247322) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18304755) | True |

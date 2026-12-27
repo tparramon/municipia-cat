@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 708
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 La Llei 7/1985 de 2 d’abril (LRBRL) estableix, en el seu redactat actual, que els municipis –per a la gestió dels seus interessos i en l’àmbit de les seves competències– poden promoure tota mena d’activitats i prestar tots aquells serveis públics que contribueixin a satisfer les necessitats i aspiracions del seu veïnat.
 

@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/asco/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 225,
   "amb_text": 223,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 307,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-968067",
@@ -3485,10 +3487,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258204"
   },
   {
-   "id": "PR-2007-c1f144",
+   "id": "PR-2007-802d47",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva de suplement de crèdit — 5/07 (BOPT 269)",
    "data": "2007-11-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_023_023.pdf&25cb85a6be39d94948b3b913c3b909ad01872615fb9f594fd40a04ee5dee787f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_023_023.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3496,7 +3498,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_023_023.pdf&25cb85a6be39d94948b3b913c3b909ad01872615fb9f594fd40a04ee5dee787f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_023_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_023_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -3504,10 +3506,10 @@
    "fitxa": null
   },
   {
-   "id": "PR-2007-468459",
+   "id": "PR-2007-c0c41d",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva de suplement de crèdit — 1/07 (BOPT 269)",
    "data": "2007-11-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_022_023.pdf&2c1804f7d39e2893ccdb8b97275114973255e8baf602a260316dce5c97a397fe",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_022_023.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3515,7 +3517,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_022_023.pdf&2c1804f7d39e2893ccdb8b97275114973255e8baf602a260316dce5c97a397fe (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_022_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071120/BOPT_20071120_022_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

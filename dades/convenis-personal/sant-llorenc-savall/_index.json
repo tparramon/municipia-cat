@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "08223",
+  "nom": "Sant Llorenç Savall",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "https://www.savall.cat",
+  "slug_portal": "santllorencsavall"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santllorencsavall/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2018-4ab61d",
+   "titol": "Ajuntament de Sant Llorenç Savall, personal funcionari",
+   "data": "2018-04-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/062018000165.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/062018000165.pdf&1",
+   "fitxer": "documents/CV-2018-4ab61d.md",
+   "pagines": 2,
+   "paraules": 573,
+   "sha256": "89330aa6ec24ea67",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7763092"
+  },
+  {
+   "id": "CV-2002-23a143",
+   "titol": "Ajuntament de Sant Llorenç Savall, personal funcionari",
+   "data": "2002-05-28",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/05/20020528/DOGC_20020528_008_012.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/05/20020528/DOGC_20020528_008_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/05/20020528/DOGC_20020528_008_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

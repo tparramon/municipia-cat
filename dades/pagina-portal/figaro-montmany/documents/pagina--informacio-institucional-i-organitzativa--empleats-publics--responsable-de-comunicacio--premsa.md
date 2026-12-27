@@ -15,7 +15,7 @@ motor: "6"
 ---
 Per posar-vos en contacte amb l'àrea de comunicació, podeu escriure a aquest correu:
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#610c0813110c0f2107080600130e4c0c0e0f150c000f184f020015)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e885819a988586a88e818f899a87c58587869c85898691c68b899c)
 
 Serveis i tasques:
 

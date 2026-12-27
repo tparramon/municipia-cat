@@ -15,8 +15,8 @@ motor: "6"
 ---
 | Nom del tècnic | Càrrec | Correu elctrònic | Telèfon de contacte |
 | --- | --- | --- | --- |
-| Sra. Lydia Sánchez Sánchez | Secretaria Interventora | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#087b6d6b7a6d7c697a6169486f697a7a616f7d6d646469266b697c) | 972530093 |
+| Sra. Lydia Sánchez Sánchez | Secretaria Interventora | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3f4c5a5c4d5a4b5e4d565e7f585e4d4d56584a5a53535e115c5e4b) | 972530093 |
 
 | Nom del tècnic | Càrrec | Correu elctrònic | Telèfon de contacte |
 | --- | --- | --- | --- |
-| Sra. Lydia Sánchez Sánchez | Secretaria Interventora | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#087b6d6b7a6d7c697a6169486f697a7a616f7d6d646469266b697c) | 972530093 |
+| Sra. Lydia Sánchez Sánchez | Secretaria Interventora | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3f4c5a5c4d5a4b5e4d565e7f585e4d4d56584a5a53535e115c5e4b) | 972530093 |

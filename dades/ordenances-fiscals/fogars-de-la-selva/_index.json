@@ -20,7 +20,7 @@
    "exercici": null
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 53,
-  "publicacions": 10,
-  "publicacions_text": 10,
-  "amb_text": 10
+  "pagines": 70,
+  "publicacions": 11,
+  "publicacions_text": 11,
+  "amb_text": 11
  },
  "exercicis": [
   2025,
@@ -61,8 +61,7 @@
     "codis": [
      "IBI",
      "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-GRUA"
+     "TX-DOCUMENTS"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -77,9 +76,6 @@
      ],
      "TX-DOCUMENTS": [
       "6"
-     ],
-     "TX-GRUA": [
-      "11"
      ]
     },
     "exercici": 2025,
@@ -114,8 +110,7 @@
     "codis": [
      "IBI",
      "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-GRUA"
+     "TX-DOCUMENTS"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -130,9 +125,6 @@
      ],
      "TX-DOCUMENTS": [
       "6"
-     ],
-     "TX-GRUA": [
-      "11"
      ]
     },
     "exercici": 2025,
@@ -463,6 +455,47 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d74287",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPB 0)",
+   "data": "2026-12-22",
+   "url": "http://bop.diba.cat/anunci/4030700",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030700",
+   "fitxer": "documents/OF-2026-d74287.md",
+   "pagines": 17,
+   "paraules": 7811,
+   "sha256": "8e1a3ac9e1324bd3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22285722",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 1, impost sobre béns immobles",
     "butlleti": {

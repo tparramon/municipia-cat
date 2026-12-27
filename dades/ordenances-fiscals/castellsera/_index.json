@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/castellsera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 31,
-  "publicacions": 8,
-  "publicacions_text": 8,
-  "amb_text": 8
+  "pagines": 35,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2025,
@@ -391,6 +391,51 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 212
+    }
+   }
+  },
+  {
+   "id": "OF-2026-10c548",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles i OF núm. 7, taxa d'escombraries (BOPL 244)",
+   "data": "2026-12-22",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/244/2026244010892.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/244/2026244010892.pdf",
+   "fitxer": "documents/OF-2026-10c548.md",
+   "pagines": 4,
+   "paraules": 1056,
+   "sha256": "c4f5beff841eea49",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444424",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles i OF núm. 7, taxa d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 244
     }
    }
   }

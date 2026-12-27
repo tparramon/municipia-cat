@@ -1,0 +1,16 @@
+---
+id: "pagina--informacio-institucional-i-organitzativa--informacio-institucional--informacio-del-terme-municipal"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+municipi: "17067"
+titol: "Informació del terme municipal"
+url: "https://seu-e.cat/ca/web/flaca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
+pagines: 1
+paraules: 262
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. de l'Estació del Carrilet, 1 | Flaçà | 972-488058 | 972-489109 | P1707300H | Gironès | 8102060009 | Girona | 8001760009 | N | 2025 | 1175 | 2 | 672 |  | Municipis | 17463 | tots els dies de 8h-15h | N | GN | 34 | H | Flaçà | ajuntament@flaca.cat | ajuntament@flaca.cat | [enllaç](http://www.flaca.cat) | Girona | Girona | flaçanencs | Flaçà | Girona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=1706750006) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=496535.5426&lat=4655006.2639) | [enllaç](https://goo.gl/maps/baCxYr99ieM4fWjN9) |  | Benvolgut Alcalde President | 2020-01-17 | Ajuntament de Flaçà | Ajuntament de Flaçà | L01170675 |

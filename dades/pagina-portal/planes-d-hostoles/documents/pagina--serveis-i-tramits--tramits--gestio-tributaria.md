@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/s
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 28
+paraules: 25
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Ajuntament de Les Planes d'Hostoles
 
@@ -24,5 +24,3 @@ Fax: 972 448 593
 [[email protected]](http://ajuntament@lesplanes.cat)
 
 Seu electrònica: [tràmits i informació](https://www.seu-e.cat/web/lesplanesdhostoles/)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

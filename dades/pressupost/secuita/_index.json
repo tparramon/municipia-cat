@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/lasecuita/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 137,
-  "amb_text": 137,
+  "amb_text": 136,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 191,
-  "ocr": 1
+  "errors": 1,
+  "pagines": 190,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-a1d42d",
@@ -1737,23 +1739,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/360082"
   },
   {
-   "id": "PR-2010-995bb6",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPT 297)",
+   "id": "PR-2010-5a0302",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva de modificació pressupostària — 1 i 2/10 (BOPT 297)",
    "data": "2010-12-29",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101229/BOPT_20101229_035_035.pdf&86270f471193d7a9490148b77fec00b3431a2a1879ce09d94506a3c1c5b3adc9",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2010_12_20101229_BOPT_20101229_035_035.pdf",
-   "fitxer": "documents/PR-2010-995bb6.md",
-   "pagines": 1,
-   "paraules": 897,
-   "sha256": "d626d066436fb26f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101229/BOPT_20101229_035_035.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101229/BOPT_20101229_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/12/20101229/BOPT_20101229_035_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/360082"
+   "fitxa": null
   },
   {
    "id": "PR-2010-de1899",

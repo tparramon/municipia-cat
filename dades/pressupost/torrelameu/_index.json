@@ -4,7 +4,7 @@
   "nom": "Torrelameu",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.torrelameu.cat",
+  "web": "https://www.torrelameu.cat",
   "slug_portal": "torrelameu"
  },
  "font": {
@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/torrelameu/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 152,
+  "total": 153,
   "amb_text": 152,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 207,
-  "ocr": 0
+  "errors": 1,
+  "pagines": 209,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-143ffc",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 2/26 (BOPL 241)",
+   "data": "2026-12-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/241/2026241010577.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/241/2026241010577.pdf",
+   "fitxer": "documents/PR-2026-143ffc.md",
+   "pagines": 3,
+   "paraules": 560,
+   "sha256": "f31b0cdcf6d9e0c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20992903"
+  },
   {
    "id": "PR-2026-d47f78",
    "titol": "Pressupost i plantilla per a l'any 2026",
@@ -2573,23 +2594,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/79110"
   },
   {
-   "id": "PR-2005-ed36f9",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de modificació pressupostària — 1/05 (BOPL 50)",
+   "id": "PR-2005-9509b0",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de modificació de plantilla (BOPL 50)",
    "data": "2005-04-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050414/BOPL_20050414_025_025.pdf&92981a218d0f45af74bce7b0b9ef9495fe77b7a349b5f264c5dc8ca75d97bf9c",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_04_20050414_BOPL_20050414_025_025.pdf",
-   "fitxer": "documents/PR-2005-ed36f9.md",
-   "pagines": 1,
-   "paraules": 1025,
-   "sha256": "0d6c0ca4e456c620",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050414/BOPL_20050414_025_025.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050414/BOPL_20050414_025_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/04/20050414/BOPL_20050414_025_025.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/148306"
+   "fitxa": null
   },
   {
    "id": "PR-2005-f4bdd9",

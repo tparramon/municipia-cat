@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/anglesola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 83,
-  "publicacions": 22,
-  "publicacions_text": 22,
-  "amb_text": 22
+  "pagines": 89,
+  "publicacions": 23,
+  "publicacions_text": 23,
+  "amb_text": 23
  },
  "exercicis": [
   2025,
@@ -920,6 +920,47 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2847a0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 15, taxa pel servei de distribució i subministrament d'aigua (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011054.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246011054.pdf",
+   "fitxer": "documents/OF-2026-2847a0.md",
+   "pagines": 6,
+   "paraules": 1986,
+   "sha256": "141ce113b87c7eb3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22460609",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-AIGUA": [
+      "15"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 15, taxa pel servei de distribució i subministrament d'aigua",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
     }
    }
   }

@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08058"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/castelletilagornal/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-14"
+data: "2026-12-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 107
+paraules: 167
 extraccio: "html"
 motor: "6"
 ---
@@ -44,3 +44,9 @@ Matèries relacionades amb Medi Ambient i Comunicació i Coordinació d'Equips
 Joana Perianez Declara, Regidora
 
 Matèries relacionades amb Governació, Esports, Igualtat i Feminisme i Participació i Nuclis
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-10-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15685594) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-04-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9024511) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2015-07-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6117274) | False |

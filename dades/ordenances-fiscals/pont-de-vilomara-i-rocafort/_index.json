@@ -4,7 +4,7 @@
   "nom": "Pont de Vilomara i Rocafort",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.elpont.cat",
+  "web": "https://www.elpont.cat",
   "slug_portal": "elpontdevilomarairocafort"
  },
  "font": {
@@ -20,14 +20,14 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 96,
+  "pagines": 187,
   "publicacions": 12,
   "publicacions_text": 11,
   "amb_text": 11
@@ -279,14 +279,14 @@
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874080",
    "fitxer": "documents/OF-2025-9bc564.md",
    "pagines": 95,
-   "paraules": 1452,
+   "paraules": 40066,
    "sha256": "fe1958fbe6c4d4bf",
    "extraccio": "mixt",
    "estat": "extret",
-   "error": "El PDF enllaçat és el butlletí sencer del BOP (95 pàgines). S'ha transcrit el que fa referència a Pont de Vilomara i Rocafort (pàg. 80–81, 94–95); la resta del número són altres anuncis.",
+   "error": "1 de 95 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
-   "finestra": "80–81, 94–95",
-   "pagines_text": 4,
+   "finestra": null,
+   "pagines_text": 95,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20525792",
    "classificacio": {

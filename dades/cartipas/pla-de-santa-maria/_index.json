@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/pladesantamaria/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 20,
   "amb_text": 20,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 27,
-  "ocr": 3
+  "ocr": 3,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2024-bd86d3",
@@ -103,15 +105,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15857274"
   },
   {
-   "id": "CT-2023-c9a5c9",
+   "id": "CT-2023-a85dd7",
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPT 0)",
    "data": "2023-07-25",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230725&anyp=2023&num=06371&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230725&anyp=2023&num=06371&v=i",
-   "fitxer": "documents/CT-2023-c9a5c9.md",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230725&anyp=2023&num=06374&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230725&anyp=2023&num=06374&v=i",
+   "fitxer": "documents/CT-2023-a85dd7.md",
    "pagines": 2,
-   "paraules": 800,
-   "sha256": "ab2e5e3e48e122fd",
+   "paraules": 805,
+   "sha256": "436c41b6e35f1735",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -122,15 +124,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/15857274"
   },
   {
-   "id": "CT-2023-a85dd7",
+   "id": "CT-2023-c9a5c9",
    "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en la Junta de Govern Local (BOPT 0)",
    "data": "2023-07-25",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230725&anyp=2023&num=06374&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230725&anyp=2023&num=06374&v=i",
-   "fitxer": "documents/CT-2023-a85dd7.md",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230725&anyp=2023&num=06371&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230725&anyp=2023&num=06371&v=i",
+   "fitxer": "documents/CT-2023-c9a5c9.md",
    "pagines": 2,
-   "paraules": 805,
-   "sha256": "436c41b6e35f1735",
+   "paraules": 800,
+   "sha256": "ab2e5e3e48e122fd",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,

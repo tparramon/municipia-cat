@@ -29,7 +29,7 @@
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 22,
@@ -50,25 +50,6 @@
  },
  "documents": [
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--270270",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17230",
-   "titol": "RAT - Registre d&#039;Activitats de Tractament",
-   "url": "https://vila-sacra.eadministracio.cat/preview-document/738c26e9-b40e-4ebb-8366-74ee4dab07d7",
-   "data": null,
-   "dins_de": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--da1c14",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5363,
-   "pagines": 22,
-   "extraccio": "text-natiu",
-   "sha256": "80684b5e3d6e740539d9ce1f0ae53bf27a3d132b51811f88202af9e3c2a4f2de",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--da1c14)."
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--691ddb",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -86,6 +67,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--f3df50)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--270270",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17230",
+   "titol": "RAT - Registre d&#039;Activitats de Tractament",
+   "url": "https://vila-sacra.eadministracio.cat/preview-document/738c26e9-b40e-4ebb-8366-74ee4dab07d7",
+   "data": null,
+   "dins_de": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--da1c14",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5363,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "80684b5e3d6e740539d9ce1f0ae53bf27a3d132b51811f88202af9e3c2a4f2de",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--da1c14)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3bfc1a",
@@ -127,25 +127,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f3dbb3.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0ee5b1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17230",
-   "titol": "acta de junta (Anul·lat)",
-   "url": "https://vila-sacra.eadministracio.cat/preview-document/66a91fee-2a5d-4d77-b1a9-9b01f3d1f9de",
-   "data": null,
-   "dins_de": "https://vila-sacra.eadministracio.cat/transparency/d7cdc346-c001-40c3-b24c-34da5cfcf38a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 769,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "a81c3a91e329ccae1c31298ad999b4179cdd59f96f91cdfd3466fecf25bf6fb8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0ee5b1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e0ffdc",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -184,24 +165,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--471609.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee070e",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0ee5b1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17230",
-   "titol": "ACTES DE PLE 2019-0006 [acta]",
-   "url": "https://vila-sacra.eadministracio.cat/preview-document/c89b799a-8b0c-44f6-bf66-921e4e275fd5",
+   "titol": "acta de junta (Anul·lat)",
+   "url": "https://vila-sacra.eadministracio.cat/preview-document/66a91fee-2a5d-4d77-b1a9-9b01f3d1f9de",
    "data": null,
    "dins_de": "https://vila-sacra.eadministracio.cat/transparency/d7cdc346-c001-40c3-b24c-34da5cfcf38a/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2200,
-   "pagines": 8,
-   "extraccio": "mixt",
-   "sha256": "5a6d92e37be159bc1d82edaa251434ab134ec642718180b89a076cd0f30ac67d",
+   "paraules": 769,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a81c3a91e329ccae1c31298ad999b4179cdd59f96f91cdfd3466fecf25bf6fb8",
    "format": "pdf",
-   "avisos": "1 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee070e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0ee5b1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2985de",
@@ -221,6 +201,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2985de.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee070e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17230",
+   "titol": "ACTES DE PLE 2019-0006 [acta]",
+   "url": "https://vila-sacra.eadministracio.cat/preview-document/c89b799a-8b0c-44f6-bf66-921e4e275fd5",
+   "data": null,
+   "dins_de": "https://vila-sacra.eadministracio.cat/transparency/d7cdc346-c001-40c3-b24c-34da5cfcf38a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2200,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "5a6d92e37be159bc1d82edaa251434ab134ec642718180b89a076cd0f30ac67d",
+   "format": "pdf",
+   "avisos": "1 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee070e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--84d7de",
@@ -297,26 +297,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6dd350.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5c1e4c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17230",
-   "titol": "ACTES DE PLE 2020-0010 [ACTA]",
-   "url": "https://vila-sacra.eadministracio.cat/preview-document/235265ee-7ddc-4911-80e2-b56f7b0955ee",
-   "data": null,
-   "dins_de": "https://vila-sacra.eadministracio.cat/transparency/d7cdc346-c001-40c3-b24c-34da5cfcf38a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2244,
-   "pagines": 7,
-   "extraccio": "mixt",
-   "sha256": "112397181b119f2f37865b388919d827971922c004c66d9a88728ada89caf2f4",
-   "format": "pdf",
-   "avisos": "3 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5c1e4c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--38fd47",
@@ -397,25 +377,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36b39f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--40ecb8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17230",
-   "titol": "ACTES DE PLE 2021-0004 [acta]",
-   "url": "https://vila-sacra.eadministracio.cat/preview-document/9fe13d6e-720e-4a2b-8072-5c1692446ebf",
-   "data": null,
-   "dins_de": "https://vila-sacra.eadministracio.cat/transparency/d7cdc346-c001-40c3-b24c-34da5cfcf38a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4764,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "2fe97eee4800a6716e15d0982e563dc5d1d4a682d18327ece0f676816bb8ad81",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--40ecb8.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce7f91",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -433,6 +394,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce7f91.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--40ecb8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17230",
+   "titol": "ACTES DE PLE 2021-0004 [acta]",
+   "url": "https://vila-sacra.eadministracio.cat/preview-document/9fe13d6e-720e-4a2b-8072-5c1692446ebf",
+   "data": null,
+   "dins_de": "https://vila-sacra.eadministracio.cat/transparency/d7cdc346-c001-40c3-b24c-34da5cfcf38a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4764,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "2fe97eee4800a6716e15d0982e563dc5d1d4a682d18327ece0f676816bb8ad81",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--40ecb8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--62fb50",
@@ -471,6 +451,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--117f47.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5c1e4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17230",
+   "titol": "ACTES DE PLE 2020-0010 [ACTA]",
+   "url": "https://vila-sacra.eadministracio.cat/preview-document/235265ee-7ddc-4911-80e2-b56f7b0955ee",
+   "data": null,
+   "dins_de": "https://vila-sacra.eadministracio.cat/transparency/d7cdc346-c001-40c3-b24c-34da5cfcf38a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2244,
+   "pagines": 7,
+   "extraccio": "mixt",
+   "sha256": "112397181b119f2f37865b388919d827971922c004c66d9a88728ada89caf2f4",
+   "format": "pdf",
+   "avisos": "3 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5c1e4c.md"
   }
  ],
  "pendents": 0

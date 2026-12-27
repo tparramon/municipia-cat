@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/almoster/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -129,7 +129,6 @@
    "classificacio": {
     "codis": [
      "IBI",
-     "ICIO",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-AIGUA",
@@ -142,9 +141,6 @@
     "numeros": {
      "IBI": [
       "1"
-     ],
-     "ICIO": [
-      "3"
      ],
      "TX-RESIDUS": [
       "11"
@@ -279,14 +275,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18332784",
    "classificacio": {
     "codis": [
-     "TX-PARADES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "TX-PARADES": [
+     "TX-GENERAL": [
       "13"
      ]
     },
@@ -320,14 +316,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18332784",
    "classificacio": {
     "codis": [
-     "TX-PARADES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
-     "TX-PARADES": [
+     "TX-GENERAL": [
       "13"
      ]
     },
@@ -396,7 +392,6 @@
     "codis": [
      "IBI",
      "IVTM",
-     "ICIO",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-AIGUA",
@@ -412,9 +407,6 @@
      ],
      "IVTM": [
       "2"
-     ],
-     "ICIO": [
-      "3"
      ],
      "TX-RESIDUS": [
       "11"
@@ -535,14 +527,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20488457",
    "classificacio": {
     "codis": [
-     "TX-PARADES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "TX-PARADES": [
+     "TX-GENERAL": [
       "13"
      ]
     },
@@ -611,14 +603,14 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20488457",
    "classificacio": {
     "codis": [
-     "TX-PARADES"
+     "TX-GENERAL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "annex",
     "numeros": {
-     "TX-PARADES": [
+     "TX-GENERAL": [
       "13"
      ]
     },
@@ -688,7 +680,6 @@
     "codis": [
      "IBI",
      "IVTM",
-     "ICIO",
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
      "TX-AIGUA",
@@ -704,9 +695,6 @@
      ],
      "IVTM": [
       "2"
-     ],
-     "ICIO": [
-      "3"
      ],
      "TX-RESIDUS": [
       "11"

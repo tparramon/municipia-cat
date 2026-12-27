@@ -14,25 +14,27 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/alfarras/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 3,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
-  "ocr": 0
+  "pagines": 11,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2026-f67d1c",
+   "id": "CV-2026-7bc579",
    "titol": "Ajuntament d'Alfarràs, empleats públics",
    "data": "2026-10-29",
-   "url": "https://cido.diba.cat/convenis_collectius/7368401",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/207/202620709015.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/207/202620709015.pdf",
-   "fitxer": "documents/CV-2026-f67d1c.md",
+   "fitxer": "documents/CV-2026-7bc579.md",
    "pagines": 1,
    "paraules": 449,
    "sha256": "f0d05124593c96cb",
@@ -43,7 +45,45 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7368401"
+  },
+  {
+   "id": "CV-2018-0c949b",
+   "titol": "Ajuntament d'Alfarràs, empleats públics — Adhesió — 01/01/2018 - 31/12/2019 (BOPL 139)",
+   "data": "2018-07-18",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_139_5242",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_139_5242",
+   "fitxer": "documents/CV-2018-0c949b.md",
+   "pagines": 4,
+   "paraules": 2119,
+   "sha256": "13f29a535b31c6a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7368401"
+  },
+  {
+   "id": "CV-2017-425d27",
+   "titol": "Ajuntament d'Alfarràs, empleats públics — Adhesió — 2017 (BOPL 28)",
+   "data": "2017-02-09",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_28_1023",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_28_1023",
+   "fitxer": "documents/CV-2017-425d27.md",
+   "pagines": 6,
+   "paraules": 2960,
+   "sha256": "bc15c1ba6553132c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7368401"
   }
  ]
 }

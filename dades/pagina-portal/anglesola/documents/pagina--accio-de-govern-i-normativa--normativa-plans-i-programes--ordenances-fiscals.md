@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25027"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/anglesola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 360
+paraules: 420
 extraccio: "html"
 motor: "6"
 ---
@@ -84,3 +84,9 @@ motor: "6"
 - [Descarrega REGULADORA DE LA TAXA PER A LA UTILITZACIÓ PRIVATIVA DE LES LLOTGES DEL PAVELLÓ POLIESPORTIU](https://seu-e.cat/documents/1172302/0/REGULADORA+DE+LA+TAXA+PER+A+LA+UTILITZACI%C3%93+PRIVATIVA+DE+LES+LLOTGES+DEL+PAVELL%C3%93+POLIESPORTIU/e6bee45e-46ce-4660-9013-c8a2f08dd168)
 
 - [Descarrega OF NÚM. RESIDUS CONSTRUCCIÓ](https://seu-e.cat/documents/1172302/0/OF+N%C3%9AM.+RESIDUS+CONSTRUCCI%C3%93/a57e8804-a604-4bda-a355-5f3c181c6e81)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22460609) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-08-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20600914) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18169216) | True |

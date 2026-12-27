@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43011"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/almoster/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-14"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 245
+paraules: 780
 extraccio: "html"
 motor: "6"
 ---
@@ -58,3 +58,36 @@ Textos consolidats dels Reglaments i Ordenances Reguladores
 - [Descarrega Ordenança reguladora venda ambulant i no sedentària](https://seu-e.cat/documents/801298/2234509/Ordenan%C3%A7a+reguladora+venda+ambulant+i+no+sedent%C3%A0ria/fbafb871-7243-46d5-9274-a21919553fb7)
 
 - [Descarrega Ordenança reguladora de la convivència ciutadana d'Almoster](https://seu-e.cat/documents/801298/2234514/Ordenan%C3%A7a+reguladora+de+la+conviv%C3%A8ncia+ciutadana+d%27Almoster/33f41a3e-0af4-4478-947c-28d644ad8fd2)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenança de l'ús de les instal·lacions i equipaments municipals | 2026-09-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21978894) | True |
+| Pla estratègic de subvencions | 2026-07-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19262125) | True |
+| Ordenança reguladora de la convivència ciutadana | 2026-03-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20869955) | True |
+| Ordenança reguladora de la venda ambulant i no sedentària | 2025-10-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19808846) | True |
+| Reglament d'ús de les pistes de pàdel | 2025-05-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19029830) | True |
+| Ordenança reguladora de la tinença d'animals de companyia | 2025-05-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/71168) | True |
+| Ordenança reguladora del servei de cementiri | 2025-05-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/10762248) | True |
+| Reglament del servei de subministrament d'aigua potable i clavegueram | 2025-05-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19456801) | True |
+| Planejament urbanístic | 2024-04-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7243094) | True |
+| Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera | 2024-03-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16705489) | True |
+| Pla de protecció civil | 2024-01-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15264454) | True |
+| Instrument de planificació plurianual | 2023-11-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16419015) | True |
+| Instrument de política de seguretat i informació de la corporació | 2023-08-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15889557) | True |
+| Ordenança reguladora de la neteja de solars i terrenys, del tancament de solars, de la pavimentació i del rebaix de voreres | 2022-09-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13738628) | True |
+| Plànol de delimitació de mesures de prevenció d'incendis forestals | 2022-05-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11544664) | True |
+| Ordenança de règim d'ús dels horts urbans de titularitat municipal | 2021-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/10769355) | True |
+| Bases reguladores dels pressupostos participatius | 2021-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12363705) | True |
+| Ordenança per a la promoció de les instal·lacions d'autoconsum amb energia fotovoltaica | 2021-09-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11952218) | True |
+| Reglament regulador de l'ús de les TIC | 2021-06-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11536911) | True |
+| Reglament regulador del teletreball del personal de l'Ajuntament | 2021-02-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11102616) | True |
+| Reglament orgànic municipal | 2019-12-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/319972) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2018-10-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/230445) | True |
+| Reglament del servei públic municipal d'escola bressol | 2016-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/162985) | True |
+| Reglament regulador de les normes d'utilització privativa de bústies per al dipòsit i recollida de la correspondència privada en un terreny d'equipament públic de l'Aubareda | 2011-10-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/386521) | True |
+| Reglament d'honors i distincions | 2010-09-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/359258) | True |
+| Reglament regulador del servei públic municipal de bar a la zona esportiva municipal | 2009-11-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/332591) | True |
+| Reglament regulador del Fons Social de l'Ajuntament i dels premis a l'antiguitat dels treballadors | 2009-03-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/319973) | True |
+| Pla d'actuació per episodis de contaminació accidental del riu Ebre, associats a les tasques de descontaminació de l'embassament de Flix | 2008-11-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/315714) | True |
+| Reglament regulador del Registre municipal voluntari d'unions estables de parelles de fet | 2005-02-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/134615) | True |
+| Ordenança d'edificació | 2001-10-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/4963) | True |

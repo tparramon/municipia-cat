@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25232",
+  "nom": "Torres de Segre",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.torressegre.cat",
+  "slug_portal": "torres-de-segre"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/torres-de-segre/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 1,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2025-377125",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2025-11-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/228/202522809814.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/228/202522809814.pdf",
+   "fitxer": "documents/CS-2025-377125.md",
+   "pagines": 1,
+   "paraules": 206,
+   "sha256": "68756803e5a4b77a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19801900"
+  },
+  {
+   "id": "CS-2025-6590cd",
+   "titol": "Pla estratègic de subvencions — Aprovació definitiva — 2025 (BOPL 133)",
+   "data": "2025-07-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/133/202513305988.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/133/202513305988.pdf",
+   "fitxer": "documents/CS-2025-6590cd.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "3126597c3d460ff3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19801900"
+  },
+  {
+   "id": "CS-2025-30aa9e",
+   "titol": "Pla estratègic de subvencions — Aprovació definitiva — 2025 (TA 0)",
+   "data": "2025-07-11",
+   "url": "https://torressegre.eadministracio.cat/preview-document/47b98e52-f411-40e4-8831-c83dff587e2b/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

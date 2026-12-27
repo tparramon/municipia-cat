@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/montbriodelcamp/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 68,
-  "amb_text": 40,
-  "sense_document": 23,
+  "amb_text": 41,
+  "sense_document": 22,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 5,
-  "pagines": 304,
-  "ocr": 0
+  "pagines": 308,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-e0f61c",
@@ -1026,7 +1028,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1057,19 +1059,19 @@
    "titol": "1 plaça de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
    "data": "2017-11-06",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=130331&idens=4308840003",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/880b3dc7-4a14-4b52-b507-4c697a35fb30/info?ens=4308840003",
+   "fitxer": "documents/CP-2017-96fa46.md",
+   "pagines": 4,
+   "paraules": 1457,
+   "sha256": "2ba94424322957d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/7279930"
   },
   {
    "id": "CP-2017-835e15",

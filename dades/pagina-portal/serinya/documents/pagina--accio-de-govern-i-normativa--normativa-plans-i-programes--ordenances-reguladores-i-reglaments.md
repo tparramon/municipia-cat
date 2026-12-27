@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17190"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/serinya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-14"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 122
+paraules: 446
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,25 @@ motor: "6"
 - [Descarrega REGLAMENT DE RÈGIM INTERN DE LA LLAR D'INFANTS.pdf](https://seu-e.cat/documents/2084285/12326024/REGLAMENT+DE+R%C3%88GIM+INTERN+DE+LA+LLAR+D%27INFANTS.pdf/7b56663c-a308-42e8-80d2-5059013bc781)
 
 - [Descarrega Pla accessibilitat a municipis de les comarques gironines - Serinyà](https://seu-e.cat/documents/2084285/0/Pla+accessibilitat+a+municipis+de+les+comarques+gironines+-+Seriny%C3%A0/71b6474f-8f0c-425e-bdff-53a5120922d4)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Planejament urbanístic | 2026-05-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7009361) | True |
+| Pla de desplegament de xarxa FTTH de comunicacions mitjançant fibra òptica | 2026-04-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21504770) | True |
+| Pla intern d'igualtat | 2025-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20841783) | True |
+| Pla de protecció civil | 2025-03-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/219207) | True |
+| Pla de desplegament de la xarxa de fibra òptica per donar cobertura a les empreses i edificis residencials | 2024-05-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17475872) | True |
+| Reglament regulador d'ús i gestió de Can Xerric | 2021-03-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/10882516) | True |
+| Reglament regulador d'ús i gestió de Can Beia | 2021-03-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/10882529) | True |
+| Reglament de règim intern de la Llar d'Infants Municipal El Casalet | 2020-08-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/113385) | True |
+| Pla d'accessibilitat | 2019-11-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9157784) | True |
+| Plànol de delimitació de mesures de prevenció d'incendis forestals | 2019-07-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8896516) | True |
+| Reglament de la sala de lectura | 2015-04-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/1721473) | True |
+| Ordenança municipal del Registre de convivència estable en parella (abans Registre de parelles de fet) | 2013-04-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/290611) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2012-12-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/111598) | True |
+| Ordenança de l'Administració electrònica | 2012-07-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/407341) | True |
+| Reglament del Consell social municipal | 2011-03-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/379302) | True |
+| Ordenança municipal reguladora de l'obligació de mantenir les finques, immobles i instal·lacions en condicions de segureta, salubritat i decòrum públic | 2010-01-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/341941) | True |
+| Ordenança reguladora del servei de taxi | 2007-03-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/248662) | True |
+| Reglament per a l'ús de la llengua catalana | 2005-10-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/164718) | True |
+| Ordenança de policia, bon govern i circulació | 2003-06-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/72366) | True |

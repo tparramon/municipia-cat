@@ -4,7 +4,7 @@
   "nom": "Ginestar",
   "comarca": "Ribera d'Ebre",
   "provincia": "Tarragona",
-  "web": "http://www.ginestar.cat",
+  "web": "https://www.ginestar.cat",
   "slug_portal": "ginestar"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/ginestar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 56,
   "amb_text": 56,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 927,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-6fc8ee",

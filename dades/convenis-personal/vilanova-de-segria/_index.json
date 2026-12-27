@@ -4,7 +4,7 @@
   "nom": "Vilanova de Segrià",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.vilanovasegria.cat",
+  "web": "https://www.vilanovasegria.cat",
   "slug_portal": "vilanovadesegria"
  },
  "font": {
@@ -14,36 +14,38 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/vilanovadesegria/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 1,
-  "amb_text": 0,
-  "sense_document": 1,
+  "amb_text": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 0,
-  "ocr": 0
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2021-77811e",
+   "id": "CV-2021-414ec1",
    "titol": "Ajuntament de Vilanova de Segrià, empleats públics",
    "data": "2021-02-26",
-   "url": "https://cido.diba.cat/convenis_collectius/11356140",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_39_1479",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_39_1479",
+   "fitxer": "documents/CV-2021-414ec1.md",
+   "pagines": 2,
+   "paraules": 830,
+   "sha256": "6aacc9e0c1a433f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/11356140"
   }
  ]
 }

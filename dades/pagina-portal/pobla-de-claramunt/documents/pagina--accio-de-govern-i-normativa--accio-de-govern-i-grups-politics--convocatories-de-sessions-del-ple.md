@@ -10,7 +10,7 @@ data: "2019-04-28"
 pagines: 1
 paraules: 73
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Òrgan | Número de sessió | Data d'inici de la sessió | Hora d'inici de la sessió | Lloc | Tipus | Ordre del dia | Documents |
 | --- | --- | --- | --- | --- | --- | --- | --- |

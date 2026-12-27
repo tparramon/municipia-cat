@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "43052",
+  "nom": "Xerta",
+  "comarca": "Baix Ebre",
+  "provincia": "Tarragona",
+  "web": "http://www.xerta.cat",
+  "slug_portal": "xerta"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/xerta/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 19,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2020-6e57ca",
+   "titol": "Ajuntament de Xerta, empleats públics",
+   "data": "2020-02-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200224&anyp=2020&num=01283&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200224&anyp=2020&num=01283&v=i",
+   "fitxer": "documents/CV-2020-6e57ca.md",
+   "pagines": 3,
+   "paraules": 1079,
+   "sha256": "e5d57bd11aeb1432",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/1625296"
+  },
+  {
+   "id": "CV-2014-2e5b1a",
+   "titol": "Ajuntament de Xerta, empleats públics — Acord o pacte — 31/12/2017 (BOPT 241)",
+   "data": "2014-10-20",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141020&anyp=2014&num=10743&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20141020&anyp=2014&num=10743&v=i",
+   "fitxer": "documents/CV-2014-2e5b1a.md",
+   "pagines": 16,
+   "paraules": 11797,
+   "sha256": "bdcefc919b6f2f4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/1625296"
+  }
+ ]
+}

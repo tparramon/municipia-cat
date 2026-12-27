@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "43032",
+  "nom": "Bot",
+  "comarca": "Terra Alta",
+  "provincia": "Tarragona",
+  "web": "https://bot.altanet.org",
+  "slug_portal": "bot"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/bot/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2025-c61e07",
+   "titol": "Premis de les corregudes de les Festes Majors 2026",
+   "data": "2025-12-31",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354920",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354920",
+   "fitxer": "documents/CS-2025-c61e07.md",
+   "pagines": 2,
+   "paraules": 464,
+   "sha256": "95fff3ef66e3bfb0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/16845106"
+  },
+  {
+   "id": "CS-2025-878db2",
+   "titol": "Premis de les corregudes de les Festes Majors 2026 — Aprovació definitiva (BOPT 0)",
+   "data": "2025-01-22",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250122&anyp=2025&num=00286&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250122&anyp=2025&num=00286&v=i",
+   "fitxer": "documents/CS-2025-878db2.md",
+   "pagines": 2,
+   "paraules": 667,
+   "sha256": "2bb48e4836f4d7ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/16845106"
+  },
+  {
+   "id": "CS-2024-359298",
+   "titol": "Premis de les corregudes de les Festes Majors 2026 — Aprovació inicial (BOPT 0)",
+   "data": "2024-02-07",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240207&anyp=2024&num=00838&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240207&anyp=2024&num=00838&v=i",
+   "fitxer": "documents/CS-2024-359298.md",
+   "pagines": 1,
+   "paraules": 215,
+   "sha256": "90a100c9168d9944",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/16845106"
+  }
+ ]
+}

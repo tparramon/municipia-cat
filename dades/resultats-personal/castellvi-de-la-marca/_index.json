@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castellvidelamarca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 74,
-  "amb_text": 61,
-  "sense_document": 3,
+  "amb_text": 62,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 10,
-  "pagines": 311,
-  "ocr": 0
+  "pagines": 313,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2026-377d44",
@@ -1266,19 +1268,19 @@
    "titol": "1 plaça de Tècnic mitjà de comunicació — Oferta pública — Actualització (BOPB 0)",
    "data": "2022-05-30",
    "url": "http://bop.diba.cat/anuncio/3248744",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3248744",
+   "fitxer": "documents/RP-2022-2a55b3.md",
+   "pagines": 2,
+   "paraules": 322,
+   "sha256": "4294e3a3b09d0a33",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/11235592"
   },
   {
    "id": "RP-2021-1eaded",

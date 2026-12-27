@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/vilanovadelabarca/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 193,
   "amb_text": 192,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 218,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-4f3b2f",
@@ -3124,10 +3126,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/194111"
   },
   {
-   "id": "PR-2007-e4ac34",
+   "id": "PR-2007-8cde5b",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPL 6)",
    "data": "2007-01-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_039_039.pdf&330daf7716ef9ca5a6eb15f1ccef72bc5cf1f4b0a47444d04c6bcf5bb0e4e182",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_039_039.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -3135,7 +3137,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_039_039.pdf&330daf7716ef9ca5a6eb15f1ccef72bc5cf1f4b0a47444d04c6bcf5bb0e4e182 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_039_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/01/20070111/BOPL_20070111_039_039.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

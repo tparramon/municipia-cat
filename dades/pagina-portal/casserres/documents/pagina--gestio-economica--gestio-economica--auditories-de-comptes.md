@@ -6,7 +6,7 @@ seccio: "gestio-economica/gestio-economica/auditories-de-comptes"
 municipi: "08049"
 titol: "Auditories de comptes"
 url: "https://seu-e.cat/ca/web/casserres/govern-obert-i-transparencia/gestio-economica/gestio-economica/auditories-de-comptes"
-data: "2024-07-03"
+data: "2026-12-17"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 264

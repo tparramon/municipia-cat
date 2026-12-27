@@ -4,14 +4,14 @@
   "nom": "Barbens",
   "comarca": "Pla d'Urgell",
   "provincia": "Lleida",
-  "web": "http://barbens.ddl.net",
+  "web": "https://www.barbens.cat",
   "slug_portal": "barbens"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 143,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0b5784",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25041",
+   "titol": "00 Convocatòria.pdf",
+   "url": "https://seu-e.cat/documents/2807370/16123426/00+Convocat%C3%B2ria.pdf/2ff6af17-cbc5-4c69-b03e-414b0413fc5a",
+   "data": "2023-07-12",
+   "pdf": "https://seu-e.cat/documents/2807370/16123426/00+Convocat%C3%B2ria.pdf/2ff6af17-cbc5-4c69-b03e-414b0413fc5a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 312,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5b74e41fae55242ba240c1008a54d58d543d817814555ab4a37dea1f76f80979",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0b5784.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--c37602",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
@@ -2209,24 +2227,6 @@
    "avisos": "6 de 205 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--c37602.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0b5784",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25041",
-   "titol": "00 Convocatòria.pdf",
-   "url": "https://seu-e.cat/documents/2807370/16123426/00+Convocat%C3%B2ria.pdf/2ff6af17-cbc5-4c69-b03e-414b0413fc5a",
-   "data": "2023-07-12",
-   "pdf": "https://seu-e.cat/documents/2807370/16123426/00+Convocat%C3%B2ria.pdf/2ff6af17-cbc5-4c69-b03e-414b0413fc5a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 312,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5b74e41fae55242ba240c1008a54d58d543d817814555ab4a37dea1f76f80979",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0b5784.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e377f",
@@ -2258,24 +2258,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25041",
-   "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
-   "url": "https://seu-e.cat/documents/2807370/0/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/2de408c4-29bd-41fe-a90f-8a55ed006c81",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2807370/0/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/2de408c4-29bd-41fe-a90f-8a55ed006c81",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 1208,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "46fffa0b48b60d37623d6ef9abba92a34883729e4425caec4f341960ee206d42",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0e242d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -2294,22 +2276,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0e242d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25041",
-   "titol": "PMP 1r. trimestre 2020",
-   "url": "https://seu-e.cat/documents/2807370/0/PMP+1r.+trimestre+2020/3057461d-75d1-4a3b-9799-70901f7e19ea",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/2807370/0/PMP+1r.+trimestre+2020/3057461d-75d1-4a3b-9799-70901f7e19ea",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 55,
-   "pagines": 1,
+   "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
+   "url": "https://seu-e.cat/documents/2807370/0/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/2de408c4-29bd-41fe-a90f-8a55ed006c81",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2807370/0/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/2de408c4-29bd-41fe-a90f-8a55ed006c81",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1208,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "c01d6ffd4589b6e8289b7434d3f0476b49550b436c4f69eb61f4b2dc7f873aeb",
+   "sha256": "46fffa0b48b60d37623d6ef9abba92a34883729e4425caec4f341960ee206d42",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3e4782",
@@ -2342,6 +2324,24 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/0/Cartip%C3%A0s+municipal/6d344cdd-addb-488b-8531-235cca326352"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "25041",
+   "titol": "PMP 1r. trimestre 2020",
+   "url": "https://seu-e.cat/documents/2807370/0/PMP+1r.+trimestre+2020/3057461d-75d1-4a3b-9799-70901f7e19ea",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2807370/0/PMP+1r.+trimestre+2020/3057461d-75d1-4a3b-9799-70901f7e19ea",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 55,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c01d6ffd4589b6e8289b7434d3f0476b49550b436c4f69eb61f4b2dc7f873aeb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84.md"
   }
  ],
  "pendents": 2

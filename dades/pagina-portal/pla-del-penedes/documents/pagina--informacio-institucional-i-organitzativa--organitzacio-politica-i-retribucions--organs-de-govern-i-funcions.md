@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 615
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament d'El Pla del Penedès, es regeix per la normativa aplicable i pel seu propi Reglament orgànic. Així, segons la Llei /1985 de 2 d'abril, reguladora de les bases de règim local, i el Decret Legislatiu 2/2003 de 28 d'abril, pel qual s'aprova el Text refòs de la Llei municipal i de règim local de Catalunya, són òrgans necessaris de la Corporació:
 

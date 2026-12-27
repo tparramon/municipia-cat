@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25115",
+  "nom": "Isona i Conca Dellà",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://elegantsalon-spa.com",
+  "slug_portal": "isonaiconcadella"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/isonaiconcadella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2015-4a3271",
+   "titol": "Ajuntament d'Isona i Conca Dellà, empleats públics",
+   "data": "2015-10-14",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_197_8430",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_197_8430",
+   "fitxer": "documents/CV-2015-4a3271.md",
+   "pagines": 2,
+   "paraules": 620,
+   "sha256": "fa7492f68f13998b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/6190078"
+  }
+ ]
+}

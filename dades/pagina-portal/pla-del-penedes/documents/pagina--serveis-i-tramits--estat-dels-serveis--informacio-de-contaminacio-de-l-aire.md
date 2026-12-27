@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Per obtenir dades de la contaminació atmosfèrica, es podet consultar el següent enllac:
 

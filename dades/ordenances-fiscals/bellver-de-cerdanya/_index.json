@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/bellverdecerdanya/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 105,
-  "publicacions": 32,
-  "publicacions_text": 32,
-  "amb_text": 32
+  "pagines": 127,
+  "publicacions": 35,
+  "publicacions_text": 35,
+  "amb_text": 35
  },
  "exercicis": [
   2025,
@@ -381,18 +381,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18383664",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS",
-     "PP-ESPORTS"
+     "TX-ESPORTS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
-    "numeros": {
-     "PP-ESPORTS": [
-      "31"
-     ]
-    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -423,18 +417,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18383664",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS",
-     "PP-ESPORTS"
+     "TX-ESPORTS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
-    "numeros": {
-     "PP-ESPORTS": [
-      "31"
-     ]
-    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -629,18 +617,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18383664",
    "classificacio": {
     "codis": [
-     "TX-ESPORTS",
-     "PP-ESPORTS"
+     "TX-ESPORTS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
-    "numeros": {
-     "PP-ESPORTS": [
-      "31"
-     ]
-    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -1205,11 +1187,6 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "annex",
-    "numeros": {
-     "PP-ESPORTS": [
-      "31"
-     ]
-    },
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
@@ -1340,6 +1317,129 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 212
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2dbe93",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 12, taxa per recollida d'escombraries (BOPL 245)",
+   "data": "2026-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010968.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010968.pdf",
+   "fitxer": "documents/OF-2026-2dbe93.md",
+   "pagines": 5,
+   "paraules": 1364,
+   "sha256": "c3592e067c7161bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22442733",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 12, taxa per recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f8f11c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (BOPL 245)",
+   "data": "2026-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010969.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010969.pdf",
+   "fitxer": "documents/OF-2026-f8f11c.md",
+   "pagines": 9,
+   "paraules": 4283,
+   "sha256": "29904aec10ba78b8",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22442733",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
+    }
+   }
+  },
+  {
+   "id": "OF-2026-27e74b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 5, impost sobre construccions, instal·lacions i obres (BOPL 245)",
+   "data": "2026-12-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010970.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/245/2026245010970.pdf",
+   "fitxer": "documents/OF-2026-27e74b.md",
+   "pagines": 8,
+   "paraules": 3376,
+   "sha256": "c9c7187ec0b42826",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22442733",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 245
     }
    }
   }

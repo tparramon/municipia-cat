@@ -1,0 +1,38 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b18110"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "43033"
+titol: "Ajut a l'excel·lència acadèmica en l'estudi al millor alumne que obtingui el títol d'educació secundària obligatòria (ESO) durant el curs 2018-2019 — Aprovació inicial (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190418&anyp=2019&num=03452&v=i"
+data: "2019-04-18"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190418&anyp=2019&num=03452&v=i"
+fitxa: "https://cido.diba.cat/subvencions/8760644"
+pagines: 1
+paraules: 174
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+El Ple de l’Ajuntament de Botarell, en sessió ordinària de data 27 de març de 2019, ha aprovat inicialment les Bases reguladores del procediment per a la concessió d’un ajut a l’excel·lència acadèmica en l’estudi al millor alumne que obtingui el títol d’educació secundària obligatòria (ESO) durant el curs 2018-2019. 
+
+Aquest acord, juntament amb la resta de documentació de l’expedient, es sotmet a informació pública, mitjançant la publicació dels corresponents anuncis en el tauler electrònic de la Corporació, el Butlletí Oficial de la Província de Tarragona, el Diari Oficial de la Generalitat de Catalunya, i un mitja de comunicació escrita diària, per un termini de 30 dies hàbils, per a la formulació de reclamacions i al·legacions. 
+
+Si transcorregut aquest termini d’informació pública no es presenten ni reclamacions ni al·legacions, l’acord d’aprovació inicial esdevindrà definitiu i es publicarà el text íntegre d’aquestes bases. 
+
+L’Alcalde, 
+
+Lluís Escoda Freixas 
+
+Botarell, 
+
+Date: 
+
+2019.04.08 
+
+13:02:26 +02'00'
+

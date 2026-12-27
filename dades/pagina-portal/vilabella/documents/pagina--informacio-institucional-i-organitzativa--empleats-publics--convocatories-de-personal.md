@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43165"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/vilabella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 555
+paraules: 880
 extraccio: "html"
 motor: "6"
 ---
@@ -50,3 +50,23 @@ motor: "6"
 - [Descarrega Aprovació de la relació provisional de persones aspirants admeses i excloses per prendre part en el procés selectiu concurs oposició per cobrir una plaça de personal laboral , en règim laboral fix, adscrita al lloc de treball peó de serveis](https://seu-e.cat/documents/1118017/0/Aprovaci%C3%B3+de+la+relaci%C3%B3+provisional+de+persones+aspirants+admeses+i+excloses+per+prendre+part+en+el+proc%C3%A9s+selectiu+concurs+oposici%C3%B3+per+cobrir+una+pla%C3%A7a+de+personal+laboral+%2C+en+r%C3%A8gim+laboral+fix%2C+adscrita+al+lloc+de+treball+pe%C3%B3+de+serveis/4021189d-95a7-4516-b61d-2d560d63249d)
 
 - [Descarrega Anunci aprovació definitiva admesos i exclosos, nomenament Tribunal i data de les proves procés selectiu peó de serveis mitjançant concurs oposició, plaça laboral fix](https://seu-e.cat/documents/1118017/0/Anunci+aprovaci%C3%B3+definitiva+admesos+i+exclosos%2C+nomenament+Tribunal+i+data+de+les+proves+proc%C3%A9s+selectiu+pe%C3%B3+de+serveis+mitjan%C3%A7ant+concurs+oposici%C3%B3%2C+pla%C3%A7a+laboral+fix/b4661ab8-4911-4b19-b906-1c6f5d4328b7)
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| 1 plaça de Peó de serveis | 2026-09-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16568816) | 2026-09-29T00:00:00 | 2026-08-03T00:00:00 |
+| Borsa de treball de places d'Operari de neteja de dependències municipals | 2026-01-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20863602) | 2026-01-02T00:00:00 | 2026-01-19T00:00:00 |
+| Borsa de treball de places d'Operari de neteja de dependències municipals | 2025-10-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20482656) | 2025-10-23T00:00:00 | 2025-11-06T00:00:00 |
+| 1 plaça d'Operari de serveis múltiples | 2025-07-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19187826) | 2025-07-03T00:00:00 | 2025-06-02T00:00:00 |
+| Borsa de treball de places de Peó de serveis diversos | 2024-06-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17643218) | 2024-06-20T00:00:00 | 2024-07-03T00:00:00 |
+| Borsa de treball de places de Peó de serveis diversos | 2023-10-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16144010) | 2023-10-06T00:00:00 | 2023-10-23T00:00:00 |
+| 1 plaça d'Operari de neteja de dependències municipals | 2023-06-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12656328) | 2023-06-01T00:00:00 | 2023-02-13T00:00:00 |
+| 2 places d'Auxiliar administratiu | 2023-05-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12656325) | 2023-05-29T00:00:00 | 2023-02-13T00:00:00 |
+| 1 plaça d'Educador de la llar d'infants | 2022-05-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12656331) | 2022-05-25T00:00:00 |  |
+| Borsa de treball de places de Peó de serveis múltiples | 2021-06-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11856506) | 2021-06-09T00:00:00 | 2021-06-14T00:00:00 |
+| Borsa de treball de places d'Auxiliar de llar d'infants | 2020-06-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10323251) | 2020-06-25T00:00:00 | 2020-07-03T00:00:00 |
+| Borsa de treball de places de Peó de serveis múltiples | 2020-06-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10294064) | 2020-06-18T00:00:00 | 2020-07-03T00:00:00 |
+| 1 plaça d'Auxiliar de llar d'infants | 2017-06-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7009380) | 2017-06-13T00:00:00 | 2017-05-15T00:00:00 |
+| 1 plaça de Secretari interventor | 2017-02-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6772350) | 2017-02-09T00:00:00 | 2017-01-20T00:00:00 |
+| 1 plaça d'Auxiliar tècnic dinamitzador de la gent gran | 2016-07-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6463272) | 2016-07-01T00:00:00 | 2016-07-11T00:00:00 |
+| 1 plaça d'Auxiliar de llar d'infants | 2016-06-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6449491) | 2016-06-22T00:00:00 | 2016-07-01T00:00:00 |
+| 1 plaça de Personal de neteja | 2015-02-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/1730401) | 2015-02-19T00:00:00 | 2015-03-11T00:00:00 |

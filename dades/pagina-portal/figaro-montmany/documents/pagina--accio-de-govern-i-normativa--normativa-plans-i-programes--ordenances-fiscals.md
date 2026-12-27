@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08134"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/figaro-montmany/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 277
+paraules: 337
 extraccio: "html"
 motor: "6"
 ---
@@ -62,3 +62,9 @@ Ordenances fiscals vigents, per descarregar.
 - [Descarrega OF25 Taxa pel subministrament aigua](https://seu-e.cat/documents/3333098/10217420/OF25++Taxa+pel+subministrament+aigua/2db41f04-015a-4592-abc1-3ed9fa8329a9)
 
 - [Descarrega OF26 Taxa per la retirada de vehicles abandonats o estacionats defectuosament o abusivament a la via pública](https://seu-e.cat/documents/3333098/10217420/OF26++Taxa+per+la+retirada+de+vehicles+abandonats+o+estacionats+defectuosament+o+abusivament+a+la+via+p%C3%BAblica/cbc0229c-9a37-462b-8675-6d5e04db1398)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22382795) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-08-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20482556) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-07-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18306488) | True |

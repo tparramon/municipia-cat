@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/i
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 49
+paraules: 48
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Any 2026
 
@@ -21,6 +21,6 @@ Any 2025
 
 Personal Laboral temporal o no permanent Places 12 | Cobertes 0 | Vacants 12
 
-Personal Laboral temporal o no permanent Places 12 | Cobertes 0 | Vacants 12
+Any 2024
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)
+Personal Laboral temporal o no permanent Places 12 | Cobertes 0 | Vacants 12

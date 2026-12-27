@@ -4,7 +4,7 @@
   "nom": "Papiol",
   "comarca": "Baix Llobregat",
   "provincia": "Barcelona",
-  "web": "http://www.elpapiol.cat",
+  "web": "https://www.elpapiol.cat",
   "slug_portal": "elpapiol"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/elpapiol/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 260,
   "amb_text": 260,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 359,
-  "ocr": 87
+  "ocr": 87,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-4ebc1d",
@@ -3428,25 +3430,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/320386"
   },
   {
-   "id": "PR-2009-e25f4c",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPB 293)",
-   "data": "2009-12-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091208/BOPB_20091208_125_125.pdf&9a397220dc5b5fc5cb1665c42fdd4617e9ebc45a99e3b92d8dee227182cbdb64",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_12_20091208_BOPB_20091208_125_125.pdf",
-   "fitxer": "documents/PR-2009-e25f4c.md",
-   "pagines": 1,
-   "paraules": 1088,
-   "sha256": "f31e502c0f345fe0",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/345277"
-  },
-  {
    "id": "PR-2009-980d15",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPB 293)",
    "data": "2009-12-08",
@@ -3462,6 +3445,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/345277"
+  },
+  {
+   "id": "PR-2009-e25f4c",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPB 293)",
+   "data": "2009-12-08",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091208/BOPB_20091208_125_125.pdf&9a397220dc5b5fc5cb1665c42fdd4617e9ebc45a99e3b92d8dee227182cbdb64",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_12_20091208_BOPB_20091208_125_125.pdf",
+   "fitxer": "documents/PR-2009-e25f4c.md",
+   "pagines": 1,
+   "paraules": 1088,
+   "sha256": "f31e502c0f345fe0",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/345277"
   },

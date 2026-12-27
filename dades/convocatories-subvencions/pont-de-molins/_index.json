@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "17135",
+  "nom": "Pont de Molins",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.pontdemolins.cat",
+  "slug_portal": "pontdemolins"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/pontdemolins/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 6,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2024-108c56",
+   "titol": "Concurs infantil de poesia \"Festa del Riu\" 2024",
+   "data": "2024-05-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1713520002_467727&idens=1713520002",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6348175d-ee6b-44d7-bc4d-f4da6383ea01/info?ens=1713520002",
+   "fitxer": "documents/CS-2024-108c56.md",
+   "pagines": 3,
+   "paraules": 860,
+   "sha256": "5ed860fa452fdfe7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17394107"
+  },
+  {
+   "id": "CS-2024-51d89f",
+   "titol": "Concurs de fotografia de la \"Festa del Riu\" 2024",
+   "data": "2024-05-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1713520002_467728&idens=1713520002",
+   "pdf": "https://tauler.seu-e.cat/api/documents/d061710c-865d-43d4-ab85-89aebd57751a/info?ens=1713520002",
+   "fitxer": "documents/CS-2024-51d89f.md",
+   "pagines": 3,
+   "paraules": 979,
+   "sha256": "6881bc80423764e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17394120"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "17042",
+  "nom": "Capmany",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.capmany.cat",
+  "slug_portal": "capmany"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/capmany/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 3,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 5,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2026-ee4137",
+   "titol": "2a edició del concurs Capmany - Literari. Certamen de creació literària de Capmany, 2026",
+   "data": "2026-10-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/208/202620809091.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/208/202620809091.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/208/202620809091.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2026-c1527d",
+   "titol": "2a edició del concurs Capmany - Literari. Certamen de creació literària de Capmany, 2026 — Aprovació inicial (BOPG 103)",
+   "data": "2026-06-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304428.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304428.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/103/202610304428.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CS-2026-d2c838",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2026-05-04",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1704270005&idEdicte=1704270005_688707",
+   "pdf": "https://tauler.seu-e.cat/api/documents/88d5d7d7-db1e-40c0-8f81-a6b8af365cf2/info?ens=1704270005",
+   "fitxer": "documents/CS-2026-d2c838.md",
+   "pagines": 5,
+   "paraules": 1739,
+   "sha256": "b21b78743c641850",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21525722"
+  }
+ ]
+}

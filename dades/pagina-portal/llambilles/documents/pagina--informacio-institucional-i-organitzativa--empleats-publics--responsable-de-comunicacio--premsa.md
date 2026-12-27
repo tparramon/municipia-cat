@@ -19,4 +19,4 @@ Albert Serra Pagès
 
 Nascut a Quart l’any 1977. Enginyer de Telecomunicació
 
-E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4e2f222c2b3c3a0e22222f232c2722222b3d602d2f3a), Telf.: 972 469301
+E-mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6809040a0d1a1c28040409050a0104040d1b460b091c), Telf.: 972 469301

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 50
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Aquí podeu trobar l'agenda d'activitat d'algunes de les associacions del municipi. La resta d'associacions no disposen d'agenda d'activitats, si en algun moment en disposen, serà publicada juntament amb la resta en aquesta pàgina.
 

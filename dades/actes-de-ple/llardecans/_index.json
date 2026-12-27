@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/llardecans/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 110,
   "amb_text": 110,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 555,
-  "ocr": 63
+  "ocr": 63,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2024-54d396",
@@ -635,25 +637,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2019-b16107",
-   "titol": "Acta del Ple ordinària del 24 de setembre de 2019",
-   "data": "2019-09-24",
-   "url": "https://media.seu-e.cat/acteca/2512530008/2019/8088154f-fdec-4663-8c03-75ff1945e226/8.-%20SETEMBRE%202019%20ORDI.doc",
-   "pdf": "https://media.seu-e.cat/acteca/2512530008/2019/8088154f-fdec-4663-8c03-75ff1945e226/8.-%20SETEMBRE%202019%20ORDI.doc",
-   "fitxer": "documents/AP-2019-b16107.md",
-   "pagines": null,
-   "paraules": 627,
-   "sha256": "515eacc4e606a219",
-   "extraccio": "doc (textutil)",
-   "estat": "extret",
-   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "format": "doc",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2019-f0c887",
    "titol": "Acta del Ple ordinària del 24 de setembre de 2019",
    "data": "2019-09-24",
@@ -669,6 +652,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2019-b16107",
+   "titol": "Acta del Ple ordinària del 24 de setembre de 2019",
+   "data": "2019-09-24",
+   "url": "https://media.seu-e.cat/acteca/2512530008/2019/8088154f-fdec-4663-8c03-75ff1945e226/8.-%20SETEMBRE%202019%20ORDI.doc",
+   "pdf": "https://media.seu-e.cat/acteca/2512530008/2019/8088154f-fdec-4663-8c03-75ff1945e226/8.-%20SETEMBRE%202019%20ORDI.doc",
+   "fitxer": "documents/AP-2019-b16107.md",
+   "pagines": null,
+   "paraules": 627,
+   "sha256": "515eacc4e606a219",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
    "motor": "3",
    "fitxa": null
   },

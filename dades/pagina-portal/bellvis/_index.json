@@ -4,31 +4,31 @@
   "nom": "Bellvís",
   "comarca": "Pla d'Urgell",
   "provincia": "Lleida",
-  "web": "http://bellvis.cat",
+  "web": "https://bellvis.cat",
   "slug_portal": "bellvis"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 188,
   "pagines": 135,
   "pagines_text": 12,
   "documents": 53,
-  "documents_text": 51,
+  "documents_text": 52,
   "sense_text": 123,
-  "errors": 2,
-  "paraules": 604567,
+  "errors": 1,
+  "paraules": 764184,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 11,
   "seccions_antigues": 6,
   "actualitzat_propi": "2025-05-14",
   "seccions_propies_amb_data": 6,
   "actualitzat_extern": "2026-12-16",
-  "pagines_pdf": 1537
+  "pagines_pdf": 2111
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07cc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25052",
-   "titol": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957.pdf",
-   "data": "2023",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "paraules": 427,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "14a174252c4ddf2aa0a64b9eeec34227245bd7f0ca532034cc25ceaed56fdadc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07cc.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a4438",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2241,6 +2223,24 @@
     },
     "detall": "1. IBI"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07cc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25052",
+   "titol": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957.pdf",
+   "data": "2023",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "paraules": 427,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "14a174252c4ddf2aa0a64b9eeec34227245bd7f0ca532034cc25ceaed56fdadc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07cc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--605459",
@@ -2306,39 +2306,6 @@
      ]
     },
     "detall": "2. IAE"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25052",
-   "titol": "3. IMPOST CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
-   "url": "https://seu-e.cat/documents/3084397/0/3.+IMPOST+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES.pdf/ec0693fb-3430-4adf-8106-108421da0e56",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/0/3.+IMPOST+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES.pdf/ec0693fb-3430-4adf-8106-108421da0e56",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 923,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "be483fe4a2359638b1537bc8e0c157533f820206e9f9e297e1cd6ac2720b1e52",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50.md",
-   "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "ICIO": [
-      "3"
-     ]
-    },
-    "detall": "3. IMPOST CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
   {
@@ -2971,36 +2938,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99c849",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25052",
-   "titol": "24. Taxa aprofitament especial del domini públic",
-   "url": "https://seu-e.cat/documents/3084397/6332591/24.+Taxa+aprofitament+especial+del+domini+p%C3%BAblic.pdf/aa1a551b-2e26-49c3-9bd5-9fe34e7b4044",
+   "titol": "3. IMPOST CONSTRUCCIONS, INSTAL·LACIONS I OBRES",
+   "url": "https://seu-e.cat/documents/3084397/0/3.+IMPOST+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES.pdf/ec0693fb-3430-4adf-8106-108421da0e56",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6332591/24.+Taxa+aprofitament+especial+del+domini+p%C3%BAblic.pdf/aa1a551b-2e26-49c3-9bd5-9fe34e7b4044",
+   "pdf": "https://seu-e.cat/documents/3084397/0/3.+IMPOST+CONSTRUCCIONS%2C+INSTAL%C2%B7LACIONS+I+OBRES.pdf/ec0693fb-3430-4adf-8106-108421da0e56",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1365,
-   "pagines": 4,
+   "paraules": 923,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "1cdd7ff349277006d6c98bb107628f150b0ada3a821413ad88852057066e28b0",
+   "sha256": "be483fe4a2359638b1537bc8e0c157533f820206e9f9e297e1cd6ac2720b1e52",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99c849.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50.md",
    "classificacio": {
     "codis": [
-     "TX-SUBMINISTRAMENTS"
+     "ICIO"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-SUBMINISTRAMENTS": [
-      "24"
+     "ICIO": [
+      "3"
      ]
     },
-    "detall": "24. Taxa aprofitament especial del domini públic"
+    "detall": "3. IMPOST CONSTRUCCIONS, INSTAL·LACIONS I OBRES"
    }
   },
   {
@@ -3333,11 +3300,16 @@
    "titol": "VOLUM 0",
    "url": "https://seu-e.cat/documents/3084397/19325431/VOLUM+0/f840180f-3d10-426f-b2fb-f1dc446ffc46",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/3084397/19325431/VOLUM+0/f840180f-3d10-426f-b2fb-f1dc446ffc46",
    "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/3084397/19325431/VOLUM+0/f840180f-3d10-426f-b2fb-f1dc446ffc46 (https://seu-e.cat/documents/3084397/19325431/VOLUM+0/f840180f-3d10-426f-b2fb-f1dc446ffc46: Command '['tesseract', '/var/folders/4k/423jnkg11lb6bkgmpdgnf_280000gq/T/tmprnwkxdax/p.png', 'stdout', '-l', 'cat', '--p)"
+   "paraules": 159617,
+   "pagines": 574,
+   "extraccio": "text-natiu",
+   "sha256": "93a82ff386974ad5ec5683b065e26109ee14d6f21e49457a16cde2816fc1ecca",
+   "format": "pdf",
+   "avisos": "Document gran (574 pàgines, plànols o imatges): 114 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--4fb6d2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--81add3",
@@ -3520,7 +3492,40 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--418f8e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99c849",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25052",
+   "titol": "24. Taxa aprofitament especial del domini públic",
+   "url": "https://seu-e.cat/documents/3084397/6332591/24.+Taxa+aprofitament+especial+del+domini+p%C3%BAblic.pdf/aa1a551b-2e26-49c3-9bd5-9fe34e7b4044",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/6332591/24.+Taxa+aprofitament+especial+del+domini+p%C3%BAblic.pdf/aa1a551b-2e26-49c3-9bd5-9fe34e7b4044",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1365,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "1cdd7ff349277006d6c98bb107628f150b0ada3a821413ad88852057066e28b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99c849.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "24"
+     ]
+    },
+    "detall": "24. Taxa aprofitament especial del domini públic"
+   }
   }
  ],
- "pendents": 2
+ "pendents": 1
 }

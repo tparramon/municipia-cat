@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El Ple de la Corporació en sessió extraordinària de data 2 de juliol de 2015 va aprovar la composició i funcions dels òrgans de govern de l'Ajuntament

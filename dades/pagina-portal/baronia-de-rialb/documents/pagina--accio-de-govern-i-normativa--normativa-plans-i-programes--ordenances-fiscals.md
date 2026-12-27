@@ -6,12 +6,12 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "25042"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 2421
+paraules: 2374
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LA PRESTACIÓ DEL SERVEI D’ALBERG A LA RECTORIA DE LA TORRE DE RIALB
 
@@ -43,89 +43,17 @@ ARTICLE 5. Quota Tributària
 
 La quantia de la taxa regulada en aquesta Ordenança serà la fixada en les tarifes contingudes en el paràgraf següent, per a cadascun del diferents supòsits:
 
-A OCUPACIÓ MÀXIM 21 PLACES
-
-planta baixa i primera planta
-
-|
- | |
-| |
- | |
- | |
- | |
-
-B OCUPACIÓ MÀXIM 29 PLACES
-
-planta baixa, primera planta i segona planta
-
-| |
- | |
- | |
- | |
-
-C OCUPACIÓ MÀXIM 37 PLACES
-
-alberg sencer
-
-|
- | |
- | |
-| |
- | |
- | |
- | |
-| |
- | |
- | |
- | |
-
-PREUS ALBERG
-
-A
-
-B
-
-C
-
-Dormir 4 nits
-
-500,00
-
-700,00
-
-900,00
-
-Dormir una setmana (6 nits)
-
-800,00
-
-1.000,00
-
-1.200,00
-
-Dormir 2 setmanes (13 nits)
-
-1.100,00
-
-1.300,00
-
-1.500,00
-
-Dormir 4 setmanes (27 nits)
-
-1.600,00
-
-1.800,00
-
-2.000,00
-
-*nit addicional
-
-150,00
-
-200,00
-
-250,00
+|  |  |  |  |
+| --- | --- | --- | --- |
+| A OCUPACIÓ MÀXIM 21 PLACES | planta baixa i primera planta |  |  |
+| B OCUPACIÓ MÀXIM 29 PLACES | planta baixa, primera planta i segona planta |  |  |
+| C OCUPACIÓ MÀXIM 37 PLACES | alberg sencer |  |  |
+| PREUS ALBERG | A | B | C |
+| Dormir 4 nits | 500,00 | 700,00 | 900,00 |
+| Dormir una setmana (6 nits) | 800,00 | 1.000,00 | 1.200,00 |
+| Dormir 2 setmanes (13 nits) | 1.100,00 | 1.300,00 | 1.500,00 |
+| Dormir 4 setmanes (27 nits) | 1.600,00 | 1.800,00 | 2.000,00 |
+| *nit addicional | 150,00 | 200,00 | 250,00 |
 
 ARTICLE 6. Exempcions i bonificacions
 
@@ -235,6 +163,8 @@ Zona aparcament B (places num.36-54) 30€/vehicle/dia
 
 Zona aparcament C (places num.55-67) 40€/vehicle/dia
 
+Article 7
+
 Exempcions i bonificacions
 
 Exempcions:
@@ -283,14 +213,7 @@ DISPOSICIÓ FINAL
 
 La present Ordenança entrarà en vigor el següent dia hàbil al de la publicació del seu text íntegre en el Butlletí Oficial de la província de Lleida, aprovat definitivament, o del provisional elevat a automàticament a tal categoria d’acord amb l’art. 70.2 LBRL.
 
-[Indicadors de transparència](https://seu-e.cat/ca/web/labaroniaderialb/indicadors-de-transparencia)
-
-| A OCUPACIÓ MÀXIM 21 PLACES | planta baixa i primera planta |  |
-| B OCUPACIÓ MÀXIM 29 PLACES | planta baixa, primera planta i segona planta |
-| C OCUPACIÓ MÀXIM 37 PLACES | alberg sencer |  |  |
-| PREUS ALBERG | A | B | C |
-| Dormir 4 nits | 500,00 | 700,00 | 900,00 |
-| Dormir una setmana (6 nits) | 800,00 | 1.000,00 | 1.200,00 |
-| Dormir 2 setmanes (13 nits) | 1.100,00 | 1.300,00 | 1.500,00 |
-| Dormir 4 setmanes (27 nits) | 1.600,00 | 1.800,00 | 2.000,00 |
-| *nit addicional | 150,00 | 200,00 | 250,00 |
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-10-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20482508) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-04-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18376735) | True |

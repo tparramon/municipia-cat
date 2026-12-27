@@ -4,14 +4,14 @@
   "nom": "Callús",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.callus.cat",
+  "web": "https://www.callus.cat",
   "slug_portal": "callus"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 249,
@@ -2192,6 +2192,21 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--09b45c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+   "ine": "08038",
+   "titol": "Estatuts del Consorci d'Atenció a la Gent Gran de Callús — Aprovació inicial — Anunci emès per l'Ajuntament de Callús (BOPB 39)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030214/BOPB_20030214_034_034.pdf&0362b6761a84173edeba98d42d835db085e7b404992ec9124767391e4fcc1c46",
+   "data": "2003-02-14",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
+   "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030214/BOPB_20030214_034_034.pdf&0362b6761a84173edeba98d42d835db085e7b404992ec9124767391e4fcc1c46 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030214/BOPB_20030214_034_034.pdf&0362b6761a84173edeba98d42d835db085e7b404992ec9124767391e4fcc1c46: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f70905",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2210,21 +2225,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f70905.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--09b45c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
-   "ine": "08038",
-   "titol": "Estatuts del Consorci d'Atenció a la Gent Gran de Callús — Aprovació inicial — Anunci emès per l'Ajuntament de Callús (BOPB 39)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030214/BOPB_20030214_034_034.pdf&0362b6761a84173edeba98d42d835db085e7b404992ec9124767391e4fcc1c46",
-   "data": "2003-02-14",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
-   "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030214/BOPB_20030214_034_034.pdf&0362b6761a84173edeba98d42d835db085e7b404992ec9124767391e4fcc1c46 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--fe1335",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
@@ -2237,7 +2237,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030218/DOGC_20030218_092_093.pdf&3a5d8b753d844d0d8eb61e21b2a214f86150bc7782cabc50f82db6f67f6af2c4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030218/DOGC_20030218_092_093.pdf&3a5d8b753d844d0d8eb61e21b2a214f86150bc7782cabc50f82db6f67f6af2c4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/02/20030218/DOGC_20030218_092_093.pdf&3a5d8b753d844d0d8eb61e21b2a214f86150bc7782cabc50f82db6f67f6af2c4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--533409",
@@ -2252,22 +2252,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/03/20030324/BOPB_20030324_049_052.pdf&fd64f45a8e1b2a032c1753158515500db6e7e5a048c1d5ae2af26b7114c40833 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ec0f1e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
-   "ine": "08038",
-   "titol": "Estatuts del Consorci d'Atenció a la Gent Gran de Callús — Aprovació inicial — Anunci emès pel Consell Comarcal del Bages (BOPB 106)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/05/20030503/BOPB_20030503_026_026.pdf&8e56c04f9dc1d31ddce24b8e4f2235015a4883176eda905edfcd09c05aa14d8e",
-   "data": "2003-05-03",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
-   "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/05/20030503/BOPB_20030503_026_026.pdf&8e56c04f9dc1d31ddce24b8e4f2235015a4883176eda905edfcd09c05aa14d8e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/03/20030324/BOPB_20030324_049_052.pdf&fd64f45a8e1b2a032c1753158515500db6e7e5a048c1d5ae2af26b7114c40833 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/03/20030324/BOPB_20030324_049_052.pdf&fd64f45a8e1b2a032c1753158515500db6e7e5a048c1d5ae2af26b7114c40833: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5764f4",
@@ -2282,7 +2267,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/05/20030514/DOGC_20030514_142_142.pdf&29bed1fe7daa242cd439ac99e67be5c1165a4c393f9f61b8781489f089a8a4c7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/05/20030514/DOGC_20030514_142_142.pdf&29bed1fe7daa242cd439ac99e67be5c1165a4c393f9f61b8781489f089a8a4c7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/05/20030514/DOGC_20030514_142_142.pdf&29bed1fe7daa242cd439ac99e67be5c1165a4c393f9f61b8781489f089a8a4c7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8a72a7",
@@ -2297,7 +2282,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/04/20040405/BOPB_20040405_024_024.pdf&d489de8ac84c2a510368fdad38a98aa622160bf4b34f4a00b0f50da846729ac5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/04/20040405/BOPB_20040405_024_024.pdf&d489de8ac84c2a510368fdad38a98aa622160bf4b34f4a00b0f50da846729ac5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/04/20040405/BOPB_20040405_024_024.pdf&d489de8ac84c2a510368fdad38a98aa622160bf4b34f4a00b0f50da846729ac5: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d76244",
@@ -2312,7 +2297,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/04/20040413/DOGC_20040413_056_056.pdf&99fe481ceb233b56832146e55db3a8c6c05830e5d38ac675fa43103e22ef99d2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/04/20040413/DOGC_20040413_056_056.pdf&99fe481ceb233b56832146e55db3a8c6c05830e5d38ac675fa43103e22ef99d2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/04/20040413/DOGC_20040413_056_056.pdf&99fe481ceb233b56832146e55db3a8c6c05830e5d38ac675fa43103e22ef99d2: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--44c9d6",
@@ -2327,7 +2312,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040917/BOPB_20040917_034_037.pdf&820f1c6fcbe43ba66632abc46ae66636e0c8722f255273aeee770080d93b3a41 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040917/BOPB_20040917_034_037.pdf&820f1c6fcbe43ba66632abc46ae66636e0c8722f255273aeee770080d93b3a41 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040917/BOPB_20040917_034_037.pdf&820f1c6fcbe43ba66632abc46ae66636e0c8722f255273aeee770080d93b3a41: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--db9c83",
@@ -2342,7 +2327,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041005/BOPB_20041005_018_018.pdf&7d839cf75eeb1ff4c05dbc7001d879424aa063992920b61b556adbf7b260d34b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041005/BOPB_20041005_018_018.pdf&7d839cf75eeb1ff4c05dbc7001d879424aa063992920b61b556adbf7b260d34b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041005/BOPB_20041005_018_018.pdf&7d839cf75eeb1ff4c05dbc7001d879424aa063992920b61b556adbf7b260d34b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a3eab3",
@@ -2357,7 +2342,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/10/20041025/DOGC_20041025_076_076.pdf&b78d3ada8e117b2e03908d18c2b24620c4857fc8b70c30077bad99afe17ef4d3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/10/20041025/DOGC_20041025_076_076.pdf&b78d3ada8e117b2e03908d18c2b24620c4857fc8b70c30077bad99afe17ef4d3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/10/20041025/DOGC_20041025_076_076.pdf&b78d3ada8e117b2e03908d18c2b24620c4857fc8b70c30077bad99afe17ef4d3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ec0f1e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+   "ine": "08038",
+   "titol": "Estatuts del Consorci d'Atenció a la Gent Gran de Callús — Aprovació inicial — Anunci emès pel Consell Comarcal del Bages (BOPB 106)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/05/20030503/BOPB_20030503_026_026.pdf&8e56c04f9dc1d31ddce24b8e4f2235015a4883176eda905edfcd09c05aa14d8e",
+   "data": "2003-05-03",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
+   "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/05/20030503/BOPB_20030503_026_026.pdf&8e56c04f9dc1d31ddce24b8e4f2235015a4883176eda905edfcd09c05aa14d8e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/05/20030503/BOPB_20030503_026_026.pdf&8e56c04f9dc1d31ddce24b8e4f2235015a4883176eda905edfcd09c05aa14d8e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0d7742",
@@ -2455,25 +2455,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f92fbf.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--164f94",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
-   "ine": "08038",
-   "titol": "Estatuts del Consorci d'Atenció a la Gent Gran de Callús — Aprovació inicial de modificació — Anunci emès pel Consell Comarcal del Bages (DOGC 7465)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=797983&type=01&language=ca_ES",
-   "data": "2017-10-02",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=797983&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
-   "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
-   "paraules": 158,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "4d2fa51a6e8614a144754deea5d78c1a593ebd6ed3d65e8b63d42b14b1650e1f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--164f94.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--f66e71",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -2510,22 +2491,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--ebc0ab.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--065337",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--164f94",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
    "ine": "08038",
-   "titol": "Pla Municipal de Prevenció d’Incendis Forestals",
-   "url": "https://seu-e.cat/documents/2538071/17500618/PLA+MUNICIPAL+DE+PREVENCI%C3%93+D%27INCENDIS+FORESTALS.pdf/f16302d4-5b4a-4e32-8e34-a9c1219443f6",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2538071/17500618/PLA+MUNICIPAL+DE+PREVENCI%C3%93+D%27INCENDIS+FORESTALS.pdf/f16302d4-5b4a-4e32-8e34-a9c1219443f6",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 2680,
-   "pagines": 18,
+   "titol": "Estatuts del Consorci d'Atenció a la Gent Gran de Callús — Aprovació inicial de modificació — Anunci emès pel Consell Comarcal del Bages (DOGC 7465)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=797983&type=01&language=ca_ES",
+   "data": "2017-10-02",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=797983&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
+   "fitxa": "https://cido.diba.cat/normativa_local/65411/estatuts-del-consorci-datencio-a-la-gent-gran-de-callus-consorci-datencio-a-la-gent-gran-de-callus",
+   "paraules": 158,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "f299885ef4214931502ebeecec10a69727d9124805d319300033b7f4436cb55c",
+   "sha256": "4d2fa51a6e8614a144754deea5d78c1a593ebd6ed3d65e8b63d42b14b1650e1f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--065337.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--164f94.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--0eb7f4",
@@ -2546,22 +2528,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--0eb7f4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--2a6de2",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--065337",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
    "ine": "08038",
-   "titol": "Pla d’Igualtat de Gènere a la Comarca del Bages",
-   "url": "https://seu-e.cat/documents/2538071/17500618/PLA+D%27IGUALTAT+DE+GENERE+A+LA+COMARCA+DEL+BAGES.pdf/ddbcf2b6-4cf3-4362-bd25-adf5076f17a4",
+   "titol": "Pla Municipal de Prevenció d’Incendis Forestals",
+   "url": "https://seu-e.cat/documents/2538071/17500618/PLA+MUNICIPAL+DE+PREVENCI%C3%93+D%27INCENDIS+FORESTALS.pdf/f16302d4-5b4a-4e32-8e34-a9c1219443f6",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2538071/17500618/PLA+D%27IGUALTAT+DE+GENERE+A+LA+COMARCA+DEL+BAGES.pdf/ddbcf2b6-4cf3-4362-bd25-adf5076f17a4",
+   "pdf": "https://seu-e.cat/documents/2538071/17500618/PLA+MUNICIPAL+DE+PREVENCI%C3%93+D%27INCENDIS+FORESTALS.pdf/f16302d4-5b4a-4e32-8e34-a9c1219443f6",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 41119,
-   "pagines": 112,
+   "paraules": 2680,
+   "pagines": 18,
    "extraccio": "text-natiu",
-   "sha256": "9cbf967c0e70cbdf41bf5fa0a430fc86aceaebdb0f3aeb99573984d83901108c",
+   "sha256": "f299885ef4214931502ebeecec10a69727d9124805d319300033b7f4436cb55c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--2a6de2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--065337.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--946a86",
@@ -2619,22 +2601,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--f4506e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7af2d7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--2a6de2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
    "ine": "08038",
-   "titol": "1",
-   "url": "https://seu-e.cat/documents/2538071/17500618/D1_CALLUS_Revisio2024.pdf/9ddd6d33-62e9-4f73-904e-d2f79652348e",
+   "titol": "Pla d’Igualtat de Gènere a la Comarca del Bages",
+   "url": "https://seu-e.cat/documents/2538071/17500618/PLA+D%27IGUALTAT+DE+GENERE+A+LA+COMARCA+DEL+BAGES.pdf/ddbcf2b6-4cf3-4362-bd25-adf5076f17a4",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2538071/17500618/D1_CALLUS_Revisio2024.pdf/9ddd6d33-62e9-4f73-904e-d2f79652348e",
+   "pdf": "https://seu-e.cat/documents/2538071/17500618/PLA+D%27IGUALTAT+DE+GENERE+A+LA+COMARCA+DEL+BAGES.pdf/ddbcf2b6-4cf3-4362-bd25-adf5076f17a4",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 4980,
-   "pagines": 23,
+   "paraules": 41119,
+   "pagines": 112,
    "extraccio": "text-natiu",
-   "sha256": "0ba6d771756f2536b174c77eb5d4c945f684ea1735c0667f38145cd1770f84bc",
+   "sha256": "9cbf967c0e70cbdf41bf5fa0a430fc86aceaebdb0f3aeb99573984d83901108c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7af2d7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--2a6de2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--1cbfd7",
@@ -2653,6 +2635,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--1cbfd7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7af2d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "08038",
+   "titol": "1",
+   "url": "https://seu-e.cat/documents/2538071/17500618/D1_CALLUS_Revisio2024.pdf/9ddd6d33-62e9-4f73-904e-d2f79652348e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2538071/17500618/D1_CALLUS_Revisio2024.pdf/9ddd6d33-62e9-4f73-904e-d2f79652348e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 4980,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "0ba6d771756f2536b174c77eb5d4c945f684ea1735c0667f38145cd1770f84bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7af2d7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--f107bd",
@@ -2954,24 +2954,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--28c21f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--be4c91",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
-   "ine": "08038",
-   "titol": "Plantilla ajuntament any 2020",
-   "url": "https://seu-e.cat/documents/2538071/2871565/Llocs+de+treball+any+2020/9f5a3e30-a64b-48fb-8a3d-2e3d63f4a4a7",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/2538071/2871565/Llocs+de+treball+any+2020/9f5a3e30-a64b-48fb-8a3d-2e3d63f4a4a7",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
-   "paraules": 299,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "773c42711e9bc79b3d4ee5f6cafa45da88ede1f6b7fe50d2c60e6507ec294694",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--be4c91.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--62b6af",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
@@ -2992,6 +2974,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--62b6af.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--be4c91",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
+   "ine": "08038",
+   "titol": "Plantilla ajuntament any 2020",
+   "url": "https://seu-e.cat/documents/2538071/2871565/Llocs+de+treball+any+2020/9f5a3e30-a64b-48fb-8a3d-2e3d63f4a4a7",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/2538071/2871565/Llocs+de+treball+any+2020/9f5a3e30-a64b-48fb-8a3d-2e3d63f4a4a7",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge",
+   "paraules": 299,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "773c42711e9bc79b3d4ee5f6cafa45da88ede1f6b7fe50d2c60e6507ec294694",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--be4c91.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--f4f7b2",
@@ -3449,29 +3449,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--1ab2a2.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--465f63",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "08038",
-   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Regidories (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015118.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2019-08-14",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015118.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9081483",
-   "paraules": 1119,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "285d3c06033059e7e327ae8c3d01c22014151314c8a76cea98007d4e1280b44d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--465f63.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--90dc86",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
@@ -3493,6 +3470,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--90dc86.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--465f63",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08038",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Regidories (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015118.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2019-08-14",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015118.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9081483",
+   "paraules": 1119,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "285d3c06033059e7e327ae8c3d01c22014151314c8a76cea98007d4e1280b44d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--465f63.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--536e98",
@@ -4265,25 +4265,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a025dd.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--cb6e6b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08038",
-   "titol": "BÉNS PATRIMONIALS",
-   "url": "https://seu-e.cat/documents/2538071/17432483/Declaraci%C3%B3+B%C3%A9ns+i+Patrimoni+-+Eva+Maria.pdf/be0d26f6-487b-4822-87f1-753290ecb51b",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2538071/17432483/Declaraci%C3%B3+B%C3%A9ns+i+Patrimoni+-+Eva+Maria.pdf/be0d26f6-487b-4822-87f1-753290ecb51b",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 1065,
-   "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "4b80cabc3908adedf937be7baae98424763e65068ca6e3b6cc831fc8ae8f5fbd",
-   "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--cb6e6b.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a9f880",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -4301,6 +4282,25 @@
    "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a9f880.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--cb6e6b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08038",
+   "titol": "BÉNS PATRIMONIALS",
+   "url": "https://seu-e.cat/documents/2538071/17432483/Declaraci%C3%B3+B%C3%A9ns+i+Patrimoni+-+Eva+Maria.pdf/be0d26f6-487b-4822-87f1-753290ecb51b",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2538071/17432483/Declaraci%C3%B3+B%C3%A9ns+i+Patrimoni+-+Eva+Maria.pdf/be0d26f6-487b-4822-87f1-753290ecb51b",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 1065,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "4b80cabc3908adedf937be7baae98424763e65068ca6e3b6cc831fc8ae8f5fbd",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--cb6e6b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--107c70",

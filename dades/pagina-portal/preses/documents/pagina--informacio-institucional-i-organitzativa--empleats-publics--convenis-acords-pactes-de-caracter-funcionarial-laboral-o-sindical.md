@@ -6,13 +6,13 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acor
 municipi: "17139"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/lespreses/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
-data: "2026-12-04"
+data: "2026-12-22"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
-paraules: 35
+paraules: 40
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 | Resum | Data publicació | Enllaç |
-|---|---|---|
-| Acord comú de condicions per als empleats públics dels ens locals de Catalunya de menys de 20.000 habitants (2015-2017) | 08-03-2015 | http://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=687000&type=01&language=ca_ES [http://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=687000&type=01&language=ca_ES](http://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=687000&type=01&language=ca_ES) |
+| --- | --- | --- |
+| Acord comú de condicions per als empleats públics dels ens locals de Catalunya de menys de 20.000 habitants (2015-2017) | 08-03-2015 | [http://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=687000&type=01&language=ca_ES](http://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=687000&type=01&language=ca_ES) |

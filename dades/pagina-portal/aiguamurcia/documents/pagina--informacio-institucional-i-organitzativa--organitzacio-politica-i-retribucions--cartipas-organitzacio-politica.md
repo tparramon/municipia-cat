@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43001"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/aiguamurcia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-14"
+data: "2026-12-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 81
+paraules: 127
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,8 @@ motor: "6"
 [Ple extraordinari 23-10-2023](https://seu-e.cat/documents/1019654/17453203/ACTA+SE+23-10-2023.pdf/2d7d3413-a210-4d8e-b7b6-d8fa2339e812):
 
 - Règim de dedicació i retribucions dels càrrecs electes
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2024-12-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18615170) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-10-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9984171) | False |

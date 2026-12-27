@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 106
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 A la Junta de Govern Local de l'Ajuntament de La Torre de Claramunt, de data 11-01-2016 es va aprovar la Creació del Registre municipal de grups d'interès.
 

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/santamariademiralles/govern-obert-i-transparencia
 data: "2026-01-09"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 78
+paraules: 75
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 El 17 d’octubre de 2023 es va realitzar el primer Consell Veïnal de Santa Maria de Miralles.
 
@@ -20,5 +20,3 @@ El Consell Veïnal és un espai de debat i d’intercanvi d’idees i propostes 
 Dos cops l’any es fan aquestes reunions de participació ciutadana.
 
 Per l’any 2025 està previst que el Consell Veïnal es reuneixi el 17 de maig i el 18 d’octubre
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/santamariademiralles/indicadors-de-transparencia)

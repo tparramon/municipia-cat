@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25240",
+  "nom": "Vallfogona de Balaguer",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.vallfogona.net",
+  "slug_portal": "vallfogonadebalaguer"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/vallfogonadebalaguer/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 1,
+  "errors": 0,
+  "pagines": 18,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2026-a49b7c",
+   "titol": "Concurs de disfresses de Carnaval 2026",
+   "data": "2026-02-06",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/25/2026250906.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/25/2026250906.pdf",
+   "fitxer": "documents/CS-2026-a49b7c.md",
+   "pagines": 1,
+   "paraules": 319,
+   "sha256": "eeb0b15aa92ce998",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21043705"
+  },
+  {
+   "id": "CS-2026-d3bc08",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2026-01-20",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/12/2026120325.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/12/2026120325.pdf",
+   "fitxer": null,
+   "pagines": 13,
+   "paraules": 4784,
+   "sha256": "b5f5caadb0b1724e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/20941851"
+  },
+  {
+   "id": "CS-2020-f0df4a",
+   "titol": "Subvencions en l'àmbit del comerç per a la compensació de pèrdues econòmiques com a conseqüència de la COVID-19",
+   "data": "2020-11-23",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_226_7711",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_226_7711",
+   "fitxer": "documents/CS-2020-f0df4a.md",
+   "pagines": 4,
+   "paraules": 2060,
+   "sha256": "3b9a6f3158126aae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/10935067"
+  }
+ ]
+}

@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/santperedevilamajor/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-26",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 199,
+  "total": 200,
   "amb_text": 134,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 65,
+  "pendent_ocr": 66,
   "errors": 0,
-  "pagines": 4835,
+  "pagines": 4845,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-4c9dc0",
@@ -3803,6 +3803,25 @@
    "extraccio": "text-natiu",
    "estat": "pendent-ocr",
    "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-8b3558",
+   "titol": "Acta del Ple ordinària del 30 de setembre de 2010",
+   "data": "2010-09-30",
+   "url": "https://media.seu-e.cat/acteca/823460009/2010/36733ffb-4f1a-4579-a59e-baa2058a0f50/6.%20Ple%2030.09.10.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/823460009/2010/36733ffb-4f1a-4579-a59e-baa2058a0f50/6.%20Ple%2030.09.10.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "bf09ec85999d0c98",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 0,

@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43165"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/vilabella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-11"
+data: "2026-12-27"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 178
+paraules: 485
 extraccio: "html"
 motor: "6"
 ---
@@ -34,3 +34,26 @@ motor: "6"
 - [Descarrega Anunci d'aprovació inicial del Reglament municipal regulador del servei de taxis](https://seu-e.cat/documents/1118017/0/Anunci+d%27aprovaci%C3%B3+inicial+del+Reglament+municipal+regulador+del+servei+de+taxis/71d22f77-8709-4be7-96ae-cc6c1c701ba0)
 
 - [Descarrega Anunci d'aprovació definitiva del reglament regulador del servei de taxis al municipi de Vilabella](https://seu-e.cat/documents/1118017/0/Anunci+d%27aprovaci%C3%B3+definitiva+del+reglament+regulador+del+servei+de+taxis+al+municipi+de+Vilabella/a7207575-d340-4af5-ac5a-db80a53c95a5)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Planejament urbanístic | 2026-11-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6657595) | True |
+| Ordenança de convivència ciutadana i del bon ús dels espais públics | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12449845) | True |
+| Reglament del servei de taxis | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21665855) | True |
+| Instrument de política de seguretat i informació | 2026-07-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22018412) | True |
+| Ordenança reguladora de l'administració digital | 2026-04-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21028953) | True |
+| Reglament del servei de teleassistència domiciliària | 2026-04-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21018814) | True |
+| Instrument de planificació plurianual | 2023-11-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16471494) | True |
+| Pla local de joventut | 2022-07-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7326441) | True |
+| Bases reguladores del procés de pressupostos participatius | 2022-06-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13330760) | True |
+| Pla de protecció civil | 2019-02-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/374577) | True |
+| Reglament del servei de pista de pàdel | 2016-07-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6352774) | True |
+| Reglament de creació i funcionament de la seu electrònica | 2013-12-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/440442) | True |
+| Reglament de funcionament del registre electrònic | 2013-08-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/427951) | True |
+| Dades de caràcter personal: reglamentació i fitxers | 2011-02-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/374318) | True |
+| Ordenança reguladora de l'aplicació de fems, purins, fangs de depuració | 2010-04-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/160395) | True |
+| Reglament regulador de l'ús del local d'entitats | 2003-09-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/73035) | True |
+| Ordenança per a la protecció de la xarxa de camins de titularitat municipal | 2002-11-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/46877) | True |
+| Reglament de participació ciutadana | 2002-11-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/46878) | True |
+| Reglament orgànic municipal | 2002-07-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/31895) | True |
+| Reglament per a l'ús de la llengua catalana | 2002-01-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22967) | True |

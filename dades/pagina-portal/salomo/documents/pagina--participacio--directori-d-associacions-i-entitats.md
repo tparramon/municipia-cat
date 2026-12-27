@@ -21,25 +21,25 @@ Entitats i associacions
 
 Reserves: 977 629 058
 
-Informació: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcd5d2dad3fcdeddd0d0d8d9cfddd2c8dfced5cfc892dfddc8)
+Informació: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5c35323a331c3e3d303038392f3d32283f2e352f28723f3d28)
 
-Premsa: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b8c8caddd5cbd9f8dad9d4d4dcddcbd9d6ccdbcad1cbcc96dbd9cc)
+Premsa: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#057577606876644567646969616076646b7166776c76712b666471)
 
 [](http://clubdelecturacalcadernal.blogspot.com.es/)
 
 Punt de Lectura de Salomó
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7202071c0616171e17110607001301131e1d1f1d32151f131b1e5c111d1f)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#671712091303020b02041312150614060b080a0827000a060e0b4904080a)
 
 [](http://www.calcadernal.org/index.php)
 
 Cal Cadernal
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#eb82858d84ab888a87888a8f8e99858a87c584998c)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0f666169604f6c6e636c6e6b6a7d616e6321607d68)
 
 [](http://www.coopsalomo.com/) Cooperativa Agrícola de Salomó
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#e98a8686999a8885868486a98a8686999a8885868486c78a8684)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#dab9b5b5aaa9bbb6b5b7b59ab9b5b5aaa9bbb6b5b7b5f4b9b5b7)
 
 Oficina: C/ Nou, 18 (Salomó)
 
@@ -57,4 +57,4 @@ Tel.: 977 629 083
 
 [](http://www.facebook.com/MotoClubSalomo/)Moto Club Salomó
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c9a4a6bda6aaa5bcabbaa8a5a6a4a689b1bbafe7aaa8bd)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6805071c070b041d0a1b090407050728101a0e460b091c)

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 347
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Aquest tràmit permet sol·licitar informació de què disposa l'Ajuntament, tant elaborada per l'Ajuntament com la que aquest té en el seu poder com a conseqüència de la seva activitat o de l'exercici de les seves funcions d’acord amb la Llei 19/2014, de 29 de desembre, de Transparència, accés a la informació pública i bon govern i el Decret 8/2021, de 9 de febrer, sobre la Transparència i el dret d'accés a la informació pública.
 

@@ -4,7 +4,7 @@
   "nom": "Pont de Vilomara i Rocafort",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.elpont.cat",
+  "web": "https://www.elpont.cat",
   "slug_portal": "elpontdevilomarairocafort"
  },
  "font": {
@@ -14,18 +14,39 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/elpontdevilomarairocafort/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 112,
-  "amb_text": 112,
+  "total": 113,
+  "amb_text": 113,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 156,
-  "ocr": 25
+  "pagines": 158,
+  "ocr": 25,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-d8e7cd",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 5/26 (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4031140",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4031140",
+   "fitxer": "documents/PR-2026-d8e7cd.md",
+   "pagines": 2,
+   "paraules": 292,
+   "sha256": "a5b67a473e3850eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20855687"
+  },
   {
    "id": "PR-2026-a4fa14",
    "titol": "Pressupost i plantilla per a l'any 2026",
@@ -2117,25 +2138,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/46943"
   },
   {
-   "id": "PR-2002-b4c4de",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPB 28)",
-   "data": "2002-02-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020201/BOPB_20020201_047_047.pdf&87c8f5b637974fa733b0d9871c4c2a178883b6574bc16b32bcbf3094e977f02e",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_02_20020201_BOPB_20020201_047_047.pdf",
-   "fitxer": "documents/PR-2002-b4c4de.md",
-   "pagines": 1,
-   "paraules": 1181,
-   "sha256": "d5ff7194b0fb68ef",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/46943"
-  },
-  {
    "id": "PR-2002-baa271",
    "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPB 28)",
    "data": "2002-02-01",
@@ -2151,6 +2153,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/46943"
+  },
+  {
+   "id": "PR-2002-b4c4de",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPB 28)",
+   "data": "2002-02-01",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020201/BOPB_20020201_047_047.pdf&87c8f5b637974fa733b0d9871c4c2a178883b6574bc16b32bcbf3094e977f02e",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_02_20020201_BOPB_20020201_047_047.pdf",
+   "fitxer": "documents/PR-2002-b4c4de.md",
+   "pagines": 1,
+   "paraules": 1181,
+   "sha256": "d5ff7194b0fb68ef",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/46943"
   }

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Es publiquen les execucions pressupostàries de l'exercici 2016
 

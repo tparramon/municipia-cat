@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 242
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 La Comissió de Garantia del Dret d’Accés a la Informació Pública (GAIP) ha llançat un [visor gràfic innovador](https://www.gaip.cat/ca/resolucions-i-criteris/visor-de-dades/index.html) que permet a la ciutadania i les administracions consultar informació detallada sobre les reclamacions interposades davant la Comissió des dels seus inicis fins a l’actualitat. Aquest visor, actualitzat mensualment, ofereix una experiència personalitzada i accessible.
 

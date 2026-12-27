@@ -11,7 +11,7 @@ font_ens: "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document"
 pagines: 1
 paraules: 38
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament del Pla del Penedès no realitza cap destrucció de documentació, aquesta es conserva a l'arxiu municipal de forma permanent.
 

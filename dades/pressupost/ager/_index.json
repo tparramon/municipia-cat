@@ -4,7 +4,7 @@
   "nom": "Àger",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://ager.cat",
+  "web": "https://ager.cat",
   "slug_portal": "ager"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/ager/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 131,
-  "amb_text": 129,
+  "amb_text": 128,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
-  "pagines": 172,
-  "ocr": 0
+  "errors": 3,
+  "pagines": 171,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-18fc29",
@@ -1889,10 +1891,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/349932"
   },
   {
-   "id": "PR-2010-4e027b",
+   "id": "PR-2010-9078a1",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 2/10 (BOPT 156)",
    "data": "2010-11-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101106/BOPT_20101106_037_037.pdf&29cf513a2d2d9240e28d087a7529ccbb2ef450ee679fdce419785bfb9e0ae3d8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101106/BOPT_20101106_037_037.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1900,7 +1902,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101106/BOPT_20101106_037_037.pdf&29cf513a2d2d9240e28d087a7529ccbb2ef450ee679fdce419785bfb9e0ae3d8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101106/BOPT_20101106_037_037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101106/BOPT_20101106_037_037.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2041,23 +2043,23 @@
    "fitxa": "https://cido.diba.cat/normativa_local/323981"
   },
   {
-   "id": "PR-2009-f44974",
-   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva de modificació pressupostària — 1/09 (BOPL 142)",
+   "id": "PR-2009-26f95f",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 2/09 (BOPL 142)",
    "data": "2009-10-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/10/20091008/BOPL_20091008_046_046.pdf&f21b5bd9edded2f1f4e56ff97d69a1819835948dae970533e233c6d3ab544538",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2009_10_20091008_BOPL_20091008_046_046.pdf",
-   "fitxer": "documents/PR-2009-f44974.md",
-   "pagines": 1,
-   "paraules": 970,
-   "sha256": "9622eaaa0fa5974c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/10/20091008/BOPL_20091008_046_046.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/10/20091008/BOPL_20091008_046_046.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2009/10/20091008/BOPL_20091008_046_046.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/323981"
+   "fitxa": null
   },
   {
    "id": "PR-2009-11fad3",
@@ -2288,10 +2290,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/72382"
   },
   {
-   "id": "PR-2006-b72976",
+   "id": "PR-2006-cb2208",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva (BOPL 120)",
    "data": "2006-09-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_017_017.pdf&6ffc1ee6d741add62a5ae33b40e30269fc68c96c71c3a10debba47fea83d8516",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_017_017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2299,7 +2301,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_017_017.pdf&6ffc1ee6d741add62a5ae33b40e30269fc68c96c71c3a10debba47fea83d8516 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/09/20060905/BOPL_20060905_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

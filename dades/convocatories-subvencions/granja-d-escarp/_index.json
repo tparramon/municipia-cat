@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/lagranjadescarp/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 5,
   "amb_text": 1,
@@ -23,16 +23,18 @@
   "pendent_ocr": 0,
   "errors": 2,
   "pagines": 1,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CS-2025-f3c632",
+   "id": "CS-2025-c54974",
    "titol": "Pla estratègic de subvencions",
    "data": "2025-04-08",
-   "url": "https://cido.diba.cat/subvencions/19213720",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/68/20256802795.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/68/20256802795.pdf",
-   "fitxer": "documents/CS-2025-f3c632.md",
+   "fitxer": "documents/CS-2025-c54974.md",
    "pagines": 1,
    "paraules": 343,
    "sha256": "3a4d0f0e4045a61a",
@@ -43,13 +45,13 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19213720"
   },
   {
-   "id": "CS-2019-5c96ae",
+   "id": "CS-2019-9a7148",
    "titol": "Concurs de fotografia, any 2019",
    "data": "2019-07-10",
-   "url": "https://cido.diba.cat/subvencions/9033533",
+   "url": "http://granjaescarp.ddl.net/novetats.php?id=29222&id_seccio=225",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -65,10 +67,10 @@
    "fitxa": null
   },
   {
-   "id": "CS-2019-f50aab",
+   "id": "CS-2019-fc1f99",
    "titol": "Concurs de cartells de la Festa Major, any 2019",
    "data": "2019-06-04",
-   "url": "https://cido.diba.cat/subvencions/8918808",
+   "url": "http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/pdf_ok.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -76,7 +78,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/8918808 (http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/pdf_ok.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/pdf_ok.pdf (http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/pdf_ok.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -84,10 +86,10 @@
    "fitxa": null
   },
   {
-   "id": "CS-2017-a92caa",
+   "id": "CS-2017-70a53a",
    "titol": "Concurs de cartells per a la Festa Major",
    "data": "2017-05-30",
-   "url": "https://cido.diba.cat/subvencions/7066646",
+   "url": "http://granjaescarp.ddl.net/novetats.php?id=24309&id_seccio=225",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -103,10 +105,10 @@
    "fitxa": null
   },
   {
-   "id": "CS-2016-b6c336",
+   "id": "CS-2016-3c13f5",
    "titol": "Primer concurs de targetes nadalenques",
    "data": "2016-12-12",
-   "url": "https://cido.diba.cat/subvencions/6716427",
+   "url": "http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/bases.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -114,7 +116,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/subvencions/6716427 (http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/bases.pdf: HTTP Error 503: Service Unavailable)",
+   "error": "No s'ha pogut llegir http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/bases.pdf (http://granjaescarp.ddl.net/fotos/granjaescarp//noticies/bases.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

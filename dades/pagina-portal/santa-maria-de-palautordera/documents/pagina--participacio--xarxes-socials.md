@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 45
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Twitter: àrea de Medi ambient: @mediambpalau / Policia Local: @PL_Palautordera / ajuntament: @aj_smp
 

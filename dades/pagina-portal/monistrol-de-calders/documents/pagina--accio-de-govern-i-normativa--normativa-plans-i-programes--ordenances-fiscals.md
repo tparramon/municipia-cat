@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "08128"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/monistroldecalders/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 312
+paraules: 372
 extraccio: "html"
 motor: "6"
 ---
@@ -72,3 +72,9 @@ L'Ajuntament de Monistrol de Calders, en sessió plenària a dia 3 d'octubre de 
 - [Calendari Fiscal de Monistrol de Calders 2024](https://orgt.diba.cat/ca/Informacio/calendari/calendari?idTramit=99f70a82-0ec3-4598-b137-154e2d8fae7c)
 
 - [Descarrega Ordenances Fiscals 2024](https://seu-e.cat/documents/3532303/0/Ordenances+Fiscals+2024/20f13683-f4a6-4524-b4eb-c15150266b9f)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22307224) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20525720) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-07-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18224669) | True |

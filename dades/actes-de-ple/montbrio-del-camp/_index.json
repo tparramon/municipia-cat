@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/montbriodelcamp/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 171,
   "amb_text": 171,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 3217,
-  "ocr": 49
+  "ocr": 49,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-4a8879",
@@ -198,25 +200,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2025-38405a",
-   "titol": "Acta del Ple ordinària del 3 de novembre de 2025",
-   "data": "2025-11-03",
-   "url": "https://media.seu-e.cat/acteca/4308840003/2025/be8f9c83-3610-4f44-a7e0-73a331f9f312/20260122_Uns%20altres_ACTA%20DE%20PLE%202026-0001%20[Acta%20ple%20ordinari%203-11-25,%207-25-1]-51-99.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/4308840003/2025/be8f9c83-3610-4f44-a7e0-73a331f9f312/20260122_Uns%20altres_ACTA%20DE%20PLE%202026-0001%20[Acta%20ple%20ordinari%203-11-25,%207-25-1]-51-99.pdf",
-   "fitxer": "documents/AP-2025-38405a.md",
-   "pagines": 49,
-   "paraules": 17212,
-   "sha256": "b734c9ad1869f5e3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 49,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2025-23f6f0",
    "titol": "Acta del Ple ordinària del 3 de novembre de 2025",
    "data": "2025-11-03",
@@ -232,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 50,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-38405a",
+   "titol": "Acta del Ple ordinària del 3 de novembre de 2025",
+   "data": "2025-11-03",
+   "url": "https://media.seu-e.cat/acteca/4308840003/2025/be8f9c83-3610-4f44-a7e0-73a331f9f312/20260122_Uns%20altres_ACTA%20DE%20PLE%202026-0001%20[Acta%20ple%20ordinari%203-11-25,%207-25-1]-51-99.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4308840003/2025/be8f9c83-3610-4f44-a7e0-73a331f9f312/20260122_Uns%20altres_ACTA%20DE%20PLE%202026-0001%20[Acta%20ple%20ordinari%203-11-25,%207-25-1]-51-99.pdf",
+   "fitxer": "documents/AP-2025-38405a.md",
+   "pagines": 49,
+   "paraules": 17212,
+   "sha256": "b734c9ad1869f5e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 49,
    "motor": "3",
    "fitxa": null
   },

@@ -1,0 +1,21 @@
+---
+id: "pagina--serveis-i-tramits--serveis--atencio-ciutadana"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
+municipi: "43145"
+titol: "Atenció ciutadana"
+url: "https://seu-e.cat/ca/web/laselvadelcamp/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
+data: "2019-11-05"
+pagines: 1
+paraules: 425
+extraccio: "html"
+motor: "6"
+---
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pl. Major, 4 | Selva del Camp | 977-844007 | 977-844714 | P4314700H | Baix Camp | 8100810007 | Tarragona | 8004330008 | N | 2025 | 5732 | 2 | 352 | La | Municipis | 43470 | Dilluns a divendres de 9 a 14 h. Dimecres de 16 a 19 h. | N | BC | 246 | H | Selva del Camp, la | ajuntament@laselvadelcamp.cat | ajuntament@laselvadelcamp.cat | [enllaç](http://www.laselvadelcamp.cat) | Reus | Reus | selvatans | La Selva del Camp | Tarragona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=4314570005) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=343815.9227&lat=4564315.1413) | [enllaç](https://goo.gl/maps/RtaAHZj7mENoKVXn6) |  | Benvolgut Alcalde President | 2026-11-20 | Ajuntament de la Selva del Camp | Ajuntament de la Selva del Camp | L01431457 |
+
+| DATA_ACTUALITZACIO | URL_WEB | URL_TRAMITS | URL_CATALEG_SERVEIS | URL_CARPETA_CIUTADA | URL_SEU_ELECTRONICA | URL_TAULER_ELECTRONIC | URL_PERFIL_CONTRACTANT | DESCRIPCIO_PERFIL_CONTRACTANT | URL_VISOR_CARTOGRAFIC | URL_VISOR_URBANISME | URL_NOTIFICACIO_ELECTRONICA | URL_FACTURA_ELECTRONICA | TE_NOTIFICACIO_ELECTRONICA | TE_FACTURA_ELECTRONICA | TE_INSTANCIA_GENERICA | TE_ORDENANCA_REGULADORA | ES_ENTITAT_REGISTRE_TCAT | ES_ENTITAT_REGISTRE_IDCAT | URL_REPRESENTA | URL_INSTANCIA_GENERICA | URL_QUEIXES_SUGGERIMENTS | URL_SAIP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | [enllaç](http://www.laselvadelcamp.cat) | [enllaç](https://seu-e.cat/ca/web/laselvadelcamp/tramits-i-gestions) | [enllaç](https://laselvadelcamp.eadministracio.cat/dossier.9) | [enllaç](https://www.seu-e.cat/mygov/4314570005) | [enllaç](https://laselvadelcamp.sedelectronica.es) | [enllaç](http://www.laselvadelcamp.cat/actualitat/avisos-taulell-anuncis) | [enllaç](https://contractaciopublica.cat/ca/perfils-contractant/detall/23291762) | Amb seguretat sense publicació d'evidències |  | [enllaç](http://poum.laselvadelcamp.cat/) |  | [enllaç](https://laselvadelcamp.sedelectronica.es) | NO | SÍ | SÍ | NO | NO | NO |  | [enllaç](https://seu-e.cat/web/laselvadelcamp/govern-obert-i-transparencia/serveis-i-tramits/tramits/instancia-generica) | [enllaç](https://seu-e.cat/ca/web/laselvadelcamp/tramits-i-gestions/-/tramits/tramit/14916866) | [enllaç](https://seu-e.cat/ca/web/laselvadelcamp/tramits-i-gestions/-/tramits/tramit/14916906) |

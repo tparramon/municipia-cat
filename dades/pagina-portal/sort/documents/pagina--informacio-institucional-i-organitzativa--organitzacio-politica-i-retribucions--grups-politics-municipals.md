@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/sort/govern-obert-i-transparencia/informacio-inst
 data: "2023-06-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 120
+paraules: 180
 extraccio: "html"
 motor: "6"
 ---
@@ -64,3 +64,9 @@ David Diaz Mas. - ENDAVANT X SORT
 Alina Calvo Carbajo. - ENDAVANT X SORT
 
 Fotografia de tots els regidors i regidores de la nova corporació 2023-2027 de l'Ajuntament de Sort.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-06-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16131173) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2019-10-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9340526) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2018-08-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6109404) | False |

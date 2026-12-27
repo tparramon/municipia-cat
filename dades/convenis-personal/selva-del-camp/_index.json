@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "43145",
+  "nom": "Selva del Camp",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://laselvadelcamp.cat",
+  "slug_portal": "laselvadelcamp"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/laselvadelcamp/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 43,
+  "ocr": 1,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2019-ed7a02",
+   "titol": "Ajuntament de la Selva del Camp, personal laboral",
+   "data": "2019-03-08",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190308&anyp=2019&num=02165&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190308&anyp=2019&num=02165&v=i",
+   "fitxer": "documents/CV-2019-ed7a02.md",
+   "pagines": 43,
+   "paraules": 21970,
+   "sha256": "3f2324f3d99f9563",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 43 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 43,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/435"
+  },
+  {
+   "id": "CV-2000-04aef8",
+   "titol": "Ajuntament de la Selva del Camp, personal laboral — Acord o pacte — 31/12/2000 (DOGC 3216)",
+   "data": "2000-08-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/08/20000831/DOGC_20000831_003_008.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/08/20000831/DOGC_20000831_003_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/08/20000831/DOGC_20000831_003_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  }
+ ]
+}

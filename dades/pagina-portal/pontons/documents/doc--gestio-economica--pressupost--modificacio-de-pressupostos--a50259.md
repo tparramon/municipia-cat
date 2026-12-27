@@ -1,0 +1,26 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a50259"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08168"
+titol: "Pressupost i plantilla per a l'any 2018 — Informació pública del compte general (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015418.pdf&1"
+data: "2019-08-20"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019015418.pdf&1"
+fitxa: "https://cido.diba.cat/normativa_local/7490601"
+pagines: 1
+paraules: 140
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Pontons 
+
+# **EDICTE** 
+
+Formulat i rendit el compte general de la Corporació corresponent a l'exercici del 2018 s'exposa al públic, junt amb els seus justificants i l'informe de la Comissió Especial de Comptes, durant QUINZE DIES. En aquest termini i vuit dies més s'admetran les reclamacions i observacions que puguin formular-se per escrit, les quals seran examinades per l'esmentada Comissió que practicarà les comprovacions que cregui necessàries, emetent nou informe, abans de sotmetre-les al Ple de l'Ajuntament, per a que puguin ser examinades i, en el seu cas, aprovades, de conformitat amb el que disposa l'article 212, del Reial Decret Legislatiu 2/2004, de 5 de març, text refós de la Llei Reguladora de les Hisendes Locals. 
+
+Pontons, 13 d’agost de 2019 L'alcalde, Josep Tutusaus Besante
+

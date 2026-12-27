@@ -4,14 +4,14 @@
   "nom": "Alfés",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.alfes.cat",
+  "web": "https://alfes.cat",
   "slug_portal": "alfes"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 140,
@@ -2210,24 +2210,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3f296.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ecb53a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25014",
-   "titol": "ACTA PLE CONSTITUCIÓ 17062023.pdf",
-   "url": "https://seu-e.cat/documents/6390055/0/ACTA+PLE+CONSTITUCI%C3%93+17062023.pdf/4f0a472e-2d10-427b-8332-93c070c70563",
-   "data": "2023-06-17",
-   "pdf": "https://seu-e.cat/documents/6390055/0/ACTA+PLE+CONSTITUCI%C3%93+17062023.pdf/4f0a472e-2d10-427b-8332-93c070c70563",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1715,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "af2fc4f3d98c35c7776872daad05d43441d64575db303c29311ebcad4751553b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ecb53a.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b02c04",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2280,6 +2262,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f415af.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ecb53a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25014",
+   "titol": "ACTA PLE CONSTITUCIÓ 17062023.pdf",
+   "url": "https://seu-e.cat/documents/6390055/0/ACTA+PLE+CONSTITUCI%C3%93+17062023.pdf/4f0a472e-2d10-427b-8332-93c070c70563",
+   "data": "2023-06-17",
+   "pdf": "https://seu-e.cat/documents/6390055/0/ACTA+PLE+CONSTITUCI%C3%93+17062023.pdf/4f0a472e-2d10-427b-8332-93c070c70563",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1715,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "af2fc4f3d98c35c7776872daad05d43441d64575db303c29311ebcad4751553b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ecb53a.md"
   }
  ],
  "pendents": 0

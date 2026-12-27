@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 118
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Informació de l'entitat
 
@@ -23,7 +23,7 @@ Pl. de la Vila 1
 
 Tel. 938479620
 
-c/e. [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a8c9c2ddc6c9c5cdc6dce8dbc5d8c9c4c9dddcc7dacccddac986cbc9dc)
+c/e. [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#630209160d020e060d1723100e13020f0216170c11070611024d000217)
 
 Òrgans de contractació (disposició addicional 2a del TRLCSP)
 

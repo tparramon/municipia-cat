@@ -4,7 +4,7 @@
   "nom": "Bellmunt d'Urgell",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://bellmunt.ddl.net",
+  "web": "https://bellmunt.ddl.net",
   "slug_portal": "bellmuntdurgell"
  },
  "font": {
@@ -33,7 +33,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 15,
@@ -109,25 +109,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--4c09ec.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4b0ad2",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25049",
-   "titol": "DECRET 2026-0066 [Resolució PR/2026/2 - Decrets d&#039;Alcaldia sense proposta]",
-   "url": "https://bellmuntdurgell.eadministracio.cat/preview-document/ca5624bf-d315-44bb-9fb4-4c7aa367abba",
-   "data": null,
-   "dins_de": "https://bellmuntdurgell.eadministracio.cat/transparency/36e4e050-e2a7-4a49-9244-5ae8a29fa0e1/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 631,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "8c9fdd5391d80a5b002d353a0cefc2b225cc86921801bad2acced96f3844adc4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4b0ad2.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--8673b4",
@@ -337,6 +318,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2013e9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4b0ad2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25049",
+   "titol": "DECRET 2026-0066 [Resolució PR/2026/2 - Decrets d&#039;Alcaldia sense proposta]",
+   "url": "https://bellmuntdurgell.eadministracio.cat/preview-document/ca5624bf-d315-44bb-9fb4-4c7aa367abba",
+   "data": null,
+   "dins_de": "https://bellmuntdurgell.eadministracio.cat/transparency/36e4e050-e2a7-4a49-9244-5ae8a29fa0e1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 631,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8c9fdd5391d80a5b002d353a0cefc2b225cc86921801bad2acced96f3844adc4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4b0ad2.md"
   }
  ],
  "pendents": 0

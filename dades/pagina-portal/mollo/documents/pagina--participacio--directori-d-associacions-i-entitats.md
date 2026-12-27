@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 188
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Espai web d'Entitats i Associacions que desenvolupen la seva tasca al municipi.
 

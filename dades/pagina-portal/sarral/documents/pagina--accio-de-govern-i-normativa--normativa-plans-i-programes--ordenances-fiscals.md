@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43142"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/sarral/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 344
+paraules: 404
 extraccio: "html"
 motor: "6"
 ---
@@ -36,3 +36,9 @@ motor: "6"
 | Ordenança fiscal reguladora de l'Impost sobre Activitats Economiques | 05-12-2017 | [https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171205&anyp=2017&num=09992&v=i](https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171205&anyp=2017&num=09992&v=i) |
 | Ordenança fiscal reguladora de l'Impost de Bens Immobles (Diputació) | 13-09-2017 | [https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=8461&ebop_any=2017](https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=8461&ebop_any=2017) |
 | Ordenança fiscal reguladora de l'Impost de Bens Immobles | 05-12-2017 | [https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171205&anyp=2017&num=09992&v=i](https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20171205&anyp=2017&num=09992&v=i) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22489565) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20540962) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-06-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18398983) | True |

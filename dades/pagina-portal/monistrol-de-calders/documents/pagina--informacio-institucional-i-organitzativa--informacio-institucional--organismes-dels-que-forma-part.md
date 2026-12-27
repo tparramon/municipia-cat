@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08128"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/monistroldecalders/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
-data: "2026-11-17"
+data: "2026-12-18"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 249
+paraules: 378
 extraccio: "html"
 motor: "6"
 ---
@@ -39,3 +39,9 @@ Estatuts de la Xarxa de Ciutats i Pobles cap a la Sostenibilitat (aprovats el 16
 | Agrupació Defensa Forestal de Calders, Artés i Monistrol de Calders | Entitat sense afany de lucre | [Web de l'ens](https://seu-e.cat/ca/web/monistroldecalders/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/www.federacioadfbages.org) | Soc. 100% local pertany a Soc. 100% local |  |
 | Associació de Propietaris Forestals Gavarresa-Moianès | Entitat formada per associació de propietaris |  | Soc. 100% local pertany a Soc. 100% local |  |
 | Xarxa de Ciutats i Pobles cap a la Sostenibilitat | Organització associativa d'ens locals | [Web de l'ens](https://www.diba.cat/es/web/xarxasost) | Municipi participa en agrupació municipal |  |
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 812870005 | Ajuntament de Monistrol de Calders |
+| Consorci del Bages per a la gestió de residus | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9821080001 | 812870005 | Ajuntament de Monistrol de Calders |
+| Consorci per a la Promoció dels Municipis del Moianès | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9811800000 | 812870005 | Ajuntament de Monistrol de Calders |

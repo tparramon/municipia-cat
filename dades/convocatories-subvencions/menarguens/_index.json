@@ -4,7 +4,7 @@
   "nom": "Menàrguens",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.menarguens.cat",
+  "web": "https://www.menarguens.cat",
   "slug_portal": "menarguens"
  },
  "font": {
@@ -14,25 +14,27 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/menarguens/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 2,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
-  "ocr": 0
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CS-2022-51be1c",
+   "id": "CS-2022-61c37a",
    "titol": "Subvencions per a la promoció d'instal·lacions d'energia fotovoltaica 2022",
    "data": "2022-03-09",
-   "url": "https://cido.diba.cat/subvencions/13010772",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=922262&type=01&language=ca_ES",
    "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=922262&type=01&language=ca_ES",
-   "fitxer": "documents/CS-2022-51be1c.md",
+   "fitxer": "documents/CS-2022-61c37a.md",
    "pagines": 1,
    "paraules": 418,
    "sha256": "06eb0378efcf0f4a",
@@ -43,7 +45,26 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/13010772"
+  },
+  {
+   "id": "CS-2022-07264c",
+   "titol": "Subvencions per a la promoció d'instal·lacions d'energia fotovoltaica 2022 — Aprovació inicial (BOPL 46)",
+   "data": "2022-03-08",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_46_1747",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2022_46_1747",
+   "fitxer": "documents/CS-2022-07264c.md",
+   "pagines": 1,
+   "paraules": 437,
+   "sha256": "86533c090ca4a405",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/13010772"
   }
  ]
 }

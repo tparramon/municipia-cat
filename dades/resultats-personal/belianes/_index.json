@@ -4,7 +4,7 @@
   "nom": "Belianes",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.belianes.cat",
+  "web": "https://www.belianes.cat",
   "slug_portal": "belianes"
  },
  "font": {
@@ -14,36 +14,38 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/belianes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 9,
-  "amb_text": 8,
-  "sense_document": 1,
+  "amb_text": 9,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 44,
-  "ocr": 0
+  "pagines": 46,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "RP-2024-17af19",
    "titol": "1 plaça d'Auxiliar administratiu",
    "data": "2024-12-11",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=538158&idens=2504630008",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/76b4fef7-1373-410d-ba30-b78b5b3958c3/info?ens=2504630008",
+   "fitxer": "documents/RP-2024-17af19.md",
+   "pagines": 2,
+   "paraules": 747,
+   "sha256": "8cb4697162493438",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13488869"
   },
   {
    "id": "RP-2024-ac15f1",

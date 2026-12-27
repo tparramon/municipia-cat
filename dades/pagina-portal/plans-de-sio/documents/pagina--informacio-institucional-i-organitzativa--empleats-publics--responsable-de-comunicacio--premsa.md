@@ -19,7 +19,7 @@ Carlota Bartra
 
 Àrea de Comunicació
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9ceceef9f1effddcffffeff9fbfdeeeefdb2fffde8) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#22414d4f574c4b4143414b4d624141514745435050430c414356)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2e5e5c4b435d4f6e4d4d5d4b494f5c5c4f004d4f5a) [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#71121e1c041f18121012181e311212021416100303105f121005)
 
 Passeig de Jaume Balmes, 3 · 25200 CERVERA
 

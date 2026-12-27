@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/a
 data: "2026-09-23"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 793
+paraules: 790
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les actes de la Junta de govern de l'Ajuntament de Les Planes d'Hostoles es publiquen degudament anonimitzades, d’acord amb el que estableix la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals, i el Reglament (UE) 2016/679, del Parlament Europeu i del Consell (RGPD).
 
@@ -300,5 +300,3 @@ Any 2018
 Any 2017
 
 - [Recull junta de govern 2017](https://www.seu-e.cat/documents/1455031/8870480/junta+govern+2017/dfe9df79-4e12-405e-b05c-cc434df7d885)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

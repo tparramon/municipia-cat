@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43011"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/almoster/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 270
+paraules: 330
 extraccio: "html"
 motor: "6"
 ---
@@ -52,3 +52,9 @@ Aqui podeu consultar les Ordenances Fiscals vigents a l'Ajuntament d'Almoster am
 [Ordenança Fiscal núm.24_Reguladora de la Taxa pel servei escola bressol](https://seu-e.cat/documents/801298/0/TC_OF_24_Taxa+escola+bressol+%283%29.pdf/b48d993d-0a17-4000-8017-9d5f5aa6a265)
 
 [Ordenança Fiscal núm.25_Reguladora de la Taxa per l'ús dels horts municipals](https://seu-e.cat/documents/801298/0/Ordenan%C3%A7a+fiscal++25+reguladora+de+la+taxa+per+l%27%C3%BAs+dels+horts+municipals.pdf/6b999944-ddd8-4338-8444-38ffd41cd00d)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22373941) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-09-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20488457) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-09-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18332784) | True |

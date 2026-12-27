@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/juneda/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 63,
   "amb_text": 58,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 342,
-  "ocr": 3
+  "ocr": 3,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-bbc4ab",
@@ -1102,7 +1104,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1129,12 +1131,31 @@
    "fitxa": "https://cido.diba.cat/oposicions/8086131"
   },
   {
-   "id": "CP-2018-f16675",
-   "titol": "Borsa de treball de places de Tècnic d'educació infantil — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPL 11)",
+   "id": "CP-2018-cb1109",
+   "titol": "Borsa de treball de places de Tècnic d'educació infantil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2018-01-16",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=138164&idens=2511930008",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "CP-2018-c93e5b",
+   "titol": "Borsa de treball de places de Tècnic d'educació infantil",
    "data": "2018-01-16",
    "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_11_313",
    "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_11_313",
-   "fitxer": "documents/CP-2018-f16675.md",
+   "fitxer": "documents/CP-2018-c93e5b.md",
    "pagines": 2,
    "paraules": 476,
    "sha256": "f2fbb7a4e760624b",
@@ -1146,25 +1167,6 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7127329"
-  },
-  {
-   "id": "CP-2018-2fbfca",
-   "titol": "Borsa de treball de places de Tècnic d'educació infantil",
-   "data": "2018-01-16",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=138164&idens=2511930008",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
   },
   {
    "id": "CP-2017-81fe0e",

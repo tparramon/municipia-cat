@@ -14,25 +14,46 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals",
   "portal": "https://seu-e.cat/ca/web/alfarras/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/plecs-de-clausules-generals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
-  "total": 1,
-  "amb_text": 1,
+  "total": 2,
+  "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 1,
-  "ocr": 0
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "PC-2025-05785d",
+   "id": "PC-2025-e4f485",
    "titol": "Plec de clàusules administratives generals que regiran la licitació per a l'adjudicació mitjançant arrendament de l'ús agrícola de les finques rústiques de caràcter patrimonial titularitat de l'Ajuntament",
    "data": "2025-10-06",
-   "url": "https://cido.diba.cat/contractacio/20368653",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/189/202518907907.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/189/202518907907.pdf",
+   "fitxer": "documents/PC-2025-e4f485.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "86f69ea710c6169a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/contractacio/20368653"
+  },
+  {
+   "id": "PC-2025-f80182",
+   "titol": "Plec de clàusules administratives generals que regiran la licitació per a l'adjudicació mitjançant arrendament de l'ús agrícola de les finques rústiques de caràcter patrimonial titularitat de l'Ajuntament — Aprovació inicial (DOGC 9512)",
+   "data": "2025-10-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025565&type=01&language=ca_ES",
    "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025565&type=01&language=ca_ES",
-   "fitxer": "documents/PC-2025-05785d.md",
+   "fitxer": "documents/PC-2025-f80182.md",
    "pagines": 1,
    "paraules": 213,
    "sha256": "88d0a23813c1c9b0",
@@ -43,7 +64,7 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/contractacio/20368653"
   }
  ]
 }

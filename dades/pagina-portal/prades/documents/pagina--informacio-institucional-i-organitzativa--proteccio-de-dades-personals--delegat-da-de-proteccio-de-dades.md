@@ -17,7 +17,7 @@ Nom de l'ens: Diputació de Tarragona
 
 Unitat encarregada: Unitat de Protecció de dades i Transparència
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#0f7c6e62217f7d607b6a6c6c66606b6e6b6a7c4f6b667f7b6e216c6e7b)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#acdfcdc182dcdec3d8c9cfcfc5c3c8cdc8c9dfecc8c5dcd8cd82cfcdd8)
 
 Telèfon: 977 296 699
 

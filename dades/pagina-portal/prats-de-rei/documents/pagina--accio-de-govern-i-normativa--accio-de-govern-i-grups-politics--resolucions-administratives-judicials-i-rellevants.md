@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 35
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Durante el año 2025, ni el Ayuntamiento de Els Prats de Rei ni las personas que ejercen funiones públicas en este Ayuntamiento, han sido parte procesal de ninguna resolución administrativa y/o judicial de relevancia pública.

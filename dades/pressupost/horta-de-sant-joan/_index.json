@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/hortadesantjoan/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 97,
   "amb_text": 96,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 121,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "PR-2026-40cf4f",
@@ -1604,10 +1606,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/243644"
   },
   {
-   "id": "PR-2006-c7f2c0",
+   "id": "PR-2006-bb17c3",
    "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva (BOPT 64)",
    "data": "2006-03-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060317/BOPT_20060317_026_027.pdf&606f70f0ed1a9da1fa7be2e8242f9dd384514b01ca73eac5f54bc2dd89df4a91",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060317/BOPT_20060317_026_027.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1615,7 +1617,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060317/BOPT_20060317_026_027.pdf&606f70f0ed1a9da1fa7be2e8242f9dd384514b01ca73eac5f54bc2dd89df4a91 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060317/BOPT_20060317_026_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060317/BOPT_20060317_026_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

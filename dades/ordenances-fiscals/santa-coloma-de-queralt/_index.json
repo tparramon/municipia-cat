@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/santacolomadequeralt/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 227,
-  "publicacions": 8,
-  "publicacions_text": 6,
-  "amb_text": 6
+  "pagines": 230,
+  "publicacions": 9,
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
@@ -510,6 +510,42 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "5 ordenances fiscals sobre impostos, 14 sobre taxes, 1 sobre preus públics i l'Ordenança de contribucions especials",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d31cce",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Tarifes del Consorci sociosanitari (BOPT 0)",
+   "data": "2026-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368082",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368082",
+   "fitxer": "documents/OF-2026-d31cce.md",
+   "pagines": 3,
+   "paraules": 709,
+   "sha256": "6717b07054ec2393",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22405109",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Tarifes del Consorci sociosanitari",
     "butlleti": {
      "nom": "BOPT",
      "num": 0

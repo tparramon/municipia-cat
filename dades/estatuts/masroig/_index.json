@@ -1,0 +1,70 @@
+{
+ "municipi": {
+  "ine": "43082",
+  "nom": "Masroig",
+  "comarca": "Priorat",
+  "provincia": "Tarragona",
+  "web": "https://masroig.altanet.org",
+  "slug_portal": "elmasroig"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/elmasroig/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 15,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2026-7f59df",
+   "titol": "Reglament del servei d'atenció integral a les persones grans en l'àmbit rural (SAIAR)",
+   "data": "2026-07-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362880",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362880",
+   "fitxer": "documents/ET-2026-7f59df.md",
+   "pagines": 12,
+   "paraules": 4035,
+   "sha256": "1f18cfcf729a85dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21666597"
+  },
+  {
+   "id": "ET-2026-b9a54a",
+   "titol": "Reglament del servei d'atenció integral a les persones grans en l'àmbit rural (SAIAR) — Aprovació inicial (BOPT 0)",
+   "data": "2026-05-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360465",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360465",
+   "fitxer": "documents/ET-2026-b9a54a.md",
+   "pagines": 3,
+   "paraules": 999,
+   "sha256": "f5f3b078952a3d6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21666597"
+  }
+ ]
+}

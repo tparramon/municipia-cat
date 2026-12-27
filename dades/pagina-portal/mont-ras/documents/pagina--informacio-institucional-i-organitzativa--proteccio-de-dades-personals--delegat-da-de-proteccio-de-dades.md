@@ -8,7 +8,7 @@ titol: "Delegat/da de Protecció de Dades"
 url: "https://seu-e.cat/ca/web/mont-ras/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/delegat-da-de-proteccio-de-dades"
 data: "2026-09-16"
 pagines: 1
-paraules: 164
+paraules: 247
 extraccio: "html"
 motor: "6"
 ---
@@ -26,7 +26,7 @@ Delegat de protecció de dades:
 
 - Unitat encarregada: Servei d'Assistència i Cooperació als Municipis
 
-- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#abdbd9c4dfcec8c8c2c4cfcecfcacfced8ebcfcfccc285c8cadf)
+- Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4232302d362721212b2d26272623262731022626252b6c212336)
 
 - Telèfon: 972 18 52 05
 
@@ -51,3 +51,7 @@ Enllaços d'interès:
 - [Registre de les activitats de tractament de dades personals](https://www.seu-e.cat/ca/web/santjaumedellierca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals)
 
 - [Autoritat Catalana de Protecció de Dades (APDCAT) ](https://apdcat.gencat.cat/ca/inici/)
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25192",
+  "nom": "Sant Guim de Freixenet",
+  "comarca": "Segarra",
+  "provincia": "Lleida",
+  "web": "https://www.santguim.cat",
+  "slug_portal": "santguimdefreixenet"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/santguimdefreixenet/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2023-71b7d8",
+   "titol": "Ajuntament de Sant Guim de Freixenet, empleats públics",
+   "data": "2023-09-27",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/188/202318808044.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/188/202318808044.pdf",
+   "fitxer": "documents/CV-2023-71b7d8.md",
+   "pagines": 1,
+   "paraules": 373,
+   "sha256": "cda5b5c768ce90ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/16085142"
+  }
+ ]
+}

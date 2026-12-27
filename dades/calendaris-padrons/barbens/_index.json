@@ -4,7 +4,7 @@
   "nom": "Barbens",
   "comarca": "Pla d'Urgell",
   "provincia": "Lleida",
-  "web": "http://barbens.ddl.net",
+  "web": "https://www.barbens.cat",
   "slug_portal": "barbens"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/barbens/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 224,
   "amb_text": 223,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 502,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-df990f",
@@ -2109,7 +2111,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/53/20175301958.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/53/20175301958.pdf: <urlopen error [Errno 61] Connection refused>)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/53/20175301958.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/53/20175301958.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -4,7 +4,7 @@
   "nom": "Masnou",
   "comarca": "Maresme",
   "provincia": "Barcelona",
-  "web": "http://www.elmasnou.cat",
+  "web": "https://www.elmasnou.cat",
   "slug_portal": "elmasnou"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/elmasnou/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 1,
   "amb_text": 1,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 3,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-1998-98d5d5",

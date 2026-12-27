@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 203
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Els grups d'interès són persones i organitzacions que volen influir en les decisions, la definició o execució de les polítiques públiques o en l’elaboració de propostes normatives de les administracions públiques catalanes.
 

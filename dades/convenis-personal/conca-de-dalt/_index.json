@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25161",
+  "nom": "Conca de Dalt",
+  "comarca": "Pallars Jussà",
+  "provincia": "Lleida",
+  "web": "https://www.concadalt.cat",
+  "slug_portal": "concadedalt"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/concadedalt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2026-85d4a3",
+   "titol": "Ajuntament de Conca de Dalt, empleats públics",
+   "data": "2026-10-16",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/198/202619808611.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/198/202619808611.pdf",
+   "fitxer": "documents/CV-2026-85d4a3.md",
+   "pagines": 2,
+   "paraules": 431,
+   "sha256": "c603dfff9907acec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/22334449"
+  }
+ ]
+}

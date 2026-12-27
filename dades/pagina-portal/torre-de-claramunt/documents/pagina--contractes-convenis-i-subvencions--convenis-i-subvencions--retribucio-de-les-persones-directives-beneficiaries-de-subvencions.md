@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 60
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Durant els exercicis 2016 i 2017 no ha estat atorgada cap subvenció per l'Ajuntament de La Torre de Claramunt a persones jurídiques per import que superi els 10.000€.
 

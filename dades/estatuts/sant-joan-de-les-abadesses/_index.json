@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/santjoandelesabadesses/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 8,
   "amb_text": 1,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 7,
   "pagines": 1,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2026-3c4e0b",
@@ -38,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270799.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270799.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270799.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/27/2026270799.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -76,7 +78,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/223/2014223012526.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/223/2014223012526.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/223/2014223012526.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/223/2014223012526.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -95,7 +97,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/192/2014192010552.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/192/2014192010552.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/192/2014192010552.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/192/2014192010552.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -114,7 +116,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/238/2012238013941.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/238/2012238013941.pdf: ssl4.ddgi.cat: 6 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/238/2012238013941.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/238/2012238013941.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -122,10 +124,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2012-f78476",
+   "id": "ET-2012-194869",
    "titol": "Estatuts de la Llar d'Infants El Molí Petit — Aprovació inicial de modificació (BOPG 25)",
    "data": "2012-02-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120206/BOPG_20120206_286_286.pdf&6847e7f868b7c298b2720cdb39de298199d480f77339842872da21da4a5469ac",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120206/BOPG_20120206_286_286.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -133,7 +135,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120206/BOPG_20120206_286_286.pdf&6847e7f868b7c298b2720cdb39de298199d480f77339842872da21da4a5469ac (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120206/BOPG_20120206_286_286.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/02/20120206/BOPG_20120206_286_286.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -141,10 +143,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2006-c63a8a",
+   "id": "ET-2006-a2fb4a",
    "titol": "Estatuts de la Llar d'Infants El Molí Petit — Anunci de referència (DOGC 4609)",
    "data": "2006-04-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/04/20060406/DOGC_20060406_123_123.pdf&bf9f54c2e514a80e6a4c6ee355d1cb0a4582e7982e67633e23aa827e8a6d2063",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/04/20060406/DOGC_20060406_123_123.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -152,7 +154,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/04/20060406/DOGC_20060406_123_123.pdf&bf9f54c2e514a80e6a4c6ee355d1cb0a4582e7982e67633e23aa827e8a6d2063 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/04/20060406/DOGC_20060406_123_123.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/04/20060406/DOGC_20060406_123_123.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -160,10 +162,10 @@
    "fitxa": null
   },
   {
-   "id": "ET-2006-07777d",
+   "id": "ET-2006-55e62d",
    "titol": "Estatuts de la Llar d'Infants El Molí Petit — Aprovació inicial de modificació (BOPG 31)",
    "data": "2006-02-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060214/BOPG_20060214_090_090.pdf&90d94d4e53b688ad5730d3a8f5254a7273c4b2a775483d1b359aeffa038c0152",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060214/BOPG_20060214_090_090.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -171,7 +173,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060214/BOPG_20060214_090_090.pdf&90d94d4e53b688ad5730d3a8f5254a7273c4b2a775483d1b359aeffa038c0152 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060214/BOPG_20060214_090_090.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060214/BOPG_20060214_090_090.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/querol/govern-obert-i-transparencia/informacio-in
 data: "2019-12-12"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 115
+paraules: 161
 extraccio: "html"
 motor: "6"
 ---
@@ -40,3 +40,8 @@ ASSIGNACIONS ALS GRUPS POLÍTICS (Aprovació Ple 27/06/2015).
 - Component fix de l’assignació als grups polítics, 10,00 euros/mes.
 
 - Component variable de l’assignació als grups polítics, 5,00 euros/mes/regidor.
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2023-09-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15784098) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-08-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13855884) | False |

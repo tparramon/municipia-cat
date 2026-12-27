@@ -4,7 +4,7 @@
   "nom": "Pla del Penedès",
   "comarca": "Alt Penedès",
   "provincia": "Barcelona",
-  "web": "http://www.elpladelpenedes.cat",
+  "web": "https://www.elpladelpenedes.cat",
   "slug_portal": "elpladelpenedes"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/elpladelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 178,
   "amb_text": 178,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 4643,
-  "ocr": 106
+  "ocr": 106,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-72b312",
@@ -3143,25 +3145,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2011-acf429",
-   "titol": "Acta del Ple ordinària del 26 de setembre de 2011",
-   "data": "2011-09-26",
-   "url": "https://media.seu-e.cat/acteca/816400000/2011/3ee6c134-0877-4750-9101-2423bbe21b1e/Ple%2026.09.2011%20(1).pdf",
-   "pdf": "https://media.seu-e.cat/acteca/816400000/2011/3ee6c134-0877-4750-9101-2423bbe21b1e/Ple%2026.09.2011%20(1).pdf",
-   "fitxer": "documents/AP-2011-acf429.md",
-   "pagines": 11,
-   "paraules": 4127,
-   "sha256": "ec0b2976ce6ecaa0",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "11 de 11 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 11,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2011-ec2ec0",
    "titol": "Acta del Ple ordinària del 26 de setembre de 2011",
    "data": "2011-09-26",
@@ -3177,6 +3160,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2011-acf429",
+   "titol": "Acta del Ple ordinària del 26 de setembre de 2011",
+   "data": "2011-09-26",
+   "url": "https://media.seu-e.cat/acteca/816400000/2011/3ee6c134-0877-4750-9101-2423bbe21b1e/Ple%2026.09.2011%20(1).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/816400000/2011/3ee6c134-0877-4750-9101-2423bbe21b1e/Ple%2026.09.2011%20(1).pdf",
+   "fitxer": "documents/AP-2011-acf429.md",
+   "pagines": 11,
+   "paraules": 4127,
+   "sha256": "ec0b2976ce6ecaa0",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
    "motor": "3",
    "fitxa": null
   },

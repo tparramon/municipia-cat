@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/alpens/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 55,
   "amb_text": 54,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 1,
   "pagines": 3366,
-  "ocr": 11
+  "ocr": 11,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-fe5b05",
@@ -1015,10 +1017,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/97703"
   },
   {
-   "id": "CF-2003-bc9b88",
+   "id": "CF-2003-8a99e8",
    "titol": "Calendari i padrons fiscals per a l'any 2003",
    "data": "2003-01-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf&bbcef67d4d005c31ed40f626de5a069d91d517ae2fbc5587c6d666862cb5a56c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -1026,7 +1028,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf&bbcef67d4d005c31ed40f626de5a069d91d517ae2fbc5587c6d666862cb5a56c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030127/BOPB_20030127_029_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

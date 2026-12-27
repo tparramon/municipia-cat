@@ -4,7 +4,7 @@
   "nom": "Prats de Rei",
   "comarca": "Anoia",
   "provincia": "Barcelona",
-  "web": "http://www.pratsderei.cat",
+  "web": "https://www.pratsderei.cat",
   "slug_portal": "elspratsderei"
  },
  "font": {
@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 228,
-  "publicacions": 14,
-  "publicacions_text": 14,
-  "amb_text": 14
+  "pagines": 328,
+  "publicacions": 15,
+  "publicacions_text": 15,
+  "amb_text": 15
  },
  "exercicis": [
   2025,
@@ -112,7 +112,7 @@
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711053",
    "fitxer": "documents/OF-2024-1ce9c1.md",
    "pagines": 43,
-   "paraules": 17912,
+   "paraules": 16652,
    "sha256": "eccdafaf14ec35b3",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -177,7 +177,7 @@
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715071",
    "fitxer": "documents/OF-2024-b4e88e.md",
    "pagines": 47,
-   "paraules": 19825,
+   "paraules": 18455,
    "sha256": "995e5b99846fbea1",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -287,7 +287,7 @@
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3765245",
    "fitxer": "documents/OF-2025-4fef5c.md",
    "pagines": 7,
-   "paraules": 2214,
+   "paraules": 2112,
    "sha256": "102e5231b9f6c0fb",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -393,7 +393,7 @@
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875422",
    "fitxer": "documents/OF-2025-dc8724.md",
    "pagines": 62,
-   "paraules": 23712,
+   "paraules": 22675,
    "sha256": "5a6196a3341438ce",
    "extraccio": "text-natiu",
    "estat": "extret",
@@ -544,6 +544,64 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "Ordenances fiscals sobre 2 taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f75c7b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4032056",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032056",
+   "fitxer": "documents/OF-2026-f75c7b.md",
+   "pagines": 100,
+   "paraules": 41282,
+   "sha256": "cbdcafd3664e3095",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (100 pàgines). S'ha transcrit el que fa referència a Prats de Rei (pàg. 1–100); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–100",
+   "pagines_text": 100,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444981",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "17"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

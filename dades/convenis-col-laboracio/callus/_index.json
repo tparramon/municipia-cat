@@ -4,7 +4,7 @@
   "nom": "Callús",
   "comarca": "Bages",
   "provincia": "Barcelona",
-  "web": "http://www.callus.cat",
+  "web": "https://www.callus.cat",
   "slug_portal": "callus"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/callus/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 81,
   "amb_text": 80,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 685,
-  "ocr": 55
+  "ocr": 55,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-27c742",

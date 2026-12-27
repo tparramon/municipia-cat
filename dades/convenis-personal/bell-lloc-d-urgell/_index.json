@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25048",
+  "nom": "Bell-lloc d'Urgell",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.bell-lloc.cat",
+  "slug_portal": "bell-llocdurgell"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/bell-llocdurgell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 36,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2021-77af6b",
+   "titol": "Ajuntament de Bell-lloc d'Urgell, empleats públics",
+   "data": "2021-03-29",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_60_2354",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_60_2354",
+   "fitxer": "documents/CV-2021-77af6b.md",
+   "pagines": 36,
+   "paraules": 18245,
+   "sha256": "476e5f7c05c8e54a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 36,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/11495779"
+  }
+ ]
+}

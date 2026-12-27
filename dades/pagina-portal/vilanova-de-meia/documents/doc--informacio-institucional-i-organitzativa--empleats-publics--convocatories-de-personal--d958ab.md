@@ -1,0 +1,49 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d958ab"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "25250"
+titol: "1 plaça d'Administratiu — Oferta pública (BOPL 225)"
+url: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_225_8099"
+data: "2017-11-22"
+pdf: "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_225_8099"
+fitxa: "https://cido.diba.cat/oposicions/7395644"
+pagines: 1
+paraules: 226
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Número 225 
+
+**Butlletí Oficial** de la Província de Lleida 
+
+Dimecres, 22 de novembre de 2017 
+
+
+Número de registre 8495 
+
+# **AJUNTAMENT DE VILANOVA DE MEIÀ** 
+
+_Edicte d’aprovació de l’oferta d’ocupació pública 2017_ 
+
+Per resolució d’alcaldia de data 16 de novembre de 2017, el ple de l’Ajuntament de Vilanova de Meià, ha acordat aprovar l’oferta pública d’ocupació corresponent a l’any 2017, de conformitat amb el que disposen l’article 70.2 del Reial decret legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el Text refós de la Llei de l’estatut bàsic de l’empleat públic i els articles 56 i 57 del decret 214/1990, amb els termes expressats a l’annex que s’adjunta: 
+
+|DENOMINACIÓ DEL|GRUP|SUBGRUP|CLASSIFICACIÓ|NÚM.|SISTEMA DE SELECCIÓ|TERMINI|
+|---|---|---|---|---|---|---|
+|LLOC||||VACANTS||CONVOCATÒRIA|
+|Administrativa|C|C1|Administració General|1|Concurs oposició|31/12/2017|
+
+
+El que es fa públic per a coneixement general a través de la seva publicació al Butlletí Oficial de la Província de Lleida, al Diari Oficial de la Generalitat de Catalunya i a la seu electrònica de l’Ajuntament de Vilanova de Meià.” 
+
+Vilanova de Meià, 16 de novembre de 2017 L’alcalde, Xavier Terré Boliart 
+
+Digitally signed by e- BOP Date: 2017.11.21 12:59:28 CET Reason: Location: es_ca 
+
+Administració Local 
+
+76
+

@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/a
 data: "2026-11-21"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 45
+paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Any 2026
 
@@ -24,5 +24,3 @@ Any 2025
 [DOCUMENT ÚNIC DE PROTECCIÓ CIVIL MUNICIPAL DE LES PLANES D’HOSTOLES (Garrotxa)](https://www.seu-e.cat/documents/1455031/19774220/DUPROCIM_P%C3%BAblic_V1.pdf/c1c6a1ef-73f6-457d-98f6-b25609830d59)
 
 - [Edicte](https://www.seu-e.cat/documents/1455031/19774220/edicte+duprocim+signat.pdf/408c61e6-da40-48d4-b1af-765da64ea66e)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

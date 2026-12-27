@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43125"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/riba-rojadebre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 456
+paraules: 502
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,8 @@ motor: "6"
 | Ordenança fiscal número 3 reguladora de l’impost sobre vehicles de tracció mecànica | 17-12-2013 | [https://www.seu-e.cat/documents/226704/8605441/Ordenan%C3%A7a_fiscal_numero_3_reguladora_de_l%27Impost_de_vehicles_traccio_mec%C3%A0nica.pdf/bfa8944a-57c5-4e4c-b935-f74810306eb6](https://www.seu-e.cat/documents/226704/8605441/Ordenan%C3%A7a_fiscal_numero_3_reguladora_de_l%27Impost_de_vehicles_traccio_mec%C3%A0nica.pdf/bfa8944a-57c5-4e4c-b935-f74810306eb6) |
 | Ordenança fiscal número 2 reguladora de l'impost sobre activitats econòmiques | 17-12-2013 | [https://www.seu-e.cat/documents/226704/8605441/Ordenan%C3%A7a_fiscal_numero_2_reguladora_de_l%27impost_sobre_activitats_economiques.pdf/08f35f5f-4a77-4584-9212-3802ab364e82](https://www.seu-e.cat/documents/226704/8605441/Ordenan%C3%A7a_fiscal_numero_2_reguladora_de_l%27impost_sobre_activitats_economiques.pdf/08f35f5f-4a77-4584-9212-3802ab364e82) |
 | Ordenança fiscal número 1 reguladora de l'impost sobre bèns immobles | 31-12-2015 | [https://www.seu-e.cat/documents/226704/8605441/Ordenan%C3%A7a_fiscal_numero_1_reguladora_De_l%27impost_bens_immobles_2015.pdf/e2ad0df8-4409-4694-95cf-4e1a27217b1f](https://www.seu-e.cat/documents/226704/8605441/Ordenan%C3%A7a_fiscal_numero_1_reguladora_De_l%27impost_bens_immobles_2015.pdf/e2ad0df8-4409-4694-95cf-4e1a27217b1f) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2025-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20873398) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18659940) | True |

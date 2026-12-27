@@ -4,7 +4,7 @@
   "nom": "Tiurana",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.tiurana.cat",
+  "web": "https://www.tiurana.cat",
   "slug_portal": "tiurana"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/tiurana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 106,
   "amb_text": 106,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 401,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-df990f",
@@ -84,25 +86,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/21153983"
   },
   {
-   "id": "CF-2026-ebf60a",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
-   "data": "2026-04-29",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103093.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103093.pdf",
-   "fitxer": "documents/CF-2026-ebf60a.md",
-   "pagines": 6,
-   "paraules": 1749,
-   "sha256": "1c5d7e82c1ac59a3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 6,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21153983"
-  },
-  {
    "id": "CF-2026-d9c80c",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
    "data": "2026-04-29",
@@ -118,6 +101,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21153983"
+  },
+  {
+   "id": "CF-2026-ebf60a",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès per l'Organisme Autònom de Gestió i Recaptació de Tributs Locals de la Diputació de Lleida (BOPL 81)",
+   "data": "2026-04-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103093.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103093.pdf",
+   "fitxer": "documents/CF-2026-ebf60a.md",
+   "pagines": 6,
+   "paraules": 1749,
+   "sha256": "1c5d7e82c1ac59a3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/21153983"
   },
@@ -1699,25 +1701,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/200764"
   },
   {
-   "id": "CF-2006-19f585",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 56)",
-   "data": "2006-04-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060425/BOPL_20060425_004_005.pdf&52d664ac459a3d58de277fb9386a679b8bb040b5697414bb015710473c7047c5",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_04_20060425_BOPL_20060425_004_005.pdf",
-   "fitxer": "documents/CF-2006-19f585.md",
-   "pagines": 2,
-   "paraules": 2421,
-   "sha256": "0f7e024325a93097",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/200764"
-  },
-  {
    "id": "CF-2006-3a2ff9",
    "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 56)",
    "data": "2006-04-25",
@@ -1737,15 +1720,15 @@
    "fitxa": "https://cido.diba.cat/normativa_local/200764"
   },
   {
-   "id": "CF-2006-05f99f",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 22)",
-   "data": "2006-02-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/02/20060216/BOPL_20060216_009_010.pdf&edd5c047db1c20e69682e8a40556adc076ca9982b839fce52d7396b84d938c51",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_02_20060216_BOPL_20060216_009_010.pdf",
-   "fitxer": "documents/CF-2006-05f99f.md",
+   "id": "CF-2006-19f585",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 56)",
+   "data": "2006-04-25",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/04/20060425/BOPL_20060425_004_005.pdf&52d664ac459a3d58de277fb9386a679b8bb040b5697414bb015710473c7047c5",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_04_20060425_BOPL_20060425_004_005.pdf",
+   "fitxer": "documents/CF-2006-19f585.md",
    "pagines": 2,
-   "paraules": 2259,
-   "sha256": "63ad90e01782dc82",
+   "paraules": 2421,
+   "sha256": "0f7e024325a93097",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -1771,6 +1754,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/200764"
+  },
+  {
+   "id": "CF-2006-05f99f",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 22)",
+   "data": "2006-02-16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/02/20060216/BOPL_20060216_009_010.pdf&edd5c047db1c20e69682e8a40556adc076ca9982b839fce52d7396b84d938c51",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_02_20060216_BOPL_20060216_009_010.pdf",
+   "fitxer": "documents/CF-2006-05f99f.md",
+   "pagines": 2,
+   "paraules": 2259,
+   "sha256": "63ad90e01782dc82",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/200764"
   },
@@ -2003,25 +2005,6 @@
    "fitxa": "https://cido.diba.cat/normativa_local/105198"
   },
   {
-   "id": "CF-2004-a9d967",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 22)",
-   "data": "2004-02-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/02/20040217/BOPL_20040217_075_075.pdf&c0cc74075a62fac7311ac58cb2f8bdf8f1c84fc12e7e3d522813695d935e86f8",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2004_02_20040217_BOPL_20040217_075_075.pdf",
-   "fitxer": "documents/CF-2004-a9d967.md",
-   "pagines": 1,
-   "paraules": 1066,
-   "sha256": "885075320c2561c6",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/105198"
-  },
-  {
    "id": "CF-2004-d4707a",
    "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 22)",
    "data": "2004-02-17",
@@ -2037,6 +2020,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/105198"
+  },
+  {
+   "id": "CF-2004-a9d967",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per la Diputació de Lleida (BOPL 22)",
+   "data": "2004-02-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/02/20040217/BOPL_20040217_075_075.pdf&c0cc74075a62fac7311ac58cb2f8bdf8f1c84fc12e7e3d522813695d935e86f8",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2004_02_20040217_BOPL_20040217_075_075.pdf",
+   "fitxer": "documents/CF-2004-a9d967.md",
+   "pagines": 1,
+   "paraules": 1066,
+   "sha256": "885075320c2561c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/105198"
   }

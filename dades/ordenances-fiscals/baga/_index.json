@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 403,
-  "publicacions": 18,
-  "publicacions_text": 17,
-  "amb_text": 17
+  "pagines": 411,
+  "publicacions": 19,
+  "publicacions_text": 19,
+  "amb_text": 19
  },
  "exercicis": [
   2024,
@@ -225,19 +225,19 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 11, taxa per l'ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa (BOPB 0)",
    "data": "2024-07-25",
    "url": "http://bop.diba.cat/anuncio/3658134",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3658134",
+   "fitxer": "documents/OF-2024-71e2a3.md",
+   "pagines": 6,
+   "paraules": 2087,
+   "sha256": "1d506534b7c6e060",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16303140",
    "classificacio": {
     "codis": [
      "TX-TAULES"
@@ -245,7 +245,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-TAULES": [
       "11"
@@ -475,6 +475,47 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "4 ordenances fiscals sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança de contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8e4c0d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 21, taxa pel subministrament d'aigua potable (BOPB 0)",
+   "data": "2026-12-23",
+   "url": "http://bop.diba.cat/anunci/4030631",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030631",
+   "fitxer": "documents/OF-2026-8e4c0d.md",
+   "pagines": 2,
+   "paraules": 608,
+   "sha256": "dd31ab5dabc8f49f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22452934",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-AIGUA": [
+      "21"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 21, taxa pel subministrament d'aigua potable",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

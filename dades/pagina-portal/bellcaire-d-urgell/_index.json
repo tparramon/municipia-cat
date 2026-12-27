@@ -4,14 +4,14 @@
   "nom": "Bellcaire d'Urgell",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://bellcairedurgell.cat",
+  "web": "https://www.bellcairedurgell.cat",
   "slug_portal": "bellcairedurgell"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 141,
@@ -2192,25 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--152ea7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25047",
-   "titol": "PLÀNOL 1.b ALTIMETRIA",
-   "url": "https://seu-e.cat/documents/2953972/6933748/PL%C3%80NOL+1.b+ALTIMETRIA.pdf/3d299213-1c05-4d43-821e-67a6238ad29d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2953972/6933748/PL%C3%80NOL+1.b+ALTIMETRIA.pdf/3d299213-1c05-4d43-821e-67a6238ad29d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 127,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "7ca9875451ef6dae317333a2d121039dfd7cabbc33bffe1214b8840bd25620ed",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--152ea7.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--861279",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2230,6 +2211,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--861279.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--152ea7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25047",
+   "titol": "PLÀNOL 1.b ALTIMETRIA",
+   "url": "https://seu-e.cat/documents/2953972/6933748/PL%C3%80NOL+1.b+ALTIMETRIA.pdf/3d299213-1c05-4d43-821e-67a6238ad29d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2953972/6933748/PL%C3%80NOL+1.b+ALTIMETRIA.pdf/3d299213-1c05-4d43-821e-67a6238ad29d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 127,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "7ca9875451ef6dae317333a2d121039dfd7cabbc33bffe1214b8840bd25620ed",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--152ea7.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e86f97",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2247,25 +2247,6 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e86f97.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e36ff4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25047",
-   "titol": "PLÀNOL 1.f PENDENTS",
-   "url": "https://seu-e.cat/documents/2953972/6933748/PL%C3%80NOL+1.f+PENDENTS.pdf/9317283a-1908-40c8-8441-2bfeb967c288",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2953972/6933748/PL%C3%80NOL+1.f+PENDENTS.pdf/9317283a-1908-40c8-8441-2bfeb967c288",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 81,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "3f00f48ecf5746b8b97fceee507158291aaa3eaea735f9354eef6326fa969c43",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e36ff4.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--a5e662",
@@ -2302,6 +2283,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--126881.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e36ff4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25047",
+   "titol": "PLÀNOL 1.f PENDENTS",
+   "url": "https://seu-e.cat/documents/2953972/6933748/PL%C3%80NOL+1.f+PENDENTS.pdf/9317283a-1908-40c8-8441-2bfeb967c288",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2953972/6933748/PL%C3%80NOL+1.f+PENDENTS.pdf/9317283a-1908-40c8-8441-2bfeb967c288",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 81,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "3f00f48ecf5746b8b97fceee507158291aaa3eaea735f9354eef6326fa969c43",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--e36ff4.md"
   }
  ],
  "pendents": 0

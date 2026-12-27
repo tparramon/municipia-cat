@@ -17,4 +17,4 @@ Podeu fer arribar les vostres queixes, suggeriments i propostes a través dels s
 
 Mitjançant el següent [enllaç](https://tramits.seu.cat/ABSIS/EAD/webspublicacion/eMiservicio/catala/VisorITs/C2FFC14F6BA849C28517F9729353E7D8.asp?codent=040&FIL_WTXIDTRAM=3CCE34B90A8144118B3ABE0C37EDC3D5&INF_WTXNOMTAB=F00000005&INF_WTXCHKTEL=S&INF_WTXIDSERT=F00000005&INF_WTXNOMTRA=Queixes%20i%20suggeriments) (requereix certificat digital)
 
-Enviant un correu electrònic a l'adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#a2cbccc4cdc3c8d7ccd6c3cfc7ccd6e2d0cbd7c6c3d7d0c38cc1c3d69dd1d7c0c8c7c1d69fefcbd1d1c3d6c5c7879092c6c7d1879092c6c7ce879092d2cdd0d6c3ce879092c6c7879092d6d0c3ccd1d2c3d087e19187e39accc1cbc3)
+Enviant un correu electrònic a l'adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aac3c4ccc5cbc0dfc4decbc7cfc4deead8c3dfcecbdfd8cb84c9cbde95d9dfc8c0cfc9de97e7c3d9d9cbdecdcf8f989acecfd98f989acecfc68f989adac5d8decbc68f989acecf8f989aded8cbc4d9dacbd88fe9998feb92c4c9c3cb)

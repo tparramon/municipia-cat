@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "25004",
+  "nom": "Alamús",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.alamus.cat",
+  "slug_portal": "alamus"
+ },
+ "font": {
+  "datasets": [
+   "cc-c-convocatories-subvencions-i-ajuts"
+  ],
+  "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+  "portal": "https://seu-e.cat/ca/web/alamus/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 8,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CS-2018-96907e",
+   "titol": "Ajuts econòmics de caràcter individual per a l'assistència de nens/nenes a l'Escola Bressol Pública les Arreletes",
+   "data": "2018-07-05",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_130_4913",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_130_4913",
+   "fitxer": "documents/CS-2018-96907e.md",
+   "pagines": 2,
+   "paraules": 852,
+   "sha256": "073be48835f3cd77",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/1527617"
+  },
+  {
+   "id": "CS-2018-f9716a",
+   "titol": "Ajuts econòmics de caràcter individual per a l'assistència de nens/nenes a l'Escola Bressol Pública les Arreletes — Aprovació inicial de modificació (BOPL 94)",
+   "data": "2018-05-16",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_94_3454",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_94_3454",
+   "fitxer": "documents/CS-2018-f9716a.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "79e81073033038d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/1527617"
+  },
+  {
+   "id": "CS-2014-4c1b7b",
+   "titol": "Ajuts econòmics de caràcter individual per a l'assistència de nens/nenes a l'Escola Bressol Pública les Arreletes — Bases (BOPL 135)",
+   "data": "2014-07-16",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_135_6303",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_135_6303",
+   "fitxer": "documents/CS-2014-4c1b7b.md",
+   "pagines": 4,
+   "paraules": 1572,
+   "sha256": "ab90a555c25bd69e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/1527617"
+  },
+  {
+   "id": "CS-2014-848224",
+   "titol": "Ajuts econòmics de caràcter individual per a l'assistència de nens/nenes a l'Escola Bressol Pública les Arreletes — Aprovació inicial (BOPL 108)",
+   "data": "2014-06-06",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_108_5104",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2014_108_5104",
+   "fitxer": "documents/CS-2014-848224.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "1a5be8fbdf4dea3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/1527617"
+  }
+ ]
+}

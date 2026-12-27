@@ -4,7 +4,7 @@
   "nom": "Castellserà",
   "comarca": "Urgell",
   "provincia": "Lleida",
-  "web": "http://www.castellsera.cat",
+  "web": "https://www.castellsera.cat",
   "slug_portal": "castellsera"
  },
  "font": {
@@ -45,7 +45,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 11,
@@ -140,25 +140,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c57c46.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--0c4603",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25070",
-   "titol": "Anunci aprovació inicial compte general 2025",
-   "url": "https://castellsera.eadministracio.cat/preview-document/71982022-6bfc-47e5-980d-ba2408aa0cb0",
-   "data": null,
-   "dins_de": "https://castellsera.eadministracio.cat/transparency/636757ff-a8e0-428c-85bd-aae9066d18fd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 183,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "17102e811a4360923cc6d671758b3936a81e45cb45aad0855f58296cc382333f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0c4603.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--7590ae",
@@ -273,6 +254,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--45fe60.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--0c4603",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25070",
+   "titol": "Anunci aprovació inicial compte general 2025",
+   "url": "https://castellsera.eadministracio.cat/preview-document/71982022-6bfc-47e5-980d-ba2408aa0cb0",
+   "data": null,
+   "dins_de": "https://castellsera.eadministracio.cat/transparency/636757ff-a8e0-428c-85bd-aae9066d18fd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 183,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "17102e811a4360923cc6d671758b3936a81e45cb45aad0855f58296cc382333f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0c4603.md"
   }
  ],
  "pendents": 0

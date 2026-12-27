@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 530,
   "pagines": 135,
   "pagines_text": 54,
   "documents": 395,
-  "documents_text": 370,
+  "documents_text": 375,
   "sense_text": 81,
-  "errors": 23,
-  "paraules": 1731163,
+  "errors": 18,
+  "paraules": 1756102,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 53,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-10-27",
   "seccions_propies_amb_data": 40,
   "actualitzat_extern": "2026-12-16",
-  "pagines_pdf": 3898
+  "pagines_pdf": 3907
  },
  "documents": [
   {
@@ -2192,22 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a21278",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08064",
-   "titol": "acta sessió 2/2018",
-   "url": "https://www.seu-e.cat/documents/27878/8913494/JGL_0218_2401.pdf/32b270d0-453a-4c52-85da-02d5c99666a2",
-   "pagines": 1,
-   "paraules": 290,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a21278.md",
-   "data": "2018",
-   "pdf": "https://www.seu-e.cat/documents/27878/8913494/JGL_0218_2401.pdf/32b270d0-453a-4c52-85da-02d5c99666a2"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8bd6cb",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -2222,6 +2206,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8bd6cb.md",
    "data": "2018",
    "pdf": "https://www.seu-e.cat/documents/27878/8913494/JGL_0118_1001.pdf/0153783f-086f-420e-bcf6-ba6b67766f58"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a21278",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08064",
+   "titol": "acta sessió 2/2018",
+   "url": "https://www.seu-e.cat/documents/27878/8913494/JGL_0218_2401.pdf/32b270d0-453a-4c52-85da-02d5c99666a2",
+   "pagines": 1,
+   "paraules": 290,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a21278.md",
+   "data": "2018",
+   "pdf": "https://www.seu-e.cat/documents/27878/8913494/JGL_0218_2401.pdf/32b270d0-453a-4c52-85da-02d5c99666a2"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4c9711",
@@ -2510,22 +2510,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3acf54.md",
    "data": "2018",
    "pdf": "https://www.seu-e.cat/documents/27878/8913494/JGL_2018_1112.pdf/40f8b7b2-bcba-48a5-9686-f0be5e54d6f0"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--76a628",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08064",
-   "titol": "Acta sessió 1/2019",
-   "url": "https://www.seu-e.cat/documents/27878/9118538/JGL_2019_0801.pdf/232ae641-f036-49ad-a5c2-9166c3d47302",
-   "pagines": 4,
-   "paraules": 1823,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--76a628.md",
-   "data": "2019",
-   "pdf": "https://www.seu-e.cat/documents/27878/9118538/JGL_2019_0801.pdf/232ae641-f036-49ad-a5c2-9166c3d47302"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--523ba8",
@@ -4040,6 +4024,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9079fb.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--76a628",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08064",
+   "titol": "Acta sessió 1/2019",
+   "url": "https://www.seu-e.cat/documents/27878/9118538/JGL_2019_0801.pdf/232ae641-f036-49ad-a5c2-9166c3d47302",
+   "pagines": 4,
+   "paraules": 1823,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--76a628.md",
+   "data": "2019",
+   "pdf": "https://www.seu-e.cat/documents/27878/9118538/JGL_2019_0801.pdf/232ae641-f036-49ad-a5c2-9166c3d47302"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--78f5e6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4057,24 +4057,6 @@
    "avisos": "1 de 60 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--78f5e6.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--022416",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08064",
-   "titol": "Enllaç acta",
-   "url": "https://seu-e.cat/documents/27878/20797519/JGL+2026+10/d9257a02-4ed8-4b45-b9df-0f726e78e8b6",
-   "data": "2026",
-   "pdf": "https://seu-e.cat/documents/27878/20797519/JGL+2026+10/d9257a02-4ed8-4b45-b9df-0f726e78e8b6",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 14909,
-   "pagines": 48,
-   "extraccio": "text-natiu",
-   "sha256": "b80794b7043174357a663ab3f9902de84dcc07851c2a83d9fb0368a079040d8a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--022416.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8584fe",
@@ -4528,20 +4510,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cfe512.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3bb21b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08064",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/27878/18504562/JGL+2025+4/a8fee297-b342-45ce-8d94-6f0d27b18200",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/27878/18504562/JGL+2025+4/a8fee297-b342-45ce-8d94-6f0d27b18200"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--62cc90",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4558,6 +4526,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--62cc90.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3bb21b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08064",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/27878/18504562/JGL+2025+4/a8fee297-b342-45ce-8d94-6f0d27b18200",
+   "data": "2025",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/27878/18504562/JGL+2025+4/a8fee297-b342-45ce-8d94-6f0d27b18200"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4b00cd",
@@ -4614,24 +4596,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2192dd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3f3c53",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08064",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/27878/16943778/ACTA+DE+JUNTA+DE+GOVERN+LOCAL+2024-0019+%5BACTA+JGL++19_2024+1211%5D.pdf/dd8b829f-1859-49af-909a-b09e789cf4b1",
-   "data": "2024",
-   "pdf": "https://www.seu-e.cat/documents/27878/16943778/ACTA+DE+JUNTA+DE+GOVERN+LOCAL+2024-0019+%5BACTA+JGL++19_2024+1211%5D.pdf/dd8b829f-1859-49af-909a-b09e789cf4b1",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 3057,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "a5ffd080a6961e29b4a12e49d63f22fd3646c0685a5701bf11d51951289ae58a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3f3c53.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d63606",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -4648,6 +4612,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d63606.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3f3c53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08064",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/27878/16943778/ACTA+DE+JUNTA+DE+GOVERN+LOCAL+2024-0019+%5BACTA+JGL++19_2024+1211%5D.pdf/dd8b829f-1859-49af-909a-b09e789cf4b1",
+   "data": "2024",
+   "pdf": "https://www.seu-e.cat/documents/27878/16943778/ACTA+DE+JUNTA+DE+GOVERN+LOCAL+2024-0019+%5BACTA+JGL++19_2024+1211%5D.pdf/dd8b829f-1859-49af-909a-b09e789cf4b1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 3057,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "a5ffd080a6961e29b4a12e49d63f22fd3646c0685a5701bf11d51951289ae58a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3f3c53.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--76193d",
@@ -5554,6 +5536,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4f15e6.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dd66f8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08064",
+   "titol": "Ple 4_2025",
+   "url": "https://seu-e.cat/documents/27878/19398181/PLE+4_2025/c25f938a-aff0-4771-b247-c66f2785db1e",
+   "data": "2025-07-22",
+   "pdf": "https://seu-e.cat/documents/27878/19398181/PLE+4_2025/c25f938a-aff0-4771-b247-c66f2785db1e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 287,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "953d286c33a8d3c9088e6a13bc51cb35054ad514cc672a188216b84ce27ec63b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dd66f8.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--99d393",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -6379,11 +6379,15 @@
    "titol": "Exposició al públic Matrícula de quotes municipals de l'impost sobre activitats econòmiques",
    "url": "https://bop.diba.cat/anunci/3743867/exposicio-publica-de-la-matricula-de-les-quotes-municipals-de-l-impost-sobre-activitats-economiques-de-l-any-2025-diputacio-de-barcelona-organisme-de-gestio-tributaria",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3743867",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 1346,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "4741b444ab38306c10f86e567dfcfbb7774312aa8c46c7280524e65e63a10d45",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b1c9f1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--24827e",
@@ -6393,11 +6397,15 @@
    "titol": "Exposició al públic Matrícula de les quotes nacionals de l'impost sobre activitats econòmiques",
    "url": "http://bop.diba.cat/anunci/3757374/exposicio-publica-de-la-matricula-de-les-quotes-nacionals-de-l-impost-sobre-activitats-economiques-de-l-any-2025-diputacio-de-barcelona-organisme-de-gestio-tributaria",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3757374",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 824,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c0cb43affabbd214a0bc564bb8f132154ba46afa6f38b7c220582a5829699619",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--24827e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--74dd11",
@@ -6474,10 +6482,8 @@
      "TX-RESIDUS",
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
      "TX-GUALS",
      "TX-TAULES",
-     "TX-OVP-MATERIALS",
      "TX-PARADES",
      "TX-SUBMINISTRAMENTS",
      "TX-GRUA",
@@ -6516,17 +6522,11 @@
      "TX-DOCUMENTS": [
       "11"
      ],
-     "TX-ACTIVITATS": [
-      "7"
-     ],
      "TX-GUALS": [
       "14"
      ],
      "TX-TAULES": [
       "15"
-     ],
-     "TX-OVP-MATERIALS": [
-      "24"
      ],
      "TX-PARADES": [
       "16"
@@ -6663,11 +6663,15 @@
    "titol": "Convenis",
    "url": "https://seu-e.cat/documents/27878/19362823/Informaci%C3%B3_convenis.xlsx/934e5185-ddcc-41b5-aeb4-c224ca227c84",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/27878/19362823/Informaci%C3%B3_convenis.xlsx/934e5185-ddcc-41b5-aeb4-c224ca227c84",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--informacio-de-l-execucio-dels-convenis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/27878/19362823/Informaci%C3%B3_convenis.xlsx/934e5185-ddcc-41b5-aeb4-c224ca227c84 (https://seu-e.cat/documents/27878/19362823/Informaci%C3%B3_convenis.xlsx/934e5185-ddcc-41b5-aeb4-c224ca227c84: ZIP que no sabem llegir a https://seu-e.cat/documents/27878/19362823/Informaci%C3%B3_convenis.xlsx/934e5185-ddcc-41b5-ae)"
+   "paraules": 3812,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "e1757c3be8bd6dcef34e3151ea474981477fa8b3153f91ca95221429f3e2b0b7",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--informacio-de-l-execucio-dels-convenis--254259.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--70af3f",
@@ -6696,11 +6700,15 @@
    "titol": "Contractes adjudicats 2021-2025",
    "url": "https://seu-e.cat/documents/27878/20134992/Contractes+adjudicats+2021-2025/bf61d670-cd38-477c-91a9-21926d73f9f6",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/27878/20134992/Contractes+adjudicats+2021-2025/bf61d670-cd38-477c-91a9-21926d73f9f6",
    "dins_de": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/27878/20134992/Contractes+adjudicats+2021-2025/bf61d670-cd38-477c-91a9-21926d73f9f6 (https://seu-e.cat/documents/27878/20134992/Contractes+adjudicats+2021-2025/bf61d670-cd38-477c-91a9-21926d73f9f6: ZIP que no sabem llegir a https://seu-e.cat/documents/27878/20134992/Contractes+adjudicats+2021-2025/bf61d670-cd38-477c-)"
+   "paraules": 18072,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "3fe10533dc5eaaaa81c2f5df5a7adfd365f9a91e8159d5973baf627b77d3a00c",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment--cf78c5.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--personal-adscrit-pels-concessionaris-i-retribucions--7640f7",
@@ -6710,11 +6718,15 @@
    "titol": "RELACIÓ",
    "url": "https://seu-e.cat/documents/27878/0/RELACI%C3%93/20c80c5e-d107-4c2e-bc9c-78c913b56830",
    "data": null,
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/27878/0/RELACI%C3%93/20c80c5e-d107-4c2e-bc9c-78c913b56830",
    "dins_de": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--personal-adscrit-pels-concessionaris-i-retribucions",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/27878/0/RELACI%C3%93/20c80c5e-d107-4c2e-bc9c-78c913b56830 (https://seu-e.cat/documents/27878/0/RELACI%C3%93/20c80c5e-d107-4c2e-bc9c-78c913b56830: ZIP que no sabem llegir a https://seu-e.cat/documents/27878/0/RELACI%C3%93/20c80c5e-d107-4c2e-bc9c-78c913b56830)"
+   "paraules": 885,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0f93d18b71d3e792d6a22bc6cb00a0c266c1eeccd81d85f61c3e4f22411d7389",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--personal-adscrit-pels-concessionaris-i-retribucions--7640f7.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--cfae7e",
@@ -7038,22 +7050,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c52aa6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dd66f8",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--58e059",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "Ple 4_2025",
-   "url": "https://seu-e.cat/documents/27878/19398181/PLE+4_2025/c25f938a-aff0-4771-b247-c66f2785db1e",
-   "data": "2025-07-22",
-   "pdf": "https://seu-e.cat/documents/27878/19398181/PLE+4_2025/c25f938a-aff0-4771-b247-c66f2785db1e",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 287,
-   "pagines": 2,
+   "titol": "2º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/21471164/Estat+execuci%C3%B3+segon++trimestre+2026_pressupost+despeses.pdf/8b1eef31-bbcb-420c-aa32-01b38d7359ac",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/27878/21471164/Estat+execuci%C3%B3+segon++trimestre+2026_pressupost+despeses.pdf/8b1eef31-bbcb-420c-aa32-01b38d7359ac",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 4415,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "953d286c33a8d3c9088e6a13bc51cb35054ad514cc672a188216b84ce27ec63b",
+   "sha256": "2432679e8b722835d30589229f71c2fd706555970543d4d8943ddfe54b3f3120",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dd66f8.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--58e059.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--639593",
@@ -7092,22 +7104,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e8c0aa.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--58e059",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--7045db",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "2º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/21471164/Estat+execuci%C3%B3+segon++trimestre+2026_pressupost+despeses.pdf/8b1eef31-bbcb-420c-aa32-01b38d7359ac",
+   "titol": "3º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/21471159/20261022_Uns+altres_Estat+execuci%C3%B3+tercer++trimestre+2026_pressupost+despeses.pdf/70a2840d-6c69-4821-8d0c-457645c5cd4d",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/21471164/Estat+execuci%C3%B3+segon++trimestre+2026_pressupost+despeses.pdf/8b1eef31-bbcb-420c-aa32-01b38d7359ac",
+   "pdf": "https://seu-e.cat/documents/27878/21471159/20261022_Uns+altres_Estat+execuci%C3%B3+tercer++trimestre+2026_pressupost+despeses.pdf/70a2840d-6c69-4821-8d0c-457645c5cd4d",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4415,
-   "pagines": 8,
+   "paraules": 4716,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "2432679e8b722835d30589229f71c2fd706555970543d4d8943ddfe54b3f3120",
+   "sha256": "93ab5046153b32f5076b8a7cc7ee8bbaf6e74055b7dde63f52b0cd47568ac208",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--58e059.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--7045db.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3d91be",
@@ -7146,22 +7158,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--69bc91.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--7045db",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0491a6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "3º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/21471159/20261022_Uns+altres_Estat+execuci%C3%B3+tercer++trimestre+2026_pressupost+despeses.pdf/70a2840d-6c69-4821-8d0c-457645c5cd4d",
+   "titol": "1º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/19790129/Estat+execuci%C3%B3+primer+trimestre+2025_pressupost+despeses+01_08_2025.pdf/fddd7f08-68fc-4ad7-800d-61f7a940769e",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/21471159/20261022_Uns+altres_Estat+execuci%C3%B3+tercer++trimestre+2026_pressupost+despeses.pdf/70a2840d-6c69-4821-8d0c-457645c5cd4d",
+   "pdf": "https://seu-e.cat/documents/27878/19790129/Estat+execuci%C3%B3+primer+trimestre+2025_pressupost+despeses+01_08_2025.pdf/fddd7f08-68fc-4ad7-800d-61f7a940769e",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4716,
+   "paraules": 3896,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "93ab5046153b32f5076b8a7cc7ee8bbaf6e74055b7dde63f52b0cd47568ac208",
+   "sha256": "0ff9216a1e8eef3c657002c90fd98ced6868e547a997f5064dabcb508ba8e1c7",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--7045db.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0491a6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e262d8",
@@ -7200,22 +7212,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4cdedb.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0491a6",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--27e474",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "1º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/19790129/Estat+execuci%C3%B3+primer+trimestre+2025_pressupost+despeses+01_08_2025.pdf/fddd7f08-68fc-4ad7-800d-61f7a940769e",
+   "titol": "2º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/19790135/Estat+execuci%C3%B3+2n+trimestre+2025_pressupost+despeses+01_08_2025.pdf/be03123b-65a0-4da3-b733-fb78f0fe6260",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/19790129/Estat+execuci%C3%B3+primer+trimestre+2025_pressupost+despeses+01_08_2025.pdf/fddd7f08-68fc-4ad7-800d-61f7a940769e",
+   "pdf": "https://seu-e.cat/documents/27878/19790135/Estat+execuci%C3%B3+2n+trimestre+2025_pressupost+despeses+01_08_2025.pdf/be03123b-65a0-4da3-b733-fb78f0fe6260",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 3896,
+   "paraules": 4558,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "0ff9216a1e8eef3c657002c90fd98ced6868e547a997f5064dabcb508ba8e1c7",
+   "sha256": "b9f28c4887a43ce91d92e759895f916ee4abbcf896884726a5e99a29682705d8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0491a6.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--27e474.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f560ad",
@@ -7254,22 +7266,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d5e8b9.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--27e474",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a80446",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "2º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/19790135/Estat+execuci%C3%B3+2n+trimestre+2025_pressupost+despeses+01_08_2025.pdf/be03123b-65a0-4da3-b733-fb78f0fe6260",
+   "titol": "3º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/20595686/Estat+execuci%C3%B3+3r+trimestre+2025_pressupost+despeses.pdf/b86e3b66-4205-4468-a049-410a6ec89938",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/19790135/Estat+execuci%C3%B3+2n+trimestre+2025_pressupost+despeses+01_08_2025.pdf/be03123b-65a0-4da3-b733-fb78f0fe6260",
+   "pdf": "https://seu-e.cat/documents/27878/20595686/Estat+execuci%C3%B3+3r+trimestre+2025_pressupost+despeses.pdf/b86e3b66-4205-4468-a049-410a6ec89938",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4558,
-   "pagines": 9,
+   "paraules": 4579,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "b9f28c4887a43ce91d92e759895f916ee4abbcf896884726a5e99a29682705d8",
+   "sha256": "79bc396e792e86baddc37b669bf7021c36d2ab366d08af3ebe6de0f2feb1d762",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--27e474.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a80446.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--fd8512",
@@ -7308,22 +7320,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6dbd28.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a80446",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0a708f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "3º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/20595686/Estat+execuci%C3%B3+3r+trimestre+2025_pressupost+despeses.pdf/b86e3b66-4205-4468-a049-410a6ec89938",
+   "titol": "4º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/21136027/Estat+execuci%C3%B3+quart+trimestre+2025_pressupost+despeses.pdf/796db235-739a-4ff1-b4c9-e6bb63f3bfe2",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/20595686/Estat+execuci%C3%B3+3r+trimestre+2025_pressupost+despeses.pdf/b86e3b66-4205-4468-a049-410a6ec89938",
+   "pdf": "https://seu-e.cat/documents/27878/21136027/Estat+execuci%C3%B3+quart+trimestre+2025_pressupost+despeses.pdf/796db235-739a-4ff1-b4c9-e6bb63f3bfe2",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4579,
-   "pagines": 8,
+   "paraules": 5005,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "79bc396e792e86baddc37b669bf7021c36d2ab366d08af3ebe6de0f2feb1d762",
+   "sha256": "6cdf5797cedb66ff400618d04e2c25eb739f759c3b5e1b4bfa5321dd9b6f9131",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a80446.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0a708f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c7a6f0",
@@ -7362,22 +7374,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--49d9e5.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0a708f",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d5fc10",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "4º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/21136027/Estat+execuci%C3%B3+quart+trimestre+2025_pressupost+despeses.pdf/796db235-739a-4ff1-b4c9-e6bb63f3bfe2",
+   "titol": "1º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/17122146/Estat+execuci%C3%B3+primer+trimestre+2024_Pressupost+despeses.pdf/48e73c42-52c0-4bee-ae02-55c629dd8feb",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/21136027/Estat+execuci%C3%B3+quart+trimestre+2025_pressupost+despeses.pdf/796db235-739a-4ff1-b4c9-e6bb63f3bfe2",
+   "pdf": "https://seu-e.cat/documents/27878/17122146/Estat+execuci%C3%B3+primer+trimestre+2024_Pressupost+despeses.pdf/48e73c42-52c0-4bee-ae02-55c629dd8feb",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 5005,
+   "paraules": 4332,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "6cdf5797cedb66ff400618d04e2c25eb739f759c3b5e1b4bfa5321dd9b6f9131",
+   "sha256": "3fb3743305d209bbd60c5c38b5ec676d59961b15dea263e8c46ecb324fb8d750",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--0a708f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d5fc10.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f28285",
@@ -7416,22 +7428,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b208eb.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d5fc10",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--201e28",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "1º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/17122146/Estat+execuci%C3%B3+primer+trimestre+2024_Pressupost+despeses.pdf/48e73c42-52c0-4bee-ae02-55c629dd8feb",
+   "titol": "2º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/17122146/20240805_Uns+altres_Estat+execuci%C3%B3+2n+trimestre+2024_Pressupost+despeses.pdf/05a5fd81-3165-4e6c-b821-04ea6e26d71a",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/17122146/Estat+execuci%C3%B3+primer+trimestre+2024_Pressupost+despeses.pdf/48e73c42-52c0-4bee-ae02-55c629dd8feb",
+   "pdf": "https://seu-e.cat/documents/27878/17122146/20240805_Uns+altres_Estat+execuci%C3%B3+2n+trimestre+2024_Pressupost+despeses.pdf/05a5fd81-3165-4e6c-b821-04ea6e26d71a",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4332,
+   "paraules": 4827,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "3fb3743305d209bbd60c5c38b5ec676d59961b15dea263e8c46ecb324fb8d750",
+   "sha256": "3b9a54b0847aef3fefe34cab8e91a76997fd1e01bde5a5f12ae5a6d9ecc1ba05",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--d5fc10.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--201e28.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--25d9c9",
@@ -7466,22 +7478,22 @@
    "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/27878/19506698/Estat+execuci%C3%B3+tercer+trimestre+2024_Pressupost+ingressos.pdf/caa0f31a-f65b-4b73-9e7c-1db4691408f1 (https://seu-e.cat/documents/27878/19506698/Estat+execuci%C3%B3+tercer+trimestre+2024_Pressupost+ingressos.pdf/caa0f31a-f65b-4b73-9e7c-1db4691408f1: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--201e28",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b4ed72",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "2º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/17122146/20240805_Uns+altres_Estat+execuci%C3%B3+2n+trimestre+2024_Pressupost+despeses.pdf/05a5fd81-3165-4e6c-b821-04ea6e26d71a",
+   "titol": "3º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/19507181/Estat+execuci%C3%B3+tercer+trimestre+2024_Pressupost+despeses.pdf/604e2625-8ee9-4fb1-b83c-09be17dc03bc",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/17122146/20240805_Uns+altres_Estat+execuci%C3%B3+2n+trimestre+2024_Pressupost+despeses.pdf/05a5fd81-3165-4e6c-b821-04ea6e26d71a",
+   "pdf": "https://seu-e.cat/documents/27878/19507181/Estat+execuci%C3%B3+tercer+trimestre+2024_Pressupost+despeses.pdf/604e2625-8ee9-4fb1-b83c-09be17dc03bc",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4827,
+   "paraules": 4916,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "3b9a54b0847aef3fefe34cab8e91a76997fd1e01bde5a5f12ae5a6d9ecc1ba05",
+   "sha256": "fd9ac03799fc1b110946766baa0ddd27fd4e5693f0dc987412eb12e0271f562b",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--201e28.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b4ed72.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--953c1f",
@@ -7502,24 +7514,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--953c1f.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b4ed72",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "08064",
-   "titol": "3º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/19507181/Estat+execuci%C3%B3+tercer+trimestre+2024_Pressupost+despeses.pdf/604e2625-8ee9-4fb1-b83c-09be17dc03bc",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/19507181/Estat+execuci%C3%B3+tercer+trimestre+2024_Pressupost+despeses.pdf/604e2625-8ee9-4fb1-b83c-09be17dc03bc",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4916,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "fd9ac03799fc1b110946766baa0ddd27fd4e5693f0dc987412eb12e0271f562b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b4ed72.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4b3901",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -7536,6 +7530,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4b3901.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--811ee2",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08064",
+   "titol": "4º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/19507176/Estat+execuci%C3%B3+quart+trimestre+2024_Pressupost+despeses.pdf/e807df62-2664-4b72-80bd-230259fca98a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/27878/19507176/Estat+execuci%C3%B3+quart+trimestre+2024_Pressupost+despeses.pdf/e807df62-2664-4b72-80bd-230259fca98a",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 5196,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "fe42148d87486b2e53de1190a2e69539f16ce7261dec410d4412f54727ff534c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--811ee2.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b4be0b",
@@ -7574,22 +7586,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--81fe62.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--811ee2",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--659fa7",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "4º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/19507176/Estat+execuci%C3%B3+quart+trimestre+2024_Pressupost+despeses.pdf/e807df62-2664-4b72-80bd-230259fca98a",
+   "titol": "1º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16375266/Estat+execució+1r+trimestre+2023_Pressupost+despeses.pdf/f45cf485-ffde-4aec-b4ef-b40d9ff32ee4",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/19507176/Estat+execuci%C3%B3+quart+trimestre+2024_Pressupost+despeses.pdf/e807df62-2664-4b72-80bd-230259fca98a",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375266/Estat+execució+1r+trimestre+2023_Pressupost+despeses.pdf/f45cf485-ffde-4aec-b4ef-b40d9ff32ee4",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 5196,
+   "paraules": 4465,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "fe42148d87486b2e53de1190a2e69539f16ce7261dec410d4412f54727ff534c",
+   "sha256": "49fef8510746fe2fe536f55d29bddf46dce00c42f8fb83250737e1261f2768a3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--811ee2.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--659fa7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--075335",
@@ -7628,22 +7640,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b252c6.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--659fa7",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--083195",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "1º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16375266/Estat+execució+1r+trimestre+2023_Pressupost+despeses.pdf/f45cf485-ffde-4aec-b4ef-b40d9ff32ee4",
+   "titol": "2º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16375271/_Estat+execució+2n+trimestre+2023_Pressupost+despeses.pdf/0c1e843f-df2c-47bb-8d4c-69318ad11fb9",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16375266/Estat+execució+1r+trimestre+2023_Pressupost+despeses.pdf/f45cf485-ffde-4aec-b4ef-b40d9ff32ee4",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375271/_Estat+execució+2n+trimestre+2023_Pressupost+despeses.pdf/0c1e843f-df2c-47bb-8d4c-69318ad11fb9",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4465,
+   "paraules": 4874,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "49fef8510746fe2fe536f55d29bddf46dce00c42f8fb83250737e1261f2768a3",
+   "sha256": "ecca6ec7f70886213f40025c8c6c4ba54d04f6e30552cb8a2212122ae3fe41af",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--659fa7.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--083195.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1ec998",
@@ -7682,22 +7694,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--4dbb61.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--083195",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3bece6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "2º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16375271/_Estat+execució+2n+trimestre+2023_Pressupost+despeses.pdf/0c1e843f-df2c-47bb-8d4c-69318ad11fb9",
+   "titol": "3º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/16768943/20231121_Estat+execuci%C3%B3+3r+trimestre+2023_Pressupost+despeses.pdf/44bc8aa3-a02e-48a8-9260-50684f421441",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16375271/_Estat+execució+2n+trimestre+2023_Pressupost+despeses.pdf/0c1e843f-df2c-47bb-8d4c-69318ad11fb9",
+   "pdf": "https://seu-e.cat/documents/27878/16768943/20231121_Estat+execuci%C3%B3+3r+trimestre+2023_Pressupost+despeses.pdf/44bc8aa3-a02e-48a8-9260-50684f421441",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4874,
+   "paraules": 4961,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "ecca6ec7f70886213f40025c8c6c4ba54d04f6e30552cb8a2212122ae3fe41af",
+   "sha256": "02ed4be26bd773dd3c6535e27ba8fc3102de8287444b2ee6ae5c9637db271cac",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--083195.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3bece6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a2efb5",
@@ -7736,22 +7748,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--85d2f9.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3bece6",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--34b44b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "3º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/16768943/20231121_Estat+execuci%C3%B3+3r+trimestre+2023_Pressupost+despeses.pdf/44bc8aa3-a02e-48a8-9260-50684f421441",
+   "titol": "4º TRIMESTRE",
+   "url": "https://seu-e.cat/documents/27878/17122146/estat+execuci%C3%B3+4t+trimestre+2023_pressupost+despeses.pdf/005ef13b-18b3-4cc8-a5d0-dee8fc5162ce",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/16768943/20231121_Estat+execuci%C3%B3+3r+trimestre+2023_Pressupost+despeses.pdf/44bc8aa3-a02e-48a8-9260-50684f421441",
+   "pdf": "https://seu-e.cat/documents/27878/17122146/estat+execuci%C3%B3+4t+trimestre+2023_pressupost+despeses.pdf/005ef13b-18b3-4cc8-a5d0-dee8fc5162ce",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4961,
+   "paraules": 5116,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "02ed4be26bd773dd3c6535e27ba8fc3102de8287444b2ee6ae5c9637db271cac",
+   "sha256": "6032a4e5ab23f47d4bd55312da52ea4b9ebc7c9e6d576728a8c61bac6b94f241",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3bece6.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--34b44b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--991ef7",
@@ -7790,22 +7802,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b04899.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--34b44b",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3f6732",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "4º TRIMESTRE",
-   "url": "https://seu-e.cat/documents/27878/17122146/estat+execuci%C3%B3+4t+trimestre+2023_pressupost+despeses.pdf/005ef13b-18b3-4cc8-a5d0-dee8fc5162ce",
+   "titol": "1º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16375072/Estat+execució+primer+trimestre+2022_Pressupost+despeses.pdf/d54494e2-e85c-4c0b-a1cf-ff0e19d9ef6c",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/17122146/estat+execuci%C3%B3+4t+trimestre+2023_pressupost+despeses.pdf/005ef13b-18b3-4cc8-a5d0-dee8fc5162ce",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375072/Estat+execució+primer+trimestre+2022_Pressupost+despeses.pdf/d54494e2-e85c-4c0b-a1cf-ff0e19d9ef6c",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 5116,
-   "pagines": 9,
+   "paraules": 4010,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "6032a4e5ab23f47d4bd55312da52ea4b9ebc7c9e6d576728a8c61bac6b94f241",
+   "sha256": "8ea9ea2e575fea8234dbe943ef0c16862ae90c6c13cadd9e3be89908d9797654",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--34b44b.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3f6732.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--ca2352",
@@ -7844,22 +7856,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--ef74b1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3f6732",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3af10b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "1º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16375072/Estat+execució+primer+trimestre+2022_Pressupost+despeses.pdf/d54494e2-e85c-4c0b-a1cf-ff0e19d9ef6c",
+   "titol": "2º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16375077/Estat+execució+segon+trimestre+2022_Pressupost+despeses.pdf/b4167575-32be-44b3-8edb-679470013319",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16375072/Estat+execució+primer+trimestre+2022_Pressupost+despeses.pdf/d54494e2-e85c-4c0b-a1cf-ff0e19d9ef6c",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375077/Estat+execució+segon+trimestre+2022_Pressupost+despeses.pdf/b4167575-32be-44b3-8edb-679470013319",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4010,
+   "paraules": 4335,
    "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "8ea9ea2e575fea8234dbe943ef0c16862ae90c6c13cadd9e3be89908d9797654",
+   "sha256": "0ba4874e2e07d6d6869bbeb20ec17f7774e21255cf2b91408bdf916d87fa6b84",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3f6732.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3af10b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--2126e6",
@@ -7898,22 +7910,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--58dffb.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3af10b",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--345ab1",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "2º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16375077/Estat+execució+segon+trimestre+2022_Pressupost+despeses.pdf/b4167575-32be-44b3-8edb-679470013319",
+   "titol": "3º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16375082/Estat+execució+3+trimestre+2022_Pressupost+despeses.pdf/174ad4c1-a8e2-4cfc-af91-748605a41177",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16375077/Estat+execució+segon+trimestre+2022_Pressupost+despeses.pdf/b4167575-32be-44b3-8edb-679470013319",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375082/Estat+execució+3+trimestre+2022_Pressupost+despeses.pdf/174ad4c1-a8e2-4cfc-af91-748605a41177",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4335,
-   "pagines": 8,
+   "paraules": 4677,
+   "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "0ba4874e2e07d6d6869bbeb20ec17f7774e21255cf2b91408bdf916d87fa6b84",
+   "sha256": "6f83070569e6a50338365a734726c0fae031420ca3988ec4d3646ff9ba118ea8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3af10b.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--345ab1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--59fce8",
@@ -7952,22 +7964,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--b87b89.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--345ab1",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f4e0b5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "3º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16375082/Estat+execució+3+trimestre+2022_Pressupost+despeses.pdf/174ad4c1-a8e2-4cfc-af91-748605a41177",
+   "titol": "4º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16375087/Estat+execució+quart+trimestre+2022_Pressupost+despeses.pdf/6b037217-1020-44d9-95b5-a3314a64f832",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16375082/Estat+execució+3+trimestre+2022_Pressupost+despeses.pdf/174ad4c1-a8e2-4cfc-af91-748605a41177",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375087/Estat+execució+quart+trimestre+2022_Pressupost+despeses.pdf/6b037217-1020-44d9-95b5-a3314a64f832",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4677,
+   "paraules": 4814,
    "pagines": 9,
    "extraccio": "text-natiu",
-   "sha256": "6f83070569e6a50338365a734726c0fae031420ca3988ec4d3646ff9ba118ea8",
+   "sha256": "b7e12ec132ced2e7fa157f28e21adf7a7a245e0b5a66eeb3f50bb9ac9c94b325",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--345ab1.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f4e0b5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--2a507b",
@@ -8006,22 +8018,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--18bdf2.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f4e0b5",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--87803c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
-   "titol": "4º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16375087/Estat+execució+quart+trimestre+2022_Pressupost+despeses.pdf/6b037217-1020-44d9-95b5-a3314a64f832",
+   "titol": "1º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16374782/Estat+execució+1+trim+2021_Pressupost+despeses.pdf/9dcf23a0-9496-40a2-b40d-ee8d3bf489e8",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16375087/Estat+execució+quart+trimestre+2022_Pressupost+despeses.pdf/6b037217-1020-44d9-95b5-a3314a64f832",
+   "pdf": "https://www.seu-e.cat/documents/27878/16374782/Estat+execució+1+trim+2021_Pressupost+despeses.pdf/9dcf23a0-9496-40a2-b40d-ee8d3bf489e8",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4814,
-   "pagines": 9,
+   "paraules": 3403,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "b7e12ec132ced2e7fa157f28e21adf7a7a245e0b5a66eeb3f50bb9ac9c94b325",
+   "sha256": "2213ac3ea760a7b0a93d936b582236a5758a1b78b078f2b47009e983b0db7490",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--f4e0b5.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--87803c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e792fb",
@@ -8042,24 +8054,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e792fb.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--87803c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "08064",
-   "titol": "1º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16374782/Estat+execució+1+trim+2021_Pressupost+despeses.pdf/9dcf23a0-9496-40a2-b40d-ee8d3bf489e8",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16374782/Estat+execució+1+trim+2021_Pressupost+despeses.pdf/9dcf23a0-9496-40a2-b40d-ee8d3bf489e8",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 3403,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "2213ac3ea760a7b0a93d936b582236a5758a1b78b078f2b47009e983b0db7490",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--87803c.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8b6558",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -8076,24 +8070,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8b6558.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--692f33",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "08064",
-   "titol": "3º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16375038/Estat+execució+3+trim+2021_Pressupost+ingressos+2021.pdf/013ed417-c1fe-468a-a12c-fad6e9257bbc",
-   "data": "2021",
-   "pdf": "https://www.seu-e.cat/documents/27878/16375038/Estat+execució+3+trim+2021_Pressupost+ingressos+2021.pdf/013ed417-c1fe-468a-a12c-fad6e9257bbc",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 1898,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "92ef8142ce63619111bcb8a59894d4448c37fbfbf9ce5fe1e201271fbe1bcdb0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--692f33.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--21d644",
@@ -8114,22 +8090,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--21d644.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--29682c",
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--692f33",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
    "ine": "08064",
    "titol": "3º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16375038/Estat+execució+3+trim+2021_Resum+per+capítols+pressupost+2021.pdf/50cccb8b-da8b-4835-a488-190388d54fa4",
+   "url": "https://www.seu-e.cat/documents/27878/16375038/Estat+execució+3+trim+2021_Pressupost+ingressos+2021.pdf/013ed417-c1fe-468a-a12c-fad6e9257bbc",
    "data": "2021",
-   "pdf": "https://www.seu-e.cat/documents/27878/16375038/Estat+execució+3+trim+2021_Resum+per+capítols+pressupost+2021.pdf/50cccb8b-da8b-4835-a488-190388d54fa4",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375038/Estat+execució+3+trim+2021_Pressupost+ingressos+2021.pdf/013ed417-c1fe-468a-a12c-fad6e9257bbc",
    "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 527,
-   "pagines": 1,
+   "paraules": 1898,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "844b2d4a9e9859cb015ee5c66723b6847915c96709c58f5b6a386610379f0068",
+   "sha256": "92ef8142ce63619111bcb8a59894d4448c37fbfbf9ce5fe1e201271fbe1bcdb0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--29682c.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--692f33.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3e96e9",
@@ -8150,6 +8126,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3e96e9.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--29682c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08064",
+   "titol": "3º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16375038/Estat+execució+3+trim+2021_Resum+per+capítols+pressupost+2021.pdf/50cccb8b-da8b-4835-a488-190388d54fa4",
+   "data": "2021",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375038/Estat+execució+3+trim+2021_Resum+per+capítols+pressupost+2021.pdf/50cccb8b-da8b-4835-a488-190388d54fa4",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 527,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "844b2d4a9e9859cb015ee5c66723b6847915c96709c58f5b6a386610379f0068",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--29682c.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--bc6c0f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -8166,6 +8160,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--bc6c0f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6d4b9d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08064",
+   "titol": "4º TRIMESTRE",
+   "url": "https://www.seu-e.cat/documents/27878/16374927/Estat+execució+4+trim+2021_Pressupost+despeses+2021.pdf/43f9b123-36fd-41f9-962d-154cdb7722ab",
+   "data": "2021",
+   "pdf": "https://www.seu-e.cat/documents/27878/16374927/Estat+execució+4+trim+2021_Pressupost+despeses+2021.pdf/43f9b123-36fd-41f9-962d-154cdb7722ab",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 4766,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "3958d318faf655e8a8975339ef71acbc66f5701a4b7de367ae00e5ceeaca3b74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6d4b9d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6e0190",
@@ -8222,24 +8234,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--466998.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6d4b9d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "08064",
-   "titol": "4º TRIMESTRE",
-   "url": "https://www.seu-e.cat/documents/27878/16374927/Estat+execució+4+trim+2021_Pressupost+despeses+2021.pdf/43f9b123-36fd-41f9-962d-154cdb7722ab",
-   "data": "2021",
-   "pdf": "https://www.seu-e.cat/documents/27878/16374927/Estat+execució+4+trim+2021_Pressupost+despeses+2021.pdf/43f9b123-36fd-41f9-962d-154cdb7722ab",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 4766,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "3958d318faf655e8a8975339ef71acbc66f5701a4b7de367ae00e5ceeaca3b74",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6d4b9d.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--922cc2",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
@@ -8256,24 +8250,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--922cc2.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--524354",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
-   "ine": "08064",
-   "titol": "Festa major Castellterçol",
-   "url": "https://www.seu-e.cat/documents/27878/16375721/FESTA+MAJOR+Notificació_NOTIFICACIÓ_ADJUDICACIÓ+CONTRACTE+FM2023.pdf/2c06cad0-3166-4a00-8856-91c1459a4cc8",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16375721/FESTA+MAJOR+Notificació_NOTIFICACIÓ_ADJUDICACIÓ+CONTRACTE+FM2023.pdf/2c06cad0-3166-4a00-8856-91c1459a4cc8",
-   "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
-   "paraules": 834,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "fd112694992c3df5a21e304933ee948dfc3457ac5cdb498ff1fa4c3fc09996c5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--524354.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--318af0",
@@ -8295,22 +8271,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--318af0.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--add847",
+   "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--524354",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
    "ine": "08064",
-   "titol": "Programes Festa Major",
-   "url": "https://www.seu-e.cat/documents/27878/16375821/programes+festa+major+2022+Resolució_Decret_DECRET+2022-0537+%5BDECRET_progmaes+FM+i+distribució%5D.pdf/89055239-7066-4d17-9036-210f7c095e70",
-   "data": "2022",
-   "pdf": "https://www.seu-e.cat/documents/27878/16375821/programes+festa+major+2022+Resolució_Decret_DECRET+2022-0537+%5BDECRET_progmaes+FM+i+distribució%5D.pdf/89055239-7066-4d17-9036-210f7c095e70",
+   "titol": "Festa major Castellterçol",
+   "url": "https://www.seu-e.cat/documents/27878/16375721/FESTA+MAJOR+Notificació_NOTIFICACIÓ_ADJUDICACIÓ+CONTRACTE+FM2023.pdf/2c06cad0-3166-4a00-8856-91c1459a4cc8",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/27878/16375721/FESTA+MAJOR+Notificació_NOTIFICACIÓ_ADJUDICACIÓ+CONTRACTE+FM2023.pdf/2c06cad0-3166-4a00-8856-91c1459a4cc8",
    "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
-   "paraules": 2069,
-   "pagines": 5,
+   "paraules": 834,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "82bc67af8fddbec140f20a734e39242be5c23d28f15c82dd4cec49bb6cafd793",
+   "sha256": "fd112694992c3df5a21e304933ee948dfc3457ac5cdb498ff1fa4c3fc09996c5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--add847.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--524354.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--3339df",
@@ -8330,6 +8306,24 @@
    "avisos": "1 de 5 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--3339df.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--add847",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
+   "ine": "08064",
+   "titol": "Programes Festa Major",
+   "url": "https://www.seu-e.cat/documents/27878/16375821/programes+festa+major+2022+Resolució_Decret_DECRET+2022-0537+%5BDECRET_progmaes+FM+i+distribució%5D.pdf/89055239-7066-4d17-9036-210f7c095e70",
+   "data": "2022",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375821/programes+festa+major+2022+Resolució_Decret_DECRET+2022-0537+%5BDECRET_progmaes+FM+i+distribució%5D.pdf/89055239-7066-4d17-9036-210f7c095e70",
+   "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
+   "paraules": 2069,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "82bc67af8fddbec140f20a734e39242be5c23d28f15c82dd4cec49bb6cafd793",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--add847.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--cd3790",
@@ -8386,6 +8380,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--4aad39.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--9a4b18",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
+   "ine": "08064",
+   "titol": "Impressions publicitàries",
+   "url": "https://www.seu-e.cat/documents/27878/16375696/Impressinons+-Cost+de+les+campanyes+de+publicitat+institucional+2022.pdf/c5b0528b-9c5f-49fc-9bdc-7cf02bdee620",
+   "data": "2022",
+   "pdf": "https://www.seu-e.cat/documents/27878/16375696/Impressinons+-Cost+de+les+campanyes+de+publicitat+institucional+2022.pdf/c5b0528b-9c5f-49fc-9bdc-7cf02bdee620",
+   "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
+   "paraules": 1507,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4a6be131bdc1424d6a827783234ee0e71ba91bf3d5a0abf478a3f630f16f5f73",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--9a4b18.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-contractes-temporals-i-d-interinatge--019783",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-contractes-temporals-i-d-interinatge",
@@ -8436,38 +8448,6 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/27878/19700576/20260112_Uns+altres_Mem%C3%B2ria_RLT+2026_26.xls/0342c111-b4cc-4f2b-97fd-80ae3b3c7112"
   },
   {
-   "id": "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--9a4b18",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
-   "ine": "08064",
-   "titol": "Impressions publicitàries",
-   "url": "https://www.seu-e.cat/documents/27878/16375696/Impressinons+-Cost+de+les+campanyes+de+publicitat+institucional+2022.pdf/c5b0528b-9c5f-49fc-9bdc-7cf02bdee620",
-   "data": "2022",
-   "pdf": "https://www.seu-e.cat/documents/27878/16375696/Impressinons+-Cost+de+les+campanyes+de+publicitat+institucional+2022.pdf/c5b0528b-9c5f-49fc-9bdc-7cf02bdee620",
-   "dins_de": "pagina--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals",
-   "paraules": 1507,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "4a6be131bdc1424d6a827783234ee0e71ba91bf3d5a0abf478a3f630f16f5f73",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--9a4b18.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--c1dd0b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08064",
-   "titol": "Declaració inici mandat",
-   "url": "https://www.seu-e.cat/documents/27878/15691908/SECCIO+2+B%C3%89NS+PATRIMONIALS+PORTAL+DE+TRANSPAR%C3%88NCIA+ANTONIO+MASSOT+MESQUIDA.pdf/1085df89-244c-4e13-aa9f-9cd176e6caf4",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/27878/15691908/SECCIO+2+B%C3%89NS+PATRIMONIALS+PORTAL+DE+TRANSPAR%C3%88NCIA+ANTONIO+MASSOT+MESQUIDA.pdf/1085df89-244c-4e13-aa9f-9cd176e6caf4 (https://www.seu-e.cat/documents/27878/15691908/SECCIO+2+B%C3%89NS+PATRIMONIALS+PORTAL+DE+TRANSPAR%C3%88NCIA+ANTONIO+MASSOT+MESQUIDA.pdf/1085df89-244c-4e13-aa9f-9cd176e6caf4: HTTP Error 404: Not Found)"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--c65531",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -8486,22 +8466,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--c65531.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--e0d1b2",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--c1dd0b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "ine": "08064",
-   "titol": "ALBERT OBRERO CUSIDÓ",
-   "url": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+ALBERT+OBRERO+CUSIDO.pdf/b7cfe440-d39d-4b12-9208-676ad95c5686",
+   "titol": "Declaració inici mandat",
+   "url": "https://www.seu-e.cat/documents/27878/15691908/SECCIO+2+B%C3%89NS+PATRIMONIALS+PORTAL+DE+TRANSPAR%C3%88NCIA+ANTONIO+MASSOT+MESQUIDA.pdf/1085df89-244c-4e13-aa9f-9cd176e6caf4",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+ALBERT+OBRERO+CUSIDO.pdf/b7cfe440-d39d-4b12-9208-676ad95c5686",
+   "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 149,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "dc11aa411ac311d23cb47ea6aa3669cbd21a09ecc51e7db64bb7e03ba02c43e0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--e0d1b2.md"
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.seu-e.cat/documents/27878/15691908/SECCIO+2+B%C3%89NS+PATRIMONIALS+PORTAL+DE+TRANSPAR%C3%88NCIA+ANTONIO+MASSOT+MESQUIDA.pdf/1085df89-244c-4e13-aa9f-9cd176e6caf4 (https://www.seu-e.cat/documents/27878/15691908/SECCIO+2+B%C3%89NS+PATRIMONIALS+PORTAL+DE+TRANSPAR%C3%88NCIA+ANTONIO+MASSOT+MESQUIDA.pdf/1085df89-244c-4e13-aa9f-9cd176e6caf4: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--d8c017",
@@ -8523,22 +8499,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--d8c017.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a73b3b",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--e0d1b2",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "ine": "08064",
-   "titol": "JOSEP ORIOL CASSO SAMSÓ",
-   "url": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+JOSEP+ORIOL+CASSO+SAMSÓ.pdf/0ab4738f-bac4-4343-83be-54886c99458b",
+   "titol": "ALBERT OBRERO CUSIDÓ",
+   "url": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+ALBERT+OBRERO+CUSIDO.pdf/b7cfe440-d39d-4b12-9208-676ad95c5686",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+JOSEP+ORIOL+CASSO+SAMSÓ.pdf/0ab4738f-bac4-4343-83be-54886c99458b",
+   "pdf": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+ALBERT+OBRERO+CUSIDO.pdf/b7cfe440-d39d-4b12-9208-676ad95c5686",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 381,
+   "paraules": 149,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "45bb4782b267973e08ad75818292639e14f4887fe5a543207f0494c8ab10a0bc",
+   "sha256": "dc11aa411ac311d23cb47ea6aa3669cbd21a09ecc51e7db64bb7e03ba02c43e0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a73b3b.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--e0d1b2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--43abb0",
@@ -8560,6 +8536,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--43abb0.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a73b3b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08064",
+   "titol": "JOSEP ORIOL CASSO SAMSÓ",
+   "url": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+JOSEP+ORIOL+CASSO+SAMSÓ.pdf/0ab4738f-bac4-4343-83be-54886c99458b",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+JOSEP+ORIOL+CASSO+SAMSÓ.pdf/0ab4738f-bac4-4343-83be-54886c99458b",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 381,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "45bb4782b267973e08ad75818292639e14f4887fe5a543207f0494c8ab10a0bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--a73b3b.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--8bffb6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -8577,24 +8571,6 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--8bffb6.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--73b8e4",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08064",
-   "titol": "ALEIX ROCA GIRBAU",
-   "url": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+ALEIX+ROCA+GIRBAU.pdf/5c67b008-99a2-4c56-9d61-c851b1923c46",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+ALEIX+ROCA+GIRBAU.pdf/5c67b008-99a2-4c56-9d61-c851b1923c46",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 435,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3e39b141ab2f679b58051dd866d1e032863f914369023885c8dbe90d3fb6c6f8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--73b8e4.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--624121",
@@ -8616,6 +8592,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--624121.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--73b8e4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08064",
+   "titol": "ALEIX ROCA GIRBAU",
+   "url": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+ALEIX+ROCA+GIRBAU.pdf/5c67b008-99a2-4c56-9d61-c851b1923c46",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/27878/16102980/CURRICULUM+VITAE+ALEIX+ROCA+GIRBAU.pdf/5c67b008-99a2-4c56-9d61-c851b1923c46",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 435,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3e39b141ab2f679b58051dd866d1e032863f914369023885c8dbe90d3fb6c6f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--73b8e4.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--edb765",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -8633,6 +8627,25 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--edb765.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--f91d95",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08064",
+   "titol": "Declaració inici mandat",
+   "url": "https://www.seu-e.cat/documents/27878/16161683/josep+oriol+prats+griera+2019.pdf/ede03ab3-95b8-4b85-a575-118116ca3d28",
+   "data": "2019",
+   "pdf": "https://www.seu-e.cat/documents/27878/16161683/josep+oriol+prats+griera+2019.pdf/ede03ab3-95b8-4b85-a575-118116ca3d28",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 894,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "16894c16898ac14331e5312a2f79dba3a2b3f10a769958eb3b40e05ac88b738b",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--f91d95.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--8fb265",
@@ -8713,25 +8726,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--8587ba.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--f91d95",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08064",
-   "titol": "Declaració inici mandat",
-   "url": "https://www.seu-e.cat/documents/27878/16161683/josep+oriol+prats+griera+2019.pdf/ede03ab3-95b8-4b85-a575-118116ca3d28",
-   "data": "2019",
-   "pdf": "https://www.seu-e.cat/documents/27878/16161683/josep+oriol+prats+griera+2019.pdf/ede03ab3-95b8-4b85-a575-118116ca3d28",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 894,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "16894c16898ac14331e5312a2f79dba3a2b3f10a769958eb3b40e05ac88b738b",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--f91d95.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--17d80d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -8789,24 +8783,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--fa3fcf.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--bb4e7b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "ine": "08064",
-   "titol": "Roser Galí Izard",
-   "url": "https://www.seu-e.cat/documents/27878/16314853/CURRICULUM+VITAE+ROSER+GALÍ+IZARD.pdf/95423935-f1b8-4e25-9121-af8bd91bc7bf",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16314853/CURRICULUM+VITAE+ROSER+GALÍ+IZARD.pdf/95423935-f1b8-4e25-9121-af8bd91bc7bf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 558,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "5a97605401d59c63cfe4afd2a7d46679cae320d563b0704ef383cc3138022583",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--bb4e7b.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--7d7c07",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
@@ -8826,23 +8802,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--7d7c07.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--ba3ba2",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--bb4e7b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "ine": "08064",
-   "titol": "Declaració final mandat",
-   "url": "https://www.seu-e.cat/documents/27878/16161683/Roser+Gali+Izard.pdf/f94b1c86-9a62-4cea-9941-0f3064bc6a91",
+   "titol": "Roser Galí Izard",
+   "url": "https://www.seu-e.cat/documents/27878/16314853/CURRICULUM+VITAE+ROSER+GALÍ+IZARD.pdf/95423935-f1b8-4e25-9121-af8bd91bc7bf",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/16161683/Roser+Gali+Izard.pdf/f94b1c86-9a62-4cea-9941-0f3064bc6a91",
+   "pdf": "https://www.seu-e.cat/documents/27878/16314853/CURRICULUM+VITAE+ROSER+GALÍ+IZARD.pdf/95423935-f1b8-4e25-9121-af8bd91bc7bf",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 527,
-   "pagines": 3,
-   "extraccio": "ocr",
-   "sha256": "8e58e0d7b0d44e7ba68b62e38304f4ff7a18c01bff857228b0d741119b2858a7",
+   "paraules": 558,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5a97605401d59c63cfe4afd2a7d46679cae320d563b0704ef383cc3138022583",
    "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--ba3ba2.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--bb4e7b.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--99a440",
@@ -8862,6 +8837,25 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--99a440.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--ba3ba2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "ine": "08064",
+   "titol": "Declaració final mandat",
+   "url": "https://www.seu-e.cat/documents/27878/16161683/Roser+Gali+Izard.pdf/f94b1c86-9a62-4cea-9941-0f3064bc6a91",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/27878/16161683/Roser+Gali+Izard.pdf/f94b1c86-9a62-4cea-9941-0f3064bc6a91",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 527,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "8e58e0d7b0d44e7ba68b62e38304f4ff7a18c01bff857228b0d741119b2858a7",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--ba3ba2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--3d6c7a",
@@ -8918,6 +8912,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana--654265.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--684d94",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
+   "ine": "08064",
+   "titol": "/documents/27878/16919939/Informe+juny.pdf/0892271c-674f-4b73-a06b-be8d5fcbb5b8",
+   "url": "https://seu-e.cat/documents/27878/16919939/Informe+juny.pdf/0892271c-674f-4b73-a06b-be8d5fcbb5b8",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/27878/16919939/Informe+juny.pdf/0892271c-674f-4b73-a06b-be8d5fcbb5b8",
+   "dins_de": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
+   "paraules": 1326,
+   "pagines": 8,
+   "extraccio": "ocr",
+   "sha256": "98a61933dc823c7ba5734e71eeff0d35f036a1e7fec20876b38c385c5a9c3997",
+   "format": "pdf",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--684d94.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--32c6ee",
@@ -9065,59 +9078,22 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--fff218.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--510eaa",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--022416",
    "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08064",
-   "titol": "Escola Bressol Municipal",
-   "url": "https://www.seu-e.cat/documents/27878/17162872/escola+bressol.pdf/6e437167-21a7-4a9c-b9b5-387814d8210c",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/17162872/escola+bressol.pdf/6e437167-21a7-4a9c-b9b5-387814d8210c",
-   "dins_de": "pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis",
-   "paraules": 942,
-   "pagines": 4,
+   "titol": "Enllaç acta",
+   "url": "https://seu-e.cat/documents/27878/20797519/JGL+2026+10/d9257a02-4ed8-4b45-b9df-0f726e78e8b6",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/27878/20797519/JGL+2026+10/d9257a02-4ed8-4b45-b9df-0f726e78e8b6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 14909,
+   "pagines": 48,
    "extraccio": "text-natiu",
-   "sha256": "35305818a3d495f5d7ffcf51e9dfe22e6f059875c5523c4ebefce51b8e4bc1ef",
+   "sha256": "b80794b7043174357a663ab3f9902de84dcc07851c2a83d9fb0368a079040d8a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--510eaa.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--684d94",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
-   "ine": "08064",
-   "titol": "/documents/27878/16919939/Informe+juny.pdf/0892271c-674f-4b73-a06b-be8d5fcbb5b8",
-   "url": "https://seu-e.cat/documents/27878/16919939/Informe+juny.pdf/0892271c-674f-4b73-a06b-be8d5fcbb5b8",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/27878/16919939/Informe+juny.pdf/0892271c-674f-4b73-a06b-be8d5fcbb5b8",
-   "dins_de": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
-   "paraules": 1326,
-   "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "98a61933dc823c7ba5734e71eeff0d35f036a1e7fec20876b38c385c5a9c3997",
-   "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--684d94.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--c1b935",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
-   "ine": "08064",
-   "titol": "OAC",
-   "url": "https://www.seu-e.cat/documents/27878/17162872/OAC.pdf/59c1cb89-2d27-4124-829e-d7d5b9eb8a08",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/17162872/OAC.pdf/59c1cb89-2d27-4124-829e-d7d5b9eb8a08",
-   "dins_de": "pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis",
-   "paraules": 1137,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "191f888b07d4b6da43f12d7510a1ee0876f21432488e99e9c159bbba404f95fc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--c1b935.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--022416.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--26bbfe",
@@ -9139,22 +9115,22 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--26bbfe.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--06b819",
+   "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--c1b935",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
    "ine": "08064",
-   "titol": "SERVEIS GENERALS",
-   "url": "https://www.seu-e.cat/documents/27878/17162872/SERVEIS+GENERALS.pdf/506802cd-d914-43aa-ac6d-1f047e643d3a",
+   "titol": "OAC",
+   "url": "https://www.seu-e.cat/documents/27878/17162872/OAC.pdf/59c1cb89-2d27-4124-829e-d7d5b9eb8a08",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/27878/17162872/SERVEIS+GENERALS.pdf/506802cd-d914-43aa-ac6d-1f047e643d3a",
+   "pdf": "https://www.seu-e.cat/documents/27878/17162872/OAC.pdf/59c1cb89-2d27-4124-829e-d7d5b9eb8a08",
    "dins_de": "pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis",
-   "paraules": 1147,
-   "pagines": 4,
+   "paraules": 1137,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "37378f6dfb5cf0dc68d43d840e288cc5b514796bd4e9492b4c494ecd37e8941a",
+   "sha256": "191f888b07d4b6da43f12d7510a1ee0876f21432488e99e9c159bbba404f95fc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--06b819.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--c1b935.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--529d80",
@@ -9173,7 +9149,43 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--529d80.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--06b819",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
+   "ine": "08064",
+   "titol": "SERVEIS GENERALS",
+   "url": "https://www.seu-e.cat/documents/27878/17162872/SERVEIS+GENERALS.pdf/506802cd-d914-43aa-ac6d-1f047e643d3a",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/27878/17162872/SERVEIS+GENERALS.pdf/506802cd-d914-43aa-ac6d-1f047e643d3a",
+   "dins_de": "pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis",
+   "paraules": 1147,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "37378f6dfb5cf0dc68d43d840e288cc5b514796bd4e9492b4c494ecd37e8941a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--06b819.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--510eaa",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis",
+   "ine": "08064",
+   "titol": "Escola Bressol Municipal",
+   "url": "https://www.seu-e.cat/documents/27878/17162872/escola+bressol.pdf/6e437167-21a7-4a9c-b9b5-387814d8210c",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/27878/17162872/escola+bressol.pdf/6e437167-21a7-4a9c-b9b5-387814d8210c",
+   "dins_de": "pagina--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis",
+   "paraules": 942,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "35305818a3d495f5d7ffcf51e9dfe22e6f059875c5523c4ebefce51b8e4bc1ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--cataleg-i-cartes-de-serveis--510eaa.md"
   }
  ],
- "pendents": 23
+ "pendents": 18
 }

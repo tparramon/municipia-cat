@@ -4,7 +4,7 @@
   "nom": "Menàrguens",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://www.menarguens.cat",
+  "web": "https://www.menarguens.cat",
   "slug_portal": "menarguens"
  },
  "font": {
@@ -61,7 +61,7 @@
    }
   ]
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 68,
@@ -81,25 +81,6 @@
   "pagines_pdf": 250
  },
  "documents": [
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4d3612",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25134",
-   "titol": "Anunci",
-   "url": "https://menarguens.eadministracio.cat/preview-document/40e60c2c-a9e8-46e8-ab29-b5a744c0e92b",
-   "data": null,
-   "dins_de": "https://menarguens.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 122,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c2ed09ce2ba940220e41ed76c5ff4359bde1631b95781d3045021886b29d4790",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4d3612.md"
-  },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--79c2c0",
    "classe": "document",
@@ -139,6 +120,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c329e8.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4d3612",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25134",
+   "titol": "Anunci",
+   "url": "https://menarguens.eadministracio.cat/preview-document/40e60c2c-a9e8-46e8-ab29-b5a744c0e92b",
+   "data": null,
+   "dins_de": "https://menarguens.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 122,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c2ed09ce2ba940220e41ed76c5ff4359bde1631b95781d3045021886b29d4790",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4d3612.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8e0a22",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -156,25 +156,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8e0a22.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--62cbe0",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25134",
-   "titol": "Edicte exposició pública aprovació inicial",
-   "url": "https://menarguens.eadministracio.cat/preview-document/abbfc11d-2722-41dd-b583-8ebe9b75ff98",
-   "data": null,
-   "dins_de": "https://menarguens.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 181,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d271a808534f144d80cf7b709448510e402a3d7c5bfa0dc647a2453253241d2e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--62cbe0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--389749",
@@ -215,23 +196,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--a313b4.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--650cd7",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--62cbe0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25134",
-   "titol": "Anunci en el BOP",
-   "url": "https://menarguens.eadministracio.cat/preview-document/cd6c203c-f5b1-4719-b9b9-833d8957cdeb",
+   "titol": "Edicte exposició pública aprovació inicial",
+   "url": "https://menarguens.eadministracio.cat/preview-document/abbfc11d-2722-41dd-b583-8ebe9b75ff98",
    "data": null,
-   "dins_de": "https://menarguens.eadministracio.cat/transparency/33ad8613-5a8d-4680-937c-bc1f30a6e22a/",
+   "dins_de": "https://menarguens.eadministracio.cat/transparency/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 426,
+   "paraules": 181,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "affbe6f60098433e59aa447ccbfa58e1120701ecb32d3b0855b5d345e9bb1db5",
+   "sha256": "d271a808534f144d80cf7b709448510e402a3d7c5bfa0dc647a2453253241d2e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--650cd7.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--62cbe0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a837e4",
@@ -253,23 +234,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a837e4.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--ddaec0",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--650cd7",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25134",
-   "titol": "ACTES DICTAMENS CEC 2024-0001 [Esborrany d&#039;acta]",
-   "url": "https://menarguens.eadministracio.cat/preview-document/9e68a237-aac5-4722-877d-5db444c66988",
+   "titol": "Anunci en el BOP",
+   "url": "https://menarguens.eadministracio.cat/preview-document/cd6c203c-f5b1-4719-b9b9-833d8957cdeb",
    "data": null,
-   "dins_de": "https://menarguens.eadministracio.cat/transparency/80f2bba3-ebf6-4fa3-9b5e-ec66bf048f80/",
+   "dins_de": "https://menarguens.eadministracio.cat/transparency/33ad8613-5a8d-4680-937c-bc1f30a6e22a/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 558,
-   "pagines": 3,
+   "paraules": 426,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "8305572a46dbe1cf0707a1551b1caf9116ab839f0b34cf8bdb095c0dc4a84350",
+   "sha256": "affbe6f60098433e59aa447ccbfa58e1120701ecb32d3b0855b5d345e9bb1db5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ddaec0.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--650cd7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--5b0478",
@@ -289,6 +270,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--5b0478.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--ddaec0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25134",
+   "titol": "ACTES DICTAMENS CEC 2024-0001 [Esborrany d&#039;acta]",
+   "url": "https://menarguens.eadministracio.cat/preview-document/9e68a237-aac5-4722-877d-5db444c66988",
+   "data": null,
+   "dins_de": "https://menarguens.eadministracio.cat/transparency/80f2bba3-ebf6-4fa3-9b5e-ec66bf048f80/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 558,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8305572a46dbe1cf0707a1551b1caf9116ab839f0b34cf8bdb095c0dc4a84350",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ddaec0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f7a7da",
@@ -365,25 +365,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--19d29d.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--29a9c7",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25134",
-   "titol": "DECRET 2019-0180 [DECRET NÍNXOL 31-B-ALT]",
-   "url": "https://menarguens.eadministracio.cat/preview-document/a170f831-1de6-40f8-89a4-e7bde0bb3276",
-   "data": null,
-   "dins_de": "https://menarguens.eadministracio.cat/transparency/20738e58-1569-4225-bd0f-f1bb76c3e63b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 226,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5d87a1abe296c33d0bc52009f8dbb7f7225f7250259886ec22f0804c58589a20",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--29a9c7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7e3eec",
@@ -1146,6 +1127,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b4184.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--29a9c7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25134",
+   "titol": "DECRET 2019-0180 [DECRET NÍNXOL 31-B-ALT]",
+   "url": "https://menarguens.eadministracio.cat/preview-document/a170f831-1de6-40f8-89a4-e7bde0bb3276",
+   "data": null,
+   "dins_de": "https://menarguens.eadministracio.cat/transparency/20738e58-1569-4225-bd0f-f1bb76c3e63b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 226,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5d87a1abe296c33d0bc52009f8dbb7f7225f7250259886ec22f0804c58589a20",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--29a9c7.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cdf809",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1182,25 +1182,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d76b84.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--69e05c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25134",
-   "titol": "ACTA DEL PLE 2018-0001 [2018.04.05 ACTA O]",
-   "url": "https://menarguens.eadministracio.cat/preview-document/5f9ca088-d302-4f9a-bf48-564dd9be8a41",
-   "data": null,
-   "dins_de": "https://menarguens.eadministracio.cat/transparency/029820dd-c3f8-44ce-bc87-f1adad0667b1/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 7467,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "c411e90729b68ea2d21332cec4dbab06aa36543a653bd1fabe30d005f4221e13",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--69e05c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--83fcde",
@@ -1375,6 +1356,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cf02cb.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--69e05c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25134",
+   "titol": "ACTA DEL PLE 2018-0001 [2018.04.05 ACTA O]",
+   "url": "https://menarguens.eadministracio.cat/preview-document/5f9ca088-d302-4f9a-bf48-564dd9be8a41",
+   "data": null,
+   "dins_de": "https://menarguens.eadministracio.cat/transparency/029820dd-c3f8-44ce-bc87-f1adad0667b1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7467,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "c411e90729b68ea2d21332cec4dbab06aa36543a653bd1fabe30d005f4221e13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--69e05c.md"
   }
  ],
  "pendents": 0

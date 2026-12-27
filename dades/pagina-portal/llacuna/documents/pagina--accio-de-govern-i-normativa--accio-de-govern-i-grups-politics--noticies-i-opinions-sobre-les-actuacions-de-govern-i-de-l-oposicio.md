@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 34
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Podeu consultar i descarregar els números editats dels diferents [butlletins municipals](https://www.lallacuna.cat/actualitat/butlleti-municipal/) de La Llacuna en pdf.
 

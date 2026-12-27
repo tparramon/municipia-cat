@@ -23,7 +23,7 @@ Comarca: La Garrotxa
 
 Telèfon: 972 294 003 | Fax: 972 294 178
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#70111a051e04111d151e043013110304151c1c161f1c1c19045e131104)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#6908031c071d08040c071d290a081a1d0c05050f060505001d470a081d)
 
 Horari d’atenció al públic
 

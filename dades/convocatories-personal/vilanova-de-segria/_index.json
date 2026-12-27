@@ -4,7 +4,7 @@
   "nom": "Vilanova de Segrià",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.vilanovasegria.cat",
+  "web": "https://www.vilanovasegria.cat",
   "slug_portal": "vilanovadesegria"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vilanovadesegria/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 25,
-  "amb_text": 24,
-  "sense_document": 1,
+  "amb_text": 25,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 170,
-  "ocr": 0
+  "pagines": 173,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-93fc0a",
@@ -449,19 +451,19 @@
    "titol": "1 plaça de Secretari interventor",
    "data": "2018-06-04",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=158192&idens=2525160009",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b1fd1261-922c-4602-bbc0-1fe0db43fe4f/info?ens=2525160009",
+   "fitxer": "documents/CP-2018-77d259.md",
+   "pagines": 3,
+   "paraules": 916,
+   "sha256": "c1fe4a23ab296ac3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/7769938"
   },
   {
    "id": "CP-2018-fd0a30",

@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/linyola/govern-obert-i-transparencia/informacio-i
 data: "2016-08-26"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 334
+paraules: 394
 extraccio: "html"
 motor: "6"
 ---
@@ -40,3 +40,9 @@ motor: "6"
 | Antonio Vallés Colell Regidor |  | CIU |
 | Josep Maria Sans Pujol Regidor |  | CIU |
 | Marc Binefa Garrofé Regidor |  | CIU |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2024-08-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15808270) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-04-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9086788) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2016-02-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6147197) | False |

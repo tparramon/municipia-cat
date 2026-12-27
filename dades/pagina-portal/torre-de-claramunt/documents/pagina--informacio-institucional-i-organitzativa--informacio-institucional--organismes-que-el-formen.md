@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08286"
 titol: "Organismes que el formen"
 url: "https://seu-e.cat/ca/web/latorredeclaramunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-que-el-formen"
-data: "2026-11-17"
+data: "2026-12-19"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 458
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Plantilla 2016.
 

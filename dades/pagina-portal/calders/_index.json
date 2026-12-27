@@ -4,24 +4,24 @@
   "nom": "Calders",
   "comarca": "Moianès",
   "provincia": "Barcelona",
-  "web": "http://www.calders.cat",
+  "web": "https://www.calders.cat",
   "slug_portal": "calders"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 163,
   "pagines": 135,
   "pagines_text": 28,
   "documents": 28,
-  "documents_text": 22,
+  "documents_text": 25,
   "sense_text": 107,
-  "errors": 6,
-  "paraules": 325709,
+  "errors": 3,
+  "paraules": 338233,
   "actualitzat": "2026-12-16",
   "seccions_amb_data": 27,
   "seccions_antigues": 0,
@@ -2247,24 +2247,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--66785e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--539641",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "08034",
-   "titol": "Convocatoria_02_2025",
-   "url": "https://seu-e.cat/documents/1847551/19703150/Convocatoria_02_2025/d61cdcc9-58de-479c-8eab-ec459a66ee5c",
-   "data": "2025-04-08",
-   "pdf": "https://seu-e.cat/documents/1847551/19703150/Convocatoria_02_2025/d61cdcc9-58de-479c-8eab-ec459a66ee5c",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "paraules": 359,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "e64bcf539f7bab4571b1f312fd1a8c4d572a0bbb99d4607b202a9c3a66a4e342",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--539641.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dc0b7a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
@@ -2283,6 +2265,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dc0b7a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--539641",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "08034",
+   "titol": "Convocatoria_02_2025",
+   "url": "https://seu-e.cat/documents/1847551/19703150/Convocatoria_02_2025/d61cdcc9-58de-479c-8eab-ec459a66ee5c",
+   "data": "2025-04-08",
+   "pdf": "https://seu-e.cat/documents/1847551/19703150/Convocatoria_02_2025/d61cdcc9-58de-479c-8eab-ec459a66ee5c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "paraules": 359,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e64bcf539f7bab4571b1f312fd1a8c4d572a0bbb99d4607b202a9c3a66a4e342",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--539641.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e4b8b5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2290,11 +2290,15 @@
    "titol": "Decrets 2025",
    "url": "https://seu-e.cat/documents/1847551/19111729/Decrets+2025/f94774ce-2ab2-4ad9-a272-990126e49e92",
    "data": "2025",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1847551/19111729/Decrets+2025/f94774ce-2ab2-4ad9-a272-990126e49e92",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1847551/19111729/Decrets+2025/f94774ce-2ab2-4ad9-a272-990126e49e92 (https://seu-e.cat/documents/1847551/19111729/Decrets+2025/f94774ce-2ab2-4ad9-a272-990126e49e92: ZIP que no sabem llegir a https://seu-e.cat/documents/1847551/19111729/Decrets+2025/f94774ce-2ab2-4ad9-a272-990126e49e92)"
+   "paraules": 1610,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "17539fdac74e79fbb2a78291f852165e7f0b91d4d45188928a29441f8e8169c8",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e4b8b5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--249ced",
@@ -2304,11 +2308,33 @@
    "titol": "Decrets 2024",
    "url": "https://seu-e.cat/documents/1847551/19111729/Decrets+2024/708989c3-f840-47b2-a422-6c865dc2b57b",
    "data": "2024",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1847551/19111729/Decrets+2024/708989c3-f840-47b2-a422-6c865dc2b57b",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1847551/19111729/Decrets+2024/708989c3-f840-47b2-a422-6c865dc2b57b (https://seu-e.cat/documents/1847551/19111729/Decrets+2024/708989c3-f840-47b2-a422-6c865dc2b57b: ZIP que no sabem llegir a https://seu-e.cat/documents/1847551/19111729/Decrets+2024/708989c3-f840-47b2-a422-6c865dc2b57b)"
+   "paraules": 9675,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "990fa37fe32e5448d132bed6f40218527875606e995e40283fcf431c7dd45701",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--249ced.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--60e059",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08034",
+   "titol": "LLei general de subvencions",
+   "url": "https://seu-e.cat/documents/1847551/2871721/LLei+general+de+subvencions/9eae9af5-69b6-4aac-97c4-afe7e63028ce",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1847551/2871721/LLei+general+de+subvencions/9eae9af5-69b6-4aac-97c4-afe7e63028ce",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "paraules": 1252,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "4049513883c9d8426186f8bc2e70e9bc9f11aafb8e4112131ba5855482c0dcff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--60e059.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fcbd62",
@@ -2358,9 +2384,6 @@
      "IIVTNU": [
       "4"
      ],
-     "OGGIR": [
-      "0"
-     ],
      "TX-DOCUMENTS": [
       "13"
      ],
@@ -2382,38 +2405,6 @@
    }
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--60e059",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "08034",
-   "titol": "LLei general de subvencions",
-   "url": "https://seu-e.cat/documents/1847551/2871721/LLei+general+de+subvencions/9eae9af5-69b6-4aac-97c4-afe7e63028ce",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1847551/2871721/LLei+general+de+subvencions/9eae9af5-69b6-4aac-97c4-afe7e63028ce",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "paraules": 1252,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "4049513883c9d8426186f8bc2e70e9bc9f11aafb8e4112131ba5855482c0dcff",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--60e059.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment--4812a0",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment",
-   "ine": "08034",
-   "titol": "Contractes",
-   "url": "https://seu-e.cat/documents/1847551/2871721/Contractes/8940cf03-d28a-44ad-968a-57abfec8d487",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1847551/2871721/Contractes/8940cf03-d28a-44ad-968a-57abfec8d487 (https://seu-e.cat/documents/1847551/2871721/Contractes/8940cf03-d28a-44ad-968a-57abfec8d487: ZIP que no sabem llegir a https://seu-e.cat/documents/1847551/2871721/Contractes/8940cf03-d28a-44ad-968a-57abfec8d487)"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--891712",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/liquidacio-del-pressupost",
@@ -2426,6 +2417,38 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1847551/2871735/Liquidaci%C3%B3+de+pressupost+2022/c925a4b6-675b-49d9-ab7e-1326ee655dcf"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment--4812a0",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment",
+   "ine": "08034",
+   "titol": "Contractes",
+   "url": "https://seu-e.cat/documents/1847551/2871721/Contractes/8940cf03-d28a-44ad-968a-57abfec8d487",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1847551/2871721/Contractes/8940cf03-d28a-44ad-968a-57abfec8d487",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment",
+   "paraules": 1239,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0b0c49be4d572513d176567b4a7c7905cfcb7a8e02b5a0b37e87a9897c471645",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--informe-de-contractes-adjudicats-segons-el-procediment--4812a0.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--2da39c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+   "ine": "08034",
+   "titol": "Organigrama de l'ens",
+   "url": "https://seu-e.cat/documents/1847551/2871753/Organigrama+de+l%27ens/cd930eee-ed9f-4c05-b0a1-1a92605d958f",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1847551/2871753/Organigrama+de+l%27ens/cd930eee-ed9f-4c05-b0a1-1a92605d958f"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--5753e3",
@@ -2444,20 +2467,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--5753e3.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--2da39c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
-   "ine": "08034",
-   "titol": "Organigrama de l'ens",
-   "url": "https://seu-e.cat/documents/1847551/2871753/Organigrama+de+l%27ens/cd930eee-ed9f-4c05-b0a1-1a92605d958f",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1847551/2871753/Organigrama+de+l%27ens/cd930eee-ed9f-4c05-b0a1-1a92605d958f"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dels-que-forma-part--7fee34",
@@ -2628,6 +2637,20 @@
    "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--dd9e48.md"
   },
   {
+   "id": "doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--4ea5fe",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
+   "ine": "08034",
+   "titol": "Dades d'emplenament de Calders",
+   "url": "https://seu-e.cat/documents/1847551/2871288/Dades+d%27emplenament+de+Calders/a84a065d-8ff0-485a-8ba9-8fe6690bfa96",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1847551/2871288/Dades+d%27emplenament+de+Calders/a84a065d-8ff0-485a-8ba9-8fe6690bfa96"
+  },
+  {
    "id": "doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--2b2e67",
    "classe": "document",
    "seccio": "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
@@ -2645,20 +2668,6 @@
    "avisos": "9 de 68 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--2b2e67.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--4ea5fe",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia",
-   "ine": "08034",
-   "titol": "Dades d'emplenament de Calders",
-   "url": "https://seu-e.cat/documents/1847551/2871288/Dades+d%27emplenament+de+Calders/a84a065d-8ff0-485a-8ba9-8fe6690bfa96",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1847551/2871288/Dades+d%27emplenament+de+Calders/a84a065d-8ff0-485a-8ba9-8fe6690bfa96"
   },
   {
    "id": "doc--serveis-i-tramits--estat-dels-serveis--indicadors-de-transparencia--6a6202",
@@ -2734,5 +2743,5 @@
    "fitxer": "documents/doc--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes--a01e6d.md"
   }
  ],
- "pendents": 6
+ "pendents": 3
 }

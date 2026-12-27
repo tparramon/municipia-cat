@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-cons
 municipi: "08268"
 titol: "Calendari de conservació i règim d'accés documental"
 url: "https://seu-e.cat/ca/web/cercs/govern-obert-i-transparencia/accio-de-govern-i-normativa/gestio-documental-i-arxiu/calendari-de-conservacio-i-regim-d-acces-documental"
-data: "2025-10-16"
+data: "2026-12-16"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 262

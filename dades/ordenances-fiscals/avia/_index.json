@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -313,41 +313,6 @@
    }
   },
   {
-   "id": "OF-2026-fd1c36",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus pel servei d'abastament d'aigua potable (BOPB 0)",
-   "data": "2026-04-01",
-   "url": "http://bop.diba.cat/anunci/3921358",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3921358",
-   "fitxer": "documents/OF-2026-fd1c36.md",
-   "pagines": 1,
-   "paraules": 172,
-   "sha256": "a7233ce1739d85e1",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20474024",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "Preus pel servei d'abastament d'aigua potable",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "OF-2026-a6b697",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 11, preus públics (BOPB 0)",
    "data": "2026-04-01",
@@ -377,6 +342,41 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 11, preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fd1c36",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus pel servei d'abastament d'aigua potable (BOPB 0)",
+   "data": "2026-04-01",
+   "url": "http://bop.diba.cat/anunci/3921358",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3921358",
+   "fitxer": "documents/OF-2026-fd1c36.md",
+   "pagines": 1,
+   "paraules": 172,
+   "sha256": "a7233ce1739d85e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20474024",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus pel servei d'abastament d'aigua potable",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

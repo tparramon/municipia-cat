@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25182",
+  "nom": "Puigverd de Lleida",
+  "comarca": "Segrià",
+  "provincia": "Lleida",
+  "web": "https://www.puigverdlleida.cat",
+  "slug_portal": "puigverddelleida"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/puigverddelleida/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 54,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2023-0131e7",
+   "titol": "Ajuntament de Puigverd de Lleida, empleats públics",
+   "data": "2023-12-12",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/237/2023237010222.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/237/2023237010222.pdf",
+   "fitxer": "documents/CV-2023-0131e7.md",
+   "pagines": 54,
+   "paraules": 16508,
+   "sha256": "8a5711e1f0dce39a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 54,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/16524087"
+  }
+ ]
+}

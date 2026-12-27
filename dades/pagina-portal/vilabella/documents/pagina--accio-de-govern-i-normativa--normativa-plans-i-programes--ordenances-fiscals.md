@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43165"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/vilabella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 378
+paraules: 424
 extraccio: "html"
 motor: "6"
 ---
@@ -48,3 +48,8 @@ motor: "6"
 - [Descarrega Anunci sobre l'aprovació provisional de la modificació de l’ordenança fiscal reguladora de la taxa d’utilització del complex esportiu a fi d’incloure el cost de la taxa relativa a les tarifes del rocòdrom](https://seu-e.cat/documents/1118017/0/Anunci+sobre+l%27aprovaci%C3%B3+provisional+de+la+modificaci%C3%B3+de+l%E2%80%99ordenan%C3%A7a+fiscal+reguladora+de+la+taxa+d%E2%80%99utilitzaci%C3%B3+del+complex+esportiu+a+fi+d%E2%80%99incloure+el+cost+de+la+taxa+relativa+a+les+tarifes+del+roc%C3%B2drom/1536267f-024e-46e3-9923-e6f9795ff60a)
 
 - [Descarrega Anunci d'aprovació definitiva de l'Ordenança fiscal reguladora de la taxa per la llicencia d'autotaxis io altres vehicles de lloguer al municipi de Vilabella](https://seu-e.cat/documents/1118017/0/Anunci+d%27aprovaci%C3%B3+definitiva+de+l%27Ordenan%C3%A7a+fiscal+reguladora+de+la+taxa+per+la+llicencia+d%27autotaxis+io+altres+vehicles+de+lloguer+al+municipi+de+Vilabella/f6728ddc-3108-4641-a79b-32a609b7744f)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-04-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20368145) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-08-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18304863) | True |

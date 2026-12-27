@@ -4,7 +4,7 @@
   "nom": "Vall de Boí",
   "comarca": "Alta Ribagorça",
   "provincia": "Lleida",
-  "web": "https://www.vallboi.cat",
+  "web": "https://www.vallboi.cat/ca",
   "slug_portal": "lavalldeboi"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lavalldeboi/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 55,
-  "amb_text": 53,
-  "sense_document": 2,
+  "amb_text": 54,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 409,
-  "ocr": 0
+  "pagines": 444,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-bc4aad",
@@ -430,19 +432,19 @@
    "titol": "Pla de mesures antifrau",
    "data": "2022-02-28",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=347054&idens=2504320002",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/189e0656-6590-4547-b2c1-4ce6bd1a45d5/info?ens=2504320002",
+   "fitxer": "documents/OR-2022-fc427b.md",
+   "pagines": 35,
+   "paraules": 9473,
+   "sha256": "1cc56d6a0dc23e1c",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "2 de 35 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 35,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/13877744"
   },
   {
    "id": "OR-2022-bcc74f",

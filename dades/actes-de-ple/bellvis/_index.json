@@ -4,7 +4,7 @@
   "nom": "Bellvís",
   "comarca": "Pla d'Urgell",
   "provincia": "Lleida",
-  "web": "http://bellvis.cat",
+  "web": "https://bellvis.cat",
   "slug_portal": "bellvis"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/bellvis/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 127,
   "amb_text": 127,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 1769,
-  "ocr": 3
+  "ocr": 3,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-baa3d4",
@@ -198,25 +200,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2025-9784c5",
-   "titol": "Acta del Ple ordinària del 10 de abril de 2025",
-   "data": "2025-04-10",
-   "url": "https://media.seu-e.cat/acteca/2505230008/2025/51917e4d-18ec-4336-b626-61a20c5b638c/20250422_ACTA%20DE%20JUNTA%20DE%20GOVERN%202025-0009.pdf",
-   "pdf": "https://media.seu-e.cat/acteca/2505230008/2025/51917e4d-18ec-4336-b626-61a20c5b638c/20250422_ACTA%20DE%20JUNTA%20DE%20GOVERN%202025-0009.pdf",
-   "fitxer": "documents/AP-2025-9784c5.md",
-   "pagines": 21,
-   "paraules": 6806,
-   "sha256": "831dc886a377a77f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 21,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2025-87dceb",
    "titol": "Acta del Ple ordinària del 10 de abril de 2025",
    "data": "2025-04-10",
@@ -232,6 +215,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 65,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2025-9784c5",
+   "titol": "Acta del Ple ordinària del 10 de abril de 2025",
+   "data": "2025-04-10",
+   "url": "https://media.seu-e.cat/acteca/2505230008/2025/51917e4d-18ec-4336-b626-61a20c5b638c/20250422_ACTA%20DE%20JUNTA%20DE%20GOVERN%202025-0009.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2505230008/2025/51917e4d-18ec-4336-b626-61a20c5b638c/20250422_ACTA%20DE%20JUNTA%20DE%20GOVERN%202025-0009.pdf",
+   "fitxer": "documents/AP-2025-9784c5.md",
+   "pagines": 21,
+   "paraules": 6806,
+   "sha256": "831dc886a377a77f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
    "motor": "3",
    "fitxa": null
   },

@@ -37,7 +37,7 @@
    }
   ]
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 16,
@@ -77,20 +77,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--950d69.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--738ef6",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05ac6c",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08204",
-   "titol": "organigrama 2018",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/eb646cf7-789b-4449-99c6-a1193b9357af",
+   "titol": "DECRET 2020-0139 [DA Dol oficial]",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/2c0e792b-4a99-405b-a800-5b6a22e7e7f7",
    "data": null,
-   "pdf": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/07a37857-77f6-4cb8-845f-3711f99e6b11/",
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/cd5c97dc-6084-4cf0-b4cb-36b0498327db/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+   "paraules": 293,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bc75b256881fbbac0b65bb81ae7892e7e6caf8efa1fd64b4378a9935a235ea6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05ac6c.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--768761",
@@ -112,25 +115,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--768761.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05ac6c",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08204",
-   "titol": "DECRET 2020-0139 [DA Dol oficial]",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/2c0e792b-4a99-405b-a800-5b6a22e7e7f7",
-   "data": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/cd5c97dc-6084-4cf0-b4cb-36b0498327db/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 293,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "bc75b256881fbbac0b65bb81ae7892e7e6caf8efa1fd64b4378a9935a235ea6f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05ac6c.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--db12a9",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -148,25 +132,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--db12a9.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--30f24b",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08204",
-   "titol": "Dictamen de la Comissió Especial de Comptes CG 2018",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/cc791ee7-1d6c-48b7-951b-4e53f9ba4a88",
-   "data": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/c8ca2108-4ded-4498-9fe7-a039c2f6d6f4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 840,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "3beca6cd0f63c0f0b49600e3abd781609146545478813a3851625cee1fbeb6e3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--30f24b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--d2c9b8",
@@ -302,6 +267,26 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--929ba3.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--64b100",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "08204",
+   "titol": "ANUNCI BOPB FORMALITZACIO CONTRACTE",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/d89bf994-3ca0-4374-af42-36a0d825199d",
+   "data": null,
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/e86f7dc2-e32a-4a17-817c-0ce8583216c4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 355,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "bbdf629c2d51336b9db382f3a827517afa65369d24b7b9871788bbfed4ac7c64",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--64b100.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6169ff",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
@@ -340,24 +325,39 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--7aec41.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--64b100",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--738ef6",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08204",
-   "titol": "ANUNCI BOPB FORMALITZACIO CONTRACTE",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/d89bf994-3ca0-4374-af42-36a0d825199d",
+   "titol": "organigrama 2018",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/eb646cf7-789b-4449-99c6-a1193b9357af",
    "data": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/e86f7dc2-e32a-4a17-817c-0ce8583216c4/",
+   "pdf": null,
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/07a37857-77f6-4cb8-845f-3711f99e6b11/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 355,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "bbdf629c2d51336b9db382f3a827517afa65369d24b7b9871788bbfed4ac7c64",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--30f24b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08204",
+   "titol": "Dictamen de la Comissió Especial de Comptes CG 2018",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/cc791ee7-1d6c-48b7-951b-4e53f9ba4a88",
+   "data": null,
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/c8ca2108-4ded-4498-9fe7-a039c2f6d6f4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 840,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3beca6cd0f63c0f0b49600e3abd781609146545478813a3851625cee1fbeb6e3",
    "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--64b100.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--30f24b.md"
   }
  ],
  "pendents": 1

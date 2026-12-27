@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/a
 data: "2026-11-29"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1416
+paraules: 1413
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Els decrets de l'Ajuntament de Les Planes d'Hostoles es publiquen degudament anonimitzades, d’acord amb el que estableix la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals, i el Reglament (UE) 2016/679, del Parlament Europeu i del Consell (RGPD).
 
@@ -454,5 +454,3 @@ Relació de decrets - Any 2024 Tots els decrets es troben anonimitzats i individ
 [Relació de decrets - Any 2022](https://www.seu-e.cat/documents/1455031/16542888/relaci%C3%B3+de+decrets+2022.pdf/d1fef5b4-1938-43cb-a3d2-82f53c303375)
 
 [Relació de decrets - Any 2021](https://www.seu-e.cat/documents/1455031/16542788/relaci%C3%B3+de+decrets+2021.pdf/994f1210-e51a-4a92-8abc-82a6a8f1fcd8)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

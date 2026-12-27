@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/labaroniaderialb/govern-obert-i-transparencia/inf
 data: "2023-07-07"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 43
+paraules: 41
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L’ALCALDE
 
@@ -20,6 +20,8 @@ Antonio Reig Torné - CM
 TINENTS D’ALCALDE
 
 Madia Dolors Caelles Baró - CM
+
+PLE
 
 Antonio Reig Torné - CM
 
@@ -30,5 +32,3 @@ Maria Dolors Caelles Baró - CM
 Eugeni Inglavaga Cardeñes - IxBR-CP
 
 Joan Marsol Muntada - ERC-AM
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/labaroniaderialb/indicadors-de-transparencia)

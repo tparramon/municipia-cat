@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/golmes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 33,
   "amb_text": 33,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 340,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-d1448d",
@@ -122,31 +124,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/389604"
   },
   {
-   "id": "OR-2023-7b57d3",
-   "titol": "Pla de mesures antifrau — Aprovació definitiva — Conté 10 annexos (TA 0)",
-   "data": "2023-01-25",
-   "url": "https://www.golmes.cat/ajuntament/documentsajuntament/pla-mesures-antifrau.pdf",
-   "pdf": "https://www.golmes.cat/ajuntament/documentsajuntament/pla-mesures-antifrau.pdf",
-   "fitxer": "documents/OR-2023-7b57d3.md",
-   "pagines": 47,
-   "paraules": 16957,
-   "sha256": "881bcf3a8642ed04",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 47,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14748709"
-  },
-  {
-   "id": "OR-2023-ce3a5a",
-   "titol": "Pla de mesures antifrau",
+   "id": "OR-2023-335bb0",
+   "titol": "Pla de mesures antifrau — Aprovació definitiva — Conté 10 annexos (BOPL 17)",
    "data": "2023-01-25",
    "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_17_634",
    "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_17_634",
-   "fitxer": "documents/OR-2023-ce3a5a.md",
+   "fitxer": "documents/OR-2023-335bb0.md",
    "pagines": 1,
    "paraules": 192,
    "sha256": "5c3f9833222f80fa",
@@ -156,6 +139,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14748709"
+  },
+  {
+   "id": "OR-2023-1871d4",
+   "titol": "Pla de mesures antifrau",
+   "data": "2023-01-25",
+   "url": "https://www.golmes.cat/ajuntament/documentsajuntament/pla-mesures-antifrau.pdf",
+   "pdf": "https://www.golmes.cat/ajuntament/documentsajuntament/pla-mesures-antifrau.pdf",
+   "fitxer": "documents/OR-2023-1871d4.md",
+   "pagines": 47,
+   "paraules": 16957,
+   "sha256": "881bcf3a8642ed04",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 47,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/14748709"
   },

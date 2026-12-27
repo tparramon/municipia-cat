@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25009",
+  "nom": "Albi",
+  "comarca": "Garrigues",
+  "provincia": "Lleida",
+  "web": "https://www.albi.cat",
+  "slug_portal": "albi"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/albi/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2023-fa9c77",
+   "titol": "Ajuntament de l'Albi, empleats públics",
+   "data": "2023-01-09",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_5_167",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2023_5_167",
+   "fitxer": "documents/CV-2023-fa9c77.md",
+   "pagines": 1,
+   "paraules": 327,
+   "sha256": "7d0cdcebd8713a4d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/14603091"
+  }
+ ]
+}

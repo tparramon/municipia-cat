@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43106"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/pinelldebrai/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-14"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 394
+paraules: 440
 extraccio: "html"
 motor: "6"
 ---
@@ -66,3 +66,8 @@ motor: "6"
 - [Ordenança fiscal núm. 26 Reguladora de la taxa pel servei municipal de gestió i transport dels residus de la construcció](https://seu-e.cat/documents/230162/11703632/Ordenan%C3%A7a+fiscal+n%C3%BAm.+26+Ordenan%C3%A7a+reguladora+de+la+taxa+pel+servei+municipal+de+gesti%C3%B3+i+transport+dels+residus+de+la+construcci%C3%B3.pdf/e7c42346-366b-458c-a187-637f2ec386e9)
 
 - [Ordenança fiscal núm. 28 Taxa per a la protecció dels camins rurals de l'Ajuntament del Pinell de Brai pel seu aprofitament especial](https://seu-e.cat/documents/230162/11703632/Ordenan%C3%A7a+fiscal+n%C3%BAm.+28+Taxa+per+a+la+protecci%C3%B3+dels+camins+rurals+de+l%27Ajuntament+del+Pinell+de+Brai+pel+seu+aprofitament+especial.pdf/44cb7b00-0b68-4f36-aa4a-35db4dfc433c)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-08-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20559827) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-10-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18501882) | True |

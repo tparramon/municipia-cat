@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/campllong/govern-obert-i-transparencia/informacio
 data: "2026-12-05"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 182
+paraules: 352
 extraccio: "html"
 motor: "6"
 ---
@@ -46,3 +46,13 @@ Durant aquest any, l'Ajuntament de Campllong no va tenir cap càrrec de confian�
 2024
 
 Durant aquest any, l'Ajuntament de Campllong no va tenir cap càrrec de confiança.
+
+| CARREC | NOM_REGIDOR | PARTIT | AREA | MUNICIPI_REPRESENTA | DATA_NOMENAMENT | E_MAIL | SEXE | ORDRE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Alcalde President | LLUÍS FREIXAS I VILARDELL | CM |  |  | 17/06/2023 |  | H | 1 |
+| Regidora | ANNA BANCELLS BAGUDANCH (Ind.) | CM |  |  | 17/06/2023 |  | D | 2 |
+| Regidora | ROSER FREIXAS PUIG (Ind.) | CM |  |  | 17/06/2023 |  | D | 4 |
+| Regidor | JOAN GUMBAU VILA (Ind.) | CM |  |  | 17/06/2023 |  | H | 5 |
+| Regidor | DAVID BOU VALLS (Ind.) | CM |  |  | 17/06/2023 |  | H | 3 |
+| Regidora | GEMMA JOHÉ BARNÉS | EC-AM |  |  | 17/06/2023 |  | D | 6 |
+| Regidor | DAVID VIDAL PRUNELL | EC-AM |  |  | 17/06/2023 |  | H | 7 |

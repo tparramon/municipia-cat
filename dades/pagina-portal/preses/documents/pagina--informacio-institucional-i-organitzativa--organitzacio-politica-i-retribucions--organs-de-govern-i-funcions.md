@@ -8,10 +8,12 @@ titol: "Òrgans de govern i funcions"
 url: "https://seu-e.cat/ca/web/lespreses/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
 data: "2019-07-02"
 pagines: 1
-paraules: 517
+paraules: 531
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
+|  |  |  |  |
+| --- | --- | --- | --- |
 | Titular de la competència | Òrgan en qui es delega | Atribució delegada | Article |
 | Alcaldia | Junta de Govern Local | Desenvolupar la gestió econòmica d’acord amb el pressupost aprovat i disposar despeses dins del límit de la seva competència. (Tot això de conformitat amb el Reial decret legislatiu 2/2004, de 5 de març, que aprova el Text refós de la Llei d’hisendes locals.) | 21.1.f) LRBRL (parcial) |
 | Alcaldia | Junta de Govern Local | Aprovar l’oferta d’ocupació d’acord amb el pressupost i la plantilla aprovats pel Ple, aprovar les bases de les proves per a la selecció de personal i per als concursos de provisió de llocs de treball i distribuir les retribucions complementàries que no siguin fixes ni periòdiques. | 21.1.g) LRBRL (íntegre) |

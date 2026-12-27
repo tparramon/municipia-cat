@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/puig-reig/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 126,
   "amb_text": 120,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 5,
   "pagines": 849,
-  "ocr": 22
+  "ocr": 22,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-92f877",
@@ -2364,10 +2366,10 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73938"
   },
   {
-   "id": "OR-1997-ad94a4",
+   "id": "OR-1997-33f20e",
    "titol": "Ordenança general de serveis funeraris",
    "data": "1997-12-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_037_038.pdf&8fd16e3b0bda9823d49bb8785072f7167d025ffb733577e3fb6c11f1e3b137ba",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_037_038.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2375,7 +2377,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_037_038.pdf&8fd16e3b0bda9823d49bb8785072f7167d025ffb733577e3fb6c11f1e3b137ba (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_037_038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/12/19971210/BOPB_19971210_037_038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2383,10 +2385,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1997-162b94",
+   "id": "OR-1997-4c39cc",
    "titol": "Ordenança reguladora de la tinença de gossos i altres animals — Aprovació definitiva (BOPB 251)",
    "data": "1997-10-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/10/19971020/BOPB_19971020_056_057.pdf&83e532ba0fe7aca33a99c0cfe555f633bfb81a781d516fedfb62b1da713a7f37",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/10/19971020/BOPB_19971020_056_057.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2394,7 +2396,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/10/19971020/BOPB_19971020_056_057.pdf&83e532ba0fe7aca33a99c0cfe555f633bfb81a781d516fedfb62b1da713a7f37 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/10/19971020/BOPB_19971020_056_057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/10/19971020/BOPB_19971020_056_057.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2402,10 +2404,10 @@
    "fitxa": null
   },
   {
-   "id": "OR-1997-e67d1f",
+   "id": "OR-1997-0c4ce5",
    "titol": "Ordenança reguladora de la tinença de gossos i altres animals — Aprovació inicial (BOPB 164)",
    "data": "1997-07-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970710/BOPB_19970710_029_029.pdf&ad09fbfa94c2982111ca777fc5409855d7821cbbf9316fa04bc2f8aa91671fed",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970710/BOPB_19970710_029_029.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2413,7 +2415,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970710/BOPB_19970710_029_029.pdf&ad09fbfa94c2982111ca777fc5409855d7821cbbf9316fa04bc2f8aa91671fed (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970710/BOPB_19970710_029_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970710/BOPB_19970710_029_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

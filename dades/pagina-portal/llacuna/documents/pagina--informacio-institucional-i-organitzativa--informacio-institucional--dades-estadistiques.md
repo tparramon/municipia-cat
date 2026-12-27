@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 111
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 A l'institut d'Estadística de Catalunya ([Idescat](https://www.idescat.cat/emex/?id=081043)) consta el detall estadístic actualitzat del municipi en els àmbits de cultura i llengua, població, eleccions, qualitat de vida, treball, sectors econòmics i medi ambient, entre d'altres.
 

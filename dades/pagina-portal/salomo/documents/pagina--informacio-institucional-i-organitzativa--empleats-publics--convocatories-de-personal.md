@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43135"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/salomo/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 912
+paraules: 1184
 extraccio: "html"
 motor: "6"
 ---
@@ -109,3 +109,22 @@ Funcionari Aux.Administratiu/va;
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Borsa de Treball per a contractacions laborals temporals en funcions d’ Auxiliar administratiu/va (Grup i Subgrup de funció C2, equivalent grup o categoria professional IV) de l’Ajuntament de Salomó. | 1 | 03-02-2023 |  | 4313590004-2023-0000035 | [Decret i bases Borsa](https://seu-e.cat/documents/3612708/0/Decret+i+bases+Borsa/77913dc5-838d-4b4f-82d2-c62a1dd9aa6c) [Decret admesos i exclosos borsa](https://seu-e.cat/documents/3612708/0/Decret+admesos+i+exclosos+borsa/accc8b4a-efe5-4950-b64f-de89301d0a99) [Acta tribunal](https://seu-e.cat/documents/3612708/0/Acta+tribunal/d5163883-507b-44b7-97a6-eccdd7c93017) [Anunci](https://seu-e.cat/documents/3612708/0/Anunci/d5f8c887-e399-448c-82cc-7fd03066d592) [Decret constitució borsa](https://seu-e.cat/documents/3612708/0/Decret+constituci%C3%B3+borsa/ba791230-34dd-4cc3-8c97-3b44924a9ce6) | Concurs | Laboral | C2 |  |  |  |  |  |  |  |
 | Borsa auxiliar administratiu/va | 1 | 16-12-2020 | 30-12-2020 | 4313590004-2020-0000168 | [Decret suspensió](https://seu-e.cat/documents/3612708/0/Decret+suspensi%C3%B3/9bd95c9f-2fbc-40ce-a64e-b33c8af77db7) [Anunci i Bases](https://seu-e.cat/documents/3612708/0/Anunci+i+Bases/da827deb-b3c9-44c1-83a6-6b0b04076a01) | concurs oposició lliure | laboral | C2 |  |  |  |  |  |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places d'Agutzil | 2026-06-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21557226) | 2026-06-09T00:00:00 | 2026-05-25T00:00:00 |
+| Borsa de treball de places d'Agutzil | 2026-05-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19907205) | 2026-05-13T00:00:00 | 2026-12-31T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2026-03-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12703411) | 2026-03-25T00:00:00 | 2026-01-30T00:00:00 |
+| 1 plaça de Netejador | 2024-11-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12703426) | 2024-11-05T00:00:00 | 2024-09-27T00:00:00 |
+| 1 plaça d'Arquitecte superior | 2024-10-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17818444) | 2024-10-16T00:00:00 | 2024-07-26T00:00:00 |
+| 1 plaça d'Arquitecte superior | 2024-07-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17057654) | 2024-07-19T00:00:00 | 2024-05-15T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2024-04-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12703402) | 2024-04-02T00:00:00 | 2023-09-22T00:00:00 |
+| 1 plaça d'Agutzil | 2024-04-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12703405) | 2024-04-02T00:00:00 | 2023-09-22T00:00:00 |
+| Borsa de treball de places d'Auxiliar de administratiu | 2023-02-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12956093) | 2023-02-06T00:00:00 | 2022-03-09T00:00:00 |
+| 1 plaça d'Agutzil | 2022-05-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/12703422) | 2022-05-31T00:00:00 |  |
+| Borsa de treball de places d'Auxiliar administratiu | 2021-01-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11041729) | 2021-01-20T00:00:00 | 2020-12-31T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2018-10-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7812918) | 2018-10-18T00:00:00 | 2018-05-29T00:00:00 |
+| Borsa de treball de places de Mestre d'educació infantil | 2018-08-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8022683) | 2018-08-27T00:00:00 | 2018-08-22T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2018-07-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7997804) | 2018-07-27T00:00:00 | 2018-08-15T00:00:00 |
+| Borsa de treball de places de Mestre d'educació infantil | 2017-08-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7217698) | 2017-08-10T00:00:00 | 2017-08-22T00:00:00 |
+| Borsa de treball de places de Tècnic d'educació infantil | 2017-08-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7217711) | 2017-08-10T00:00:00 | 2017-08-22T00:00:00 |

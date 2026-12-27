@@ -9,12 +9,14 @@ url: "https://seu-e.cat/ca/web/vilabertran/govern-obert-i-transparencia/accio-de
 data: "2026-03-02"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 471
+paraules: 491
 extraccio: "html"
 motor: "6"
 ---
 | Data acord | Tipus | Enllaç acta | Codi acta |
 | --- | --- | --- | --- |
+| 10-02-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/4880849/20668627/ACTA+10+de+febrer+2026.pdf/10fc5f81-f859-42c8-bef7-12a6b3a5a760) | JGL2026000003 |
+| 27-01-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/4880849/20668627/ACTA+27+de+gener+2026.pdf/9ed4aac5-acd5-4c69-a428-c09ba293d307) | JGL2026000001 |
 | 13-01-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/4880849/20668627/ACTA+JGL+01+13012026.pdf/57043899-14ea-41c0-aaee-9d9a3bc1c76f) | JGL2026000001 |
 | 09-12-2025 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/4880849/18914773/ACTA+JGL+20+09122025.pdf/658adec4-da42-4635-a9be-94f8de0696fc) | JGL2025000020 |
 | 23-12-2025 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/4880849/18914773/ACTA+JGL+21+23122025.pdf/e812c698-22be-4487-a438-1be132abcd3d) | JGL2025000021 |

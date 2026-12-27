@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43077"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/masdebarberans/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 63
+paraules: 109
 extraccio: "html"
 motor: "6"
 ---
@@ -54,3 +54,8 @@ motor: "6"
 - [Descarrega Ord_21](https://seu-e.cat/documents/1985868/2485514/Ord_21/ba024d4b-238b-464d-94e1-9370ae879153)
 
 - [Descarrega Ord_22](https://seu-e.cat/documents/1985868/2485514/Ord_22/af7253d9-c9ee-4466-8b3d-a080158c0920)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22351167) | True |
+| Ordenances fiscals per a l'any 2025 | 2024-12-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18356348) | True |

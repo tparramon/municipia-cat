@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/castellvidelamarca/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 191,
   "amb_text": 100,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 91,
   "pagines": 1804,
-  "ocr": 8
+  "ocr": 8,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-a7625b",
@@ -2383,25 +2385,6 @@
    "fitxa": null
   },
   {
-   "id": "AP-2016-7474a6",
-   "titol": "Acta del Ple ordinària del 26 de febrer de 2016",
-   "data": "2016-02-26",
-   "url": "https://media.seu-e.cat/acteca/806540003/2016/30e45e7e-d6d3-43ee-a337-f1017083edae/PLE%20ACTA%202016.02.26.zip",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/806540003/2016/30e45e7e-d6d3-43ee-a337-f1017083edae/PLE%20ACTA%202016.02.26.zip (https://media.seu-e.cat/acteca/806540003/2016/30e45e7e-d6d3-43ee-a337-f1017083edae/PLE%20ACTA%202016.02.26.zip: ZIP que no sabem llegir a https://media.seu-e.cat/actec",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
    "id": "AP-2016-81292f",
    "titol": "Acta del Ple ordinària del 26 de febrer de 2016",
    "data": "2016-02-26",
@@ -2414,6 +2397,25 @@
    "extraccio": null,
    "estat": "error",
    "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/806540003/2016/8da3b713-938d-4378-a286-c32e45d23fa1/PLE%20ACTA%202016.02.26.zip (https://media.seu-e.cat/acteca/806540003/2016/8da3b713-938d-4378-a286-c32e45d23fa1/PLE%20ACTA%202016.02.26.zip: ZIP que no sabem llegir a https://media.seu-e.cat/actec",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2016-7474a6",
+   "titol": "Acta del Ple ordinària del 26 de febrer de 2016",
+   "data": "2016-02-26",
+   "url": "https://media.seu-e.cat/acteca/806540003/2016/30e45e7e-d6d3-43ee-a337-f1017083edae/PLE%20ACTA%202016.02.26.zip",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/806540003/2016/30e45e7e-d6d3-43ee-a337-f1017083edae/PLE%20ACTA%202016.02.26.zip (https://media.seu-e.cat/acteca/806540003/2016/30e45e7e-d6d3-43ee-a337-f1017083edae/PLE%20ACTA%202016.02.26.zip: ZIP que no sabem llegir a https://media.seu-e.cat/actec",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

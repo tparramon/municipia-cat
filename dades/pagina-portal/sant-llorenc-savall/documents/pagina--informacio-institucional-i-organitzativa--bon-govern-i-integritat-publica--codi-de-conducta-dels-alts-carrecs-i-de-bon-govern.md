@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santllorencsavall/govern-obert-i-transparencia/in
 data: "2026-11-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 59
+paraules: 104
 extraccio: "html"
 motor: "6"
 ---
@@ -20,3 +20,7 @@ Consulteu el seu contingut en els documents adjunts.
 - [Descarrega Codi de Conducta dels alts càrrecs](https://seu-e.cat/documents/3032463/3465318/Codi+de+Conducta+dels+alts+c%C3%A0rrecs/f4db58fd-2674-4854-afd4-b50d277d4088)
 
 - [Descarrega Guia per a l'aplicació del Codi de Conducta dels alts càrrecs](https://seu-e.cat/documents/3032463/3465318/Guia+per+a+l%27aplicaci%C3%B3+del+Codi+de+Conducta+dels+alts+c%C3%A0rrecs/99aecb0f-e0ce-47bf-a367-f3f0e710b42a)
+
+| RESUM | DATA_PUB | ENLLAÇ | ES_VIGENT |
+| --- | --- | --- | --- |
+| Codi de conducta i la guia per a l'aplicació del model del Codi de conducta dels alts càrrecs de l'Ajuntament | 2022-11-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14222891) |  |

@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 63
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 - Informes d'autoavaluació del cumpliment de transparència seguint la metodologia definida per l Xarxa de Governs Oberts de Catalunya i, per cada indicador, té en compte les variables relatives al contingut i l'actualització:
 

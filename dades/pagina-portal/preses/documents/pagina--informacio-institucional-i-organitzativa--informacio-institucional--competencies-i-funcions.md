@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 2947
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Les competències i les funcions dels Ens (Ajuntaments) Locals, deriven de diferents textos legals, els quals habiliten a les entitats per a que exerceixin les seves funcions d’acord amb la Llei i el bé comú.
 

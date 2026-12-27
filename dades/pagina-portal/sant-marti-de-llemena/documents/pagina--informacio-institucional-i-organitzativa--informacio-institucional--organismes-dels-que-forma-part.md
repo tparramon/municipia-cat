@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17172"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/santmartidellemena/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
-data: "2026-11-17"
+data: "2026-12-18"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 248
+paraules: 402
 extraccio: "html"
 motor: "6"
 ---
@@ -32,3 +32,10 @@ El Ple d'aquest Ajuntament, en sessió extraordinària del 10 de juliol de 2023,
 7è. Nomenar representant de la corporació a l’Assemblea de l’ADF el primer Tinent d’Alcaldia, Sr. Rudolf van der Haar.
 
 8è. Nomenar representant de la corporació al CILMA (Consell d’Iniciatives Locals per al Medi Ambient de les comarques de Girona) el primer Tinent d’Alcaldia, Sr. Rudolf van der Haar i com a substituta l’Alcaldessa, Sra. Dolors Navarro Pou.
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 1717290004 | Ajuntament de Sant Martí de Llémena |
+| Consorci de Benestar Social Gironès-Salt | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9825160009 | 1717290004 | Ajuntament de Sant Martí de Llémena |
+| Consorci del Ter | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9814030008 | 1717290004 | Ajuntament de Sant Martí de Llémena |
+| Mancomunitat de la Vall de Llémena | Mancomunitats | Municipi participa en mancomunitat | participa en mancomunitat: | 4 | 9012900000 | 1717290004 | Ajuntament de Sant Martí de Llémena |

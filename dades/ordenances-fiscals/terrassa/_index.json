@@ -1,0 +1,654 @@
+{
+ "municipi": {
+  "ine": "08279",
+  "nom": "Terrassa",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "http://www.terrassa.cat",
+  "slug_portal": null
+ },
+ "font": {
+  "datasets": [
+   "agn-n-ordenances-fiscals"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "portal": "https://seu-e.cat/ca/web/terrassa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 3,
+  "exercicis": [
+   2025,
+   2026,
+   2027
+  ],
+  "pagines": 301,
+  "publicacions": 15,
+  "publicacions_text": 14,
+  "amb_text": 14
+ },
+ "exercicis": [
+  2025,
+  2026,
+  2027
+ ],
+ "documents": [
+  {
+   "id": "OF-2024-884fb1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2024-11-07",
+   "url": "http://bop.diba.cat/anunci/3694502",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3694502",
+   "fitxer": "documents/OF-2024-884fb1.md",
+   "pagines": 1,
+   "paraules": 109,
+   "sha256": "bc06a39db22e50cd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18373657",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-21b5ea",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Tarifes i els corresponents suplements del servei del taxi (BOPB 0)",
+   "data": "2024-12-30",
+   "url": "http://bop.diba.cat/anunci/3714161",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714161",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 832,
+   "sha256": "a73c60a9690b6a5b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18373657",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Tarifes i els corresponents suplements del servei del taxi",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-0a5da8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, Ordenança general de preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2024-12-31",
+   "url": "http://bop.diba.cat/anunci/3716886",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3716886",
+   "fitxer": "documents/OF-2024-0a5da8.md",
+   "pagines": 143,
+   "paraules": 69767,
+   "sha256": "005856aa94aee8d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "Document gran (143 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 142,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18373657",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-TAULES",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IAE": [
+      "2.2"
+     ],
+     "OGGIR": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "3.37"
+     ],
+     "TX-TAULES": [
+      "1"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.19"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, Ordenança general de preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-4b1485",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Tarifes dels títols de transport T-25, T-Blanca, bitllet senzill, T-Hospital i T-Comerç (BOPB 0)",
+   "data": "2025-01-20",
+   "url": "http://bop.diba.cat/anunci/3721257",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3721257",
+   "fitxer": "documents/OF-2025-4b1485.md",
+   "pagines": 2,
+   "paraules": 531,
+   "sha256": "80352be803eb2888",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18373657",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "Tarifes dels títols de transport T-25, T-Blanca, bitllet senzill, T-Hospital i T-Comerç",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-1478c2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF 1.3, preus públics - Annex 8 (BOPB 0)",
+   "data": "2025-03-04",
+   "url": "http://bop.diba.cat/anunci/3739508",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3739508",
+   "fitxer": "documents/OF-2025-1478c2.md",
+   "pagines": 1,
+   "paraules": 126,
+   "sha256": "6df2d7631bf7129f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18373657",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF 1.3, preus públics — Annex 8",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-5ceed1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF 1.3, preus públics - Annex 8 (BOPB 0)",
+   "data": "2025-04-23",
+   "url": "http://bop.diba.cat/anunci/3760996",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3760996",
+   "fitxer": "documents/OF-2025-5ceed1.md",
+   "pagines": 14,
+   "paraules": 5797,
+   "sha256": "36f81277d9e4e51e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18373657",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM",
+     "TX-TAULES",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF 1.3, preus públics — Annex 8",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-92bd5a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 1.3, preus públics per l'ús comú especial d'instal·lacions solars fotovoltaiques municipals, per part de les comunitats energètiques locals - Annex 15 (BOPB 0)",
+   "data": "2025-05-07",
+   "url": "http://bop.diba.cat/anunci/3766183",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3766183",
+   "fitxer": "documents/OF-2025-92bd5a.md",
+   "pagines": 1,
+   "paraules": 156,
+   "sha256": "331185fa341311f7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18373657",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 1.3, preus públics per l'ús comú especial d'instal·lacions solars fotovoltaiques municipals, per part de les comunitats energètiques locals — Annex 15",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-514c18",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 26 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-11-05",
+   "url": "http://bop.diba.cat/anunci/3851251",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3851251",
+   "fitxer": "documents/OF-2025-514c18.md",
+   "pagines": 1,
+   "paraules": 109,
+   "sha256": "4eb3b6324207744d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576201",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 26 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2025-316d0d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 26 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3880916",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880916",
+   "fitxer": "documents/OF-2025-316d0d.md",
+   "pagines": 235,
+   "paraules": 55786,
+   "sha256": "60bd11d055b4e400",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (235 pàgines). S'ha transcrit el que fa referència a Terrassa (pàg. 1–10, 18–19, 21–22, 36–38, 41–43, 45–52, 69–70, 81–82, 88–89, 96–104, 112–113, 131–132, 137–140, 142–144, 147–149, 153–163, 165–166, 168–175, 180–182, 185–186, 188–195, 199–201, 203–204, 210–211, 214–215, 220–221, 223–225, 228–229, 231–235); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–10, 18–19, 21–22, 36–38, 41–43, 45–52, 69–70, 81–82, 88–89, 96–104, 112–113, 131–132, 137–140, 142–144, 147–149, 153–163, 165–166, 168–175, 180–182, 185–186, 188–195, 199–201, 203–204, 210–211, 214–215, 220–221, 223–225, 228–229, 231–235",
+   "pagines_text": 112,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576201",
+   "classificacio": {
+    "codis": [
+     "ICIO",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-ACTIVITATS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "2.5"
+     ],
+     "OGGIR": [
+      "1.1"
+     ],
+     "TX-CEMENTIRI": [
+      "3.30"
+     ],
+     "TX-ACTIVITATS": [
+      "3.31"
+     ],
+     "TX-TAULES": [
+      "1",
+      "3.15",
+      "3.29"
+     ],
+     "TX-PARADES": [
+      "3.10",
+      "3.24"
+     ],
+     "TX-ESPORTS": [
+      "3.27",
+      "3.8"
+     ],
+     "TX-ANIMALS": [
+      "3.15",
+      "3.34"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.18",
+      "3.19",
+      "3.21",
+      "3.29"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "3.23"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 26 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-6c2026",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Tarifes i els corresponents suplements del servei del taxi (BOPB 0)",
+   "data": "2026-01-12",
+   "url": "http://bop.diba.cat/anunci/3884344",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3884344",
+   "fitxer": "documents/OF-2026-6c2026.md",
+   "pagines": 4,
+   "paraules": 1254,
+   "sha256": "edbfa25eccce5100",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576201",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Tarifes i els corresponents suplements del servei del taxi",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-709382",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic pel títol propi T-25, targeta multiviatges de 25 viatges (BOPB 0)",
+   "data": "2026-01-13",
+   "url": "http://bop.diba.cat/anunci/3884636",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3884636",
+   "fitxer": "documents/OF-2026-709382.md",
+   "pagines": 2,
+   "paraules": 514,
+   "sha256": "91b067d668b307ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576201",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic pel títol propi T-25, targeta multiviatges de 25 viatges",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-72f764",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics pels títols del servei de transport públic urbà de viatgers (BOPB 0)",
+   "data": "2026-01-13",
+   "url": "http://bop.diba.cat/anunci/3884606",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3884606",
+   "fitxer": "documents/OF-2026-72f764.md",
+   "pagines": 5,
+   "paraules": 1478,
+   "sha256": "bba50c0003908627",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576201",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics pels títols del servei de transport públic urbà de viatgers",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-268ad1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 3.25, taxa per la prestació de serveis en els centres docents de titularitat municipal (BOPB 0)",
+   "data": "2026-04-29",
+   "url": "http://bop.diba.cat/anunci/3933686",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3933686",
+   "fitxer": "documents/OF-2026-268ad1.md",
+   "pagines": 1,
+   "paraules": 136,
+   "sha256": "a95bf59ced5216c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576201",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "3.25"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.25, taxa per la prestació de serveis en els centres docents de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-e1c693",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 3.25, taxa per la prestació de serveis en els centres docents de titularitat municipal (BOPB 0)",
+   "data": "2026-06-11",
+   "url": "http://bop.diba.cat/anunci/3956631",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3956631",
+   "fitxer": "documents/OF-2026-e1c693.md",
+   "pagines": 12,
+   "paraules": 6611,
+   "sha256": "a882e03be2e7986e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576201",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "3.25"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3.25, taxa per la prestació de serveis en els centres docents de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-62eb06",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2026-11-04",
+   "url": "http://bop.diba.cat/anunci/4011055",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011055",
+   "fitxer": "documents/OF-2026-62eb06.md",
+   "pagines": 1,
+   "paraules": 109,
+   "sha256": "054e0d1fb54ef02d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437872",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  }
+ ]
+}

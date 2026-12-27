@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43082"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/elmasroig/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-12"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 893
+paraules: 1361
 extraccio: "html"
 motor: "6"
 ---
@@ -43,3 +43,32 @@ motor: "6"
 | Llista provisional admesos i exclosos auxiliar administratiu concurs |  |  |  |  | [Llista provisonal aux adm concurs](https://seu-e.cat/documents/1192941/0/Llista+provisonal+aux+adm+concurs/c14b603f-3e60-4967-b998-566151ee9341) |  |  |  |  |  |  |  |  |  |  |
 | Llista provisional admesos i exlosos auxiliar adninistratiu concurs oposició |  |  |  |  | [Llista provisonal aux adm concurs opo](https://seu-e.cat/documents/1192941/0/Llista+provisonal+aux+adm+concurs+opo/22dcbf78-7f74-4bc2-a6f7-1d1365e3da72) |  |  |  |  |  |  |  |  |  |  |
 | Llista admesos i exclosos procés selecció operari serveis múltiples (brigada) |  |  |  |  | [Llista admesos i exclosos agutzil](https://seu-e.cat/documents/1192941/0/Llista+admesos+i+exclosos+agutzil/e0d1487b-b463-4bc8-b856-92133029b76b) |  |  |  |  |  |  |  |  |  |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
+| --- | --- | --- | --- | --- |
+| Borsa de treball de places d'Administratiu. Ampliació | 2026-02-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20793117) | 2026-02-16T00:00:00 | 2026-01-14T00:00:00 |
+| Borsa de treball de places de Peó de serveis | 2026-02-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20943974) | 2026-02-13T00:00:00 | 2026-02-02T00:00:00 |
+| Borsa de treball de places d'Administratiu | 2025-09-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19695715) | 2025-09-02T00:00:00 | 2025-08-05T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2025-08-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19695720) | 2025-08-18T00:00:00 | 2025-08-05T00:00:00 |
+| Borsa de treball de places d'Operari de neteja | 2025-06-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19523840) | 2025-06-19T00:00:00 | 2025-06-07T00:00:00 |
+| Borsa de treball de places d'Operari de neteja | 2025-04-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19280835) | 2025-04-14T00:00:00 | 2025-04-24T00:00:00 |
+| 1 plaça de Peó serveis | 2024-11-12T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436200) | 2024-11-12T00:00:00 | 2024-08-22T00:00:00 |
+| 1 plaça de Netejador | 2024-09-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436186) | 2024-09-04T00:00:00 | 2024-05-24T00:00:00 |
+| 2 places d'Agent cívic | 2024-07-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17877510) | 2024-07-29T00:00:00 | 2027-09-30T00:00:00 |
+| Borsa de treball de places de Subaltern serveis (brigada) | 2024-05-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17427745) | 2024-05-15T00:00:00 | 2024-05-25T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2023-05-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436164) | 2023-05-03T00:00:00 | 2023-04-26T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2023-05-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436178) | 2023-05-03T00:00:00 | 2023-04-26T00:00:00 |
+| 1 plaça de Subaltern serveis | 2023-05-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436196) | 2023-05-02T00:00:00 | 2023-02-28T00:00:00 |
+| 1 plaça de Peó de serveis i manteniment. Programa Formació i Treball (Línia ACOL) | 2023-02-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/14848109) | 2023-02-02T00:00:00 | 2023-02-07T00:00:00 |
+| 1 plaça de Monitor menjador | 2022-12-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13436192) | 2022-12-14T00:00:00 |  |
+| Borsa de treball de places d'Operari de serveis múltiples | 2021-06-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11869720) | 2021-06-09T00:00:00 | 2022-09-11T00:00:00 |
+| 2 places d'Agent cívic | 2021-06-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11815199) | 2021-06-02T00:00:00 | 2022-09-30T00:00:00 |
+| Borsa de treball de places de Monitor de menjador | 2021-03-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/11302501) | 2021-03-30T00:00:00 | 2021-03-04T00:00:00 |
+| Borsa de treball de places de Personal de neteja | 2020-10-26T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10760560) | 2020-10-26T00:00:00 | 2022-10-30T00:00:00 |
+| 1 plaça de Peó ajudant agutzil, Programa de Garantia Juvenil | 2019-10-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9307083) | 2019-10-14T00:00:00 | 2019-10-31T00:00:00 |
+| Borsa de treball de places de Peó de serveis | 2019-06-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8884366) | 2019-06-05T00:00:00 | 2019-05-30T00:00:00 |
+| Borsa de treball de places d'Auxiliar administratiu | 2018-04-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7735353) | 2018-04-25T00:00:00 | 2018-04-20T00:00:00 |
+| 1 plaça de Secretari interventor de l'Agrupació del Masroig - Bellmunt del Priorat | 2018-03-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7544557) | 2018-03-20T00:00:00 | 2018-03-05T00:00:00 |
+| Borsa de treball de places de Personal de neteja | 2017-07-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/7189716) | 2017-07-28T00:00:00 | 2019-05-30T00:00:00 |
+| 1 plaça de Secretari Interventor | 2017-05-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6843314) | 2017-05-25T00:00:00 | 2017-04-03T00:00:00 |
+| 1 plaça d'Auxiliar administratiu | 2017-02-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/6826360) | 2017-02-03T00:00:00 | 2017-02-17T00:00:00 |

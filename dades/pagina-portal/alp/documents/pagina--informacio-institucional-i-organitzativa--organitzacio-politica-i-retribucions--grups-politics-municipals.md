@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "17006"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/alp/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-data: "2026-12-14"
+data: "2026-12-25"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 251
+paraules: 311
 extraccio: "html"
 motor: "6"
 ---
@@ -34,3 +34,9 @@ Actuarà com a portaveu Glòria Rigola i portaveu suplent Rafael Molina.
 | Grup polític | Portaveu | Web | Indemnitzacions | Documents | Més informació | Prioritat |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | EC – Sr. Carles Adserà Guillen – Sr. Tomàs Pous Segarra – Sr. Igor Roig Gutierrez – Sra. Maria Tiana Belil ERC-AM – Sr. Jordi Solergibert OrtS JXCAT – Sr. Ramon Moliner Serra – Sr. Miquel Puig Antolin – Sra. Maria de Fatima Zanbot Coronado – Sr. Salvador Vilalta Teixido |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2025-05-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15929963) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2023-08-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9095416) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2015-08-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6147218) | False |

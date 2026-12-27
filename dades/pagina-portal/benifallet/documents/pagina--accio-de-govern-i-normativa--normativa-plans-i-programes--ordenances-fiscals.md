@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43025"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/benifallet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 327
+paraules: 373
 extraccio: "html"
 motor: "6"
 ---
@@ -40,3 +40,8 @@ motor: "6"
 | Ordenances Fiscals. Any 2007 | 22-11-2006 | [https://cido.diba.cat/normativa_local/179827/ordenances-fiscals-per-a-lany-2006-ajuntament-de-benifallet](https://cido.diba.cat/normativa_local/179827/ordenances-fiscals-per-a-lany-2006-ajuntament-de-benifallet) |
 | Ordenances Fiscals. Any 2006 | 19-11-2005 | [https://cido.diba.cat/normativa_local/179827/ordenances-fiscals-per-a-lany-2006-ajuntament-de-benifallet](https://cido.diba.cat/normativa_local/179827/ordenances-fiscals-per-a-lany-2006-ajuntament-de-benifallet) |
 | Ordenances Fiscals. Any 2005 | 31-12-2004 | [https://cido.diba.cat/normativa_local/145578/ordenances-fiscals-per-a-lany-2005-ajuntament-de-benifallet](https://cido.diba.cat/normativa_local/145578/ordenances-fiscals-per-a-lany-2005-ajuntament-de-benifallet) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2026 | 2026-09-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21472578) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-08-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18684601) | True |

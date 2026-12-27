@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santmartidellemena/govern-obert-i-transparencia/i
 data: "2025-01-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 158
+paraules: 241
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,7 @@ motor: "6"
 | Representant del responsable: | Dolors Navarro Pou |
 | Delegat de protecció de dades: | Servei d’Assistència i Cooperació als Municipis de la Diputació de Girona |
 | Dades de contacte: | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection) |
+
+| DPD | EMAIL_CONTACTE | TELEFON_CONTACTE | ADRECA_POSTAL | FUNCIONS |
+| --- | --- | --- | --- | --- |
+| Govern Obert (Diputació de Girona) | protecciodedades@ddgi.cat | 972 185 205 | Pujada de Sant Martí, 4-5, 17004 Girona | El DPD assessora i supervisa el compliment del RGPD, dona suport en les avaluacions d’impacte, actua com a punt de contacte amb l’APDCAT/AEPD, col·labora en la gestió de bretxes de seguretat i impulsa la formació i conscienciació del personal. |

@@ -1,0 +1,108 @@
+{
+ "municipi": {
+  "ine": "43120",
+  "nom": "Querol",
+  "comarca": "Alt Camp",
+  "provincia": "Tarragona",
+  "web": "https://querol.cat",
+  "slug_portal": "querol"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/querol/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 5,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CT-2023-e69657",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2023-09-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230913&anyp=2023&num=07895&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230913&anyp=2023&num=07895&v=i",
+   "fitxer": "documents/CT-2023-e69657.md",
+   "pagines": 1,
+   "paraules": 282,
+   "sha256": "8b45df9e096d8678",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15784098"
+  },
+  {
+   "id": "CT-2023-36e15e",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPT 0)",
+   "data": "2023-09-07",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230907&anyp=2023&num=07804&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230907&anyp=2023&num=07804&v=i",
+   "fitxer": "documents/CT-2023-36e15e.md",
+   "pagines": 1,
+   "paraules": 271,
+   "sha256": "a84b4a7aa48f948c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15784098"
+  },
+  {
+   "id": "CT-2023-a86f7d",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Junta de Govern Local, tinències d'Alcaldia i regidories (BOPT 0)",
+   "data": "2023-07-14",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230714&anyp=2023&num=05951&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230714&anyp=2023&num=05951&v=i",
+   "fitxer": "documents/CT-2023-a86f7d.md",
+   "pagines": 2,
+   "paraules": 512,
+   "sha256": "9f6f698fd7adbadd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15784098"
+  },
+  {
+   "id": "CT-2022-cc3267",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2022-08-08",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220808&anyp=2022&num=06855&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20220808&anyp=2022&num=06855&v=i",
+   "fitxer": "documents/CT-2022-cc3267.md",
+   "pagines": 1,
+   "paraules": 152,
+   "sha256": "75066b05964c156b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/13855884"
+  }
+ ]
+}

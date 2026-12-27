@@ -4,7 +4,7 @@
   "nom": "Sudanell",
   "comarca": "Segrià",
   "provincia": "Lleida",
-  "web": "http://www.sudanell.cat",
+  "web": "https://www.sudanell.cat",
   "slug_portal": "sudanell"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/sudanell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -337,17 +337,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20593139",
    "classificacio": {
     "codis": [
-     "TX-AUTOTAXI"
+     "PP-GENERAL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
-    "numeros": {
-     "TX-AUTOTAXI": [
-      "8"
-     ]
-    },
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
@@ -533,8 +528,7 @@
     "codis": [
      "TX-RESIDUS",
      "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-AUTOTAXI"
+     "TX-AIGUA"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -549,9 +543,6 @@
      ],
      "TX-AIGUA": [
       "11"
-     ],
-     "TX-AUTOTAXI": [
-      "8"
      ]
     },
     "exercici": 2026,

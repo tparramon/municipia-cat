@@ -4,7 +4,7 @@
   "nom": "Àger",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://ager.cat",
+  "web": "https://ager.cat",
   "slug_portal": "ager"
  },
  "font": {
@@ -269,24 +269,24 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 130,
+  "total": 131,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 130,
-  "documents_text": 126,
+  "documents": 131,
+  "documents_text": 127,
   "sense_text": 0,
   "errors": 3,
-  "paraules": 1138471,
+  "paraules": 1138903,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3615
+  "pagines_pdf": 3616
  },
  "documents": [
   {
@@ -309,25 +309,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b21f8f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1b4804",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25002",
-   "titol": "Anunci consulta cens electoral",
-   "url": "https://ager.eadministracio.cat/preview-document/d5938b81-aa4c-4d2b-919b-c256c21a52a0",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/ed74f8d8-b4da-4b00-8bc2-eea18f1bda8a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 353,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d378d3d016ca0e7c2c837c24d306eea82150f41965666b0b505b8e3b15b392fc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1b4804.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--adc1a8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -347,6 +328,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--adc1a8.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1b4804",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25002",
+   "titol": "Anunci consulta cens electoral",
+   "url": "https://ager.eadministracio.cat/preview-document/d5938b81-aa4c-4d2b-919b-c256c21a52a0",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/ed74f8d8-b4da-4b00-8bc2-eea18f1bda8a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 353,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d378d3d016ca0e7c2c837c24d306eea82150f41965666b0b505b8e3b15b392fc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1b4804.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f5c378",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -364,26 +364,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f5c378.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a815ab",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25002",
-   "titol": "20260123_433-22-25 EIIP Adequció accés i aparcament de la Pertusa_signat",
-   "url": "https://ager.eadministracio.cat/preview-document/a5e6c3bd-18b2-492f-88e9-e755881291b5",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/7554cd63-158a-48c7-9f96-b44aff42a6a4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 9156,
-   "pagines": 30,
-   "extraccio": "mixt",
-   "sha256": "0a95744a0b6306f43363e46b0b8c154ae923c642c9f45e5ce46c73bd9f1dab88",
-   "format": "pdf",
-   "avisos": "7 de 30 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a815ab.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8ebb6f",
@@ -406,6 +386,26 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8ebb6f.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a815ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25002",
+   "titol": "20260123_433-22-25 EIIP Adequció accés i aparcament de la Pertusa_signat",
+   "url": "https://ager.eadministracio.cat/preview-document/a5e6c3bd-18b2-492f-88e9-e755881291b5",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/7554cd63-158a-48c7-9f96-b44aff42a6a4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9156,
+   "pagines": 30,
+   "extraccio": "mixt",
+   "sha256": "0a95744a0b6306f43363e46b0b8c154ae923c642c9f45e5ce46c73bd9f1dab88",
+   "format": "pdf",
+   "avisos": "7 de 30 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a815ab.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--92c89a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -424,25 +424,6 @@
    "avisos": "5 de 279 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--92c89a.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c248c9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25002",
-   "titol": "20251204_PL_TOTAL 0163A07_red",
-   "url": "https://ager.eadministracio.cat/preview-document/d31f0996-7007-4c1b-9f8f-8fed21391912",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/c082913e-c19b-47cc-8267-87f254a60b52/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2596,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "85c03a4ee282511142cdb8109fa743aa6c3975e69e0df39c059bbdbaaedb3963",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c248c9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f294ff",
@@ -464,6 +445,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f294ff.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c248c9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25002",
+   "titol": "20251204_PL_TOTAL 0163A07_red",
+   "url": "https://ager.eadministracio.cat/preview-document/d31f0996-7007-4c1b-9f8f-8fed21391912",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/c082913e-c19b-47cc-8267-87f254a60b52/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2596,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "85c03a4ee282511142cdb8109fa743aa6c3975e69e0df39c059bbdbaaedb3963",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c248c9.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b8a60",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -482,25 +482,6 @@
    "avisos": "35 de 58 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b8a60.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--77a28f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25002",
-   "titol": "Anunci BOP",
-   "url": "https://ager.eadministracio.cat/preview-document/958aafe0-daaa-4e46-b706-e357c90a3dae",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/8767fde9-1542-48f3-a2bc-5a7120e1b00a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 272,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "cc6a05b2050dd480f875802b2e0a010814946e37995366f0b340dc2dfefef2ce",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--77a28f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b10533",
@@ -2990,6 +2971,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0427d6.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--77a28f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25002",
+   "titol": "Anunci BOP",
+   "url": "https://ager.eadministracio.cat/preview-document/958aafe0-daaa-4e46-b706-e357c90a3dae",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/8767fde9-1542-48f3-a2bc-5a7120e1b00a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 272,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cc6a05b2050dd480f875802b2e0a010814946e37995366f0b340dc2dfefef2ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--77a28f.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--5c1cc8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -3036,6 +3036,25 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--b28887",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25002",
+   "titol": "Anunci BOP",
+   "url": "https://ager.eadministracio.cat/preview-document/916d0bdb-8ed4-4c12-92c2-f1445f6b07c3",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/80b3e32a-6b25-41c3-bbf9-ea0bedadaa50/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 432,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3ce5aa67063ed1d3dc185b405c40a47438717967a1545c273657fd861c3c6f28",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--b28887.md"
   }
  ],
  "pendents": 3

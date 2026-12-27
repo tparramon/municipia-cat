@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17101"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/massanes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
-data: "2026-11-17"
+data: "2026-12-18"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 392
+paraules: 451
 extraccio: "html"
 motor: "6"
 ---
@@ -42,3 +42,7 @@ Per conèixer el representant de la corporació en els òrgans anomenats podeu c
 | Associació de Municipis per la Independència (AMI) | Associació | [Web de l'ens](https://www.municipisindependencia.cat/) | Municipi participa en Comunitat de municipis |  |
 | Associació de Municipis I Comarques (ACM) | Associació | [Web de l'ens](https://seu-e.cat/ca/web/massanes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/www.acm.cat) | Municipi participa en consorci |  |
 | Agrupacions de Defensa Forestal (ADF) | Agrupació | [Web de l'ens](https://sfadf.org/adfs-de-catalunya/) | Municipi participa en agrupació municipal |  |
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 1710190004 | Ajuntament de Massanes |

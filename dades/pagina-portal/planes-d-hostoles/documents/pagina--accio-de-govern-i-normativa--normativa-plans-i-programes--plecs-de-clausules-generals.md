@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/lesplanesdhostoles/govern-obert-i-transparencia/a
 data: "2026-09-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 55
+paraules: 52
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 Coneix les diferents plecs de clàusules de les licitacions de l'ajuntament de Les Planes d'Hostoles
 
@@ -26,5 +26,3 @@ Coneix les diferents plecs de clàusules de les licitacions de l'ajuntament de L
 - [Plec de clàusules administratives](https://contractaciopublica.gencat.cat/ecofin_pscp/AppJava/portalfileretrieving.pscp?reqCode=retrieveFile&docHash=dcb3c3182928fac7326fd77f98329b41&fileId=29266632&capId=8211228&idTS=29265706)
 
 - [Plec de prescripcions tècniques](https://contractaciopublica.gencat.cat/ecofin_pscp/AppJava/portalfileretrieving.pscp?reqCode=retrieveFile&docHash=ab1e6469fe5b19c4c55e4f3e2f0ce675&fileId=29266656&capId=8211228&idTS=29265706)
-
-[Indicadors de transparència](https://seu-e.cat/ca/web/lesplanesdhostoles/indicadors-de-transparencia)

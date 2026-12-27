@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 42
 extraccio: "html"
-motor: "3"
+motor: "6"
 ---
 L'Ajuntament del Pla del Penedès té subscrit un contracte amb CATVL 97, SLU (empresa de comunicació), pel qual aquesta empresa realitza la redacció del butlletí municipal en paper "La Font de l'Esteve" i dels serveis de comunicació relacionats amb la pàgina web.

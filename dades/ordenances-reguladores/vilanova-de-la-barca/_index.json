@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/vilanovadelabarca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 99,
-  "amb_text": 98,
-  "sense_document": 1,
+  "amb_text": 99,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 281,
-  "ocr": 1
+  "pagines": 282,
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-9a5e2b",
@@ -582,19 +584,19 @@
    "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Mesures tributàries (TA 0)",
    "data": "2020-04-02",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=244974&idens=2525420002",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'anunci és al tauler electrònic (aplicació JavaScript): cal un adaptador per llegir l'edicte.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/f8320e75-3b9f-4f64-9a82-e2ec34ab85f2/info?ens=2525420002",
+   "fitxer": "documents/OR-2020-9de834.md",
+   "pagines": 1,
+   "paraules": 615,
+   "sha256": "2b6b9a89cfe7c093",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/10002466"
   },
   {
    "id": "OR-2020-0bb475",

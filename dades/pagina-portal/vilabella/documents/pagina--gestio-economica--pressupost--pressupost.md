@@ -6,10 +6,10 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "43165"
 titol: "Pressupost"
 url: "https://seu-e.cat/ca/web/vilabella/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
-data: "2026-01-15"
+data: "2026-12-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 112
+paraules: 131
 extraccio: "html"
 motor: "6"
 ---
@@ -34,3 +34,5 @@ motor: "6"
 - [Descarrega Anunci aprovació inicial del pressupost de l'exercici 2026](https://seu-e.cat/documents/1118017/0/Anunci+aprovaci%C3%B3+inicial+del+pressupost+de+l%27exercici+2026/6bb3a72c-e88c-4510-ab53-333383fea7e8)
 
 - [Descarrega Anunci Aprovació definitiva del pressupost general i la plantilla municipal de l'Ajuntament de Vilabella per l'exercici 2026](https://seu-e.cat/documents/1118017/0/Anunci+Aprovaci%C3%B3+definitiva+del+pressupost+general+i+la+plantilla+municipal+de+l%27Ajuntament+de+Vilabella+per+l%27exercici+2026/b4b67689-cf38-4e5e-974b-a32c9e2d66e9)
+
+- [Descarrega Anunci d'aprovació inicial del pressupost general i la plantilla municipal de l'Ajuntament de Vilabella per l'exercici 2027](https://seu-e.cat/documents/1118017/0/Anunci+d%27aprovaci%C3%B3+inicial+del+pressupost+general+i+la+plantilla+municipal+de+l%27Ajuntament+de+Vilabella+per+l%27exercici+2027/9a71579d-2624-4fdc-8086-5fa48af571ad)
