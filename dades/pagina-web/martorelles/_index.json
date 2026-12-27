@@ -10,52 +10,132 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-    "url": "https://www.martorelles.cat/ajuntament/administracio-i-economia/informacio-economica/contractacio-i-convenis"
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/accio-i-pla-de-govern/plans-projectes-campanyes-programes"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "https://www.martorelles.cat/ajuntament/administracio-i-economia/informacio-economica/221-ordenances-fiscals"
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.martorelles.cat/ajuntament/serveis/serveis-municipals/arxiu-municipal-de-martorelles-ammar-.html"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-    "url": "https://www.martorelles.cat/ajuntament/administracio-i-economia/informacio-economica/subvencions-i-ajuts"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/ple-municipal/ple-del-dia-16032026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/ple-municipal/ple-del-dia-30112026.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/junta-govern-local-i-decrets-dalcaldia"
    },
    {
     "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-    "url": "https://www.martorelles.cat/ajuntament/administracio-i-economia/anuncis-edictes/anuncis-urbanisme"
+    "url": "https://www.martorelles.cat/ambits/medi-ambient-territori/pla-dordenacio-urbanistica-municipal"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-    "url": "https://www.martorelles.cat/ajuntament/administracio-i-economia/convocatories-de-personal"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/resolucions-judicials-procediments-judicials"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "https://www.martorelles.cat/ajuntament/administracio-i-economia/normativa-ordenances-i-reglaments"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/ple-municipal"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/organigrama-del-govern-municipal"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/8-consistori/regidors-i-regidores/marc-candela-i-callado.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/accio-i-pla-de-govern/pla-estrategic-pam-programa-dactuacio-municipal"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/esther-torres-rodriguez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/maria-del-carmen-villarrazo-ruiz.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/octavi-mill-perez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/roger-parera-roca.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/andreu-monzo-garza.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/anna-nogueres-vallbona.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/daniel-monserrat-vargas.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/gerard-del-cano-grane.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/monica-utrilla-montserrat.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes/remei-verjuan-clavero.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/regidories/regidoria-de-participacio.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/carrecs-electes"
+   },
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://www.martorelles.cat/ajuntament/429-participacio/eleccions-resultats-electorals-cens-electoral-referendums"
+   },
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://www.martorelles.cat/ajuntament/429-participacio/processos-participatius"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.martorelles.cat/ajuntament/consistori/comissions-municipals"
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 69,
+  "total": 70,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 69,
-  "documents_text": 57,
+  "documents": 70,
+  "documents_text": 58,
   "sense_text": 1,
   "errors": 11,
-  "paraules": 144320,
+  "paraules": 144552,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 331
+  "pagines_pdf": 332
  },
  "documents": [
   {
@@ -1727,7 +1807,28 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e694f7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--42d9b8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+   "ine": "08115",
+   "titol": "Anunci al BOPB",
+   "url": "https://www.martorelles.cat/media/repository/ajuntament/Plans_i_programes/2391_2026_EscolaSimeo_Reforma_Anunci.pdf",
+   "data": null,
+   "pdf": "https://www.martorelles.cat/media/repository/ajuntament/Plans_i_programes/2391_2026_EscolaSimeo_Reforma_Anunci.pdf",
+   "dins_de": "https://www.martorelles.cat/ajuntament/consistori/accio-i-pla-de-govern/plans-projectes-campanyes-programes/projecte-reforma-integral-de-la-cuina-i-lequipament-de-lescola-simeo-rabasa.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 232,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cebdbd487821fce28a817a5d7532a09e87df1dec1887ec041f247215c3ea6d93",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--42d9b8.md"
   }
  ],
- "pendents": 0
+ "pendents": 179,
+ "en_curs": true
 }

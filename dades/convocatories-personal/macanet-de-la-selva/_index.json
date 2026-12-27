@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 529,
-  "amb_text": 507,
+  "total": 531,
+  "amb_text": 509,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 17,
-  "pagines": 2618,
+  "pagines": 2628,
   "ocr": 2,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-d2d9fa",
@@ -10589,6 +10589,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2015-26ba6b",
+   "titol": "1 plaça de Peó jardiner — Bases específiques. Convocatòria. Temari (BOPG 37)",
+   "data": "2015-02-24",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/37/20153701969.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/37/20153701969.pdf",
+   "fitxer": "documents/CP-2015-26ba6b.md",
+   "pagines": 7,
+   "paraules": 2354,
+   "sha256": "5ac257467836f0be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/134831",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2013-5bea76",
    "titol": "1 plaça de Peó jardiner — Oferta pública (DOGC 6431)",
    "data": "2013-08-02",
@@ -10604,6 +10624,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/134831",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2013-0ae72b",
+   "titol": "1 plaça de Peó jardiner — Oferta pública (BOPG 148)",
+   "data": "2013-08-02",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/148/201314809029.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/148/201314809029.pdf",
+   "fitxer": "documents/CP-2013-0ae72b.md",
+   "pagines": 3,
+   "paraules": 579,
+   "sha256": "9afe1f54fb0e6f36",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/134831",
    "revisat_obsolet": null
