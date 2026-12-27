@@ -17,12 +17,12 @@
  "revisat": "2026-12-27",
  "resum": {
   "total": 144,
-  "amb_text": 28,
+  "amb_text": 29,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 116,
-  "pagines": 29,
+  "errors": 115,
+  "pagines": 30,
   "ocr": 0,
   "pendents": 0
  },
@@ -40,12 +40,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/247/2026247011164.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/247/2026247011164.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/247/2026247011164.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/247/2026247011164.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-6e80fd",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-3febd0",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-eac3e9",
@@ -97,12 +100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/104/202610404507.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/104/202610404507.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/104/202610404507.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/104/202610404507.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-eca73f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-632403",
@@ -135,12 +140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010674.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010674.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010674.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/224/2025224010674.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-3d3d40",
@@ -154,12 +160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/172/202517208071.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/172/202517208071.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/172/202517208071.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/172/202517208071.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-566b5a",
@@ -173,12 +180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007138.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007138.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007138.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007138.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-af632b",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-368721",
@@ -211,12 +220,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/7/20257040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/7/20257040.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/7/20257040.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/7/20257040.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-9d1463",
@@ -230,12 +240,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011563.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011563.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011563.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011563.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-70131e",
@@ -249,12 +260,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/228/2024228010387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/228/2024228010387.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/228/2024228010387.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/228/2024228010387.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-20db5e",
@@ -268,12 +280,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/219/202421909755.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/219/202421909755.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/219/202421909755.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/219/202421909755.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-226d93",
@@ -287,12 +300,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/198/202419808858.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/198/202419808858.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/198/202419808858.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/198/202419808858.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-171b54",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-eeaf1a",
@@ -325,12 +340,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/91/20249103922.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/91/20249103922.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/91/20249103922.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/91/20249103922.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-6d571c",
@@ -344,12 +360,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/67/20246702693.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/67/20246702693.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/67/20246702693.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/67/20246702693.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-37b03d",
@@ -363,12 +380,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/11/2024110139.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/11/2024110139.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/11/2024110139.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/11/2024110139.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-7633ea",
@@ -382,12 +400,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/237/2023237010477.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/237/2023237010477.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/237/2023237010477.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/237/2023237010477.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-e903d7",
@@ -401,12 +420,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/236/2023236010529.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/236/2023236010529.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/236/2023236010529.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/236/2023236010529.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-5cfc02",
@@ -420,12 +440,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/215/202321509279.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/215/202321509279.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/215/202321509279.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/215/202321509279.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-dca719",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14530384"
+   "fitxa": "https://cido.diba.cat/normativa_local/14530384",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-a0ef7f",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-04c65a",
@@ -477,12 +500,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/128/202312805401.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/128/202312805401.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/128/202312805401.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/128/202312805401.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-1e51d6",
@@ -496,12 +520,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/107/202310704532.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/107/202310704532.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/107/202310704532.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/107/202310704532.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-04041c",
@@ -515,12 +540,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/67/20236702535.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/67/20236702535.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/67/20236702535.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/67/20236702535.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-26694c",
@@ -534,12 +560,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/45/20234501585.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/45/20234501585.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/45/20234501585.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/45/20234501585.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-38cc66",
@@ -553,12 +580,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/20/2023200488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/20/2023200488.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/20/2023200488.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/20/2023200488.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-832d4f",
@@ -572,12 +600,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160393.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160393.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160393.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/16/2023160393.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-51d400",
@@ -591,12 +620,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/13/2023130196.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/13/2023130196.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/13/2023130196.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/13/2023130196.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-33e64d",
@@ -610,12 +640,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011608.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011608.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011608.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/245/2022245011608.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-557d68",
@@ -629,12 +660,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/239/2022239011206.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/239/2022239011206.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/239/2022239011206.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/239/2022239011206.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-0bb5c0",
@@ -648,12 +680,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/150/202215007084.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/150/202215007084.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/150/202215007084.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/150/202215007084.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-91539a",
@@ -667,12 +700,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/125/202212505929.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/125/202212505929.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/125/202212505929.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/125/202212505929.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-051c09",
@@ -686,12 +720,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/118/202211805519.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/118/202211805519.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/118/202211805519.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/118/202211805519.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-a00ad5",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-9aef9b",
@@ -724,12 +760,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/94/20229404023.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/94/20229404023.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/94/20229404023.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/94/20229404023.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-04a0be",
@@ -743,12 +780,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/18/2022180351.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/18/2022180351.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/18/2022180351.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/18/2022180351.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-835e84",
@@ -762,12 +800,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/246/2021246010878.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/246/2021246010878.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/246/2021246010878.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/246/2021246010878.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-eec806",
@@ -781,12 +820,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109012.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109012.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109012.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/211/202121109012.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-5c3563",
@@ -800,12 +840,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/187/202118708038.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/187/202118708038.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/187/202118708038.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/187/202118708038.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-c70578",
@@ -824,7 +865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-f4b3f2",
@@ -838,12 +880,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/137/202113706211.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/137/202113706211.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/137/202113706211.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/137/202113706211.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-f85bb8",
@@ -857,12 +900,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/114/202111405160.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/114/202111405160.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/114/202111405160.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/114/202111405160.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-c5699c",
@@ -876,12 +920,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/80/20218003273.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/80/20218003273.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/80/20218003273.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/80/20218003273.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-9ae353",
@@ -895,12 +940,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/56/20215602137.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/56/20215602137.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/56/20215602137.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/56/20215602137.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-6cfd7e",
@@ -914,12 +960,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/14/2021140331.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/14/2021140331.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/14/2021140331.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/14/2021140331.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-3b9130",
@@ -933,12 +980,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/251/2020251010154.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/251/2020251010154.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/251/2020251010154.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/251/2020251010154.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-85176e",
@@ -952,12 +1000,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/246/202024609753.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/246/202024609753.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/246/202024609753.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/246/202024609753.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-3610d2",
@@ -971,12 +1020,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/234/202023409117.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/234/202023409117.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/234/202023409117.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/234/202023409117.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-82078f",
@@ -990,12 +1040,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/153/202015305745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/153/202015305745.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/153/202015305745.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/153/202015305745.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-e4365c",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-1bf9f7",
@@ -1028,12 +1080,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/133/202013304727.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/133/202013304727.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/133/202013304727.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/133/202013304727.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-eb2d6d",
@@ -1047,12 +1100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/46/20204601559.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/46/20204601559.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/46/20204601559.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/46/20204601559.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-c25245",
@@ -1066,12 +1120,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/22/2020220591.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/22/2020220591.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/22/2020220591.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/22/2020220591.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-b762b5",
@@ -1085,12 +1140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/220/201922009048.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/220/201922009048.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/220/201922009048.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/220/201922009048.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-e513db",
@@ -1104,12 +1160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/214/201921408645.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/214/201921408645.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/214/201921408645.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/214/201921408645.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-c1d173",
@@ -1123,12 +1180,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/197/201919708007.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/197/201919708007.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/197/201919708007.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/197/201919708007.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-bea7db",
@@ -1142,12 +1200,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/182/201918207363.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/182/201918207363.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/182/201918207363.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/182/201918207363.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-941640",
@@ -1166,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-240e10",
@@ -1180,12 +1240,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/161/201916106770.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/161/201916106770.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/161/201916106770.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/161/201916106770.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-f25c9a",
@@ -1199,12 +1260,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/29/2019290939.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/29/2019290939.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/29/2019290939.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/29/2019290939.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-7acb77",
@@ -1218,12 +1280,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/248/2018248011149.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/248/2018248011149.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/248/2018248011149.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/248/2018248011149.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-fd29e8",
@@ -1237,12 +1300,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/248/2018248011148.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/248/2018248011148.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/248/2018248011148.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/248/2018248011148.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-0bf7dc",
@@ -1256,12 +1320,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/225/201822509994.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/225/201822509994.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/225/201822509994.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/225/201822509994.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-aef97e",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-0f3057",
@@ -1294,12 +1360,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/156/201815607172.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/156/201815607172.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/156/201815607172.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/156/201815607172.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-a43f7a",
@@ -1313,12 +1380,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/135/201813506249.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/135/201813506249.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/135/201813506249.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/135/201813506249.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-9cd9a8",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-2dafaa",
@@ -1351,12 +1420,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/120/201812005464.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/120/201812005464.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/120/201812005464.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/120/201812005464.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-fa0b84",
@@ -1370,12 +1440,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/98/20189804348.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/98/20189804348.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/98/20189804348.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/98/20189804348.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-1588c8",
@@ -1389,12 +1460,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/53/20185302204.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/53/20185302204.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/53/20185302204.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/53/20185302204.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-65fad1",
@@ -1408,12 +1480,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/25/2018250861.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/25/2018250861.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/25/2018250861.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/25/2018250861.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-e3f1e3",
@@ -1427,12 +1500,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/245/2017245010883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/245/2017245010883.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/245/2017245010883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/245/2017245010883.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-0fcddb",
@@ -1446,12 +1520,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/224/201722409727.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/224/201722409727.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/224/201722409727.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/224/201722409727.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-897fdb",
@@ -1465,12 +1540,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/201/201720108629.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/201/201720108629.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/201/201720108629.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/201/201720108629.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-d3163e",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-5bce64",
@@ -1503,12 +1580,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230672.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230672.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230672.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230672.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-bfec81",
@@ -1522,12 +1600,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180543.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180543.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180543.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180543.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-101837",
@@ -1541,12 +1620,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180542.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180542.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180542.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180542.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-f7288f",
@@ -1560,12 +1640,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010850.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010850.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010850.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-cc3f71",
@@ -1579,12 +1660,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010845.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010845.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010845.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010845.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-73776c",
@@ -1598,12 +1680,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010844.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010844.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010844.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/245/2016245010844.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-3bbc4f",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-5dc637",
@@ -1636,12 +1720,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/55/20165502111.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/55/20165502111.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/55/20165502111.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/55/20165502111.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-93f092",
@@ -1655,12 +1740,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230827.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230827.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/23/2016230827.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-b88acc",
@@ -1674,12 +1760,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/9/201690202.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/9/201690202.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/9/201690202.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/9/201690202.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-c70fa7",
@@ -1693,12 +1780,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/239/2015239011644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/239/2015239011644.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/239/2015239011644.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/239/2015239011644.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-6ddd58",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-75c390",
@@ -1731,12 +1820,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/77/20157704281.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/77/20157704281.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/77/20157704281.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/77/20157704281.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-ef375d",
@@ -1750,12 +1840,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/38/20153802049.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/38/20153802049.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/38/20153802049.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/38/20153802049.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-7469f4",
@@ -1769,12 +1860,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/246/2014246014170.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/246/2014246014170.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/246/2014246014170.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/246/2014246014170.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-71a252",
@@ -1788,12 +1880,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/224/2014224012736.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/224/2014224012736.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/224/2014224012736.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/224/2014224012736.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-6170c9",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-625772",
@@ -1826,12 +1920,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/91/20149104943.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/91/20149104943.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/91/20149104943.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/91/20149104943.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-df109a",
@@ -1845,12 +1940,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/59/20145903051.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/59/20145903051.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2014/59/20145903051.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2014/59/20145903051.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-f48183",
@@ -1864,12 +1960,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/199/2013199011277.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/199/2013199011277.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/199/2013199011277.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/199/2013199011277.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-521aef",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-5a8901",
@@ -1902,31 +2000,33 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/116/201311606941.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/116/201311606941.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/116/201311606941.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/116/201311606941.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2013-188c03",
+   "id": "PR-2013-bcce5d",
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació — Bases d'execució del pressupost (BOPB 0)",
    "data": "2013-06-03",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013164.pdf&ddd7044be19ac3428d1155e54093db2e389b6771bf8b45d02f8772c052a392ea",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013164.pdf&ddd7044be19ac3428d1155e54093db2e389b6771bf8b45d02f8772c052a392ea (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013164.pdf&ddd7044be19ac3428d1155e54093db2e389b6771bf8b45d02f8772c052a392ea: b",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013164.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013164.pdf",
+   "fitxer": "documents/PR-2013-bcce5d.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "8e8f46ead5ff83b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/431651",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-f171ec",
@@ -1940,12 +2040,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/85/20138504953.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/85/20138504953.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2013/85/20138504953.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2013/85/20138504953.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-e21284",
@@ -1959,12 +2060,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/238/2012238014028.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/238/2012238014028.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/238/2012238014028.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/238/2012238014028.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-75a427",
@@ -1978,12 +2080,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/203/2012203011880.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/203/2012203011880.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/203/2012203011880.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/203/2012203011880.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-cdeafc",
@@ -1997,12 +2100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/202/2012202011669.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/202/2012202011669.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2012/202/2012202011669.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2012/202/2012202011669.pdf: ssl4.ddgi.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-0fec44",
@@ -2021,13 +2125,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2012-4a15fa",
+   "id": "PR-2012-cef38b",
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial (BOPG 48)",
    "data": "2012-03-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/03/20120308/BOPG_20120308_046_046.pdf&a9ff1fda063bfab779598ea226218d95577c633c6ab713918005446995f54ee0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/03/20120308/BOPG_20120308_046_046.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2035,18 +2140,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/03/20120308/BOPG_20120308_046_046.pdf&a9ff1fda063bfab779598ea226218d95577c633c6ab713918005446995f54ee0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/03/20120308/BOPG_20120308_046_046.pdf&a9ff1fda0",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/03/20120308/BOPG_20120308_046_046.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/03/20120308/BOPG_20120308_046_046.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2011-c397ea",
+   "id": "PR-2011-479fb7",
    "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva de modificació pressupostària — 1/11 (BOPG 222)",
    "data": "2011-11-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111121/BOPG_20111121_550_550.pdf&d3c2ef1c48a3342cc497a3e4b5e46bc7f296d487a27d707040dda60ec7e882e9",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111121/BOPG_20111121_550_550.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2054,12 +2160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111121/BOPG_20111121_550_550.pdf&d3c2ef1c48a3342cc497a3e4b5e46bc7f296d487a27d707040dda60ec7e882e9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111121/BOPG_20111121_550_550.pdf&d3c2ef1c4",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111121/BOPG_20111121_550_550.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/11/20111121/BOPG_20111121_550_550.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-c22c4b",
@@ -2078,13 +2185,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2011-88994a",
+   "id": "PR-2011-5d741c",
    "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva (BOPG 132)",
    "data": "2011-07-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/07/20110712/BOPG_20110712_095_095.pdf&bd649c25954cd44107201e521ef198d35f52b95717762131c1487ec8505af8e0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/07/20110712/BOPG_20110712_095_095.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2092,18 +2200,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/07/20110712/BOPG_20110712_095_095.pdf&bd649c25954cd44107201e521ef198d35f52b95717762131c1487ec8505af8e0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/07/20110712/BOPG_20110712_095_095.pdf&bd649c259",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/07/20110712/BOPG_20110712_095_095.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/07/20110712/BOPG_20110712_095_095.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2011-faa8d4",
+   "id": "PR-2011-d5de25",
    "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial (BOPG 52)",
    "data": "2011-03-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/03/20110316/BOPG_20110316_060_060.pdf&fb8119e57ecdb1b146b46322e62c0e8e08d5e32be2993b93f7bac13d511da4c1",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/03/20110316/BOPG_20110316_060_060.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2111,12 +2220,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/03/20110316/BOPG_20110316_060_060.pdf&fb8119e57ecdb1b146b46322e62c0e8e08d5e32be2993b93f7bac13d511da4c1 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/03/20110316/BOPG_20110316_060_060.pdf&fb8119e57",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/03/20110316/BOPG_20110316_060_060.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/03/20110316/BOPG_20110316_060_060.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-a7e4b1",
@@ -2135,13 +2245,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-05fc55",
+   "id": "PR-2010-ac96e6",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 2/10 (BOPG 229)",
    "data": "2010-11-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_181_181.pdf&5c350e8eb4c7fc71a4602a1d01e11308f405d13e8e5327460dc95fc87d21738f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_181_181.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2149,18 +2260,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_181_181.pdf&5c350e8eb4c7fc71a4602a1d01e11308f405d13e8e5327460dc95fc87d21738f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_181_181.pdf&5c350e8eb",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_181_181.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/11/20101130/BOPG_20101130_181_181.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-283468",
+   "id": "PR-2010-ea8f68",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPG 119)",
    "data": "2010-06-22",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_111_111.pdf&cdea7ae286651b4c08a7f9bde122239716bb480f78da40ab238fdf40ebf36a46",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_111_111.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2168,18 +2280,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_111_111.pdf&cdea7ae286651b4c08a7f9bde122239716bb480f78da40ab238fdf40ebf36a46 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_111_111.pdf&cdea7ae28",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_111_111.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/06/20100622/BOPG_20100622_111_111.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-3446d7",
+   "id": "PR-2010-f99e68",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 1/10 (BOPG 69)",
    "data": "2010-04-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_108_108.pdf&630f67296151f4fc37c12d5eaf9aa202dba67cfb2bde15948e8b7dbf69f735d8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_108_108.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2187,18 +2300,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_108_108.pdf&630f67296151f4fc37c12d5eaf9aa202dba67cfb2bde15948e8b7dbf69f735d8 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_108_108.pdf&630f67296",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_108_108.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_108_108.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-f77e7e",
+   "id": "PR-2010-4162ff",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPG 69)",
    "data": "2010-04-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_109_109.pdf&fff342db0500c533d07603cee4809c6d83439982642e22fce536d457e093f331",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_109_109.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2206,18 +2320,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_109_109.pdf&fff342db0500c533d07603cee4809c6d83439982642e22fce536d457e093f331 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_109_109.pdf&fff342db0",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_109_109.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2010/04/20100413/BOPG_20100413_109_109.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-2a5141",
+   "id": "PR-2009-a1e9a9",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 2/09 (BOPG 231)",
    "data": "2009-12-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091202/BOPG_20091202_045_045.pdf&9569d28a72783959bf52c6843a27ba1344556f3cfa2c926c4d9e361fbb087322",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091202/BOPG_20091202_045_045.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2225,12 +2340,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091202/BOPG_20091202_045_045.pdf&9569d28a72783959bf52c6843a27ba1344556f3cfa2c926c4d9e361fbb087322 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091202/BOPG_20091202_045_045.pdf&9569d28a7",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091202/BOPG_20091202_045_045.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/12/20091202/BOPG_20091202_045_045.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2009-2c2e23",
@@ -2249,13 +2365,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-39661b",
+   "id": "PR-2009-093c57",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPG 179)",
    "data": "2009-09-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090917/BOPG_20090917_025_025.pdf&086e66a9da0aaeae551ab18d616571945adf6f205572df3b5d2173e54589e7ce",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090917/BOPG_20090917_025_025.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2263,18 +2380,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090917/BOPG_20090917_025_025.pdf&086e66a9da0aaeae551ab18d616571945adf6f205572df3b5d2173e54589e7ce (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090917/BOPG_20090917_025_025.pdf&086e66a9d",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090917/BOPG_20090917_025_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/09/20090917/BOPG_20090917_025_025.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-c2c922",
+   "id": "PR-2009-59622a",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPG 132)",
    "data": "2009-07-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090713/BOPG_20090713_025_025.pdf&23d35741d7c2a1f77d6c66cc6c500082dcc055847808dba46be987c626e76fc8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090713/BOPG_20090713_025_025.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2282,18 +2400,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090713/BOPG_20090713_025_025.pdf&23d35741d7c2a1f77d6c66cc6c500082dcc055847808dba46be987c626e76fc8 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090713/BOPG_20090713_025_025.pdf&23d35741d",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090713/BOPG_20090713_025_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090713/BOPG_20090713_025_025.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-6beb6c",
+   "id": "PR-2009-d1d17e",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 1/09 (BOPG 38)",
    "data": "2009-02-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090225/BOPG_20090225_070_070.pdf&49b2c6ace3218ffe4a30816f0125efeb9609ceeee9eb97335dd387081772bf47",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090225/BOPG_20090225_070_070.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2301,12 +2420,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090225/BOPG_20090225_070_070.pdf&49b2c6ace3218ffe4a30816f0125efeb9609ceeee9eb97335dd387081772bf47 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090225/BOPG_20090225_070_070.pdf&49b2c6ace",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090225/BOPG_20090225_070_070.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/02/20090225/BOPG_20090225_070_070.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2008-381cd7",
@@ -2325,13 +2445,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-cd907d",
+   "id": "PR-2008-117164",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPG 173)",
    "data": "2008-09-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_072_072.pdf&237f3445191396f5fb5e42800fcae173a4289ca6e49f7166f4cc2d14bd61907a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_072_072.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2339,18 +2460,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_072_072.pdf&237f3445191396f5fb5e42800fcae173a4289ca6e49f7166f4cc2d14bd61907a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_072_072.pdf&237f34451",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_072_072.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/09/20080908/BOPG_20080908_072_072.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-3589d2",
+   "id": "PR-2008-2e7e15",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial (BOPG 57)",
    "data": "2008-03-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080320/BOPG_20080320_114_114.pdf&ce423633db13369b79cb2a0b0dfe40d64b64699c2e2c57c897f269604acf5a78",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080320/BOPG_20080320_114_114.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2358,12 +2480,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080320/BOPG_20080320_114_114.pdf&ce423633db13369b79cb2a0b0dfe40d64b64699c2e2c57c897f269604acf5a78 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080320/BOPG_20080320_114_114.pdf&ce423633d",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080320/BOPG_20080320_114_114.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080320/BOPG_20080320_114_114.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2007-cb1c81",
@@ -2382,13 +2505,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2006-21c7df",
+   "id": "PR-2006-365cbb",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial de modificació de crèdit — 1/06 (BOPG 213)",
    "data": "2006-11-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/11/20061108/BOPG_20061108_082_082.pdf&604a604c142f33777f465ab84f7e319636bfe37e5a7264171282abc24d169cec",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/11/20061108/BOPG_20061108_082_082.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2396,12 +2520,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/11/20061108/BOPG_20061108_082_082.pdf&604a604c142f33777f465ab84f7e319636bfe37e5a7264171282abc24d169cec (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/11/20061108/BOPG_20061108_082_082.pdf&604a604c1",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/11/20061108/BOPG_20061108_082_082.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/11/20061108/BOPG_20061108_082_082.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-84dd5a",
@@ -2420,13 +2545,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2006-cb74e5",
+   "id": "PR-2006-88cf58",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació definitiva (BOPG 72)",
    "data": "2006-04-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/04/20060412/BOPG_20060412_035_035.pdf&9c057b74cb734d985b860f04a775960157033e140aeb1a734f6cc84d1f776b17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/04/20060412/BOPG_20060412_035_035.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2434,18 +2560,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/04/20060412/BOPG_20060412_035_035.pdf&9c057b74cb734d985b860f04a775960157033e140aeb1a734f6cc84d1f776b17 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/04/20060412/BOPG_20060412_035_035.pdf&9c057b74c",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/04/20060412/BOPG_20060412_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/04/20060412/BOPG_20060412_035_035.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2006-1323d3",
+   "id": "PR-2006-b1ac73",
    "titol": "Pressupost i plantilla per a l'any 2006 — Aprovació inicial (BOPG 32)",
    "data": "2006-02-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060215/BOPG_20060215_034_034.pdf&51be31d934c73139c871c62e3dcbebb7b9dcca739f68f7cbf13877e3f40053ff",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060215/BOPG_20060215_034_034.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2453,18 +2580,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060215/BOPG_20060215_034_034.pdf&51be31d934c73139c871c62e3dcbebb7b9dcca739f68f7cbf13877e3f40053ff (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060215/BOPG_20060215_034_034.pdf&51be31d93",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060215/BOPG_20060215_034_034.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/02/20060215/BOPG_20060215_034_034.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2005-25ffa3",
+   "id": "PR-2005-4b5523",
    "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial de modificació de crèdit — 1/05 (BOPG 203)",
    "data": "2005-10-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051024/BOPG_20051024_020_021.pdf&a4a88e9a13dc57aea14ae126ea4962f4e866bb0107f04b7958299cd2c7443b45",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051024/BOPG_20051024_020_021.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2472,12 +2600,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051024/BOPG_20051024_020_021.pdf&a4a88e9a13dc57aea14ae126ea4962f4e866bb0107f04b7958299cd2c7443b45 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051024/BOPG_20051024_020_021.pdf&a4a88e9a1",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051024/BOPG_20051024_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/10/20051024/BOPG_20051024_020_021.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2005-5afa9e",
@@ -2496,13 +2625,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2005-b4fbd3",
+   "id": "PR-2005-a6d21c",
    "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació definitiva (BOPG 116)",
    "data": "2005-06-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050617/BOPG_20050617_028_029.pdf&710cae9c1dca9137326dcf6e45a92ee1b327165462a2994d291fc0b5e22675fe",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050617/BOPG_20050617_028_029.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2510,18 +2640,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050617/BOPG_20050617_028_029.pdf&710cae9c1dca9137326dcf6e45a92ee1b327165462a2994d291fc0b5e22675fe (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050617/BOPG_20050617_028_029.pdf&710cae9c1",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050617/BOPG_20050617_028_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/06/20050617/BOPG_20050617_028_029.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2005-193257",
+   "id": "PR-2005-6fd03c",
    "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial (BOPG 51)",
    "data": "2005-03-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050315/BOPG_20050315_063_063.pdf&ca42a18696b6dafa9a254fa3d9ef324e6dcae663fff421efd1016b70f6d763ae",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050315/BOPG_20050315_063_063.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2529,18 +2660,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050315/BOPG_20050315_063_063.pdf&ca42a18696b6dafa9a254fa3d9ef324e6dcae663fff421efd1016b70f6d763ae (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050315/BOPG_20050315_063_063.pdf&ca42a1869",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050315/BOPG_20050315_063_063.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/03/20050315/BOPG_20050315_063_063.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2004-c2f74e",
+   "id": "PR-2004-c95e63",
    "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial de modificació pressupostària — 1/04 (BOPG 217)",
    "data": "2004-11-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/11/20041111/BOPG_20041111_029_029.pdf&e01c865657deecca4fa849c33a37328d1f8ced94d955a8ce01bd7a95b911b28b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/11/20041111/BOPG_20041111_029_029.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2548,18 +2680,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/11/20041111/BOPG_20041111_029_029.pdf&e01c865657deecca4fa849c33a37328d1f8ced94d955a8ce01bd7a95b911b28b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/11/20041111/BOPG_20041111_029_029.pdf&e01c86565",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/11/20041111/BOPG_20041111_029_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/11/20041111/BOPG_20041111_029_029.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2004-cb4a53",
+   "id": "PR-2004-0936b4",
    "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva (BOPG 86)",
    "data": "2004-05-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040505/BOPG_20040505_030_030.pdf&ebbec7137d304d2e082502a80e05fdaeccc662019383c8df462e61efee5782d1",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040505/BOPG_20040505_030_030.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2567,18 +2700,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040505/BOPG_20040505_030_030.pdf&ebbec7137d304d2e082502a80e05fdaeccc662019383c8df462e61efee5782d1 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040505/BOPG_20040505_030_030.pdf&ebbec7137",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040505/BOPG_20040505_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/05/20040505/BOPG_20040505_030_030.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2004-dd4555",
+   "id": "PR-2004-081baa",
    "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació inicial (BOPG 40)",
    "data": "2004-02-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/02/20040227/BOPG_20040227_036_036.pdf&867da89dd2ee13ecfb12f91dd20448b6d9bb1a624c2aec2fbd2221c99b483f30",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/02/20040227/BOPG_20040227_036_036.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2586,12 +2720,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/02/20040227/BOPG_20040227_036_036.pdf&867da89dd2ee13ecfb12f91dd20448b6d9bb1a624c2aec2fbd2221c99b483f30 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/02/20040227/BOPG_20040227_036_036.pdf&867da89dd",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/02/20040227/BOPG_20040227_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/02/20040227/BOPG_20040227_036_036.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-5ddd3b",
@@ -2610,7 +2745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-407dd0",
@@ -2629,13 +2765,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2003-1b559c",
+   "id": "PR-2003-12a1d6",
    "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació definitiva (BOPG 105)",
    "data": "2003-06-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_049_049.pdf&697e14f881a804535eb4ec1704a1a8c00a7354648675617e08b3187a9c78f852",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_049_049.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2643,18 +2780,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_049_049.pdf&697e14f881a804535eb4ec1704a1a8c00a7354648675617e08b3187a9c78f852 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_049_049.pdf&697e14f88",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/06/20030603/BOPG_20030603_049_049.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2003-fa140a",
+   "id": "PR-2003-9dc02a",
    "titol": "Pressupost i plantilla per a l'any 2002 — Informació pública del compte general (BOPG 87)",
    "data": "2003-05-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/05/20030508/BOPG_20030508_062_062.pdf&b9b3ddd23228dce031466f356ef4511ed0cdb891fbbe3cc29e05ae26ed9e23bd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/05/20030508/BOPG_20030508_062_062.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2662,18 +2800,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/05/20030508/BOPG_20030508_062_062.pdf&b9b3ddd23228dce031466f356ef4511ed0cdb891fbbe3cc29e05ae26ed9e23bd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/05/20030508/BOPG_20030508_062_062.pdf&b9b3ddd23",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/05/20030508/BOPG_20030508_062_062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/05/20030508/BOPG_20030508_062_062.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2003-1ca89c",
+   "id": "PR-2003-5113fc",
    "titol": "Pressupost i plantilla per a l'any 2003 — Aprovació inicial (BOPG 58)",
    "data": "2003-03-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030325/BOPG_20030325_052_052.pdf&3d8443958e598b5a3627b02fc328aa2dc875e65bbff8f83d24707f1d8bb9f335",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030325/BOPG_20030325_052_052.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2681,18 +2820,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030325/BOPG_20030325_052_052.pdf&3d8443958e598b5a3627b02fc328aa2dc875e65bbff8f83d24707f1d8bb9f335 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030325/BOPG_20030325_052_052.pdf&3d8443958",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030325/BOPG_20030325_052_052.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030325/BOPG_20030325_052_052.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2002-7f8f81",
+   "id": "PR-2002-fa2f84",
    "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de modificació pressupostària — 1/02 (BOPG 222)",
    "data": "2002-11-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_033_033.pdf&edee378f2e0e788a9fb040ef27318ce36d70f20ba777276047067b98ec21e03c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_033_033.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2700,18 +2840,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_033_033.pdf&edee378f2e0e788a9fb040ef27318ce36d70f20ba777276047067b98ec21e03c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_033_033.pdf&edee378f2",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_033_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_033_033.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2002-bfc62a",
+   "id": "PR-2002-235917",
    "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva de suplement de crèdit (BOPG 222)",
    "data": "2002-11-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_034_034.pdf&ccdfce99e0cde657ad9c499f40ed2755ef2f5e3a9722d936afb5c345e02d9551",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_034_034.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2719,18 +2860,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_034_034.pdf&ccdfce99e0cde657ad9c499f40ed2755ef2f5e3a9722d936afb5c345e02d9551 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_034_034.pdf&ccdfce99e",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_034_034.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/11/20021120/BOPG_20021120_034_034.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2002-4c03b2",
+   "id": "PR-2002-c13056",
    "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació definitiva (BOPG 137)",
    "data": "2002-07-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020717/BOPG_20020717_028_028.pdf&1a8d66bc03797e63bfb905b0f0231d59a1241bee2e7301e3ad31c585c247a5c2",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020717/BOPG_20020717_028_028.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2738,18 +2880,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020717/BOPG_20020717_028_028.pdf&1a8d66bc03797e63bfb905b0f0231d59a1241bee2e7301e3ad31c585c247a5c2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020717/BOPG_20020717_028_028.pdf&1a8d66bc0",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020717/BOPG_20020717_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/07/20020717/BOPG_20020717_028_028.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2002-c23314",
+   "id": "PR-2002-98e81e",
    "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial (BOPG 59)",
    "data": "2002-03-25",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/03/20020325/BOPG_20020325_057_057.pdf&1407a66a68ea6dbd4203bc30d7f479f3287e344726b866676b37590decb3e90b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/03/20020325/BOPG_20020325_057_057.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -2757,12 +2900,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/03/20020325/BOPG_20020325_057_057.pdf&1407a66a68ea6dbd4203bc30d7f479f3287e344726b866676b37590decb3e90b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/03/20020325/BOPG_20020325_057_057.pdf&1407a66a6",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/03/20020325/BOPG_20020325_057_057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2002/03/20020325/BOPG_20020325_057_057.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

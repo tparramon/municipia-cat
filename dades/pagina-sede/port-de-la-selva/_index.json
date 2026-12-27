@@ -1276,21 +1276,21 @@
  "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 1271,
+  "total": 1273,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1271,
-  "documents_text": 1175,
+  "documents": 1273,
+  "documents_text": 1177,
   "sense_text": 34,
   "errors": 22,
-  "paraules": 8976136,
+  "paraules": 8980653,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 23577
+  "pagines_pdf": 23590
  },
  "documents": [
   {
@@ -26319,10 +26319,48 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--538ed2.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c6ea7a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "20201214_Certificat_Certificat de secretaria del conveni de delegació de competències dels Serveis Tècnics de Joventut al Consell Comarcal de l&#039;Alt Empordà",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/fb3792f9-8db7-4214-8297-2d4d001a7b1e",
+   "data": null,
+   "dins_de": "https://elportdelaselva.eadministracio.cat/transparency/8132c84b-9d8f-480f-9eb3-da50d37b9d22/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4072,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "93bd982cc309ac506839780b5ea5fb68204fa7392280262c997483ebd1b0ded6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c6ea7a.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e6fea9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17140",
+   "titol": "20201116_Resolució_Decret_DECRET 2020-0548 [Resolució d&#039;Alcaldia - adhesió a la gestió integral del patrimoni (GPA)]",
+   "url": "https://elportdelaselva.eadministracio.cat/preview-document/885ae6ff-b249-4c6c-96b0-414fd5af1be3",
+   "data": null,
+   "dins_de": "https://elportdelaselva.eadministracio.cat/transparency/7c4945d9-71e8-4c42-931f-4eaf29cb36a7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 445,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8371777fe98435c9990e1041597fe8206d2378bf83f3309b37fab1e871f37e50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e6fea9.md"
   }
  ],
- "pendents": 158,
+ "pendents": 156,
  "avisos": [
-  "port-de-la-selva: 157 dels 217 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "port-de-la-selva: 154 dels 214 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

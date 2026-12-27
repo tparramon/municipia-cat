@@ -1,0 +1,274 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--carrecs-electes--0f8b95"
+tipus: "pagina-web"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+municipi: "08191"
+titol: "Retribucions per categories dels empleats públics 2024"
+url: "https://www.sallent.cat/documents/864309/6737701/Retribucions+llocs+de+treball+Ajuntament+2024.xlsx/5381cc1e-ee6e-4fd5-97ac-6b2bf942ae58"
+data: "2024"
+pdf: "https://www.sallent.cat/documents/864309/6737701/Retribucions+llocs+de+treball+Ajuntament+2024.xlsx/5381cc1e-ee6e-4fd5-97ac-6b2bf942ae58"
+pagines: 1
+paraules: 2698
+extraccio: "xlsx"
+motor: "6"
+---
+Ajuntament de SALLENT – Relació de Llocs de Treball – ANNEX 2 – Taula resum. Llocs de treball de personal funcionari 2023 (2.5% + 0.5% IPCA+ 0,5%PIB)
+
+Categoria | Àrea | Nom del lloc de treball | LABORAL (L) FUNCIONARIAT (F) | Dedicació Jornada | Retribució bàsica anual | CD | Retribució C. Destí anual | C. Espe. 2023 | C. Especific -tram ep. Anual | C. Específic - tram espeical Anual OBSERVACIONS | Retribució total 100% | Retribució total
+
+A1 | SERVEIS GENERALS | Secretari/a-Interventor/a | F | 1 | 17216.080000000002 | 20 | 7220.78 | 7016.6 | | | 31453.46 | 31453.46
+
+A1 | SERVEIS GENERALS | Cap dels serveis jurídics | F | 1 | 17216.080000000002 | 24 | 683.75 | 24599.68 | 11810.37 | 908,49*13 substitució secretari | 54309.880000000005 | 54309.880000000005
+
+A1 | SERVEIS GENERALS | Cap de Promoció Econòmica i Desenvolupament Local | F | 1 | 17216.080000000002 | 22 | 8372.56 | 18613 | 908.49 | 908,49*1 (agost) Substitució secretari | 45110.13 | 45110.13
+
+A1 | SERVEIS GENERALS | Responsable Operatiu Serv. Econòmics | F | 1 | 17216.080000000002 | 22 | 8372.56 | 18613.419999999998 | | | 44202.06 | 44202.06
+
+A1 | SERVEIS GENERALS | Enginyer/a 80% dedicació | F | 0.8 | 17216.080000000002 | 20 | 7220.78 | 17753.12 | | | 42189.979999999996 | 33751.983999999997
+
+A1 | SERVEIS GENERALS | Arquitecte/a | F | 1 | 17216.080000000002 | 20 | 7220.78 | 17753.12 | | | 42189.979999999996 | 42189.979999999996
+
+A2 | SERVEIS GENERALS | Aparellador/a 90,27% dedicació | F | 0.90269999999999995 | 15138.94 | 22 | 8372.56 | 12772.9 | | | 36284.400000000001 | 32753.927879999999
+
+A2 | SERVEIS GENERALS | Tècnic/a de Gestió Jurídica | F | 1 | 15138.94 | 20 | 7220.78 | 8397.9609 | | | 30757.680899999999 | 30757.680899999999
+
+C1 | SERVEIS GENERALS | Administratiu/va (Res. Operatiu Tresoreria) | F | 1 | 11594.76 | 18 | 6483.54 | 14786.3037 | | | 32864.6037 | 32864.6037
+
+C1 | SERVEIS GENERALS | Administratiu/va | F | 1 | 11594.76 | 16 | 5746.72 | 6902.1791999999996 | 3220.3415999999993 | 230,02*14 Protecció Civil | 27464.000799999998 | 27464.000799999998
+
+C1 | SERVEIS GENERALS | Administratiu/va - delineant | F | 1 | 11594.76 | 16 | 5746.72 | 5834.8289999999997 | | | 23176.309000000001 | 23176.309000000001
+
+C1 | SERVEIS GENERALS | Administratiu/va | F | 1 | 11594.76 | 16 | 5746.72 | 5834.8289999999997 | | | 23176.309000000001 | 23176.309000000001
+
+C2 | SERVEIS GENERALS | Auxiliar operatiu | F | 1 | 9828.06 | 12 | 4271.2599999999993 | 7867.6625999999987 | | | 21966.982599999999 | 21966.982599999999
+
+C1 | GOVERNACIÓ | Sots Inspector policia local | F | 1 | 11594.76 | 22 | 8372.56 | 31258.76 | | | 51226.080000000002 | 51226.080000000002
+
+C1 | GOVERNACIÓ | Sergent policia local | F | 1 | 11594.76 | 18 | 6483.54 | 23639 | | | 41717.300000000003 | 41717.300000000003
+
+C1 | GOVERNACIÓ | Caporal policia local CAP | F | 1 | 11594.76 | 18 | 6483.54 | 15334.048799999997 | 9876.7178999999996 | | 43289.066699999996 | 43289.066699999996
+
+C1 | GOVERNACIÓ | Caporal policia local | F | 1 | 11594.76 | 18 | 6483.54 | 15334.048799999997 | 3732.9117000000001 | | 37145.260499999989 | 37145.260499999989
+
+C2 | GOVERNACIÓ | Agent policia local funcionari carrera | F | 1 | 11594.76 | 17 | 6114.64 | 10757.921999999999 | 1941.6599999999999 | | 30408.982 | 30408.982
+
+C2 | GOVERNACIÓ | Agent policia local funcionari carrera | F | 1 | 11594.76 | 17 | 6114.64 | 10757.921999999999 | 1941.6599999999999 | | 30408.982 | 30408.982
+
+C2 | GOVERNACIÓ | Agent policia local Interí amb arma | F | 1 | 11594.76 | 14 | 5009.34 | 7943.6405999999988 | 1941.6599999999999 | | 26489.400599999997 | 26489.400599999997
+
+C2 | GOVERNACIÓ | Agent policia local Interí sense arma | F | 1 | 11594.76 | 14 | 5009.34 | 7943.6405999999988 | 1941.6599999999999 | | 26489.400599999997 | 26489.400599999997
+
+C2 | GOVERNACIÓ | Agent policia local Interí sense arma | F | 1 | 11594.76 | 14 | 5009.34 | 7943.6405999999988 | 1941.6599999999999 | | 26489.400599999997 | 26489.400599999997
+
+C2 | GOVERNACIÓ | Agent policia local Interí sense arma | F | 1 | 11594.76 | 14 | 5009.34 | 7943.6405999999988 | 1941.6599999999999 | | 26489.400599999997 | 26489.400599999997
+
+C2 | GOVERNACIÓ | Agent policia local Interí sense arma | F | 1 | 11594.76 | 14 | 5009.34 | 7943.6405999999988 | 1941.6599999999999 | | 26489.400599999997 | 26489.400599999997
+
+C2 | GOVERNACIÓ | Agent policia local Interí sense arma | F | 1 | 11594.76 | 14 | 5009.34 | 7908.07 | 1932.97 | | 26445.14 | 26445.14
+
+C2 | GOVERNACIÓ | Agent policia local Interí sense arma | F | 1 | 11594.76 | 14 | 5009.34 | 7943.6405999999988 | 1941.6599999999999 | | 26489.400599999997 | 26489.400599999997
+
+C2 | GOVERNACIÓ | Agent policia local Interí sense arma | F | 1 | 11594.76 | 14 | 5009.34 | 7943.6405999999988 | 1941.6599999999999 | | 26489.400599999997 | 26489.400599999997
+
+C2 | GOVERNACIÓ | Agent policia local Pràctiques amb arma | F | 1 | 11594.76 | 17 | 6114.64 | 10757.921999999999 | 1941.6599999999999 | | 30408.982 | 30408.982
+
+C2 | GOVERNACIÓ | Agent policia local Pràctiques sense arma | F | 1 | 11594.76 | 17 | 6114.64 | 10757.921999999999 | 1941.6599999999999 | | 30408.982 | 30408.982
+
+A2 | SERVEIS SOCIALS | Cap de Servei d’Atenció a les Persones | L | 1 | 15138.94 | 26 | 11466 | 19571.37 | | | 46176.31 | 46176.31
+
+A2 | SERVEIS GENERALS | Tècnic/a Departament de RR.HH | L | 1 | 15138.94 | 20 | 7220.78 | 7454.1452999999983 | 4927.5954000000002 | 351,97*14 Adm. Esc Música | 34741.460699999996 | 34741.460699999996
+
+A2 | SERVEIS GENERALS | Tècnic/a Departament de RR.HH | L | 1 | 15138.94 | 20 | 7220.78 | 7454.1452999999983 | | | 29813.865299999998 | 29813.865299999998
+
+A2 | EDUCACIO | Tècnic Educació | L | 1 | 15138.94 | 20 | 7220.78 | 5936.4143999999997 | | | 28296.134400000003 | 28296.134400000003
+
+A2 | SERVEIS SOCIALS | Educador/a Social | L | 1 | 15138.94 | 20 | 7220.78 | 8489.8379999999997 | | | 30849.558000000001 | 30849.558000000001
+
+A2 | SERVEIS SOCIALS | Educador/a Social | L | 0.5 | 15138.94 | 20 | 7220.78 | 8489.8379999999997 | | | 30849.558000000001 | 15424.779
+
+A2 | SERVEIS GENERALS | Tècnic/a de Serveis Econòmics | L | 1 | 15138.94 | 20 | 7220.78 | 7555.0272000000004 | | | 29914.747200000002 | 29914.747200000002
+
+A2 | SERVEIS SOCIALS | Treballador/a Social | L | 1 | 15138.94 | 20 | 7220.78 | 8489.8379999999997 | | | 30849.558000000001 | 30849.558000000001
+
+A2 | SERVEIS SOCIALS | Treballador/a Social | L | 0.8 | 15138.94 | 20 | 7220.78 | 7959.5396999999994 | | | 30319.259700000002 | 24255.407760000002
+
+A2 | SERVEIS GENERALS | Gestor/a administratiu/va adjunt/a del cap dels serveis jurídics | L | 1 | 15138.94 | 20 | 7220.78 | 6610.9301999999998 | | | 28970.6502 | 28970.6502
+
+A2 | GOVERNACIÓ | Agent d’ocupació i desenvolupament Local | L | 1 | 15138.94 | 20 | 7220.78 | 5531.7611999999999 | | | 27891.481200000002 | 27891.481200000002
+
+A2 | ESPORTS | Tècnic d’Esports | L | 1 | 15138.94 | 20 | 7220.78 | 5666.6924999999992 | | | 28026.412499999999 | 28026.412499999999
+
+C1 | CULTURA | Dinamitzador/a Cultural | L | 1 | 11594.76 | 14 | 5009.34 | 6494.8526999999995 | | | 23098.952699999998 | 23098.952699999998
+
+C1 | JOVENTUT | Dinamitzador/a Juvenil | L | 0.75 | 11594.76 | 14 | 5009.34 | 6370.473899999999 | | | 22974.573899999996 | 17230.930424999999
+
+C1 | CULTURA | Direcció i Producció Cultural | L | 1 | 11594.76 | 14 | 5009.34 | 7708.5308999999997 | 1851.08 | 132,22*14 Festes -FV | 26163.710899999998 | 26163.710899999998
+
+C1 | CULTURA | Direcció i Producció Cultural | L | 1 | 11594.76 | 14 | 5009.34 | 7708.5308999999997 | 1851.08 | 132,22*14 Festes -FV | 26163.710899999998 | 26163.710899999998
+
+C1 | EDUCACIÓ | Director/a Escola de Música | L | 1 | 11594.76 | 14 | 5009.34 | 19566.445499999998 | 7718.8019999999997 | 551,34* 14 Fàbrica Vella | 43889.347499999989 | 43889.347499999989
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 1 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 33201.916199999992
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 0.75 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 24901.437149999994
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 0.4 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 13280.766479999998
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 0.19 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 6308.3640779999987
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 1 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 33201.916199999992
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 0.5 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 16600.958099999996
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 1 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 33201.916199999992
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 0.72 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 23905.379663999993
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 0.28000000000000003 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 9296.5365359999996
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 0.18 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 5976.3449159999982
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 1 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 33201.916199999992
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 0.47 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 15604.900613999995
+
+C1 | EDUCACIÓ | Professor/a de Música | L | 1 | 11594.76 | 14 | 5009.34 | 16597.816199999997 | | | 33201.916199999992 | 33201.916199999992
+
+C1 | BRIGADA | Encarregat/da de la Brigada | L | 1 | 11594.76 | 14 | 5009.34 | 12619.9458 | 6504.96 | 464,64*14 (si hi ha pla ocupació) | 35729.005799999999 | 35729.005799999999
+
+C1 | SERVEIS GENERALS | Administratiu/va gestor/a de tramitacions | L | 1 | 11594.76 | 16 | 5746.72 | 7867.9439999999995 | 3676.54 | 262,61*14 (sanitat) | 28885.964 | 28885.964
+
+C1 | SERVEIS GENERALS | Administratiu/va | L | 1 | 11594.76 | 16 | 5746.72 | 6902.1791999999996 | 7164.08 | 511,72*14 Secret Alcaldia | 31407.739199999996 | 31407.739199999996
+
+C1 | SERVEIS GENERALS | Administratiu/va OMIAC | L | 1 | 11594.76 | 16 | 5746.72 | 6902.1791999999996 | | | 24243.659199999998 | 24243.659199999998
+
+C1 | SERVEIS GENERALS | Administratiu/va OMIAC | L | 1 | 11594.76 | 16 | 5746.72 | 6902.1791999999996 | | | 24243.659199999998 | 24243.659199999998
+
+C1 | SERVEIS GENERALS | Administratiu/va s. Tècnics | L | 1 | 11594.76 | 16 | 5746.72 | 5834.8289999999997 | | | 23176.309000000001 | 23176.309000000001
+
+C1 | GOVERNACIÓ | Administratiu/va – Policia Local | L | 1 | 11594.76 | 16 | 5746.72 | 6626.9699999999993 | | | 23968.449999999997 | 23968.449999999997
+
+C1 | SERVEIS GENERALS | Administratiu/va – Serv. Generals | L | 1 | 11594.76 | 16 | 5746.72 | 5834.8289999999997 | | | 23176.309000000001 | 23176.309000000001
+
+C1 | SERVIES SOCIALS | Administratiu/va – Serveis Socials | L | 1 | 11594.76 | 16 | 5746.72 | 6712.7969999999996 | | | 24054.276999999998 | 24054.276999999998
+
+C1 | SERVEIS GENERALS | Administratiu/va – Serveis Econòmics | L | 1 | 11594.76 | 16 | 5746.72 | 6224.8494000000001 | | | 23566.329399999999 | 23566.329399999999
+
+C1 | SERVEIS GENERALS | Administratiu/va – Serveis Econòmics | L | 1 | 11594.76 | 16 | 5746.72 | 6224.8494000000001 | | | 23566.329399999999 | 23566.329399999999
+
+C1 | SERVEIS GENERALS | Administratiu/va – SMOL | L | 1 | 11594.76 | 16 | 5746.72 | 5834.8289999999997 | | | 23176.309000000001 | 23176.309000000001
+
+C1 | CULTURA | Auxiliar de Biblioteca i Arxiu | L | 1 | 11594.76 | 14 | 5009.34 | 6442.9343999999992 | | | 23047.034399999997 | 23047.034399999997
+
+C1 | CULTURA | Auxiliar de Biblioteca | L | 1 | 11594.76 | 14 | 5009.34 | 6442.9343999999992 | | | 23047.034399999997 | 23047.034399999997
+
+C1 | CULTURA | Auxiliar de Biblioteca | L | 1 | 11594.76 | 14 | 5009.34 | 6442.9343999999992 | | | 23047.034399999997 | 23047.034399999997
+
+C1 | SERVEIS GENERALS | Especialista Informàtic | L | 1 | 11594.76 | 14 | 5009.34 | 12024.503399999998 | | | 28628.603399999996 | 28628.603399999996
+
+C1 | SERVEIS GENERALS | Especialista Informàtic | L | 1 | 11594.76 | 14 | 5009.34 | 8248.1153999999988 | | | 24852.215399999997 | 24852.215399999997
+
+C2 | BRIGADA | Oficial de manteniment i serveis municipals | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | 4025.4270000000001 | 287,53*14 Disponibilitat horària | 26789.7565 | 26789.7565
+
+C2 | BRIGADA | Oficial de manteniment i serveis municipals | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | | | 22764.3295 | 22764.3295
+
+C2 | BRIGADA | Oficial de manteniment i serveis municipals | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | | | 22764.3295 | 22764.3295
+
+C2 | BRIGADA | Oficial de manteniment i serveis municipals | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | | | 22764.3295 | 22764.3295
+
+C2 | BRIGADA | Oficial de manteniment i serveis municipals | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | | | 22764.3295 | 22764.3295
+
+C2 | BRIGADA | Oficial de manteniment i serveis municipals | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | | | 22764.3295 | 22764.3295
+
+C2 | BRIGADA | Oficial de manteniment i serveis municipals | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | | | 22764.3295 | 22764.3295
+
+C2 | BRIGADA | Oficial de manteniment i serveis municipals | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | | | 22764.3295 | 22764.3295
+
+AP | BRIGADA | Operari Polivalent qualificat de manteniment i serveis municipals | L | 1 | 9007.0400000000009 | 12 | 4271.26 | 9486.5567999999985 | | | 22764.856800000001 | 22764.856800000001
+
+AP | BRIGADA | Operari Polivalent qualificat de manteniment i serveis municipals | L | 1 | 9007.0400000000009 | 12 | 4271.26 | 9486.5567999999985 | | | 22764.856800000001 | 22764.856800000001
+
+AP | BRIGADA | Operari Polivalent qualificat de manteniment i serveis municipals | L | 1 | 9007.0400000000009 | 12 | 4271.26 | 9486.5567999999985 | | | 22764.856800000001 | 22764.856800000001
+
+AP | BRIGADA | Operari Polivalent qualificat de manteniment i serveis municipals | L | 1 | 9007.0400000000009 | 12 | 4271.26 | 9486.5567999999985 | | | 22764.856800000001 | 22764.856800000001
+
+AP | BRIGADA | Operari Polivalent qualificat de manteniment i serveis municipals | L | 1 | 9007.0400000000009 | 12 | 4271.26 | 9486.5567999999985 | | | 22764.856800000001 | 22764.856800000001
+
+C2 | BRIGADA | Gestor d’Equipaments | L | 1 | 9828.06 | 12 | 4271.26 | 8665.0094999999983 | | | 22764.3295 | 22764.3295
+
+C2 | SERVEIS SOCIALS | Treballador/a familiar | L | 0.76670000000000005 | 9828.06 | 12 | 4271.26 | 6871.0844999999999 | | | 20970.404500000001 | 16078.009130150002
+
+C2 | SERVEIS SOCIALS | Treballador/a familiar | L | 0.76670000000000005 | 9828.06 | 12 | 4271.26 | 6871.0844999999999 | | | 20970.404500000001 | 16078.009130150002
+
+C2 | SERVEIS SOCIALS | Treballador/a familiar | L | 0.76670000000000005 | 9828.06 | 12 | 4271.26 | 6871.0844999999999 | | | 20970.404500000001 | 16078.009130150002
+
+C2 | SERVEIS SOCIALS | Treballador/a familiar | L | 0.76670000000000005 | 9828.06 | 12 | 4271.26 | 6871.0844999999999 | | | 20970.404500000001 | 16078.009130150002
+
+AP | SERVEIS SOCIALS | Auxiliar de la Llar | L | 1 | 9007.0400000000009 | 10 | 3534.16 | 4081.9883999999993 | | | 16623.188399999999 | 16623.188399999999
+
+A2 | RESIDENCIA | Director/a | L | 1 | 15138.94 | 20 | 7220.78 | 14475.68 | | | 36835.4 | 36835.4
+
+A2 | RESIDENCIA | ATS Responsable Socio-Sanitària | L | 1 | 15138.94 | 20 | 7220.78 | 6820.38 | 1588.3 | 113,45*14 (RHS) | 30768.400000000001 | 30768.400000000001
+
+A2 | RESIDENCIA | ATS | L | 1 | 15138.94 | 20 | 7220.78 | 6820.38 | | | 29180.100000000002 | 29180.100000000002
+
+A2 | RESIDENCIA | ATS | L | 0.75 | 15138.94 | 20 | 7220.78 | 6820.38 | | | 29180.100000000002 | 21885.075000000001
+
+A2 | RESIDENCIA | Fisioterapeuta | L | 0.5 | 15138.94 | 20 | 7220.78 | 6314.84 | | | 28674.560000000001 | 14337.28
+
+C1 | RESIDENCIA | Administrativa | L | 1 | 11594.76 | 16 | 5746.72 | 6891.22 | | | 24232.7 | 24232.7
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 1 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 19941.52
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 0.75 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 14956.14
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 0.75 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 14956.14
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 0.75 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 14956.14
+
+C2 | RESIDENCIA | Auxiliar de Geriatria | L | 0.5 | 9828.06 | 12 | 4271.26 | 5842.2 | | | 19941.52 | 9970.76
+
+C2 | RESIDENCIA | Cuiner/a responsable de manutenció | L | 1 | 9828.06 | 12 | 4271.26 | 5710.32 | 778.54 | 55,61*14 (Responsable cuina) | 20588.18 | 20588.18
+
+C2 | RESIDENCIA | Cuiner/a responsable de manutenció | L | 1 | 9828.06 | 12 | 4271.26 | 5710.32 | 778.54 | 55,61*14 (Responsable cuina) | 20588.18 | 20588.18
+
+C2 | RESIDENCIA | Ajudant de Cuina | L | 1 | 9828.06 | 12 | 4271.26 | 5710.32 | | | 19809.64 | 19809.64
+
+AP | RESIDENCIA | Netejador/a | L | 1 | 9007.0400000000009 | 10 | 3534.16 | 3812.48 | | | 16353.68 | 16353.68
+
+AP | RESIDENCIA | Netejador/a | L | 1 | 9007.0400000000009 | 10 | 3534.16 | 3812.48 | | | 16353.68 | 16353.68
+
+AP | RESIDENCIA | Netejador/a | L | 1 | 9007.0400000000009 | 10 | 3534.16 | 3812.48 | | | 16353.68 | 16353.68
