@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-26",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--b856a2",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-   "ine": "25092",
-   "titol": "Codi de conducta dels càrrecs electes",
-   "url": "https://seu-e.cat/documents/28109/0/Codi+de+conducta+dels+c%C3%A0rrecs+electes.pdf/86c84de8-1dff-4224-81f8-ef0bb45d745d",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28109/0/Codi+de+conducta+dels+c%C3%A0rrecs+electes.pdf/86c84de8-1dff-4224-81f8-ef0bb45d745d",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-   "paraules": 1918,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "7424166ad168b263b2271b7a5e3824fb4b9582db2a5a391033af8e2319836cb8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--b856a2.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--779088",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
@@ -2244,6 +2226,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--beabff.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--b856a2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "ine": "25092",
+   "titol": "Codi de conducta dels càrrecs electes",
+   "url": "https://seu-e.cat/documents/28109/0/Codi+de+conducta+dels+c%C3%A0rrecs+electes.pdf/86c84de8-1dff-4224-81f8-ef0bb45d745d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28109/0/Codi+de+conducta+dels+c%C3%A0rrecs+electes.pdf/86c84de8-1dff-4224-81f8-ef0bb45d745d",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "paraules": 1918,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "7424166ad168b263b2271b7a5e3824fb4b9582db2a5a391033af8e2319836cb8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--b856a2.md"
   }
  ],
  "pendents": 0
