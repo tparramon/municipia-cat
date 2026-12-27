@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/vilalbasasserra/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 10,
   "amb_text": 10,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 14,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CT-2023-599fc9",
@@ -122,31 +124,12 @@
    "fitxa": "https://cido.diba.cat/normativa_local/9068594"
   },
   {
-   "id": "CT-2018-f3bb21",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Delegacions en regidors (BOPB 0)",
+   "id": "CT-2018-5c41a0",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Modificació — Tinències d'Alcaldia (BOPB 0)",
    "data": "2018-05-28",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010754.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010754.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/CT-2018-f3bb21.md",
-   "pagines": 2,
-   "paraules": 650,
-   "sha256": "e31fbcdb2b7a511c",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6129678"
-  },
-  {
-   "id": "CT-2018-539afc",
-   "titol": "Cartipàs municipal per al mandat 2015-2019",
-   "data": "2018-05-28",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010753.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010753.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/CT-2018-539afc.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010753.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010753.pdf&1",
+   "fitxer": "documents/CT-2018-5c41a0.md",
    "pagines": 1,
    "paraules": 373,
    "sha256": "90c01c9d75c2c986",
@@ -156,6 +139,25 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6129678"
+  },
+  {
+   "id": "CT-2018-88193a",
+   "titol": "Cartipàs municipal per al mandat 2015-2019",
+   "data": "2018-05-28",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010754.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010754.pdf&1",
+   "fitxer": "documents/CT-2018-88193a.md",
+   "pagines": 2,
+   "paraules": 650,
+   "sha256": "e31fbcdb2b7a511c",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/6129678"
   },

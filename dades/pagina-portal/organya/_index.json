@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 174,
@@ -2258,36 +2258,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87c879",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06ff1f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25155",
-   "titol": "OF4 Impost sobre l'increment de valor dels terrenys de naturalesa urbana",
-   "url": "https://seu-e.cat/documents/817690/0/OF4+Impost+sobre+l%27increment+de+valor+dels+terrenys+de+naturalesa+urbana.pdf/cdf40892-bf51-4e78-8b30-f8253522b59d",
+   "titol": "OF3 Impost sobre vehicles de tracció mecànica",
+   "url": "https://seu-e.cat/documents/817690/0/OF3+Impost+sobre+vehicles+de+tracci%C3%B3+mec%C3%A0nica.pdf/5ae5734a-da70-4f94-9c9d-4d0447bbf1af",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/817690/0/OF4+Impost+sobre+l%27increment+de+valor+dels+terrenys+de+naturalesa+urbana.pdf/cdf40892-bf51-4e78-8b30-f8253522b59d",
+   "pdf": "https://seu-e.cat/documents/817690/0/OF3+Impost+sobre+vehicles+de+tracci%C3%B3+mec%C3%A0nica.pdf/5ae5734a-da70-4f94-9c9d-4d0447bbf1af",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 6395,
-   "pagines": 11,
+   "paraules": 3129,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "aa887d8a66dec90071c294f1f42fa9e6d09cf1798cf131f863bcbf761dfcf095",
+   "sha256": "ec2f286cbf4a993eaabb74aa2dc4f6c08c78b2d279333498b0f8159e71da8ca1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87c879.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06ff1f.md",
    "classificacio": {
     "codis": [
-     "IIVTNU"
+     "IVTM"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IIVTNU": [
-      "4"
+     "IVTM": [
+      "3"
      ]
     },
-    "detall": "OF4 Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
+    "detall": "OF3 Impost sobre vehicles de tracció mecànica"
    }
   },
   {
@@ -2324,36 +2324,36 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06ff1f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87c879",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25155",
-   "titol": "OF3 Impost sobre vehicles de tracció mecànica",
-   "url": "https://seu-e.cat/documents/817690/0/OF3+Impost+sobre+vehicles+de+tracci%C3%B3+mec%C3%A0nica.pdf/5ae5734a-da70-4f94-9c9d-4d0447bbf1af",
+   "titol": "OF4 Impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+   "url": "https://seu-e.cat/documents/817690/0/OF4+Impost+sobre+l%27increment+de+valor+dels+terrenys+de+naturalesa+urbana.pdf/cdf40892-bf51-4e78-8b30-f8253522b59d",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/817690/0/OF3+Impost+sobre+vehicles+de+tracci%C3%B3+mec%C3%A0nica.pdf/5ae5734a-da70-4f94-9c9d-4d0447bbf1af",
+   "pdf": "https://seu-e.cat/documents/817690/0/OF4+Impost+sobre+l%27increment+de+valor+dels+terrenys+de+naturalesa+urbana.pdf/cdf40892-bf51-4e78-8b30-f8253522b59d",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 3129,
-   "pagines": 8,
+   "paraules": 6395,
+   "pagines": 11,
    "extraccio": "text-natiu",
-   "sha256": "ec2f286cbf4a993eaabb74aa2dc4f6c08c78b2d279333498b0f8159e71da8ca1",
+   "sha256": "aa887d8a66dec90071c294f1f42fa9e6d09cf1798cf131f863bcbf761dfcf095",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06ff1f.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87c879.md",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IIVTNU"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IVTM": [
-      "3"
+     "IIVTNU": [
+      "4"
      ]
     },
-    "detall": "OF3 Impost sobre vehicles de tracció mecànica"
+    "detall": "OF4 Impost sobre l'increment de valor dels terrenys de naturalesa urbana"
    }
   },
   {
@@ -2390,6 +2390,34 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4415bc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25155",
+   "titol": "O8 PPPNT pel subministrament d'aigua",
+   "url": "https://seu-e.cat/documents/817690/0/O8+PPPNT+pel+subministrament+d%27aigua.pdf/1d89a650-6f71-4ab9-8c54-93fbdf5792c6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/817690/0/O8+PPPNT+pel+subministrament+d%27aigua.pdf/1d89a650-6f71-4ab9-8c54-93fbdf5792c6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1332,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "629cc890be1605b4724052a29447c9fbc86165c066d1228e1863561e3127b21b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4415bc.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "O8 PPPNT pel subministrament d'aigua"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c91e63",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2420,34 +2448,6 @@
      ]
     },
     "detall": "OF7 Taxa per prestació del servei de cementiri"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4415bc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25155",
-   "titol": "O8 PPPNT pel subministrament d'aigua",
-   "url": "https://seu-e.cat/documents/817690/0/O8+PPPNT+pel+subministrament+d%27aigua.pdf/1d89a650-6f71-4ab9-8c54-93fbdf5792c6",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/817690/0/O8+PPPNT+pel+subministrament+d%27aigua.pdf/1d89a650-6f71-4ab9-8c54-93fbdf5792c6",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1332,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "629cc890be1605b4724052a29447c9fbc86165c066d1228e1863561e3127b21b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4415bc.md",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "detall": "O8 PPPNT pel subministrament d'aigua"
    }
   },
   {
@@ -2484,39 +2484,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e8c4f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25155",
-   "titol": "OF10 Taxa per llicències o la comprovació activitats comunicades en matèra urbanisme",
-   "url": "https://seu-e.cat/documents/817690/0/OF10++Taxa+per+llic%C3%A8ncies+o+la+comprovaci%C3%B3+activitats+comunicades+en+mat%C3%A8ra+urbanisme.pdf/697da3c0-9079-4656-9ae3-506c89e332f5",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/817690/0/OF10++Taxa+per+llic%C3%A8ncies+o+la+comprovaci%C3%B3+activitats+comunicades+en+mat%C3%A8ra+urbanisme.pdf/697da3c0-9079-4656-9ae3-506c89e332f5",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1901,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "89b24d03e1999d2cf605a10a7c0a8eda463826613e1b208f748058fd0c3f7059",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e8c4f.md",
-   "classificacio": {
-    "codis": [
-     "TX-URBANISME"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-URBANISME": [
-      "10"
-     ]
-    },
-    "detall": "OF10 Taxa per llicències o la comprovació activitats comunicades en matèra urbanisme"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a07461",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2550,6 +2517,39 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e8c4f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25155",
+   "titol": "OF10 Taxa per llicències o la comprovació activitats comunicades en matèra urbanisme",
+   "url": "https://seu-e.cat/documents/817690/0/OF10++Taxa+per+llic%C3%A8ncies+o+la+comprovaci%C3%B3+activitats+comunicades+en+mat%C3%A8ra+urbanisme.pdf/697da3c0-9079-4656-9ae3-506c89e332f5",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/817690/0/OF10++Taxa+per+llic%C3%A8ncies+o+la+comprovaci%C3%B3+activitats+comunicades+en+mat%C3%A8ra+urbanisme.pdf/697da3c0-9079-4656-9ae3-506c89e332f5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1901,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "89b24d03e1999d2cf605a10a7c0a8eda463826613e1b208f748058fd0c3f7059",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8e8c4f.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "10"
+     ]
+    },
+    "detall": "OF10 Taxa per llicències o la comprovació activitats comunicades en matèra urbanisme"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff6b1a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2580,39 +2580,6 @@
      ]
     },
     "detall": "OF12 Taxa del servei de Llar d'infants"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8785f8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25155",
-   "titol": "OF24 Preu Públic del Centre Públic de Coworking",
-   "url": "https://seu-e.cat/documents/817690/0/OF24+Preu+P%C3%BAblic+del+Centre+P%C3%BAblic+de+Coworking/bd55aa4c-5668-4c23-be7d-562d08f7a6cf",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/817690/0/OF24+Preu+P%C3%BAblic+del+Centre+P%C3%BAblic+de+Coworking/bd55aa4c-5668-4c23-be7d-562d08f7a6cf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 512,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "8219522b8d31896e3ba978563b988ccd988cd9c0b57a9121902c015b96e3db96",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8785f8.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "PP-GENERAL": [
-      "24"
-     ]
-    },
-    "detall": "OF24 Preu Públic del Centre Públic de Coworking"
    }
   },
   {
@@ -3283,6 +3250,39 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--0b50e5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8785f8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25155",
+   "titol": "OF24 Preu Públic del Centre Públic de Coworking",
+   "url": "https://seu-e.cat/documents/817690/0/OF24+Preu+P%C3%BAblic+del+Centre+P%C3%BAblic+de+Coworking/bd55aa4c-5668-4c23-be7d-562d08f7a6cf",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/817690/0/OF24+Preu+P%C3%BAblic+del+Centre+P%C3%BAblic+de+Coworking/bd55aa4c-5668-4c23-be7d-562d08f7a6cf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 512,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8219522b8d31896e3ba978563b988ccd988cd9c0b57a9121902c015b96e3db96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8785f8.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "24"
+     ]
+    },
+    "detall": "OF24 Preu Públic del Centre Públic de Coworking"
+   }
   }
  ],
  "pendents": 0

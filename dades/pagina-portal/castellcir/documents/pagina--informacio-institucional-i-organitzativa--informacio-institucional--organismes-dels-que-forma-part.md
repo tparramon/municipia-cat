@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "08055"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/castellcir/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
-data: "2026-11-17"
+data: "2026-12-18"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 107
+paraules: 257
 extraccio: "html"
 motor: "6"
 ---
@@ -32,3 +32,10 @@ Estatuts de Consorci Besòs Tordera (última modificació 22 de juny del 2022), 
 - [Descarrega Estatuts Consorci Gestió Residus del Vallès Oriental](https://cresidusvo.cat/wp-content/uploads/2022/01/estatuts_dels_consorci_per_a_la_gesti__dels_residus_del_vall_s_oriental.pdf)
 
 - [Descarrega Estatuts Consorci del Moianès](https://www.seu-e.cat/documents/3532303/15768362/Estatuts+Consorci+del+Moian%C3%A8s/5a5092df-bae8-45c8-bb13-deb14f04643a)
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Besòs Tordera | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9800960009 | 805560009 | Ajuntament de Castellcir |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 805560009 | Ajuntament de Castellcir |
+| Consorci per a la Gestió de Residus del Vallès Oriental | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812880001 | 805560009 | Ajuntament de Castellcir |
+| Consorci per a la Promoció dels Municipis del Moianès | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9811800000 | 805560009 | Ajuntament de Castellcir |

@@ -1,0 +1,89 @@
+{
+ "municipi": {
+  "ine": "25093",
+  "nom": "Fondarella",
+  "comarca": "Pla d'Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.fondarella.cat",
+  "slug_portal": "fondarella"
+ },
+ "font": {
+  "datasets": [
+   "iio-op-cartipas"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+  "portal": "https://seu-e.cat/ca/web/fondarella/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 20,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CT-2023-e2dfcb",
+   "titol": "Cartipàs municipal per al mandat 2023-2027",
+   "data": "2023-07-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/134/202313406000.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/134/202313406000.pdf",
+   "fitxer": "documents/CT-2023-e2dfcb.md",
+   "pagines": 9,
+   "paraules": 4279,
+   "sha256": "f9a1e0ca589377b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15752390"
+  },
+  {
+   "id": "CT-2021-dd61ff",
+   "titol": "Cartipàs municipal per al mandat 2019-2023",
+   "data": "2021-05-31",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_103_4243",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2021_103_4243",
+   "fitxer": "documents/CT-2021-dd61ff.md",
+   "pagines": 3,
+   "paraules": 1267,
+   "sha256": "139345d5e526ead9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9042863"
+  },
+  {
+   "id": "CT-2019-9191a5",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic (BOPL 13)",
+   "data": "2019-07-15",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_135_4915",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2019_135_4915",
+   "fitxer": "documents/CT-2019-9191a5.md",
+   "pagines": 8,
+   "paraules": 3827,
+   "sha256": "27be4c04a7cc59c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9042863"
+  }
+ ]
+}
