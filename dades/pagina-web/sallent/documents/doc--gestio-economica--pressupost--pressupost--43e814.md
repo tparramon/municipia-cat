@@ -1,0 +1,124 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--43e814"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08191"
+titol: "Pressupost 2016"
+url: "https://www.sallent.cat/media/repository/documents_generics/pressupost/2019/pressupost_despeses_2016.pdf"
+data: "2016"
+pdf: "https://www.sallent.cat/media/repository/documents_generics/pressupost/2019/pressupost_despeses_2016.pdf"
+pagines: 2
+paraules: 593
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció_ 
+
+_27/01/2016_ 
+
+_9:23:29AM_ 
+
+**Ajuntament de Sallent** 
+
+_Pàg._ 
+
+_1_ 
+
+**PRESSUPOST DE DESPESES 2016** 
+
+# **PRESSUPOST DE DESPESES Resumen per Programa** 
+
+|Programa|Descripció|Crèdits inicials|
+|---|---|---|
+|**011**|**DEUTE PÚBLIC.**|**772.000,00**|
+||**DEUTE PÚBLIC.**|**772.000,00**|
+|**130**|**ADMINISTRACIÓ GENERAL DE LA SEGURETAT I PROTECCIÓ CIVIL.**|**558.578,00**|
+|**133**|**ORDENACIÓ DEL TRÀNSIT I DE L'ESTACIONAMENT.**||
+|**134**|**MOBILITAT URBANA**|**3.000,00**|
+|**135**|**PROTECCIÓ CIVIL**|**5.600,00**|
+|**136**|**SERVEI DE PREVENCIÓ I EXTINCIÓ D'INCENDIS**|**9.570,00**|
+|**150**|**ADMINISTRACIÓ GENERAL D'HABITATGE I URBANISME.**|**369.593,00**|
+|**151**|**URBANISME: PLANEJAMENT, GESTIÓ, EXECUCIÓ I DISC. URBAN**|**80.200,00**|
+|**1522**|**CONSERVACIÓ I REHABILITACIÓ DE L'EDIFICACIÓ**|**27.000,00**|
+|**1533**|**MANTENIMENT DE LA VIA PÚBLICA**|**371.954,00**|
+|**1534**|**URBANITZACIÓ I MILLORES VIES PÚBLIQUES**|**165.000,00**|
+|**160**|**CLAVEGUERAM**|**569.111,00**|
+|**161**|**PROVEÏMENT DOMICILIARI D'AIGUA**|**132.000,00**|
+|**1621**|**RECOLLIDA DE RESIDUS.**|**264.715,00**|
+|**1622**|**GESTIÓ DE RESIDUS SÒLIDS URBANS**|**35.172,00**|
+|**1623**|**TRACTAMENT DE RESIDUS**|**200.400,00**|
+|**163**|**NETEJA VIÀRIA.**|**102.000,00**|
+|**165**|**ENLLUMENAT PÚBLIC.**|**275.500,00**|
+|**171**|**PARCS I JARDINS.**|**130.352,00**|
+|**1722**|**PROTECCIÓ I MILLORA DEL MEDI AMBIENT, LLERES, AIG. I ALTRES**|**8.300,00**|
+||**SERVEIS PÚBLICS BÀSICS.**|**3.308.045,00**|
+|**2311**|**ASSITENCIA SOCIAL PRIMÀRIA**|**360.383,00**|
+|**2312**|**POLÍTIQUES D'IGUALTAT**|**3.600,00**|
+|**2313**|**RESIDENCIA I CENTRE DE DIA**|**1.111.678,00**|
+|**2314**|**GENT GRAN**|**8.135,00**|
+|**2315**|**COOPERACIÓ INTERNACIONAL**|**5.750,00**|
+|**241**|**FOMENT DE L'OCUPACIÓ.**|**100.359,00**|
+||**ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.**|**1.589.905,00**|
+|**311**|**PROTECCIÓ DE LA SALUBRITAT PÚBLICA**|**18.000,00**|
+|**320**|**ADMINISTRACIÓ GENERAL D'EDUCACIÓ.**|**10.137,00**|
+|**323**|**FUNCIONAMENT DE CENTRES D'ENSENYAMENT PREESCOLAR I PRIMÀRIA**|**201.785,00**|
+|**3261**|**AJUDES A L'EDUCACIÓ**|**16.000,00**|
+|**3262**|**MILLORA DEL NIVELL EDUCATIU**|**93.414,00**|
+|**3263**|**ESCOLA DE MÚSICA**|**378.460,00**|
+|**3321**|**BIBLIOTEQUES PÚBLIQUES**|**124.525,00**|
+|**333**|**EQUIPAMENTS CULTURALS I MUSEUS**||
+|**3331**|**EQUIPAMENT CAL CARRERA**|**275.000,00**|
+|**3332**|**ALTRES EQUIPAMENTS CULTURALS I MUSEUS**|**93.650,00**|
+|**334**|**PROMOCIÓ CULTURAL.**|**91.092,00**|
+|**336**|**PROTECCIÓ I GESTIÓ DEL PATRIMONI HISTÒRIC-ARTÍSTIC.**|**65.000,00**|
+|**337**|**INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS LLIURE**|**6.495,00**|
+|**3381**|**FESTES POPULARS I CELEBRACIONS**|**156.870,00**|
+|**3382**|**INFÀNCIA, ADOLESCENCIA I JOVENTUT**|**47.931,00**|
+|**341**|**PROMOCIÓ I FOMENT DE L'ESPORT.**|**107.700,00**|
+
+<!-- pàgina 2 -->
+
+_Data obtenció_ 
+
+_27/01/2016_ 
+
+_9:23:29AM_ 
+
+**Ajuntament de Sallent** 
+
+_Pàg._ 
+
+_2_ 
+
+**PRESSUPOST DE DESPESES 2016** 
+
+# **PRESSUPOST DE DESPESES Resumen per Programa** 
+
+|Programa|Descripció|Crèdits inicials|
+|---|---|---|
+|**3421**|**INSTAL·LACIONS ESPORTIVES, CAMP DE FUTBOL I ZONA ESPORTIVA**|**45.490,00**|
+|**3422**|**INSTAL·LACIONS ESPORTIVES, PAVELLONS**|**77.745,00**|
+||**PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.**|**1.809.294,00**|
+|**430**|**ADMINISTRACIÓ GENERAL DE COMERÇ, TURISME I PIMES.**|**30.942,00**|
+|**4314**|**SALLENT COMERCIAL**|**11.250,00**|
+|**432**|**INFORMACIÓ I PROMOCIÓ TURÍSTICA.**|**35.000,00**|
+|**433**|**DESENVOLUPAMENT EMPRESARIAL.**||
+|**4331**|**DESENVOLUPAMENT EMPRESARIAL.**|**47.000,00**|
+|**4332**|**VIVER D'EMPRESES "EL SALT"**|**25.000,00**|
+|**4412**|**ALTRE TRANSPORT DE VIATGERS**|**26.000,00**|
+|**452**|**RECURSOS HIDRÀULICS.**||
+|**454**|**CAMINS VEÏNALS.**|**15.000,00**|
+|**491**|**SOCIETAT DE LA INFORMACIÓ.**|**81.208,00**|
+||**ACTUACIONS DE CARÀCTER ECONÒMIC.**|**271.400,00**|
+|**912**|**ÒRGANS DE GOVERN.**|**192.049,00**|
+|**920**|**ADMINISTRACIÓ GENERAL.**|**692.324,00**|
+|**924**|**PARTICIPACIÓ CIUTADANA**|**22.433,00**|
+|**931**|**POLÍTICA ECONÒMICA I FISCAL.**|**196.836,00**|
+|**932**|**GESTIÓ DEL SISTEMA TRIBUTARI.**|**120.000,00**|
+|**934**|**GESTIÓ DEL DEUTE I DE LA TRESORERIA.**|**10.000,00**|
+||**ACTUACIONS DE CARÀCTER GENERAL.**|**1.233.642,00**|
+||**Total general**|**8.984.286,00**|
+
