@@ -10,44 +10,136 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-    "url": "https://www.santantonidevilamajor.cat/ajuntament/organitzacio-interna/convocatories-de-personal"
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/organs-de-govern/ple-de-lajuntament"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/organs-de-govern/junta-de-govern-local"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/empresa-de-serveis-de-vilamajor-la-municipal-slu/organs-de-govern-i-actes"
+   },
+   {
+    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/patrimoni/inventari-de-bens-i-drets"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/organigrama-i-decrets-dorganitzacio"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/anuncis-resolucions-i-convenis/resolucions-judicials"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/normativa/normativa-en-tramit-daprovacio"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/anuncis-resolucions-i-convenis/perfil-de-contractant"
    },
    {
     "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
     "url": "https://www.santantonidevilamajor.cat/ajuntament/organitzacio-interna/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "https://www.santantonidevilamajor.cat/ajuntament/normativa"
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/informacio-pressupostaria-i-fiscal"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "https://www.santantonidevilamajor.cat/ajuntament/normativa/bonificacions-i-exempcions-dels-tributs-municipals"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/anuncis-resolucions-i-convenis"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/anna-cella-navarro-erc-am.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/belinda-garcia-jimenez-psc-cp.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/bernat-parera-berdala-jxsav-junts.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/carla-rosado-miras-pusa.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/enric-vinaixa-bonet-erc-am.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/ferran-calvera-cabeza-pusa.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/joaquim-verges-montasell-canvi.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/m-asuncion-alonso-quintana-canvi.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/maria-muntal-teixido-canvi.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/monica-ribalta-i-salva-jxsav-junts.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/olivia-tella-ruz-jxsav-junts.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/raul-valentin-i-del-valle-canvi.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori/ricard-mane-del-pino-pusa.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/govern/consistori"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/plans-programes-i-manuals/codi-etic-i-de-conducta-per-al-bon-govern"
+   },
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "https://www.santantonidevilamajor.cat/ajuntament/participacio-ciutadana/plataforma-participa-311-"
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 5,
+  "total": 6,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 5,
-  "documents_text": 5,
+  "documents": 6,
+  "documents_text": 6,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 31632,
+  "paraules": 31836,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 64
+  "pagines_pdf": 65
  },
  "documents": [
   {
@@ -152,7 +244,28 @@
    "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38307f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--ef0d84",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
+   "ine": "08198",
+   "titol": "ANUNCI d'establiment de la periodicitat de les sessions del Ple de l'Ajuntament",
+   "url": "https://www.santantonidevilamajor.cat/media/repository/ajuntament/organitzacio_ajuntament/Mandat_2023-2027/ANUNCI_destabliment_de_la_periodicitat_de_les_sessions_del_Ple_de_lAjuntament.pdf",
+   "data": "2027",
+   "pdf": "https://www.santantonidevilamajor.cat/media/repository/ajuntament/organitzacio_ajuntament/Mandat_2023-2027/ANUNCI_destabliment_de_la_periodicitat_de_les_sessions_del_Ple_de_lAjuntament.pdf",
+   "dins_de": "https://www.santantonidevilamajor.cat/ajuntament/organs-de-govern/ple-de-lajuntament",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 204,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "01ef56dc6704ee9dc454267373df0853f2627cbf0de4f26f98ee0d5294803585",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--ef0d84.md"
   }
  ],
- "pendents": 0
+ "pendents": 173,
+ "en_curs": true
 }
