@@ -1,0 +1,168 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--641a19"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "08140"
+titol: "OF 4.8 reguladora de la taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals"
+url: "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/OF_4.8.pdf"
+pdf: "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/OF_4.8.pdf"
+pagines: 4
+paraules: 1440
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ORDENANCES FISCALS DE NAVARCLES 2021 
+
+ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LA PRESTACIÓ DELS SERVEIS D’ENSENYAMENTS ESPECIALS EN ESTABLIMENTS MUNICIPALS 
+
+# **Ordenança Fiscal núm. 4.8** 
+
+# **REGULADORA DE LA TAXA PER LA PRESTACIÓ DELS SERVEIS D’ENSENYAMENTS ESPECIALS EN ESTABLIMENTS MUNICIPALS** 
+
+# **Article 1r.- Fonament i naturalesa** 
+
+A l’empara del previst als articles 57 i 20.4.v) del text refós de la Llei reguladora de les Hisendes Locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març (TRHL), de conformitat amb el que disposen els articles 15 a 19 d’aquest text legal, aquest Ajuntament estableix la taxa per la prestació de serveis i la realització d’activitats d’ensenyament en l’escola de Música i en altres establiments docents municipals, que es regirà per aquesta Ordenança fiscal. 
+
+# **Article 2n.- Fet imposable** 
+
+Constitueix el fet imposable de la taxa la prestació de serveis i la realització d’activitats d’ensenyament en l’escola de Música i en altres establiments docents municipals, destinats a impartir ensenyaments especials. 
+
+# **Article 3r.- Subjectes passius** 
+
+1. Són subjectes passius de la taxa, en concepte de contribuents, les persones físiques que sol·licitin o es beneficiïn de la prestació de serveis o realització de les activitats d’ensenyament que es detallen a l’article 6 d’aquesta Ordenança. 
+
+2. Quan els alumnes matriculats siguin menors d’edat, vindran obligats al pagament els seus pares o tutors. 
+
+# **Article 4t.- Responsables i successors.** 
+
+1. Són responsables tributaris les persones físiques i jurídiques determinades com a tals a la Llei General Tributària i a l’Ordenança General. 
+
+2. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos a la Llei General Tributària. 
+
+3. Les obligacions tributàries pendents s’exigiran als successors de les persones físiques, jurídiques i entitats sense personalitat, en els termes previstos a la Llei General Tributària i a l’Ordenança General. 
+
+# **Article 5è.- Beneficis fiscals** 
+
+1. No s’aplicaran exempcions ni bonificacions per a la determinació del deute tributari que els subjectes passius hagin de satisfer per aquesta taxa. 
+
+2. Malgrat el disposat a l’apartat anterior, a l’article 6.3 d’aquesta Ordenança es contenen tarifes reduïdes aplicables quan els subjectes passius acreditin escassa capacitat econòmica. 
+
+# **Article 6è.- Quota tributària** 
+
+1. La quota tributària es determinarà en funció de la tipologia de serveis d’ensenyaments especials que s’hagin sol·licitat o que s'utilitzin. 
+
+1
+
+<!-- pàgina 2 -->
+
+A aquest efecte s'aplicaran les tarifes següents: 
+
+|**Quotes**|
+|---|
+|**Matrícula**<br>**48,00 €**|
+|**Nivell Inicial  (inclou la roda d'instruments a 4rt)**|
+|**Taller extraescolar d’iniciació a la música**<br>**16,00 €/mes**|
+|**INMI 1**<br>**32,00 €/mes**|
+|**INMI 2**<br>**32,00 €/mes**|
+|**INMI 3**<br>**32,00 €/mes**|
+|**INMI 4**<br>**32,00 €/mes**|
+|**Nivell Elemental  (inclou llenguatge musical, instrument, acompanyament,  conjunt coral,**<br>**conjunt instrumental i música de cambra segons els cursos)**|
+|**Preparació**<br>**68,80 €/mes**|
+|**Primer**<br>**68,80 €/mes**|
+|**Segon**<br>**68,80 €/mes**|
+|**Tercer**<br>**68,80 €/mes**|
+|**Quart**<br>**68,80 €/mes**|
+|**Només instrument**<br>**68,80 €/mes**|
+|**Nivell Post-Elemental (inclou instrument, acompanyament, 2 mòduls, cor jove, conjunt**<br>**instrumental, combo segons instrument i curs)**|
+|**Tots els cursos si l’instrument és de 30’**<br>**68,80 €/mes**|
+|**Només instrument de 30’**<br>**68,80 €/mes**|
+|**Tots els cursos si l’instrument és de 45’**<br>**91,20 €/mes**|
+|**Només instrument de 45’**<br>**91,20 €/mes**|
+|**Ensenyament**<br>**Adults**<br>**(inclou**<br>**instrument,**<br>**acompanyament,**<br>**llenguatge**<br>**musical**<br>**i**<br>**assignatures col·lectives)**|
+|**Tots els cursos (l’instrument és de 30’) **<br>**70,32 €/mes**|
+|**Només instrument**<br>**70,32 €/mes**|
+|**2n Instrument (30’) **<br>**39,12 €/mes**|
+|**Altres estudis**|
+|**Lectura Col·lectiva**<br>**31,20 €/mes**|
+|**Llenguatge Musical**<br>**31,20 €/mes**|
+|**Instrument Col·lectiu**<br>**20,00 €/mes**|
+|**Mòdul**<br>**12,00 €/mes**|
+
+
+2
+
+<!-- pàgina 3 -->
+
+|**Conjunt Coral/Cor**|**12,00 €/mes**|
+|---|---|
+|**Conjunt instrumental/Combo**|**12,00 €/mes**|
+|**Complement**|**12,00 €/mes**|
+|**Lloguer d’instruments**|**12,00 €/mes**|
+|**Lloguer d’instruments compartits**|**6,00 €/mes**|
+
+
+2. Reduccions a les quotes de l’ensenyament de  Música: 
+
+Per famílies amb 2 o més membres matriculats a l’escola municipal de música: 4,25% de reducció de l’import total de la quota familiar. 
+
+3. En situacions d’escassa capacitat econòmica, les tarifes contingudes en el punt anterior es reduiran en el percentatge que en resulti de l’aplicació del barem aprovat per ajudes individualitzades. 
+
+A efectes d’obtenir aquesta reducció, s’haurà de presentar la corresponent sol·licitud, adjuntant còpia de l’última declaració d’IRPF, a l’àrea de Serveis Socials. Aquest Servei informarà sobre la procedència d’aplicar el benefici sol·licitat i resoldrà la Junta de Govern Local. 
+
+4. A l’alumnat que faci una classe individual d’instrument de 30 minuts setmanals i que tingui reconegut un grau de discapacitat psíquica, mental o sensorial igual o superior al 33%, se’ls aplicarà una reducció del 30% a la quota corresponent. 
+
+Per poder optar a aquesta bonificació, caldrà presentar una sol·licitud a la Secretaria de l’escola i aportar la resolució que acrediti el grau de discapacitat emès pel departament competent de la Generalitat de Catalunya. 
+
+# **Article 7è.- Acreditament i període impositiu** 
+
+1. La taxa per ensenyament a l’Escola de Música s’acredita en el moment de formalitzar la matrícula a cada curs escolar, independentment de la rebuda efectiva d’ensenyament si és que la seva manca fos per causes imputables al sol·licitant. 
+
+2. En les taxes per ensenyaments diferents a l’esmentat a l’apartat 1, s’aplicaran els criteris següents: 
+
+a) Quan es tracti de serveis que s’han de dur a terme en terminis inferiors a un curs escolar, la taxa s’acredita quan es presenta la sol·licitud del servei, el qual no es realitzarà sense que s’hagi efectuat el pagament de la taxa. 
+
+b) En el cas que la sol·licitud del servei s’estengui a varis mesos, la taxa s’acreditarà quan s’iniciï la prestació del servei o la realització de l’activitat d’ensenyaments especials. 
+
+Amb caràcter previ a l’inici del servei s’haurà de dipositar l’import corresponent al pagament del primer període trimestral de prestació del servei. 
+
+# **Article 8è.- Règim de declaració i d’ingrés** 
+
+1. La taxa per serveis a l’Escola de Música s’haurà de pagar quan es formalitza la inscripció o matrícula. 
+
+2. En el cas de taxes per altres ensenyaments especials, que s’estenguin a varis mesos, es pagarà dins els primers deu dies de cada trimestre natural, dels compresos a la duració de l’ensenyament, l’import corresponent a tres mesos. 
+
+3
+
+<!-- pàgina 4 -->
+
+3. La taxa s’exigirà en règim d’autoliquidació. 
+
+4. Quan es sol·licita la prestació del servei, es presentarà degudament complimentat l’imprès d’autoliquidació de la taxa. 
+
+Alternativament, poden presentar-se en el Servei Municipal competent els elements de la declaració a l’objecte que el funcionari municipal responsable presti l’assistència necessària per a determinar el deute. 
+
+5. L’ingrés de la quota tributària s’efectuarà simultàniament a la presentació de l’autoliquidació. 
+
+6. El pagament de la taxa es podrà fer mitjançant domiciliació bancària, que sol·licitarà l’interessat en les oficines municipals. 
+
+7. Les quotes liquidades i no satisfetes s’exigiran per la via de constrenyiment. 
+
+8. Quan es cessi en la recepció del servei, es retornarà al subjecte passiu la quantia dipositada i no aplicada al pagament de la taxa o d’altres responsabilitats. 
+
+# **Article 9è.- Infraccions i sancions** 
+
+Pel que respecta a les infraccions i sancions tributàries que, en relació a la taxa reguladora en aquesta Ordenança, resultin procedents, s’aplicarà el que disposa la Llei General Tributària i l’Ordenança General. 
+
+# **Disposició Addicional.- Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors** 
+
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+# **Disposició final** 
+
+Aquesta ordenança fiscal aprovada pel Ple en sessió celebrada a Navarcles, a 29 d’octubre de 2019, començarà a regir el dia 1r de gener de l’any 2020 i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats restaran vigents. 
+
+4
+

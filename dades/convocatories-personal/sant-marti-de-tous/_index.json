@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 72,
-  "amb_text": 62,
+  "total": 74,
+  "amb_text": 64,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 4,
-  "pagines": 362,
+  "pagines": 383,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-fa1460",
@@ -324,6 +324,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18517935",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2024-22f148",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2024-12-03",
+   "url": "http://bop.diba.cat/anunci/3702053",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3702053",
+   "fitxer": "documents/CP-2024-22f148.md",
+   "pagines": 13,
+   "paraules": 5619,
+   "sha256": "0c2443e3244aed85",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/18517935",
    "revisat_obsolet": null
@@ -1366,6 +1386,26 @@
    "pagines_text": null,
    "motor": "3",
    "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2021-bd038b",
+   "titol": "Borsa de treball de places d'Operari de neteja d'edificis municipals — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2021-03-08",
+   "url": "http://bop.diba.cat/anunci/3014313",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3014313",
+   "fitxer": "documents/CP-2021-bd038b.md",
+   "pagines": 8,
+   "paraules": 3100,
+   "sha256": "419ad15cfbada29a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/11395885",
    "revisat_obsolet": null
   },
   {

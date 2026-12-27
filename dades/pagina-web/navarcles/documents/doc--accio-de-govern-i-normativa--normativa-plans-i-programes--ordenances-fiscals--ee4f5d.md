@@ -1,0 +1,167 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ee4f5d"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "08140"
+titol: "OF 4.6 reguladora de la taxa per llicències urbanístiques"
+url: "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/OF_4.6.pdf"
+pdf: "https://www.navarcles.cat/media/repository/documents_oficials/normativa_fiscal/OF_4.6.pdf"
+pagines: 4
+paraules: 1867
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ORDENANCES FISCALS DE NAVARCLES 2021 
+
+ORDENANÇA FISCAL REGULADORA DE LA TAXA PER LLICÈNCIES URBANÍSTIQUES 
+
+# **Ordenança Fiscal núm. 4.6** 
+
+# **TAXA PER LLICÈNCIES URBANÍSTIQUES** 
+
+# **Article 1r. Fonament i naturalesa** 
+
+A l’empara del previst als articles 15 a 20 del text refós de la Llei reguladora de les Hisendes Locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març (TRHL), de conformitat amb el que disposen l’article 187 del Decret Legislatiu 1/2010, de 3 d’agost, pel qual s’aprovà el Text Refós de la Llei d’Urbanisme de Catalunya (TRLUC), l’Ajuntament estableix la taxa per l’activitat administrativa originada per la concessió o denegació de llicències urbanístiques i per la comprovació d’activitats comunicades en matèria d’urbanisme. 
+
+# **Article 2n. Fet imposable** 
+
+El fet imposable de la taxa el constitueix l'activitat municipal, tècnica i administrativa i de comprovació necessària per determinar si procedeix concedir o denegar la llicència urbanística sol·licitada o si l’activitat comunicada realitzada, o que es pretengui realitzar, s’ajusta a les determinacions de la normativa urbanística, el planejament urbanístic i les ordenances municipals, conforme el que preveuen els articles 84 84 bis i 84 ter de la Llei 7/1985, de 2 d’abril, reguladora de les Bases del règim local i l’article 187 del TRLUC. 
+
+# **Article 3r. Subjectes passius** 
+
+1. Són subjectes passius contribuents les persones físiques o jurídiques i les entitats a què es refereix l'article 35.4 de la Llei General Tributària, que siguin propietaris o posseïdors o, si s'escau, arrendataris dels immobles en què es realitzin les construccions o instal·lacions, o s'executin les obres. 
+
+2. En tot cas tindran la condició de substituts del contribuent els constructors i els contractistes de les obres. 
+
+# **Article 4t. Responsables** 
+
+1. Són responsables tributaris les persones físiques o jurídiques determinades com a tals en els articles 34 i 36 de l’Ordenança General. 
+
+2. La derivació de responsabilitat requerirà que, prèvia audiència de l’interessat, es dicti acte administratiu, en els termes previstos a la Llei General Tributària. 
+
+# **Article 5è. Base imposable** 
+
+1. Constitueix la base imposable de la taxa: 
+
+   - a) El cost real i efectiu de l'obra civil, quan siguin moviments de terra, obres de nova planta i modificació d'estructures o aspecte exterior de les edificacions existents. 
+
+   - b) El cost real i efectiu de l'habitatge, local o instal·lació, quan es tracti de la primera utilització dels edificis i de la modificació del seu ús. 
+
+   - c) El valor que tinguin assignat els terrenys i les construccions a l'efecte de l'Impost sobre Béns Immobles, quan es tracti de parcel·lacions urbanes i de demolició de construccions. 
+
+   - d) La superfície dels cartells de propaganda col·locats de manera visible des de la via pública. 
+
+2. Del cost que s'assenyala en les lletres a) i b) del número anterior se n'exclou el que correspon a la maquinària i a les instal·lacions industrials i mecàniques. 
+
+1
+
+<!-- pàgina 2 -->
+
+# **Article 6è. Quota tributària** 
+
+1. La quota tributària se'n despendrà d'aplicar els següents tipus de gravamen a la base imposable: 
+
+# **Llicències d’obres majors o menors** 
+
+La taxa per les llicències d’obres serà del **0,60 % del seu cost** . En qualsevol cas hi haurà una tarifa mínima de **10,45 euros** 
+
+# **Parcel·lacions i reparcel·lacions urbanístiques i Divisions Horitzontals** 
+
+|a) Per m<sup>2</sup>. o fracció de superfície|0,27 €|
+|---|---|
+|b) Quan la parcel·lació es refereixi a una superfície inferior a 300<br>m<sup>2</sup>. la tarifamínima aplicable serà:|81,00 €|
+|c) Llicències d’agrupació de finques|26,69 €|
+
+
+# **La primera utilització o ocupació dels edificis i instal·lacions per m**<sup>**2**</sup> **. o fracció de** **<u>superfície.</u>** 
+
+|a) Ús residencial|0,79 €|
+|---|---|
+|b) Ús industrial, comercial o serveis|0,40 €|
+|c) Mínim|47,09 €|
+
+
+**Modificació objectiva de l’ús dels edificis i instal·lacions per m**<sup>**2**</sup> **. o fracció de superfície** 
+
+|a) A ús residencial|0,83 €|
+|---|---|
+|b) A ús industrial  comercial o serveis|0,40 €|
+|c) A despatxos, oficines i altres serveis|0,79 €|
+|A equipaments culturals esportiu, recreatiu sense finalitat de lucre,<br>per llicència|9,61 €|
+|**Règim de comunicació d’obres**|**10,45 €**|
+|**Visita inspecció a requeriment del peticionari (excepte les**<br>**inherents a un expedient urbanístic en curs obert a instància de**<br>**l’interessat per les 2 primeres visites)**|**65,00 €**|
+
+
+# **Article 7è. Dipòsits de garantia** 
+
+En totes les obres que comportin afectació del domini públic serà exigible una garantia en funció del cost de reparació o reposició dels elements afectats. 
+
+En totes les obres de construcció, reforma o rehabilitació d’habitatges, naus o, en general, de qualsevol edifici, i en les obres d'execució de rases, cales, estesa de cables i/o conduccions a la via pública, s’exigirà un dipòsit per garantir la reposició de voreres, paviments o instal·lacions municipals que eventualment puguin resultar danyades. 
+
+Les garanties exigibles seran: 
+
+Tipus Garantia                                                Tarifa EUR Garantia mínima                                                 720,00€ 
+
+2
+
+<!-- pàgina 3 -->
+
+Garantia per cada metre de rasa o façana           60,00€ 
+
+# **Article 8è. Beneficis fiscals** 
+
+1. No es concedirà cap exempció ni bonificació en l'exacció de la taxa. 
+
+2. Sense perjudici del previst al punt anterior, la taxa liquidada a l’empara de la present Ordenança podrà ser deduïda de la quota a satisfer per l’Impost sobre Construccions, Obres i Instal·lacions quan així ho acordi el Ple de l’Ajuntament. 
+
+# **Article 9è. Acreditament** 
+
+1. La taxa s’acreditarà quan s’iniciï la prestació del servei o realització de l’activitat municipal. 
+
+2. Tanmateix, en el moment de la sol·licitud o comunicació caldrà efectuar el dipòsit previ de una quantia equivalent a l’import, conegut o estimat, de la taxa. 
+
+3. Quan les obres s'hagin iniciat o executat sense haver sol·licitat la llicència corresponent, la taxa s'acreditarà quan s'iniciï efectivament l'activitat municipal conduent a determinar si l'obra en qüestió és autoritzable o no, independentment de l'inici de l'expedient administratiu que pugui instruir-se per a l'autorització d'aquestes obres o la seva demolició, en el cas que no fossin autoritzables. 
+
+4. Una vegada nascuda l'obligació de contribuir, no l'afectaran de cap manera la seva denegació, concessió condicionada a la modificació del projecte presentat, ni la renúncia o desistiment del sol·licitant després que se li ha concedit la llicència o s’hagi practicat la visita de comprovació en el cas de les activitats comunicades. Si la renúncia o desistiment es produeix abans de produir-se l’acord d’atorgament o denegació, s’aplicarà el 50% de la taxa. 
+
+# **Article 10è. Declaració** 
+
+1. Les persones interessades en l'obtenció d'una llicència d'obres o en realitzar una comunicació prèvia en matèria urbanística presentaran, prèviament, la instància corresponent en el Registre General i adjuntaran un certificat expedit per tècnic competent, que haurà d’estar obligatòriament vista pel col·legi oficial competent en els casos en què sigui preceptiu, on s’especifica de forma detallada naturalesa de l’obra, el lloc d’emplaçament, l’import estimat de l’obra, l’amidament i el destí de l’edifici. 
+
+2. Quan la llicència de què es tracti sigui per a aquells actes en què no s'exigeixi la redacció d'un projecte subscrit per tècnic competent, hom adjuntarà a la sol·licitud un pressupost de les obres que s'han de realitzar, amb una descripció detallada de la superfície afectada, del nombre de departaments, dels materials que s'han d'utilitzar i, en general, de les característiques de l'obra o acte les dades de les quals permetin comprovar el seu cost. 
+
+3. Si una vegada formulada la sol·licitud de llicència es modifiqués o ampliés el projecte, caldrà notificar-ho a l'administració municipal tot adjuntant el nou pressupost o el reformat i, si s'escau, plànols i memòries de la modificació o ampliació. 
+
+4. En el cas de la llicència o comunicació prèvia relativa a la primera utilització i ocupació dels edificis i les construccions, s'acompanyarà certificació del facultatiu director que acrediti la data del finiment de les obres i del fet que aquestes s'han efectuat d'acord amb el projecte aprovat o amb les modificacions posteriors i les condicions imposades, i que l'edificació està en condicions de ser utilitzada de conformitat amb l’ús autoritzat. Es prendrà com a cost real i efectiu dels edificis i les construccions el declarat davant de l'Ajuntament pel subjecte passiu un cop finalitzades les obres o el comprovat pel propi Ajuntament, tal i com estableix l'ordenança fiscal reguladora de l'Impost de construccions, instal·lacions i obres. 
+
+3
+
+<!-- pàgina 4 -->
+
+5. En el cas de la llicència relativa a la primera utilització i ocupació parcial dels edificis i les construccions a que fa referència l’article 187.1 d) del Text refós de la Llei d’urbanisme de Catalunya, es prendrà com a cost real i efectiu dels edificis i les construccions el declarat davant de l’Ajuntament pel subjecte passiu un cop executades les obres de la part que es pretén utilitzar i ocupar, o el comprovat pel propi Ajuntament, tal i com estableix l’ordenança fiscal reguladora de l’Impost de construccions, instal·lacions i obres. 
+
+**Article 11è. Règim de declaració i d’ingrés** 
+
+1. El dipòsit de la taxa, a què es refereix l’article 8.2 d’aquesta Ordenança s’haurà de constituir a la Tresoreria Municipal i acreditar-se en el moment de sol·licitar la llicència o de realitzar la comunicació prèvia. 
+
+2. Una vegada concloses les obres o les instal·lacions que constitueixen el fet imposable de la taxa, els serveis municipals podran comprovar el cost real i efectiu de les construccions i la superfície dels cartells instal·lats i, a la vista del resultat d’aquesta comprovació, es practicarà la liquidació definitiva. 
+
+3. La liquidació es notificarà al contribuent o al substitut del contribuent i s’haurà de satisfer en els períodes fixats a l’article 62.2 de la Llei General Tributària. 
+
+# **Article 12è. Infraccions i sancions** 
+
+Pel que respecta a les infraccions i sancions tributàries que, en relació a la taxa reguladora en aquesta Ordenança, resultin procedents, s’aplicarà el que disposen els articles 48 a 50 de la l’Ordenança General. 
+
+# **Disposició Addicional. Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors.** 
+
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+# **Disposició final** 
+
+Aquesta ordenança fiscal aprovada pel Ple en sessió celebrada a Navarcles, a 29 de setembre de 2020, començarà a regir el dia 1r de gener de l’any 2021 i continuarà vigent mentre no se n'acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats restaran vigents. 
+
+4
+
