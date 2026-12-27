@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 233,
+  "total": 236,
   "amb_text": 166,
-  "sense_document": 63,
+  "sense_document": 64,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 4,
+  "errors": 6,
   "pagines": 1065,
   "ocr": 1,
-  "pendents": 3
+  "pendents": 0
  },
- "pendents": 3,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-7c0c96",
@@ -4361,6 +4361,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/6775080"
   },
   {
+   "id": "CP-2016-232f6f",
+   "titol": "1 plaça d'Administratiu de cultura, festes i equipaments socials i esportius",
+   "data": "2016-07-11",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=76049&idens=828610007",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "HTTP Error 404: Not Found",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2016-d25bfd",
    "titol": "1 plaça de Conserge d'instal·lacions esportives",
    "data": "2016-06-15",
@@ -4437,6 +4456,25 @@
    "fitxa": "https://cido.diba.cat/oposicions/6369697"
   },
   {
+   "id": "CP-2016-b95292",
+   "titol": "1 plaça d'Oficial de 2a d'oficis diversos i ram de paleteria — Bases específiques. Convocatòria (TA 0)",
+   "data": "2016-04-22",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=66963&idens=828610007",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "HTTP Error 404: Not Found",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
    "id": "CP-2016-d4232e",
    "titol": "1 plaça de Conserge centres socials",
    "data": "2016-04-14",
@@ -4454,6 +4492,25 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6360116"
+  },
+  {
+   "id": "CP-2016-052b8a",
+   "titol": "1 plaça de Conserge-informador-dinamitzador",
+   "data": "2016-04-01",
+   "url": "https://cido.diba.cat/oposicions/6330815",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fitxa del CIDO té 2 publicacions però cap enllaç.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
   }
  ]
 }

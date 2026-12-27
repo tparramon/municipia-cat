@@ -4,7 +4,7 @@
   "nom": "Santa Maria de Palautordera",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.smpalautordera.cat",
+  "web": "https://www.smpalautordera.cat",
   "slug_portal": "santamariadepalautordera"
  },
  "font": {
@@ -14,17 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 397,
-  "amb_text": 396,
+  "amb_text": 397,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 3078,
-  "ocr": 126
+  "errors": 0,
+  "pagines": 3085,
+  "ocr": 127,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-3d276a",
@@ -2083,17 +2085,17 @@
    "titol": "Conveni entre l'Ajuntament de Santa Maria de Palautordera i l'AFA de l'escola Pont Trencat-ZER Baix Montseny per a l'atenció de l'alumnat amb necessitats educatives específiques durant el període de servei de menjador escolar del curs 2022/2023.",
    "data": "2023-01-17",
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0045/2023_11_0045_0.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0045/2023_11_0045_0.pdf (https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0045/2023_11_0045_0.pdf: Command '['tesseract', '/var/folders/4k/423jnkg11lb6bkgmpdgnf_280000gq/T/tmp17h287nz/p.png'",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_0045/2023_11_0045_0.pdf",
+   "fitxer": "documents/CVL-2023-5e2d5e.md",
+   "pagines": 8,
+   "paraules": 3809,
+   "sha256": "09cfc8f7c3f67b72",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "7 de 8 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": null
   },

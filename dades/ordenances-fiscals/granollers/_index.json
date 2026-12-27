@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 331,
-  "publicacions": 23,
-  "publicacions_text": 23,
-  "amb_text": 23
+  "pagines": 437,
+  "publicacions": 24,
+  "publicacions_text": 24,
+  "amb_text": 24
  },
  "exercicis": [
   2025,
@@ -237,6 +237,42 @@
    }
   },
   {
+   "id": "OF-2025-613bae",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic de prestació de serveis d'escoles bressol municipals (BOPB 0)",
+   "data": "2025-03-11",
+   "url": "http://bop.diba.cat/anunci/3740809",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3740809",
+   "fitxer": "documents/OF-2025-613bae.md",
+   "pagines": 4,
+   "paraules": 1567,
+   "sha256": "cd3f097e7129483f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18342895",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic de prestació de serveis d'escoles bressol municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
    "id": "OF-2025-e0fe35",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 2.10, taxa de llicències de tall i ocupació de la via pública (BOPB 0)",
    "data": "2025-03-11",
@@ -271,42 +307,6 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 2.10, taxa de llicències de tall i ocupació de la via pública",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
-  },
-  {
-   "id": "OF-2025-613bae",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preu públic de prestació de serveis d'escoles bressol municipals (BOPB 0)",
-   "data": "2025-03-11",
-   "url": "http://bop.diba.cat/anunci/3740809",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3740809",
-   "fitxer": "documents/OF-2025-613bae.md",
-   "pagines": 4,
-   "paraules": 1567,
-   "sha256": "cd3f097e7129483f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 4,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18342895",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "Preu públic de prestació de serveis d'escoles bressol municipals",
     "butlleti": {
      "nom": "BOPB",
      "num": 0
@@ -962,12 +962,12 @@
    }
   },
   {
-   "id": "OF-2026-1a0e4e",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació (BOPB 0)",
+   "id": "OF-2026-a05a4d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
    "data": "2026-11-03",
    "url": "http://bop.diba.cat/anunci/4010386",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4010386",
-   "fitxer": "documents/OF-2026-1a0e4e.md",
+   "fitxer": "documents/OF-2026-a05a4d.md",
    "pagines": 1,
    "paraules": 240,
    "sha256": "c8a937ac78264a07",
@@ -988,6 +988,7 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
      "nom": "BOPB",
      "num": 0
@@ -1060,6 +1061,105 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Preus públics / Deixa sense efecte l'anunci publicat el 27/11/2026",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3e7752",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4033378",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4033378",
+   "fitxer": "documents/OF-2026-3e7752.md",
+   "pagines": 107,
+   "paraules": 69431,
+   "sha256": "f4c85ded747afb9a",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (107 pàgines). S'ha transcrit el que fa referència a Granollers (pàg. 1–106); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–106",
+   "pagines_text": 106,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428766",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.1"
+     ],
+     "IAE": [
+      "1.5"
+     ],
+     "IVTM": [
+      "1.2"
+     ],
+     "TX-RESIDUS": [
+      "2.21",
+      "2.7"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.6"
+     ],
+     "TX-CEMENTIRI": [
+      "2.5"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1"
+     ],
+     "TX-ACTIVITATS": [
+      "2.3"
+     ],
+     "TX-GUALS": [
+      "2.12"
+     ],
+     "TX-TAULES": [
+      "2.14"
+     ],
+     "TX-OVP-MATERIALS": [
+      "2.13"
+     ],
+     "TX-GRUA": [
+      "2.8"
+     ],
+     "TX-PUBLICITAT": [
+      "2.16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "2.11"
+     ],
+     "TX-ESPORTS": [
+      "2.18"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 16 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
      "nom": "BOPB",
      "num": 0

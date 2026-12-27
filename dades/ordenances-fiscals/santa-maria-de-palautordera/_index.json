@@ -4,7 +4,7 @@
   "nom": "Santa Maria de Palautordera",
   "comarca": "Vallès Oriental",
   "provincia": "Barcelona",
-  "web": "http://www.smpalautordera.cat",
+  "web": "https://www.smpalautordera.cat",
   "slug_portal": "santamariadepalautordera"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/santamariadepalautordera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-13",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,9 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 28,
-  "publicacions": 11,
-  "publicacions_text": 11
+  "pagines": 35,
+  "publicacions": 12,
+  "publicacions_text": 12,
+  "amb_text": 12
  },
  "exercicis": [
   2025,
@@ -508,6 +509,47 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d94147",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-23",
+   "url": "http://bop.diba.cat/anunci/4029196",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029196",
+   "fitxer": "documents/OF-2026-d94147.md",
+   "pagines": 90,
+   "paraules": 2917,
+   "sha256": "efa51c815c31662e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (90 pàgines). S'ha transcrit el que fa referència a Santa Maria de Palautordera (pàg. 27–28, 80–82, 89–90); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "27–28, 80–82, 89–90",
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22383202",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "5 ordenances fiscals sobre impostos, 2 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {
