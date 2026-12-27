@@ -1,0 +1,52 @@
+{
+ "municipi": {
+  "ine": "43093",
+  "nom": "Móra d'Ebre",
+  "comarca": "Ribera d'Ebre",
+  "provincia": "Tarragona",
+  "web": "https://www.moradebre.cat",
+  "slug_portal": "moradebre"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/moradebre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2008-ee8567",
+   "titol": "Estatuts del Consell Consultiu Local d'Acció Social i Salut",
+   "data": "2008-06-21",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080621/BOPT_20080621_041_043.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080621/BOPT_20080621_041_043.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080621/BOPT_20080621_041_043.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

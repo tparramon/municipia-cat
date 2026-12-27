@@ -1,0 +1,491 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--4cda5b"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08274"
+titol: "Formulari CE2a"
+url: "https://suria.eadministracio.cat/preview-document/60dc19e8-edff-4a30-84db-c4ec9b274158"
+pdf: "https://suria.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoqqw1JSreWgrg7iKoIgrhGiPJ_P0YWMk8QrF5_D_gR80ZS1jZrRV7vxzW7fihrciWxBcahb6P1Bdm4H3A-xDMyNoxgovA3F7aSsQwRYdz-IMIrmEL-xtfD6RMNLPgd4PUI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 3
+paraules: 1003
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+u9I9ejgod
+
+101 000 000 000 00/0 000 00'0 000 000 00'0 00'0 00'0 L0'L 00'0 ap soajonu dOSI/IESI
+Soj £ 0S899VY
+66'68F8C. — 00'0 000 00'0 00'0 00'0 00'0 00/0 00/0 00'0 000 86'8E0'cc L0'18y/9 00'0 OpeIgLCIULIV 091
+alqe3od enge
+TV EIS'TES 000 000 00/0 00/0 000 000 000 000 000 000 L8'826'Lv L9'/88'08y.— 000 9P OLIENIDTUIOp 191
+OJUAIUMDDJSLQV
+000 000 000 00'0 000 00'0 000 000 000 000 00'0 00'0 000 00'0 BUBIA LZ9IdUN €9T
+Qu. . . . : . . . , . . . po j SONpIS91
+6S VL0'98€ 000 00 0 00 O 00 O 00 O 00 0 00 O 00 O 00 O 00 O 88 €c LO LS0'98€ 000 op tpi80994 191
+S8'0E SE 00'0 00'0 00'0 00'0 00'0 00'0 00/0 00'0 00'0 00'0 CL'8SEG'LL 9L'C6L'LL 00'0 OL3JU3U9) v9I
+teca: : a T--— oorgud
+CC 8€8'961. 000 00 0 00 Q 00 O 00 O 00 O 00 Q 00 O 00 O 00 O LE 166 OE S8 0y8'S9L 000 operqumyy S9I
+(879 oadoouos
+03d99X9
+y9 OME)
+S9J0LI93Ut SIJOLIDJUE oIqrèuejur
+soptejaede soptjuedte (84 9 ICI93CU1U1 PIA
+6 6 LI
+U9 SOpI80991 U9 SOpI302991 RÇp Sora) UQPEZPIQUIY EU TV TT OT (91 A , eune13014
+o OU OIDIAJDS OPEZIJIAOLUUI UQIDEJOJdXS feuoszod (D OU ODIAJDS lendeo op (89 03d39U09)  'soIoLIque — SOmoD1E) SV PV EL TL /
+T pe u09 PP 9p sogse3 OJUDIUILUOISIAC Id V I PP u09 hi 0J9PUCU1J A pIOZ SOBIAJDS A. Qq SOmonae) — UQIALI0So Q
+SIU019E3591d€.1)U0 J Sogsen) SOJ29.Upul A S9)U9LLI09 tuI1301d
+SOpLUuODRJ9I UQIDLZIIOUIY — S0NO "ES sopguonego OJUDIULpUS IV 019P19Í9 U9 — SAJUDLI IOS — qBUOSI9d
+OALLIHHA so3seD) SEIDUIIDJSUL A) 9p odn15
+XISOJ SOJ9PEUIY SOJ9DDLUI U9 So3st (Ç9 A 79 "19 SAU9IQ 9p So3se
+ou ou 3sE 9 599 SOInIIE) U9 SOJSED
+SO3SEZ SOIJO SOgsEZ SONJO IELI93LU1
+UOISJDAUIT
+cl 9p
+UQIEZI IOUIV
+VLDHUIQNI IVIUIVSAAdIN A SOJIDIIP SOJSL5D)
+NOLLS49 QVGIVIIAV.LNOJ NOJ SHGVQLLNA HQ SOGV9XAD V SOLVQ VOr1a4nd GVGVIIAV.LNOD NOD SHGVQLLNA HQ SOGVOAAI V SOLVQA
+SOLSV9 VLIDAHIQ NOLLSAD SOLSVD
+OPEPIJLA
+'OUINULO4
+ens
+EcJltel
+v10c
+:0191929Í4
+
+CUA D CLIBINULIO
+
+ES
+EPnAV
+
+PLUS - 000-VV-PLC-80-60 2
+
+SH'IVDO'1I SAGVQLLNA SV'I HQ SODIAYAS SOT HQ OALLOHHAH HLSOD "IHSHO
+
+TVDOT A TIIMONQLOT
+NOTIVNICUOCI 30
+TAHANAS ViNY1auIaS
+
+SMS Ad SINQIIVULSINI MH OY 3a
+QOVIS3 1Q vjuviauIas
+
+SVOlrI4Nd SHNOIDVALSINIMQCV A VONAHIOVH OLI ALSINA
+
+<!-- pàgina 2 -->
+
+00/0
+
+00/0
+
+101
+
+00/0
+
+000
+
+S6'608'FhI
+
+00/0
+
+00/0
+
+000
+000
+OU CIU PL
+
+101
+
+1071
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+00'0
+00'0
+
+00'0
+
+00'0
+
+000
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+000
+
+00'0
+
+00'0
+000
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+000
+
+000
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+00'0
+00'0
+
+00'0
+
+00'0
+
+000
+
+000
+
+000
+
+000
+
+00/0
+
+000
+
+00/0
+00/0
+00/0
+
+00/0
+
+00/0
+
+00'0
+
+000
+
+00'0
+
+000
+
+00'0
+
+000
+
+00'0
+00'0
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+00'0
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00/0
+
+9y'C96'c
+
+00'0
+
+00'0
+
+00/0
+00/0
+vO'ScL'9
+
+00/0
+
+00/0
+
+00/0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+00'0
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+00'0
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+000
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+SL'895'89
+
+00'0
+
+00'0
+
+00'0
+000
+LS'cSy
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+LO'L
+
+00'0
+
+00/0
+
+6v'85€'LV
+
+00'0
+
+00'0
+
+00/0
+00/0
+Z9'LL€'vL
+
+l0'L
+
+l0'L
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+00'0
+
+S8'Ec6'L€E
+
+00'0
+
+00'0
+
+00'0
+00'0
+88/91 'ES
+
+00'0
+
+00'0
+
+U9 L9LIQJSOUL
+A 8911
+eonsmoe
+ugrogurumguoo dOLI/ICLI
+ej enu09
+UQID298301d
+:'ouegm
+AUoIqUie
+OIPSJA
+soutq.n sopijos
+SONpIS9I
+soJ 8p u9ns95
+:0Uegqm
+NuoIquue
+OIPSIA
+soomqud
+souimpael
+A sonbred
+:'ouegm
+AUDIqUIe
+OIPSJA
+oueq.n
+SU5IqUIE dOLI/ICLI
+OIPSJA
+SOJoÍRIA
+9p Ouequn
+OAN59J09
+auodsue1y,
+
+CCOL
+
+dOLI/ILI
+
+dOtt/IIvt
+
+0o1jgad osn
+ap seAnIodop. dOpE/cr€
+Sau012ejeysuy
+SOIpuS9UI
+sp u9UuAXa d0€1/9€1
+£ UQIOUSADIA
+feros
+ugIsnjoX9
+9p 08591
+O UQIDENYIS
+U9 sgUOSIod
+Le P)erpotuur
+U9I9U93€
+eq A qeroos
+pepisa9ou
+9p sauo01enyis
+9P UQIORLUJOJUI
+2 UQIDENJLAY
+
+AI UQI0A01 dOEL/SEI
+
+IEZ
+
+sonpIs9I
+
+9P OJUSLURJLI L EC9I
+eongud
+
+LIMOIGIA dO€€/ICtt
+
+oorgud onbreg dOLI/ILI
+seorgud
+
+SEJA SEl P qgsI/zEs1
+UQI9CJUSUUIAC Q
+
+<!-- pàgina 3 -->
+
+A VAM
+A Uiniux
+
+A 552
+
+CIU HS ÇU-S'TIA o
+PEPTOISSIOV
+
+Seonqnd SIU0DLNISTIUTUIpV A EpudPCH 9P OLIDISTUITA
+
+JOMOA
+
+'soln9 Qj anb JOAtlu L9$ SOIOLAJ9S SOY9Ip 9p OAM399J9 93509 Jo '199P SX A0E£/I TES
+dOLU/ILI dOLUILI 'ET91 91 V91 'E91 1791 191 091 d0S1/ZESI dOS1/IESI iseunes8oad ap sodnu8 seure 8o,d soy e sopersose SOLoIAJoS Soj Jeuoyjoz OLoJeBIgo so Sojuenqey 00007 A 000/S 21309 9p sordiojuntu soj ezed se
+
+:SOUOIOLPIJLA
+
+"OIOIAJDS jop 01991d Jap e1m319Q09 9p O U919830JdX9 9p SAU0OIDUSAQNS Sej 3Anjou1 :(7) e
+'sojsondnsa1d e ugroeorde 9p sajuampuad sauor9C811qo sey 9p A Sepi90U0991 SaU019C811Q0 Sej 3p (SOpeSLIIOId Zona LUn) Q076/0057/0074/002h/00L€/00€€/A07€/dOL1/d0S1/d0€E 1 Setrex80Id sog ap sayodrur soj UPILUSISUOS ds :(T) e
+
+:SBJON
+seueqm
+SRUOZ Sef
+

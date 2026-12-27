@@ -1,0 +1,39 @@
+---
+id: "RP-2020-7cbdab"
+tipus: "resultats-personal"
+municipi: "08020"
+titol: "Borsa de treball de places de Conserge"
+data: "2020-09-29"
+font:
+  url: "https://tauler.seu.cat/pagDetall.do?idEdicte=265130&idens=802070005"
+  pdf: "https://tauler.seu-e.cat/api/documents/23ca7c4b-abb4-445f-88b5-7f0fb4a74134/info?ens=802070005"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "7267052eeb6be215"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/9891376"
+---
+
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+Pel present es fa públic el resultat final obtingut pels candidats que han superat la prova del procés de selecció per a la creació d’una bossa de treball de CONSERGE AP laboral a ’ajuntament de Begues: 
+
+|**REGISTRE ENTRADA**|**DNI ANONIMITZAT**|**PUNTUACIÓ TEST I**<br>**PROVA PROVA**<br>**PRÀCTICA**|**PUNTUACIÓ MÈRITS**|**PUNTUTACIÓ TOTAL**|
+|---|---|---|---|---|
+|2144|***1442**|7,55|2,45|**10**|
+|3794|***7146**|7|0,75|**7.75**|
+|3886|***6632**|6,02|0,35|**6,37**|
+
+
+A la vista del resultat el Tribunal qualificador proposa a l’alcaldia la incorporació a la bossa de treball del Sr Cristian Jaramillo Rodríguez, la Sra Maria Inmaculada Bernal Campmany, i la Sra Ana Maria Núñez Liáñez, i per l’ordre en que es relacionen. 
+
+A Begues a la data de signatura electrónica 
+
+La secretària del Tribunal Immaculada Motis Pañella 
+
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació d523da4d3fa349e28f04c4f3e3a14dae001 Url de validació** _https://ovac.begues.cat/ABSIS/IDI/ARX/IDiARXABSAWeb/ASP/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**

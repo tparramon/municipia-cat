@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 331,
-  "amb_text": 316,
+  "total": 332,
+  "amb_text": 317,
   "sense_document": 4,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 5,
-  "pagines": 1714,
+  "pagines": 1718,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-d1d1b2",
@@ -6644,6 +6644,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/1707924",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2015-9c8ce5",
+   "titol": "1 plaça d'Arquitecte superior — Bases específiques. Convocatòria (BOPL 17)",
+   "data": "2015-01-27",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_17_722",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_17_722",
+   "fitxer": "documents/CP-2015-9c8ce5.md",
+   "pagines": 4,
+   "paraules": 2284,
+   "sha256": "f8bffeb9542e6909",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/1707924",
    "revisat_obsolet": null

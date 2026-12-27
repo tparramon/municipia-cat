@@ -1,0 +1,161 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4af3d1"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08171"
+titol: "497b6d91 0 Resum6923061353007176201"
+url: "https://pratsdellucanes.cat/wp-content/uploads/2020/03/5992787_497b6d91_0_Resum6923061353007176201.pdf"
+data: "2020"
+pdf: "https://pratsdellucanes.cat/wp-content/uploads/2020/03/5992787_497b6d91_0_Resum6923061353007176201.pdf"
+pagines: 22
+paraules: 1466
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 1 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 2 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 2 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05 
+
+#
+
+<!-- pàgina 3 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 3 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 4 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 4 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 5 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 5 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 6 -->
+
+REFERÈNCIA 1046-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 6 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 7 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 7 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 8 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 8 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 9 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 9 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 10 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 10 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 11 -->
+
+REFERÈNCIA 1046-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 11 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 12 -->
+
+REFERÈNCIA 1046-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 12 de 22 
+
+ÒRGAN 
+
+SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 13 -->
+
+REFERÈNCIA 1046-000002-2020 
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 13 de 22 
+
+ÒRGAN 
+
+SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 14 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 14 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 15 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 15 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 16 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 16 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 17 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 17 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 18 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 18 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 19 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 19 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 20 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 20 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 21 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 21 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
+<!-- pàgina 22 -->
+
+DOCUMENT ACTA_JGL Codi Segur de Verificació: 6afb4ba7-98a4-4971-8a9b-3f0757ca0504 Origen: Administració Identificador document original: ES_L01081000_2020_5992787 Data d'impressió: 13/03/2020 08:55:30 Pàgina 22 de 22 
+
+ÒRGAN REFERÈNCIA SECRETARIA 1046-000002-2020 SIGNATURES 1.- TCAT P ANNA CLÀRIA VILA - DNI 47690325D (SECRETARIA), 27/02/2020 11:30 2.- JORDI BRUCH FRANCH - DNI 77740291S (TCAT) (Alcalde), 27/02/2020 12:05
+
