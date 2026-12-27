@@ -14,7 +14,7 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santfeliudecodines/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 40,
   "amb_text": 22,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 9,
   "pagines": 104,
-  "ocr": 1
+  "ocr": 1,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-91c342",
@@ -57,7 +59,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://santfeliudecodines.eadministracio.cat/preview-document/fe8c6428-b0db-4e55-9b67-763bbff7757f (https://santfeliudecodines.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhiIHz6fdAqEes-LL83Q2-8gO9rms5ytqX7Mysqev9aLdJyAzZOAv-qN_VO_-FSI6WxBcahb6P1Bdm4H3A-xDMz9ln8xrK1V9QSH",
+   "error": "No s'ha pogut llegir https://santfeliudecodines.eadministracio.cat/preview-document/fe8c6428-b0db-4e55-9b67-763bbff7757f (https://santfeliudecodines.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgmeAYKhTePrKojD62AaY-LNLH2is9dNHGFgDzlSHIUaNxD9ko7LJdKK88KYLN8eXWxBcahb6P1Bdm4H3A-xDMwsWld8PRCAG0t8",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -76,7 +78,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://santfeliudecodines.eadministracio.cat/preview-document/c4700718-a3dc-40f8-a1bf-501d9712088c (https://santfeliudecodines.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrog73HC3SiIGstLsTL_JGn02qRxcOROmN6Q35hP4WrdSWKS5l5kUXeB3TWToHIy1GxBcahb6P1Bdm4H3A-xDMz1X4r8PT_zNEAw",
+   "error": "No s'ha pogut llegir https://santfeliudecodines.eadministracio.cat/preview-document/c4700718-a3dc-40f8-a1bf-501d9712088c (https://santfeliudecodines.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvG-SIY5bXQKJ1WyqUuq2NCzeifd4DvGSt2i-ukyDN9wB-GenFo3yKZLS8jnKowSTGxBcahb6P1Bdm4H3A-xDMx-0VRMM6aczXJ-",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
