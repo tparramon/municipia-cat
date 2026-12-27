@@ -10,52 +10,120 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/pressupostos"
    },
    {
     "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/contractes-i-convenis"
+    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/contractes-i-convenis/convenis"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/documents-amb-efectes-juridics/resolucions-judicials"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/ordenances-fiscals"
    },
    {
     "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
     "url": "https://www.santfost.cat/ajuntament/informacio-oficial/normativa--ordenances-generals"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "url": "https://www.santfost.cat/ajuntament/informacio-oficial/convocatories-de-personal"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/urbanisme"
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/subvencions-concurs-i-ajuts"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-    "url": "https://www.santfost.cat/ajuntament/informacio-oficial/subvencions-concurs-i-ajuts"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/la-junta-de-govern-local"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/grups-municipals/justificacio-grups-municipals.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/albert-bastida-marfil.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/blanca-torrallardona-mestres.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/ivan-lopez-onate.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/juan-francisco-fernandez-alvarez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/marc-rico-pellin.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/margarita-santos-jimenez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/mari-carmen-argente-tolosa.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/maria-isabel-penedo-ares.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/montserrat-sanmarti-pratginestos.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/nuria-garcia-palacios.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori/raul-angulo-dominguez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.santfost.cat/ajuntament/lajuntament/consistori"
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
-  "total": 27,
+  "total": 35,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 27,
-  "documents_text": 27,
+  "documents": 35,
+  "documents_text": 35,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 342546,
+  "paraules": 442608,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1118
+  "pagines_pdf": 1297
  },
  "documents": [
   {
@@ -369,8 +437,7 @@
       "1"
      ],
      "TX-RESIDUS": [
-      "8",
-      "29"
+      "8"
      ],
      "TX-CLAVEGUERAM": [
       "16"
@@ -702,7 +769,170 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f464f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--f22d8f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "2n trimestre 2025",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2025/2T_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2025/2T_2025.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria/estat-dexecucio-pressupostaria-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12888,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "9eeb0db897d269a0aa8026c9a65d801ed879ce300f83005cab40a3f471f31698",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f22d8f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--f62692",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "1r trimestre 2025",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2025/1T_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2025/1T_2025.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria/estat-dexecucio-pressupostaria-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11800,
+   "pagines": 21,
+   "extraccio": "mixt",
+   "sha256": "7792ba4ce802f4d5d6097d1651799981a8d517d0fcc3986692037295222326f8",
+   "format": "pdf",
+   "avisos": "20 de 21 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f62692.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--8de135",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "3r trimestre 2025",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2025/3T_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2025/3T_2025.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria/estat-dexecucio-pressupostaria-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 11649,
+   "pagines": 23,
+   "extraccio": "mixt",
+   "sha256": "35ad15933cbe316f3bb25b46394fc48703819cf1bf95811c103889259cab0758",
+   "format": "pdf",
+   "avisos": "22 de 23 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8de135.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--c36ebc",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "4rt trimestre 2025",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2025/execucio_4t_trim_2025.pdf",
+   "data": "2025",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2025/execucio_4t_trim_2025.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria/estat-dexecucio-pressupostaria-2025.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 13106,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "e4e2b21d5b1f71b7fb86d715b85e0a673c94891c43407f68850da179568dc4e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c36ebc.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--a0de37",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "1r trimestre 2024",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2024/1r_trim_2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2024/1r_trim_2024.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria/estat-dexecucio-pressupostaria-2024.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12500,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "59f8c895508f27cc4fadcc60b36c2420a9a58c20e26e39f360631b78ec81bb7a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a0de37.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--d90b74",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "2n trimestre 2024",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2024/2n_trim_2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2024/2n_trim_2024.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria/estat-dexecucio-pressupostaria-2024.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12723,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "390d47b5cf94bd7f3cea56a18b6e22a251bd8ac64afa89035ab71942d71a2e47",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d90b74.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--89d083",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "3r trimestre 2024",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2024/execucio_3r_trim_2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2024/execucio_3r_trim_2024.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria/estat-dexecucio-pressupostaria-2024.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12489,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "5f4f1f4aba503a21e9780dce8b4fbdc8202a027f6a369e0c0b5998d74727415e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--89d083.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--12b6b0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08209",
+   "titol": "4rt trimestre 2024",
+   "url": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2024/execucio_4t_trim_2024.pdf",
+   "data": "2024",
+   "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/estat_execucio_pressupostaria/2024/execucio_4t_trim_2024.pdf",
+   "dins_de": "https://www.santfost.cat/ajuntament/informacio-oficial/193-informacio-pressupostaria/194-estat-dexecucio-pressupostaria/estat-dexecucio-pressupostaria-2024.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 12907,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "46ff1f9aa860e37f90b2a6c04ef3cbe9f600e192e12659c76d3afdf569edd33e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--12b6b0.md"
   }
  ],
- "pendents": 0
+ "pendents": 107,
+ "en_curs": true
 }

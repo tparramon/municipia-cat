@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 387,
-  "amb_text": 282,
+  "total": 388,
+  "amb_text": 283,
   "sense_document": 30,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 74,
-  "pagines": 1439,
+  "pagines": 1447,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-a3153f",
@@ -7764,6 +7764,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/1729214",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2015-1c68df",
+   "titol": "1 plaça d'Interventor — Bases específiques. Convocatòria (BOPL 33)",
+   "data": "2015-02-18",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_33_1543",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2015_33_1543",
+   "fitxer": "documents/CP-2015-1c68df.md",
+   "pagines": 8,
+   "paraules": 4255,
+   "sha256": "dc23a12090a1184b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/1729214",
    "revisat_obsolet": null
