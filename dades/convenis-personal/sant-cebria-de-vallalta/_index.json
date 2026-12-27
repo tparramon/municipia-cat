@@ -45,7 +45,8 @@
    "finestra": "1–6, 11–12, 14–16, 18–22, 28–29, 31–33, 36–38, 41–42",
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/15583"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/15583",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2015-716676",
@@ -64,7 +65,8 @@
    "finestra": "1–5, 13–16, 18–23, 27–29",
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/1722737"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/1722737",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2015-2336ae",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 29,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/convenis_collectius/1722734"
+   "fitxa": "https://cido.diba.cat/convenis_collectius/1722734",
+   "revisat_obsolet": null
   },
   {
    "id": "CV-2010-f7e981",
@@ -97,12 +100,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100405/BOPB_20100405_007_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100405/BOPB_20100405_007_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100405/BOPB_20100405_007_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100405/BOPB_20100405_007_015.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
