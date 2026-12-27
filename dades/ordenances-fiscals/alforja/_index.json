@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/alforja/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 126,
-  "publicacions": 30,
-  "publicacions_text": 30,
-  "amb_text": 30
+  "pagines": 131,
+  "publicacions": 31,
+  "publicacions_text": 31,
+  "amb_text": 31
  },
  "exercicis": [
   2025,
@@ -1184,6 +1184,47 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Impost sobre construccions, instal·lacions i obres",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5e09f0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa d'escombraries (BOPT 0)",
+   "data": "2026-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368080",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368080",
+   "fitxer": "documents/OF-2026-5e09f0.md",
+   "pagines": 5,
+   "paraules": 1869,
+   "sha256": "f193e924ec03e5e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22373920",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "1.2"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa d'escombraries",
     "butlleti": {
      "nom": "BOPT",
      "num": 0

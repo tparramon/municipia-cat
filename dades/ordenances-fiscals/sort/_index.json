@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/sort/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 106,
-  "publicacions": 12,
-  "publicacions_text": 12,
-  "amb_text": 12
+  "pagines": 160,
+  "publicacions": 19,
+  "publicacions_text": 19,
+  "amb_text": 19
  },
  "exercicis": [
   2025,
@@ -432,12 +432,13 @@
     "codis": [
      "TX-CLAVEGUERAM",
      "TX-GUALS",
+     "TX-PARADES",
      "TX-ESTACIONAMENT",
      "TX-ESCOLA-BRESSOL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "TX-CLAVEGUERAM": [
@@ -445,6 +446,9 @@
      ],
      "TX-GUALS": [
       "20"
+     ],
+     "TX-PARADES": [
+      "30"
      ],
      "TX-ESTACIONAMENT": [
       "31"
@@ -485,6 +489,7 @@
     "codis": [
      "TX-CLAVEGUERAM",
      "TX-GUALS",
+     "TX-PARADES",
      "TX-ESTACIONAMENT",
      "TX-ESCOLA-BRESSOL"
     ],
@@ -498,6 +503,9 @@
      ],
      "TX-GUALS": [
       "20"
+     ],
+     "TX-PARADES": [
+      "30"
      ],
      "TX-ESTACIONAMENT": [
       "31"
@@ -580,13 +588,14 @@
      "TX-AIGUA",
      "TX-DOCUMENTS",
      "TX-GUALS",
+     "TX-PARADES",
      "TX-ESTACIONAMENT",
      "TX-ESCOLA-BRESSOL",
      "TX-ESPECTACLES"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IBI": [
@@ -600,6 +609,9 @@
      ],
      "TX-GUALS": [
       "20"
+     ],
+     "TX-PARADES": [
+      "30"
      ],
      "TX-ESTACIONAMENT": [
       "31"
@@ -618,6 +630,494 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 211
+    }
+   }
+  },
+  {
+   "id": "OF-2026-dd4d58",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 1, impost sobre béns immobles (IBI) (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010830.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010830.pdf",
+   "fitxer": "documents/OF-2026-dd4d58.md",
+   "pagines": 18,
+   "paraules": 7168,
+   "sha256": "1d7494d7cb91c5cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 1, impost sobre béns immobles (IBI)",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-72290c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 20, taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010840.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010840.pdf",
+   "fitxer": "documents/OF-2026-72290c.md",
+   "pagines": 6,
+   "paraules": 2118,
+   "sha256": "7d143b6270de9bd0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 20, taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-244115",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 23, taxa per la prestació del servei de llar d¿infants, i establiment del preu públic del servei (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010841.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010841.pdf",
+   "fitxer": "documents/OF-2026-244115.md",
+   "pagines": 4,
+   "paraules": 1396,
+   "sha256": "75470cf09861ce03",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPECTACLES",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "23"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 23, taxa per la prestació del servei de llar d¿infants, i establiment del preu públic del servei",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-d84ae1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 26, taxa per l'ús i el lloguer d'instal·lacions i materials municipals (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010844.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010844.pdf",
+   "fitxer": "documents/OF-2026-d84ae1.md",
+   "pagines": 7,
+   "paraules": 2451,
+   "sha256": "5765b6c303a6e942",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 26, taxa per l'ús i el lloguer d'instal·lacions i materials municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-1e2191",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 29, taxa per entrada a espectacles i actes populars, i establiment del preu públic pel servei (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010846.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010846.pdf",
+   "fitxer": "documents/OF-2026-1e2191.md",
+   "pagines": 4,
+   "paraules": 1008,
+   "sha256": "46a02ee7f854bfab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 29, taxa per entrada a espectacles i actes populars, i establiment del preu públic pel servei",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-70ec71",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 30, preu públic per la prestació de serveis culturals i recreatius (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010847.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010847.pdf",
+   "fitxer": "documents/OF-2026-70ec71.md",
+   "pagines": 6,
+   "paraules": 1536,
+   "sha256": "732926e980c87232",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 30, preu públic per la prestació de serveis culturals i recreatius",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
+    }
+   }
+  },
+  {
+   "id": "OF-2026-07d185",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 31, taxa per l'ocupació privativa i l'aprofitament especial del domini públic (BOPL 246)",
+   "data": "2026-12-24",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010849.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/246/2026246010849.pdf",
+   "fitxer": "documents/OF-2026-07d185.md",
+   "pagines": 9,
+   "paraules": 2757,
+   "sha256": "70817b240b4c2959",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437858",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "21"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "30"
+     ],
+     "TX-ESTACIONAMENT": [
+      "31"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 31, taxa per l'ocupació privativa i l'aprofitament especial del domini públic",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 246
     }
    }
   }

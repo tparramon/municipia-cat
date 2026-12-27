@@ -1,0 +1,51 @@
+{
+ "municipi": {
+  "ine": "25240",
+  "nom": "Vallfogona de Balaguer",
+  "comarca": "Noguera",
+  "provincia": "Lleida",
+  "web": "https://www.vallfogona.net",
+  "slug_portal": "vallfogonadebalaguer"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/vallfogonadebalaguer/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-27",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 1,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2025-635137",
+   "titol": "Ajuntament de Vallfogona de Balaguer, empleats públics",
+   "data": "2025-09-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/181/202518107605.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/181/202518107605.pdf",
+   "fitxer": "documents/CV-2025-635137.md",
+   "pagines": 2,
+   "paraules": 472,
+   "sha256": "3df9fe0608bea175",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/20107272"
+  }
+ ]
+}

@@ -6,10 +6,10 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43009"
 titol: "Convenis de col·laboració"
 url: "https://seu-e.cat/ca/web/alforja/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
-data: "2026-12-14"
+data: "2026-12-15"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 243
+paraules: 698
 extraccio: "html"
 motor: "6"
 ---
@@ -45,6 +45,14 @@ motor: "6"
 
 - [Descarrega Conveni amb la Diputació de Tarragona i l'Entitat Urbanística Col·laboradora Junta de Compensació, Els Garrigots Nord, del municipi d'Alforja, per la regulació de la delegació de les facultats en matèria de recaptació de quotes urbanístiques](https://seu-e.cat/documents/2242235/0/Conveni+amb+la+Diputaci%C3%B3+de+Tarragona+i+l%27Entitat+Urban%C3%ADstica+Col%C2%B7laboradora+Junta+de+Compensaci%C3%B3%2C+Els+Garrigots+Nord%2C+del+municipi+d%27Alforja%2C+per+la+regulaci%C3%B3+de+la+delegaci%C3%B3+de+les+facultats+en+mat%C3%A8ria+de+recaptaci%C3%B3+de+quotes+urban%C3%ADstiques/fe5ec87e-a7e6-4f6a-a25e-ea0977935674)
 
-- [Descarrega Conveni de col·laboració amb l'Escola Josep Fusté per instrumentalitzar la subvenció nominativa prevista al pressupost de 2026 pel finançament de la reutilització de llibres](https://seu-e.cat/documents/2242235/0/Conveni+de+col%C2%B7laboraci%C3%B3+amb+l%27Escola+Josep+Fust%C3%A9+per+instrumentalitzar+la+subvenci%C3%B3+nominativa+prevista+al+pressupost+de+2026+pel+finan%C3%A7ament+de+la+reutilitzaci%C3%B3+de+llibres/06bfd74f-582e-4e59-b6c7-ead3cb42faba)
+- [Descarrega Conveni de col·laboració amb l'Escola Josep Fusté pel finançament de la reutilització de llibres (exercici 2026)](https://seu-e.cat/documents/2242235/0/Conveni+de+col%C2%B7laboraci%C3%B3+amb+l%27Escola+Josep+Fust%C3%A9+pel+finan%C3%A7ament+de+la+reutilitzaci%C3%B3+de+llibres+%28exercici+2026%29/270a4f36-32e9-44b6-aae4-f29cf0227219)
 
 - [Descarrega Conveni de col·laboració amb la mercantil COMAIGUA SL per la promoció de l'esportista local Genís Porqueras Simó](https://seu-e.cat/documents/2242235/0/Conveni+de+col%C2%B7laboraci%C3%B3+amb+la+mercantil+COMAIGUA+SL+per+la+promoci%C3%B3+de+l%27esportista+local+Gen%C3%ADs+Porqueras+Sim%C3%B3/ef6c224a-da12-44d9-902a-cc0af5611c67)
+
+- [Descarrega Conveni de col·laboració entre l'Ajuntament d'Alforja i l'esportista Genis Porqueras Simo per al foment de l'esport local (exercici 2026)](https://seu-e.cat/documents/2242235/0/Conveni+de+col%C2%B7laboraci%C3%B3+entre+l%27Ajuntament+d%27Alforja+i+l%27esportista+Genis+Porqueras+Simo+per+al+foment+de+l%27esport+local+%28exercici+2026%29/218ca144-7a53-4846-8b40-635bd1d6b7db)
+
+| ANY_SIGNATURA | MATERIA | CODI_SECCIO | SECCIO | NUMERO_CONVENI_DEFINITIU | TITOL_CONVENI | CONVENIS_RELACIONATS | DATA_SIGNATURA | DATA_VIGENCIA | DURADA | VIGENT | PRORROGABLE | OBJECTE | DRETS_I_OBLIGACIONS | COMPLIMENT_I_EXECUCIO | ORGANISMES_SIGNANTS_GENERALITAT | ORGANISMES_SIGNANTS_ENS_LOCALS | ALTRES_ORGANISMES_SIGNANTS | APORTACIONS_PREVISTES_GENERALITAT | APORTACIONS_PREVISTES_ENS_LOCALS | APORTACIONS_PREVISTES_ALTRES_ORGANISMES | TOTAL_APORTACIONS_PREVISTES | PDF_CONVENI | ALTRES_DOCUMENTS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2022 | Millora i modernització de l'Administració Pública | 11 | Convenis dels ens locals i d'Aran | 2022/11/2755 | Conveni per a la gestió informatitzada del padró habitants de l'Ajuntament d'Alforja per la Diputació de Tarragona. |  | 2022-04-12T00:00:00 | 2026-04-12T00:00:00 |  | Sí | No | Assumir la gestió informatitzada del padró d'habitants de l'Ajuntament d'Alforja per la Diputació de Tarragona. | Continguts a les clàusules segona a setena del Conveni. |  |  | Diputació de Tarragona; Ajuntament d'Alforja |  | 0 | 0 | 0 | 0 | [enllaç](https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2755/2022_11_2755_0.pdf) |  |
+| 2020 | Serveis públics | 11 | Convenis dels ens locals i d'Aran | 2020/11/3457 | Conveni de col·laboració entre el Consell Comarcal del Baix Camp i l'Ajuntament d'Alforja per regular la delegació a favor de la comarca de la gestió del servei d'abastament d'aigua potable i clavegueram. |  | 2020-11-12T00:00:00 | 2024-11-12T00:00:00 |  | Sí | Sí | Delegar la gestió de serveis aprovada per l'Ajuntament d'Alforja a favor de la comarca. Mitjançant aquest conveni de col·laboració l'Ajuntament d'Alforja delega a favor del Consell Comarcal del Baix Camp, per al conjunt dels seus nuclis de població, la gestió íntegra d'uns determinats serveis de titularitat municipal. | Es relacionen a les clàusules segona a cinquena, vuitena i desena del conveni. |  |  | Consell Comarcal del Baix Camp; Ajuntament d'Alforja |  | 0 | 0 | 0 | 0 | [enllaç](https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3457/2020_11_3457_0.pdf) |  |
+| 2020 | Desenvolupament rural | 11 | Convenis dels ens locals i d'Aran | 2020/11/1319 | Conveni de col·laboració entre el Consell Comarcal del Baix Camp i l'Ajuntament d'Alforja per promoure el Banc de Terres Comarcal. |  | 2020-05-11T00:00:00 | 2024-05-11T00:00:00 |  | Sí | No | Promoure el Banc de Terres Comarcal per mobilitzar terres en desús, promoure el relleu agrari i crear de nous llocs de treball locals. | Continguts bàsicament a les clàusules segona i cinquena del conveni. |  |  | Ajuntament d'Alforja; Consell Comarcal del Baix Camp |  | 0 | 0 | 0 | 0 | [enllaç](https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_1319/2020_11_1319_0.pdf) |  |

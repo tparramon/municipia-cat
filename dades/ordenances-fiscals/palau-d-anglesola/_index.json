@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elpalaudanglesola/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 63,
-  "publicacions": 15,
-  "publicacions_text": 15,
-  "amb_text": 15
+  "pagines": 66,
+  "publicacions": 16,
+  "publicacions_text": 16,
+  "amb_text": 16
  },
  "exercicis": [
   2025,
@@ -573,9 +573,6 @@
     "numeros": {
      "TX-EQUIPAMENTS": [
       "53"
-     ],
-     "PP-EQUIPAMENTS": [
-      "56"
      ]
     },
     "exercici": 2026,
@@ -617,9 +614,6 @@
     "numeros": {
      "TX-RESIDUS": [
       "7"
-     ],
-     "PP-EQUIPAMENTS": [
-      "56"
      ]
     },
     "exercici": 2026,
@@ -668,6 +662,42 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 191
+    }
+   }
+  },
+  {
+   "id": "OF-2026-3a23ff",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Preu públic per l'ús de l'aparcament municipal de vehicles pesants / Article 5è (BOPL 241)",
+   "data": "2026-12-17",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/241/2026241010602.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/241/2026241010602.pdf",
+   "fitxer": "documents/OF-2026-3a23ff.md",
+   "pagines": 3,
+   "paraules": 837,
+   "sha256": "af6dccaa3e098e9a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22292503",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preu públic per l'ús de l'aparcament municipal de vehicles pesants / Article 5è",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 241
     }
    }
   }

@@ -27,6 +27,6 @@ T:934 729 255
 
 Horari: de 8.30 a 14 h
 
-Email: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5c332e3b28723b393035383d1c38353e3d723f3d28)
+Email: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7f100d180b51181a13161b1e3f1b161d1e511c1e0b)
 
-Per a tributs no delegats, adreceu-vos directament a l'Ajuntament de Castellví de Rosanes al 93.775.19.42 o a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#731a1d151c3310120007161f1f051a1716011c00121d16005d101207)
+Per a tributs no delegats, adreceu-vos directament a l'Ajuntament de Castellví de Rosanes al 93.775.19.42 o a [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#523b3c343d1231332126373e3e243b3637203d21333c37217c313326)

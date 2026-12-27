@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/castellviderosanes/govern-obert-i-transparencia/i
 data: "2023-02-14"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 283
+paraules: 559
 extraccio: "html"
 motor: "6"
 ---
@@ -28,3 +28,7 @@ Clima: És típicament mediterrani amb una mitjana anual d’entre 7 i 9 graus c
 Festius locals
 
 2023: 5 de juny i 25 de setembre
+
+| ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| C/ Sant Antoni, 1 | Castellví de Rosanes | 937751942 | 937740684 | P0806500E | Baix Llobregat | 8101150006 | Barcelona | 8000840003 | N | 2025 | 2171 | 2 | 1.638 |  | Municipis | 08769 | Tots els dies de 9 a 14 | N | BT | 178 | H | Castellví de Rosanes | info@castellviderosanes.cat | info@castellviderosanes.cat | [enllaç](http://www.castellviderosanes.cat) | Martorell | Sant Feliu de Llobregat | castellvinencs | Castellví de Rosanes | Barcelona | [enllaç](https://municat.gencat.cat/ca/Temes/els-ens-locals-de-catalunya/consulta-de-dades/ens-detall/index.html?ID=0806670005) | CATALUNYA | [enllaç](https://appmaps.icgc.cat/index.html?zoom=7&lon=408078.9068&lat=4589303.8336) | [enllaç](https://goo.gl/maps/PseZXRwvfofHxEdT6) |  | Benvolgut Alcalde President | 2026-10-08 | Ajuntament de Castellví de Rosanes | Ajuntament de Castellví de Rosanes | L01080667 |
