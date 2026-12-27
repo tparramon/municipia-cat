@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 437,
-  "amb_text": 276,
+  "total": 439,
+  "amb_text": 278,
   "sense_document": 102,
   "sense_text": 0,
   "pendent_ocr": 15,
   "errors": 44,
-  "pagines": 1457,
+  "pagines": 1467,
   "ocr": 0,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-111031",
@@ -8766,6 +8766,46 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6205174",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2015-82790f",
+   "titol": "Borsa de treball de places de Tècnic de salut pública",
+   "data": "2015-01-29",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015001438.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015001438.pdf&1",
+   "fitxer": "documents/CP-2015-82790f.md",
+   "pagines": 5,
+   "paraules": 2625,
+   "sha256": "22944bad4837c0b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/1710496",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2015-302635",
+   "titol": "Borsa de treball de places de Tècnic de cultura",
+   "data": "2015-01-29",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015001436.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015001436.pdf&1",
+   "fitxer": "documents/CP-2015-302635.md",
+   "pagines": 5,
+   "paraules": 2623,
+   "sha256": "64e4da29b3645ea7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/1710506",
    "revisat_obsolet": null
   }
  ]
