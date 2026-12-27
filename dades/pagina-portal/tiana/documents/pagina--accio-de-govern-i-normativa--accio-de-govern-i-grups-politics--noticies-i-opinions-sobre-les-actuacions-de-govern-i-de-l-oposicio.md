@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 62
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Pots seguir la informació actualitzada referent a l'Ajuntament de Tiana a través de les següents xarxes socials:
 

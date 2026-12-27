@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 30
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 [Estudis d'impacte ambiental i paisatgístic](https://dtes.gencat.cat/rpucportal/AppJava/cercaExpedient.do?reqCode=load)
 

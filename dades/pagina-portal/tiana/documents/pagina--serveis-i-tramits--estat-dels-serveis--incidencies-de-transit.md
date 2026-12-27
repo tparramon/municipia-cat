@@ -10,7 +10,7 @@ data: "2021-07-14"
 pagines: 1
 paraules: 56
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Títol | Vies que afecta | Hora inici | Data inici | Hora fi | Data fi | Descripció | Enllaç | Adjunts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

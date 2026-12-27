@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 25
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Si esteu interessats en consultar el Registre d'Activitats de Tractament de Dades de l'Ajuntament de Tiana, ho podeu fer aquí:
 

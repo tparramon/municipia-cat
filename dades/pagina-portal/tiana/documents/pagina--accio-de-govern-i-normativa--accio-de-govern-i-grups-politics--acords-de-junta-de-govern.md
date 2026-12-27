@@ -6,18 +6,34 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08282"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/tiana/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-11-19"
+data: "2026-12-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 3307
+paraules: 3347
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 #### 2026
 
 -
 
-Acta núm. 42/26 - 18 de novembre
+Acta núm. 46/26 - 16 de desembre
+
+-
+
+[Acta núm. 45/26 - 9 de desembre](https://seu-e.cat/documents/2558596/20515711/A45-091226.pdf/3dcb3cb8-7235-4ae7-9a0a-60be707f257b) (document anonimitzat)
+
+-
+
+[Acta núm. 44/26 - 2 de desembre](https://seu-e.cat/documents/2558596/20515711/A44-021226.pdf/5d2b4d70-deaf-4552-a9fb-3536236b213a) (document anonimitzat)
+
+-
+
+[Acta núm. 43/26 - 25 de novembre](https://seu-e.cat/documents/2558596/20515711/A43-251126.pdf/f21213fc-a092-4abe-81c8-0746bbf3af2d) (document anonimitzat)
+
+-
+
+[Acta núm. 42/26 - 18 de novembre](https://seu-e.cat/documents/2558596/20515711/A42-181126.pdf/23033bff-9598-4a75-99bd-f85a124d747c) (document anonimitzat)
 
 -
 

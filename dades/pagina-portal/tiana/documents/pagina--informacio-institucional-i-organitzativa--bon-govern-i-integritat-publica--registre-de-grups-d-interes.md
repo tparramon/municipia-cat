@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 164
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 El Registre atorga als grups d'interès una sèrie d'avantatges a l'hora de relacionar-se amb l'Administració i el sector públic i d'accedir a la informació sobre la seva activitat i iniciatives.
 
