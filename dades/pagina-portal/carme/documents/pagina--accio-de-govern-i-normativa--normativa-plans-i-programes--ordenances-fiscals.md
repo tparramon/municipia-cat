@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/carme/govern-obert-i-transparencia/accio-de-gover
 data: "2026-03-31"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 527
+paraules: 587
 extraccio: "html"
 motor: "6"
 ---
@@ -38,3 +38,9 @@ motor: "6"
 | Ordenança Fiscal núm. 2 Impost sobre Activitats Econòmiques | 28-12-2023 | [https://drive.google.com/file/d/1Tsf318Q3P0jfgZZD2qW7RcxvxiUj9j-b/view?usp=sharing](https://drive.google.com/file/d/1Tsf318Q3P0jfgZZD2qW7RcxvxiUj9j-b/view?usp=sharing) |
 | Ordenança Fiscal núm. 1 Impost IBI | 30-12-2024 | [https://drive.google.com/file/d/1_4G7uypY9IhrvcSc7nxn_vB_Jk41emxT/view?usp=sharing](https://drive.google.com/file/d/1_4G7uypY9IhrvcSc7nxn_vB_Jk41emxT/view?usp=sharing) |
 | ORDENANÇA GENERAL 2025 | 30-12-2024 | [https://drive.google.com/file/d/1516pIgOaFTXMSp81h-_9yyjvWHYER810/view?usp=drive_link](https://drive.google.com/file/d/1516pIgOaFTXMSp81h-_9yyjvWHYER810/view?usp=drive_link) |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-11-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22452776) | True |
+| Ordenances fiscals per a l'any 2026 | 2025-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20583997) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-04-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18371854) | True |

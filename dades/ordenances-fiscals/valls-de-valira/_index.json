@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/lesvallsdevalira/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 9,
   "exercicis": [
@@ -28,10 +28,10 @@
    2019,
    2022
   ],
-  "pagines": 72,
+  "pagines": 27,
   "publicacions": 21,
-  "publicacions_text": 21,
-  "amb_text": 21
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2002,
@@ -46,55 +46,34 @@
  ],
  "documents": [
   {
-   "id": "OF-2001-2e5ed6",
+   "id": "OF-2001-49973b",
    "titol": "Ordenança fiscal núm. 10 reguladora de la Taxa per a treta d'arenes i d'altres materials de construcció en terreny públics — Aprovació inicial de modificació (DOGC 3503)",
    "data": "2001-10-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/10/20011030/DOGC_20011030_066_066.pdf&c9081b6549c3999f24bd812fba89565628376118451b5cce9cc9b7ac3b743654",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2001_10_20011030_DOGC_20011030_066_066.pdf",
-   "fitxer": "documents/OF-2001-2e5ed6.md",
-   "pagines": 1,
-   "paraules": 1147,
-   "sha256": "28e65d198b610be8",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/10/20011030/DOGC_20011030_066_066.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/10/20011030/DOGC_20011030_066_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2001/10/20011030/DOGC_20011030_066_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19599",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "IBI",
-     "IVTM",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-OVP-MATERIALS",
-     "TX-SUBMINISTRAMENTS"
+     "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "TX-URBANISME": [
-      "8"
-     ],
-     "TX-ACTIVITATS": [
-      "9"
-     ],
      "TX-OVP-MATERIALS": [
-      "7",
       "10"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "6"
      ]
     },
     "fase": "inicial",
@@ -106,77 +85,34 @@
    }
   },
   {
-   "id": "OF-2001-638cec",
+   "id": "OF-2001-7364c5",
    "titol": "Ordenança fiscal núm. 10 reguladora de la Taxa per a treta d'arenes i d'altres materials de construcció en terreny públics — Aprovació inicial de modificació (BOPL 134)",
    "data": "2001-11-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/11/20011108/BOPL_20011108_035_035.pdf&863ae1c6bc73f5a1181f2026bfd9222a4b170df2149a974c8055035748b9cf0e",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2001_11_20011108_BOPL_20011108_035_035.pdf",
-   "fitxer": "documents/OF-2001-638cec.md",
-   "pagines": 1,
-   "paraules": 1092,
-   "sha256": "992ce63dcaef1ca6",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/11/20011108/BOPL_20011108_035_035.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/11/20011108/BOPL_20011108_035_035.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/11/20011108/BOPL_20011108_035_035.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19599",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-OVP-MATERIALS",
-     "TX-SUBMINISTRAMENTS"
+     "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "12"
-     ],
-     "IVTM": [
-      "2",
-      "3"
-     ],
-     "ICIO": [
-      "3"
-     ],
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-CLAVEGUERAM": [
-      "7"
-     ],
-     "TX-URBANISME": [
-      "8"
-     ],
-     "TX-ACTIVITATS": [
-      "5",
-      "9"
-     ],
-     "TX-GUALS": [
-      "14"
-     ],
      "TX-OVP-MATERIALS": [
-      "7",
       "10"
-     ],
-     "TX-SUBMINISTRAMENTS": [
-      "6"
      ]
     },
     "fase": "inicial",
@@ -188,51 +124,33 @@
    }
   },
   {
-   "id": "OF-2001-f61877",
+   "id": "OF-2001-e566c3",
    "titol": "Ordenança fiscal núm. 10 reguladora de la Taxa per a treta d'arenes i d'altres materials de construcció en terreny públics — Aprovació definitiva de modificació (BOPL 150)",
    "data": "2001-12-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011215/BOPL_20011215_058_059.pdf&4443dff6541c6ad2f763c589c0432c75596711c46537288db2e7be0b35ea539a",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2001_12_20011215_BOPL_20011215_058_059.pdf",
-   "fitxer": "documents/OF-2001-f61877.md",
-   "pagines": 2,
-   "paraules": 2178,
-   "sha256": "87e352f3c5a05189",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011215/BOPL_20011215_058_059.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011215/BOPL_20011215_058_059.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2001/12/20011215/BOPL_20011215_058_059.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19599",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "IBI",
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
      "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "TX-URBANISME": [
-      "8"
-     ],
-     "TX-ACTIVITATS": [
-      "9"
-     ],
      "TX-OVP-MATERIALS": [
-      "7",
       "10"
      ]
     },
@@ -245,23 +163,23 @@
    }
   },
   {
-   "id": "OF-2002-ee5ace",
+   "id": "OF-2002-118b0c",
    "titol": "Ordenança fiscal núm. 10 reguladora de la Taxa per a treta d'arenes i d'altres materials de construcció en terreny públics — Anunci de referència (DOGC 3547)",
    "data": "2002-01-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020107/DOGC_20020107_061_061.pdf&b2e573d24a533dab0e516b670c68bb889efbe83f7530af571972fa7fa6a6c353",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_01_20020107_DOGC_20020107_061_061.pdf",
-   "fitxer": "documents/OF-2002-ee5ace.md",
-   "pagines": 1,
-   "paraules": 1201,
-   "sha256": "6e6c5b516007c5a2",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020107/DOGC_20020107_061_061.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020107/DOGC_20020107_061_061.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/01/20020107/DOGC_20020107_061_061.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19599",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-OVP-MATERIALS"
@@ -282,78 +200,34 @@
    }
   },
   {
-   "id": "OF-2003-199891",
+   "id": "OF-2003-3aaab6",
    "titol": "Ordenança fiscal núm. 16 reguladora de la Taxa per del cementiri local i altres serveis fúnebres de caràcter local — Aprovació inicial (BOPL 127)",
    "data": "2003-10-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/10/20031014/BOPL_20031014_020_021.pdf&af1522427df66ed852f42f217a6004a550bbfd8989cb0eba7c48dd3057a3a9ec",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2003_10_20031014_BOPL_20031014_020_021.pdf",
-   "fitxer": "documents/OF-2003-199891.md",
-   "pagines": 2,
-   "paraules": 2097,
-   "sha256": "e754c3d6d2082d6c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/10/20031014/BOPL_20031014_020_021.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/10/20031014/BOPL_20031014_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/10/20031014/BOPL_20031014_020_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76957",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-OVP-MATERIALS",
-     "TX-GRUA"
+     "TX-CEMENTIRI"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "TX-CLAVEGUERAM": [
-      "11"
-     ],
      "TX-CEMENTIRI": [
       "16"
-     ],
-     "TX-DOCUMENTS": [
-      "12"
-     ],
-     "TX-URBANISME": [
-      "8"
-     ],
-     "TX-ACTIVITATS": [
-      "9"
-     ],
-     "TX-GUALS": [
-      "14"
-     ],
-     "TX-OVP-MATERIALS": [
-      "7"
-     ],
-     "TX-GRUA": [
-      "15"
      ]
     },
     "fase": "inicial",
@@ -364,23 +238,23 @@
    }
   },
   {
-   "id": "OF-2003-e0de8b",
+   "id": "OF-2003-188ee6",
    "titol": "Ordenança fiscal núm. 16 reguladora de la Taxa per del cementiri local i altres serveis fúnebres de caràcter local — Aprovació definitiva (BOPL 151)",
    "data": "2003-12-09",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/12/20031209/BOPL_20031209_043_045.pdf&982747f3917507bb9158c564c14b3bc9cd534860926956dc9891e440e1eaefba",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2003_12_20031209_BOPL_20031209_043_045.pdf",
-   "fitxer": "documents/OF-2003-e0de8b.md",
-   "pagines": 3,
-   "paraules": 3371,
-   "sha256": "9cf3f7fc2ce54af3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/12/20031209/BOPL_20031209_043_045.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/12/20031209/BOPL_20031209_043_045.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/12/20031209/BOPL_20031209_043_045.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 3,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76957",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -388,7 +262,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-CEMENTIRI": [
       "16"
@@ -402,52 +276,34 @@
    }
   },
   {
-   "id": "OF-2004-24ff48",
+   "id": "OF-2004-6648bb",
    "titol": "Ordenança fiscal núm. 7 reguladora de la Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastidas i altres instal·lacions anàlogues — Aprovació inicial de modificació (BOPL 164)",
    "data": "2004-12-28",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/12/20041228/BOPL_20041228_060_060.pdf&872135504b333e185a4bfce7b8101ae405af2401ba25e94da5c7665a021b8a63",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2004_12_20041228_BOPL_20041228_060_060.pdf",
-   "fitxer": "documents/OF-2004-24ff48.md",
-   "pagines": 1,
-   "paraules": 1098,
-   "sha256": "f1aaddf13e46ff4e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/12/20041228/BOPL_20041228_060_060.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/12/20041228/BOPL_20041228_060_060.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/12/20041228/BOPL_20041228_060_060.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76949",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "CE",
-     "TX-DOCUMENTS",
-     "TX-OVP-MATERIALS",
-     "TX-AUTOTAXI"
+     "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
-     "ICIO": [
-      "4"
-     ],
-     "CE": [
-      "20"
-     ],
-     "TX-DOCUMENTS": [
-      "12"
-     ],
      "TX-OVP-MATERIALS": [
       "7"
-     ],
-     "TX-AUTOTAXI": [
-      "19"
      ]
     },
     "fase": "inicial",
@@ -459,42 +315,34 @@
    }
   },
   {
-   "id": "OF-2005-f76cc3",
+   "id": "OF-2005-edb33e",
    "titol": "Ordenança fiscal núm. 7 reguladora de la Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastidas i altres instal·lacions anàlogues — Aprovació definitiva de modificació (BOPL 24)",
    "data": "2005-02-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050217/BOPL_20050217_022_022.pdf&d29c00a7c0d7ee1ae4afb1d4ebe0564e64805b2795972f5f04bf9ba49ddd8497",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2005_02_20050217_BOPL_20050217_022_022.pdf",
-   "fitxer": "documents/OF-2005-f76cc3.md",
-   "pagines": 1,
-   "paraules": 1145,
-   "sha256": "5993e1169376e6e9",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050217/BOPL_20050217_022_022.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050217/BOPL_20050217_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/02/20050217/BOPL_20050217_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76949",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "TX-DOCUMENTS",
-     "TX-OVP-MATERIALS",
-     "TX-AUTOTAXI"
+     "TX-OVP-MATERIALS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
-     "TX-DOCUMENTS": [
-      "12"
-     ],
      "TX-OVP-MATERIALS": [
       "7"
-     ],
-     "TX-AUTOTAXI": [
-      "19"
      ]
     },
     "fase": "definitiva",
@@ -506,66 +354,34 @@
    }
   },
   {
-   "id": "OF-2003-7033ea",
+   "id": "OF-2003-e124e2",
    "titol": "Ordenança fiscal núm. 8 reguladora de la Taxa per l'atorgament de llicències urbanístiques — Aprovació definitiva de modificació (BOPL 151)",
    "data": "2003-12-09",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/12/20031209/BOPL_20031209_038_038.pdf&6caa3e763a4e08c6c82c765f73587d111db1f4ec50df4f7bfa735fd97917b360",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2003_12_20031209_BOPL_20031209_038_038.pdf",
-   "fitxer": "documents/OF-2003-7033ea.md",
-   "pagines": 1,
-   "paraules": 1046,
-   "sha256": "59973b57afc2b45a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/12/20031209/BOPL_20031209_038_038.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/12/20031209/BOPL_20031209_038_038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2003/12/20031209/BOPL_20031209_038_038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76950",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "ICIO",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-OVP-MATERIALS",
-     "TX-GRUA"
+     "TX-URBANISME"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
     "numeros": {
-     "ICIO": [
-      "4"
-     ],
-     "TX-CLAVEGUERAM": [
-      "11"
-     ],
-     "TX-CEMENTIRI": [
-      "16"
-     ],
-     "TX-DOCUMENTS": [
-      "12"
-     ],
      "TX-URBANISME": [
       "8"
-     ],
-     "TX-ACTIVITATS": [
-      "9"
-     ],
-     "TX-GUALS": [
-      "14"
-     ],
-     "TX-OVP-MATERIALS": [
-      "7"
-     ],
-     "TX-GRUA": [
-      "15"
      ]
     },
     "fase": "definitiva",
@@ -577,23 +393,23 @@
    }
   },
   {
-   "id": "OF-2006-b313dc",
+   "id": "OF-2006-fe9480",
    "titol": "Ordenança fiscal núm. 8 reguladora de la Taxa per l'atorgament de llicències urbanístiques — Aprovació inicial de modificació (BOPL 155)",
    "data": "2006-11-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_071_071.pdf&a9fb3d1dde346d741242c66073ebca7bc9d1e9a8187b6899627b0c88130e1df3",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_11_20061114_BOPL_20061114_071_071.pdf",
-   "fitxer": "documents/OF-2006-b313dc.md",
-   "pagines": 1,
-   "paraules": 1034,
-   "sha256": "d80a68ea1b8b532b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_071_071.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_071_071.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/11/20061114/BOPL_20061114_071_071.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76950",
+   "fitxa": null,
    "classificacio": {
     "codis": [
      "TX-URBANISME"
@@ -601,7 +417,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-URBANISME": [
       "8"
@@ -616,36 +432,32 @@
    }
   },
   {
-   "id": "OF-2006-b06c5c",
+   "id": "OF-2006-ace9db",
    "titol": "Ordenança fiscal núm. 8 reguladora de la Taxa per l'atorgament de llicències urbanístiques — Aprovació definitiva de modificació (BOPL 176)",
    "data": "2006-12-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/12/20061226/BOPL_20061226_018_019.pdf&89f96f4c7da4ce01b86e432e9ac465062fa04baacc169dcf975db1695d46e75e",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2006_12_20061226_BOPL_20061226_018_019.pdf",
-   "fitxer": "documents/OF-2006-b06c5c.md",
-   "pagines": 2,
-   "paraules": 2334,
-   "sha256": "0f5d023347739971",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/12/20061226/BOPL_20061226_018_019.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/12/20061226/BOPL_20061226_018_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2006/12/20061226/BOPL_20061226_018_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/76950",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "ICIO",
      "TX-URBANISME"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
-     "ICIO": [
-      "4"
-     ],
      "TX-URBANISME": [
       "8"
      ]
@@ -659,36 +471,26 @@
    }
   },
   {
-   "id": "OF-2007-d590a6",
+   "id": "OF-2007-f8d6f3",
    "titol": "Ordenança fiscal núm. 1 reguladora de l'Impost sobre béns immobles — Aprovació inicial de modificació (BOPL 163)",
    "data": "2007-11-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071117/L900_20071117_072_073.pdf&d98ced403496bd99a4652ff29cf31459ace687b9eaadc580f9b29edf9291b92c",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2007_11_20071117_L900_20071117_072_073.pdf",
-   "fitxer": "documents/OF-2007-d590a6.md",
-   "pagines": 2,
-   "paraules": 2128,
-   "sha256": "1f95538b5c690166",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071117/L900_20071117_072_073.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071117/L900_20071117_072_073.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/11/20071117/L900_20071117_072_073.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19594",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-ESPORTS"
+     "IBI"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
@@ -697,27 +499,6 @@
     "numeros": {
      "IBI": [
       "1"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "3"
-     ],
-     "TX-CLAVEGUERAM": [
-      "2"
-     ],
-     "TX-AIGUA": [
-      "1"
-     ],
-     "TX-URBANISME": [
-      "18"
-     ],
-     "TX-ESPORTS": [
-      "7"
      ]
     },
     "fase": "inicial",
@@ -729,50 +510,34 @@
    }
   },
   {
-   "id": "OF-2008-cab2a5",
+   "id": "OF-2008-88137a",
    "titol": "Ordenança fiscal núm. 1 reguladora de l'Impost sobre béns immobles — Aprovació definitiva de modificació (BOPL 8)",
    "data": "2008-01-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/01/20080115/BOPL_20080115_048_058.pdf&2509714476332abca10a8ee8f8b99ffa6e3f392f784478818e26554af071d3f2",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_01_20080115_BOPL_20080115_048_058.pdf",
-   "fitxer": "documents/OF-2008-cab2a5.md",
-   "pagines": 11,
-   "paraules": 13116,
-   "sha256": "8e07f2178bf50325",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/01/20080115/BOPL_20080115_048_058.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/01/20080115/BOPL_20080115_048_058.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/01/20080115/BOPL_20080115_048_058.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 11,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19594",
+   "fitxa": null,
    "classificacio": {
     "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU"
+     "IBI"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "IBI": [
       "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "21"
      ]
     },
     "fase": "definitiva",
@@ -784,73 +549,29 @@
    }
   },
   {
-   "id": "OF-2008-2511e1",
+   "id": "OF-2008-e03353",
    "titol": "Ordenances fiscals per a l'any 2009 — Aprovació inicial de modificació — 5 ordenances fiscals sobre taxes (BOPL 156)",
    "data": "2008-11-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/11/20081106/BOPL_20081106_040_040.pdf&b724fd93efc8c705cee9cd15c01b9eab339aea3ed981bfce60477d34ae829957",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_11_20081106_BOPL_20081106_040_040.pdf",
-   "fitxer": "documents/OF-2008-2511e1.md",
-   "pagines": 1,
-   "paraules": 1104,
-   "sha256": "c4a0bbff34cd865a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/11/20081106/BOPL_20081106_040_040.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/11/20081106/BOPL_20081106_040_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/11/20081106/BOPL_20081106_040_040.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/317549",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-GUALS",
-     "TX-PARADES",
-     "TX-GRUA",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IVTM": [
-      "2"
-     ],
-     "TX-RESIDUS": [
-      "8",
-      "9"
-     ],
-     "TX-CLAVEGUERAM": [
-      "8"
-     ],
-     "TX-CEMENTIRI": [
-      "7"
-     ],
-     "TX-DOCUMENTS": [
-      "12"
-     ],
-     "TX-URBANISME": [
-      "8"
-     ],
-     "TX-GUALS": [
-      "14"
-     ],
-     "TX-PARADES": [
-      "12"
-     ],
-     "TX-GRUA": [
-      "23"
-     ],
-     "TX-EQUIPAMENTS": [
-      "17"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2009,
     "fase": "inicial",
     "modificacio": true,
@@ -862,52 +583,29 @@
    }
   },
   {
-   "id": "OF-2008-621ad2",
+   "id": "OF-2008-cac310",
    "titol": "Ordenances fiscals per a l'any 2009 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre taxes (BOPL 182)",
    "data": "2008-12-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/12/20081230/BOPL_20081230_078_092.pdf&42cf035a4bcc091ebb5fabce0daf392dad434b6615114cbe4299ce8afebd8e04",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_12_20081230_BOPL_20081230_078_092.pdf",
-   "fitxer": "documents/OF-2008-621ad2.md",
-   "pagines": 15,
-   "paraules": 18118,
-   "sha256": "3286ea625566f221",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/12/20081230/BOPL_20081230_078_092.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/12/20081230/BOPL_20081230_078_092.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/12/20081230/BOPL_20081230_078_092.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 15,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/317549",
+   "fitxa": null,
    "classificacio": {
-    "codis": [
-     "TX-RESIDUS",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-GRUA",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "TX-RESIDUS": [
-      "8"
-     ],
-     "TX-DOCUMENTS": [
-      "12"
-     ],
-     "TX-URBANISME": [
-      "8"
-     ],
-     "TX-GRUA": [
-      "23"
-     ],
-     "TX-EQUIPAMENTS": [
-      "17"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2009,
     "fase": "definitiva",
     "modificacio": true,
@@ -943,9 +641,9 @@
      "TX-ACTIVITATS",
      "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "ICIO": [
@@ -996,9 +694,9 @@
      "TX-ACTIVITATS",
      "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-cos",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.85,
+    "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
      "ICIO": [
