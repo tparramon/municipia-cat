@@ -4,7 +4,7 @@
   "nom": "Berga",
   "comarca": "Berguedà",
   "provincia": "Barcelona",
-  "web": "http://www.ajberga.cat",
+  "web": "https://www.ajberga.cat",
   "slug_portal": "berga"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/berga/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 15,
   "amb_text": 10,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 5,
   "pagines": 17,
-  "ocr": 0
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2017-4a14aa",
@@ -43,7 +45,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2017-eca412",
@@ -62,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-aa9cfa",
@@ -81,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-ed7761",
@@ -100,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-eb8bae",
@@ -119,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-73578b",
@@ -138,7 +145,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-421580",
@@ -157,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-b7f1eb",
@@ -176,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2011-bf2130",
@@ -195,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2011-d64f97",
@@ -214,13 +225,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/152638"
+   "fitxa": "https://cido.diba.cat/normativa_local/152638",
+   "revisat_obsolet": null
   },
   {
-   "id": "ET-2007-e24af8",
+   "id": "ET-2007-0f23d6",
    "titol": "Estatuts del Patronat Municipal de la Patum — Aprovació inicial de modificació (BOPB 52)",
    "data": "2007-03-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070301/BOPB_20070301_025_025.pdf&87a5db209a7427b1d5e13cabb9f56446f3717046ce3d1588600fb03e2d28b924",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070301/BOPB_20070301_025_025.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -228,18 +240,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070301/BOPB_20070301_025_025.pdf&87a5db209a7427b1d5e13cabb9f56446f3717046ce3d1588600fb03e2d28b924 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070301/BOPB_20070301_025_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070301/BOPB_20070301_025_025.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "ET-2005-d0de9f",
+   "id": "ET-2005-191323",
    "titol": "Estatuts del Patronat Municipal de la Patum — Aprovació definitiva (BOPB 105)",
    "data": "2005-05-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050503/BOPB_20050503_040_041.pdf&518cceca5d8d9e8463356e92114bc87e07a8031fd28ee4a584ed269ed3b12143",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050503/BOPB_20050503_040_041.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -247,18 +260,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050503/BOPB_20050503_040_041.pdf&518cceca5d8d9e8463356e92114bc87e07a8031fd28ee4a584ed269ed3b12143 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050503/BOPB_20050503_040_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050503/BOPB_20050503_040_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "ET-2005-6bfb99",
+   "id": "ET-2005-28c76f",
    "titol": "Estatuts del Patronat Municipal de la Patum — Aprovació inicial (BOPB 59)",
    "data": "2005-03-10",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050310/BOPB_20050310_026_026.pdf&943f01b3ffd07c6004fd5380acda0dcc3d3528171b1d764542ecf6a443d0eb42",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050310/BOPB_20050310_026_026.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -266,18 +280,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050310/BOPB_20050310_026_026.pdf&943f01b3ffd07c6004fd5380acda0dcc3d3528171b1d764542ecf6a443d0eb42 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050310/BOPB_20050310_026_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050310/BOPB_20050310_026_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "ET-1998-219c48",
+   "id": "ET-1998-d82a4d",
    "titol": "Estatuts del Patronat Local de Turisme",
    "data": "1998-12-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981203/BOPB_19981203_020_020.pdf&e7c666cf908a8d536bb61ef6ef7829b7f9f90c39b0d82fdb55b1b278ed4e953f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981203/BOPB_19981203_020_020.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -285,18 +300,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981203/BOPB_19981203_020_020.pdf&e7c666cf908a8d536bb61ef6ef7829b7f9f90c39b0d82fdb55b1b278ed4e953f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981203/BOPB_19981203_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/12/19981203/BOPB_19981203_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "ET-1998-298d10",
+   "id": "ET-1998-d5b95c",
    "titol": "Estatuts del Patronat Local de Turisme — Aprovació inicial (BOPB 228)",
    "data": "1998-09-23",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980923/BOPB_19980923_031_031.pdf&3295577b3dca2fa885fef09621161b817dedd27b7dcd1941652324c2eccd1f66",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980923/BOPB_19980923_031_031.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -304,12 +320,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980923/BOPB_19980923_031_031.pdf&3295577b3dca2fa885fef09621161b817dedd27b7dcd1941652324c2eccd1f66 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980923/BOPB_19980923_031_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/09/19980923/BOPB_19980923_031_031.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
