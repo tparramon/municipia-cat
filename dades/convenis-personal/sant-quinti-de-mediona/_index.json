@@ -14,36 +14,38 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/santquintidemediona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-27",
  "resum": {
   "total": 1,
-  "amb_text": 0,
+  "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
-  "pagines": 0,
-  "ocr": 0
+  "errors": 0,
+  "pagines": 29,
+  "ocr": 0,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
-   "id": "CV-2010-cab09c",
+   "id": "CV-2010-65888e",
    "titol": "Ajuntament de Sant Quintí de Mediona, empleats públics",
    "data": "2010-08-11",
-   "url": "https://cido.diba.cat/convenis_collectius/16039",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://cido.diba.cat/convenis_collectius/16039 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/062010003953.pdf&1460a22a1c7a08c3eeb1b97a43ebe2e53c413355db8e1e735f4e6a717546704d: bop.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/062010003953.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/062010003953.pdf",
+   "fitxer": "documents/CV-2010-65888e.md",
+   "pagines": 29,
+   "paraules": 17264,
+   "sha256": "5f1ef023bb1ffaad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 29,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/convenis_collectius/16039"
   }
  ]
 }
