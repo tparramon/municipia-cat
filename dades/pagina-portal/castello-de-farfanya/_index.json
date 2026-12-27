@@ -4,14 +4,14 @@
   "nom": "Castelló de Farfanya",
   "comarca": "Noguera",
   "provincia": "Lleida",
-  "web": "http://castellofarfanya.ddl.net",
+  "web": "https://castellofarfanya.ddl.net",
   "slug_portal": "castellodefarfanya"
  },
  "font": {
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-16",
+ "revisat": "2026-12-27",
  "motor": "6",
  "resum": {
   "total": 206,
@@ -2342,24 +2342,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5ac655.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9f2c24",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "25069",
-   "titol": "JUNTA DE GOVERN LOCAL 45",
-   "url": "https://seu-e.cat/documents/1334084/0/JUNTA+DE+GOVERN+LOCAL+45/a64f5172-2c62-47dc-b67a-32ad78412938",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1334084/0/JUNTA+DE+GOVERN+LOCAL+45/a64f5172-2c62-47dc-b67a-32ad78412938",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 897,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "80bc08488913b2a245a9371f27a337d4a96ef89e69162d592163821fb7b06133",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9f2c24.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9ec1b6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2376,6 +2358,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9ec1b6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9f2c24",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "25069",
+   "titol": "JUNTA DE GOVERN LOCAL 45",
+   "url": "https://seu-e.cat/documents/1334084/0/JUNTA+DE+GOVERN+LOCAL+45/a64f5172-2c62-47dc-b67a-32ad78412938",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1334084/0/JUNTA+DE+GOVERN+LOCAL+45/a64f5172-2c62-47dc-b67a-32ad78412938",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 897,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "80bc08488913b2a245a9371f27a337d4a96ef89e69162d592163821fb7b06133",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9f2c24.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--dd3322",
@@ -3332,25 +3332,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--734ee5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a318d5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "25069",
-   "titol": "DECRET 13 2018",
-   "url": "https://seu-e.cat/documents/1334084/8832960/DECRET+13+2018.pdf/415495ef-2c2f-413f-9af1-ccc757065139",
-   "data": "2018",
-   "pdf": "https://seu-e.cat/documents/1334084/8832960/DECRET+13+2018.pdf/415495ef-2c2f-413f-9af1-ccc757065139",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 731,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "bbddc5b1f4a0ab8ef7bcf4a03403e14d1d7fe62d2f0dd69d7f174c263e9699cf",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a318d5.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e16205",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3370,22 +3351,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e16205.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--88dbf4",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a318d5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "25069",
-   "titol": "DECRET 15 2018",
-   "url": "https://seu-e.cat/documents/1334084/8832960/DECRET+15+2018.pdf/d172c62c-daa2-49e5-9346-24f75575f890",
+   "titol": "DECRET 13 2018",
+   "url": "https://seu-e.cat/documents/1334084/8832960/DECRET+13+2018.pdf/415495ef-2c2f-413f-9af1-ccc757065139",
    "data": "2018",
-   "pdf": "https://seu-e.cat/documents/1334084/8832960/DECRET+15+2018.pdf/d172c62c-daa2-49e5-9346-24f75575f890",
+   "pdf": "https://seu-e.cat/documents/1334084/8832960/DECRET+13+2018.pdf/415495ef-2c2f-413f-9af1-ccc757065139",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 62,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "86cd81639b7a58642361cf379362cb4e79df77c9de1c7fba8155258ec3bc58a8",
+   "paraules": 731,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "bbddc5b1f4a0ab8ef7bcf4a03403e14d1d7fe62d2f0dd69d7f174c263e9699cf",
    "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--88dbf4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a318d5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--591a6f",
@@ -3404,6 +3386,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--591a6f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--88dbf4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "25069",
+   "titol": "DECRET 15 2018",
+   "url": "https://seu-e.cat/documents/1334084/8832960/DECRET+15+2018.pdf/d172c62c-daa2-49e5-9346-24f75575f890",
+   "data": "2018",
+   "pdf": "https://seu-e.cat/documents/1334084/8832960/DECRET+15+2018.pdf/d172c62c-daa2-49e5-9346-24f75575f890",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 62,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "86cd81639b7a58642361cf379362cb4e79df77c9de1c7fba8155258ec3bc58a8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--88dbf4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5bbc37",
@@ -3462,6 +3462,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9f5743.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25506c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25069",
+   "titol": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_233_7988",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_233_7988",
+   "data": null,
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_233_7988",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 9894,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "797adbad6d6d8e332accfc0754f11210ba28d54b760bc7a70957dd35e3d630a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25506c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6c414b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -3479,24 +3497,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--6c414b.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25506c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25069",
-   "titol": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_233_7988",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_233_7988",
-   "data": null,
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_233_7988",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 9894,
-   "pagines": 22,
-   "extraccio": "text-natiu",
-   "sha256": "797adbad6d6d8e332accfc0754f11210ba28d54b760bc7a70957dd35e3d630a7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25506c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--96997b",

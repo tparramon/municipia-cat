@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43135"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/salomo/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-11"
+data: "2026-12-24"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 110
+paraules: 170
 extraccio: "html"
 motor: "6"
 ---
@@ -56,3 +56,9 @@ motor: "6"
 - [Descarrega Ordenança Fiscal 21](https://seu-e.cat/documents/3612708/17252568/Ordenan%C3%A7a+Fiscal+21/debd67d9-a59a-4701-a0a1-0d209ad12876)
 
 - [Descarrega Ordenança Fiscal 22](https://seu-e.cat/documents/3612708/21885503/Ordenan%C3%A7a+Fiscal+22/8953f24d-010a-4d67-a9bd-0ba72ed2a911)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22428303) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-03-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18365456) | True |
+| Ordenances fiscals per a l'any 2024 | 2023-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16251610) | True |
