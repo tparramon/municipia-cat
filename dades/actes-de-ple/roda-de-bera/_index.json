@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-27",
  "resum": {
-  "total": 240,
-  "amb_text": 136,
+  "total": 241,
+  "amb_text": 137,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 104,
   "errors": 0,
   "pagines": 5180,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "AP-2026-263047",
@@ -4579,6 +4579,25 @@
    "pagines": null,
    "paraules": 1008,
    "sha256": "90ec5e28783e02e0",
+   "extraccio": "doc (textutil)",
+   "estat": "extret",
+   "error": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "format": "doc",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null
+  },
+  {
+   "id": "AP-2010-83dd15",
+   "titol": "Acta del Ple ordinària del 23 de setembre de 2010",
+   "data": "2010-09-23",
+   "url": "https://media.seu-e.cat/acteca/4313100000/2010/987ff865-25d0-4b00-8b58-5e378c77332d/PLE%20ORD.%2006-2010%20DE%2023.09.10.doc",
+   "pdf": "https://media.seu-e.cat/acteca/4313100000/2010/987ff865-25d0-4b00-8b58-5e378c77332d/PLE%20ORD.%2006-2010%20DE%2023.09.10.doc",
+   "fitxer": "documents/AP-2010-83dd15.md",
+   "pagines": null,
+   "paraules": 18106,
+   "sha256": "0eaee3c35af964e9",
    "extraccio": "doc (textutil)",
    "estat": "extret",
    "error": "Document Word antic, convertit amb el millor convertidor disponible.",
